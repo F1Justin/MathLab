@@ -1,0 +1,202 @@
+% Compile with pdflatex or latexmk.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[left=0.99in,right=0.99in,top=0.88in,bottom=0.86in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=blue!48!black,urlcolor=blue!48!black]{hyperref}
+\hypersetup{pdftitle={Nonreal zeros in set partitions counted by large blocks},pdfauthor={MathLab working manuscript}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\Ima}{\operatorname{Im}}
+\newcommand{\PP}{P_{n,j}}
+\title{Nonreal zeros in set partitions counted by large blocks}
+\author{MathLab working manuscript}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(\PP(t)\) enumerate the set partitions of \([n]\) by the number of blocks of cardinality at least \(j\). We disprove the conjecture that all these polynomials are real-rooted. In the explicit row \(n=800000,\ j=17\), a rigorous short-contour computation gives a logarithmic derivative with the sign forbidden for polynomials with negative real roots. An independent asymptotic proof identifies families of nonreal zeros. If \(r\ee^r=n\), \(j/r\to c>1\), and \(2c\notin\mathbb Z\), the row has at least a constant multiple of \(n/r^2\) distinct simple nonreal zeros. Near the first exchange of dominant saddle points we give their location, spacing, and limiting linear density.
+\end{abstract}
+
+\section{The large-block statistic}
+For a set partition \(\pi\), let \(L_j(\pi)\) count its blocks having at least \(j\) elements. Set
+\[
+             \PP(t)=\sum_{\pi\ \text{partition of }[n]}t^{L_j(\pi)},
+       \qquad B_j(z)=\sum_{a\ge j}\frac{z^a}{a!}.
+\]
+Zhan studied recurrences and interleaving for this statistic \cite{zhan}. Alexandersson conjectured that every row has only real zeros and asked for interlacing up to \(j\) rows apart \cite{alex}. Multiplication by the additional factor \(t\) in the latter formulation preserves every nonreal zero. The catalog \cite{catalog} records the affirmative cases \(j=2,3\). The unrestricted statistic studied here allows small blocks of \emph{every} size below \(j\).
+
+\begin{theorem}\label{finite}
+The polynomial \(P_{800000,17}\), of degree \(47058\), has a conjugate pair of nonreal zeros.
+\end{theorem}
+
+\begin{theorem}\label{asymptotic}
+Let \(r=W(n)>0\), so \(r\ee^r=n\), and \(Q=n/r^2\). Suppose \(j/r\to c>1\) with \(2c\notin\mathbb Z\). For every sufficiently large \(n\) along this sequence, at least \(\eta_c Q\) zeros of \(\PP\) are distinct, simple, and nonreal, for some \(\eta_c>0\). In the coordinate
+\[
+           t=1+\frac{Q}{B_j(r)}u,\qquad \lambda=\ee^{2\pi\ii c},
+\]
+the zeros near \(u_*=2\pi^2/(\lambda-1)\) concentrate on the straight line \(\Rea((\lambda-1)u)=2\pi^2\). Consecutive zeros in the local ordering constructed below are separated by
+\[
+              \frac{2\pi\ii}{Q(\lambda-1)}+o(Q^{-1}).
+\]
+\end{theorem}
+
+For example \(j=\lfloor 4 W(n)/3\rfloor\) gives such a row at every sufficiently large \(n\). Conversely, for each sufficiently large integer \(j\), taking \(n\) nearest to \((3j/4)\ee^{3j/4}\) also gives nonreal zeros. Both statements follow from the same two-parameter theorem.
+
+\section{A finite certificate}
+Write \(T(w)=\PP(1+w)\). Marking the large blocks in the exponential formula gives
+\begin{equation}
+       T(w)/n!=[z^n]\exp(\ee^z-1+wB_j(z)).                 \label{egf}
+\end{equation}
+For \(j\ge2\), the singleton partition contributes a positive constant term to \(\PP\) and every coefficient is nonnegative. If all its roots were real, the roots of \(T\) would be \(-a_1,\ldots,-a_D\) with \(a_i>0\). At every \(w\) in the upper half-plane this would give
+\begin{equation}
+           \Ima\,\frac{w T'(w)}{T(w)}
+                =\sum_{i=1}^D\frac{a_i\Ima w}{|w+a_i|^2}>0.       \label{forbidden}
+\end{equation}
+We obtain the opposite inequality using only values of the coefficient integrand on one circle.
+
+Throughout this section take \(n=800000,\ j=17,\ M=10^5,\ \delta=0.006\). Put \(B=B_{17}\), \(D=z\,d/dz\), and
+\[
+          z_0=11.140718\,\ee^{0.53069533\ii},\qquad
+          w=\frac{n-z_0\ee^{z_0}}{DB(z_0)} .
+\]
+The terminating decimals are exact. With \(z=z_0\ee^{\ii s}\), let
+\[
+ S(s)=\ee^z-\ee^{z_0}+w(B(z)-B(z_0))-\ii ns,\qquad
+ V(s)=w(B(z)-B(z_0))/M .
+\]
+In particular \(S(0)=S'(0)=0\). At this fixed \(w\), Cauchy's formula and differentiation in \eqref{egf}, with the circle held fixed, give
+\begin{equation}
+ \frac{wT'(w)}{M T(w)}=\frac{wB(z_0)}{M}
+              +\frac{\int_{-\pi}^{\pi}\ee^{S(s)}V(s)\dd s}
+                     {\int_{-\pi}^{\pi}\ee^{S(s)}\dd s}.           \label{ratio}
+\end{equation}
+
+Here are the bounds used in the computation. On the two exterior arcs \(\delta\le |s|\le\pi\), it suffices to certify \(\Rea S<-28\). On the central arc set
+\[
+ K(s)=-S''(s)=(z+z^2)\ee^z+wD^2 B(z).
+\]
+Write \(0<a\le\Rea K\le b\), \(|\Ima K|\le h\) and \(|V'|\le g\) for enclosures over the entire arc. Taylor's integral formula gives
+\[
+       -bs^2/2\le\Rea S(s)\le-as^2/2,\qquad
+                      |\Ima S(s)|\le hs^2/2.
+\]
+Using \(\cos t\ge1-|t|\), integrating the two resulting Gaussians, and subtracting the two exterior arcs shows that the real part of the denominator in \eqref{ratio} is at least
+\[
+ D_0=\sqrt{2\pi/b}-\frac{2\exp(-b\delta^2/2)}{b\delta}
+              -\frac{h\sqrt{2\pi}}{2a^{3/2}}-2\pi\ee^{-28}.
+\]
+The numerator has modulus at most
+\[
+ N_0=2g/a + (2|w|B(|z_0|)/M)\,2\pi\ee^{-28}.
+\]
+Indeed \(V(0)=0\) on the central arc, and positivity of the coefficients gives \(|B(z)|\le B(|z_0|)\) everywhere on the circle.
+
+The accompanying certificate \cite{certificate} uses 96-bit Arb ball arithmetic \cite{arb}. It encloses \(K,V'\) on 192 equal central intervals and bisects each exterior interval until its \emph{entire} real range satisfies the strict upper bound. Evaluation uses
+\[
+ B_j(z)=\ee^z-\sum_{a=0}^{j-1}z^a/a!,\qquad
+ DB_j=zB_{j-1},\qquad D^2B_j=zB_{j-1}+z^2 B_{j-2}.
+\]
+This gives \(30394\) exterior intervals and verifies
+\[
+       \Ima w>0,\quad -\Ima(wB(z_0))/M>0.00684,\quad
+                   D_0>0.00059,\quad N_0/D_0<0.00181 .
+\]
+In particular \(T(w)\ne0\), and \eqref{ratio} gives an imaginary part below \(-0.00503\). This contradicts \eqref{forbidden} and proves Theorem~\ref{finite}.
+
+\section{The first exchange of saddle points}
+We give an analytic proof of Theorem~\ref{asymptotic}, independent of the finite certificate. Write \(\mu=\ee^r\), \(Q=\mu/r\) and \(B=B_j\). In \eqref{egf} set \(w=uQ/B(r)\) and parametrize \(z=r\exp(v/r)\). Up to a common positive factor, \(T(w)\) is the integral of \(\exp S(v,u)\dd v/\ii\) from \(-\ii\pi r\) to \(\ii\pi r\), where
+\[
+ S(v,u)=\exp(r\ee^{v/r})-\mu-\mu v
+               +uQ\,B(r\ee^{v/r})/B(r).
+\]
+On every fixed compact set of \((v,u)\),
+\begin{equation}
+ S(v,u)=\mu(\ee^v-v-1)+Q\{v^2\ee^v/2+u\ee^{cv}\}+o(Q).         \label{phase}
+\end{equation}
+For the marked term, factor \(B(z)=z^jH(z)/j!\). At \(r\), the contribution of excess \(k\) to \(H\) is \(r^k j!/(j+k)!\le(r/(j+1))^k\). This ratio tends to \(1/c<1\). A summable geometric majorant also holds on compact \(v\)-disks, so \(H(r\ee^{v/r})/H(r)\to1\) uniformly. Taylor expansion gives the unmarked part of \eqref{phase}, and Cauchy's inequalities give convergence for derivatives on smaller disks.
+
+The leading exponential has maxima on the integration line at \(v_h=2\pi\ii h\), \(h\in\mathbb Z\). The first real correction at these points, divided by \(Q\), is
+\[
+           L_h(u)=-2\pi^2h^2+\Rea(u\lambda^h).
+\]
+At \(u_*\) the heights \(L_0,L_1\) agree. For \(|h|\ge2\), the bound \(|\lambda^h-1|\le |h|\,|\lambda-1|\) gives
+\[
+           L_h-L_0\le -2\pi^2(h^2-|h|).
+\]
+For \(h=-1\), the excess is \(-2\pi^2(1+\cos(2\pi c))<0\). Thus on a sufficiently small disk \(U\) about \(u_*\) every other height lies below both \(L_0,L_1\) by a fixed positive amount. Since \(\lambda\) is nonreal, take \(U\) disjoint from the real axis.
+
+\begin{lemma}\label{two}
+There are exact saddle points \(v_h^*(u)=v_h+O(1/r)\), holomorphic in \(U\) for \(h=0,1\). Define
+\[
+       a_h(u)=\exp S(v_h^*,u)\sqrt{2\pi/S_{vv}(v_h^*,u)}
+\]
+using the principal square root. Uniformly on \(U\), the normalized coefficient integral equals
+\[
+             a_0(u)+a_1(u)+o(|a_0(u)|+|a_1(u)|).
+\]
+\end{lemma}
+\begin{proof}
+Choose a large fixed \(T\), midway between neighboring \(2\pi h\). For \(T\le |\Ima v|\le\pi r\), the loss in the real part of the unmarked exponent, compared with its value at zero, is at least
+\[
+      \mu\{1-\exp[-r(1-\cos(T/r))]\}
+                  =(T^2/2+o(1))Q.
+\]
+Positivity gives a marked contribution of at most \(Q|u|\) on this circle. Choose \(T\) large enough to put the entire tail below the two leading heights by a fixed multiple of \(Q\). The contour length is \(O(r)\).
+
+On \(|\Ima v|<T\), outside the \(r^{-1/3}\)-neighborhoods of \(v_h\), the leading real loss in \eqref{phase} is \(\gg\mu r^{-2/3}\gg Q\). Within each such neighborhood the real exponent on the original line is at most \(Q(L_h+o(1))\). This handles all intervals other than \(h=0,1\).
+
+Near either surviving \(v_h\) the estimate \(S_v/\mu=\ee^v-1+O(1/r)\) gives a unique zero \(v_h^*\) within \(C/r\), by Rouch\'e on the boundary with \(C\) fixed and large. There \(S_{vv}=\mu(1+O(1/r))\). The implicit function theorem gives the asserted holomorphic dependence. In a small fixed interval about \(v_h\), move the contour to the vertical through its exact saddle. The short horizontal joins have real exponent at most \(-\delta\mu\) for some \(\delta>0\). On the shifted line \(\Rea S_{vv}\ge\mu/2\) near the saddle, giving real loss at least \(\mu|v-v_h^*|^2/4\). The uniform bound \(S_{vvv}=O(\mu)\) and Gaussian integration after scaling by \(\sqrt{\mu}\) give the term \(a_h(1+o(1))\). The saddle displacement changes its action by \(O(\mu/r^2)=o(Q)\). Thus all discarded intervals are exponentially smaller than the two leading contributions, measured before their possible cancellation.
+\end{proof}
+
+\section{Locating the nonreal zeros}
+Use the action in Lemma~\ref{two} and the principal curvature logarithm to fix the two logarithms of \(a_h\). Define
+\[
+     D_n(u)=(\log a_1(u)-\log a_0(u)+2\pi\ii\mu)/Q .
+\]
+Equation~\eqref{phase} gives \(D_n(u)\to(\lambda-1)u-2\pi^2\) locally uniformly with derivatives. The purely imaginary correction removes the term \(-\mu v_1\). On a smaller convex disk, \(D_n\) is one-to-one: integrating its derivative along a segment differs from multiplication by \(\lambda-1\) by \(o(1)\) times the length of the segment. Its image contains a fixed disk \(V\) about zero by Rouch\'e's theorem on the boundary. The inverse converges there locally uniformly to \(w\mapsto(w+2\pi^2)/(\lambda-1)\).
+
+In the coordinate \(w=D_n(u)\), the zeros of \(a_0+a_1\) are the grid points
+\[
+           w_m=\ii[2\pi\mu+(2m+1)\pi]/Q,\qquad m\in\mathbb Z .
+\]
+Fix \(p<q\) such that \(\ii[p,q]\) is in the interior of \(V\) and \(0<\epsilon<1\). On each circle \(|w-w_m|=\epsilon/Q\) with \(\Ima w_m\in[p,q]\), the quotient
+\[
+       \frac{|1+\exp(Qw-2\pi\ii\mu)|}
+            {1+|\exp(Qw-2\pi\ii\mu)|}
+\]
+has a positive lower bound depending only on \(\epsilon\). Lemma~\ref{two} and Rouch\'e give exactly one zero, counted with multiplicity, inside each of the disjoint circles. On compact subsets of \(V\) avoiding the disks around \emph{all} grid points the same lower bound holds, by periodicity and the limit one as \(|Q\Rea w|\to\infty\). This excludes other local zeros. Every located zero is simple and nonreal.
+
+There are \(Q(q-p)/(2\pi)+O(1)\) grid points under consideration. Their limiting segment has length \((q-p)/|\lambda-1|\) in \(u\), giving density \(Q|\lambda-1|/(2\pi)\) per unit length. Taking arbitrarily small fixed \(\epsilon\) gives a displacement \(o(Q^{-1})\) from the grid in \(w\). The limit of the inverse derivative yields the spacing claimed in Theorem~\ref{asymptotic}.
+
+\section{Which thresholds can fail?}
+The explicit example fixes both parameters. Theorem~\ref{asymptotic} instead fixes their limiting ratio. A third question asks how far the failures extend if the row size \(n\) is fixed and \(j\) varies. Write \(J(n)\) for the largest \(j\) producing a nonreal zero, taking \(J(n)=0\) when every admissible \(j\) gives a real-rooted row. A companion result \cite{envelope} determines
+\[
+                     J(n)\sim \tfrac12 W(n)^{3/2}
+                         \sim \tfrac12(\log n)^{3/2}.
+\]
+The two sides involve different quantifiers. Above \((1/2+\epsilon)W(n)^{3/2}\) \emph{every} admissible threshold gives simple negative zeros for sufficiently large \(n\). Below the boundary, for each fixed \(0<b<1/2\), there is a choice \(j\sim b W(n)^{3/2}\) with nonreal roots at every sufficiently large \(n\). This permits real-rooted rows between failures. For example, at each fixed \(j\ge4\), all sufficiently late rows have simple negative zeros and strictly interlace their next \(j\) rows \cite{fixed}. Together with Theorem~\ref{asymptotic}, this shows that every sufficiently large integer \(j\) experiences failure before eventual real-rootedness sets in.
+
+The saddle computation explains the size of this boundary. In the Bell integral the first secondary period loses \(2\pi^2 Q\) in real exponent. The angular change in a marked block across a single period is close to \(2\pi j/r\). Around that period the angular variation on a window of width \(r^{-3/2}\) has order \(j/r^{3/2}\). At this scale the marked term varies even \emph{within} an individual contributing interval, and the competition is between the optimized actions of the intervals. The distinct analysis of these actions and the corresponding coefficient-circle estimates is given in \cite{critical,envelope}.
+
+\paragraph{Verification and scope.}
+The finite example has a public interval certificate. The proof of Theorem~\ref{asymptotic} is analytic. AI systems developed the arguments, reviewed them in separate contexts, and replayed the interval certificate. Human peer review is pending.
+
+\begin{thebibliography}{9}\small
+\bibitem{alex} P.~Alexandersson, \emph{Set partitions with big blocks---real-rooted polynomials?} MathOverflow, 17 January 2024. \href{https://mathoverflow.net/q/462360}{Question 462360}.
+\bibitem{catalog} P.~Alexandersson, \emph{Real-rooted polynomials: open problems}. \href{https://www.symmetricfunctions.com/realRootedOpenProblems.htm}{The Symmetric Functions Catalog}.
+\bibitem{arb} F.~Johansson, \emph{Arb: efficient arbitrary-precision midpoint-radius interval arithmetic}. IEEE Trans. Computers \textbf{66} (2017), 1281--1292. \href{https://fredrikj.net/math/arbpaper.pdf}{Author's manuscript}.
+\bibitem{zhan} J.~Zhan, \emph{Polynomial recursions for counting big blocks in set partitions}. Stockholm University, 2023-K17. \href{https://kurser.math.su.se/pluginfile.php/16103/mod_folder/content/0/2023/2023_K17_report.pdf}{University manuscript}.
+\bibitem{certificate} MathLab, \emph{A finite counterexample with 800,000 elements and threshold 17}. \href{https://github.com/F1Justin/MathLab/blob/e7de53a62703fa0445d898db7a412bfce76c7c96/research/priority-frontier/partitions/check_800000_alias.py}{Interval verifier and immutable revision}, 29 November 2026.
+\bibitem{fixed} MathLab, \emph{Eventual strict interlacing at every fixed block threshold at least four}. \href{https://github.com/F1Justin/MathLab/commit/03b48d4561fdf480e8048f12ae2c62efe2f8a6ad}{Research note}, 2026.
+\bibitem{critical} MathLab, \emph{Failure at every critical constant below one half}. \href{https://github.com/F1Justin/MathLab/commit/14c41642d418b2abced045652b457a9a8865c6b2}{Research note}, 2026.
+\bibitem{envelope} MathLab, \emph{The largest failing block threshold is asymptotic to one half times the three-halves power of the logarithm}. \href{https://github.com/F1Justin/MathLab/commit/b4edb02c9081f7f99a2a48697c3dfd8b5479d0eb}{Proof and companion lemmas}, 2026.
+\end{thebibliography}
+\end{document}
