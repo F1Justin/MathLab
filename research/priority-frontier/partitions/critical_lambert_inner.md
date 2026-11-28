@@ -1,0 +1,45 @@
+# The inner roots at and above the critical constant \(1/2\)
+
+Suppose \(n\to\infty,\ r=W(n)\), and \(j/r^{3/2}\to b\) for a finite \(b\ge1/2\). Set \(Q=n/r^2\) and \(d=n(1+r)/j^2\sim Q/b^2\). For every fixed \(C>0\), the first \(\lfloor C d\rfloor\) roots of the ordinary large-block partition polynomial \(P_{n,j}(1+x)\), ordered by increasing modulus in \(x\), are simple and strictly negative. More precisely, for any integers \(k/d\to c\in(0,\infty)\), there is a zero-free circle with exactly \(k\) roots inside and all its enclosed roots are simple and negative. The same statements hold in the original variable \(t\). The directed strict interlacing of these initial ranks with all rows \(n+l,\ 1\le l\le j\), also holds.
+
+The upper bound on competing periods below includes cut phases and coincident saddles. Thus only the central period requires a Gaussian or Airy asymptotic. This is sufficient for the absolute counts. The [Lambert circle and fold proof](lambert_inner_circles.md) gives those local estimates; the [critical variational analysis](critical_variational_counterexample.md) identifies the competing limiting heights.
+
+## A uniform upper bound on secondary periods
+
+Take \(B(z)=\sum_{a\ge j}z^a/a!\). For \(P_{n,j}(1+x)\) the exponential generating function has exponent \(e^z-1+xB(z)\). Use \(x B(r)=d\,a e^{i\omega}\) with \(0\le a\le A\) and arbitrary real \(\omega\), where \(A\) is any fixed finite bound. The coefficient integral on \(z=r e^{i\theta}\) has angular action \(S=e^z-1+x B(z)-in\theta\). For each integer \(h\) put \(\theta_h=2\pi h/r\) and use the local vertical coordinate \(v=ij(\theta-\theta_h)\). Along a subsequence take \(j/r\bmod1\to\alpha\) on the circle \(\mathbb R/\mathbb Z\). For fixed \(h\), uniformly on compact sets of \(v,a,\omega\),
+\[
+ \frac{S-(e^r-1)-iT_{n,h}}{Q}
+    =-2\pi^2h^2+b^{-2}
+           \{v^2/2+a e^{i(\omega+2\pi\alpha h)+v}\}+o(1),          \tag{1}
+\]
+with real \(T_{n,h}=\Im(e^{r e^{i\theta_h}}-in\theta_h)\). Indeed the residual linear Bell derivative at \(\theta_h\) is \(O_h(n/r)\), which after division by \(jQ\) tends to zero. Its negative angular second derivative divided by \(nr\) tends to 1. Also \(B(z)=z^jH(z)/j!\) with \(H(z)=1+O(r/j)\) in these neighborhoods. This proves (1) with derivatives on smaller disks. For the original variable \(t\) in place of \(x\), one subtracts \(B(z)\) from \(S\); it is \(o(n^{-M})\) for each fixed \(M\) on \(|z|\le2r\).
+
+For \(a\ge0\) and \(-\pi\le\psi\le\pi\), put \(W=W_0(ae^{i\psi})\), with the corresponding bank at a negative-axis cut, and \(\Phi_a(\psi)=\Re(W+W^2/2)\). Extend this height periodically and evenly. On the vertical through \(\Re(-W)\), the real part of \(v^2/2+a e^{i\psi+v}\) is bounded above by \(\Phi_a(\psi)\), including at \(a=1/e\) and \(|\psi|=\pi\). For \(0<|\psi|<\pi\) the folding and monotonicity proof is in the [inner-circle analysis](lambert_inner_circles.md): on the negative half for \(\psi>0\), the derivative of the height is \(-s+a e^{-\Re W}\sin(\psi-s)\), and \(\sin(\psi-s)/s\) decreases strictly for \(0<s<\psi\). For \(\psi=0\) the maximum is at zero height in the vertical coordinate, i.e. \(\Im v=0\). At \(\psi=\pm\pi,\ a>1/e\), the two conjugate maxima have equal height. For \(a\le1/e\) on that cut the saddle is real \(u=-W_0(-a)\in[0,1]\), where \(a e^u=u\). The height difference along this vertical from its value at \(u\) is \(-s^2/2+u(1-\cos s)\le0\). At \(a=0\) the same upper bound is immediate. These absolute bounds do not require nondegenerate curvature.
+
+For \(a>0,\ 0<\psi<\pi\) the stationary action gives \(\partial_\psi\Phi_a=-\Im W_0(ae^{i\psi})\in(-\psi,0)\). Hence \(\Phi_a(0)-\Phi_a(\pi)<\pi^2/2\). The real heights are continuous in \((a,\psi)\), including through \(a=1/e\) and across the cut, since the two banks are conjugate. It follows that
+\[
+  M_A=\max_{0\le a\le A}\{\Phi_a(0)-\Phi_a(\pi)\}<\pi^2/2 .
+\]
+Consequently, for every \(h\ne0\), every real \(\omega\), and every \(0\le a\le A\),
+\[
+ -2\pi^2h^2+b^{-2}\Phi_a(\omega+2\pi\alpha h)
+       \le b^{-2}\Phi_a(\omega)-\Delta,\qquad
+               \Delta=2\pi^2-M_A/b^2>0.                           \tag{2}
+\]
+Strictness at \(b=1/2\) uses that \(A\) is fixed.
+
+Here is the contour consequence. Outside \(|r\theta|\le K\) the Bell radial loss from the real baseline is at least \((K^2/2+o(1))Q\), and the mark costs at most \(dA\). Take \(K\) a sufficiently large fixed odd multiple of \(\pi\). In the remaining region outside \(|r\theta-2\pi h|\le L/\sqrt r\), the unmarked loss is at least \((2L^2/\pi^2-o(1))Q\) by the cosine bound and \(r\sin\theta=r\theta+O_K(r^{-2})\). Choose \(L\) large enough after \(A,b,K\). Inside each of the finitely many \(h\ne0\) cells move the contour to \(\Re v=-\Re W_0(a e^{i(\omega+2\pi\alpha h)})\), joining horizontally at its ends \(|\Im v|=Lj/r^{3/2}\). All real shifts remain bounded uniformly, including on both banks and at the fold. For sufficiently large \(L\) the connector heights lie strictly below the right side of (2), by the negative vertical quadratic in (1), including over every real coordinate traversed. Formula (1) and the vertical-height bound prove that the resulting entire secondary contribution is at most
+\[
+   \exp\{(e^r-1)+Q[b^{-2}\Phi_a(\omega)-\Delta/2]\}                \tag{3}
+\]
+for large \(n\), after reducing the margin if necessary to absorb contour lengths. All convergences are uniform along the chosen subsequence, and every subsequence of \(j/r\bmod1\) admits such a convergent subsequence. Thus the suppression holds without an arithmetic hypothesis. Formula (3) also holds with an extra polynomial-in-\(n\) factor in the integrand on the deformed contours, with a smaller fixed margin.
+
+## The central period, including the fold and all absolute ranks
+
+In the central cell the exact coordinate \(v=j\log(z/r)\) gives the same functions \(f,b(v)\) as in [the Lambert inner proof](lambert_inner_circles.md), with \(A(z)=e^z-1\) in its notation. They and all fixed derivatives converge on fixed disks to \(v^2/2,e^v\). The central-cell endpoints are \(\Im v=\pm L j/r^{3/2}\). Enlarge the fixed \(L\) to contain all bounded contours in that proof, including the primary saddle(s), their neighborhoods, and their joining segments. At its two remote ends every horizontal connector has a uniform strict loss by the quadratic bound used above. Thus the sole change in that proof is to replace its estimate for the arcs outside the central cell by (3). Every primary stationary height has limiting value \(b^{-2}\Phi_a(\omega)\) in units of \(Q\); the exact saddle height differs by \(o(Q)\). Gaussian prefactors, Airy prefactors at the coalescing saddle, and all powers of \(n\) used to center row-difference insertions are absorbed by the margin.
+
+In detail, for \(k/d\to c>0\) choose a compact \(a\)-interval in \((1/e,\infty)\) so \(y(1-y\cot y)\) at its endpoints strictly brackets \(c\pi\), with \(a=y e^{-y\cot y}/\sin y\). Tune \(a\) by continuity to make the exact primary saddle phase on the negative axis \(k\pi\). The central one- and two-saddle Gaussian estimates on the semicircle, including both banks when \(\omega=\pi\), are those of the cited proof. With (3) they give zero-free winding \(k\), hence the exact count in the circle.
+
+On the negative axis the true saddle curve down to the fold, its tilted contour with \(O((d y^3)^{-1/2})\) error, and the cut \(d\kappa y^3=3\pi(I+1/4)\) likewise use only compact central contours. The local Airy comparison at this cut uses complex values of the rescaled variable on fixed disks. They perturb \(a e^{i\omega}\) from its real-fold value by \(O(d^{-2/3})\), costing \(o(Q)\) in every excluded region: on the original circle \(|B(z)|\le B(r)\), and on each displaced segment its ratio to \(B(r)\) is bounded since \(\Re v\) is bounded. Thus the Airy convergence survives with the same margin, giving \(I\) distinct real roots below the cut. The subsequent exact phase reaches \(k\pi\), yielding \(k-I\) more real sign changes before reaching that circle. These \(k\) distinct real roots exhaust the complex count and are simple. One fixed \(c>C\) gives every intermediate count below \(Cd\), including \(k=o(d)\).
+
+For the original rather than the shifted coordinate one can apply the same argument to \(A(z)=e^z-1-B(z)\) with its own exact positive radius \(r'\) given by \(DA(r')=n\): \(r'=r+o(n^{-M})\) for each fixed \(M\), by the marked-tail bound and the mean value theorem. Formulae (1)–(3) are unchanged. Finally, the row insertion \(e^{-(l/j)v}\) in the central cell and the centered tests divided by \(\sin(ly/j)\) in the merging range are those of the [inner interlacing proof](lambert_inner_circles.md). In cell \(h\) the row multiplier acquires the constant phase \(e^{-il\theta_h}\) of modulus one. Its modulus on shifted cells is therefore bounded, and centered tests grow at most polynomially in \(n\). The same sign and counting argument gives \(x_{n+l,i}<x_{n,i}<x_{n+l,i+1}\) for \(1\le i\le Cd\), \(1\le l\le j\), in either coordinate.
