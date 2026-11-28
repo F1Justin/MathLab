@@ -67,3 +67,37 @@ Choose \(\alpha=1/2+\epsilon\), with a sufficiently small fixed positive \(\epsi
 Both intervals lie in \((0,\pi)\). The [angular integral over linear factors](critical_alias_counterexample.md) makes the contribution of every real root nonpositive and bounds that of each nonreal root by 10, on taking \(|I|\le1\). It follows that at least \(\delta_b |I|Q/10\) roots are nonreal as claimed.
 
 Within this variational formula, \(1/2\) is sharp. If \(b\ge1/2\), the range bound on \(\Phi_a\) gives \(H_h(\omega)<H_0(\omega)\) for every \(h\ne0\), every fixed \(a>1\), every \(\alpha\) and every \(\omega\), including the one-sided limiting heights at the branch cut. This is a comparison of heights for fixed amplitudes. A full statement about the zeros in this range requires further estimates when the relevant amplitudes vary with \(n\).
+
+## Distinct simple nonreal zeros and their local spacing
+
+The \(c_b Q\) roots in the existence statement can in fact be taken **distinct and simple**, after decreasing \(c_b\). They lie near a smooth arc in the upper half-plane and near its conjugate. There is a holomorphic coordinate in which consecutive roots in this family differ by \(2\pi i/Q+o(Q^{-1})\).
+
+Fix \(b<1/2\) and first use \(\alpha=1/2\). Choose a compact angular interval strictly inside \((0,\pi)\) crossing \(\omega_*=\pi/2+2\pi b^2\) in its interior. For all sufficiently large fixed \(a\), \(H_1-H_0\) at its endpoints has opposite strict signs by (4), and its derivative is strictly positive throughout: \(H_1\) uses the strictly negative principal phase \(\omega-\pi\), \(H_0\) the strictly positive phase \(\omega\). The height gap from all \(|h|\ge2\) to their corresponding parity winners is uniform. At a sufficiently small fixed \(\alpha-1/2>0\) all these properties persist on a shorter interval about the crossing if necessary, while \(H_1>H_{-1}\). There is a unique crossing \(\omega_c\) with \(H_0=H_1\), every other height separated below, and \(H'_1-H'_0>0\). The strict conditions also persist in a neighborhood of \(\alpha\).
+
+Put \(\zeta_c=e^{i\omega_c}\) and replace \(e^{i\omega}\) by the complex variable \(\zeta\) in the polynomial \(P_{n,j}(1+x\zeta)\). Take a sufficiently small complex disk about \(\zeta_c\) disjoint from the real axis. In the cells \(h=0,1\), their true saddles, actions and principal curvature logarithms are holomorphic on the disk: (3) and analytic inversion apply with \(a e^{i\psi}=a\zeta e^{2\pi i\alpha h}\) staying away from the cut. Their exact Gaussian main terms are denoted \(A_0(\zeta),A_1(\zeta)\), with common factors removed. The cell estimates give, uniformly on a possibly smaller disk, the polynomial up to a common nonzero constant as
+\[
+                 A_0+A_1+o(|A_0|+|A_1|).                          \tag{5}
+\]
+Here the error estimate holds through cancellation of the two main terms. For each losing cell use the vertical at the limiting saddle's real part at \(\zeta_c\), including for nearby complex \(\zeta\). Its real exponent remains strictly below both leading heights by continuity and the compact-segment bounds in (3); the connector and remote bounds persist after shrinking the disk. If its phase at \(\zeta_c\) is exactly \(\pi\), use the upper-bank saddle \(v=u-iy,\ 0<y<\pi\). Both \(\pm y\) maximize the limiting height on that same vertical. Indeed reflection preserves the height and on \(s>0\) its derivative is \(-s+ae^u\sin s\) up to \(s=\pi\), with the unique positive maximizer \(y\), and folding treats all other \(s\). This proves the required upper bound also in this case. For the two leading cells the perturbation of the exact saddle and Gaussian estimates are uniform on the disk, proving (5).
+
+Let \(W_h(\zeta)=W_0(a\zeta e^{2\pi i\alpha h})\) for \(h=0,1\), and set
+\[
+ \begin{split}
+ D(\zeta)&=-2\pi^2+
+       b^{-2}\{W_1+W_1^2/2-W_0-W_0^2/2\},\\
+ D_n(\zeta)&=Q^{-1}\{\log A_1(\zeta)-\log A_0(\zeta)
+                                  -i(T_{n,1}-T_{n,0})\},
+ \end{split}
+\]
+where \(W_0\) on the first line denotes the \(h=0\) value, and \(T_{n,h}\) are the unmarked imaginary action constants in (3). The logarithms use the actual saddle actions and the principal log curvatures. Then \(D_n\to D\) holomorphically, by (3). At the crossing \(\Re D(\zeta_c)=0\) and \(D'(\zeta_c)\ne0\) because the derivative of \(\Re D(e^{i\omega})=H_1-H_0\) is positive there. On a sufficiently small disk \(D_n\) is univalent for all large \(n\), and its image contains a fixed open disk about \(D(\zeta_c)\). Indeed on the smaller convex disk the derivatives \(D_n'\) are uniformly close to the fixed nonzero \(D'(\zeta_c)\), giving injectivity by integration along segments; contour comparison with the limiting univalent \(D\) gives the common interior image.
+
+Set \(w=D_n(\zeta)\) and fix a closed segment \(i[p,q]\) of strictly positive length interior to that common image. In this coordinate the zeros of \(A_0+A_1\) are precisely the grid points
+\[
+                w_m=i\{(2m+1)\pi-T_{n,1}+T_{n,0}\}/Q .
+\]
+For fixed \(0<\epsilon<1\), on the boundary \(|w-w_m|=\epsilon/Q\) the modulus of \(A_0+A_1\) divided by \(|A_0|+|A_1|\) has a positive lower bound depending only on \(\epsilon\); this follows from \(A_1/A_0=\exp(Qw+i(T_{n,1}-T_{n,0}))\). By (5) and Rouché, each such disk with \(\Im w_m\in[p,q]\) contains one root with multiplicity one. The same ratio is bounded below off the union of the disks on compact subsets of the common image, by periodicity in \(Q\Im w\) and its limit one for \(|Q\Re w|\to\infty\). Thus there are no additional roots locally, and the displacement from each grid point is \(o(1/Q)\) uniformly by taking arbitrarily small fixed \(\epsilon\). The number along the segment is \(Q(q-p)/(2\pi)+O(1)\). In the original scaled \(\zeta\)-coordinate consecutive roots \(\zeta_m\) have displacement
+\[
+              \zeta_{m+1}-\zeta_m
+                  =\frac{2\pi i}{Q D'(\zeta_m)}+o(Q^{-1}),
+\]
+by convergence of the univalent maps with derivatives and their locally bounded second derivatives. The limiting arc is \(D^{-1}(i[p,q])\), and its density per unit arc length is \(Q|D'(\zeta)|/(2\pi)\) to leading order. The affine transformation to \(t=1+x\zeta\) preserves simplicity and the upper half-plane. The conjugate family follows from the real coefficients.
