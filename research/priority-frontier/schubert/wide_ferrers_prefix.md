@@ -1,6 +1,6 @@
 # Truncated Jacobi convolutions and wide Schubert boards of arbitrary height
 
-There are absolute constants \(C,N_0\) with the following property. At every rank \(n\ge N_0\), let a Schubert board of any height \(1\le h<n\) contain at least \(Ch^2\) full-height columns. Its shorter columns may have any heights and multiplicities. Then \(A_{n-1}\) strictly interlaces its transformed \(Z\)-polynomial, where \(A_i=P_i^{(1,1)}/(i+1)\). Every \(Z\)-zero is simple and strictly negative. One may assign independent nonnegative multiplicative weights to the shorter columns. The ordinary matroid statement uses unit weights. The number of corners is unrestricted.
+There are absolute constants \(C,N_0\) with the following property. At every rank \(n\ge N_0\), let a Schubert board of any height \(1\le h<n\) contain at least \(Ch\) full-height columns. Its shorter columns may have any heights and multiplicities. Then \(A_{n-1}\) strictly interlaces its transformed \(Z\)-polynomial, where \(A_i=P_i^{(1,1)}/(i+1)\). Every \(Z\)-zero is simple and strictly negative. One may assign independent nonnegative multiplicative weights to the shorter columns. The ordinary matroid statement uses unit weights. The number of corners is unrestricted.
 
 We use [Alexandersson's Motzkin–rook formula](https://www.symmetricfunctions.com/schubertMatroidZ.htm) in the notation of [the Jacobi model](rook_jacobi.md). Write \(x=(1+t)/(1-t)=\cos\phi\), \(u=\sin\phi\). A horizontal step has weight \(x\) and a matched up/down pair has weight \(-u^2/4\). For each non-nesting rook placement with marked times \(J\), let \(F_{n,J}\) be its transformed path polynomial requiring positive path height at every time in \(J\). The empty placement gives \(A_n\). These polynomials sum with their placement weights.
 
@@ -57,36 +57,67 @@ This proves both bounds for \(T\ge2\) and the upper bound for \(T\le2\). Positiv
 
 For \(c<320\), [the companion Arb calculation](verify_prefix_bessel.py) isolates the first 102 positive zeros of \(J_1\) in \(((j+0.15)\pi,(j+0.35)\pi)\) by opposite endpoint signs and 70 bisections per root. The 102nd exceeds 320. There are no missing zeros: each consecutive pair of positive zeros has distance greater than \(\pi\) by Sturm comparison, and two successive certified brackets have total span \(1.2\pi\). For \(0<T\le1\) both factors are positive, and \(h\le(1-1/c)^{-3/2}e^{3/(4c)}<2\), using \(c>3.8\). On \(1\le T\le c/2\) the code integrates \(g(y)g(c-y)\) from zero with composite Simpson panels of width \(1/32\), dividing by \(-g'(c)=-2J_0(c)/c\). For a mesh value \(t\), the absolute quadrature error after normalization is at most \(16t/[180\cdot64^4 |g'(c)|]\). The characteristic-function representation gives \(|g^{(h)}|\le1\) for every \(h\) on the real line, so the fourth derivative of the raw product is bounded by 16. At each checked mesh point from 1 through the first one at or beyond \(c/2\), the resulting enclosure lies in \((1/8,4-1/8)\). Finally \(|I_c'|\le 2^{3/2} e^{3/(4c)}<4\) before \(c/2\), so comparison to the preceding mesh point covers every intervening real argument. The verifier checks 260229 panels using ball arithmetic at 128 bits.
 
-## Arbitrary shorter columns
 
-At the nodes of \(A_{n-1}\) the contribution \(F_*=F_{n,[h]}\) of a full row set has the sign of \(A_n=-b_n A_N\). Indeed its first return is after time \(h\), so \(F_*=-(A_N/4)B_{N,k}\) with \(k=n-h-1\). Put \(D_l=(1+lu)^{-3/2}\) and \(m_k=\min(1,((k+1)u)^2)\). We will prove, uniformly over all node angles and heights,
+
+## Absolute return sums
+
+At the nodes of \(A_{n-1}\) the contribution \(F_*=F_{n,[h]}\) of a full row set has the sign of \(A_n=-b_n A_N\). Indeed its first return is after time \(h\), so \(F_*=-(A_N/4)B_{N,k}\) with \(k=n-h-1\). Put \(D_l=(1+lu)^{-3/2}\) and \(m_k=\min(1,((k+1)u)^2)\). For an exact return set \(R\subseteq[h]\), let \(L_R\) be the path sum for paths returning to zero at precisely those times through \(h\). The empty set has \(L_\varnothing=F_*\). We will prove
 \[
  |F_*|\gg |A_N|m_k,\qquad
- |F_{n,J}|\le C_1^d |F_*|
- \quad(J\subseteq[h],\ d=h-|J|\ge1).                             \tag{4}
+ \sum_{\substack{R\subseteq[h]\\ |R|=s}}|L_R|\le C_1^s |F_*|
+ \quad(s\ge1).                                                     \tag{4}
 \]
 The first assertion is (1). For the second we need the node amplitude
 \[
  |A_N|\asymp uD_n .                                                \tag{5}
 \]
-Apply the same energy \(E=Y'^2+qY^2\) as above to index \(l=N+1\). Throughout the interval from the node to the center, \(lu\ge1\), since \(l\phi\ge\pi/2\) and \(u\ge2\phi/\pi\). Thus \(q\asymp l^2\) there, and \(0\le E'/E\le q'/q\). At the center, the even value and odd derivative formula above give \(E(\pi/2)\asymp1/l\) by Stirling's formula. Therefore \(E(\phi)\asymp1/l\) also. At the node \(Y=0,\ Y'=-l\sqrt u\,A_{l-1}\), by \((1-x^2)A'_l=l(A_{l-1}-xA_l)\); this proves (5). In particular \(|F_*|\gg n^{-3}\), since \(u\gg1/n,\ m_k\ge u^2\) and \(u^3(1+nu)^{-3/2}\gg n^{-3}\).
+Apply the same energy \(E=Y'^2+qY^2\) as above to index \(l=N+1\). Throughout the interval from the node to the center, \(lu\ge1\), since \(l\phi\ge\pi/2\) and \(u\ge2\phi/\pi\). Thus \(q\asymp l^2\) there, and \(0\le E'/E\le q'/q\). At the center, the even value and odd derivative formula above give \(E(\pi/2)\asymp1/l\) by Stirling's formula. Therefore \(E(\phi)\asymp1/l\) also. At the node \(Y=0,\ Y'=-l\sqrt u A_{l-1}\), by \((1-x^2)A'_l=l(A_{l-1}-xA_l)\); this proves (5). In particular \(|F_*|\gg n^{-3}\), since \(u\gg1/n,\ m_k\ge u^2\).
 
-For any \(0<p<m\), putting \(K=m-p-1\), the unconstrained suffix after first return gives
+The sequence \(D_l\) satisfies \((D*D)_l\ll D_l/u\) for convolution of nonnegative sequences on the nonnegative integers. Indeed the larger index in each product supplies \(O(D_l)\) and the smaller factor sums to \(O(1/u)\). Repeated convolution therefore yields \((D^{*r})_l\le C_2^{r-1}u^{1-r}D_l\). For any \(0<p<m\), putting \(K=m-p-1\), the first-return identity gives
 \[
  |F_{m,[p]}|\ll u^2\min(K+1,1/u)D_m .                            \tag{6}
 \]
-In fact \(F_{m,[p]}=-(u^2/4)\sum_{i=0}^K A_i A_{m-2-i}\). In the product bound \(D_iD_{m-2-i}\), the larger index supplies a factor \(O(D_m)\). Summing the other factors costs \(O(1/u)\), or \(O(K+1)\) by the trivial bound. We also use \(|R_i|\ll i+1\) for \(0\le i\le N/2\), immediately from (2).
+In fact \(F_{m,[p]}=-(u^2/4)\sum_{i=0}^K A_i A_{m-2-i}\). The full sum is bounded by the convolution estimate. Bounding each summand by \(O(D_m)\) gives the other bound. We also use \(|R_i|\ll i+1\) for \(i\le N/2\), by (2).
 
-Split the paths for \(J\) by the exact subset of returns through time \(h\). There are at most \(2^d\) subsets. In any one, write \(0=l_0<l_1<\cdots<l_s=l\le h\) for its return times, with \(l=0\) for an empty subset. Each gap \(b=l_i-l_{i-1}\) contributes \(f_1=x\) for \(b=1\) and \(f_b=-(u^2/4)A_{b-2}\) for \(b\ge2\). Thus \(|f_b|\ll u^2 D_b\) for every gap of length at least two. The remaining factor is \(F_{n-l,[h-l]}\) when \(l<h\), and \(A_{n-h}\) when \(l=h\). Among all gaps and the remaining suffix there is a segment of length at least \(n/(s+1)\); its \(D\) factor is at most \((s+1)^{3/2}D_n\). For a unit gap one can include \(D_1\) at constant cost because \(D_1\ge2^{-3/2}\). Constants to the power \(s+1\), and all fixed polynomial factors in \(s+1\), can be absorbed in an absolute constant to the power \(d\) since \(s\le d,\ d\ge1\).
+Write \(0=l_0<l_1<\cdots<l_s=l\le h\) for the return times. Each gap \(b=l_i-l_{i-1}\) contributes \(f_1=x\) for \(b=1\) and \(f_b=-(u^2/4)A_{b-2}\) for \(b\ge2\). Thus \(|f_b|\ll u^2D_b\) for every nonunit gap. The suffix factor is \(F_{n-l,[h-l]}\) when \(l<h\), and \(A_{n-h}\) when \(l=h\). Both have modulus at most one: the step operator \(xI+(\mathrm i u/2)(S+S^*)\) on nonnegative integer heights, with \(S\) the unilateral shift, has norm at most \(\sqrt{x^2+u^2}=1\), and the positive-height conditions insert orthogonal projections into its zero-to-zero matrix element. Also \(\sum_{b\ge1}|f_b|\le1+C u\). Consequently the whole left side of (4) is at most \((1+Cu)^s\). For \(s\ge N/8\) this proves (4), absorbing \(1/|F_*|=O(n^3)\) by a constant to the power \(s\).
 
-If \(d\ge N/8\), the trivial bound \(|F_{n,J}|\le1\) and \(|F_*|\gg n^{-3}\) prove (4). Indeed on the nonnegative integer heights the step operator \(xI+(\mathrm i u/2)(S+S^*)\), with \(S\) the unilateral shift, has norm at most \(\sqrt{x^2+u^2}=1\). Positive-height conditions insert orthogonal projections. Their path sum is the matrix element from zero to zero. We can now suppose \(d<N/8\).
+Suppose now \(s<N/8\). Choose which \(r\) of the \(s\) gaps are nonunit, at cost at most \(2^s\) choices overall, and put \(e=s-r\). In particular \(D_{n-e}\ll D_n\). Constants to the power \(r+1\), and polynomial factors in \(s+1\), can be absorbed in an absolute constant to the power \(s\).
 
-When \(l<h\) and there is at least one nonunit gap, multiplication of (6) by its gap weights bounds the subset contribution by
+If \(l<h,\ r\ge1\), the suffix in (6) has \(K=k\). Summing the nonunit lengths and the suffix length at their fixed total \(n-e\) costs at most
 \[
- O(C_2^d)\,u^4\min(k+1,1/u)D_n \ll C_2^d uD_n m_k .
+ (Cu^2)^r \cdot Cu^2\min(k+1,1/u)
+       (D^{*(r+1)})_{n-e}
+ \le C_3^{s} u^{r+2}\min(k+1,1/u)D_n
+ \le C_3^{s} uD_n m_k .
 \]
-The last inequality holds separately for \((k+1)u\le1\) and \((k+1)u\ge1\). If all gaps are unit, then \(l=s\le d\). For \((k+1)u\ge1/16\), (6) bounds the contribution by \(O(C_2^d uD_n)\), which suffices. Otherwise \(k<N/4\) for all sufficiently large \(N\), because \((N+1)u\ge1\). Since \(l<N/8\), \(i+l\le N/2\) for \(i\le k\). In the exact prefix convolution use \(|A_{N-i-l}| \ll(i+l+1)|A_N|\) to obtain a bound \(O(u^2|A_N|(k+1)(k+l+1))\). This is \(O((d+1)|A_N|m_k)\).
+The last inequality follows in both ranges \((k+1)u\le1\) and \((k+1)u\ge1\). If all gaps are unit then \(l=s\), with a single possible return set. For \((k+1)u\ge1/16\), (6) gives \(O(uD_n)\). Otherwise \(k<N/4\) since \((N+1)u\ge1\). In the exact suffix convolution, \(i+s\le N/2\) for \(i\le k\); hence \(|A_{N-i-s}|\ll(i+s+1)|A_N|\) by (2). Summation bounds the subset by \(O(u^2|A_N|(k+1)(k+s+1))=O((s+1)|A_N|m_k)\).
 
-When \(l=h\), the remaining factor has modulus \(|A_{n-h}|\ll D_{n-h}\). Two or more nonunit gaps give a bound \(O(C_2^d u^4 D_n)\), which suffices since \(m_k\ge u^2\). For a single nonunit gap and \((k+1)u\ge1/16\), the bound \(O(C_2^d u^2 D_n)\) also suffices. For a single nonunit gap and \((k+1)u<1/16\), write \(e=s-1\) for the number of unit gaps. The one gap of length \(h-e\) contributes \(-(u^2/4)A_{N-(k+e+1)}\). Since \(k+e+1\le N/2\), the subset contribution is \(O(u^2(k+e+2)|A_N|)\), hence \(O((d+2)|A_N|m_k)\). Finally, if all gaps are unit, then \(l=h=s\le d<N/8\), so \((k+1)u\ge1/2\) for large \(n\). The factor \(A_{n-h}\) vanishes for \(h=1\); for \(h\ge2\) its modulus is \(O((h+1)|A_N|)\) by (2). These cases prove (4) after summing return subsets.
+If \(l=h,\ r\ge2\), the nonunit gaps now have fixed total \(h-e\) and the suffix contributes \(O(D_{n-h})\). Their summed contribution is at most
+\[
+ (Cu^2)^r (D^{*r})_{h-e}D_{n-h}
+   \le C_4^s u^{r+1}D_{h-e}D_{n-h}
+   \ll C_4^s u^3 D_n ,
+\]
+since \((h-e)+(n-h)=n-e\) and one of the two is at least \((n-e)/2\). This suffices since \(m_k\ge u^2\). If \(r=1\), the nonunit gap has the uniquely specified length \(h-e\). For \((k+1)u\ge1/16\) the bound \(O(u^2D_n)\) suffices. Otherwise its factor is \(-(u^2/4)A_{N-(k+e+1)}\). Since \(k+e+1\le N/2\), its modulus is \(O(u^2(k+e+2)|A_N|)\), which is \(O((s+2)|A_N|m_k)\). Finally if \(l=h,\ r=0\), then \(h=s<N/8\), so \((k+1)u\ge1/2\) for large \(n\). The suffix \(A_{n-h}\) is zero for \(h=1\); for \(h\ge2\) its modulus is \(O((h+1)|A_N|)\) by (2). This proves (4).
 
-Write \(w\) for the number of full-height columns. For a fixed subset of \(t\) shorter columns that can all be occupied, their placement on the first \(t\) rows is admissible, as moving them up preserves membership in the Ferrers shape. The other occupied columns are full-height and to their left, so the full-row count is \(\binom{w}{h-t}\). Choosing \(d\) rows to omit leaves at most \(\binom hd\binom w{h-t-d}\) placements with those same shorter columns, with a negative lower index giving zero. Dividing by the full count bounds the ratio by \(\binom hd[h/(w-h+1)]^d\); the shorter-column weights cancel for each fixed subset of positive weight. By (4) the aggregate modulus of the incomplete contributions, relative to the full-row contribution, is at most \(\exp(C_1h^2/(w-h+1))-1<1\) whenever \(w\ge Ch^2\) for a sufficiently large absolute \(C\). The sum then has sign \(A_n\) at every \(A_{n-1}\) node. At \(x=\pm1\) only the empty placement contributes, with signs \(1,(-1)^n\) at \(+1,-1\), respectively. These signs exhibit \(n\) distinct zeros in \((-1,1)\). The inverse \(t=(x-1)/(x+1)\) puts all of them on the strictly negative axis.
+## Averaging over rook placements
+
+Give the placements their normalized nonnegative weights, with total one. If \(w\) is the number of full-height columns, every specified set \(R\) of \(s\) rows satisfies
+\[
+ \mathbb P(\text{all rows of }R\text{ have no rook})
+       \le [h/(w-h+1)]^s .                                      \tag{7}
+\]
+To see this, fix the \(t\) occupied shorter columns and the omitted rows \(S\subseteq[h]\setminus R\). Suppose a placement exists with omitted set exactly \(S\cup R\). Filling all rows in \(R\) while retaining that choice of shorter columns is admissible: the \(t\) shorter columns lie strictly to the right of the full-height columns and must occupy the first \(t\) selected rows in decreasing column order. Inserting new selected rows can only move these rooks upwards. With \(K=h-|S|-t\), the two exact counts before and after filling \(R\) are \(\binom w{K-s}\) and \(\binom wK\), since the remaining full-height columns can be chosen freely. Their ratio is at most \([h/(w-h+1)]^s\). The counts carry the same shorter-column weight. Summing over \(S\) and the shorter columns gives (7), since these comparison classes are disjoint.
+
+For fixed return set \(R\) the admissible placements are precisely those avoiding all its rows. Thus the transformed Schubert polynomial divided by the total placement weight equals
+\[
+ F_*+\sum_{R\ne\varnothing}L_R\,
+           \mathbb P(\text{all rows of }R\text{ have no rook}).
+\]
+By (4) and (7) the sum of absolute correction terms, relative to \(|F_*|\), is bounded by \(\sum_{s\ge1}[C_1 h/(w-h+1)]^s<1\) if \(w\ge Ch\) for sufficiently large absolute \(C\). The signs therefore agree with \(A_n\) at all \(A_{n-1}\) nodes. At \(x=\pm1\) only the empty placement contributes, giving signs \(1,(-1)^n\) at \(+1,-1\), respectively. These signs exhibit \(n\) distinct zeros in \((-1,1)\). The inverse \(t=(x-1)/(x+1)\) puts all of them on the strictly negative axis.
+
+## An unrestricted last row
+
+For \(h\ge2\) it suffices that the **penultimate** nonempty row have width \(w\ge Ch\). The last row can have any width \(1\le b\le w\). The same \(A_{n-1}\) interlacing holds. The first \(w\) columns have unit weights; columns further right allow independent nonnegative weights.
+
+Split placements according to whether the bottom row carries a rook. The unoccupied group uses the theorem at height \(h-1\). In the occupied group normalize the weights conditionally. Sets \(R\) containing \(h\) have avoidance probability zero. For \(R\subseteq[h-1]\), again fix the occupied \(t\) columns to the right of column \(w\) and the omitted upper rows \(S\) outside \(R\). Put \(K=h-1-|S|-t\). If these choices are feasible with \(R\) omitted, moving the \(t\) short rooks up on filling \(R\) preserves feasibility. For each bottom rook column \(1\le c\le b\), all upper-row rooks in the first \(w\) columns must be strictly to its right. The two counts before and after filling \(R\) are thus \(\sum_{c=1}^b\binom{w-c}{K-s}\) and \(\sum_{c=1}^b\binom{w-c}{K}\). Their ratio increases weakly with the upper endpoint \(b\): the term ratio increases with \(c\) as long as its denominator is positive, and any subsequent terms add only to the numerator. At \(b=w\) the hockey-stick identity gives \(\binom{w}{K-s+1}/\binom{w}{K+1}\le[h/(w-h+1)]^s\). The numerator is zero if \(s>K\). The shorter-column weight cancels in each positive-weight group; summation gives (7) conditionally. Applying (4) with template \([h]\) makes the occupied group have the same node signs as the unoccupied group. The endpoint signs finish the result.
