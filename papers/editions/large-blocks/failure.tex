@@ -1,0 +1,159 @@
+\section{A failing row at every threshold from nine onwards}
+\begin{theorem}\label{negative:all}
+For every \(j\ge9\) there exists \(n\) such that \(P_{n,j}\) has a
+nonreal zero. For \(j\ge23\) one may take
+\[
+               r=100j/151,\qquad n=\lfloor r e^r+1/2\rfloor .
+\]
+\end{theorem}
+\begin{proof}
+Write \(T(w)=P_{n,j}(1+w)\). If all roots of \(P_{n,j}\) are real,
+the roots of \(T\) are \(-a_i\) with \(a_i>0\). Hence, for \(\Im w>0\),
+\begin{equation}\label{neg:pick}
+       \Im\frac{wT'(w)}{T(w)}=\sum_i\frac{a_i\Im w}{|w+a_i|^2}>0 .
+\end{equation}
+We exhibit points of the upper half-plane where the denominator
+is nonzero and the left side is negative.
+
+\emph{The interval of thresholds \(j\ge23\).}
+Let \(\kappa=151/100,\ s=1/r,\ \mu=e^r,\ B=B_j\), so
+\(0<s\le0.067\). With \(z=r e^{sv}\) put
+\[
+ L(v)=\exp((e^{sv}-1)/s),\qquad C(v)=B(r e^{sv})/B(r),\qquad
+ F(v)=L(v)+sW C(v)-\frac{n}{r\mu}v.
+\]
+Set \(w=\mu s W/B(r)\). On a vertical line in \(v\), integration over
+a period \(2\pi r\) traces a circle about zero in \(z\). The coefficient
+integrals for \(T\) and \(wT'/(\mu s)\) have a common nonzero factor
+and integrands \(e^{\mu F}\) and \(WC e^{\mu F}\), respectively,
+in the same measure \(dv/i\).
+
+Take \(v_*=2\pi i+sd\), choosing \(d\) on the four consecutive
+intervals with endpoints \(0,0.0154,0.025,0.04,0.067\) as
+\(-22+27i,-8+10i,-3+2i,-2-2i\), respectively. Either choice works
+at a shared endpoint. Define
+\[
+             W=\frac{n/(r\mu)-L'(v_*)}{sC'(v_*)},\qquad a=\Re v_* .
+\]
+This choice makes \(F'(v_*)=0\). The following outward-rounded
+bounds hold on the full parameter intervals:
+\begin{equation}\label{neg:boxes}
+ \Im W>0,\qquad |W|<100,\qquad \Im(WC(v_*))<-0.02 .
+\end{equation}
+For \(|y-\Im v_*|\ge0.35,\ |y|\le\pi r\), the real part of
+\(F(a+iy)-F(v_*)\) is less than \(-0.002s\).
+Throughout \(|y-\Im v_*|\le0.35\) the derivative bounds are
+\[
+ \Re F''>0.4,\quad |F''|<5,\quad |F'''|<15,\quad
+       |WC'|<100,\quad |WC''|<240 .
+\]
+
+For clarity, we specify the removable divisions and the infinite
+tails in this finite certificate. Set \(p_0=1\),
+\(p_h=\prod_{\ell=1}^h(\kappa+\ell s)^{-1}\). Factoring the first
+term from the exponential tail gives, for \(0\le q\le3\),
+\[
+ C^{(q)}(v)=
+ e^{\kappa v}\frac{\sum_{h\ge0}p_h(\kappa+hs)^q e^{hsv}}
+                    {\sum_{h\ge0}p_h}.
+\]
+At \(\Re v=a\le0\) the numerator sum starting at \(108\) has
+absolute value \(<10^{-14}\), by comparison with
+\(\kappa^{-h}(\kappa+0.067h)^3\) and its successive ratio.
+The same estimate bounds the denominator tail. With
+\(E_\ell(z)=\sum_{m\ge0}z^m/(m+\ell)!\) put
+\(p_*=d+v_*^2 E_2(sv_*)\). Since \(L(v_*)=e^{s p_*}\),
+\[
+ W=\frac{(n-r\mu)/\mu-(p_*+v_*)E_1(s(p_*+v_*))}{C'(v_*)}.
+\]
+The rounding term lies in \([-\tfrac12 e^{-1/s},\tfrac12 e^{-1/s}]\).
+These formulas extend to the endpoint \(s=0\). For \(\ell=1,2\)
+and \(|z|<1.9\) the first \(31\) terms of \(E_\ell\) leave an error
+less than \(10^{-18}\); for other arguments the exponential identity
+or the bound \(e^{|z|}/\ell!\) applies.
+
+Writing \(y=2\pi k+\theta,\ v=a+iy,\ p=\Re d+v^2 E_2(sv)\) gives
+\[
+ \frac{\Re(L(v)-L(v_*))}{s}
+ =-\frac{2\sin^2(\theta/2)}s+
+    \Re\{e^{i\theta}p E_1(sp)-p_*E_1(sp_*)\}.
+\]
+For an upper bound on the first term use the right endpoint of the
+\(s\)-interval. The linear drift in \(F\) has the same real part on
+the entire vertical line. For \(25\le |y|\le\pi r\),
+\(|L(a+iy)|\le |L(a+25i)|\) and \(|C(a+iy)|\le C(a)\). The
+remaining comparisons belong to a bounded rectangle. Subdivision in
+\texttt{check\_failure\_threshold\_continuum.py} certifies
+\eqref{neg:boxes} on \(72,27,40,223\) parameter subintervals in the
+four respective ranges. Its local derivative bounds use a closed
+interval slightly wider than the discarded central portion.
+
+Normalize both integrals by \(e^{\mu F(v_*)}\). Put \(h=y-\Im v_*\),
+\(D=F''(v_*)\), \(J=\exp(\mu(F(v_*+ih)-F(v_*)))\) and
+\(g=\exp(-\mu D h^2/2)\). On \(|h|\le0.35\), Taylor's formula and
+\(\Re F''>0.4\) give
+\[
+ |J|,|g|\le e^{-0.2\mu h^2},\qquad
+ |J-g|\le(15/6)\mu |h|^3 e^{-0.2\mu h^2}.
+\]
+Integration bounds the last error by \(62.5/\mu\).
+The full Gaussian integral has modulus at least
+\(\sqrt{2\pi/(5\mu)}\), and its tails cost at most
+\(2e^{-0.2\mu(0.35)^2}/(0.4\mu\cdot0.35)\).
+The rest of the true contour contributes at most
+\(2\pi r e^{-0.002\mu/r}<\mu^{-2}\), since
+\(0.002 e^r/r>3r\) and \(2\pi r<e^r\) for \(r\ge1/0.067\).
+As \(\mu>3\cdot10^6\), the actual denominator has modulus
+\(>\mu^{-1/2}\).
+
+Subtract \(WC(v_*)\) times this denominator from the normalized
+numerator. The linear term \(ihWC'(v_*)\) integrates to zero
+against \(g\) on the symmetric central arc. There the amplitude
+Taylor remainder is bounded by \(120h^2\); the product of the
+linear term with \(J-g\) costs at most
+\(250\mu h^4e^{-0.2\mu h^2}\). The two Gaussian moments and the
+complementary arc give a total bounded by
+\[
+ \frac{120\sqrt{2\pi}}{(0.4\mu)^{3/2}}+
+ \frac{750\mu\sqrt{2\pi}}{(0.4\mu)^{5/2}}+200\mu^{-2}
+ <20000\mu^{-3/2}+200\mu^{-2}.
+\]
+Dividing by the denominator gives an error \(<0.007\). Thus
+\(\Im(wT'/(\mu sT))<-0.013\), contradicting \eqref{neg:pick}.
+
+\emph{The remaining thresholds.}
+Proposition~\ref{finite:two} gives \(j=9\). For \(j=10,\ldots,22\),
+in increasing order, the following rows suffice:
+\[
+\begin{gathered}
+26685,\ 31578,\ 42720,\ 94133,\ 206193,\ 449351,\ 974908,\\
+2106889,\ 4537476,\ 9741919,\ 20857871,\ 44545965,\ 94920679 .
+\end{gathered}
+\]
+The file \texttt{check\_failure\_threshold\_base.py} specifies the
+upper-half-plane rational \(w\), two radii \(r_c>r_o>0\), angle
+\(c\in(0,\pi)\) and anchor \(z_0\) for each row. Integrate on the
+radius-\(r_c\) central arc \(|\arg z|\le c\), the radius-\(r_o\)
+complement and their two radial connectors. Set
+\[
+ S=e^z+wB(z)-e^{z_0}-wB(z_0)-n\log(z/z_0),\qquad
+ V=w(B(z)-B(z_0))/10000 .
+\]
+The common factor cancels in the two contour integrals. The desired
+ratio is \(wB(z_0)/10000+\int Ve^S\,dz/z\,\big/\int e^S\,dz/z\).
+Subarcs and connectors where \(\Re S<-32\) contribute at most
+\(e^{-32}\int |dz/z|\) to the denominator and that quantity times
+\(|w|(B(r_c)+|B(z_0)|)/10000\) to the centered numerator.
+
+On any retained angular interval \([m-h,m+h]\), enclose
+\(K\ge\sup|S''|,\ b\ge\sup|V'|\) using \(z\partial_z\).
+Put \(q=Kh^2/2,\ d=hS'(m),\ E=2h e^{\Re S(m)+|\Re d|}\).
+The linearized integral is \(I=2h e^{S(m)}\sinh(d)/d\).
+Its error is at most \(e=E(e^q-1)\); if \(|d|<10^{-5}\), replace
+the quotient by \(1+d^2/6\) and add \(10^{-21}E\) to \(e\).
+The error of the numerator approximation \(V(m)I\) is at most
+\(|V(m)|e+E e^q bh\). Subdivision to \(q,bh<10^{-4}\) on the
+retained intervals excludes zero from the denominator and gives
+\(\Im(wT'/(10000T))<-9\) in every one of the thirteen cases.
+This completes the proof.
+\end{proof}

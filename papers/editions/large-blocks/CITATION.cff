@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript when using its proof or verification materials."
+type: software
+title: "The real-rootedness threshold for set partitions counted by large blocks — reproduction materials"
+version: "3.0.0"
+authors:
+  - family-names: Fang
+    given-names: Chengyi
+    orcid: "https://orcid.org/0009-0006-1237-7763"
+repository-code: "https://github.com/F1Justin/MathLab"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - "set partitions"
+  - "real-rooted polynomials"
+  - "strict interlacing"
+  - "Poisson binomial distribution"
+  - "saddle-point asymptotics"
+  - "certified root isolation"
+preferred-citation:
+  type: unpublished
+  title: "The real-rootedness threshold for set partitions counted by large blocks"
+  year: 2026
+  authors:
+    - family-names: Fang
+      given-names: Chengyi
+      orcid: "https://orcid.org/0009-0006-1237-7763"
+  version: "3.0.0"
+  abstract: "In an unordered partition of an n-element set, mark each block of size at least j. The enumerating polynomial has only real zeros at every n if and only if 1 ≤ j ≤ 8. Equivalently, the count of marked blocks in a uniform partition is distributed as a sum of independent Bernoulli variables for every n exactly at these thresholds. At j = 9 the first Laguerre inequality fails at −1/2 in row 18517. Every j ≥ 9 has a failing row, while for any fixed j ≥ 4 all sufficiently late rows have simple negative zeros and strictly interlace across all gaps from one to j. At j = 4 this holds throughout. For 5 ≤ j ≤ 8, certified contour bounds from row 4097 join the finite root isolations. All-row directed interlacing at these four thresholds remains open."
+  notes: "Chengyi Fang initiated, funded and directed the research and is the contact for corrections. AI systems derived and checked the mathematics, wrote the verification programs and prepared the manuscript. The sponsor has not independently checked the proofs."

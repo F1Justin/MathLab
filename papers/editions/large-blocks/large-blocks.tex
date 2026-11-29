@@ -1,0 +1,250 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amsthm,amssymb,booktabs,needspace}
+\usepackage[a4paper,margin=26mm,top=25mm,bottom=26mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The real-rootedness threshold for set partitions counted by large blocks},pdfauthor={Chengyi Fang}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\DeclareMathOperator{\Ai}{Ai}
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{1.5pt}
+\title{The real-rootedness threshold for set partitions\\counted by large blocks}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Mark each block of size at least \(j\) in an unordered partition of an
+\(n\)-element set. The resulting polynomial has only real zeros for every
+\(n\) if and only if \(1\le j\le8\). Equivalently, the number of marked
+blocks in a uniform partition is a sum of independent Bernoulli variables
+in distribution for every \(n\) precisely at those thresholds.
+For \(j=9\) the first Laguerre inequality already fails in row \(18517\)
+at \(-1/2\). Every \(j\ge9\) has a failing row, although for each fixed
+\(j\ge4\) all sufficiently late rows have simple negative zeros and
+interlace strictly over every gap from one to \(j\). At \(j=4\) strict
+interlacing holds throughout. For \(5\le j\le8\), integer-phase sign tests
+and certified contour bounds meet the finite root isolations at row
+\(4097\). Whether the directed interlacing holds in every row at these
+four thresholds remains open.
+\end{abstract}
+
+\section{The statistic and the two quantifiers}
+Write \(\Pi_n\) for the set of unordered partitions of \([n]\). For
+\(j\ge2\) define
+\[
+ P_{n,j}(t)=\sum_{\pi\in\Pi_n}t^{\#\{C\in\pi:\ |C|\ge j\}},\qquad
+ A_j(z)=\sum_{h=1}^{j-1}\frac{z^h}{h!},\qquad
+ B_j(z)=e^z-1-A_j(z).
+\]
+The labelled exponential formula gives
+\(P_{n,j}(t)=n![z^n]\exp(A_j(z)+tB_j(z))\).
+A row of degree \(m=\lfloor n/j\rfloor\) has a positive coefficient
+in each degree \(0,\ldots,m\). A partition with exactly \(k\) marked
+blocks can be made with \(k\) blocks of size \(j\) and the remaining
+labels as singletons. Hence every real zero is negative.
+
+Zhan studied these polynomials and conjectured consecutive interlacing
+\cite[Theorem 3.3 and p.~13]{zhan}. Alexandersson asked about all rows
+and all gaps \(1,\ldots,j\) in his MathOverflow question \cite{mo}.
+His \(Q_{n,j}=tP_{n,j}\) has an additional common zero. Here simplicity
+and strict interlacing refer to \(P_{n,j}\). The statistic counts all
+partitions, permitting arbitrarily many blocks smaller than \(j\).
+Ordering the blocks, or excluding particular small sizes, changes the
+polynomial and the status of the problem \cite{symcat}.
+
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Threshold & Established behavior of the ordinary unordered rows\\
+\midrule
+\(1,2,3\) & All-row real-rootedness was known \cite{an,symcat,reachable}.\\
+\(4\) & All rows and all four directed gaps, Theorem~\ref{pos:main}.\\
+\(5,6,7,8\) & Every row has simple negative zeros, Theorem~\ref{all:classification}.\\
+ & All gaps through row \(4096\) and eventually.\\
+\(j\ge9\) & Finitely many failing rows, at least one for each \(j\).\\
+\bottomrule
+\end{tabular}
+\end{center}
+The eventual theorem treats \(j\) as fixed while \(n\) tends to infinity.
+Its starting row is allowed to depend on \(j\). The negative theorem
+chooses a row as a function of \(j\). These quantifiers allow failure
+at an individual row together with strict interlacing of the entire tail.
+
+Alexandersson's threshold-four study already obtained the density-one
+result for negative zeros, the compact-radius saddle estimate and the
+angular minimum \cite{checkpoint}; his research program records
+Pfannerer's threshold-three asymptotic approach \cite{bkw}. An earlier
+version of the present work matched both ends and proved eventual
+four-gap interlacing at \(j=4\) \cite{v2}. The proof below closes
+the finite-to-asymptotic gap at that threshold, treats every fixed
+\(j\ge4\), and separates the thresholds admitting certified
+counterexamples. The real point tests in the next section can be
+checked before undertaking any complex asymptotic analysis.
+
+\section{Two integer certificates at threshold nine}\label{sec:finite}
+\begin{proposition}\label{finite:two}
+Let \(P=P_{n,9}\). For each of the two pairs
+\[
+       (n,x)=(18517,-1/2),\qquad(20000,-10/19),
+\]
+one has \(5P'(x)^2<P(x)P''(x)\). Consequently each row has at least
+one nonreal conjugate pair.
+\end{proposition}
+\begin{proof}
+For a real polynomial with all zeros \(a_i\) real, logarithmic
+differentiation gives
+\[
+       P'(x)^2-P(x)P''(x)=P(x)^2\sum_i(x-a_i)^{-2}\ge0
+\]
+away from the zeros, and the inequality extends to them by continuity.
+It remains to check the reversed strict inequality in the proposition.
+Use \(P_0=1\), zero rows at negative indices, and Zhan's recurrence
+in the form
+\[
+ P_{m+1}=P_m+tP'_m+\sum_{h=1}^{7}\binom mhP_{m-h}
+                     +t\binom m8 P_{m-8},\qquad P_m=P_{m,9}.
+\]
+Indeed the new label either forms a singleton, joins an already marked
+block, or joins \(h=1,\ldots,8\) old labels that formed an unmarked
+block. Only \(h=8\) creates a new mark.
+
+Here is the complete numerical test on the resulting integer
+coefficients \(c_d,\ldots,c_0\) at \(x=a/b\). Starting with
+\((Y,V,W,Q)=(0,0,0,1)\), replace the tuple for each successive \(c\) by
+\[
+       (aY+cQ,\ aV+Y,\ aW+2V,\ bQ).
+\]
+The first three outputs are the value and first two derivatives at
+\(a\) of \(b^dP(X/b)\). Hence the ratio \(V^2/(YW)\) is unchanged
+by homogenization. Exact integer division gives
+\[
+\begin{array}{c|r|r|c}
+n&d&\lfloor 10^6 V^2/(YW)\rfloor&YW\\ \hline
+18517&2057&191068&>0\\
+20000&2222&198809&>0 .
+\end{array}
+\]
+The three updates and the integer recurrence comprise the direct
+verifier \texttt{exact\_rows.py}. A second implementation,
+\texttt{integer\_witness.py}, encloses the same comparisons using
+only Python integers and rational error bounds for a finite Fourier
+sum. Its error analysis is included with the certificate.
+\end{proof}
+
+There are two other ways to recognize the failure at row \(20000\).
+At \(x=-527/1024\) the same integer coefficients give
+\[
+ |P(x+i/1024)|<(8371/10000)|P(x)|.
+\]
+Each real linear factor has nondecreasing modulus on such an upwards
+vertical ray. The strict decrease rules out a product of real linear
+factors. To locate a zero, take
+\(c=-0.51445632717+0.00113548603i,\ \delta=10^{-10}\).
+For \(F(t)=9.04^n[z^n]e^{A_9+tB_9}\), the published disk check
+\cite{disk} encloses \(|F(c)|/|F'(c)|<10^{-12}\) and
+\(\delta\sup_{|t-c|\le\delta}|F''(t)|/(2|F'(c)|)<10^{-5}\).
+It uses \(2^{17}\) samples on the radius-\(9.04\) circle and a Cauchy
+tail on the radius-\(10.1\) circle. For the \(k\)-th derivative the
+tail is bounded by
+\[
+ B_9(10.1)^k e^{A_9(10.1)+(|c|+\delta)B_9(10.1)}
+ \frac{(9.04/10.1)^{n+2^{17}}}{1-(9.04/10.1)^{2^{17}}}.
+\]
+On the boundary of the disk, Taylor's inequality and these bounds
+give \(|F(t)-F'(c)(t-c)|<|F'(c)(t-c)|\). Rouch\'e's theorem counts
+exactly one zero there, necessarily simple, and conjugation gives
+the reflected zero. The integer sign test suffices for the
+counterexample without locating either zero. A separate calculation
+at \(n=18682,\ t=-1/2+i/100000\) gives
+\(\Im(P'(t)\overline{P(t)})>0\) \cite{otherrow}; a real-rooted
+polynomial would have \(\Im(P'/P)<0\) in the upper half-plane.
+
+\input{failure}
+\input{positive}
+
+\input{small-thresholds}
+
+\section{The remaining interlacing question}
+At thresholds five through eight every single row is now understood.
+The paired-row question remains open between the finite and eventual
+ranges. The interval recurrence checks every admissible gap whose larger
+index is at most \(4096\); at threshold eight the source reports checks
+through \(6000\) \cite{allsmall}. An independent replay here reached
+\(4499\), giving \(403\) rows of overlap with the analytic proof from
+\(4097\). The single-row tests use signs at integer multiples of the
+saddle phase. Comparing two rows requires enough precision to order
+their individual roots.
+
+For these four small thresholds, at a true pre-fold saddle the first
+conjugate pair is the unique maximizing pair on its circle
+\cite{geometry}. One exact comparison also follows directly from
+stationarity. Write \(\Theta(n,x)=\Im(A_j(z)-xB_j(z)-n\log z)\)
+on this branch. Differentiating at fixed \(x\) gives
+\(\partial_n\Theta=-\arg z\). The fold parameter decreases with
+\(n\), since its derivative is \(-1/(DB_j)(z_f)<0\) at the real
+fold \(z_f\), where \(D=z\partial_z\). Thus for \(x>x_f(n)\) the
+whole segment from \(n\) to \(n+l\) stays on the branch. Integrating
+\(0<\arg z<\pi/j\) proves
+\[
+         -l\pi/j < \Theta(n+l,x)-\Theta(n,x) <0
+         \qquad(0<l\le j).
+\]
+This saddle geometry changes at threshold nine: on row \(60000\)
+a remote angle on the radius-\(10.76\) circle exceeds the real
+exponent at the first saddle by more than \(298\) \cite{geometry}.
+The finite-radius gain over competing peaks and
+the sign of the normalized insertion at a zero of the coefficient
+integral are separate estimates. Near a fold the curvature vanishes;
+at the opposite edge the leading insertion for a full lag \(j\)
+vanishes. Section~\ref{pos:four} overcomes both issues at \(j=4\).
+For the four intervening thresholds an effective estimate of these
+centered integrals, joined to strict displacement estimates between
+rows at the outermost ranks, could settle the interlacing question. Exact testing of more rows
+alone supplies no upper bound for the last failure.
+
+\appendix
+\input{positive-details}
+
+\paragraph{Reproduction and contributions.}
+The finite counterexample package contains the exact recurrence,
+the independent integer enclosure, their derivations and the tests
+at both real points. The full archive includes the interval programs,
+dyadic data and their verifier, the earlier reciprocal-root checker,
+and source and build instructions. An independent
+rational Sturm-chain calculation also reconstructs the small rows
+from the block of a distinguished label. The two Lean files check necessary real-zero tests, a degree-saturation
+lemma and two algebraic implications for the closing contour.
+The particular large rows are certified by integer arithmetic.
+The continuum estimates use the written arguments and outward-rounded
+interval programs. Chengyi Fang initiated, funded and directed the work
+and is the contact for corrections. AI systems derived and checked the
+arguments, wrote the programs and prepared the manuscript. The sponsor
+has not independently checked the proofs.
+
+\begingroup\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+\bibitem{zhan} J. Zhan, \emph{Polynomial recursions for counting big blocks in set partitions}, Stockholm University, 2023:K17 (2023). \href{https://kurser.math.su.se/pluginfile.php/16103/mod_folder/content/0/2023/2023_K17_report.pdf?forcedownload=1}{University report}.
+\bibitem{mo} P. Alexandersson, \emph{Set partitions with big blocks---real-rooted polynomials?}, 17 January 2024. \href{https://mathoverflow.net/q/462360}{MathOverflow 462360}.
+\bibitem{an} P. Alexandersson and O. Nabawanda, \emph{Peaks are preserved under run-sorting}, Enumer. Combin. Appl. \textbf{2} (2022), S2R2. \href{https://doi.org/10.54550/ECA2022V2S2R2}{Article}.
+\bibitem{symcat} P. Alexandersson, \emph{Real-rooted polynomials: open problems}, The Symmetric Functions Catalog. \href{https://www.symmetricfunctions.com/realRootedOpenProblems.htm}{Problem list}.
+\bibitem{bkw} P. Alexandersson, \emph{Differential BKW theory and Weyl-matrix interlacing dynamics}. \href{https://github.com/PerAlexandersson/RealRooted/issues/601}{RealRooted 601}.
+\bibitem{reachable} P. Alexandersson, \emph{Reachable-state root-sign invariant for all big-block thresholds}. \href{https://github.com/PerAlexandersson/RealRooted/issues/1773}{RealRooted 1773}.
+\bibitem{checkpoint} P. Alexandersson, \emph{Big-block research checkpoint}, 24 November 2026. \href{https://github.com/PerAlexandersson/RealRooted/issues/1773\#issuecomment-7139029318}{Research note}.
+\bibitem{v2} C. Fang, \emph{Eventual interlacing of large-block set-partition polynomials}, version 2. \href{https://hexagonmath.org/pdf/2611.01129v2}{Hexagon 2611.01129v2}.
+\bibitem{disk} C. Fang, \emph{A nonreal zero for 20,000 elements and threshold 9}, 29 November 2026. \href{https://github.com/F1Justin/MathLab/blob/004aef7bf789636802bcac926bb97b0690fcca50/research/priority-frontier/partitions/finite_20000_root.md}{Proof and interval verifier}.
+\bibitem{geometry} C. Fang, \emph{A monotone first saddle at finite rows for thresholds five through eight}. \href{https://github.com/F1Justin/MathLab/blob/04092bc51192edbaed42658bb700602230ca1190/research/priority-frontier/partitions/exact_first_saddle.md}{Research note and certificates}.
+\bibitem{otherrow} C. Fang, \emph{An independent logarithmic-derivative test at row 18682}. \href{https://github.com/F1Justin/MathLab/blob/e59de7ab8de07a809ff8b3cb25a55419fb4d1524/research/phase-three/counterexamples.md}{Proof and verifier}.
+\bibitem{outerprogress} C. Fang, \emph{Twelve outer zeros at every order} and \emph{A linear number of certified outer partition roots}. \href{https://github.com/F1Justin/MathLab/blob/b6230f4552d9ff5d719f914f7d8bc817d06fb263/research/phase-three/outer_roots.md}{Finite-rank bounds}; \href{https://github.com/F1Justin/MathLab/blob/51b47756e4a8106593183473cd9f78192d9ef87d/research/phase-three/sector_ranks.md}{sector bounds}.
+\bibitem{allfive} C. Fang, \emph{Real-rootedness of all threshold-five set-partition polynomials}, 29 November 2026. \href{https://github.com/F1Justin/MathLab/blob/2164c86a7d464903263d1bb78b41d4b1ba6b01d9/papers/partitions/all-rows-five.pdf}{Companion proof} and \href{https://github.com/F1Justin/MathLab/tree/ed7647a72a5b4a2d25f988662a76c58ad06a6c42/research/phase-three}{interval certificates}.
+\bibitem{pitman} J. Pitman, \emph{Probabilistic bounds on the coefficients of polynomials with only real zeros}, J. Combin. Theory Ser. A \textbf{77} (1997), 279--303. \href{https://www.stat.berkeley.edu/~pitman/453.pdf}{Article}.
+\bibitem{allsmall} C. Fang, \emph{The real-rootedness threshold for unordered set partitions}, 29 November 2026. \href{https://github.com/F1Justin/MathLab/blob/58dbff7ba3472659f5f2219bfdba138a192a0ac1/research/phase-three/partition_classification.md}{Proof and independent interval certificates}.
+\bibitem{asw} M. Aissen, I. J. Schoenberg and A. Whitney, \emph{On the generating functions of totally positive sequences I}, J. Analyse Math. \textbf{2} (1952), 93--103. \href{https://doi.org/10.1007/BF02786970}{Article}.
+\bibitem{airy} F. W. J. Olver et al., eds., \emph{NIST Digital Library of Mathematical Functions}, \href{https://dlmf.nist.gov/9.5}{Airy integrals} and \href{https://dlmf.nist.gov/9.9}{zeros}.
+\end{thebibliography}
+\endgroup
+\end{document}
