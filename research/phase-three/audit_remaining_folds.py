@@ -1,6 +1,23 @@
 """Exact symbolic audit of the compactified polynomial and contour identities."""
+from fractions import Fraction
 from math import comb, factorial
 import sympy as sp
+
+
+def check_large_radius(m):
+    p = Fraction(1, 1024)
+    pi_lo, pi_hi = Fraction(157, 50), Fraction(22, 7)
+    rho_hi = 1+(p*pi_hi)**2
+    assert rho_hi**m/(1-m*p) < Fraction(101, 100)
+    assert 101*pi_hi**2/200 < 5
+    angle = pi_lo/14
+    assert angle**2-angle**4/12 > Fraction(1, 20)
+    allowance = Fraction(202*m**2, 100*factorial(m))+p**(m-4)/10
+    assert (m/(20*p)-5*m**2)/factorial(m) > allowance
+    assert (m-1)*6*p/(1-36*p**2) < pi_lo/2
+    assert 1-((m-2)*6*p)**2/2 > Fraction(99, 100)
+    assert Fraction(99, 200)*(36-pi_hi**2) > 12
+    assert Fraction(12, factorial(m-2)) > allowance
 
 
 def check(m):
@@ -55,4 +72,5 @@ def check(m):
 
 if __name__ == '__main__':
     for m in (4, 5, 6, 7):
+        check_large_radius(m)
         check(m)

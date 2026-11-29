@@ -11,6 +11,8 @@ $$
 
 The new assertion proved below is that **every** row at each of $j=6,7,8$ has exactly $\lfloor n/j\rfloor$ distinct negative roots. The threshold-five proof is available [separately](all_rows_five.md). At $j=1$ the polynomial is a Touchard polynomial, with a zero at the origin in positive degree. The results for $j=2,3$ are recorded by Alexandersson. Phase two proved [threshold four](../priority-frontier/partitions/all_rows_four.md) and [a nonreal row at every threshold from nine onward](../priority-frontier/partitions/every_threshold_from_nine.md). A fixed threshold can still have every sufficiently late row real-rooted, as proved in the [eventual-row theorem](../priority-frontier/partitions/fixed_threshold_rows.md). These are different orders of quantification. [Zhan's 2023 thesis](https://kurser.math.su.se/pluginfile.php/16103/mod_folder/content/0/2023/2023_K17_report.pdf) · [Alexandersson's original question](https://mathoverflow.net/questions/462360/set-partitions-with-big-blocks-real-rooted-polynomials) · [Small thresholds and antecedents](https://www.symmetricfunctions.com/realRootedOpenProblems.htm)
 
+There is a probabilistic interpretation. In a uniformly chosen set partition, the count of blocks of size at least $j$ has the distribution of a sum of independent Bernoulli variables for every $n$ exactly when $j\le8$. Indeed its probability generating function is $P_{n,j}(t)/P_{n,j}(1)$. Every nonpositive root $r$ contributes the normalized factor $1-p_r+p_rt$ with $p_r=1/(1-r)$, and the converse follows by multiplying such factors. At $j=5,6,7,8$ the success probabilities are distinct and lie strictly between zero and one. This applies the classical factorization described by [Pitman](https://www.stat.berkeley.edu/~pitman/453.pdf).
+
 ## The coefficient and its phase
 
 Put $m=j-1$, $A(z)=\sum_{h=1}^m z^h/h!$, $B=e^z-1-A$, and $E=A-xB-n\log z$. Then $P_{n,j}(-x)=n![z^n]\exp(A-xB)$. On the genuine upper saddle write $z=Re^{iq}=a+iy$. The [first-saddle theorem](../priority-frontier/partitions/exact_first_saddle.md) gives $0<q<\pi/j$, $q+y<\pi$, $E'(z)=0$. Its phase $\Theta=\Im E$ traverses $( -n\pi/j,0)$ strictly monotonically. At each $\Theta=-l\pi$ with $1\le l<\lfloor n/j\rfloor$ we prove sign $(-1)^l$. Together with the positive constant term and the leading sign $(-1)^{\lfloor n/j\rfloor}$, these signs exhaust the degree. This argument uses no assumption of row interlacing.
@@ -93,6 +95,21 @@ $$
 In $H$ use $(\rho^h-1)/(\rho^2-1)=\sum_{b<h}\rho^b/(\rho+1)$ and the binomial expansion of $\Re Z^h$. For the two negative powers in $F_v$ substitute $1/p_{\max}$ for $1/p$ in the nonnegative terms. The exponential increase is at most $\cos y+\exp[(\rho\cos v-1)/p]$. On boxes bounded away from $p=0$ we also use the actual term $-\exp[(\rho\cos v-1)/p]\cos(\rho\sin v/p)$ in place of its absolute bound. On every accepted box $\rho\cos v-1<0$, so a uniform upper bound remains available all the way to $p=0$. These tests prove the asserted closing estimates throughout the parameter domain.
 
 The reflected closed contour has winding one. Since $1/2-0.11-0.28>0$, the normalized upper integral has positive real part at each required integer phase. This gives the remaining signs and proves the theorem.
+
+### A direct bound at infinity
+
+All the closing pieces admit an analytic bound for $a\ge1024$, including $m=4$. First, $K=\sum_{h=1}^m\Im z^h/[y(h-1)!]>0$ because $m q\le7\arctan(\pi/8)<\pi$. In $KQ=s\Re A'(z)-\cos(y)L$, the term from $z^k/k!$ is $R^k\sin(y-kq)/(yk!)>0$, since $kq\le6y/8<y$. The near-arc reasoning above applies to any closing point $w$ for which $p^{m-2}\Re(A(z)-A(w))\ge2K_s+0.1p^{m-4}$. On the horizontal piece its exponential term has favorable sign, and on the circular pieces $\Re w\le\xi$.
+
+Set $V_h=p^{m-h}\rho^h/h!$. A geometric sum gives $\sum_h V_h\le \rho^m/[m!(1-mp)]<1.01/m!$. Hence $K_s\le\sum_h h^2V_h\le1.01m^2/m!$ by $\sin(hq)\le h\sin q$. The normalized saddle deficit $S=p^{-2}\sum_h V_h(1-\cos hq)$ is below $5m^2/m!$ since $q\le py$. For $\pi/m\le v\le\pi$,
+
+$$
+   (1-\cos mv)+(1-\cos((m-1)v))
+       \ge 2(1-\cos(v/2))\ge 2(1-\cos(\pi/14))>1/20 .
+$$
+
+The two weights $V_m,V_{m-1}$ are at least $mp/m!$. Consequently $F_v-S\ge(m/(20p)-5m^2)/m!>2K_s+0.1p^{m-4}$. Here $S=y^2H$ in the earlier notation. On the horizontal segment $\Re A'(t+6i)>0$ for $\xi\le t\le a$, since $(m-1)\arctan(6/\xi)<\pi/2$. The polynomial loss is smallest at $a+6i$. For $0\le t\le6$, $\Re A''(a+it)\ge0.99a^{m-2}/(m-2)!$ by the top term and positivity of all other terms. Integrating first from $0$ to $u$ for $\Im A'(a+iu)$ and then from $y$ to $6$ gives normalized loss greater than $12/(m-2)!>2K_s+0.1p^{m-4}$. The near circular arc inherits the bound at its join by angular monotonicity. The [scalar verifier](check_remaining_folds.py) checks the constants at $p=1/1024$ for each $m=4,5,6,7$; the inequalities improve as $p$ decreases. The [rational audit](audit_remaining_folds.py) also obtains these constants using $157/50<\pi<22/7$, $1-z^2/2\le\cos z\le1-z^2/2+z^4/24$ for $0\le z\le1$, and $\arctan z\le z$. This second proof needs no interval subdivision at the noncompact endpoint.
+
+A model referee independently rederived the losses and proposed the last-two-degree and horizontal positivity argument for $a\ge4096$ at $m=5,6,7$. Its review used the mathematical definitions and did not execute the programs. The calculation here reduces that cutoff to 1024, includes the quartic case and overlaps the full interval proof.
 
 The choice of the return path matters. For $j=6$, take $a=6$, $n=336$, $q_*=(690-n)/(6-ne^{-a})$, $\rho_*=\sqrt{a^2+4\pi^2}$ and $w=1+i\sqrt{\rho_*^2-1}$. For $\mathcal H(z)=A(z)-q_*e^{z-a}-n(1-q_*e^{-a})\log(z/a)$ we have $\mathcal H'(a)=0$ and $\Re\mathcal H(w)-\mathcal H(a)>120$. The point $w$ lies on the circular return beginning at $a+2\pi i$. A separate research API supplied this obstruction to that alternative contour. The [fold verifier](check_remaining_folds.py) checks the strict comparison directly.
 

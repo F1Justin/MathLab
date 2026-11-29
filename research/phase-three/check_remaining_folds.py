@@ -154,6 +154,23 @@ def competing_arc_example():
     print('height-2pi return arc exceeds its real saddle by more than 120', flush=True)
 
 
+def large_radius_bounds(m):
+    """Scalar inequalities for the analytic closing proof on a >= 1024."""
+    p = ONE/1024
+    rho = (1+(PI*p)**2).sqrt()
+    assert rho**m/(1-m*p) < 101*ONE/100
+    assert 101*PI**2/200 < 5
+    assert 2*(1-(PI/14).cos()) > ONE/20
+    allowance = 202*ONE*m**2/(100*factorial(m))+p**(m-4)/10
+    assert (m/(20*p)-5*m**2)/factorial(m) > allowance
+    assert (m-1)*(6*p/(1-36*p**2).sqrt()).atan() < PI/2
+    assert ((m-2)*(6*p).atan()).cos() > 99*ONE/100
+    assert (99*ONE/100)*(36-PI**2)/2 > 12
+    assert 12*ONE/factorial(m-2) > allowance
+    assert 7*(PI/8).atan() < PI
+    print('analytic closing estimates from a=1024 to infinity verified', flush=True)
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('threshold', type=int, choices=(5, 6, 7, 8))
@@ -162,6 +179,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     ctx.prec = args.precision
     m = args.threshold-1
+    large_radius_bounds(m)
     if args.threshold == 6:
         competing_arc_example()
     assert PI < arb(Y_MAX) < TAYLOR_RADIUS and arb(K_MAX) > 31*ONE/50
