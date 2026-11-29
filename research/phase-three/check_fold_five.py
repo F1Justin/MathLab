@@ -88,11 +88,11 @@ def profile(ad):
     return box(0, 1), box(-1, 1)
 
 
-def envelope(p_range, y_range, offset_range, negative_offset):
+def envelope(p_range, y_range, offset_range, negative_offset, model=parameters, remainder=cubic_factor):
     p = box(*p_range)
     y = box(*y_range)
     x = box(*offset_range)
-    z, C, A, B, L, pz, D, bb, Q = parameters(p, y)
+    z, C, A, B, L, pz, D, bb, Q = model(p, y)
     if bb < 0:
         return True
     if negative_offset:
@@ -105,7 +105,7 @@ def envelope(p_range, y_range, offset_range, negative_offset):
     t = I - D * k
     b = dr * t
     try:
-        g = cubic_factor(b, A, B, L, pz)
+        g = remainder(b, A, B, L, pz)
     except ValueError:
         return False
     a = (C * t * t / 2).real
@@ -117,19 +117,19 @@ def envelope(p_range, y_range, offset_range, negative_offset):
     return (a + ONE / 40) * y + dr * b3 < 0
 
 
-def envelope_cover():
+def envelope_cover(model=parameters, remainder=cubic_factor, y_max=2):
     co = Counter()
     for negative_offset in (True, False):
         st = [
             (
                 (0, 1 / 8),
-                (0, 2),
+                (0, y_max),
                 (0, 1 if negative_offset else 6),
             )
         ]
         while st:
             seg = st.pop()
-            if envelope(*seg, negative_offset):
+            if envelope(*seg, negative_offset, model, remainder):
                 co["boxes"] += 1
                 continue
             weights = [7, 1, 2.3 if negative_offset else 0.8]
@@ -151,9 +151,9 @@ def beta(p, d):
     return d - e
 
 
-def central_integral(seg, sn=8):
+def central_integral(seg, sn=8, model=parameters, remainder=cubic_factor):
     p, y, h = [box(*a) for a in seg]
-    z, C, A, B, L, pz, D, d, Q = parameters(p, y)
+    z, C, A, B, L, pz, D, d, Q = model(p, y)
     bta = beta(p, d)
     eta = h * y
     if (
@@ -175,7 +175,7 @@ def central_integral(seg, sn=8):
         sc = (I - D * k) * s
         b = sc * eta
         try:
-            g = cubic_factor(b, A, B, L, pz)
+            g = remainder(b, A, B, L, pz)
         except ValueError:
             return None
         H = C * sc**2 / 2 + h * sc**3 * g
@@ -193,12 +193,12 @@ def central_integral(seg, sn=8):
     return lowest / sn
 
 
-def integral_cover(N=16):
+def integral_cover(N=16, model=parameters, remainder=cubic_factor, y_max=2, k_max=0.54000000000001):
     co = Counter()
-    st = [((0, 1 / 8), (0, 2), (0, 0.54000000000001))]
+    st = [((0, 1 / 8), (0, y_max), (0, k_max))]
     while st:
         seg = st.pop()
-        v = central_integral(seg, N)
+        v = central_integral(seg, N, model, remainder)
         if v == "empty":
             co["empty"] += 1
             continue
