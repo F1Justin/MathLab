@@ -68,3 +68,5 @@ The three-prime value was stated as Conjecture 1 in *Closed-form nonexistence ce
 ## Verification
 
 The initial construction and a separate API referee's proof agree on the full-divisor criterion. That referee supplied the local-degree extension, whose necessity, common missed point and sufficiency were checked separately. Run <code>python3 cover_cycles.py</code> with standard Python. It constructs the CRT classes, compares every noncoprime pair, counts the actual uncovered residues, and evaluates the signed partition formula independently. A separate exhaustive search over all 2,304 mixed-line choices after normalizing the prime planes gives 35 missed residues modulo 105.
+
+[CoverCycles.lean](CoverCycles.lean) formalizes prefix incompatibility and the support and exponent identification for two intersecting single cycles, from the cycle closure and reachability axioms in the structure definition. Lean 4.35.0 with its standard library reports only <code>propext</code> for the two named theorems. The number-theoretic CRT reduction, the necessary local degrees and the extremal density calculation are established in the mathematical proof above.
