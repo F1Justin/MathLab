@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: Please cite the manuscript when using these materials.
+type: software
+title: Integer {2}-domination on five-row cylinders — proof and reproduction materials
+version: 1.0.0
+authors:
+- family-names: Fang
+  given-names: Chengyi
+  orcid: https://orcid.org/0009-0006-1237-7763
+repository-code: https://github.com/F1Justin/MathLab
+license:
+- CC-BY-4.0
+- MIT
+keywords:
+- integer domination
+- cylindrical grids
+- min-plus matrices
+- stability
+- finite certificates
+preferred-citation:
+  type: unpublished
+  title: Integer {2}-domination on five-row cylinders
+  year: 2026
+  authors:
+  - family-names: Fang
+    given-names: Chengyi
+    orcid: https://orcid.org/0009-0006-1237-7763
+  version: 1.0.0
+  abstract: We determine the minimum total integer weight on P₅ × Cₙ subject to a closed-neighbourhood demand of two, for every circumference n ≥ 3. The minimum density of 23/10 per column occurs precisely at multiples of twenty, with a unique periodic labeling up to translation. For any feasible labeling of weight W, at most 5(10W−23n) three-column windows differ from the periodic language, with sharp constant five. An optimal open strip has at most 46 such windows, with equality exactly at width 48.
+  notes: Chengyi Fang initiated, funded and directed the research and is the contact for corrections. AI systems derived the arguments, checked them in separate contexts, and prepared the manuscript. The sponsor has not independently checked the proofs.
