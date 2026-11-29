@@ -54,5 +54,5 @@ def check(m):
 
 
 if __name__ == '__main__':
-    for m in (5, 6, 7):
+    for m in (4, 5, 6, 7):
         check(m)

@@ -1,4 +1,4 @@
-"""Directed compactifications of the folding and closing contours, j=6,7,8."""
+"""Compact interval certificates for the folding and closing contours, j=5,6,7,8."""
 import argparse
 from functools import partial
 from math import comb, factorial
@@ -156,7 +156,7 @@ def competing_arc_example():
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('threshold', type=int, choices=(6, 7, 8))
+    parser.add_argument('threshold', type=int, choices=(5, 6, 7, 8))
     parser.add_argument('--bins', type=int, choices=(16, 32), default=16)
     parser.add_argument('--precision', type=int, choices=(96, 128), default=96)
     args = parser.parse_args()

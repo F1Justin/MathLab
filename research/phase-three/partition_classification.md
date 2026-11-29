@@ -83,7 +83,7 @@ $$
 $$
 Thus the upper bound for the signed change divided by $\Lambda$ is $-d_0F+\cos y-e^{-p\lambda J}\cos6$.
 
-If the initial circular angle is below $\pi/m$, all the first $m$ cosines decrease up to $\pi/m$. The same lower polynomial loss works with $\lambda=1$. The exponential increase is at most $\cos y+e^{-pJ}$. Put $b=1.29$ when $y\ge2$, otherwise $b=2$. Then $1+\cos y\le b s$, $1-e^{-pJ}\ge6.4p$ for $a\ge8$, and $s=d_0K_s-p\cos y$. The verified inequality $F>bK_s+0.1p^{m-4}$ implies the first sufficient bound above. This form handles $p\to0,\ y\to\pi$ without subtracting two vanishing quantities.
+If the initial circular angle is below $\pi/m$, all the first $m$ cosines decrease up to $\pi/m$. The same lower polynomial loss works with $\lambda=1$. The exponential increase is at most $\cos y+e^{-pJ}$. Put $b=1.29$ when $y\ge2$, otherwise $b=2$. Then $1+\cos y\le b s$, $1-e^{-pJ}\ge6.4p$ for $a\ge8$, and $s=d_0K_s-p\cos y$. The verified inequality $F>bK_s+0.1p^{m-4}$ implies the first sufficient bound above. Indeed the net loss is at least $0.1d_0p^{m-4}+(6.4+b\cos y)p\ge0.1d_0p^{m-4}+4.4p$. This form handles $p\to0,\ y\to\pi$ without subtracting two vanishing quantities.
 
 On the far circular arc $\pi/m\le v\le\pi$ the normalized polynomial loss is $F_v-y^2H$, where
 $$
@@ -94,7 +94,7 @@ In $H$ use $(\rho^h-1)/(\rho^2-1)=\sum_{b<h}\rho^b/(\rho+1)$ and the binomial ex
 
 The reflected closed contour has winding one. Since $1/2-0.11-0.28>0$, the normalized upper integral has positive real part at each required integer phase. This gives the remaining signs and proves the theorem.
 
-The choice of the return path matters. For $j=6$, take $a=6$, $n=336$, $q_*=(690-n)/(6-ne^{-a})$, $\rho_*=\sqrt{a^2+4\pi^2}$ and $w=1+i\sqrt{\rho_*^2-1}$. For $\mathcal H(z)=A(z)-q_*e^{z-a}-n(1-q_*e^{-a})\log(z/a)$ we have $\mathcal H'(a)=0$ and $\Re\mathcal H(w)-\mathcal H(a)>120$. The point $w$ lies on the circular return at height $2\pi$ from $a+2\pi i$. A separate research API supplied this obstruction to that alternative contour. The [fold verifier](check_remaining_folds.py) checks the strict comparison directly.
+The choice of the return path matters. For $j=6$, take $a=6$, $n=336$, $q_*=(690-n)/(6-ne^{-a})$, $\rho_*=\sqrt{a^2+4\pi^2}$ and $w=1+i\sqrt{\rho_*^2-1}$. For $\mathcal H(z)=A(z)-q_*e^{z-a}-n(1-q_*e^{-a})\log(z/a)$ we have $\mathcal H'(a)=0$ and $\Re\mathcal H(w)-\mathcal H(a)>120$. The point $w$ lies on the circular return beginning at $a+2\pi i$. A separate research API supplied this obstruction to that alternative contour. The [fold verifier](check_remaining_folds.py) checks the strict comparison directly.
 
 ## Certificates and scope
 
@@ -114,5 +114,9 @@ python3 check_circles_five.py 8 --first-row 4500
 python3 audit_circle_heights.py 8 --first-row 4097
 python3 check_remaining_folds.py 8
 ~~~
+
+The same compactified fold verifier also works at $j=5$ over the entire range $0<y<\pi$. It accepts 253 horizontal, 5 near and 2,148 far closing boxes, 1,064 envelope boxes, and 303 positive core boxes (279 on the half-width mesh). This gives a second treatment of the quartic folding and closing pieces, using the same quadrature machinery and a different closing estimate.
+
+[PartitionClassification.lean](PartitionClassification.lean) proves the near-arc lower bound with coefficient $4.4$, the conversion of normalized loss into the unscaled exponent, and the implication from a full set of separated negative sign brackets to splitting over $\mathbb R$, simple roots and strict negativity. Run <code>lake env lean ../research/phase-three/PartitionClassification.lean</code> in the repository’s <code>formal</code> project with its pinned mathlib and Lean 4.35.0. The three declarations use the standard axioms <code>propext</code>, <code>Classical.choice</code> and <code>Quot.sound</code>. The analytic estimates and bracket hypotheses are supplied by the proof and the Arb verifiers.
 
 The integer recurrence certified every admissible row gap through row 4096 at thresholds five, six and seven, and through row 6000 at threshold eight. The last run is reproduced by replacing 4096 with 6000 in the finite command. In particular it independently checks the transition from the finite to the analytic region, with 1904 overlapping rows at threshold eight. The analytic sign argument proves the unrestricted simple-root assertion. A proof of interlacing at every row of thresholds five through eight remains open here. The asymptotic first-saddle work of Alexandersson, the earlier project results, the threshold-five quartic derivation, and the new normalized polynomial and closing estimates have distinct roles in the proof. Derivation and computation were AI-led. These continuum contour certificates have not been formalized in Lean or independently reviewed by a human.
