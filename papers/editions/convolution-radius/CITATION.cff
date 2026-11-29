@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: Please cite the manuscript when using these materials.
+title: Approximation by compact even convolution squares on the line — proof and reproduction materials
+version: 1.0.0
+authors:
+- family-names: Fang
+  given-names: Chengyi
+  orcid: https://orcid.org/0009-0006-1237-7763
+repository-code: https://github.com/F1Justin/MathLab
+license: CC-BY-4.0
+keywords:
+- positive definite functions
+- convolution roots
+- Fourier analysis
+- compact support
+- minimax approximation
+preferred-citation:
+  type: unpublished
+  title: Approximation by compact even convolution squares on the line
+  year: 2026
+  authors:
+  - family-names: Fang
+    given-names: Chengyi
+    orcid: https://orcid.org/0009-0006-1237-7763
+  version: 1.0.0
+  abstract: Let A be a continuous nonnegative positive definite density of mass one supported in [−v,v] with A(0) ≤ β. For β > 1/v the worst error of approximation by V∗V, for one smooth real even window supported in [−R,R] with nonnegative autocorrelation and unit mass, is of order R⁻² in the integral and uniform norms. Each fixed input admits error o(R⁻²), and the rescaled convergence can be arbitrarily slow. The argument also treats a paired window and table for a given finite Sidon witness, with preservation of its two actual costs in the limit.
+  notes: Chengyi Fang initiated, funded and directed the research and is the contact for corrections. AI systems derived the arguments, checked them in separate contexts, and prepared the manuscript. The sponsor has not independently checked the proofs.
