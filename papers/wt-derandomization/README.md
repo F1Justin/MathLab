@@ -19,3 +19,26 @@ To regenerate the second array, give the script the directory containing the fou
 python3 regenerate.py /path/to/sidon-error/asymptotic --output /tmp/wt-regenerated.json
 python3 verify.py /tmp/wt-regenerated.json
 ```
+
+## Finite diameter comparison
+
+John Akwei ran the signed even-window certificate from §4 of the published preprint and wrote a separate FLINT checker from the description. He reports that both costs fall relative to the width-seven input, the cover has minimum exactly one over 40,049 knots, and the sufficient threshold is 12,595. He reports that he used Claude for the checks, read the results, and agreed with the fixed-profile width estimate after going through Proposition 4. [Akwei’s report](https://github.com/FromAriel/mathis-sidon-frontier/issues/1#issuecomment-7256586925) · [Preprint and frozen certificate](https://doi.org/10.5281/zenodo.24644408)
+
+At $k=117^2=13{,}689$, two earlier symmetric mixtures already give a larger diameter lower bound. The thresholds below are the least integers satisfying the sufficient condition of Carter, O’Bryant and Tao for the displayed witnesses. [Theorem 2.3, equation (1)](https://arxiv.org/html/2610.36207v1#S2.E1)
+
+| Witness | Declared width | Sufficient from | Rounded diameter lower bound |
+|---|---:|---:|---:|
+| Akwei–Williams, two windows | 7 | 473 | 184,380,863 |
+| Single signed even window from those two windows | 2503/64 | 12,595 | 184,380,864 |
+| Akwei, $m=1024$, $L=6$ | 11 | 1,097 | 184,380,868 |
+| Varlamov, $m=1024$, $L=12$ | 23 | 4,497 | 184,380,868 |
+
+The last two rows use the two-sided embedding at width $2L-1$, with window energy $\beta=a$ and table surplus $\alpha=b$. For Akwei’s certificate the energy calculation sums the squared entries of the deposited `P` and `W_end1` arrays with their `lam` weights, using the energy formulas in his README. Varlamov gives both rational energies in §2 of his proof. [Embedding proposition](https://doi.org/10.5281/zenodo.24326518) · [Akwei’s certificate](https://doi.org/10.5281/zenodo.24138215) · [Varlamov’s proof](https://github.com/ArseniyVarlamov/sidon-c5a-certificate/blob/091844ea70a50bd042d6687ca0004ec7c9f1849f/PROOF.md)
+
+For $c=2\sqrt{\alpha\beta}$ and $u=c/(2\sqrt{k})$, equation (1) gives $D(k,c)=k^2[(1+(1-1/k)u)^{-1}-u]-1$. At $k=13{,}689$ the width-seven input gives $184{,}380{,}862.97037\ldots$, and its single-window approximation gives $184{,}380{,}863.04907\ldots$. The increase of about $0.07870$ crosses one integer. Throughout $12{,}595\le k<28{,}520$, the unrounded increase over that input is less than $0.24$. Indeed $|\partial D/\partial c|<k^{3/2}$, and the decrease in $c$ is less than $4.955\times10^{-8}$.
+
+The standard-library replay applies (1) using rational enclosures. AI carried out the arithmetic for this comparison. Chengyi Fang has not independently checked the proofs. The original certificate and Akwei’s separate replay address feasibility. Proposition 4 concerns approximation of a particular two-cell input’s autocorrelation subject to its product budget. [Comparison code](reproduction/finite_diameter.py) · [Section 4 of the preprint](https://doi.org/10.5281/zenodo.24644408)
+
+```sh
+python3 reproduction/finite_diameter.py
+```
