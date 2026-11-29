@@ -1,0 +1,194 @@
+\begin{proof}
+\emph{Sampling with a common offset.}
+Choose a rational \(h>0\). Put \(b_h=h^{-1}{\bf1}_{[-h/2,h/2]}\).
+Use the joint probability space of the input atom \(i\) and an
+independent uniform \(u\in[-h/2,h/2]\). For \(k\in\mathbb Z\) define
+\[
+ x(k)=h(b_h*w_i)(kh+u),\qquad y(k)=t_{i,L}(kh-u).
+\]
+Here \(L=Nh\) is eventually taken arbitrarily large. Translates of
+the averaging interval tile the line up to null sets, so
+\(\sum_k x(k)=1\) for every \(i,u\). The sequences \(x\) have
+common finite support and \(|x(k)|\le\sqrt h\,\|w_i\|_2\).
+For sequences, write \(*\) for discrete convolution and
+\(\widetilde x(k)=x(-k)\). Integrating over the offset and summing
+over its translated cells gives the identities
+\begin{align}
+ \mathbb E(x*\widetilde x)(k)
+     &=h(b_h*b_h*A)(kh)\ge0, &
+ \mathbb E(x*y)(k)&=(b_h*C_L^+)(kh), \label{wtgrid:sample}\\
+ h^{-1}\mathbb E\sum_k x(k)^2
+     &=\sum_i p_i\|b_h*w_i\|_2^2, &
+ h\,\mathbb E\sum_k y(k)^2&=2L+H .\nonumber
+\end{align}
+Opposite offsets in the two sequences are essential for the
+second convolution identity. The auxiliary offset is integrated out. The output law has one atom.
+
+Give weight \(\theta\in(0,1)\) to the extra channel
+\(x=\delta_0,\ y={\bf1}_{\{|k|\le N\}}\), retaining the old
+channels with total weight \(1-\theta\). Use \(\mathbb E_\theta\)
+for this joint law. View \(\widehat x(\xi)=\sum_k x(k)e^{-ik\xi}\)
+as a trigonometric polynomial. On the unit circle put
+\[
+ a=\mathbb E_\theta|\widehat x|^2,\qquad
+ \widehat s=\sqrt a,\qquad \widehat K=\widehat x/\sqrt a,\qquad
+ U=\mathbb E_\theta(K*y).
+\]
+The real even trigonometric polynomial \(a\) is at least \(\theta\).
+It extends to a strip in which its real part exceeds \(\theta/2\),
+so its positive square root and reciprocal are bounded and analytic
+on a smaller strip. Contour shift in the Fourier coefficient formula
+gives exponential decay of \(s\) and of each \(K\), uniform in the
+channel because the support and bound of \(x\) are uniform. These
+bounds depend on \(h,\theta\) and the input, never on \(N\).
+The sequence \(s\) is real even. Every \(K\) is real, and the joint
+pairing \((i,u)\mapsto(i^{\rm refl},-u)\) makes \(U\) even. Since
+\(\widehat x(0)=1\) for every channel,
+\(\sum s=\sum K=1\). Fourier multiplication and Cauchy--Schwarz
+on the probability space now give
+\begin{align}
+  s*s&=\mathbb E_\theta(x*\widetilde x)\ge0,\qquad
+  s*U=\mathbb E_\theta(x*y),\label{wtgrid:lattice}\\
+  h^{-1}\sum s^2&=(1-\theta)\sum_i p_i\|b_h*w_i\|_2^2+\theta/h,\qquad
+  h\sum U^2\le 2L+(1-\theta)H+\theta h. \nonumber
+\end{align}
+Indeed \(|\mathbb E_\theta\widehat x\,\widehat y|^2/a\le
+\mathbb E_\theta|\widehat y|^2\). Parseval proves the last bound.
+For every \(j\), averaging \(|y(j)|\) over the offset gives at most
+one plus \(h^{-1/2}\) times the sum of the two input shoulder
+\(L^2\) norms. Thus \(\sup_{j,N}\mathbb E_\theta|y(j)|<\infty\).
+Summing against the uniform exponential bound on \(|K(k)|\) gives
+\(\|U\|_\infty=O_{h,\theta}(1)\). By \eqref{wtgrid:sample},
+\((s*U)(k)\ge1\) for \(|k|\le N-1\).
+
+\emph{A rational finite window.}
+Fix \(h,\theta\) throughout this step. Take \(M\) through the
+squares of even positive integers, \(R=M/4\), and \(N=50M\).
+Normalize the restriction of \(s\) to \([-R,R]\) to have sum one (its sum tends to one),
+then approximate by a rational even sequence \(s_R\) of sum one
+on that same interval: round its positive-index coefficients first
+and use the central coefficient for the sum. Choose the total
+\(\ell^1\) rounding error at most \(M^{-8}\). Exponential decay gives
+\[
+ \|s_R-s\|_1=O(M^{-8}),\quad
+ \sum k^2|s_R(k)|=O(1),\qquad s_R*s_R\ge-O(M^{-8}).
+\]
+Let \(q_M(k)\) be proportional to
+\(M^{-1}(1-(k/M)^2)_+^3\), normalized to sum one,
+and set \(\eta=M^{-3/2},\ v_M=(1-\eta)s_R+\eta q_M\).
+These sequences and weights are rational. The twice continuously differentiable function of the lattice coordinate
+whose samples define \(q_M\) has second derivative \(O(M^{-3})\),
+since its normalization tends to a positive constant.
+Evenness cancels the first moment of \(s_R\); Taylor's inequality
+therefore gives \(s_R*q_M\ge q_M-O(M^{-3})\) at every index.
+For \(|k|\le5M/4\), \((q_M*q_M)(k)\ge c/M\) with an absolute
+\(c>0\) for large \(M\): at least \(M/4-O(1)\) summands have both
+indices of modulus \(\le3M/4\).
+Consequently
+\[
+ (v_M*v_M)(k)\ge c\eta^2/M-O(\eta M^{-3})-O(M^{-8})>0
+ \qquad (|k|\le5M/4).
+\]
+Farther out, only the nonnegative \(q_M*q_M\) term can survive.
+Thus \(v_M*v_M\ge0\) globally, \(\sum v_M=1\),
+\(\operatorname{supp}v_M\subset[-M,M]\) and
+\(\|v_M-s\|_1=O(M^{-3/2})\).
+
+\emph{A rational finite table.}
+Since \(\sum K=1\), exponential tails imply uniformly in \(N=50M\)
+\[
+ U(k)=1+O(e^{-cM})\quad(|k|\le N-M),\qquad
+ U(k)=O(e^{-cM})\quad(|k|\ge N+M).
+\]
+Indeed all shifts of fewer than \(M-O(v/h+1)\) cells sample the
+plateau, respectively the exterior, of the input tables. The remaining
+shifts are bounded in expectation by the uniform first-moment estimate above. Set \(T_0\)
+equal to one and zero on these two regions. Round its other values
+from \(U\), in reflected pairs, to rationals with error \(\le M^{-8}\).
+Then \(\|T_0-U\|_\infty=O(M^{-8})\) and
+\(h\sum T_0^2\le h\sum U^2+O_{h,\theta}(M^{-7})\);
+setting the exterior to zero only decreases energy. Put
+\[
+ d=\max_{|k|\le N-1}(1-(v_M*T_0)(k))_+,\quad
+ J=\{k:\,||k|-N|\le4M\},\qquad Z=T_0+d\,v_M*{\bf1}_J .
+\]
+The finite rational maximum satisfies \(d=O(M^{-3/2})\) by
+\eqref{wtgrid:lattice} and the norm bounds. The covering correction
+is \(d(v_M*v_M)*{\bf1}_J\ge0\) everywhere. A deficient index must
+lie within \(2M\) of \(N\) or \(-N\), since \(v_M*T_0=1\) for
+\(|k|\le N-2M\). At such an index the entire support of
+\(v_M*v_M\), translated to that index, belongs to \(J\). Its sum
+is one, so the correction there is exactly \(d\).
+We have obtained \(v_M*Z\ge1\) on \(\{|k|\le N-1\}\), and
+\[
+  h\sum Z^2\le 2L+(1-\theta)H+\theta h+O_{h,\theta}(M^{-1/2}).
+\]
+Indeed the table alteration is \(O(M^{-3/2})\) in sup norm on
+\(O(M)\) cells, including in the energy cross term.
+
+\emph{Returning to actual functions.}
+On the cell centered at \(kh\) take heights \(v_M(k)/h\) and \(Z(k)\)
+for \(V,T\), assigning the average of the adjacent values at each
+boundary. These pointwise representatives are even and rational.
+Convolution of centered cell indicators is a triangle, so \(V*V\)
+is the linear interpolant of \((v_M*v_M)(k)/h\) at \(kh\);
+\(V*T\) is the interpolant of \((v_M*Z)(k)\). Thus the inequalities
+hold at every real shift in the claimed domains. Take
+\(D=(N-1)h\) and declared width \(v'=12Mh\). The window support
+has radius at most \((M+1/2)h\); the table support has radius at most
+\((N+5M+1/2)h\le D+v'/2\), and the table is exactly one for
+\(|x|<D-v'/2\). Also \(v'\le D\). Translating the two functions
+to centers \(v'/2\) and \(D-v'/2\) gives the original WT coordinates.
+The actual table surplus is therefore bounded above by
+\((1-\theta)H+\theta h+2h+O_{h,\theta}(M^{-1/2})\).
+The term \(2h\) is the loss in covering length.
+
+To see convergence of the profiles, first let \(M\) grow with
+\(h,\theta\) fixed. The error from replacing \(s*s\) by \(v_M*v_M\)
+is \(O_{h,\theta}(M^{-3/2})\) in \(\ell^1\) and \(\ell^\infty\).
+The affine interpolation operator takes these errors to \(o(1)\)
+in both asserted norms. The perturbed delta term in \(V*V\) has
+mass \(\theta\) and height \(\theta/h\).
+The functions \(b_h*b_h*A\) and their interpolants converge to
+\(A\) uniformly and in \(L^1\), by uniform continuity and a common
+compact support for \(h\le1\). Thus \(\|V\|_2^2=(V*V)(0)\to A(0)=B\)
+on choosing \(\theta=o(h)\).
+
+Similarly the error in \(v_M*Z-s*U\) is \(O_{h,\theta}(M^{-3/2})\)
+uniformly at all knots. Both knot sequences agree with the unit plateau
+or with zero outside the two bands \(||k|-N|\le 6M+O_h(1)\). For the
+first sequence this follows from its support and plateau, and for the
+second from the exact mixed convolution in \eqref{wtgrid:lattice}.
+After interpolation their \(L^1\) difference is \(O_{h,\theta}(M^{-1/2})\).
+The extended, reflected input covering has
+the form \(C_L^+(x)=F(x+L)+F(L-x)-1\) for all sufficiently large
+\(L\), with a common continuous function \(F\) equal to zero on
+\((-\infty,-v]\) and one on \([v,\infty)\). Indeed, near each
+endpoint the input window sees only that shoulder and the adjacent
+plateau. Reflection identifies the two shoulder profiles. The middle
+has cover exactly one by the per-atom mass. This representation proves
+a uniform modulus of continuity in \(x\) and in \(L\).
+Convolution by \(b_h\), linear interpolation on mesh \(h\), and
+replacement of \(L\) by \(D=L-h\) therefore change the reference
+profile by \(O(\omega_F(2h))\); the extra channel changes it by
+\(O(\theta)\). These changes occur only within \(O(v+h)\) of the two
+ends, so they vanish in \(L^1\) as well.
+
+Finally, if the current surplus \(H_0=\|T\|_2^2-2D\) is below \(H\),
+choose two exterior cells centered at
+\(\pm(N+11M/2)h\) on an odd refinement of the grid. For large \(M\)
+these cells lie outside \(\operatorname{supp}T\), within the permitted
+table support, and more than the window radius from \([-D,D]\).
+On the two cells of length \(r\) add the same rational height
+approximating \(\sqrt{(H-H_0)/(2r)}\) from above closely enough
+that the new surplus lies in \([H,H+1/M]\). At cell
+boundaries take the common even representative as before. This
+does not alter the cover on \([-D,D]\). Its effect in either the uniform or the integral norm
+is at most \(\|V\|_p\sqrt{2r(H-H_0+1/M)}\) for \(p=\infty,1\), made \(<1/M\) in both norms
+by taking the odd refinement sufficiently fine. The old cells are
+unions of cells of that refinement. If \(H_0\ge H\), keep the old
+table. In both cases \(H\le\|T\|_2^2-2D\le\max(H,H_0)+1/M\).
+Taking rational \(h\downarrow0,\ \theta=o(h)\), and for each
+pair a sufficiently large \(M\) also satisfying \(Mh\to\infty\),
+proves all four convergences for the same deterministic pair.
+\end{proof}

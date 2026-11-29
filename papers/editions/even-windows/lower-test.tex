@@ -1,0 +1,35 @@
+Carter, O'Bryant and Tao test the covering against an interval and two endpoint atoms to prove \(\alpha\beta>1/2\) \cite[Theorem~5.4]{cot}. Averaging the interval over a random inward trim gives the following rational certificate. The sharp bound of \cite{aw} for the same product is \(8/9\), larger by \(4291/562500\).
+
+\begin{lemma}
+For every signed WT witness, \(\alpha\beta\ge495709/562500\).
+\end{lemma}
+\begin{proof}
+Dilate to \(\beta=1\), so the new table budget is \(\alpha\beta\). Denote this budget temporarily by \(a\). In the original left-endpoint coordinates \(A\) is even, integrates to one and satisfies \(A(0)\le1\). Put \(l=14/15,\ b=2/3\). Let \(X\) have mass \(11/20\) at zero and density \(3(7+16x)/100\) on \((0,1)\). Lengthen the table so that \(\sigma>2l+2v\), and put
+\[
+ \mu=\E_X\ind_{[lX,\sigma-lX]}\,dx+b(\delta_0+\delta_\sigma).
+\]
+Pairing the cover with \(\mu\) gives
+\(\E\langle t,\mu*\widetilde w\rangle\ge\mu(\R)\).
+Fubini gives
+\(\E\norm{\mu*\widetilde w}_2^2=\iint A(x-y)\,d\mu(x)d\mu(y)\).
+For \(|s|\le v\), the length of overlap of the two interval terms, shifted by \(s\), is
+\(\sigma-l(X+X')-\max(|s|,l|X-X'|)\), where \(X'\) is an independent copy. There are four equal interval--endpoint terms, each contributing \(b\,\E\int_{lX}^\infty A(s)\,ds\). The two unequal endpoints have zero interaction. Expanding \(\E\norm{t-\mu*\widetilde w}_2^2\ge0\) and using \(A(0)\le1\) therefore gives
+\[
+ a\ge\int A(s)P(|s|/l)\,ds,\quad
+ P(r)=l\bigl(\E\max(r,|X-X'|)-2\E X\bigr)
+             +2b\bigl(1+\Pr(X>r)\bigr)-2b^2 .
+\]
+On \(0\le r\le1\), writing \(F(r)=\Pr(|X-X'|\le r)\), direct integration gives
+\[
+ \E X=\tfrac{53}{200},\quad
+ \Pr(X>r)=\tfrac3{100}(1-r)(8r+15),\quad
+ F(r)=\tfrac{192r^4+39r^2+6744r+3025}{10000}.
+\]
+Indeed if \(h(x)=3(7+16x)/100\), then \(F(0)=(11/20)^2\) and
+\(F'(r)=2(11/20)h(r)+2\int_0^{1-r}h(y)h(y+r)\,dy\).
+Since \(\E\max(r,|X-X'|)=1-\int_r^1F(y)\,dy\), one obtains
+\[
+ P(r)=\frac{991418+r(4032r^4+1365r^2-5940r+2625)}{1125000}.
+\]
+Using the tangent line to \(r^4\) at \(5/8\), the quartic in parentheses is at least \(15(5824r^2-8544r+3325)/64>0\). For \(r\ge1\), \(P\) continues as an affine function of positive slope \(l\). Thus \(P\ge P(0)=495709/562500\). Integrating against \(A\ge0\) of mass one proves the claim.
+\end{proof}
