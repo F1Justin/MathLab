@@ -1,0 +1,130 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amsthm,amssymb,microtype}
+\usepackage[a4paper,hmargin=25mm,vmargin=24mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\title{A second-order Sidon interval for fourth powers}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(N\) and \(N+H\) be the smallest and largest arguments of a nontrivial equality \(x^4+y^4=z^4+t^4\) in positive integers. Garaev, Garayev and Konyagin proved \(H\gg N^{3/5}\). We obtain the explicit leading coefficient \(c_0=(2048/85)^{1/10}\) and show that the excess over \(c_0N^{3/5}\), divided by \(N^{3/10}\), tends to infinity. A hyperelliptic height bound gives an additional factor \((\log N)^{1/3936600}\) in a quantitative lower bound for this excess. At the limiting value of an integer quotient, the collision specializes to a family of genus-four curves.
+\end{abstract}
+
+\section{The interval and the integer quotient}
+A set is Sidon if the sums of two elements determine their unordered pair, with repetitions allowed. Call a positive integer solution of \(x^4+y^4=z^4+t^4\) a collision if its two unordered pairs differ. Write \(N=\min(x,y,z,t)\), \(H=\max(x,y,z,t)-N\) and \(c_0=(2048/85)^{1/10}\).
+\begin{theorem}\label{main}
+There exists an absolute \(c_1>0\) such that every collision with sufficiently large \(N\) satisfies
+\[
+ H\ \ge\ c_0 N^{3/5}+c_1 N^{3/10}(\log N)^{1/3936600}.
+\]
+Consequently, for every fixed \(C\ge0\) and all sufficiently large integers \(B\), the fourth powers with arguments in the closed interval
+\([B,B+c_0 B^{3/5}+C B^{3/10}]\) are Sidon.
+\end{theorem}
+Garaev, Garayev and Konyagin obtained a positive absolute leading constant by eliminating one variable in the equality of fourth powers \cite[Theorem 6 and \S8]{ggk}. We use their elimination and strengthen its integral divisibility step. The optimal leading constant remains open.
+
+Order the pairs so \(x\ge y,\ z\ge t,\ x+y>z+t\). For equal sums strict convexity forces equal unordered pairs. The two sums have the same parity. Write
+\[
+ u=z+t,\quad a=(x+y-u)/2,\quad q=x-y,\quad v=z-t,\quad
+ k=3(v^2-q^2)/4-au .
+\]
+Here \(a>0\) and \(k\) is integral. With
+\[
+ D=8au+9a^2-k,\quad F=9(k-a^2)((k-a^2)^2+64a^4)
+\]
+the quartic identity gives
+\begin{align}
+ 3v^2&=4au+3q^2+4k, \label{veq}\\
+ 3q^2D&=(9k-25a^2)u^2+4au(k-9a^2)+2k^2-18a^4=:R. \label{qeq}
+\end{align}
+Indeed, expand \((u+2a)^4+6(u+2a)^2q^2+q^4=u^4+6u^2v^2+v^4\).
+\begin{lemma}\label{int}
+\(k>a^2,\ D>0\), and \(J=F/D\) is an integer at least twelve.
+\end{lemma}
+\begin{proof}
+In the expanded identity, subtract the right side from the left, treating \(v^2\) as a variable \(w\). The difference is decreasing for \(w\ge0\). At \(w=q^2+4a(u+a)/3\) it equals \(64a(a+u)(2a^2+2au+3q^2)/9>0\), hence \(k>a^2\). If \(D\le0\), then \(k\ge8au+9a^2\) makes \(R>0\), contradicting \eqref{qeq}.
+Set \(L=192a^2q^2+63a^4+200a^3u+74a^2k-72aku-9k^2\). Expansion gives \(F-DL=64a^2(R-3q^2D)=0\), so \(J=L>0\). By \eqref{veq}, \(k+au\equiv0\bmod3\). The expression for \(L\) now gives \(J\equiv0\bmod3\) and \(J\equiv-(k-a^2)^2\bmod8\). These exclude \(3,6,9\).
+\end{proof}
+
+\section{The leading scale and its equality conditions}
+Restrict to a subsequence with \(H=O(N^{3/5})\), since all others with \(H/N^{3/5}\to\infty\) already exceed the claimed bound. Then \(u\sim2N\), \(q,v=O(u^{3/5})\), and \eqref{veq} gives \(a=O(u^{1/5})\).
+Rearranging \eqref{qeq} gives
+\[
+ (9u^2+4au+3q^2)k+2k^2
+ =25a^2u^2+36a^3u+18a^4+24auq^2+27a^2q^2.
+\]
+Thus \(k=O(a u^{1/5})\), \(D\sim8au\), and \(F=O(a^3u^{3/5})\). Lemma~\ref{int} forces \(a\gg u^{1/5}\). Passing to subsequential limits, write \(A,K,Q,V\) for the limits of \(a/u^{1/5}, k/u^{2/5}, q^2/u^{6/5},v^2/u^{6/5}\). Then \(A>0\) and
+\[
+ 24AQ=9K-25A^2,\qquad V=(7A^2+9K)/(24A),\qquad
+ 9(K-A^2)((K-A^2)^2+64A^4)\ge96A.
+\]
+In particular \(r=K/A^2-1\ge16/9\), and
+\[
+ V^5\ge\left(\frac{16+9r}{24}\right)^5\frac{96}{9r(r^2+64)}.
+\]
+The derivative of the right side has the sign of \(9r^3-24r^2+1152r-512\), increasing and positive on this range. Its minimum is therefore attained at \(r_0=16/9\) and equals \(32/85\). Since \(H\ge v,\ u\sim2N\), we have \(\liminf H/N^{3/5}\ge c_0\). Along any sequence with ratio tending to \(c_0\), strict monotonicity and equality in these estimates force
+\begin{equation}
+ (k-a^2)/a^2\to r_0,\qquad a^5/u\to243/2720,\qquad J=12\quad\text{eventually}. \label{sat}
+\end{equation}
+Indeed all subsequential limits agree, and the quotient \(F/D\) tends to 12 through integers.
+
+\section{The endpoint curves}
+On \(J=12\), Lemma~\ref{int} gives \(k-a^2=2s\) with \(s>0\) odd. Solving \(F=12D\) and substituting in \eqref{qeq} gives
+\[
+ m=(3s^2+1)/(4a),\quad u=s(m+12a^3)-a,\qquad
+ \begin{cases}
+ q^2=m^2+9a^2s^2-s((s^2+3)/2+8a^4),\\
+ v^2=m^2+9a^2s^2+s((s^2+3)/2+8a^4).
+ \end{cases}
+\]
+If \(a\) were even, multiplying the equation for \(q^2\) by \(16a^2\) would leave \((3s^2+1)^2\) of 2-adic valuation four, with every other term divisible by 32. Thus \(a\) is odd. Reduction modulo \(a^2\) shows \(a\mid3s^2+1\), so \(m\) is an odd integer. Put
+\[
+ d=9s-8a^2,\qquad T=(d^2+27)/(4a).
+\]
+We have \(d^2+27\equiv27(3s^2+1)\bmod a\) and \(d^2+27\equiv4\bmod8\). Thus \(T\) is a positive odd integer. Substituting \(a=(d^2+27)/(4T)\) and \(s=(d+8a^2)/9\) gives \(23328T^4q^2=P_T(d)\), where
+\[
+ \begin{split}
+ P_T(X)={}&85X(X^2+27)^4+6T^2(X^2+27)^2(31X^2-252)\\
+           &+48T^4X(X^2-45)+32T^6 .
+ \end{split}
+\]
+The polynomial resultant gives \(\operatorname{disc}_X P_T=2^{32}3^{45}5^2 17^2 T^{24}G(T)\), with \(G\in\mathbb Z[T]\) satisfying \(G(T)\equiv T^4\bmod2\). These two assertions can be verified by taking \(\operatorname{Res}_X(P_T,\partial_XP_T)/85\) and dividing by the displayed monomial, as in the accompanying symbolic certificate. For odd \(T\), \(P_T\) is squarefree of degree nine. The double cover \(Y^2=23328P_T(X)\) has ten branch points including infinity and genus four. For each fixed \(T\), Faltings's theorem gives finitely many rational points \cite{faltings}. A collision supplies \(X=d,\ Y=23328T^2q\), and \(T,d\) determine the original arguments up to finitely many choices. Thus \(T\to\infty\) on any sequence of endpoint collisions with \(N\to\infty\).
+
+\section{From integral points to the interval}
+To prove the quantitative bound, suppose there is a sequence of collisions with \(N\to\infty\) and
+\[
+ \frac{H-c_0N^{3/5}}{N^{3/10}(\log N)^{1/3936600}}\le o(1).
+\]
+The first-order bound gives \(H/N^{3/5}\to c_0\), so \eqref{sat} applies. Now use \(r=(k-a^2)/a^2,\ e=a/u,\ E=8+(8-r)e\). Directly from \eqref{veq}--\eqref{qeq},
+\begin{align*}
+ 3E q^2/(au)&=9r-16+4(r-8)e+(2r^2+4r-16)e^2,\\
+ 3E v^2/(au)&=9r+16+32(1+r)e+(-2r^2+32r+16)e^2 .
+\end{align*}
+The first equality gives \(9r-16\ge-O(e)\), and \(a^2(9r-16)=2d\). As \(a^2 e\to0\), the integer \(d\) is eventually nonnegative. Since \(d^2=4aT-27\) and \(a\asymp N^{1/5}\), we have \(\log d\gg\log N\).
+
+Apply the integral hyperelliptic height bound of B\'erczes, Evertse and Gy\H{o}ry \cite[Theorem 2.2]{beg} to \(P_T(d)=23328T^4 q^2\) over \(\mathbb Q\), with just the real place. With \(n=9\) and \(e^{\widehat h}=\max(1,23328T^4,\|P_T\|_\infty)\le10^8T^6\), it gives
+\[
+ \log\max(1,|d|)\le36^{212n^4}\exp(50n^4\widehat h)\ll T^{300n^4}.
+\]
+Thus \(T\gg(\log N)^{1/(300\cdot9^4)}\). Also
+\[
+ (r-r_0)u^{3/10}=\frac{2d}{9a^2}u^{3/10}\gg\sqrt T.
+\]
+Finally \(F=12D\) gives \(a^5/u=12E/[9r(r^2+64)]\), and near \((r_0,0)\) the second equality for \(v\) yields
+\[
+ v/u^{3/5}=K(r)+O(e),\quad
+ K(r)=\left[\frac{96}{9r(r^2+64)}\left(\frac{16+9r}{24}\right)^5\right]^{1/10}.
+\]
+Here \(K(r_0)=2^{-3/5}c_0\) and \(K'(r_0)/K(r_0)=2151/27200>0\). The mean value theorem gives a positive multiple of \((\log N)^{1/(600\cdot9^4)}\) as a lower bound for \((v-K(r_0)u^{3/5})/u^{3/10}\), since \(eu^{3/10}\to0\). As \(u\ge2N,\ H\ge v\), this contradicts the chosen sequence. A collision in the interval of Theorem~\ref{main} would have \(N\ge B\) and \(H\le c_0N^{3/5}+CN^{3/10}\), contradicting the logarithmic gain for large \(B\).
+
+\paragraph{Proof and computation.}
+The elimination, discriminant and height specialization have independent symbolic checks. The general theorem uses the written argument and the cited height bound. Chengyi Fang initiated, funded and directed the study and is the contact for corrections. AI systems developed, checked and wrote the proofs. The sponsor has not independently checked the proofs.
+\begin{thebibliography}{9}
+\bibitem{ggk} M. Z. Garaev, F. M. Garayev and S. V. Konyagin, \emph{On Sidon sets with squares, cubes and quartics in short intervals}, Anal. Math. (2026). \href{https://doi.org/10.1007/s10476-026-00184-y}{doi:10.1007/s10476-026-00184-y}.
+\bibitem{beg} A. B\'erczes, J.-H. Evertse and K. Gy\H{o}ry, \emph{Effective results for hyper- and superelliptic equations over number fields}, Publ. Math. Debrecen 82 (2013), 727--756. \href{https://doi.org/10.5486/PMD.2013.5748}{doi:10.5486/PMD.2013.5748}.
+\bibitem{faltings} G. Faltings, \emph{Endlichkeitss\"atze f\"ur abelsche Variet\"aten \"uber Zahlk\"orpern}, Invent. Math. 73 (1983), 349--366. \href{https://doi.org/10.1007/BF01388432}{doi:10.1007/BF01388432}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: Please cite the manuscript when using these materials.
+type: software
+title: A second-order Sidon interval for fourth powers — proof and reproduction materials
+version: 1.0.0
+authors:
+- family-names: Fang
+  given-names: Chengyi
+  orcid: https://orcid.org/0009-0006-1237-7763
+repository-code: https://github.com/F1Justin/MathLab
+license:
+- CC-BY-4.0
+- MIT
+keywords:
+- Sidon sets
+- fourth powers
+- Diophantine equations
+- hyperelliptic curves
+preferred-citation:
+  type: unpublished
+  title: A second-order Sidon interval for fourth powers
+  year: 2026
+  authors:
+  - family-names: Fang
+    given-names: Chengyi
+    orcid: https://orcid.org/0009-0006-1237-7763
+  version: 1.0.0
+  abstract: For a nontrivial equality of two sums of two positive fourth powers, let N be the least argument and H the span of the four arguments. Garaev, Garayev and Konyagin established H ≫ N^(3/5). We obtain the leading coefficient (2048/85)^(1/10) and a positive lower-order gain of size N^(3/10)(log N)^(1/3936600) for sufficiently large N. At the limiting value of an integer quotient, the collisions lie on a family of hyperelliptic curves of genus four. The sharp leading coefficient is open.
+  notes: Chengyi Fang initiated, funded and directed the research and is the contact for corrections. AI systems derived the arguments, checked them in separate contexts, and prepared the manuscript. The sponsor has not independently checked the proofs.
