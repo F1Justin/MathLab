@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript when using its proof or verification materials."
+type: software
+title: "Deterministic symmetric approximation of Sidon window–table witnesses — reproduction materials"
+version: "1.0.0"
+authors:
+  - family-names: Fang
+    given-names: Chengyi
+    orcid: "https://orcid.org/0009-0006-1237-7763"
+repository-code: "https://github.com/F1Justin/MathLab"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - "Sidon sets"
+  - "autocorrelation"
+  - "compact support"
+  - "Fourier analysis"
+  - "deterministic approximation"
+  - "exact rational certificates"
+preferred-citation:
+  type: unpublished
+  title: "Deterministic symmetric approximation of Sidon window–table witnesses"
+  year: 2026
+  authors:
+    - family-names: Fang
+      given-names: Chengyi
+      orcid: "https://orcid.org/0009-0006-1237-7763"
+  version: "1.0.0"
+  abstract: "Every finite joint window–table law in the Sidon-set method of Carter, O’Bryant and Tao admits a sequence of single signed symmetric pairs. The window autocorrelation converges in integral and uniform norms to the mean input autocorrelation. After extension of the plateau, the covering convolution converges in both norms to the symmetrized input covering profile. Both pointwise inequalities hold at every stage and both actual costs converge along the same sequence. Smooth compactly supported pairs and rational grid pairs each suffice. For a two-cell input, retaining the product budget forces the sufficient cardinality threshold to grow at least quadratically in the logarithm of the inverse profile error. A finite rational pair gives coefficient 1.88562173355792… with sufficient threshold 12595. The original conjectured strict inequalities and the sharp constant 4√2/3 were previously settled by Akwei and Williams."
+  notes: "Chengyi Fang initiated, funded and directed the research and is the contact for corrections. AI systems derived and checked the mathematics, wrote the verification programs and prepared the manuscript. The sponsor has not independently checked the proofs."

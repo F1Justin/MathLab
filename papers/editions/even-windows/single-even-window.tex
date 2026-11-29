@@ -1,0 +1,194 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[a4paper,left=25mm,right=25mm,top=23mm,bottom=25mm]{geometry}
+\usepackage[colorlinks=true,allcolors=black]{hyperref}
+\hypersetup{pdftitle={Deterministic symmetric approximation of Sidon window-table witnesses},pdfauthor={Chengyi Fang}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\DeclareMathOperator{\supp}{supp}
+\setlength{\emergencystretch}{1em}
+\title{Deterministic symmetric approximation\\of Sidon window--table witnesses}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{29 November 2026}
+\begin{document}
+\maketitle
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{8pt plus 2pt minus 3pt}
+\begin{abstract}
+A finite joint window--table law in the Sidon-set method of Carter, O'Bryant and Tao can be approximated by a single signed symmetric pair on a finite rational grid. The window reproduces the mean autocorrelation in the integral and uniform norms. Its convolution with the table reproduces the symmetrized covering profile in both norms after extension of the plateau. Both original pointwise constraints hold exactly at every stage, and both actual energy costs converge along the same sequence. Smooth compactly supported pairs have the same property. A two-cell input forces the sufficient cardinality threshold to grow at least quadratically in the logarithm of the inverse profile error when the product budget is retained. Together with the sharp bound of Akwei and Williams, this identifies the infimum over the deterministic symmetric intersection as \(4\sqrt{2}/3\). An explicit single rational pair gives \(2\sqrt{\alpha\beta}=1.88562173355792\ldots\) with sufficient integer threshold \(12595\). Its two exact costs improve those of the finite two-window example of Akwei and Williams, whose threshold is \(473\).
+\end{abstract}
+
+\section{Which features of a random witness can one pair retain?}
+
+Carter, O'Bryant and Tao associate a coefficient \(b=2\sqrt{\alpha\beta}\) to a finite joint law of windows and tables. It governs the \(k^{3/2}\) correction to a diameter lower bound with leading term \(k^2\) for a Sidon set of size \(k\). The finite threshold also depends on window width \cite[Theorem~2.3]{cot}. Their Conjecture~7.1 asks whether the unrestricted infimum is strictly smaller than each of the deterministic and the symmetric infima. Akwei and Williams have already disposed of both strict inequalities and identified the common value as \(4\sqrt2/3\). Their constructions use a deterministic asymmetric ramp for one restricted class and symmetric mixtures for the other. They also prove a positive gap for a single fixed nonnegative symmetric window, allowing signed random tables \cite{aw}.
+
+We ask for a single pair which is deterministic and symmetric and which retains the data of \emph{each given input}. This is a simultaneous approximation problem for functions and their costs. A spectral factorization of the window alone leaves the table and its pointwise lower bound undetermined.
+
+\paragraph{The input.}
+Take \(v,\alpha,\beta>0\), \(\sigma\ge 2v\), and probabilities \(p_i\) on finitely many pairs of bounded integrable real functions \((w_i,t_i)\). Each window has integral one and is supported in \([0,v]\). Each table is supported in \([-v,\sigma]\) and equals one on \((0,\sigma-v)\). Put \(\widetilde w(x)=w(-x)\) and set
+\begin{align*}
+ A&=\textstyle\sum_i p_i w_i*\widetilde w_i, &
+ B&=\textstyle\sum_i p_i\|w_i\|_2^2,\\
+ C&=\textstyle\sum_i p_i w_i*t_i, &
+ H&=\textstyle\sum_i p_i\|t_i\|_2^2-\sigma .
+\end{align*}
+The remaining conditions are \(A\ge0\) on \(\R\), \(C\ge1\) on \((0,\sigma)\), \(B\le\beta\) and \(H\le\alpha\) \cite[Definition~2.1]{cot}. The convolutions are continuous by continuity of translation in \(L^2\), so the cover extends to the endpoints. The same index labels both functions in the mixed convolution. The additional requirement \(w_i,t_i\ge0\) defines the strong class.
+
+\paragraph{The target profile.}
+Reflect both functions of each pair simultaneously about their prescribed centres \(v/2\) and \((\sigma-v)/2\). Giving the pair and its reflection weight \(p_i/2\) each preserves \(A,B,H\), the geometry and feasibility. Its cover is \((C(x)+C(\sigma-x))/2\). Thus symmetry of the two \emph{expectations}, one of the readings in \cite[\S7.1]{cot}, already costs nothing for each individual feasible triple.
+
+Use separate translations to centre both functions at zero. The covered interval is now \([-L,L]\), initially \(L=\sigma/2\). For larger \(L\), move each table shoulder with its endpoint and fill the middle with ones. Its support is contained in \([-L-v/2,L+v/2]\), and it equals one for \(|x|<L-v/2\). This adds the same length to its squared norm and the covered interval. Write \(C_L^+\) for the cover of this extended reflected law. Equivalently it is the even part of the extended input cover. Two even factors have an even convolution, which explains the choice of target.
+
+\begin{theorem}\label{wtgrid:thm}
+For each input law there are \(D_j\to\infty\) and deterministic even WT pairs \((V_j,T_j)\) of covering length \(2D_j\), with rational breakpoints and heights on finite uniform rational grids (constant on open cells, rational at the boundaries), such that
+\begin{gather*}
+ \|V_j*V_j-A\|_1+\|V_j*V_j-A\|_\infty\longrightarrow0,\qquad
+ \|V_j*T_j-C_{D_j}^+\|_1+\|V_j*T_j-C_{D_j}^+\|_\infty\longrightarrow0,\\
+ \|V_j\|_2^2\longrightarrow B,\qquad \|T_j\|_2^2-2D_j\longrightarrow H .
+\end{gather*}
+At every stage \(V_j*V_j\ge0\) on \(\R\) and \(V_j*T_j\ge1\) on \([-D_j,D_j]\).
+\end{theorem}
+
+\section{Proof of Theorem~\ref{wtgrid:thm}}
+In this section \(w_i\) denotes a centred input window in the reflected law, and \(t_{i,L}\) its extended table. An offset used in sampling may have a continuous distribution. The resulting WT witness consists of one pair.
+\input{lattice-proof}
+
+\section{Smooth witnesses, fixed geometry and compact roots}
+\begin{corollary}\label{smooth}
+In Theorem~\ref{wtgrid:thm} one may replace the rational-grid condition by \(V_j,T_j\in C_c^\infty(\R)\). The same four limits and pointwise feasibility conditions hold for these even functions.
+\end{corollary}
+\begin{proof}
+For an output with half-length \(D\) and width \(v'\), convolve both factors with a nonnegative even smooth probability density supported on \([-\delta,\delta]\). Their two convolutions are the old profiles averaged with the self-convolution of that density. Positivity persists everywhere and the cover is at least one through \(|x|\le D-2\delta\). Use half-length \(D'=D-2\delta\) and width \(v''=v'+6\delta\). The table support radius increases by at most \(\delta\), exactly the increase in \(D'+v''/2\). Its mandatory plateau shrinks within the region still identically one. The construction has \(v'<D\), so \(v''\le D'\) for small \(\delta\). Both squared norms approach their previous values by \(L^2\) continuity, and the reduction in covering length adds \(4\delta\) to the surplus before accounting for the change in table energy. Each compact continuous profile converges uniformly and in the integral norm to its old value as \(\delta\downarrow0\). The common shoulder modulus controls \(C_{D'}^+-C_D^+\) in both norms, since their difference vanishes away from the two shoulders. For each fixed pair choose \(\delta\) so all these errors are at most \(1/j\).
+\end{proof}
+
+\begin{corollary}\label{infima}
+Let \(\mathcal E\) be the set of actual cost pairs \((H,B)\) of all
+feasible laws, allowing all admissible geometries. Let \(\mathcal E_g\)
+and \(\mathcal E_s\) be the corresponding sets for single even rational-grid
+and single even smooth compactly supported pairs. Then in \(\mathbb R^2\),
+\[
+       \overline{\mathcal E_g}=\overline{\mathcal E_s}=\overline{\mathcal E}.
+\]
+The unrestricted, deterministic, symmetric and deterministic symmetric infima of \(2\sqrt{\alpha\beta}\) all equal \(4\sqrt2/3\). The single-pair rational-grid and smooth subclasses each have the same infimum.
+\end{corollary}
+\begin{proof}
+Each restricted set lies in \(\mathcal E\). Theorem~\ref{wtgrid:thm} and
+Corollary~\ref{smooth} put each point of \(\mathcal E\) in both closures.
+Given one feasible input and \(\varepsilon>0\), a single output meets both budgets \(\beta+\varepsilon,\alpha+\varepsilon\), by the two actual limits. Class inclusion and continuity of the objective give equality of the infima. The numerical value follows from \cite{aw}.
+\end{proof}
+
+For the product objective alone one may even fix \emph{any} admissible geometry \((v_0,\sigma_0)\). Dilation \(w(x)\mapsto\lambda w(\lambda x),\ t(x)\mapsto t(\lambda x)\), with \(\lambda=v/v_0\), sends the budgets to \((\alpha/\lambda,\lambda\beta)\). At width \(v_0\), Lemma~2.7 of \cite{cot} permits any \(\sigma_0\ge2v_0\) by rejoining the two shoulders with a constant plateau. Reflection and the rescaled costs are preserved. For rational geometry, rational grids are preserved after common refinement. These operations preserve each individual threshold \(4(1+v\sqrt{\beta/\alpha})^2\), as well as its product. They change the separately prescribed profile and costs of a given input. Theorem~\ref{wtgrid:thm} gives no uniform bound on the finite-size thresholds along its sequence.
+
+\begin{proposition}\label{costwidth}
+Take the window with heights \(2/3,1/3\) on the two successive unit cells of \([0,2]\), and the table \(\ind_{[-2,4]}\).
+For a single even WT window of declared width \(v'\), let \(\varepsilon=\|V*V-A\|_\infty\) in centred coordinates and \(S=\max(2,v')\). For \(S\ge4\),
+\[
+       \varepsilon\ge \frac{5}{648eS}\,2^{-S}.
+\]
+For any sequence with \(\varepsilon_j\to0\) and \(\limsup_j\alpha_j\beta_j\le10/9\), its sufficient cardinality thresholds in \cite[Theorem~2.3, (1)]{cot} satisfy
+\[
+ \liminf_{j\to\infty}
+ \frac{4(1+v'_j\sqrt{\beta_j/\alpha_j})^2}{\log^2(1/\varepsilon_j)}
+ \ \ge\ \frac{10}{9(\log 2)^2}.
+\]
+\end{proposition}
+\begin{proof}
+The input is strong. Its cover equals one on \([0,4]\), its table surplus is \(2\) and its window energy is \(5/9\). Write \(a=\log 2\). With Fourier kernel \(e^{-izx}\),
+\[
+ \widehat A(z)=\left(\frac{\sin(z/2)}{z/2}\right)^2
+                \frac{(2+e^{iz})(2+e^{-iz})}{9}.
+\]
+There is exactly one zero, simple, inside each circle \(|z-(\pi+ia)|=r\), \(0<r\le1/4\). On it write \(z=\pi+ia+h\). We have \(|z|<7/2\) and \(|\sin(z/2)|\ge\cos(1/8)>7/8\). The remaining factors have moduli at least \(2-e^r/2\ge4/3\) and \(2|1-e^{-ih}|\ge 2r(1-re^r/2)\ge5r/3\). Thus \(|\widehat A|\ge5r/81\) on the circle.
+
+The transform of \(V*V\) is an entire square. By Rouch\'e's theorem its difference from \(\widehat A\) has modulus at least \(5r/81\) somewhere on that circle. The difference in physical space is supported in \([-S,S]\). Both autocorrelations are nonnegative of mass one; hence
+\[
+ \|A-V*V\|_1=2\int_{-2}^2(A-V*V)_+\le8\varepsilon,
+ \qquad 5r/81\le 8\varepsilon e^{(a+r)S}.
+\]
+Fixed \(r\) forces \(S_j\to\infty\). Taking \(r=1/S\) gives the explicit bound and \(\liminf v'_j/\log(1/\varepsilon_j)\ge1/a\).
+Evaluation at zero gives \(\beta_j\ge5/9-\varepsilon_j\), so
+\(\liminf\beta_j/\alpha_j=\liminf\beta_j^2/(\alpha_j\beta_j)\ge5/18\).
+Substitution proves the threshold assertion. Without control of the product, increasing the table budget to \(\max(\alpha_j,(v'_j)^2\beta_j)\) makes the same functions admissible with sufficient threshold at most \(16\).
+\end{proof}
+
+The zero-parity criterion for exact compact even roots and examples are due to Ehm, Gneiting and Richards \cite{egr}. Proposition~\ref{costwidth} quantifies its consequence for one prescribed profile with product \(10/9\). The width theorem of Akwei and Williams concerns proximity of the product to \(8/9\) \cite{aw}. Approximation by general reflection-convolution factors \cite{ps} and finite spectral factorization \cite{wbv} do not impose the WT table constraints. Multiple-kernel boundary inequalities appear in \cite{hz}.
+
+\section{Finite rational witnesses}
+We compare the exact rational data in \cite[Appendix~A.3, Claim~6]{cot,data}. Its six windows have 200 cells each. Direct summation of the reversed table rows verifies every one of the 401 covering knots at spacing \(h=1/20\), with minimum exactly one. Interpolation between consecutive knots is affine. The recovered actual budgets are \(\alpha=0.94481304378915084\ldots\) and \(\beta=0.94125802624178783\ldots\). All comparisons below use integer cross multiplication before rounding.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrlr@{}}
+\toprule
+Witness & Width & Length & \(2\sqrt{\alpha\beta}\) & Least integer \(\ge k_0\)\\
+\midrule
+Carter--O'Bryant--Tao, six atoms & 10 & 20 & 1.88606771963731 & 483\\
+Single signed pair & 313.45 & 1056 & 1.88606745373460 & 394032\\
+Regenerated single pair & 313.45 & 680 & 1.88606745374163 & 394032\\
+Single pair with shorter shoulders & 64.95 & 129.9 & 1.88606745217749 & 17334\\
+Akwei--Williams, two atoms & 7 & 14 & 1.88562178309372 & 473\\
+Single pair from these two atoms & \(2503/64\) & \(2503/32\) & 1.88562173355792 & 12595\\
+Williams, 2048 centred boxes & 59 & 118 & 1.88561813935992 & 28520\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here \(k_0=4(1+v\sqrt{\beta/\alpha})^2\) is sufficient in \cite[Theorem~2.3]{cot}. The width-seven pair of nonnegative symmetric atoms is due to \cite{aw}. The three single pairs derived from A.3 improve both of its rational budgets and have larger sufficient thresholds. Strong-witness applications in \cite[Theorems~2.4--2.5]{cot} require additional nonnegativity.
+
+For the shorter pair, let \(W_i\) be the rational cell masses of the first single window. Their outermost nonzero indices are \(\pm649\); thus \(1299h\) is the minimum admissible width of this particular window. The supplied preliminary right shoulder \(t^0(d)\) is one for \(d<-410\) and zero for \(d>410\). With interval indicators on \(\mathbb Z\), set
+\begin{align*}
+ Q_j&=\binom{720}{360+j}\ind_{\{|j|\le60\}}\Big/\sum_{a=-60}^{60}\binom{720}{360+a},\\
+ T_k&=t^0(|k|-1299)+(Q*\ind_{[-500,40]})(|k|-1299)/250000000000 .
+\end{align*}
+On the cells centred at \(ih\) use heights \(W_i/h\) and \(T_i\), with the mean of the traces at each boundary. Integer dot products verify \(W*W\ge0\), \(W*Q\ge0\), and \(\min_{|k|\le1299}(W*T)_k=1\). The last inequality is also checked by direct convolution of the completed table. The costs follow from \(h^{-1}\sum W_i^2\) and \(h\sum T_i^2-2598h\). The smaller table reduces the two A.3 costs by \(2.6795019934\ldots\times10^{-7}\) and \(1.4152520608\ldots\times10^{-11}\), respectively. A separate integer fixed-point generator starts directly from the six A.3 atoms and reproduces the third row byte for byte. Feasibility is verified using exact rational arithmetic independently of the discovery transform.
+
+\paragraph{One window from the two-window input.}
+On \(32768\) half-offset frequencies, take a signed even square root of the two windows' mixed power in centred half-cell coordinates \cite{aw}. Divide the mixed edge-difference transform by it, invert, truncate and mix a sampled seventh-power bump into the window. Interval arithmetic certifies rounding; the integer arrays alone suffice for the feasibility check.
+
+Write \(m=512,\ r=10012,\ s=3072\). The grid cells are \([i,i+1]/m\) up to their endpoints. Trim only the trailing zeros of the supplied window half-array, mirror it and divide by its total mass to obtain \(W_i\) for \(-r\le i<r\). For right-end offsets \(j\), the preliminary table \(t^0(j)\) equals one for \(j<-5120\), uses the supplied \(10240\) integers divided by \(10^{13}\) for \(-5120\le j<5120\), and vanishes thereafter. Set
+\[
+ Q_j=\frac{(s^2-j^2)_+^{12}}{\sum_\ell(s^2-\ell^2)_+^{12}},\quad
+ J=[s-1-r,s]\cap\mathbb Z,\quad
+ T(j)=t^0(j)+\frac{(Q*\mathbf1_J)(j)}{2\cdot10^9}.
+\]
+Take \(v=2r/m,\ \sigma=2v\). Around the right cover endpoint put \(T(j)\) on the cells with offsets \(-r\le j<r\). Reflect this shoulder to the left and fill the \(2r\) middle cells with ones. Translate to the original coordinates and average the two traces at every cell boundary. The resulting table consists of \(6r\) cells. The window uses heights \(mW_i\).
+
+Integer convolution gives \(W*W,W*Q\ge0\). In original coordinates the cover at \(k/m\) is coefficient \(2r+k-1\) of the full window--table product. Its minimum over \(0\le k\le4r\) is exactly one, confirmed by a second convolution order. The squared norms give \(0<\alpha<\alpha_{\rm AW}\) and \(0<\beta<\beta_{\rm AW}\) for the tabulated two-window energies. The objective improves by \(4.9535801563\ldots\times10^{-8}\). The strict bounds
+\[
+ 1.88562173355 < 2\sqrt{\alpha\beta}<1.88562173356,\qquad
+ 12594<4(1+v\sqrt{\beta/\alpha})^2<12595
+\]
+follow by squaring positive quantities. With \(q=\alpha\beta\in(8/9,1)\), the remainder beyond \(k^2-2\sqrt q\,k^{3/2}\) in \cite[Theorem~2.3, (2)]{cot} is
+\(qk+\sqrt q(1-q)\sqrt k+q(q-2)-1\ge(8/9)k-2>0\) at this threshold. Thus every Sidon set \(S\) of cardinality \(k\ge12595\) satisfies
+\[
+             \operatorname{diam}(S)\ \ge\ k^2-1.885621734\,k^{3/2}.
+\]
+At \(k=117^2\), rounding up the full bound \cite[Theorem~2.3, (1)]{cot} gives \(184380155\) for A.3, \(184380863\) for the two windows and \(184380864\) for our single pair. Its right side decreases with \(u=b/234\), so rational coefficient enclosures suffice.
+Williams' \(2048\) boxes give \(b<1.885618140\) \cite{boxes}. Their boundary depth \(30\) embeds at width \(59\), giving \(k\ge28520\) \cite{aw}. The WT infimum is \(1.88561808316412\ldots\).
+
+\appendix
+\section{A compact independent lower-bound test}
+\input{lower-test}
+
+\paragraph{Proof and computation.}
+Chengyi Fang initiated, funded and directed the research and is the contact for corrections. AI systems derived and independently checked the proofs, wrote the verifiers and prepared the manuscript. The sponsor has not independently checked the proofs. The pinned Lean project proves smooth simultaneous approximation with both autocorrelation norms, uniform covering error and both actual costs, as well as the qualitative infimum equalities, equality of the actual-cost closures in the smooth class, the appendix bound and the first rational pair. The written estimates also give rational-grid density, integral covering convergence and the quantitative obstruction in Proposition~\ref{costwidth}. The two new pairs have integer certificates. The sharp value uses Akwei and Williams \cite{aw}.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}
+\bibitem{aw} J. Akwei and A. Williams, \emph{The sharp WT-triple bound: stability and witness width}, version 0.5 with verification supplement, 17 November 2026. \href{https://doi.org/10.5281/zenodo.24326518}{Zenodo 10.5281/zenodo.24326518}.
+\bibitem{cot} D. Carter, K. O'Bryant and T. Tao, \emph{On the diameter and distribution of Sidon sets}, 26 October 2026. \href{https://arxiv.org/abs/2610.36207v1}{arXiv:2610.36207v1}.
+\bibitem{data} D. Carter, K. O'Bryant and T. Tao, \emph{Sidon-error}, rational input matrices, directory \texttt{asymptotic}, revision \texttt{ff5b032}. \href{https://github.com/dcartermath/sidon-error/tree/ff5b032fc3745140549777a96a9ec3ba7f8dd954/asymptotic}{Authors' data}.
+\bibitem{egr} W. Ehm, T. Gneiting and D. Richards, \emph{Convolution roots of radial positive definite functions with compact support}, Trans. Amer. Math. Soc. \textbf{356} (2004), 4655--4685. \href{https://doi.org/10.1090/S0002-9947-04-03502-0}{doi:10.1090/S0002-9947-04-03502-0}.
+\bibitem{hz} J. Hou and H. Zhao, \emph{An improved upper bound for finite Sidon sets via vector-valued smoothing}, \href{https://arxiv.org/abs/2607.01169v3}{arXiv:2607.01169v3}.
+\bibitem{ps} T. R. L. Phillips and K. M. Schmidt, \emph{On unbounded positive definite functions}, Math. Pannon. \textbf{26} (2018), 33--51. \href{https://orca.cardiff.ac.uk/id/eprint/115573/1/Bochner4c.pdf}{Authors' manuscript}.
+\bibitem{boxes} A. M. Williams, \emph{MathIS Sidon Frontier: Exact Symmetric and Two-Sided Certificates}, version 1.5.0, 23 October 2026. \href{https://doi.org/10.5281/zenodo.23600836}{Zenodo 10.5281/zenodo.23600836}.
+\bibitem{wbv} S.-P. Wu, S. Boyd and L. Vandenberghe, \emph{FIR filter design via spectral factorization and convex optimization}, in \emph{Applied and Computational Control, Signals, and Circuits}, vol.~1, Birkh\"auser, 1998, 215--245. \href{https://stanford.edu/~boyd/papers/magdes.html}{Authors' text}.
+\end{thebibliography}
+\endgroup
+\end{document}
