@@ -4,10 +4,10 @@
 
 | 论文 | GitHub 发行 | Hexagon | Zenodo 版本 |
 | --- | --- | --- | --- |
-| 大块集合划分实根分类 | [v4.0.0，35 页](https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v4.0.0) · [v3.0.0，23 页](https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v3.0.0) | [v3 公开](https://hexagonmath.org/abs/2611.01129v3) · [阈值四 v1](https://hexagonmath.org/abs/2611.01129v1) · [渐近交错 v2](https://hexagonmath.org/abs/2611.01129v2) | [v3.0.0](https://doi.org/10.5281/zenodo.24644189) |
+| 大块集合划分实根分类 | [v4.0.0，35 页](https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v4.0.0) · [v3.0.0，23 页](https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v3.0.0) | v4 待提交 · [v3 公开](https://hexagonmath.org/abs/2611.01129v3) · [阈值四 v1](https://hexagonmath.org/abs/2611.01129v1) · [渐近交错 v2](https://hexagonmath.org/abs/2611.01129v2) | [v3.0.0](https://doi.org/10.5281/zenodo.24644189) |
 | WT 单窗确定性逼近 | [v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/sidon-even-windows-v1.0.0) | [2611.01336v1](https://hexagonmath.org/abs/2611.01336v1) | [v1.0.0](https://doi.org/10.5281/zenodo.24644408) |
 | WT 窗与表的宽度 | [v1.0.0，14 页](https://github.com/F1Justin/MathLab/releases/tag/wt-width-v1.0.0) | 待提交 | — |
-| 奇数覆盖精确漏盖数 | [v2.0.0，11 页](https://github.com/F1Justin/MathLab/releases/tag/divisor-coverings-v2.0.0) · [v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/divisor-coverings-v1.0.0) | [v1 公开](https://hexagonmath.org/abs/2611.01337v1) | [v1.0.0](https://doi.org/10.5281/zenodo.24644420) |
+| 奇数覆盖精确漏盖数 | [v2.0.0，11 页](https://github.com/F1Justin/MathLab/releases/tag/divisor-coverings-v2.0.0) · [v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/divisor-coverings-v1.0.0) | v2 待提交 · [v1 公开](https://hexagonmath.org/abs/2611.01337v1) | [v1.0.0](https://doi.org/10.5281/zenodo.24644420) |
 | Schubert 拟阵的 Jacobi 节点 | [v1.0.0，9 页](https://github.com/F1Justin/MathLab/releases/tag/schubert-jacobi-v1.0.0) | 待提交 | — |
 | 新增素数轴后的精确覆盖补全 | [v1.0.0，4 页](https://github.com/F1Justin/MathLab/releases/tag/exact-cover-completion-v1.0.0) | 待提交 | — |
 | 双权 Delannoy 三角阵 | [v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/delannoy-products-v1.0.0) | [2611.01343v1](https://hexagonmath.org/abs/2611.01343v1) | [v1.0.0](https://doi.org/10.5281/zenodo.24645976) |
