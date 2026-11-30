@@ -1,0 +1,7 @@
+j=3, all n=0..360, 64620 strict interlacings
+j=4, all n=0..360, 64261 strict interlacings
+j=5, all n=0..360, 63903 strict interlacings
+j=6, all n=0..360, 63546 strict interlacings
+j=7, all n=0..360, 63190 strict interlacings
+j=8, all n=0..360, 62835 strict interlacings
+j=9, all n=0..360, 62481 strict interlacings

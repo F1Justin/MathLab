@@ -1,7 +1,9 @@
 # Support width in symmetric Wiener–Turán approximation
 
-For a prescribed finite WT law on a common grid with a compact even root, the nearest uncancelled poles of the deconvolved table edge determine both the logarithmic width term and its log–log correction. A fixed two-cell autocorrelation gives a strict exponential penalty for requiring the approximant's autocorrelation to be pointwise nonnegative. For a mixture of boxes of widths 1 and √2, the Pell lower bound applies to the full WT problem and the matching upper bound applies to signed autocorrelation approximation.
+[Manuscript](wt-width.pdf) · [LaTeX source](wt-width-source.zip) · [Reproduction archive](wt-width-reproduction.zip) · [Checksums](SHA256SUMS)
 
-Section 5 gives a separate near-optimal result for a single real even window, using the stability theorem of Akwei and Williams and the simple zero of the limiting ramp autocorrelation. The manuscript explains the relation to the spherical correlation in Ehm–Gneiting–Richards and credits Akwei for proposing the connection to WT stability. [Paper](wt-width.pdf) · [LaTeX source](wt-width.tex)
+The rate results use written analytic proofs. The ramp argument uses Akwei’s proposed connection with the Akwei–Williams stability estimate and Rouché’s theorem. Akwei’s checker verifies the finite signed witness from the earlier qualitative paper.
 
-Run `python3 verify.py` for the exact illustrative computations. The width conclusions use the analytic proofs in the paper. The [separate FLINT replay](../../wt-derandomization/reproduction/akwei/) verifies the finite signed single-window witness from the earlier paper. [Earlier paper and certificate](https://doi.org/10.5281/zenodo.24644408)
+Run `python3 verify.py` for the rational pole, two-cell and Pell calculations. With `python-flint==0.9.0` installed, run `python3 -I -B akwei/check_single_window_flint.py certificate.json` for the signed-witness verification. John Akwei wrote and published the MIT checker. The JSON is unchanged from Zenodo 10.5281/zenodo.24644408. The checker and certificate hashes and environment are in `akwei/replay.txt`.
+
+[Earlier qualitative preprint](https://hexagonmath.org/abs/2611.01336v1) · [Earlier uniform radius paper](https://hexagonmath.org/abs/2611.01436v1) · [Akwei’s checker](https://github.com/FromAriel/mathis-sidon-frontier/issues/1#issuecomment-7280772840) · [Citation metadata](CITATION.cff)

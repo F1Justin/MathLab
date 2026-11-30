@@ -1,0 +1,624 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=1.12in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Jacobi-node signs for Schubert matroid Z-polynomials with a decorated column},pdfauthor={Chengyi Fang}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\Uc}{\mathcal U}
+\title{Jacobi-node signs for Schubert matroid \(Z\)-polynomials\\ with a decorated column}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove that the Schubert matroid \(Z\)-polynomial of a rank-\(n\)
+board with column heights \(1^p,2^q,n-1\) has \(n\) simple negative
+zeros. The result admits arbitrary nonnegative column weights.
+The proof groups non-nesting rook placements by their columns and
+evaluates the resulting Motzkin sums at positive zeros of the
+normalized Jacobi polynomial \(P_n^{(1,1)}\).
+It also treats decorated columns truncated at \(2,3,n-2\).
+For an undecorated column we prove the Jacobi-node sign at every
+height by a nonnegative Chebyshev expansion of a normalized prefix
+of the Jacobi convolution.
+\end{abstract}
+
+\section{Boards and the sign theorem}
+
+Proudfoot, Xu and Young introduced the matroid \(Z\)-polynomial and
+conjectured its real-rootedness \cite{pxy}. Its real-rootedness is known
+for sparse paving matroids, including uniform matroids \cite{xz}.
+The extended binary Golay matroid gives a counterexample in general
+\cite{eb}. The nested-matroid question remains open. In his public
+account of the Motzkin--rook formula, Alexandersson reports
+real-rootedness for Schubert matroids through rank \(27\) and records
+the independent results of Raj and ProgramComputer for connected
+ribbon lattice path matroids \cite{ale,open}. We use the Motzkin--rook
+formula as the combinatorial input. Our argument gives an all-rank
+family with at most three distinct column heights, unbounded width,
+and up to three simultaneously occupied columns.
+
+In rank \(n\) a partition \(\lambda\) with \(n\) positive parts gives
+a Ferrers board with rows \(\lambda_{j+1}-1\), \(1\le j<n\).
+Read columns from right to left, so their heights are weakly
+increasing. A placement in selected columns of heights
+\(h_1,\ldots,h_m\) has row list
+\(1\le i_1<\cdots<i_m\) with \(i_a\le h_a\).
+Give each column a finite nonnegative weight, take products over
+selected columns, and give the empty placement weight one.
+All weights equal to one give the matroid polynomial.
+
+Set
+\[
+ x=\frac{1+t}{1-t},\qquad y=\frac{x^2-1}{4},\qquad
+ A_j(x)=\frac{P_j^{(1,1)}(x)}{j+1}.
+\]
+For \(S\subseteq [n-1]\), let \(F_{n,S}\) be the sum of length-\(n\)
+Motzkin excursions of positive height at every time in \(S\), with a
+factor \(x\) for each horizontal step and \(y\) for each up/down pair.
+Denote the sum of \(F_{n,S}\) over placements, with their weights, by
+\(F(x)\). The formula in \cite{ale} gives
+\(Z(t)=(1-t)^n F((1+t)/(1-t))\) for the all-one weights and the
+corresponding weighted polynomial for general weights.
+The unrestricted sum is \(A_n\). Indeed its first-return series is
+\(A(v)=1+xvA(v)+yv^2 A(v)^2\); taking the branch with constant
+coefficient one and comparing coefficients with the Gegenbauer
+generating function gives
+\[
+ \sum_{j\ge0}\binom{j+2}{2}A_j(x)v^j=(1-2xv+v^2)^{-3/2}.
+\]
+
+\begin{theorem}\label{th:boards}
+Let \(n\ge4\), \(p,q\ge0\), and \(2\le H\le n-1\).
+Give the board \(1^p,2^q,H\) arbitrary nonnegative column weights.
+If
+\[
+ H\in\{2,3,n-2,n-1\},
+\]
+then \(Z\) has \(n\) simple negative zeros.
+The same conclusion holds for every single-column board of height
+\(1\le H<n\).
+Whenever at least one weight is positive, \(F\) satisfies
+\[
+ \sgn F(r)=-\sgn A_n'(r)\qquad (0<r<1,\ A_n(r)=0).
+ \tag{1}\label{eq:sign}
+\]
+In particular, if \(0<r_1<\cdots<r_k<r_{k+1}=1\) are the positive
+nodes followed by the endpoint, \(F\) has exactly one zero in each
+\((r_i,r_{i+1})\), \(1\le i\le k\).
+\end{theorem}
+
+To see why the sign suffices, \(A_n\) has \(n\) simple zeros in
+\((-1,1)\) by Jacobi orthogonality. Its derivatives at successive zeros
+alternate in sign, with positive sign at the largest zero since
+\(A_n(1)=1\). Also \(F(1)=1\), as only the horizontal excursion and
+empty placement contribute there. Thus the intervals in the
+statement each contain a zero. The parity \(F(-x)=(-1)^nF(x)\)
+supplies the reflected zeros and the central zero when \(n\) is odd.
+This exhausts the degree bound. Then \(t=(x-1)/(x+1)\) takes each
+of these roots to the negative axis. With all weights zero, \(F=A_n\).
+Ranks below four are direct: in rank three the only decorated height
+allowed is \(H=2\), and at \(r^2=3/7\) the short groups \(F_1,F_1+F_2,F_{12}\)
+have normalized quotients \(1,2,1/2\) as in \eqref{eq:table}.
+The only nonzero tall groups at that height are \(F_1+F_2\) and
+\(F_{12}\). In rank two, with sum \(w\) of
+height-one column weights, \(F=x^2+(1+w)y\). Rank one has empty
+board and \(F=x\).
+
+\section{Full-height decorated columns}
+
+Write \(F_i=F_{n,\{i\}}\), \(F_{12}=F_{n,\{1,2\}}\), and
+\[
+ T_{S,H}=\sum_{\max S<j\le H}F_{n,S\cup\{j\}},\qquad
+ \max\emptyset=0.
+\]
+Omit \(H\) from the subscript when \(H=n-1\).
+Let \(P,Q\) be the sums of the short-column weights for heights one
+and two respectively. Let \(U\) sum the products over short-column
+pairs whose second column has height two, and let \(w\) be the
+last-column weight. The rook rule gives
+\begin{align}
+ F={}&A_n+PF_1+Q(F_1+F_2)+UF_{12}\notag\\
+ &+w\{T_{\emptyset,H}+PT_{1,H}
+       +Q(T_{1,H}+T_{2,H})+UT_{12,H}\}.
+ \tag{2}\label{eq:groups}
+\end{align}
+In particular a column of height two contributes both \(F_1\) and
+\(F_2\). Each admissible pair of short columns has exactly the row
+list \(1,2\).
+
+If \(\max S<j<n\), imposing positivity at \(j\) removes excursions
+that split at height zero there. Thus
+\[
+ F_{n,S\cup\{j\}}=F_{n,S}-F_{j,S}A_{n-j}.
+ \tag{3}\label{eq:cut}
+\]
+Put \(K_m=[v^m]A(v)^2\), \(E_m=[v^m]A(v)^3\).
+Applying \eqref{eq:cut} and the first-return equation gives
+\begin{align*}
+ F_1&=A_n-xA_{n-1}=yK_{n-2},&
+ F_2&=A_n-A_2A_{n-2},\\
+ F_{12}&=F_1-yA_{n-2},&
+ T_\emptyset&=(n+1)A_n-K_n,\\
+ T_1&=(n-1)F_1-yE_{n-2},\\
+ T_2&=(n-2)F_2-K_n+A_2 K_{n-2}+A_n+xA_{n-1},\\
+ T_{12}&=T_1-(n-2)yA_{n-2}.
+\end{align*}
+For example, the \(T_2\) cut subtracts the sum of
+\((A_j-A_2A_{j-2})A_{n-j}\) for \(3\le j<n\).
+Extending the convolution and restoring its endpoints gives the
+displayed identity. For \(T_{12}\), the cut polynomial is
+\(y(K_{j-2}-A_{j-2})\), also zero at \(j=2\).
+
+We use the following identities, obtained by differentiating or
+comparing coefficients in the Gegenbauer generating function,
+\begin{align}
+ (1-x^2)A_m'&=m(A_{m-1}-xA_m),\notag\\
+ (m+3)A_{m+1}&=(2m+3)xA_m-mA_{m-1},\notag\\
+ (1-x^2)A_m''-4xA_m'+m(m+3)A_m&=0 .
+ \tag{4}\label{eq:jacobi}
+\end{align}
+The first-return equation gives \(yK_n=A_{n+2}-xA_{n+1}\)
+and \(yE_{n-2}=K_n-A_n-xK_{n-1}\), so
+\begin{align*}
+ K_n&=\frac{4}{n+4}A_{n+1}'=
+    \frac{4(n+1)}{n+4}\left(A_n+\frac{xA_n'}{n+3}\right),\\
+ yE_{n-2}&=\frac{3n}{n+4}A_n-\frac{12x}{(n+3)(n+4)}A_n'.
+\end{align*}
+Fix a positive node \(r\) of \(A_n\) and put
+\begin{gather*}
+ z=1-r^2,\qquad R=rA_{n-1}(r)=\frac{rz}{n}A_n'(r),\\
+ a=\frac{2n+1}{n-1},\qquad D=(n+3)(n+4),\qquad
+ b=\frac{12n}{D},\qquad d=\frac{36n+48}{D}.
+\end{gather*}
+Here \(A_{n-2}(r)=aR\), \(A_2(r)=1-5z/4\), and \(R\ne0\).
+Substitution in the cut formulas yields
+\[
+\begin{array}{@{}l@{\quad}l@{}}
+ \toprule
+ G&-G(r)/R\\
+ \midrule
+ F_1&1\\
+ F_1+F_2&1+a(1-5z/4)\\
+ F_{12}&1-az/4\\
+ T_\emptyset&4n(n+1)/(Dz)\\
+ T_1&n-1-b/z\\
+ T_1+T_2&5+(n-2)[1+a(1-5z/4)]-d/z\\
+ T_{12}&n-1-(n-2)az/4-b/z\\
+ \bottomrule
+\end{array}
+\tag{5}\label{eq:table}
+\]
+
+\begin{lemma}\label{le:edge}
+At every positive node as above,
+\(z>\eta=27/[2(n(n+3)+10)]\).
+\end{lemma}
+\begin{proof}
+For \(\Lambda=n(n+3)\), set \(G(s)=A_n(\sqrt{1-s})\).
+Equation \eqref{eq:jacobi} gives
+\(4s(1-s)G''+(8-10s)G'+\Lambda G=0\).
+Hence \(G(0)=1\), \(G'(0)=-\Lambda/8\) and
+\(G''(0)=\Lambda(\Lambda-10)/96\).
+Factor \(G\) into its positive-root-pair factors and, in odd rank,
+a factor \((1-s)^{1/2}\). The logarithmic derivative gives
+\[
+ \sum_{A_n(r)=0,\ r>0}(1-r^2)^{-2}
+       +\frac{n\bmod 2}{2}=\frac{\Lambda(\Lambda+20)}{192}.
+\]
+Since \(\sqrt{192}>27/2\) and
+\(\sqrt{\Lambda(\Lambda+20)}<\Lambda+10\), the claim follows.
+\end{proof}
+
+For \(n\ge4\), \(a\le3\) proves positivity of the first four rows
+in \eqref{eq:table}. The last two rows are concave as functions of
+\(z\), so it suffices to evaluate them at \(1\) and \(\eta\).
+At \(1\) they are positive using \(a\le3\), \(b<1\), \(d<5\).
+Put \(L=(n-2)a\eta/4\). Cross multiplication gives
+\[
+ L\le\frac9{16},\qquad
+ \frac{n(4n+2)}D\ge\frac97,\qquad
+ \frac{(3n+4)(4n+2)}D\ge\frac{36}7.
+\]
+The three numerator differences reduce, respectively, to
+\(n(n-5)^2+2\), \((n-4)(19n+27)\), and \((n-4)(48n+94)\).
+Using \(\Lambda+10=D-(4n+2)\), the last two rows at \(\eta\),
+in bottom-to-top order, are
+\begin{align*}
+ n/9-1-L+\frac89\,\frac{n(4n+2)}D&\ \ge\frac{25}{1008},\\
+ n/3-14/9-3/(n-1)-5L+\frac89\,\frac{(3n+4)(4n+2)}D
+ &\ \ge\frac{541}{1008}.
+\end{align*}
+The \(T_1\) row is at least the \(T_{12}\) row. Thus every nonzero
+group in \eqref{eq:groups} has the strict sign in \eqref{eq:sign}.
+Some group has positive column coefficient when a weight is positive.
+For the full-height boards, the intervals containing \(k\) positive
+roots also give a common strict interlacer in \(x\): use the node set
+\(\{0\}\cup\{\pm r_i:2\le i\le k\}\) in even rank and
+\(\{\pm r_i:1\le i\le k\}\) in odd rank, when the weighting is nonzero.
+
+\paragraph{Two limits of the sign method.}
+In rank four,
+\(8A_4=21x^4-14x^2+1\). The smaller positive node has
+\(r^2=(7-2\sqrt7)/21<1/5\), so
+\(-F_2(r)/R=aA_2(r)<0\). The second row of \eqref{eq:table} illustrates
+the effect of grouping \(F_1\) with \(F_2\).
+
+The original Jacobi extrema can also give the opposite sign on an
+actual board. Take \(n=31\) and the unit-weight board \(1^{31},30\).
+At the largest zero \(e\) of \(A_{31}'\), the cut identities give
+\[
+ \frac{F(e)}{A_n(e)}=n+2-\frac{4(n+1)}{n+4}
+                 +31n\left(1-e^2-\frac3{n+4}\right).
+\]
+The normalized derivative satisfies
+\((1-x^2)B''-6xB'+\Lambda B=0\) with \(\Lambda=30\cdot35\).
+With \(s_j=1-e_j^2\) over positive zeros of \(B\), endpoint
+differentiation gives \(\sum_j s_j^{-1}=\Lambda/12\) and
+\(\sum_j s_j^{-2}=\Lambda(\Lambda+42)/576\).
+Thus \(1-e^2\le(\sum_j s_j^{-1})/(\sum_j s_j^{-2})=4/91\),
+giving \(F(e)/A_n(e)\le-4908/455<0\).
+
+\section{Three truncations of the decorated board}
+
+Keep the node notation of \eqref{eq:table}, including \(z=1-r^2\),
+and put \(s=r^2\), \(B=A_2(r)=1-5z/4\). For \(j\ge0\) define
+\(V_j=A_{n-j}(r)/A_{n-1}(r)\). Then \(V_0=0,V_1=1,V_2=ar\) and
+\(V_3=u=fs-g\), where
+\[
+ f=\frac{4n^2-1}{(n-1)(n-2)},\qquad g=\frac{n+1}{n-2},
+ \qquad u_0=f-g=\frac{3n^2}{(n-1)(n-2)} .
+\]
+For inclusions at the cut write
+\(D_{j,1}=A_j-rA_{j-1}\), \(D_{j,2}=A_j-BA_{j-2}\), and
+\(D_{j,12}=D_{j,1}-yA_{j-2}\), evaluated at \(r\).
+Let \(C_S=\sum_{j=\max S+1}^H D_{j,S}V_j/r\). By \eqref{eq:cut},
+the four normalized coefficients of \(w,wP,wQ,wU\) in \eqref{eq:groups}
+are, in order,
+\begin{equation}
+ \sum_{j=1}^H A_jV_j/r,\quad
+ H-1+C_1,\quad
+ H-1+(H-2)aB+C_1+C_2,\quad
+ (H-2)(1+ay)+C_{12}.
+ \tag{6}\label{eq:truncated}
+\end{equation}
+
+For \(H=2\) the only nonzero tall-column groups are
+\(T_{\emptyset,2}=F_1+F_2\) and \(T_{1,2}=F_{12}\), covered by
+\eqref{eq:table}. For \(H=3\), the first entry of \eqref{eq:truncated}
+is \(1+aB+(7s-3)u/4\). We have \(5/21\le g/f<1/4\) and
+\(f\le21/2\), so completing squares gives
+\[
+ \frac{(7s-3)u}{4}\ge-\frac{7f}{16}(3/7-g/f)^2\ge-1/6,
+ \qquad zu\le f(1-g/f)^2/4\le32/21.
+\]
+The first entry is positive since \(1+aB\ge1/4\).
+The remaining entries of \eqref{eq:truncated} are
+\begin{align*}
+ 2+ay-zu/2,\qquad
+ 2-a/2+(3a/2)s-zu,\qquad
+ 1-(a+u)z/4 .
+\end{align*}
+The first of these is positive by \(a\le3\) and \(zu\le32/21\).
+For the middle entry, if \(s\le5/21\) then \(u\le0\), so it is at
+least \(1/2\). If \(5/21\le s\le1/3\), the part
+\(2-a/2+(3a/2)s\) is at least \(11/7>32/21\), and if \(s\ge1/3\)
+it is at least two. For the last entry, \(z(a+u)\le3\) when
+\(s\le5/21\). Otherwise
+\[
+ z(a+u)\le(1-s)\bigl(\tfrac12+\tfrac{21}2s\bigr)
+          \le121/42<4.
+\]
+This proves the assertion with independent column weights at \(H=3\).
+
+For \(H=n-2\), ranks \(4,5\) are already covered, so assume \(n\ge6\).
+The full sum with empty short mask has quotient \(\gamma/z\), where
+\(\gamma=4n(n+1)/D>1\). Dropping the term for \(j=n-1\) subtracts
+one, giving positivity. The amounts to subtract from the last
+three rows of \eqref{eq:table}, in its order, are
+\(2-as\), \(3-as+(a-u)B\), and \(2-as+(a-u)y\).
+Consequently the three quotients at \(H=n-2\) are
+\begin{align*}
+ L_1&=n-3+as-b/z,\\
+ L_q&=n+a[(n-3)B+s]+uB-d/z,\\
+ L_{12}&=n-3+as-(n-2)az/4-b/z+(a-u)z/4 .
+\end{align*}
+We have \(L_1\ge L_{12}\), since their difference is
+\(((n-3)a+u)z/4>0\), using \(u\ge-g\). Each of \(L_q,L_{12}\)
+has the form \(Az^2+B_1z+C_1-c_1/z\) with \(A,c_1>0\).
+Its second derivative \(2A-2c_1/z^3\) increases, so its first
+derivative first decreases and then increases, or is monotone
+throughout. If the first derivative at \(1\) is negative, the
+minimum on \([\eta,1]\) is at an endpoint. In fact
+\begin{align*}
+ L_q'(1)&=-a-\tfrac54(n-3)a+\tfrac14 f+\tfrac54 g+d<0,\\
+ L_{12}'(1)&=-\tfrac14(n+1)a+\tfrac14(f+g)+b<0 .
+\end{align*}
+Here \(2<a\le13/5\), \(4<f\le143/20\), \(1<g\le7/4\),
+\(b\le4/5\), and \(d\le44/15\).
+At \(z=1\),
+\[
+ L_q(1)=n-(n-3)a/4+g/4-d>0,\qquad
+ L_{12}(1)=(n-3)(1-a/4)+g/4-b>0 .
+\]
+
+At \(z=\eta\), the bounds
+\begin{gather}
+ n-b/\eta\ge11/5,\qquad a(1-(n+2)\eta/4)\ge3/2,\notag\\
+ a(5n-11)\eta/4\le3,\qquad
+ \left(\frac{8n}{3}+\frac{32}9\right)\frac{4n+2}{D}\ge28/5 .
+ \tag{7}\label{eq:cutbounds}
+\end{gather}
+follow by clearing positive denominators and writing \(n=6+m\).
+The respective numerator polynomials have coefficient lists
+\((5,186,1139,30)\), \((4,50,133,8)\), \((24,210,555,1011)\)
+and \((228,1852,200)\) in descending degree, up to positive factors.
+Using \(u\le u_0\), \(u_0-a\le14/5\) and \(\eta\le27/128<1/4\),
+we obtain
+\[
+ L_{12}(\eta)\ge 11/5-3+3/2-(14/5)\eta/4>0.
+\]
+At that endpoint \(B\ge377/512\), \(u=f(1-\eta)-g\ge45/32\),
+so \(uB>1\).
+Also \(d/\eta=(8n/3+32/9)(1-(4n+2)/D)\) and
+\(a(n-2)=2n-1-3/(n-1)\). Substituting into \(L_q\) gives
+\[
+ L_q(\eta)
+ \ge n/3-41/9-3/(n-1)+28/5-3+1\ge4/9.
+\]
+Thus the tall-column groups have strict signs individually. Together
+with the short-board signs from \eqref{eq:table}, this proves
+\eqref{eq:sign} for \(H=n-2\) and completes the decorated-board cases.
+
+\section{Positivity of a Jacobi convolution prefix}
+
+For a single column, the normalized coefficient of its weight
+at a positive Jacobi node is precisely the convolution prefix below.
+The result admits nonnegative decreasing row weights as well.
+
+\begin{theorem}\label{th:prefix}
+Let \(r>0\) be a zero of \(A_n\), \(n\ge2\), and define
+\[
+ S_h(r)=\sum_{j=1}^h\frac{A_j(r)A_{n-j}(r)}{rA_{n-1}(r)}.
+\]
+Then \(S_{n-1}(r)=4n(n+1)/[(n+3)(n+4)(1-r^2)]>0\), and
+\[
+ 0<S_h(r)<S_{n-1}(r)\qquad(1\le h<n-1).
+\]
+\end{theorem}
+
+\begin{proof}
+Put \(C=2n(n+1)/[(n+3)(n+4)]\). The identity for \(K_n\) shows
+that the full sum is \(2C/(1-r^2)\). Reflection under \(j\mapsto n-j\)
+gives \(S_h+S_{n-1-h}=S_{n-1}\). We can therefore take
+\(h\le(n-1)/2\). For the exact midpoint the sum is half the total.
+If \(h=1\), use \(S_1=1\) and \(2C>1\) for \(n\ge4\).
+For the remaining cases write
+\[
+ p=h+1,\qquad q=n-h,\qquad e=q-p>0,\qquad d=n+2=p+q+1 .
+\]
+Use polynomials \(c_0=0,c_1=1\) and the backward recurrence
+\[
+ (n-j)c_{j+1}=(2(n-j)+3)xc_j-(n-j+3)c_{j-1}.
+\]
+By \eqref{eq:jacobi}, \(c_j(r)=A_{n-j}(r)/A_{n-1}(r)\) at all
+nodes, also at the negative and central ones.
+Define \(B(x)=x-(1-x^2)\sum_{j=1}^h A_j(x)c_j(x)/C\).
+Its degree is at most \(2p-1<n\), \(B(1)=1\), and at a positive node
+\[
+ (1-r^2)S_h(r)=C(1-B(r)/r).
+ \tag{8}\label{eq:Bprefix}
+\]
+It suffices to show \(|B(x)|<x\) throughout \(0<x<1\).
+
+\paragraph{Normalization to path polynomials.}
+In the monic variable \(z=2x\), let
+\[
+ g_s=\frac{4s(s+2)}{(2s+1)(2s+3)}
+     =1-\frac3{(2s+1)(2s+3)},\quad
+ \delta_s=g_{n-s}\ (s\ge1),\quad \delta_0=0.
+\]
+Let \(L_0=R_0=1,L_1=R_1=z\), with
+\(L_{s+1}=zL_s-g_sL_{s-1}\) and
+\(R_{s+1}=zR_s-\delta_s R_{s-1}\).
+These are characteristic polynomials of paths with squared edge
+weights \(g_s,\delta_s\). The monic normalizations are
+\(A_j(x)=\beta_j L_j(2x)\), \(c_j(x)=\eta_j R_{j-1}(2x)\) for \(j\ge1\),
+where \(\beta_0=\eta_1=1\) and
+\[
+ \frac{\beta_{j+1}}{\beta_j}=\frac{2j+3}{2(j+3)},\qquad
+ \frac{\eta_{j+1}}{\eta_j}=\frac{2(n-j)+3}{2(n-j)} .
+\]
+Define \(u=p/(2p+1)\), \(v=(q+2)/(2q+3)\),
+\(a=evd/(d+1)\), \(b=eu(d+2)/(d+1)\) and \(c=4(e-1)uv\).
+We claim \(B(x)\) is a positive scalar times \(\Psi(2x)\), with
+\begin{equation}
+ \Psi=(e+1)L_pR_{p-1}+cL_{p-1}R_{p-2}
+       -azL_pR_{p-2}-bzL_{p-1}R_{p-1}.
+ \tag{9}\label{eq:Psi}
+\end{equation}
+
+\paragraph{The prefix identity.}
+Write \(D=1-2xt+t^2\) and \(f=\sqrt D\) with constant coefficient
+one. The first-return equation in the series variable \(t\) gives
+\(f=1-xt+(1-x^2)t^2 A(t)/2\).
+Put \(N=n+4,K=p+1\), and \(T=[t^N] f_{\le K}f\), where
+\(f_{\le K}\) is the degree-\(K\) truncation.
+Writing \(w=1-x^2\), we have
+\[
+ T=\frac w2(A_{n+2}-xA_{n+1})+
+        \frac{w^2}4\sum_{j=0}^h A_jA_{n-j}.
+\]
+At a node, \(A_{n+2}-xA_{n+1}=-(C/2)xA_{n-1}\), so
+\(B=-4T/(Cw A_{n-1})\). This formula also holds at the central node.
+For \(f_m=[t^m] f\), use \(Df'=(t-x)f\) to obtain
+\[
+ \left(f_{\le K}/f\right)'=
+        \big(-(K+1)f_{K+1}t^K+(K-1)f_Kt^{K+1}\big)D^{-3/2}.
+\]
+With \(G_m=[t^m]D^{-3/2}\), integrate coefficientwise and multiply
+by \(D\) to recover \(f_{\le K}f\). The result is
+\[
+ T=\tfrac w2[-(p+2)A_p V_{q+1}+p A_{p-1}V_q],
+ \qquad V_m=\frac{G_m}{N}
+                -\frac{2xG_{m-1}}{N-1}+\frac{G_{m-2}}{N-2}.
+\]
+For \(E_m=[t^m]D^{-1/2}\) we have
+\(G_m=(m+1)(m+2)A_m/2\),
+\(G_m-G_{m-2}=(2m+1)E_m\), and
+\(E_m=G_m-2xG_{m-1}+G_{m-2}\).
+Also \(E_q=((q+2)A_q-qxA_{q-1})/2\) and
+\(E_{q+1}=((q+2)xA_q-qA_{q-1})/2\). These follow by coefficient
+comparison in \(D\) and \eqref{eq:jacobi}. They yield
+\begin{align*}
+ N(N-1)V_{q+1}
+ &=\frac{(d+1)(e+1)q}{2d} A_{q-1}-\frac{e(q+2)}2 xA_q,\\
+ N(N-1)V_q
+ &=\frac{(d+1)(1-e)(q+2)}{2d} A_q+\frac{e(d+2)q}{2d} xA_{q-1}.
+\end{align*}
+Substitute these two expressions into \(T\), divide at nodes by
+\(A_{n-1}\), and use \(A_q/A_{n-1}=c_{p-1}\),
+\(A_{q-1}/A_{n-1}=c_p\). The monic normalizations give
+\[
+ B(x)=\frac{(d+1)q(p+2)}{2d\,n(n+1)}\beta_p\eta_p\,\Psi(2x)
+\]
+at all \(n\) nodes. Both sides have degree at most \(2p-1<n\),
+which proves the identity.
+
+\paragraph{A positive expansion.}
+Put \(M_t=L_tR_{t-1}\) for \(t\ge1\), \(M_0=0\), and
+\(J_t=M_t-M_{t-1}\).
+The latter is the path polynomial obtained by joining the two
+terminal vertices by a unit edge. The connecting-edge matching
+term is exactly \(-M_{t-1}\). For \(t=1\), \(J_1=z\).
+Write \(X_t=L_tR_{t-3}\) for \(t\ge3\), \(X_2=0\), and
+\(Y_t=L_{t-2}R_{t-1}\) for \(t\ge2\). The path recurrences give
+\begin{align*}
+ \Psi&=(e+1-a-b)M_p+cM_{p-1}-a\delta_{p-2}X_p-bg_{p-1}Y_p,\\
+ X_t&=M_{t-1}-g_{t-1}M_{t-2}+\delta_{t-3}X_{t-1},\\
+ Y_t&=M_{t-1}-\delta_{t-2}M_{t-2}+g_{t-2}Y_{t-1},\qquad Y_2=M_1.
+\end{align*}
+The coefficient of \(J_p\) in \(\Psi\) is \(e+1-a-b>0\), since
+\(a+b=e[u+v+(u-v)/(d+1)]<e\).
+Let \(Z_i\) be the coefficient of \(J_i\) in
+\(a\delta_{p-2}X_p+bg_{p-1}Y_p\). Its last coefficient equals
+\(Z_{p-1}=a\delta_{p-2}+bg_{p-1}\le a+b\).
+For \(2\le i\le p-1\), taking neighbouring coefficient differences
+in the two recurrences gives
+\[
+ Z_{i-1}-Z_i=
+ a(\delta_{i-2}-g_i)\prod_{s=i-1}^{p-2}\delta_s
+ -b(\delta_{i-1}-g_{i-1})\prod_{s=i}^{p-1}g_s .
+\]
+In fact at \(t=i+1\) the coefficient differences are precisely
+\(\delta_{i-2}-g_i\) and \(g_{i-1}-\delta_{i-1}\).
+Every later explicit \(M\) term contributes equally to both
+coefficients, giving the products. At \(i=2\) the expression is
+nonpositive since \(\delta_0=0\) and \(\delta_1\ge g_1\).
+For \(i\ge3\), divide the first positive term by the second.
+Substitution of \(g_s\) reduces the ratio to
+\[
+ \frac vu\frac{2i-1}{2i+3}\frac{2n-2i+3}{2n-2i+7}
+          \prod_{s=i}^{p-1}\frac{g_{n-s+1}}{g_s}
+ \ \le\
+ \frac vu\frac p{p+1}
+   \frac{(i+1)(2i-1)}{i(2i+3)}
+   \frac{2n-2i+3}{2n-2i+7}<1 .
+\]
+The product bound uses \(s(s+2)/(s+1)^2\le g_s<1\) and
+telescopes. The first factor is \(v(2p+1)/(p+1)<1\) since \(q>p\).
+Thus \(Z_i\le a+b\) at all indices \(i<p\), so the first \(p-1\)
+coefficients of \(\Psi\) on \(J_i\) are at least
+\[
+ e+1+c-2a-2b=\frac{3(e+1)}{(2p+1)(2q+3)}>0 .
+\]
+
+Write \(\Uc_\ell(z)=U_\ell(z/2)\) for monic Chebyshev
+polynomials of the second kind. For any path whose squared edge
+weights are in \([0,1]\), split each matched-edge factor into
+\(-g=-1+(1-g)\) in the matching expansion of its characteristic
+polynomial. Fixing the disjoint edges contributing \(1-g\) and
+deleting their endpoints leaves a union of unit paths.
+Their polynomial is a product of \(\Uc_j\)'s and has nonnegative
+coefficients in the \(\Uc\) basis by
+\(\Uc_j\Uc_l=\sum_{s=0}^{\min(j,l)}\Uc_{j+l-2s}\).
+This applies to all joined paths \(J_i\).
+It follows that \(B\) is a nonnegative combination of
+\(\Uc_{2l+1}(2x)\), with positive top degree \(2p-1\).
+For \(x=\cos\theta\) and \(0<\theta<\pi/2\),
+\[
+ |\Uc_{2l+1}(2x)|=
+ \frac{|\sin((l+1)2\theta)|}{\sin\theta}
+ \le x\,\Uc_{2l+1}(2).
+\]
+The sine bound is strict for \(l\ge1\), by the triangle
+inequality for the geometric sum with ratio \(e^{4i\theta}\).
+Since \(B(1)=1\), \(|B(x)|<x\). Equation \eqref{eq:Bprefix}
+and reflection finish the proof.
+\end{proof}
+
+\begin{corollary}\label{cor:rowweights}
+If \(w_1\ge\cdots\ge w_{n-1}\ge0\) and \(w_1>0\), then
+\(A_n+\sum_{j=1}^{n-1}w_jF_{n,\{j\}}\) satisfies \eqref{eq:sign}.
+It has \(n\) simple roots in \((-1,1)\).
+\end{corollary}
+At a node, dividing its negative by \(rA_{n-1}(r)\) gives
+\(\sum_{h=1}^{n-1}(w_h-w_{h+1})S_h(r)>0\), with \(w_n=0\).
+A single column of height \(H\) is the special case of constant
+weight through \(H\) and zero weight thereafter.
+In rank four at the smaller positive node the \(j=2\) term of
+\(S_h\) is negative, since \(A_2^2>0\) there and \(rA_3<0\).
+The prefix bound is therefore stronger than an argument that
+could use positive summands.
+
+\section{Open truncations}
+
+The remaining decorated heights are governed by the separate
+partial sums in \eqref{eq:truncated}. The prefix theorem treats the
+first entry. For the others, already forbidding a return at time one
+or two introduces shifted convolutions through \eqref{eq:cut}.
+A bound on each ordered admissible group would establish the
+same outward node signs at the unknown heights. In particular,
+the asymptotic range with nodes approaching \(1\), with both \(H\)
+and \(n-1-H\) growing, calls for a uniform estimate of those
+shifted sums. The interval tests here leave the general nested
+case and Alexandersson's consecutive-rank interlacing question open.
+
+\paragraph{Provenance.}
+Chengyi Fang initiated and directed the work. AI systems developed
+the proofs, wrote the programs and prepared the manuscript under his
+direction. He has not independently verified the proofs. The
+\href{https://github.com/F1Justin/MathLab/releases/tag/schubert-jacobi-v1.0.0}{reproduction archive}
+gives exact rational replays of the group signs and Chebyshev
+identities in finite ranks. The all-rank conclusions use the symbolic
+arguments above.
+
+\begin{thebibliography}{9}\raggedright
+\bibitem{ale}
+P. Alexandersson, \emph{Combinatorial models for \(Z\)-polynomials
+of Schubert matroids}, 2026, unpublished notes. Public account:
+\href{https://www.symmetricfunctions.com/schubertMatroidZ.htm}
+{Symmetric Functions Catalog, \(Z\)-polynomials of Schubert matroids}.
+\bibitem{open}
+P. Alexandersson, \emph{Real-rooted polynomials: open problems},
+\href{https://www.symmetricfunctions.com/realRootedOpenProblems.htm}
+{Symmetric Functions Catalog}, accessed 30 November 2026.
+\bibitem{eb}
+J. N. Eberhardt, \emph{Condensed configurations and valuative
+matroid invariants}, \href{https://arxiv.org/abs/2609.20903}{arXiv:2609.20903}, 2026.
+\bibitem{pxy}
+N. Proudfoot, Y. Xu and B. Young, \emph{The \(Z\)-polynomial of a
+matroid}, Electron. J. Combin. \textbf{25} (2018), Paper 1.26.
+\href{https://arxiv.org/abs/1706.05575}{arXiv:1706.05575}.
+\bibitem{xz}
+M. H. Y. Xie and P. B. Zhang, \emph{Real-rootedness of the
+\(Z\)-polynomials of sparse paving matroids and strict interlacing
+for uniform matroids}, \href{https://arxiv.org/abs/2609.07636}{arXiv:2609.07636}, 2026.
+\end{thebibliography}
+\end{document}

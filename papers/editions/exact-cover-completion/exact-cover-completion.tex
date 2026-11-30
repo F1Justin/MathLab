@@ -1,0 +1,128 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs,longtable,array,calc}
+\newcounter{none}
+\usepackage[a4paper,margin=27mm,top=24mm,bottom=25mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Singleton completion after adjoining one prime},pdfauthor={Chengyi Fang}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{1pt}
+\raggedbottom
+\title{Singleton completion after adjoining one prime}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study a prescribed set of singleton classes in a residue partition of period \(pqr\) with \(p<q<r\) prime. A nonempty set that vanishes at a primitive character and contains no whole coordinate line has a staircase normal form with \(k\) blocks. Its complement is tileable by coordinate lines exactly when \(k=2\). After adjoining another prime and placing the set in one slice, we prove the sharp criterion \(k\le4\). This gives \(4pq-10p-10q+10r\) for the fewest prescribed singletons in an obstruction that survives one lift, for \(p\ge5\). A two-layer certificate verifies the transition between four and five blocks.
+\end{abstract}
+\section{The staircase theorem}\label{the-staircase-theorem}
+
+For \(m=pqr\) with distinct primes \(p<q<r\), identify \(\mathbb Z/m\mathbb Z\) with \(X\times Y\times Z\) by CRT, of sizes \(p,q,r\). A coordinate line varies along the entire corresponding axis. A residue partition with moduli dividing \(m\) has a specified singleton set \(R\) precisely when \(R^c\) can be tiled by disjoint coordinate lines. Every nonsingleton residue class is a product with at least one free coordinate and can be refined into lines without creating singletons.
+
+Call \(R\) balanced if \(\sum_{(x,y,z)\in R}\zeta_p^x\zeta_q^y\zeta_r^z=0\), where \(\zeta_\ell=e^{2\pi i/\ell}\). All lines and the full product have zero sum, so balance is necessary for completion. We impose the additional condition that \(R\) contain no full line, which means that its singleton classes admit no immediate prime contraction.
+
+\textbf{Theorem 1.} A nonempty line-free set is balanced if and only if the axes admit partitions into \(k\) nonempty blocks, for some \(2\le k\le p\), so that the indicator of \(R\) on the block labels is \[
+ T(s,i,j)=[j<i]+[i<s]-[j<s],\qquad 0\le s,i,j<k. \tag{1}
+\] Here \([E]\) is 1 when \(E\) holds and 0 otherwise. The intrinsic number \(k\) is the number of distinct slices on the \(X\)-axis. Such a set admits completion precisely when \(k=2\).
+
+\emph{Classification.} Write \(F_x(y,z)=1_R(x,y,z)\) and \(H_x=\sum_{y,z}F_x(y,z)\zeta_q^y\zeta_r^z\). Since the minimal polynomial of \(\zeta_p\) over \(\mathbb Q(\zeta_{qr})\) is \(1+t+\cdots+t^{p-1}\) by the cyclotomic degree formula, balance is equivalent to all \(H_x\) agreeing. In a slice difference \(D=F_x-F_{x'}\), eliminate the highest \(q\)-th and \(r\)-th powers using the prime root sums. The remaining \((q-1)(r-1)\) products form a basis, so \[
+ D(y,z)-D(y,z_0)-D(y_0,z)+D(y_0,z_0)=0
+\] for \(y_0=q-1,z_0=r-1\). Hence \(D=a(y)+b(z)\) with integral \(a,b\). A nonzero difference depending on only one coordinate would force a full line of ones in one slice. For a nonzero difference both ranges have positive integral width and the widths add. Since the sum takes values in \(\{-1,0,1\}\), both widths are one and the extrema of the sum are \(-1,1\).
+
+Fix a reference slice \(F_0\). Each different slice can now be written as \(F_t-F_0=1_{U_t}(y)+1_{V_t}(z)-1\) with nonempty proper \(U_t,V_t\). Comparing two different slices shows that the differences of their \(U\) and \(V\) indicators both have width one. The \(U\)'s are strictly nested and so are the \(V\)'s. Their orders are opposite, since two inclusions in the same direction would create a difference of absolute value two. Ordering the \(U_t\)'s by increase and taking successive differences (including both ends) partitions \(Y,Z\) into \(k\) nonempty blocks, with \(1_{U_s}=[i<s]\) and \(1_{V_s}=[j\ge s]\). Partition \(X\) by slice type. Since for each \((y,z)\) some slice is zero, \(F_0=[j<i]\). There must be at least two types, since one nonzero type would produce a full \(X\)-line.
+
+Conversely, (1) indicates that \(j\) precedes \(i\) in the list \(s,s+1,\ldots,k-1,0,\ldots,s-1\). Each summand is independent of one coordinate, giving balance. The diagonal \(j=i\) supplies a zero on every \(Y\)- or \(Z\)-line. On an \(X\)-line choose \(s=i\), which places \(i\) first and yields zero. Different rotations of the list give different slices.
+
+\emph{Completion.} Suppose \(R^c\) is tiled. Every direction occurs. If there are, for example, no \(X\)-lines, any \(X\)-slice meeting \(R\) has only parallel tiling lines, since a \(Y\)-line and a \(Z\)-line intersect in that slice. This forces a full line in \(R\). For each pair of different axes, let \(Y_Z\) denote the \(Y\)-values fixed by some \(Z\)-line, and define the other pairs likewise. An \(X\)-line can miss all lines in other directions precisely when its fixed coordinates lie in \((Y\setminus Y_Z)\times(Z\setminus Z_Y)\). It must then be selected, since otherwise it lies entirely in \(R\). Projecting this product gives \(Y_X=Y\setminus Y_Z\), \(Z_X=Z\setminus Z_Y\), and the cyclic relations. Put \(A=X_Z,\ B=Y_X,\ C=Z_Y\). Each is nonempty and proper. The three tiled regions are \[
+ X\times B\times C^c,\quad A^c\times Y\times C,\quad A\times B^c\times Z,
+\] so \(R=(A\times B\times C)\sqcup(A^c\times B^c\times C^c)\). Conversely these three disjoint regions tile the complement of such two opposite boxes. A two-block set in (1) is exactly of that form, and a set with \(k\ge3\) has more than two distinct \(X\)-slices.
+
+\textbf{Theorem 2.} The minimum cardinality for a fixed block count is \[
+ M_k=(k-1)pq-\binom{k}{2}(p+q-r).
+\] In particular \(M_3=2pq-3p-3q+3r\) is the least cardinality of a balanced line-free singleton set that cannot complete when \(p\ge3\). There is no such set when \(p=2\).
+
+\emph{Proof.} The cardinality is linear in each vector of block sizes separately. A minimum exists with all excess above size one in one label of each axis, by minimizing each vector in succession while holding the others fixed. Put \(P=p-k,\ Q=q-k,\ S=r-k\) and denote their chosen labels by \(s,i,j\). In the unit-block product each slice contains \(h=\binom{k}{2}\) ones. The three line counts at the selected labels are \[
+ u_{si}=i-s+k[i<s],\quad v_{ij}=j-i+k[j<i],\quad
+ w_{js}=k-1-j+s-k[j<s].
+\] They sum to \(k-1+kT(s,i,j)\). Expansion gives \[
+ |R|=h(p+q+r-2k)+PQ u_{si}+QS v_{ij}+SP w_{js}+PQS T(s,i,j).
+\] Since \(0\le P\le Q\le S\), the last four terms are at least \(PQ(k-1)\); equality holds at \(s=0,i=j=k-1\), where \(u=k-1\) and \(v=w=T=0\). Simplification gives \(M_k\), and \(M_{k+1}-M_k=pq-k(p+q-r)>0\) for \(k<p\) because \(r>q\). The first possible obstruction is \(k=3\) by Theorem 1. At \(m=105\), consecutive blocks of sizes \((1,1,1),(1,1,3),(1,1,5)\) give slice counts \(7,9,11\), hence 27 singletons.
+
+\section{Adjoining one prime}\label{adjoining-one-prime}
+
+\textbf{Theorem 3.} Let \(R\) be as in Theorem 1 and \(l\) a prime coprime to \(m\). The set \(\{0\}\times R\) in \(\mathbb Z/l\mathbb Z\times\mathbb Z/m\mathbb Z\) is the singleton set of an exact partition of period \(lm\) if and only if \(k\le4\).
+
+A line tiling restricts to any product of nonempty coordinate subsets by discarding empty intersections and shortening the free coordinate of each remaining line. Taking one representative per block, and slice 0 and one other slice on the new axis, reduces necessity to a binary axis and all block sizes one. Conversely the preimage of a line under a product of coordinate surjections is a disjoint union of full parallel lines. Pull back by the block maps and the binary layer map sending 0 to 0 and all other layers to 1. This proves equivalence. Any \(k\ge5\) case also restricts to \(k=5\) by retaining labels \(0,1,2,3,4\) in all three base coordinates, as (1) has the same formula under this restriction.
+
+For \(k=2\), tile the complement by Theorem 1 in layer 0 and tile layer 1 fully. The following table handles \(k=3,4\). For each line, the table gives the pair of fixed base coordinates in their original order. Within layer \(e\), let \(U_e\) be the union of the listed lines. The lines are pairwise disjoint within each layer and \(U_1=U_0\sqcup R\) in the base cube. Use all lines in the new direction over \(U_1^c\). This covers the rest of both layers exactly.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2353}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2353}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1765}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1765}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.1765}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedleft
+\(k\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Layer
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Free \(s\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Free \(i\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Free \(j\)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+3 & 0 & --- & \((1,0)\) & \((2,2)\) \\
+3 & 1 & \((1,0)\), \((2,0)\), \((2,1)\) & \((2,2)\) & \((1,0)\) \\
+4 & 0 & \((3,3)\) & \((1,0)\) & \((2,2)\) \\
+4 & 1 & \((1,0)\), \((2,0)\), \((2,1)\) & \((2,2)\), \((2,3)\), \((3,3)\) & \((0,3)\), \((1,0)\), \((1,3)\) \\
+\end{longtable}
+}
+
+The binary grid uses 19 lines for \(k=3\) and 40 for \(k=4\). The 27-point obstruction at 105 therefore completes at 210, where this certificate expands to 69 lines covering precisely its 183-point complement.
+
+\subsection{The five-block obstruction}\label{the-five-block-obstruction}
+
+For \(k=5\), in layer 0 a full base line avoids \(R\) exactly when its fixed coordinates satisfy \(i=j\) for a line free in \(s\), \(j=s-1\bmod 5\) for a line free in \(i\), or \(i=s\) for a line free in \(j\). These conditions follow immediately from the cyclic-order description of (1). Thus for every base point \((s,i,j)\) with \(T=0\) failing all three conditions, the line crossing both layers at that point is forced. There are 15 such points. Delete these lines. The layer-0 point \((0,0,0,1)\) then has just two possible lines. Each column below follows one choice, starting with the branch line, and ending with a point that has no line. In all tuples use coordinate order \((e,s,i,j)\). A line tuple gives its free coordinate index \(0,1,2,3\) followed by the fixed coordinates in their original order. Intermediate pairs give an uncovered point and its unique available line. Each can be checked by trying the four lines through that point and retaining those wholly available.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Point & Line in first branch & Point & Line in second branch \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\((0,0,0,1)\) & \((0,0,0,1)\) & \((0,0,0,1)\) & \((3,0,0,0)\) \\
+\((0,0,0,2)\) & \((0,0,0,2)\) & \((0,0,1,4)\) & \((0,0,1,4)\) \\
+\((0,0,0,3)\) & \((0,0,0,3)\) & \((0,0,2,4)\) & \((0,0,2,4)\) \\
+\((1,0,2,1)\) & \((1,1,2,1)\) & \((0,0,3,4)\) & \((0,0,3,4)\) \\
+\((1,0,4,1)\) & \((3,1,0,4)\) & \((0,2,0,0)\) & \((0,2,0,0)\) \\
+\((1,0,1,0)\) & \((1,1,1,0)\) & \((0,3,0,0)\) & \((0,3,0,0)\) \\
+\((1,0,2,0)\) & \((1,1,2,0)\) & \((0,4,0,0)\) & \((0,4,0,0)\) \\
+\((0,1,2,0)\) & \((2,0,1,0)\) & \((1,0,0,2)\) & \((3,1,0,0)\) \\
+\((1,1,3,0)\) & none & \((1,0,3,0)\) & none \\
+\end{longtable}
+}
+
+Both branches contradict completion. Together with the product restrictions this finishes Theorem 3. For \(p\ge5\), Theorem 2 now gives \(M_5=4pq-10p-10q+10r\) as the least size of an obstruction that survives a single-layer lift. The smallest such base period is \(385=5\cdot7\cdot11\), with 130 prescribed points. These points still fail to complete in one layer at modulus 770.
+
+\section{Literature and proof scope}\label{literature-and-proof-scope}
+
+Lam and Leung's Lower Bound Theorem 4.8 gives \(p(q-1)+r-q=M_2\) for the least asymmetric minimal vanishing sums in this setting. Their equality case is an opposite-box instance. The statement concerns minimal vanishing sums. Theorems 1--3 concern all binary line-free vanishing sets and complement completion, with no inclusion-minimality assumption. Coppersmith and Steinberger's cyclotomic arrays and the equivalent integer fiber representation in Łaba and Londner place (1) in a broader algebraic setting. The latter study factorizations by translates, while the partition here permits several line directions and sizes in one complement. \href{https://arxiv.org/abs/math/9511209}{Lam--Leung, 2000} · \href{https://doi.org/10.5281/zenodo.8275405}{Coppersmith--Steinberger, 2006} · \href{https://doi.org/10.1017/fmp.2022.8}{Łaba--Londner, 2022}
+
+For reduction by prime splitting, Schnabel's Theorem A treats a divisibility-maximal modulus with at most two prime factors. Korec studies general irreducibility of disjoint systems and reports a complete classification for common modulus \(pqr\) in a separate paper (Acta Math. Univ. Comenian. 46--47, 75--81). The two-box completion lemma is closely related to this classical direction. Indeed the displayed partition into lines and a line-free singleton set is irreducible: no singleton line can merge, and every coordinate plane meets the singleton set, so no plane can merge from a parallel-line partition. The 1985 full text was not located in this review. We include the two-box result to derive the base obstruction within the same notation. The new question here is completion after adjoining one prime, together with the minimum size of an obstruction that survives that operation. The staircase normal form gives the reduction to a finite block problem. \href{https://matwbn.icm.edu.pl/ksiazki/aa/aa44/aa4448.pdf}{Korec, 1984 paper} · \href{https://dml.cz/manakin/handle/10338.dmlcz/106311}{Korec, contemporary summary} · \href{https://math.colgate.edu/~integers/p34/p34.pdf}{Schnabel, 2015}
+
+The \href{https://github.com/F1Justin/MathLab/releases/tag/exact-cover-completion-v1.0.0}{reproduction archive} includes both positive witnesses and a standalone Lean proof of the finite five-block obstruction. The Lean result checks the two branches and their soundness. The staircase normal form, extremum and passage between product grids use the written proofs.
+
+Chengyi Fang initiated and directed the project. AI systems developed the arguments, wrote the verification programs and prepared the manuscript under his direction. He has not independently verified the proofs.
+\end{document}

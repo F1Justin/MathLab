@@ -5,7 +5,7 @@
 \usepackage{xcolor}
 \usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
 \interdisplaylinepenalty=2500
-\hypersetup{pdftitle={Support width in symmetric Wiener--Turan approximation},pdfauthor={MathLab working manuscript}}
+\hypersetup{pdftitle={Support width in symmetric Wiener--Turan approximation},pdfauthor={Chengyi Fang}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{corollary}[theorem]{Corollary}
@@ -19,7 +19,7 @@
 \DeclareMathOperator{\dist}{dist}
 \DeclareMathOperator{\ord}{ord}
 \title{Support width in symmetric Wiener--Tur\'an approximation}
-\author{MathLab working manuscript}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
 \date{30 November 2026}
 \begin{document}
 \maketitle
@@ -459,7 +459,7 @@ The exponential coefficient estimates in the commensurate case use partial fract
 The Pell bound concerns a globally prescribed autocorrelation, so it applies to every full WT output approximating that profile. For nonnegative convolution squares of mass one, \(\|V*V-A\|_1\le4s\|V*V-A\|_\infty\), by integrating twice the positive part of \(A-V*V\) on the support of \(A\). Thus the same order of width lower bound applies even with only the global uniform autocorrelation error specified. The Pell upper construction applies to the signed autocorrelation error with both WT inequalities dropped. A matching full-WT upper rate for this input is open.
 
 \paragraph{Reproduction.}
-The accompanying Python script uses rational arithmetic to replay the seven-cell pole orders and energies, the two-cell edge identity and its limiting energy, finite instances of the coefficient-positive completion, and the Pell recurrence. John Akwei independently implemented a FLINT checker for the finite signed single-window certificate in \cite[\S4]{fang} and published it under the MIT license \cite{akwei-discussion}. That certificate and its independent replay concern a finite witness. The width estimates in this paper are analytic and currently outside the scope of the earlier Lean formalization.
+The \href{https://github.com/F1Justin/MathLab/releases/tag/wt-width-v1.0.0}{accompanying Python script} uses rational arithmetic to replay the seven-cell pole orders and energies, the two-cell edge identity and its limiting energy, finite instances of the coefficient-positive completion, and the Pell recurrence. John Akwei independently implemented a FLINT checker for the finite signed single-window certificate in \cite[\S4]{fang} and published it under the MIT license \cite{akwei-discussion}. That certificate and its independent replay concern a finite witness. The width estimates in this paper are analytic and currently outside the scope of the earlier Lean formalization.
 
 \paragraph{Contributions.}
 Chengyi Fang initiated and directed the project and prepared its dissemination. AI systems developed the arguments and wrote and ran the arithmetic checks under his direction. Chengyi Fang has not independently verified the proofs. Akwei's external checker and his suggestion for the near-optimal argument are credited above.

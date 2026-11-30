@@ -1,5 +1,9 @@
 # Exact covering deficits and exclusive residue classes for divisor families
 
-[Manuscript](ternary-tower.pdf) · [LaTeX source](odd-coverings-source.zip) · [Proof and reproduction materials](odd-coverings-reproduction.zip) · [File checksums](SHA256SUMS)
+[Manuscript](ternary-tower.pdf) · [LaTeX source](odd-coverings-source.zip) · [Reproduction archive](odd-coverings-reproduction.zip) · [Checksums](SHA256SUMS)
 
-The reproduction archive contains instructions, mathematical inputs and the exact verification programs. To rebuild the PDF, extract the source archive and run `pdflatex ternary-tower.tex` twice. Original text is CC BY 4.0 and original software is MIT-licensed. [Citation metadata](CITATION.cff)
+Version 2 retains the all-height result for two outer primes and the divisor-closed exclusivity criterion. The new theorems give exact minima with three and four outer primes. Lean verifies the earlier prefix and cycle implications. The higher-layer reductions and global bounds are written proofs.
+
+Run `python3 prefix_minimum.py`, `python3 cover_cycles.py`, `python3 verify-odd-covers.py`, `python3 verify-odd-height-four.py` and `python3 verify_deficits.py` from the archive root. The height-four script uses NumPy. The smaller height-four CRT example checks attainment at primes below the range of the global lower bound. The Lean file and toolchain concern the version 1 cycle argument.
+
+[Hexagon version 1](https://hexagonmath.org/abs/2611.01337v1) · [Zenodo version 1](https://doi.org/10.5281/zenodo.24644420) · [Citation metadata](CITATION.cff)

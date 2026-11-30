@@ -1,0 +1,9 @@
+{
+  "source_task": "phase5_runners_0001",
+  "scope": "exact finite inequalities of the near-synchronous core proof, not a search over arbitrary 58-runner instances",
+  "maximum_prime_cofactor_bound": "7315/389",
+  "cofactor_bound_49": "10089/727",
+  "cofactor_bound_55": "177/8",
+  "phase_radius": "4/9735",
+  "checked_utc": "2026-11-30T10:11:52.079763+00:00"
+}

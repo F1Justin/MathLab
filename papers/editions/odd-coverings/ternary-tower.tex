@@ -2,6 +2,10 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs}
 \usepackage[a4paper,margin=25mm,top=21mm,bottom=23mm]{geometry}
+\usepackage{longtable,array,calc}
+\newcounter{none}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\raggedbottom
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={Exact covering deficits and exclusive residue classes for divisor families},pdfauthor={Chengyi Fang}}
 \setlength{\emergencystretch}{1em}
@@ -12,19 +16,20 @@
 \newcommand{\Z}{\mathbb Z}
 \title{Exact covering deficits and exclusive residue classes\\for divisor families}
 \author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
-\date{29 November 2026}
+\date{30 November 2026 \\ \small Version 2}
 \begin{document}
 \maketitle
 \begin{abstract}
-Choose one congruence class for each nonunit divisor of \(3^a q r\),
-where \(q,r\ge5\) are distinct primes. We determine the minimum number
-of missed residues for every \(a\ge1\). The excess above the signed
-independence-polynomial count is zero at height one, three at height two
-and \(4\cdot3^{a-2}\) thereafter. The first three ternary digits force
-the entire excess, and an explicit assignment attains it at every height.
-More generally, for a family closed under nonunit divisors, we characterize
-when all pairs with noncoprime moduli can be separated simultaneously.
-A cycle on each prime support gives an optimizer whenever the criterion holds.
+Choose one congruence class for each nonunit divisor of \(N\) and
+minimize the number of missed residues. For \(N=3^hqr\) with distinct
+primes \(q,r\ge5\), we obtain the exact minimum at every height \(h\).
+For \(N=3^hpqr\) with three distinct outer primes, we give exact
+formulas for \(h=1,2,3,4\) in explicit ranges. For
+\(N=3p_1p_2p_3p_4\) with four distinct outer primes at least \(5\),
+two different singleton layouts give the optimum in complementary
+regimes. A marked cycle on the outer supports reduces the latter
+problems to assignments of ternary prefixes. We also characterize
+exclusivity for divisor-closed lists of moduli.
 \end{abstract}
 
 \section{The extremal function}
@@ -178,7 +183,218 @@ when this family loses exclusivity at the repeated prime 3.
 The qualifications on the use of the Bell expression in general covering
 problems are discussed by Gokalp \cite{gokalp}.
 
+Write \(B(N)\) for the sum of \(N/\prod_{d\in J}d\) over all sets \(J\) of pairwise coprime nonunit divisors of \(N\), with weight \((-1)^{|J|}\). \#\# Formulas for three and four outer primes
+
+\textbf{Theorem 3.} Let \(5\le p<q<r\) be primes, put \(P=pqr,\ Q=pq+pr+qr\), and write \(t_1=p-1,\ t_2=q-1,\ t_3=r-1,\ T=t_1+t_2+t_3\). The following are exact minima in the indicated ranges.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lrll@{}}
+\toprule\noalign{}
+\(N\) & Proved for \(p\ge\) & \(u(N)\) & \(u(N)-B(N)\) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(3P\) & 5 & \(2P-3Q+2p+q+r+3\) & \(t_1\) \\
+\(9P\) & 5 & \(5P-9Q+8p+7q+7r+9\) & \(3(T+2)+t_1\) \\
+\(27P\) & 37 & \(14P-27Q+26p+25q+25r+27\) & \(12(T+2)+t_1\) \\
+\(81P\) & 151 & \(41P-81Q+82p+76q+76r+79\) & \(36(T+2)+6t_1\) \\
+\end{longtable}
+}
+
+\textbf{Theorem 4.} Let \(5\le p_1<p_2<p_3<p_4\) be primes, let \(N=3p_1p_2p_3p_4\), and put \((a,b,c,d)=(p_1-1,p_2-1,p_3-1,p_4-1)\). Then \[
+ u(N)-B(N)=\min\{a(b+c+d)+2a-3,\ ad+bc+2a+b+c-2\}.
+\] In the first branch the optimizing singleton split isolates index 1. In the second it groups the indices as \(14\mid23\). The first branch applies when \((b-a+1)(c-a+1)>a(a-2)\), and the second when the inequality reverses. Equality is excluded by parity.
+
+\section{Exact reduction to prefixes}\label{exact-reduction-to-prefixes}
+
+Digit boxes for residue classes go back to Berger, Felzenbaum and Fraenkel. In the preceding sections, ordering each prime support as a cycle gave a necessary and sufficient test for an exclusive choice for any divisor-closed family: at \(p_i\), the required alphabet has size \(1+\deg(i)\), where adjacency means appearing in a common modulus. Equality to \(p_i\) only allows exponent one. For the full divisor lists in Theorems 3 and 4 this test fails at 3, which has at least three neighbours. We separate the outer coordinates in each live leaf and count the remaining intersections of classes with disjoint outer supports. \href{https://doi.org/10.4064/aa-48-1-73-79}{Berger--Felzenbaum--Fraenkel} · \href{https://hexagonmath.org/pdf/2611.01337v1}{Version 1}
+
+Let \(I=\{1,\ldots,m\}\) enumerate outer primes \(p_i\), and fix a schedule of ternary prefixes for the classes of each exponent \(e\in\{0,\ldots,h\}\) and outer support \(S\subseteq I\). The word at exponent zero is empty, with \(S\ne\varnothing\) for that exponent. At \(e>0\) the empty support gives a pure cylinder that removes the whole outer grid on its leaves. A leaf outside the union \(C\) of the pure cylinders is live. Write \(P_S=\prod_{i\in S}p_i\).
+
+\textbf{Prefix lemma.} For each nonempty \(S\), let \(b_S\) be the maximum number of its positive-exponent copies active at a live leaf, or zero if there are none. Set \[
+ c_{ij}=\max\{b_S:\max S=i,\ \min S=j\}\qquad(1\le j\le i\le m)
+\] with empty maximum zero. Suppose \(p_i\ge m+\sum_{j\le i}c_{ij}\) for all \(i\), with strict inequality for at least one index. Then a common choice of outer digits minimizes the missed count at every live leaf simultaneously. In each leaf its missed density is the signed independence polynomial of the graph joining active copies with intersecting outer supports, with weight \(P_S^{-1}\) at support \(S\).
+
+\emph{Proof.} Encode each support by its increasing cycle. At coordinate \(i\) use the label for its successor, with \(m\) unmarked labels. For each fixed \(S\), color the positive-level copies whose cylinders meet the live set by at most \(b_S\) colors so that copies meeting on a live leaf differ. Process increasing word lengths and choose a color distinct from every ancestor. These ancestors plus the current copy are all active on some live leaf of the current cylinder, so a color is available. Replace the label at \(\max S=i\) by a marked label recording the successor \(j=\min S\) and that color. The \(c_{ij}\) marks are shared across supports with this same \(i,j\). Copies with no live occurrence may use any labels.
+
+If two active copies agree on their shared coordinates, their decoded successors preserve the nonempty common part, which must be an entire orbit for each cycle. The supports are then equal, and different copies on that support disagree at its maximum. Thus all graph edges are separated. A spare point avoids every active copy: pick a spare digit at the index with strict inequality, and take the unmarked label for that index as successor elsewhere. A support through the spare coordinate misses there, and any other support cannot use that successor.
+
+For an active subfamily \(A\), write \(Z(A)\) for the signed independence polynomial with these weights. Inclusion--exclusion evaluates it as the actual missed density of the constructed digits, since mutually disjoint supports give independent events by CRT. It is positive by the spare point. For arbitrary digits and their missed density \(H\), take \(f\in A\) and let \(D\subseteq A\setminus\{f\}\) consist of the nonneighbours of \(f\). Independence from the entire family on \(D\) gives \[
+ H(A)\ge H(A\setminus\{f\})-P_{S_f}^{-1}H(D),\qquad
+ Z(A)=Z(A\setminus\{f\})-P_{S_f}^{-1}Z(D).
+\] Induction on family size proves \(H(A)/H(A\setminus\{f\})\ge Z(A)/Z(A\setminus\{f\})>0\): multiply the smaller-family inequalities from \(D\) to \(A\setminus\{f\}\) and substitute. Multiplication from the empty family gives \(H(A)\ge Z(A)\). This is the positive-region Shearer comparison applied separately at every live leaf, where one construction attains all comparisons. \href{https://www.math.stonybrook.edu/~rdhough/covering_restricted.pdf}{Shearer comparison in Hough--Nielsen, Appendix C} · \href{https://michaelschroeder.ai/research/Erdos278/companion}{Schroeder, Erdős 278}
+
+Taking \(c_{ij}=h\) gives an immediate sufficient palette \(m+hi\) at coordinate \(i\). This works uniformly for Theorems 3 and 4, with a spare at the largest outer prime. When mixed levels are disjoint on live leaves, one mark per successor suffices at arbitrary height. The unmarked case recovers the outer part of the phase-three cycle construction.
+
+For \(R\subseteq I\), let \(U(R)\) be the missed count from the base copies on nonempty supports in \(R\). Explicitly \[
+ U(R)=\sum_{J\subseteq R}\beta_{|J|}P_{R\setminus J},\qquad
+ \beta_j=\sum_{\pi\text{ partition of a }j\text{-set}}(-1)^{|\pi|}.
+\] The first values are \(U(\varnothing)=1,\ U(i)=t_i,\ U(ij)=t_it_j-1\), and \(U(123)=t_1t_2t_3-T-1=P-Q+1\). For \(n=3^h,\ M=(n-1)/2,\ L=n-M\), sorting the coprime subfamilies by their unique possible ternary modulus gives \[
+ B(N)=L U(I)-M\sum_{\varnothing\ne S\subseteq I}U(I\setminus S). \tag{2}
+\] At a live leaf, let \(D_S^e\) be the extra outer class restricted to the base-missed grid. Its size is \(U(I\setminus S)\). Intersecting classes on a family of extra supports gives zero unless the supports are pairwise disjoint, in which case the size is \(U\) on the complementary support. This follows because a base constraint meeting a fixed extra support is incompatible with it, and the other base constraints only affect free coordinates. Put \(F(x)=\sum |D_S^e|-|\bigcup D_S^e|\) at a live leaf \(x\), summing active copies. It is nonnegative and adding a copy increases it by its intersection with the previous union.
+
+For fixed prefixes \(Q_{e,S}\) the minimum missed count is \(B(N)+D\), where \[
+ D=(M-|C|)U(I)+
+ \sum_{e>0,S\ne\varnothing}|Q_{e,S}\cap C|\,U(I\setminus S)
+ +\sum_{x\notin C}F(x). \tag{3}
+\] This counts pure overlap, removal of mixed incidences in dead leaves, and redundancy in live leaves. For \(m=3\), with \(n_i(x)\) the singleton loads and \(b_{jk}(x)\) the doubleton loads, inclusion--exclusion gives \[
+ F(x)=\sum_{i<j}t_k n_i(x)n_j(x)+\sum_i n_i(x)b_{jk}(x)-n_1(x)n_2(x)n_3(x), \tag{4}
+\] where each \(k\), or \(\{j,k\}\), is complementary to the displayed indices. In particular a doubleton cylinder \(Q\) complementary to \(i\) has charge \[
+ g_i(Q)=t_i|Q\cap C|+\sum_{x\in Q\setminus C}n_i(x), \tag{5}
+\] independent of all other doubleton positions. Full outer-support copies incur only dead-leaf charges.
+
+\section{Three outer primes}\label{three-outer-primes}
+
+All words below put the least significant digit first, and \([w]\) denotes the cylinder with prefix \(w\).
+
+\subsection{Heights one and two}\label{heights-one-and-two}
+
+At height one move any dead extra copy into a live branch, which cannot lose coverage. Three singleton supports use two live branches, so two must meet at a charge of at least \(t_1\). Put the supports containing 1 in one branch and all others in the second. The only pair of disjoint supports in the same branch is \(\{2\},\{3\}\), attaining \(t_1\).
+
+At height two the pure cylinders can be made disjoint, since a pure length-two cylinder in the dead branch is redundant. There are now a long branch of three live leaves and a short branch of two live leaves and one dead leaf. Mixed copies wholly in \(C\) can be moved to meet live leaves without losing coverage. A level-two doubleton can avoid its complementary singleton, whose two copies occupy at most four live leaves. Every level-one doubleton may be placed in the long branch, where its charge is at most four, while the short branch charges \(t_i\ge4\) even before redundancy. The full support is also optimized in the long branch. The resulting level-one totals \(D_0\) for all singleton placements, evaluated from (3)--(4), are
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}ll@{}}
+\toprule\noalign{}
+Singleton indices in the short branch & \(D_0\) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+None & \(3(T+2)\) \\
+\(i\) & \(t_jt_k+5+3t_i\) \\
+\(j,k\) & \(t_i(t_j+t_k)+2t_i+1\) \\
+All & \(\sum_{i<j}t_it_j+2T-5\) \\
+\end{longtable}
+}
+
+In the first row the next singleton in the long branch must meet a different index; if all next singletons go into the short branch, two share a leaf. Both alternatives add at least \(t_1\). This is attained by putting all level-one mixed copies in the long branch and using the height-one split across the two short live leaves at level two. Denote its charge by \(D_*=3(T+2)+t_1\).
+
+For two short, the difference \(D_0-D_*\) equals \((t_i-3)(t_j+t_k)-t_i-5-t_1>0\). If \(t_i=4\) then \(t_j+t_k\ge16\); otherwise \(t_i\ge6\), \(t_j+t_k\ge10\), \(t_1\le t_i\). For all short the difference is \(\sum_{i<j}t_it_j-T-11-t_1>0\) since \(t_it_j\ge2(t_i+t_j)\). With one short put \(z=t_i,\ x=t_j\le y=t_k\). Then \(D_*-D_0=3(x+y)+1+t_1-xy\). If \(x\ge6\) it is at most \(13-(x-3)(y-4)<0\) since \(y\ge10\). Otherwise \(x=4\) and it equals \(17-y\). The two level-two copies of the long singleton indices pay at least \(\min(y,z)+\min(4,z)\) because each meets a level-one singleton in either branch. This suffices for \(y\ge10\). In the remaining case \(x=4,y=6,z\ge10\), the bound is ten and the deficit eleven. A next long-index singleton in the long branch pays \(z\) instead of six or four. If both use the same short leaf, the second also meets the first, paying at least \(z\). Otherwise they pay six and four in different short leaves, and the next copy of the short index meets another index wherever placed. These are incremental redundancy charges, so earlier triple intersections cause no overcount.
+
+\subsection{Height three}\label{height-three}
+
+Take pure words \(0,20,220\) and put all mixed supports at words \(1,21\) at the first two levels. At level three use \(221\) for supports containing 1 and \(222\) for the others. This gives \(D_*=12(T+2)+t_1\) by (4).
+
+Assume \(p\ge37\) and work at a minimizer. Intersecting pure cylinders cost at least \(U(I)>37t_3+24\ge D_*\). A singleton cylinder for 1 or 2 meeting \(C\) costs at least \(t_1t_3-1\). For \(p>37\), this exceeds \(37t_3+24\); for \(p=37\), \[
+ t_1t_3-1-D_*=24t_3-12t_2-493\ge12t_3-493>0
+\] using \(t_3\ge42\). Hence the pure cylinders are disjoint and the first two singleton systems meet only live leaves. Call such cylinders clean. A clean level-one cylinder forces the two deeper pure cylinders (lengths two and three) into the other branch. Relabeling within the ternary tree gives the stated pure words, with live regions \(A=[1]\), \(L'=[21]\), \(R=\{221,222\}\).
+
+For a clean singleton system \(i\) write \(E_i\) for its length-two cylinder, \(z_i\) for its last leaf, \(\delta_i=[E_i\subseteq A]\), \(m_i=1_A+1_{E_i}\), and \(n_i=m_i+1_{\{z_i\}}\). Inner products sum over live leaves. Then \[
+ \langle m_i,m_j\rangle=9+3(\delta_i+\delta_j+[E_i=E_j])\ge12. \tag{6}
+\] If neither \(E_i\) nor \(E_j\) is in \(A\), both equal \(L'\). In particular \(q_{12}=\langle n_1,n_2\rangle\ge12\). Even if index 3 is not clean, the negative term of (4) is at most \(3q_{12}\) in absolute value. A dirty singleton 3 therefore gives \[
+ D\ge t_1t_2-1+12(t_3-3)>D_*.
+\] The difference is \((t_1-12)t_2-13t_1-61\ge t_1^2-25t_1-61>0\). All singleton cylinders are clean.
+
+Put \(K=\sum_{i<j}(q_{ij}-12)\) and \(W=\sum_x n_1n_2n_3\). If two \(E_i\)'s are in \(A\), then \(K\ge3\) by (6). Otherwise all three base dot products are 12. Placing a last leaf on \(A\cup L'\) meets another base load. If all three are in \(R\), two coincide. Thus \(K\ge1\). More explicitly the excess of each dot product over its base value is \[
+ m_j(z_i)+m_i(z_j)+[z_i=z_j].
+\] For each singleton load \(\sum_x n_i^3\le 9-3+2\cdot2^3+3^3=49\), by nesting indicator sets of sizes \(9,3,1\). Hölder gives \(W\le49\). At \(K=1,2\) at most one \(E_i\) goes into \(A\), and the base triple product has sum 12. Every new triple uses at least two new pair incidences. At \(K=1\) there is none; at \(K=2\) there is at most one because a triple with two last-level copies uses three new incidences, and a triple with one last-level copy is determined by its two new incidences. Consequently \(W=12\) at \(K=1\) and \(W\le13\) at \(K=2\).
+
+Each doubleton can choose a clean word at each level, charging at most \(\sum_x n_i=13<t_i\), the least price of a dirty choice. Its first two clean levels together cost at least \(9+3\delta_i+3(1-\delta_i)=12\) by (5): the first uses \(A\), and for \(\delta_i=0\) the second lies entirely under \(m_i\). The aggregate charge is at least 36. Now (3)--(4) give \[
+ D\ge12T+Kt_1+36-W.
+\] For \(K\ge3\) this strictly exceeds \(D_*\) by \(2t_1>37\). For \(K=2\) it exceeds \(D_*\) by \(t_1-1>0\). For \(K=1\) it is exactly \(D_*\), which proves optimality of the witness.
+
+\subsection{Height four}\label{height-four}
+
+Use the pure words \(0,20,220,2220\) and the mixed words in this table.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lllll@{}}
+\toprule\noalign{}
+Outer support & Level 1 & Level 2 & Level 3 & Level 4 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(1\) & \(1\) & \(10\) & \(221\) & \(2210\) \\
+\(2\) & \(1\) & \(21\) & \(210\) & \(2221\) \\
+\(3\) & \(1\) & \(21\) & \(211\) & \(2222\) \\
+\(12,13\) & \(1\) & \(11\) & \(221\) & \(2210\) \\
+\(23\) & \(1\) & \(21\) & \(210\) & \(2100\) \\
+\(123\) & \(1\) & \(10\) & \(100\) & \(1000\) \\
+\end{longtable}
+}
+
+All mixed cylinders are clean. On \(A=[1]\) the loads are \(1+1_{[10]},1,1\); on \(B'=[21]\) they are \(0,1+1_{[210]},1+1_{[211]}\). On the other live leaves their supports are disjoint. Thus \(q_{12}=q_{13}=36,\ q_{23}=42,\ W=36\), and the doubleton charge is \(36+(27+9)+(27+9)=108\). This gives \(D_*=36(T+2)+6t_1\).
+
+Let \(p\ge151\). Here \(D_*\le114t_3+72\), below \(U(I)\) and below \(t_1t_3-1\). This forces disjoint pure cylinders and clean singletons for 1 and 2. Normalize the first two pure words to \(0,20\), so \(A=[1]\) is necessarily clean. At most one level-two cylinder outside \(A\) is clean because the pure level-three cylinder dirties \([21]\) or \([22]\). The first two singleton levels therefore give \(q_{12}\ge36\): the length-one overlaps contribute 27 and the length-two terms at least nine, either through a cylinder inside \(A\) or the common clean cylinder outside. Since \(W\le4q_{12}\) always, a dirty singleton 3 would give \[
+ D\ge t_1t_2-1+36(t_3-4)>D_*.
+\] Here the difference is \((t_1-36)t_2-42t_1-217\ge t_1^2-78t_1-217>0\). All singletons are clean.
+
+For each \(i\), \(\sum_x n_i^3\le18+6\cdot2^3+2\cdot3^3+4^3=184\), by nesting cylinder indicators of sizes \(27,9,3,1\). Hence \(W\le184\). For each complementary index \(i\), the doubleton charge is at least 36. When the level-two singleton cylinder lies inside \(A\), its complementary level-one cylinder already charges 36 if clean. Otherwise the singleton level-two cylinder is the unique clean choice outside \(A\), and any clean doubleton choices at levels one and two together charge at least \(27+9\). Each dirty choice costs at least \(t_i\ge150\) and obeys these lower bounds. Writing \(K=\sum_{i<j}(q_{ij}-36)\), we have \(D\ge36T+Kt_1+108-184\), which exceeds \(D_*\) for \(K\ge7\). It remains to classify \(K\le6\).
+
+Let \(E_i\) denote the singleton length-two cylinders, and \(g_i=1_A+1_{E_i}\). Their base dot product is \(27+9([E_i\subset A]+[E_j\subset A]+[E_i=E_j])\). At most one \(E_i\) lies in \(A\), because two in \(A\) would contribute at least nine to \(K\). Thus there is a unique clean level-two cylinder outside \(A\), call it \(B'=[21]\), and the last two pure words lie in \([22]\). The remaining live region \(R\) outside \(A\cup B'\) consists of exactly one full length-three cylinder \(L'\) and two further leaves \(Y\): one child of \([22]\) is pure and another loses its length-four leaf.
+
+Write \(M_i\) for the singleton length-three cylinder, \(z_i\) for its last leaf, and \(h_i=1_{M_i}+1_{\{z_i\}}\). All base dot products are now 36. Thus \[
+ K=\sum_i\left\langle h_i,\sum_{j\ne i}g_j\right\rangle+\sum_{i<j}\langle h_i,h_j\rangle. \tag{7}
+\] If all \(E_i=B'\), each \(M_i\) outside \(R\) costs six. Two such cylinders exceed the budget. With exactly one, the other two coincide on \(L'\), adding three; with none, the three pairwise overlaps add nine. So precisely one inner index \(i\) has \(E_i\subset A\), and the other indices \(j,k\) have \(E_j=E_k=B'\).
+
+If \(M_i\) were outside \(R\), it would cost six. Either other cylinder outside \(R\) adds positive cost, and when both lie in \(R\) they coincide. Hence \(M_i=L'\). Now \(M_j,M_k\) each cost at least three, either by meeting \(M_i\) on \(L'\) or by meeting the other's base load, with equality for an outside cylinder only inside \(B'\). This exhausts the budget, so every term involving a last leaf vanishes and \(M_j,M_k\) are disjoint. The \(z_i\)'s are distinct and in \(R\), and each avoids every other index's \(M\) cylinder. If one of \(M_j,M_k\) equaled \(L'\), all three last leaves would be forced into the two leaves of \(Y\). Thus \(M_j,M_k\) are distinct children of \(B'\), \(z_i\in L'\), and \(\{z_j,z_k\}=Y\). All six excess units lie in \(q_{jk}\), and only \(A\) contributes to the triple product, giving \(W=36\). The aggregate doubleton bound 108 now proves \(D\ge36T+6t_i+72\ge D_*\). This proves the fourth row after substituting (2).
+
+\subsection{The change of pattern}\label{the-change-of-pattern}
+
+At heights one through three one can take the pure words \(2^{e-1}0\), put every mixed support at \(2^{e-1}1\) for \(e<h\), and split the last level between \(2^{h-1}1\) and \(2^h\) by whether the support contains index 1. Here \(2^e\) in a word means \(e\) digits equal to two. This same construction remains valid at any height using just one mark per successor, because different mixed levels never meet. It gives \[
+ u(3^hP)-B(3^hP)\le \frac{3^h-3}{2}(T+2)+t_1.
+\] At height four its charge is \(39(T+2)+t_1\), strictly above \(36(T+2)+6t_1\), since \(3(T+2)>5t_1\). The optimizing fourth layer redistributes singleton positions, so (7) replaces the common-cylinder construction. Every live leaf of its low-excess pattern carries a singleton; a fifth disjoint pure cylinder therefore cannot be added to that pattern without meeting an old singleton. The exact fifth height and the lower-prime ranges omitted in the third and fourth rows remain open here.
+
+\section{Four outer primes at height one}\label{four-outer-primes-at-height-one}
+
+Move extra copies wholly under the pure cylinder into either of the two live branches. View these branches as colors 1 and 2 of all nonempty outer supports. The prefix lemma allows \(4+i\) digits at coordinate \(i\), which fit in the four prime axes. Formula (3) gives just the sum of the two color redundancies.
+
+Fix the singleton colors \(x_1,\ldots,x_4\). The singleton-only redundancy is \[
+ L_0=\sum_{\substack{i<j\\x_i=x_j}}(t_kt_l-1)
+       -\sum_{\substack{\{i,j,k\}\\x_i=x_j=x_k}}t_l+[x_1=x_2=x_3=x_4], \tag{8}
+\] with indices in each term completed to \(\{1,2,3,4\}\). A triple support can take the opposite color of its complementary singleton, avoiding its only possible contribution. The full support contributes nothing. For a doubleton with complementary indices \(k<l\), color \(y\) costs \[
+ [y=x_k]t_l+[y=x_l]t_k-[y=x_k=x_l]
+\] from interactions with singleton supports. Its preferred color \(f(\{k,l\})\) is the opposite color if \(x_k=x_l\), and \(x_l\) otherwise. Changing this preference costs at least two: in the monochromatic case it costs \(t_k+t_l-1\), and in the other case \(t_l-t_k\). The only further interaction is a unit with the complementary doubleton, so the preference remains strictly optimal. Consequently the optimal score for fixed singleton colors is \[
+ L_0+\sum_{\substack{k<l\\x_k\ne x_l}}t_k
+   +\sum_{\{S,S^c\}:\,|S|=2}[f(S)=f(S^c)]. \tag{9}
+\] The last sum counts each complementary pair once.
+
+If index \(r\) is isolated, the equal-colored pairs in (8) contribute \(t_r\sum_{j\ne r}t_j-3\), and the triple subtracts \(t_r\). The mixed pairs in (9) contribute \(\sum_{j<r}t_j+(4-r)t_r\); a complementary-doubleton unit occurs precisely when the isolated index has the larger index in its pair, contributing \(r-1\). The score is therefore \[
+ E_r=t_r\sum_{j\ne r}t_j+(3-r)t_r+\sum_{j<r}t_j+r-4.
+\] Its increment is \((t_{r+1}-t_r)(\sum_{j\notin\{r,r+1\}}t_j+2-r)+1>0\). Thus the best isolated index is 1.
+
+For a \(2+2\) split, (9) gives the following scores by its three components.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lllr@{}}
+\toprule\noalign{}
+Split & Singleton score & Mixed pairs & Doubleton units \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(12\mid34\) & \(ab+cd-2\) & \(2a+2b\) & 2 \\
+\(13\mid24\) & \(ac+bd-2\) & \(2a+b+c\) & 1 \\
+\(14\mid23\) & \(ad+bc-2\) & \(2a+b+c\) & 0 \\
+\end{longtable}
+}
+
+The first exceeds the second by \((c-b)(d-a-1)+1\); the second exceeds the third by \((b-a)(d-c)+1\). If all singleton colors agree, the score is \(\sum_{i<j}t_it_j-\sum_i t_i-2\). Subtracting \(E_1\) leaves \(bc+bd+cd-3a-b-c-d+1>0\), using \(bc\ge a+b,\ bd\ge a+d,\ cd\ge a+c\).
+
+The difference of the isolated-1 and \(14\mid23\) scores is \(a(a-2)-(b-a+1)(c-a+1)\). All four \(t_i\) are even, so the first term is even and the second odd. To realize the better score, put the pure word at 0, choose the winning singleton split, use (9)'s preferences on doubletons, the opposite complementary color on triples and any color on full support. Use the marked-cycle construction for the outer digits. This completes Theorem 4.
+
+\section{Relation to previous results}\label{relation-to-previous-results}
+
+The exact all-height \(3^hqr\) formula and divisor-closed exclusivity criterion appear in the preceding sections. For two outer primes the signed Bell count is \(Lqr-3^h(q+r)+(3^h-1)/2\); the compulsory excess is \(0,3,4\cdot3^{h-2}\) at \(h=1,2,\ge3\), respectively. With three outer primes, the height-one obstruction comes from three singleton supports competing for two live branches. The fourth-layer change of optimizer and the separate squarefree two-phase result concern excess above the signed count when global exclusivity is impossible. The new transfer argument only requests different marks for copies meeting on live leaves. \href{https://hexagonmath.org/pdf/2611.01337v1}{Version 1}
+
+McNew and Setty's covering number work gives the signed Bell expression, and the positive-case restriction on it is important. Schroeder establishes exact extremality for exclusive assignments and supplies a sufficient local capacity condition by counting all moduli through each prime. The prefix lemma preserves exclusivity only on outer supports of each live layer, requiring one alphabet across those layers. Its proof uses the Shearer comparison solely where an explicit spare point gives positivity. The full gcd-graph signed value is a reference count in (2), rather than an assumed bound. \href{https://www.nathanmcnew.com/covering.pdf}{McNew--Setty preprint, §4} · \href{https://michaelschroeder.ai/research/Erdos278/companion}{Schroeder, Erdős 278}
+
+Öztürk's \emph{Closed-form nonexistence certificates} gives the two-prime exact value and states the three-prime squarefree value as Conjecture 1 with 25 finite optima. Theorem 1 covers that case. Öztürk's separate computational preprint reports \(u(315)=74\) and \(u(945)=191\), and proves \(u(3465)\ge431\) by peeling in addition to a SAT nonexistence decision. The exact value from Theorem 3 is \(u(3465)=597\). The April preprint \emph{On odd covering systems with few prime factors} reports random-search gaps 302 and 629 in periods 1155 and 3465, and a finite CRT benchmark at 15015. Our analytic values for those periods are 300, 597 and 3070. Its finite benchmarks and nonexistence estimates are related evidence with different guarantees. \href{https://www.researchgate.net/publication/412442828_Closed-form_nonexistence_certificates_for_odd_covering_systems}{Öztürk, closed-form preprint, §6} · \href{https://www.researchgate.net/publication/412316619_A_symmetry-reduced_decision_procedure_and_computational_results_for_odd_covering_systems_the_Erdos-Selfridge_problem_Erdos_Problem_7}{Öztürk, computational preprint, §§3--5} · \href{https://mail.vixra.org/pdf/2604.0035v1.pdf}{April preprint, §§6 and 8}
 \section*{Verification and provenance}
+The \href{https://github.com/F1Justin/MathLab/releases/tag/divisor-coverings-v2.0.0}{versioned reproduction archive}
+also includes separate prefix enumerations at heights one, two and four,
+exact checks of the normalized height-three singleton profiles, and
+CRT constructions at representative periods. The two squarefree
+coloring regimes were checked through all \(2^{15}\) support colorings
+at one representative in each regime. The height-four construction
+can also run at primes below the sufficient range for the lower bound.
+The finite checks supplement the written proofs of Theorems 3 and 4.
+Lean covers the prefix and cycle implications of the earlier
+exclusivity criterion.
+
 A second lower-bound check enumerates only prefixes at depths \(1,\ldots,b\) with \(b=\min(a,3)\). If the truncated counts are \(p_0,u_0,v_0\), every descendant has slack at least \(15(p_0-1)+4(u_0+v_0)\) for \(p_0>0\), and at least \(u_0v_0\) for \(p_0=0\). In the latter case \(u_0,v_0\le3\) and a later pure prefix incurs at least \(4(u_0+v_0)\). Enumerating the \(729\) possible single-family profiles at depth three and the five pure-union shapes up to tree symmetry gives a minimum of 12. At depths one and two the minima are 0 and 3. The \href{https://github.com/F1Justin/MathLab/blob/a3262ddc9ccc11b0d07a98c2a6736934d4331417/research/phase-three/cover_defect.py}{verification program} also reconstructs the CRT classes and counts their union directly.
 A second implementation obtains the same three minima with integer dynamic
 programming. At a node it assigns each remaining depth/type label to one
