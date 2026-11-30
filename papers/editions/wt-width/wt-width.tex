@@ -1,0 +1,509 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=1.02in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\interdisplaylinepenalty=2500
+\hypersetup{pdftitle={Support width in symmetric Wiener--Turan approximation},pdfauthor={MathLab working manuscript}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\sinc}{sinc}
+\DeclareMathOperator{\dist}{dist}
+\DeclareMathOperator{\ord}{ord}
+\title{Support width in symmetric Wiener--Tur\'an approximation}
+\author{MathLab working manuscript}
+\date{30 November 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study the width required for a real even window and table to approximate the autocorrelation, cover and actual costs of a fixed Wiener--Tur\'an law. On a common grid, when the autocorrelation admits a compact grid square root, the nearest surviving table-edge poles determine both terms of a sharp logarithmic width law. A seven-cell example changes the second term by changing only the input table. For a two-cell target with no compact even root, pointwise nonnegativity of the autocorrelation causes a strict loss in the exponential rate, even for off-grid competitors. A coefficient-positive construction gives a full window--table approximation with exact costs for an explicit nonflat table, and a comparison bounds the price of restricting the autocorrelation problem to unit cells. For an equal mixture of boxes of widths \(1\) and \(\sqrt2\), Pell approximants yield a width lower bound of order \(\varepsilon^{-1/4}\), sharp in the signed autocorrelation-only problem. We also combine the Akwei--Williams stability estimate with an odd zero of the limiting autocorrelation to obtain a normalized logarithmic lower bound near the unconstrained optimum in the single-even subclass.
+\end{abstract}
+
+\section{Prescribed profiles}
+
+Carter, O'Bryant and Tao use a finite joint law of window--table pairs to bound the diameter of a Sidon set \cite[Definition 2.1 and Theorem 2.3]{cot}. Akwei and Williams study the sharp objective and witness width near its infimum \cite{aw}. Here the input law is fixed. A qualitative approximation theorem for the two profiles and two costs is given in \cite[Theorem 1]{fang}. We ask how the width depends on the approximation error for specific inputs.
+
+Use centred coordinates. In the input law, each bounded real window \(w_i\) has mass one and support in \([-v/2,v/2]\). Write \(p_i>0\) for its probability. On a covered interval \([-D,D]\) with \(D\ge v\), the bounded real table \(t_{i,D}\) is one on \((-D+v/2,D-v/2)\) and zero outside \([-D-v/2,D+v/2]\). As \(D\) varies, translate each shoulder with its endpoint. Include each pair and its joint reflection with equal weights. This preserves the autocorrelation and the costs and gives an even cover. With \(\widetilde f(x)=f(-x)\), set
+\[
+ A=\sum_i p_i w_i*\widetilde w_i,\qquad
+ C_D=\sum_i p_i w_i*t_{i,D},\qquad
+ B=A(0),\qquad H=\sum_i p_i\norm{t_{i,D}}_2^2-2D .
+\]
+The input is admissible when \(A\ge0\) on \(\R\) and \(C_D\ge1\) on \([-D,D]\). The surplus \(H\) is invariant under shoulder translation. If \(\ell_i\) is the left edge of the table in coordinates based at \(-D\), continued by one to the right, then \(F=\sum_i p_i w_i*\ell_i\) is the fixed left covering profile and
+\[
+ C_D(x)=F(x+D)+F(D-x)-1.
+\]
+In particular \(F(y)\ge1\) for \(y\ge0\) and \(F\) has constant levels zero and one on its two tails.
+
+An output of declared width \(w\) and covering half-length \(D\ge\max(v,w)\) is a pair of bounded real even functions \(V,T\). The window has mass one and support in \([-w/2,w/2]\). The table is one on \((-D+w/2,D-w/2)\) and zero outside \([-D-w/2,D+w/2]\). The inequalities are \(V*V\ge0\) on \(\R\) and \(V*T\ge1\) on \([-D,D]\). We minimize \(w\) over both the output pair and \(D\), subject to
+\begin{equation}
+ \max\big\{\norm{V*V-A}_{\diamond},\norm{V*T-C_D}_{\diamond},
+        |\norm V_2^2-B|,|\norm T_2^2-2D-H|\big\}\le\varepsilon,
+ \qquad \norm f_{\diamond}=\max(\norm f_1,\norm f_\infty).
+ \label{eq:error}
+\end{equation}
+Write \(w_*(\varepsilon)\) for this infimum. The norm is on the whole line. When \(H>0\), write \(K_*(\varepsilon)\) for the infimum of the sufficient cardinality threshold \(4(1+w\sqrt{\beta/\alpha})^2\) for these same outputs, at their actual costs \(\beta=\norm V_2^2\) and \(\alpha=\norm T_2^2-2D\). This measures the cost of using the specified profiles in the diameter bound.
+
+We use \(\widehat f(z)=\int f(x)e^{-izx}\,dx\) and take inverse transforms with factor \(1/(2\pi)\). The evenness constraint replaces general multiplication by a reflected factor with the entire identity \(\widehat{V*V}=\widehat V^2\). Exact compact even-root criteria in terms of Fourier zeros are classical \cite[Theorem 2.1]{egr}. In the three cases below, the extra information comes from a deconvolved table edge, the pointwise nonnegativity of the convolution, or simple zeros whose heights tend to zero.
+
+\section{A commensurate law with a compact root}
+
+Normalize the common cell length to one and suppose the input breaks in the centred coordinates belong to the half-integer lattice. Write \(\chi=\ind_{[-1/2,1/2]}\), \(y=e^{-iz/2}\) and \(P^*(y)=P(1/y)\). Assume the window transforms are \(\widehat\chi(z)P_i(y)\) and the transforms of the left edge derivatives are \(d_i(y)\), with \(P_i,d_i\) real Laurent polynomials taking value one at \(1\). Joint reflection sends \(P_i\) to \(P_i^*\). Define
+\[
+ S=\sum_i p_i P_iP_i^*,\qquad Q=\sum_i p_iP_i d_i .
+\]
+Then \(\widehat A=\widehat\chi^{\,2}S\) and \(\widehat{F'}=\widehat\chi Q\). We allow atom-dependent tables with the indicated aligned geometry.
+
+\begin{theorem}\label{th:poles}
+Suppose \(S=G^2\) in the Laurent ring, with \(G(1)=1\), and reduce \(R=Q/G\). Let \(\mathcal P\) be its poles in \(\C\setminus\{0\}\). If \(\mathcal P\) is empty, then \(w_*(\varepsilon)=O(1)\). Otherwise, write
+\[
+ \lambda=\min_{\zeta\in\mathcal P}2|\log|\zeta||,\qquad
+ b=\max_{\substack{\zeta\in\mathcal P\\2|\log|\zeta||=\lambda}}\ord_{\zeta}(R),
+\]
+where \(\ord_{\zeta}(R)\) denotes pole order. Then \(\lambda>0\) and, with \(L=\log(1/\varepsilon)\),
+\begin{equation}
+ w_*(\varepsilon)=\frac{2}{\lambda}\big[L+(b-1)\log L\big]+O(1).
+ \label{eq:polelaw}
+\end{equation}
+The upper construction preserves \(A\) and both costs exactly. If \(H>0\), the pole case gives
+\[
+ K_*(\varepsilon)=
+ \frac{16B}{H\lambda^2}L^2+
+ \frac{32B(b-1)}{H\lambda^2}L\log L+O(L).
+\]
+In the no-pole case \(K_*(\varepsilon)=O(1)\) when \(H>0\).
+\end{theorem}
+
+\subsection{Recovering the signed edge}
+
+Uniqueness at \(1\) gives \(G^*=G\) and real coefficients. If \(G\) has a zero of order \(k\) on the unit circle, each \(P_i\) vanishes there to order at least \(k\), since \(G^2=\sum_i p_i|P_i|^2\) on the circle. Thus \(R\) and \(P_i/G\) have removable singularities there. The root \(g(z)=\widehat\chi(z)G(e^{-iz/2})\) is the transform of a fixed compact real even step window \(V_0\). It has mass one and \(V_0*V_0=A\).
+
+Let \(f=\widehat V\) for a successful output, and let \(U\) be its left table edge extended by one. For \(x\le D\), \((V*U)(x)\) is the translated full cover at \(x-D\). Beyond \(D\) both \(V*U\) and \(F\) are one. Hence on real frequencies
+\begin{equation}
+ |f(t)\widehat{U'}(t)-g(t)R(e^{-it/2})|\le |t|\varepsilon.
+ \label{eq:coverft}
+\end{equation}
+Here \(U'\) is a compactly supported distribution. The compact support of the autocorrelation error also gives
+\begin{equation}
+ |f(z)^2-g(z)^2|\le\varepsilon e^{\max(w,v)|\Im z|}.
+ \label{eq:acft}
+\end{equation}
+
+It suffices for a lower bound to consider \(w\le C_*L\) for a fixed \(C_*>2/\lambda\). Put \(P_{\rm tr}(z)=2\sin(z/2)G(e^{-iz/2})\), so \(g=P_{\rm tr}/z\) with the removal at zero. Let \(Z\) be the real zero set of \(P_{\rm tr}\), \(m\) its largest real zero order, and \(\nu(t)=\min(1,\dist(t,Z))\). The zero types repeat with period \(4\pi\). Choose a fixed \(\delta>0\) so that the strip \(0<\Im z\le\delta\) contains no zeros of \(P_{\rm tr}\) and \(C_*\delta<1/4\). Set \(h=\varepsilon^{1/[8(m+1)]}\), and consider real \(t\) with \(|t|\le h^{-1}\) and \(\nu(t)\ge h\). Along the path \(0,i\delta,t+i\delta,t\) one has \(|g|\ge c_\delta h^m/(1+h^{-1})\). On the horizontal part this is periodic compactness, and on the final vertical part it follows by local factorization at the finitely many real zero types. On the initial part \(g\) has no zero. Thus \eqref{eq:acft} keeps \((f/g)^2\) uniformly within \(o(1)\) of one along the path. Since \(f(0)=g(0)=1\), \(f/g\) remains in the component near \(+1\). On the real axis, \eqref{eq:acft} now gives \(|f-g|\le C\varepsilon/|g|\) and \(|f|\ge c|g|\). By \eqref{eq:coverft},
+\begin{equation}
+ |\widehat{U'}(t)-R(e^{-it/2})|
+ \le C\varepsilon(1+|t|)^2\nu(t)^{-2m}
+ \label{eq:good}
+\end{equation}
+on those frequencies. Everywhere, writing \(U=\ind_{[0,\infty)}+u\) gives the bound \(C(1+w)(1+|t|)\). Indeed, the two shoulders together have squared table mass \(w+\alpha\), so \(\norm u_1\le C(1+w)\) by Cauchy--Schwarz and the cost constraint.
+
+Choose a polynomial \(J(y)\) whose only zeros are the unit-circle images of the zeros in \(Z\), each of order \(16(m+1)\). Fix \(\phi\in C_c^\infty((-1/4,1/4))\) with \(\phi(0)=1\). Multiplication by \(\widehat\phi(t)J(e^{-it/2})\) makes the difference in \eqref{eq:good} integrable with integral of its absolute value at most \(C\varepsilon\). On the retained frequencies this follows directly from \eqref{eq:good}. In the omitted real-zero neighborhoods the weight supplies \(h^{16(m+1)}=\varepsilon^2\) against the global bound. For \(|t|>h^{-1}\) rapid decay supplies the same factor. In both omitted parts the extra factor \(1+w=O(1+L)\) is harmless.
+
+Expand \(JR=\sum_n c_n y^n\) on the annulus containing the unit circle. The inverse transform of \(\widehat\phi J\widehat{U'}\) has support in \([-w/2-C_J,w/2+C_J]\) for a fixed \(C_J\), since the multiplier is a finite sum of compact translates. The inverse transform of \(\widehat\phi JR\), at \(n/2\), is \(c_n\). We obtain
+\begin{equation}
+  |c_n|\le C\varepsilon\qquad (|n|>w+2C_J).\label{eq:tailtest}
+\end{equation}
+The multiplier has left all poles off the unit circle intact.
+
+If a nearest pole of order \(b\) lies outside the circle, let \(r=e^{\lambda/2}\). Partial fractions show
+\[
+ c_n=r^{-n}n^{b-1}\left(\sum_{j=1}^{s}a_j e^{-in\theta_j}+o(1)\right)
+ \quad(n\longrightarrow+\infty)
+\]
+for the distinct order-\(b\) poles \(re^{i\theta_j}\), with \(a_j\ne0\). The \(s\) consecutive phase sums form a fixed invertible Vandermonde matrix applied to \((a_je^{-in\theta_j})_j\), which has constant positive norm. Thus at least one of \(c_n,\dots,c_{n+s-1}\) has magnitude at least \(c r^{-n}n^{b-1}\) for every large \(n\). An inner pole gives the same conclusion for negative indices by inverting \(y\). Taking a block just beyond \eqref{eq:tailtest} first forces \(w\to\infty\), then gives
+\[
+ w^{b-1}e^{-\lambda w/2}\le C\varepsilon .
+\]
+Inverting this inequality gives the lower bound in \eqref{eq:polelaw}.
+
+\subsection{Constructing an admissible table}
+
+Write \(R=\sum_n r_n y^n\) and let \(\ell\) be the primitive of \(\sum_n r_n\delta_{n/2}\) which is zero at \(-\infty\). It tends to one at \(+\infty\). By partial fractions,
+\[
+ |\ell(x)-\ind_{[0,\infty)}(x)|\le C(1+|x|)^{b-1}e^{-\lambda|x|}
+\]
+in the pole case. In the no-pole case the difference has compact support. The identity \(V_0*\ell=F\) follows by differentiating and comparing the left tails. Thus \(T_D^0(x)=\ell(x+D)+\ell(D-x)-1\) gives the exact cover.
+
+On the real line write \(k_i=P_i/G\), with removals and with the substitution \(y=e^{-it/2}\) understood. Then \(\sum_i p_i|k_i|^2=1\). On the weighted space with squared norm \(\|z\|_p^2=\sum_i p_i|z_i|^2\), define the orthogonal projection
+\[
+ \Pi z=z-\overline{k}\sum_i p_i k_i z_i.
+\]
+Write \(d=(d_i(t))_i\) and \(\widetilde d=(d_{\bar i}(-t))_i\), where \(\bar i\) indexes the reflected pair. The full input table derivatives have transforms \(e^{iDt}d_i-e^{-iDt}\widetilde d_i\). The Fourier transform of \(T_D^0\) agrees with the projection coefficient \(\sum_i p_i k_i\widehat{t_{i,D}}\), as is seen by differentiating. Therefore the squared-norm surplus available for repair is
+\[
+ \Delta_D=2D+H-\norm{T_D^0}_2^2
+ =\frac1{2\pi}\int_\R \frac{\|e^{iDt}\Pi d-e^{-iDt}\Pi\widetilde d\|_p^2}{t^2}\,dt .
+\]
+Both projected vectors are \(O(|t|)\) at zero and bounded at infinity. The cross term tends to zero by the Riemann--Lebesgue lemma. The diagonal integrals are equal by reflection. Consequently
+\[
+ \lim_{D\to\infty}\Delta_D
+ =\frac1\pi\int_\R\frac{\sum_i p_i|d_i(t)|^2-|R(t)|^2}{t^2}\,dt.
+\]
+In the pole case this limit is positive. Otherwise \(\Pi d=0\) identically on the real axis, and the rational identities \(Gd_i=P_i^*R\) hold for every \(i\). At a pole of \(R\) of order \(s>0\) at which \(G\) has order \(k\), every \(P_i^*\) must then vanish to order at least \(k+s\). Closure under reflection gives the same for every \(P_i\), contradicting the order \(2k\) of \(S\).
+
+Take \(D=5w\) for large \(w\), write \(r_0\) for a fixed support radius of \(V_0\), and keep \(T_D^0\) at distances at most \(w/2-10r_0-10\) from the two covering endpoints. Overwrite it by the local exterior or plateau level elsewhere. The error in both table norms \(L^1,L^\infty\), and hence both covering norms, is \(O(\delta_w)\), where \(\delta_w=(1+w)^{b-1}e^{-\lambda w/2}\). For the integral bound, integrate the two translated tails of \(\ell-\ind_{[0,\infty)}\). A covered point can be deficient only within \(r_0\) of an inner cut, since outside these bands convolution samples either the ideal table or the new unit plateau. Enlarge the two bands by \(2r_0\) to form \(I\), let \(e\) be the maximum positive deficit, and add \(eV_0*\ind_I\) to the table. The cover increases by \(eA*\ind_I\), which is nonnegative everywhere and equals \(e\) at each deficient point. The two repairs fit within the allowed shoulder geometry. They change squared table energy by \(O(\delta_w)\), using the uniform boundedness and the integral norm of the changes.
+
+For large \(w\) the remaining energy shortfall is positive and bounded. In two reflected exterior unit intervals disjoint from the repaired table and more than \(r_0\) outside the covered interval, insert reflected copies of a sine with an integer number \(J\) of periods on the interval. The amplitude sets the missing squared norm exactly, and the cover on \([-D,D]\) is unaffected. The insertion is the derivative of a compact primitive of both norms \(O(J^{-1})\). Since \(V_0'\) is a finite measure, convolution of \(V_0\) with the insertion has both norms \(O(J^{-1})\). Choosing \(J\) sufficiently large gives total error \(O(\delta_w)\). In the no-pole case choose a fixed \(D,w\) containing the exact finite shoulders and allowing these insertions, using \(\Delta_D\ge0\). Any desired error is obtained by increasing \(J\).
+
+These constructions give the upper width bound. When \(H>0\), the successful outputs have \(\beta/\alpha=B/H+O(\varepsilon)\). Substituting \eqref{eq:polelaw} in the sufficient threshold and using monotonicity in width gives the formula for \(K_*\).
+
+\subsection{Two reciprocal poles with adjustable order}
+
+Let \(u=e^{-iz}\), \(p,q>0\), \(p+q=1\), \(p\ne q\), and \(k\ge1\). Take the reflected pair with equal weights and symbols
+\[
+ P=u^{-k}(p+qu)^{2k},\qquad P^*=u^{-k}(q+pu)^{2k},\qquad
+ G=u^{-k}(p+qu)^k(q+pu)^k .
+\]
+The declared width is \(v=2k+1\). With the full box as common table the left derivative is a monomial translation, and \((P+P^*)/(2G)\) has poles of order \(k\) at \(-p/q,-q/p\) in the variable \(u\). Give both windows, instead, a common even table with left derivative symbol
+\[
+ e^{ivz/2}h(u)[M-(M-1)u],\qquad
+ h(u)=[(p+qu)(q+pu)]^a,\quad M=(pq)^{-a},\quad 1\le a\le k .
+\]
+If \(h_n=[u^n]h\), the successive heights on the left shoulder are \(\sum_{j<n}h_j+Mh_n\) for \(0\le n\le2a\), and one after the final jump. Each \(h_n\ge(pq)^a\) in this range, so the table is at least one throughout its support and each nonnegative input window covers. The factor \(M-(M-1)u\) is nonzero at both negative roots. The pole order falls to \(b=k-a\) for \(a<k\), at height \(\lambda=|\log(p/q)|\), and both poles cancel for \(a=k\).
+
+For \(p=2/3,q=1/3,k=3,a=1\), the derivative polynomial without its translation is
+\[
+ \frac{(2+5u+2u^2)(9-7u)}{18}.
+\]
+The edge heights are \(1,49/18,16/9,1\). The actual costs are \(B=42635/177147\), \(H=3911/162\). The two-term expression for \(w_*\) changes from \(2[L+2\log L]/\log 2\) with the box to \(2[L+\log L]/\log 2\) with the nonflat table, up to a bounded term. One can also cancel only one pole by taking \(h=(p+qu)^k\) and \(M\ge1/\min_{0\le n\le k}h_n\). An even full cover allows a left edge whose deconvolution has poles on just one side of the frequency axis.
+
+\section{The two-cell target}
+
+Average the autocorrelations of the width-two window with heights \(2/3,1/3\) and its reflection, so that
+\[
+ \widehat A(t)=\widehat\chi(t)^2 S(e^{-it}),\qquad S(u)=\frac{5+2u+2u^{-1}}{9}.
+\]
+In the left-edge example below the common even table has left edge \(\tau(y)=2\ind_{(-1,\infty)}(y)-\ind_{(0,\infty)}(y)\). Its right edge is the reflection, the cover is admissible, and \(B=5/9,H=8\). The window-only comparison uses the same \(A\) regardless of the table.
+
+For an integer radius budget \(N\), let \(e_N\) be the infimum of \(\norm{V*V-A}_1\) over bounded real even mass-one \(V\) supported in \([-N,N]\) with \(V*V\ge0\) on the whole line. Let \(b_N\) be the infimum for windows constant on unit cells centred at integers. A superscript \(\mathrm{rel}\) on either infimum drops the pointwise sign condition.
+
+\begin{theorem}\label{th:twocell}
+There are absolute constants \(c,C,\delta>0\), with \(\delta<\log2\), such that for all sufficiently large \(N\)
+\begin{align*}
+ e_N^{\rm rel}\asymp b_N^{\rm rel}&\asymp 2^{-N}(1+N)^{-3/2},\\
+ e^{-(\log 2-\delta)N}\le e_N\le b_N&\le C2^{-N/2},\\
+ b_{2N}&\le C(1+N)^{3/2}e_N,\\
+ b_N&\le C(1+N)^{3/4}\sqrt{e_N}.
+\end{align*}
+For the nonflat table \(\tau\) above, there are full outputs of width \(2N+O(1)\) with the two costs exact and joint error at most \(C(1+N)^2 2^{-N/2}\), uniformly in the allowed \(D\). The exponential loss in the second line holds for every full output with this autocorrelation target.
+\end{theorem}
+
+\subsection{The Laurent tail}
+
+In \(1/2<|u|<2\) take the normalized root
+\[
+ G(u)=\tfrac23(1+u/2)^{1/2}(1+1/(2u))^{1/2}=\sum_j a_j u^j .
+\]
+Its symmetric real coefficients give \(W(x)=\sum_j a_j\chi(x-j)\) with \(W*W=A\). For \(j\ge1\) the beta integral for \(\binom{1/2}{j}\), applied to the two binomial series, gives
+\begin{equation}
+ a_j=(-1)^{j-1}2^{-j}\int_0^1 t^j\omega(t)\,dt,\qquad
+ \omega(t)=\frac{2}{3\pi} t^{-3/2}(1-t)^{1/2}(1-t/4)^{1/2}.
+ \label{eq:beta}
+\end{equation}
+Indeed, \((-1)^{j-1}\binom{1/2}{j}=\pi^{-1}\int_0^1t^{j-3/2}(1-t)^{1/2}\,dt\), as follows at \(j=1\) and by the consecutive ratio. In the coefficient of \(u^j\), inserting the integral in the factor with exponent index \(j+l\) leaves the binomial series for \((1-t/4)^{1/2}\). The integral in \eqref{eq:beta} is asymptotic to \(\sqrt3/(6\sqrt\pi)j^{-3/2}\), by scaling \(1-t\) by \(j\). Truncation at degree \(N-1\), then mass normalization, gives the relaxed upper bound by Young's inequality. Its square has negative coefficient \(2a_{N-1}a_{N-2}\) at index \(2N-3\) for \(N\ge3\). The unit tent \(\chi*\chi\) turns this coefficient into a negative value at a grid knot.
+
+For the relaxed lower bound let \(v=\widehat V\), \(g=\widehat W\), and \(\eta=\norm{V*V-A}_1\). On \(\R\), \(|v^2-g^2|\le\eta\), and both functions are real. We may assume \(\eta\le c_0(1+N)^{-8}\), as a larger value already exceeds a constant times the asserted bound. We have \(\|v\|_\infty\le C\) and \(\|v''\|_\infty\le CN^2\). For the latter, multiply \(V\) by \(-x^2\zeta(x/N)\) with a fixed smooth compact \(\zeta=1\) on \([-1,1]\). Its Fourier transform is convolution against a kernel with integral norm \(O(N^2)\).
+
+For \(|t|\le T=\eta^{-1/8}\), surround the nonzero sinc zeros \(t_j=2\pi j\) up to distance \(T+10\) from zero by bands of radius \(K(1+|t_j|)\sqrt\eta\) for a sufficiently large fixed \(K\). They are disjoint and of radius at most one when \(c_0\) is small. Since \(G(e^{-it})\ge1/3\), \(|g|\ge4\sqrt\eta\) outside the bands and at their endpoints. At each band's centre \(|v|\le\sqrt\eta\). If the endpoint signs of \(v\) were equal, its centred second difference would have magnitude greater than \(4\sqrt\eta\), while the second derivative bound gives \(C_K N^2\eta^{3/4}<4\sqrt\eta\). Thus \(v\) switches signs across each band, agrees with the sign of \(g\) off the bands by the normalization at zero, and obeys
+\[
+ |v-g|\le \frac{C\eta}{\sqrt\eta+|g|},\qquad |t|\le T.
+\]
+Off the bands use the square difference, and in a band use \(|g|+|v|=O_K(\sqrt\eta)\). In particular \(|(v-g)\widehat\chi|\le C\eta\) there. For an even smooth nonnegative probability density \(\psi\) of support radius \(1/100\), rapid decay of \(\widehat\psi\) outside \([-T,T]\) then gives
+\[
+ \norm{(V-W)*\chi*\psi}_\infty\le C\eta .
+\]
+At \(k=N+1\) the \(V\) part vanishes. Convolution of \(W\) with \(\chi\) linearly interpolates the \(a_j\). Formula \eqref{eq:beta} shows \(|a_{k\pm1}|\le 10|a_k|\) for all sufficiently large \(k\). Smoothing the interpolant by \(\psi\) alters its value at \(k\) by at most \(11|a_k|/100\). This gives \(\eta\ge c|a_{N+1}|\), as required.
+
+\subsection{A strict loss under nonnegativity}
+
+Suppose the strict gap fails. Then along an unbounded sequence of integer radii there are feasible \(V\) with \(\eta=\norm{V*V-A}_1\le 2^{-N}e^{o(N)}\). Fix an even nonnegative smooth probability density \(\phi\) of support radius \(h=1/100\), and put \(E=(V-W)*\phi\). We first prove
+\begin{equation}
+ \norm E_2\le 2^{-N}e^{o(N)}. \label{eq:lin}
+\end{equation}
+On the line \(z=t+i/N\) the square difference is bounded by \(e^2\eta\), by support. Also \(c/[N(1+|t|)]\le|g(z)|\le C\) there, using the lower bound on the sinc numerator and the absence of zeros of \(G\) in a fixed narrower strip. For \(|t|\le 2^{N/4}\) this puts \((v/g)^2\) uniformly within \(o(1)\) of one. At \(t=0\), \(v(i/N)\) is positive. In fact \(v(iy)\) is real, equals one at zero, and its square is the integral of \((V*V)(x)e^{yx}\), strictly positive by nonnegativity and mass one. The same argument applies to \(g(i/N)\). Continuing the ratio along the line gives \(|v-g|\le CN(1+|t|)\eta\) on the indicated interval. On the whole line both transforms are bounded by the square estimate. Rapid decay of \(\widehat\phi\) and Plancherel give \(\|e^{x/N}E\|_2\le C(N\eta+2^{-2N})\). Since \(E\) is even, \(\|E\|_2\le\|e^{x/N}E\|_2\), proving \eqref{eq:lin}.
+
+Let \(p_j\) be the integral of \(V*\phi*\phi\) on the unit cell centred at \(j\), and \(p_j^0\) the same integral for \(W\). We have \(p_j=0\) for \(|j|>N\) and \(|p_j-p_j^0|\le\|E\|_2\). Also \(p_j^0=\sum_{|l|\le1}d_l a_{j-l}\), where \(d_l\) are the cell integrals of \(\chi*\phi*\phi\). They are nonnegative, sum to one, and \(d_{\pm1}\le2h\). In particular \(D_*:=\sum_l(-2)^l d_l>0\), and \eqref{eq:beta} gives
+\[
+ (-1)^{j-1}2^j p_j^0\sim D_*\frac{\sqrt3}{6\sqrt\pi}j^{-3/2}.
+\]
+Define the polynomial \(P_N(z)=\sum_{|j|\le N}(-2)^j p_j z^{N-j}\). Its supremum on the unit disk is at most \(e^{o(N)}\) by \eqref{eq:lin} and the coefficient tail. For every fixed \(0<\theta<1\) it also satisfies
+\begin{equation}
+ \big|[z^{\lfloor\theta N\rfloor}]P_N\big|\ge c_\theta N^{-3/2}. \label{eq:lowercoefficient}
+\end{equation}
+Indeed the relevant index is \(j=N-\lfloor\theta N\rfloor\), where the error in \(2^j p_j\) is exponentially small.
+
+For \(m\ge1\) put \(\mu_m=\int_0^1 t^m\omega(t)P_N(t)\,dt\). At integer \(k>N\), the unit cells of \(W\) and \eqref{eq:beta} give
+\[
+ (W*V*\phi*\phi)(k)=\sum_j a_{k-j}p_j=(-1)^{k-1}2^{-k}\mu_{k-N}.
+\]
+On expanding \((V*\phi)*(V*\phi)\) about \(W*\phi\), the terms are \(2W*V*\phi*\phi-A*\phi*\phi+E*E\). The sum is nonnegative, the \(A\) term vanishes at \(k>N\) for large \(N\), and \(|E*E(k)|\le\|E\|_2^2\). It follows that
+\[
+ T_k:=(-1)^{k-1}\mu_{k-N}\ge -2^{-N/4}e^{o(N)}
+ \qquad(N<k\le7N/4).
+\]
+To bound these moments in absolute value on \(N/3\le m\le 2N/3\), put \(l=\lfloor N/8\rfloor\) and \(k_0=N+m-\lfloor l/2\rfloor\). The binomial average of \(T_{k_0},\dots,T_{k_0+l}\) equals
+\[
+ (-1)^{k_0-1}\int_0^1 \omega(t)P_N(t)t^{k_0-N}
+                 \left(\frac{1-t}{2}\right)^l\,dt.
+\]
+It has absolute value at most \(2^{-l}e^{o(N)}\int_0^1t\omega(t)\,dt\). Every term in the average has the preceding lower bound and the central term has weight at least \(1/(l+1)\). Thus for large \(N\),
+\begin{equation}
+ |\mu_m|\le e^{-\gamma N}\quad (N/3\le m\le2N/3),
+ \qquad \gamma=\log 2/10 . \label{eq:moments}
+\end{equation}
+
+Choose \(0<s<1/32\) small, let \(f(t)=\tfrac12\log t+s\log(1-t)\), \(t_*=(1+2s)^{-1}\), and \(H_*=-f(t_*)\). Take \(s\) small enough that \(H_*+s\log 2<\gamma\). Then
+\[
+ K_N(t)=e^{NH_*}t^{\lceil N/2\rceil+1}(1-t)^{\lceil sN\rceil}
+ \le t
+\]
+on \([0,1]\), and \(K_N(t)\le t e^{-cN}\) for \(r\le t\le1\) with \(r=(1+t_*)/2\). Let \(P_N^{\rm low}\) be the Taylor truncation of \(P_N\) through degree \(\lfloor N/16\rfloor\). Expanding \(K_N\) and \(P_N^{\rm low}\) and using \eqref{eq:moments} yields
+\[
+ \left|\int_0^1\omega K_N P_N P_N^{\rm low}\right|
+ \le e^{(H_*+s\log 2-\gamma)N+o(N)}.
+\]
+Indeed the coefficient sum of the binomial factor is \(2^{\lceil sN\rceil}\), the truncation coefficients are bounded by \(e^{o(N)}\), and all moment indices lie in the block of \eqref{eq:moments}. On \([0,r]\) the discarded Taylor terms are bounded by \(e^{o(N)}r^{\lfloor N/16\rfloor+1}/(1-r)\). On \([r,1]\) both polynomials are bounded by \(e^{o(N)}\) and the weight \(K_N\) has exponential decay. Replacing \(P_N^{\rm low}\) by \(P_N\) therefore gives
+\[
+ 0\le\int_0^1\omega(t)K_N(t)|P_N(t)|^2\,dt\le e^{-\kappa N}
+\]
+for some \(\kappa>0\). On a short fixed interval \(I\subset(0,r)\) about \(t_*\) the weight is at least \(c_I e^{-\kappa N/4}\). Hence \(\|P_N\|_{L^2(I)}\) is exponentially small, while \(\|P_N'\|_{L^\infty(I)}\le e^{o(N)}\) by Cauchy's estimate. Averaging over subintervals of length \(e^{-\kappa N/8}\) implies \(\sup_J |P_N|\le e^{-c' N}\) on a fixed nondegenerate closed interval \(J\) in the interior of \(I\).
+
+To propagate this estimate to a circle about zero, use the continuous potential
+\[
+ \mathcal G(z)=\int_J\log\left|\frac{1-tz}{z-t}\right|dt .
+\]
+It is harmonic off \(J\) in the unit disk, zero on the unit circle, and positive in the disk. The positivity follows from \(|1-tz|^2-|z-t|^2=(1-t^2)(1-|z|^2)\). With \(M_J=\max_J\mathcal G\), the subharmonic maximum principle on the disk cut along \(J\) gives
+\[
+ \log|P_N(z)|\le o(N)-c'N\mathcal G(z)/M_J .
+\]
+On a fixed circle \(|z|=r_0<\min J\) this is at most \(-c''N\) for some \(c''>0\). By Cauchy's estimate the coefficient in \eqref{eq:lowercoefficient} is exponentially small for any fixed \(\theta>0\) with \(\theta\log(1/r_0)<c''/2\). This contradiction proves the strict loss in Theorem~\ref{th:twocell}.
+
+\subsection{Coefficient-positive completion}
+
+For \(m\ge1\) define
+\[
+ L_m(x)=\sum_{j=0}^{m-1}\binom{1/2}{j}x^j,\qquad
+ H_m(x)=\sum_{j=m}^{2m-1}x^j,\qquad p(x)=L_m(x)+5H_m(x).
+\]
+The coefficients of \(p^2\) are nonnegative. Below degree \(m\) they agree with \(1+x\). In degrees \(m\) through \(2m-1\), the mixed coefficients of \(L_m H_m\) are alternating prefix sums of the binomial series, at least one, while \(\|L_m^2\|_{\ell^1}\le4\). In degrees \(2m\) through \(4m-2\), \(L_m^2\) vanishes, \([x^j]H_m^2\ge1\), and \(|[x^j]L_mH_m|\le2\). The guard coefficients with factor \(25\) dominate the possible losses. Here \(\sum_{j\ge0}|\binom{1/2}{j}|=2\), by the binomial series at the negative endpoint.
+
+Form the normalized symmetric Laurent polynomial
+\[
+ Q_m(u)=\frac{p(u/2)p(1/(2u))}{p(1/2)^2},
+\]
+of Laurent degree \(2m-1\). Its square is coefficientwise nonnegative. The \(\ell^1\) distance between the coefficients of \(p(u/2)\) and \((1+u/2)^{1/2}\) is \(O(2^{-m})\), since the first \(m\) coincide and the rest are bounded after removing the factor \(2^{-j}\). Also \(p(1/2)\ge1\). Multiplication and normalization give
+\begin{equation}
+ \|Q_m-G\|_{\ell^1}+\|Q_m^2-S\|_{\ell^1}\le C2^{-m}. \label{eq:completion}
+\end{equation}
+Its step window has support radius \(2m-1/2\), and its convolution square is the tent interpolant of \(Q_m^2\). Thus \(b_{2m}\le C2^{-m}\). Combined with the relaxed lower bound and inclusion of the feasible classes, this gives all the comparisons in Theorem~\ref{th:twocell}. The two constrained exponential rates lie between \(\tfrac12\log2\) and \(\log2-\delta\) per unit radius.
+
+\subsection{From the square coefficients to the table}
+
+Write \(Q=Q_m\), \(N'=2m-1\), \(W_j=[u^j]Q^2\), and use \(\mathcal J=u\,d/du\). Define
+\[
+ a=(1+u^{-1})/2,\qquad b=-11/4+u^{-1}/2,\qquad
+ F_0=(2u^{-1}-1)(1+u)/2 .
+\]
+The identity \(aS+b\mathcal J S=F_0\) determines a left edge from the window. Let \(U_Q\) have jumps \([u^j](aQ+2b\mathcal J Q)\) at \(j-1/2\), starting at level zero. Its right limit is one. For the step window \(V_0\) with coefficients \(Q\), the convolution \(K=V_0*U_Q\) is linear between integer knots. The first differences \(K(k)-K(k-1)\) have symbol \(aQ^2+b\mathcal J(Q^2)\), by multiplication of the window cell masses and edge jumps. Summing from the right gives for integers \(k\ge0\),
+\begin{equation}
+ K(k)-1=
+ \left(\tfrac{11}{4}(k+1)-\tfrac12\right)W_{k+1}
+ +\sum_{j\ge k+2}\left(\tfrac94j-1\right)W_j .
+ \label{eq:tailpositive}
+\end{equation}
+The coefficients on the right are positive, so \(K(y)\ge1\) for all \(y\ge0\). This transfer needs only coefficientwise nonnegativity of the window square.
+
+The desired left profile is the convolution of \(\tau\) with the average input window \(\ind_{[-1,1]}/2\). Its first differences also have symbol \(F_0\). Write \(\eta=\|Q^2-S\|_{\ell^1}\). Comparing the first differences gives a uniform error \(O((1+N')\eta)\), since \(\mathcal J\) costs at most \(2N'\) there. The difference of the edge profiles is supported on an interval of length \(O(1+N')\), so its integral error is \(O((1+N')^2\eta)\). These estimates concern a single edge and are independent of \(D\).
+
+We record the exact costs. First set \(c=\|V_0\|_2^2/(5/9)=1+O(\eta)\) and replace \(V_0(x)\) by \(V(x)=c^{-1}V_0(x/c)\). This gives the exact cost \(5/9\), preserves the mass and square sign, and rescales the edge convolution argument by \(1/c\) if the table is dilated by the same \(c\). The changes to the fixed target from the dilation cost \(O(|c-1|)\) in both norms, since the fixed profiles are piecewise linear with compact transitions and the target autocorrelation has compact support.
+
+The integral \(E_Q=\int(U_Q^2-\ind_{[0,\infty)})\) tends to \(41/12\). To justify the limit, the coefficient convergence in \eqref{eq:completion} holds also after multiplying coefficients by \((1+|j|)^2\), at a polynomial loss, using the finite support of \(Q\) and the exponential tail of \(G\). Thus the jumps of \(U_Q\) converge with their first moment to the jumps \(d=F_0/G\) of the limiting edge. The difference of the primitives has integral norm bounded by the first absolute moment of the jump difference, since its total mass is zero. Both primitives are uniformly bounded.
+
+For the limiting squared energy write the signed jump positions as \(j-1/2\) with weights \(d_j\). The integral equals minus the signed mean of the maximum of two independently summed positions. The signed mean of one position is \(-2\), by the derivative at one. With \(z=u+u^{-1}\),
+\[
+ d(u)d(1/u)=\frac94\left(3-z-\frac5{5+2z}\right),\qquad
+ \frac1{5+2z}=\frac13\sum_{j\in\Z}(-1/2)^{|j|}u^j .
+\]
+Using the last series, the \(|j|\)-weighted sum of the coefficients of \(d(u)d(1/u)\) is \((9/4)(-2+20/27)=-17/6\). This is the signed absolute-difference moment. Taking the maximum as half the sum plus half the difference gives \(2+17/12=41/12\).
+
+For large \(N'\), \(cE_Q<4\). Insert an integer-period sine of bounded amplitude on the exterior interval \([-N'-3,-N'-2]\) in the unscaled left edge, choosing its energy to make the new unscaled edge energy \(4/c\). Denote the resulting edge by \(U_*\). The interval is disjoint from the original edge's nonzero part, since the first possible jump is at \(-N'-3/2\). Convolution of its sine with \(V_0\), which has radius \(N'+1/2\), vanishes for \(y\ge0\). It has uniform norm \(O(J^{-1})\) for \(J\) periods, by integrating on each cell intersection, and integral norm \(O((1+N')J^{-1})\). Thus the energy correction can have error at most the rate in \eqref{eq:completion}. Glue the dilated left edge and its reflection:
+\[
+ T(x)=U_*((x+D)/c)+U_*((D-x)/c)-1,\qquad w=2c(N'+3).
+\]
+The required plateau and support follow from the jump bounds and the chosen exterior interval. For \(D\ge w\), the two edges contribute energies on disjoint shoulders, giving \(\|T\|_2^2-2D=8\). By \eqref{eq:tailpositive} both edge convolutions are at least one when \(|x|\le D\), so the same holds for the assembled cover. Taking \(m=\lfloor N/2\rfloor\) gives \(w=2N+O(1)\) and the claimed joint rate.
+
+\section{A mixture of incommensurate boxes}
+
+Let \(s=\sqrt2\), let \(\rho_a(x)=a^{-1}\ind_{[-a/2,a/2]}(x)\), and set
+\[
+ A=\tfrac12(\rho_1*\rho_1+\rho_s*\rho_s).
+\]
+This is the autocorrelation of the input law in the sense of averaging the two individual autocorrelations. The common full box table \(\ind_{[-D-s/2,D+s/2]}\) makes it a WT law with declared input width \(s\) and \(H=s\).
+
+\begin{theorem}\label{th:pell}
+Every bounded real even window of mass one and support in \([-w/2,w/2]\) satisfies
+\[
+ \|V*V-A\|_1\ge
+ \frac{e^{-3\pi/4}}{1024\cdot6^4\max(w,\sqrt2)^4}.
+\]
+Conversely, the infimum of \(\|V*V-A\|_1+\|V*V-A\|_\infty\) in this signed window class is \(O(w^{-4})\) for all sufficiently large \(w\), when the pointwise sign constraint is dropped. In the full problem \eqref{eq:error} we obtain \(w_*(\varepsilon)\gtrsim\varepsilon^{-1/4}\), and \(K_*(\varepsilon)\gtrsim\varepsilon^{-1/2}\) for the indicated box table.
+\end{theorem}
+
+\subsection{Pell approximants and simple zeros}
+
+Use the sequence of positive odd pairs \((p,q)\) given by
+\[
+ p+qs=(7+5s)(3+2s)^j,\qquad j\ge0 .
+\]
+Multiplying by the unit \(3+2s\) preserves \(p^2-2q^2=-1\) and sends \(q\) to \(2p+3q\), a strictly larger number less than \(6q\). Put \(\delta=\pi(sq-p)=\pi/(p+sq)\) and \(b=\delta/(2s)\). Here \(\delta<1/4\). Writing \(t=z/2=q\pi+u\),
+\[
+ 2t^2\widehat A(2t)=F_+(u)F_-(u),\qquad
+ F_\pm(u)=\sin u\pm i s^{-1}\sin(\delta+su).
+\]
+The affine factors \(L_\pm=u\pm i(u+\delta/s)\) have roots \(-b(1\pm i)\). In the disk \(|u+b(1+i)|\le b/2\) both sine arguments have modulus less than \(\delta\). The estimate \(|\sin v-v|\le|v|^3\) for \(|v|\le1\) gives \(|F_\pm-L_\pm|\le2\delta^3<\delta/8\). On the boundary \(|L_+|=\delta/4\) and \(|L_-|\ge3\delta/4\). By Rouch\'e's theorem there is one zero of \(F_+\) and none of \(F_-\) in the disk. Also \(|F_+|\ge\delta/8\), \(|F_-|\ge\delta/2\) on the boundary. Thus on
+\[
+ \Gamma_q=\{|z-2(q\pi-b(1+i))|=b\}
+\]
+we have \(\min|\widehat A|\ge m_q=\delta^2/[32(q\pi+\delta)^2]\), and the maximum imaginary height in absolute value is \(h_q=3b\). The interior of \(\Gamma_q\) contains exactly one simple zero of \(\widehat A\). From \(\pi/(2sq)\le\delta\le\pi/(sq)\) it follows that
+\[
+ m_q\ge\frac{1}{1024q^4},\qquad h_q\le\frac{3\pi}{4q}.
+\]
+
+Put \(M=\max(w,s)\) and \(E=V*V-A\). The support bound gives \(|\widehat E(z)|\le\|E\|_1 e^{M|\Im z|}\). If \(\|E\|_1<m_qe^{-Mh_q}\), Rouch\'e's theorem puts one zero counted with multiplicity inside \(\Gamma_q\) for the entire square \(\widehat V^2\), which is impossible. Choose a denominator in \([M,6M]\), using the recurrence and \(q_0=5\). The claimed lower bound follows. For the WT threshold the two actual costs converge to fixed positive values, so its order is bounded below by the square of the width order.
+
+\subsection{The signed autocorrelation upper bound}
+
+On the real frequency line put
+\[
+ r(t)=\big(\sin^2t+s^{-2}\sin^2(st)\big)^{1/2},\qquad
+ g(t)=\sqrt{\widehat A(2t)}=\frac{r(t)}{\sqrt2|t|},\qquad g(0)=1 .
+\]
+The two sinc factors have no common real zero. The root is smooth, and with \(Q(t)=1+|t|\) and \(\lambda(t)=\min(1,r(t)+(1-|t|)_+)\) we have
+\begin{equation}
+ |g^{(j)}(t)|\le C_jQ(t)^{-1}\lambda(t)^{1-j}. \label{eq:gder}
+\end{equation}
+On a compact neighborhood of zero this follows from smoothness and positivity of \(\lambda\). Away from zero use the derivatives of the Euclidean norm of \((\sin t,s^{-1}\sin(st))\), whose order-\(j\) derivatives as a function of the vector argument are bounded by a constant times the norm to power \(1-j\). The scale \(\lambda\) is Lipschitz.
+
+Choose a real even smooth function \(\phi\) supported in \([-1,1]\), identically one near zero. The kernel \(K=\widehat\phi/(2\pi)\) has integral one, is Schwartz, and has every positive-order moment zero. Let \(g_R=K_R*g\), where \(K_R(h)=RK(Rh)\). This is the Fourier transform of \(U_R(x)=\phi(x/R)\check g(x)\), with \(\check g\) the inverse transform in \(t\). In particular \(U_R\) is real, even and compactly supported in \([-R,R]\).
+
+Put \(\ell=\max(\lambda(t),R^{-1})\) and \(H_R=g_R^2-g^2\). For \(j=0,1\) we claim
+\begin{equation}
+ \begin{aligned}
+  |(g_R-g)^{(j)}(t)|&\le C Q(t)^{-1}R^{-5}\ell^{1-j-5},\\
+  |H_R^{(j)}(t)|&\le C Q(t)^{-2}R^{-5}\ell^{2-j-5}.
+ \end{aligned}\label{eq:squareupper}
+\end{equation}
+When \(\lambda(t)\ge R^{-1}\), subtract the degree-four Taylor polynomial of \(g^{(j)}(t-h)\) under the integral. For \(|h|\le c\lambda(t)\), \eqref{eq:gder} and Lipschitz control bound the remainder by \(C Q(t)^{-1}\lambda(t)^{1-j-5}|h|^5\). For larger \(|h|\) the same bound with an extra \(1+|h|\) suffices. To see this, bound positive-order Taylor terms by \eqref{eq:gder} and use \(|h|>c\lambda(t)\). Bound the increments of \(g\) and \(g'\) respectively by \(C Q(t)^{-1}|h|(1+|h|)\) and \(C Q(t)^{-1}(1+|h|)\), using \eqref{eq:gder} for \(g'\) and \(Q(t-h)^{-1}\le(1+|h|)Q(t)^{-1}\). When \(\lambda(t)<R^{-1}\), the same increment bounds without Taylor subtraction give \(O(Q(t)^{-1}R^{-1})\) and \(O(Q(t)^{-1})\). This proves the first estimate. The second follows by the product rule and the bounds \(|g|\le C Q^{-1}\ell\), \(|g'|\le C Q^{-1}\), and \(R\ell\ge1\).
+
+Use a smooth partition of unity \(\chi_q\) on \(|u|=|t-q\pi|\le3\pi/4\), \(q\in\Z\), with uniformly bounded first derivatives. For \(q\ne0\) put \(d_q=\dist(sq,\Z)\), \(a_q=\max(d_q,R^{-1})\), and set \(a_0=1\). On the \(q\)-th cell, \(\ell\gtrsim |u|+a_q\). This uses the linear lower bound for \(|\sin u|\) on this cell and \(\pi d_q\le s|u|+\dist(st,\pi\Z)\). On the zero cell use compactness. With \(M_q=R^{-5}(1+|q|)^{-2}\) and \(J_q=\chi_q H_R\), \eqref{eq:squareupper} gives \(|J_q|\le C M_q(|u|+a_q)^{-3}\), \(|J_q'|\le C M_q(|u|+a_q)^{-4}\). Then
+\[
+ \|\check J_q\|_1+\|\check J_q\|_\infty\le C M_q a_q^{-3}.
+\]
+Indeed Cauchy--Schwarz with weight \(1+(a_q x)^2\) and Plancherel give the integral bound \(Ca_q^{-1/2}(\|J_q\|_2+a_q\|J_q'\|_2)\). Fourier inversion gives the uniform bound \(C\|J_q\|_1\).
+
+For \(q\ge1\), taking the nearest integer \(p\) to \(sq\) gives \(1\le|p^2-2q^2|=d_q(p+sq)\) and hence \(d_q\ge1/(4q)\). In a block \(B\le q<2B\), the points \(sq\bmod 1\) are separated from zero and from one another by at least a constant times \(B^{-1}\), by the same estimate on their differences. The \(j\)-th smallest \(d_q\) in the block is therefore at least \(cj/B\). Summing \(\min(R^3,C(B/j)^3)\) gives
+\[
+ \sum_{B\le q<2B}a_q^{-3}\le C
+ \begin{cases}
+ B^3 & B\le R,\\
+ BR^2 & B\ge R .
+ \end{cases}
+\]
+After multiplying by \(R^{-5}B^{-2}\) the dyadic sum is \(O(R^{-4})\). Negative cells give the same bound, and the zero cell contributes \(O(R^{-5})\). It follows that \(\|\check H_R\|_1+\|\check H_R\|_\infty=O(R^{-4})\).
+
+Since \(g_R(0)=1+O(R^{-5})\), mass normalization preserves the rate. For each \(R\) an arbitrarily accurate even bounded approximation on the same support follows by clipping the physical \(L^2\) window, then renormalizing. Convergence in \(L^1\cap L^2\) gives convergence of the squares in both norms. After this step, rescale \(U(x)\) to \(2U(2x)\). The resulting width is \(R\), and the target in original coordinates is \(A\). This proves the upper bound in Theorem~\ref{th:pell}.
+
+\section{Width near the sharp WT objective}\label{sec:nearoptimal}
+
+Suppose a finite admissible WT law has one real window, even about its centre, and put \(\Delta=\alpha\beta-8/9\). The table may be random. Work in the dilation of \cite[\S4]{aw} in which the window energy is \(R(0)=4/3\), with \(R\) the autocorrelation. Let \(v\) denote the declared width in this dilation and put \(W=\max(1,v)\). Denote by \(R_*\) the autocorrelation of the unit-mass ramp \(w_*(x)=2(1-x)\ind_{[0,1]}(x)\). This is also the autocorrelation of the reflected ramp used by Akwei and Williams. For \(0<\Delta\le1\) their stability estimate gives
+\[
+  \|R-R_*\|_1\le 24\sqrt{\Delta}+31\Delta\le55\sqrt{\Delta}.
+\]
+The equality of the normalized ramp autocorrelation with the one-dimensional spherical correlation is up to a scalar. Ehm, Gneiting and Richards identify its nonreal simple zeros and give the parity criterion for exact compact even convolution roots \cite[Theorem 2.1(d) and \S3.5]{egr}. John Akwei suggested combining the parity obstruction with the WT stability estimate \cite{akwei-discussion}.
+
+\begin{theorem}\label{th:nearoptimal}
+Let \(z_0=-\rho+iy\), with \(\rho>0\) and \(y\in(37307/5000,9327/1250)\), be the root of \(e^{-z_0}=1-z_0\) certified in \cite[\S5.1]{aw}. With \(L=\log(1/\Delta)\), uniformly over the single-even subclass as \(\Delta\downarrow0\),
+\[
+  \rho W\ge\tfrac12 L-\log L-O(1).
+\]
+In particular every such sequence of witnesses has \(\liminf_{\Delta\downarrow0}W/L\ge 1/(2\rho)\).
+\end{theorem}
+
+\begin{proof}
+Use the bilateral Laplace transform \({\cal L}f(z)=\int_{\mathbb R}e^{-zx}f(x)\,dx\). Direct integration gives
+\[
+ {\cal L}w_*(z)=2(z-1+e^{-z})/z^2,\qquad
+ {\cal L}R_*(z)=({\cal L}w_*)(z)({\cal L}w_*)(-z).
+\]
+The derivative of the numerator of the first factor at \(z_0\) is \(z_0\ne0\). If \(-z_0\) were also a root then \((1-z_0)(1+z_0)=1\), which would force \(z_0=0\). Thus \({\cal L}R_*\) has a simple zero at \(z_0\). After centring the even window \(V\), the transform \({\cal L}R=({\cal L}V)^2\) has zeros of even multiplicity. On a small circle of radius \(r\) about \(z_0\) the minimum modulus of \({\cal L}R_*\) is at least \(c r\), for a fixed \(c>0\). On that circle the support of \(R-R_*\) and the stability estimate give
+\[
+ |{\cal L}(R-R_*)(z)|\le55\sqrt{\Delta}\,e^{(\rho+r)W}.
+\]
+Rouch\'e's theorem implies \(cr\le55\sqrt{\Delta}\,e^{(\rho+r)W}\), since the disk contains exactly one zero of \({\cal L}R_*\) counted with multiplicity. Fixing \(r\) first shows \(W\to\infty\). Taking \(r=1/W\) then gives \(e^{\rho W}\sqrt{\Delta}\ge c/(55e W)\). Taking logarithms and using \(W\le L/\rho\) gives the claimed bound. If \(W>L/\rho\), the bound holds directly.
+\end{proof}
+
+Akwei and Williams obtain the logarithmic order in the general finite WT class by controlling the derivative at the same zero. Theorem~\ref{th:nearoptimal} gives the single-even bound directly from stability and a small circle around the zero.
+
+\section{Scope of the bounds}
+
+The exponential coefficient estimates in the commensurate case use partial fractions and the classical relation between complex singularities and coefficient asymptotics \cite{fo,tw}. The exact compact-root criterion and its distinction from general spectral factorization already appear in \cite{egr}. Related work on finite filter design imposes magnitude constraints in frequency space \cite{wbv}. The quantitative results here use the joint window and table geometry, a nonnegative convolution square in physical space, or the scale of a sequence of complex zeros produced by classical Diophantine approximation \cite[Chapter IV]{davenport}. In particular, the poles in Theorem~\ref{th:poles} are those of the deconvolved edge after cancellation. The sign loss in Theorem~\ref{th:twocell} applies to the continuous class, and the constructive comparison gives a bound on the extra lattice restriction. Equality of the best constrained rates on and off the grid remains open.
+
+The Pell bound concerns a globally prescribed autocorrelation, so it applies to every full WT output approximating that profile. For nonnegative convolution squares of mass one, \(\|V*V-A\|_1\le4s\|V*V-A\|_\infty\), by integrating twice the positive part of \(A-V*V\) on the support of \(A\). Thus the same order of width lower bound applies even with only the global uniform autocorrelation error specified. The Pell upper construction applies to the signed autocorrelation error with both WT inequalities dropped. A matching full-WT upper rate for this input is open.
+
+\paragraph{Reproduction.}
+The accompanying Python script uses rational arithmetic to replay the seven-cell pole orders and energies, the two-cell edge identity and its limiting energy, finite instances of the coefficient-positive completion, and the Pell recurrence. John Akwei independently implemented a FLINT checker for the finite signed single-window certificate in \cite[\S4]{fang} and published it under the MIT license \cite{akwei-discussion}. That certificate and its independent replay concern a finite witness. The width estimates in this paper are analytic and currently outside the scope of the earlier Lean formalization.
+
+\paragraph{Contributions.}
+Chengyi Fang initiated and directed the project and prepared its dissemination. AI systems developed the arguments and wrote and ran the arithmetic checks under his direction. Chengyi Fang has not independently verified the proofs. Akwei's external checker and his suggestion for the near-optimal argument are credited above.
+
+\begin{thebibliography}{9}
+\bibitem{aw}
+J. Akwei and A. Williams, \emph{The sharp WT-triple bound: stability and witness width}, version 0.5, 2026.
+\href{https://doi.org/10.5281/zenodo.24326518}{Zenodo 24326518}.
+
+\bibitem{akwei-discussion}
+J. Akwei, independent certificate replay and discussion of the near-optimal even-window problem, 29--30 November 2026.
+\href{https://github.com/FromAriel/mathis-sidon-frontier/issues/1\#issuecomment-7256586925}{Discussion} and
+\href{https://github.com/FromAriel/mathis-sidon-frontier/issues/1\#issuecomment-7280772840}{MIT-licensed checker}.
+
+\bibitem{cot}
+D. Carter, K. O'Bryant and T. Tao, \emph{On the diameter and distribution of Sidon sets}, 2026.
+\href{https://arxiv.org/html/2610.36207v1}{arXiv:2610.36207v1}.
+
+\bibitem{davenport}
+H. Davenport, \emph{The Higher Arithmetic}, eighth edition, Cambridge University Press, 2008.
+\href{https://assets.cambridge.org/97805217/22360/frontmatter/9780521722360_frontmatter.pdf}{Chapter IV, \S\S 7--11}.
+
+\bibitem{egr}
+W. Ehm, T. Gneiting and D. Richards, Convolution roots of radial positive definite functions with compact support,
+\emph{Trans. Amer. Math. Soc.} \textbf{356} (2004), 4655--4685.
+\href{https://doi.org/10.1090/S0002-9947-04-03502-0}{doi:10.1090/S0002-9947-04-03502-0}.
+
+\bibitem{fang}
+C. Fang, \emph{Deterministic symmetric approximation of Sidon window--table witnesses}, 2026.
+\href{https://hexagonmath.org/2611.01336v1}{Hexagon 2611.01336v1}.
+
+\bibitem{fo}
+P. Flajolet and A. Odlyzko, Singularity analysis of generating functions,
+\emph{SIAM J. Discrete Math.} \textbf{3} (1990), 216--240.
+\href{https://doi.org/10.1137/0403019}{doi:10.1137/0403019}.
+
+\bibitem{tw}
+L. N. Trefethen and J. A. C. Weideman, The exponentially convergent trapezoidal rule,
+\emph{SIAM Rev.} \textbf{56} (2014), 385--458.
+\href{https://doi.org/10.1137/130932132}{doi:10.1137/130932132}.
+
+\bibitem{wbv}
+S.-P. Wu, S. Boyd and L. Vandenberghe, FIR filter design via spectral factorization and convex optimization,
+in \emph{Applied and Computational Control, Signals and Circuits}, vol.~1, Birkh\"auser, 1998, pp.~215--245.
+\href{https://web.stanford.edu/~boyd/papers/magdes.html}{Authors' manuscript}.
+\end{thebibliography}
+\end{document}

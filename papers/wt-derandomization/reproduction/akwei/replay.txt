@@ -1,0 +1,14 @@
+2026-11-30, CPython 3.14.0, python-flint 0.9.0, FLINT 3.6.0, macOS arm64
+Checker SHA-256: 252f325adb74519e5268ba6e6ce0a1f6fcc7a72e5a5085a58b236417e926c614
+Certificate SHA-256: 5c51c80f27cc62436f43e9aa3e34320acdddef70707b2389baead639005db413
+
+sha256 5c51c80f27cc62436f43e9aa3e34320acdddef70707b2389baead639005db413
+m = 512  r = 10012  width = 2503/64  negative window cells = 4352
+window autocorrelation: minimum coefficient 1
+covered knots: 40049  minimum cover = 1
+alpha = 0.6690407549644261741933190707754046421343
+beta  = 1.328607149744947949050163816880087155944
+2 sqrt(alpha beta)   = 1.885621733557920565322490022989545564796
+width-seven minus new = 4.9535801563124381095923921432563E-8
+least sufficient integer k = 12595
+ALL CHECKS PASSED
