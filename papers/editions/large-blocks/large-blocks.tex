@@ -1,6 +1,6 @@
 \documentclass[11pt]{article}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,microtype,amsmath,amsthm,amssymb,booktabs,needspace}
+\usepackage{lmodern,microtype,amsmath,amsthm,amssymb,booktabs,needspace,longtable,array,calc}
 \usepackage[a4paper,margin=26mm,top=25mm,bottom=26mm]{geometry}
 \usepackage[hidelinks]{hyperref}
 \hypersetup{pdftitle={The real-rootedness threshold for set partitions counted by large blocks},pdfauthor={Chengyi Fang}}
@@ -13,7 +13,7 @@
 \setlength{\parskip}{1.5pt}
 \title{The real-rootedness threshold for set partitions\\counted by large blocks}
 \author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
-\date{29 November 2026}
+\date{30 November 2026 \\ \small Version 4}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -22,14 +22,14 @@ Mark each block of size at least \(j\) in an unordered partition of an
 \(n\) if and only if \(1\le j\le8\). Equivalently, the number of marked
 blocks in a uniform partition is a sum of independent Bernoulli variables
 in distribution for every \(n\) precisely at those thresholds.
-For \(j=9\) the first Laguerre inequality already fails in row \(18517\)
-at \(-1/2\). Every \(j\ge9\) has a failing row, although for each fixed
-\(j\ge4\) all sufficiently late rows have simple negative zeros and
-interlace strictly over every gap from one to \(j\). At \(j=4\) strict
-interlacing holds throughout. For \(5\le j\le8\), integer-phase sign tests
-and certified contour bounds meet the finite root isolations at row
-\(4097\). Whether the directed interlacing holds in every row at these
-four thresholds remains open.
+At threshold nine the first failing row is \(18420\), with one
+conjugate pair and \(2044\) simple negative roots. A Laguerre inequality
+fails there at \(-41/85\). For thresholds \(4,\ldots,8\) every row has
+simple negative zeros and strictly interlaces each of the next \(j\)
+rows in the directed order. For every fixed \(j\ge4\) this interlacing
+holds from some row onward, even when the threshold has earlier
+failures. The proof uses complex saddle estimates and reproducible
+integer and interval certificates.
 \end{abstract}
 
 \section{The statistic and the two quantifiers}
@@ -63,8 +63,7 @@ Threshold & Established behavior of the ordinary unordered rows\\
 \midrule
 \(1,2,3\) & All-row real-rootedness was known \cite{an,symcat,reachable}.\\
 \(4\) & All rows and all four directed gaps, Theorem~\ref{pos:main}.\\
-\(5,6,7,8\) & Every row has simple negative zeros, Theorem~\ref{all:classification}.\\
- & All gaps through row \(4096\) and eventually.\\
+\(5,6,7,8\) & All rows and all \(j\) directed gaps, Theorem~\ref{all:allgaps}.\\
 \(j\ge9\) & Finitely many failing rows, at least one for each \(j\).\\
 \bottomrule
 \end{tabular}
@@ -79,63 +78,103 @@ result for negative zeros, the compact-radius saddle estimate and the
 angular minimum \cite{checkpoint}; his research program records
 Pfannerer's threshold-three asymptotic approach \cite{bkw}. An earlier
 version of the present work matched both ends and proved eventual
-four-gap interlacing at \(j=4\) \cite{v2}. The proof below closes
-the finite-to-asymptotic gap at that threshold, treats every fixed
-\(j\ge4\), and separates the thresholds admitting certified
-counterexamples. The real point tests in the next section can be
+four-gap interlacing at \(j=4\) \cite{v2}. The proof below closes the finite-to-asymptotic gaps at thresholds
+\(4,\ldots,8\), treats every fixed \(j\ge4\), and separates the thresholds
+admitting certified counterexamples. The real point tests in the next section can be
 checked before undertaking any complex asymptotic analysis.
 
-\section{Two integer certificates at threshold nine}\label{sec:finite}
-\begin{proposition}\label{finite:two}
-Let \(P=P_{n,9}\). For each of the two pairs
+\section{The first failure at threshold nine}\label{sec:finite}
+
+\begin{proposition}\label{finite:first}
+At threshold nine the least \(n\) with a nonreal root is \(18420\).
+In this row there are \(2044\) simple negative roots and one simple
+conjugate pair. At \(x=-41/85\), writing \(P=P_{18420,9}\), one has
 \[
-       (n,x)=(18517,-1/2),\qquad(20000,-10/19),
+ P(x)P''(x)>0,\qquad 10^6P'(x)^2<437561P(x)P''(x).
 \]
-one has \(5P'(x)^2<P(x)P''(x)\). Consequently each row has at least
-one nonreal conjugate pair.
 \end{proposition}
+
 \begin{proof}
-For a real polynomial with all zeros \(a_i\) real, logarithmic
+For a real polynomial with all zeros \(r_i\) real, logarithmic
 differentiation gives
 \[
-       P'(x)^2-P(x)P''(x)=P(x)^2\sum_i(x-a_i)^{-2}\ge0
+ P'(x)^2-P(x)P''(x)=P(x)^2\sum_i(x-r_i)^{-2}\ge0
 \]
-away from the zeros, and the inequality extends to them by continuity.
-It remains to check the reversed strict inequality in the proposition.
-Use \(P_0=1\), zero rows at negative indices, and Zhan's recurrence
-in the form
-\[
- P_{m+1}=P_m+tP'_m+\sum_{h=1}^{7}\binom mhP_{m-h}
-                     +t\binom m8 P_{m-8},\qquad P_m=P_{m,9}.
-\]
-Indeed the new label either forms a singleton, joins an already marked
-block, or joins \(h=1,\ldots,8\) old labels that formed an unmarked
-block. Only \(h=8\) creates a new mark.
+away from the zeros. The displayed strict inequality therefore implies
+a nonreal pair.
 
-Here is the complete numerical test on the resulting integer
-coefficients \(c_d,\ldots,c_0\) at \(x=a/b\). Starting with
-\((Y,V,W,Q)=(0,0,0,1)\), replace the tuple for each successive \(c\) by
+Set \(P_m=P_{m,9}\), \(P_0=1\) and \(P_m=0\) for \(m<0\).
+The new label can form a singleton, join an already marked block,
+or join an unmarked block of size \(h=1,\ldots,8\). Only \(h=8\)
+creates a mark. Thus
 \[
-       (aY+cQ,\ aV+Y,\ aW+2V,\ bQ).
+ P_{m+1}=P_m+tP_m'+\sum_{h=1}^7\binom mh P_{m-h}
+             +t\binom m8 P_{m-8}.
 \]
-The first three outputs are the value and first two derivatives at
-\(a\) of \(b^dP(X/b)\). Hence the ratio \(V^2/(YW)\) is unchanged
-by homogenization. Exact integer division gives
+For \(x=a/b\), read the row coefficients in descending order. Starting
+at \((Y,V,W,Q)=(0,0,0,1)\), one coefficient \(c\) at a time gives the
+simultaneous update
 \[
-\begin{array}{c|r|r|c}
-n&d&\lfloor 10^6 V^2/(YW)\rfloor&YW\\ \hline
-18517&2057&191068&>0\\
-20000&2222&198809&>0 .
-\end{array}
+ (Y,V,W,Q)\longmapsto(aY+cQ,\ aV+Y,\ aW+2V,\ bQ).
 \]
-The three updates and the integer recurrence comprise the direct
-verifier \texttt{exact\_rows.py}. A second implementation,
-\texttt{integer\_witness.py}, encloses the same comparisons using
-only Python integers and rational error bounds for a finite Fourier
-sum. Its error analysis is included with the certificate.
+The first three outputs are the value and two derivatives at \(a\)
+of \(b^{\deg P_n}P_n(X/b)\), so \(V^2/(YW)\) is the original Laguerre
+ratio. Exact integer division gives the first three rows of the table.
+The last row is retained from the original integer certificate.
+
+\begin{center}
+\begin{tabular}{@{}rrcrl@{}}
+\toprule
+\(n\)&degree&\(x\)&\(\lfloor10^6 V^2/(YW)\rfloor\)&\(YW\)\\
+\midrule
+\(18420\)&2046&\(-41/85\)&437560&\(>0\)\\
+\(18420\)&2046&\(-60293/125000\)&38161&\(>0\)\\
+\(18517\)&2057&\(-1/2\)&191068&\(>0\)\\
+\(20000\)&2222&\(-10/19\)&198809&\(>0\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For every \(0\le n\le18419\), generate the coefficients by the recurrence
+using outward-rounded enclosures. The signed Graeffe map
+\(G(p)=e(-x)^2+x\,o(-x)^2\), where \(p(x)=e(x^2)+xo(x^2)\),
+replaces each root \(r\) by \(-r^2\). The verifier finds an iterate
+\(\sum c_kx^k\) with positive coefficients and \(c_k^2>4c_{k-1}c_{k+1}\).
+These inequalities give simple negative roots \cite{kurtz}.
+Indeed, set \(w_k=c_{k-1}/c_k\). At \(x=-\sqrt{w_kw_{k+1}}\) both adjacent
+terms have magnitude less than half the central term. Each remaining
+alternating tail is bounded by its first term, giving sign \((-1)^k\).
+A nonreal conjugate pair from the original would either remain
+nonreal after the iterations or give a repeated real root. The strict
+degree count excludes both. The finite computation covers the prefix
+in \(63\) adjacent ranges.
+
+At \(n=18420\), \(2043\) dyadic interior probes together with the signs
+at zero and as \(t\to-\infty\) give \(2044\) disjoint sign changes of the
+original polynomial. Its degree is \(2046\), so those and the Laguerre
+pair exhaust all roots. The same original-row arithmetic puts one
+simple zero within \(10^{-12}\) of
+\(-0.4823411587830+0.0000228694059i\) and the other in the conjugate
+disk. For the disk count the certificate compares the linear term
+of \(P(c+10^{-12}u)\) with the sum of the moduli of all other
+terms on \(|u|=1\).
 \end{proof}
 
-There are two other ways to recognize the failure at row \(20000\).
+The recurrence and Horner updates comprise the direct integer program
+\texttt{check\_laguerre.py}. The companion standard-library program
+verifies the three earlier bounds using integer dyadic enclosures
+of a finite Fourier sum. The archived Lean proofs establish failure
+to split at \(18420\) and \(18517\) from the original coefficient
+recurrence. Their integer comparisons use \texttt{native\_decide}.
+The Lean test at \(18420\) uses \(-60293/125000\). The prefix and
+the disks use separate certificates.
+
+At row \(18421\) there is a global recovery to \(2046\) distinct
+negative roots. The later finite rectangle tests in the supplementary
+notes give local root counts, while the first three collision pencils
+have global counts from common exterior sign intervals.
+
+Two further certificates recognize the failure at row \(20000\).
 At \(x=-527/1024\) the same integer coefficients give
 \[
  |P(x+i/1024)|<(8371/10000)|P(x)|.
@@ -163,67 +202,2178 @@ at \(n=18682,\ t=-1/2+i/100000\) gives
 \(\Im(P'(t)\overline{P(t)})>0\) \cite{otherrow}; a real-rooted
 polynomial would have \(\Im(P'/P)<0\) in the upper half-plane.
 
-\input{failure}
-\input{positive}
-
-\input{small-thresholds}
-
-\section{The remaining interlacing question}
-At thresholds five through eight every single row is now understood.
-The paired-row question remains open between the finite and eventual
-ranges. The interval recurrence checks every admissible gap whose larger
-index is at most \(4096\); at threshold eight the source reports checks
-through \(6000\) \cite{allsmall}. An independent replay here reached
-\(4499\), giving \(403\) rows of overlap with the analytic proof from
-\(4097\). The single-row tests use signs at integer multiples of the
-saddle phase. Comparing two rows requires enough precision to order
-their individual roots.
-
-For these four small thresholds, at a true pre-fold saddle the first
-conjugate pair is the unique maximizing pair on its circle
-\cite{geometry}. One exact comparison also follows directly from
-stationarity. Write \(\Theta(n,x)=\Im(A_j(z)-xB_j(z)-n\log z)\)
-on this branch. Differentiating at fixed \(x\) gives
-\(\partial_n\Theta=-\arg z\). The fold parameter decreases with
-\(n\), since its derivative is \(-1/(DB_j)(z_f)<0\) at the real
-fold \(z_f\), where \(D=z\partial_z\). Thus for \(x>x_f(n)\) the
-whole segment from \(n\) to \(n+l\) stays on the branch. Integrating
-\(0<\arg z<\pi/j\) proves
+\section{A failing row at every threshold from nine onwards}
+\begin{theorem}\label{negative:all}
+For every \(j\ge9\) there exists \(n\) such that \(P_{n,j}\) has a
+nonreal zero. For \(j\ge23\) one may take
 \[
-         -l\pi/j < \Theta(n+l,x)-\Theta(n,x) <0
-         \qquad(0<l\le j).
+               r=100j/151,\qquad n=\lfloor r e^r+1/2\rfloor .
 \]
-This saddle geometry changes at threshold nine: on row \(60000\)
-a remote angle on the radius-\(10.76\) circle exceeds the real
-exponent at the first saddle by more than \(298\) \cite{geometry}.
-The finite-radius gain over competing peaks and
-the sign of the normalized insertion at a zero of the coefficient
-integral are separate estimates. Near a fold the curvature vanishes;
-at the opposite edge the leading insertion for a full lag \(j\)
-vanishes. Section~\ref{pos:four} overcomes both issues at \(j=4\).
-For the four intervening thresholds an effective estimate of these
-centered integrals, joined to strict displacement estimates between
-rows at the outermost ranks, could settle the interlacing question. Exact testing of more rows
-alone supplies no upper bound for the last failure.
+\end{theorem}
+\begin{proof}
+Write \(T(w)=P_{n,j}(1+w)\). If all roots of \(P_{n,j}\) are real,
+the roots of \(T\) are \(-a_i\) with \(a_i>0\). Hence, for \(\Im w>0\),
+\begin{equation}\label{neg:pick}
+       \Im\frac{wT'(w)}{T(w)}=\sum_i\frac{a_i\Im w}{|w+a_i|^2}>0 .
+\end{equation}
+We exhibit points of the upper half-plane where the denominator
+is nonzero and the left side is negative.
+
+\emph{The interval of thresholds \(j\ge23\).}
+Let \(\kappa=151/100,\ s=1/r,\ \mu=e^r,\ B=B_j\), so
+\(0<s\le0.067\). With \(z=r e^{sv}\) put
+\[
+ L(v)=\exp((e^{sv}-1)/s),\qquad C(v)=B(r e^{sv})/B(r),\qquad
+ F(v)=L(v)+sW C(v)-\frac{n}{r\mu}v.
+\]
+Set \(w=\mu s W/B(r)\). On a vertical line in \(v\), integration over
+a period \(2\pi r\) traces a circle about zero in \(z\). The coefficient
+integrals for \(T\) and \(wT'/(\mu s)\) have a common nonzero factor
+and integrands \(e^{\mu F}\) and \(WC e^{\mu F}\), respectively,
+in the same measure \(dv/i\).
+
+Take \(v_*=2\pi i+sd\), choosing \(d\) on the four consecutive
+intervals with endpoints \(0,0.0154,0.025,0.04,0.067\) as
+\(-22+27i,-8+10i,-3+2i,-2-2i\), respectively. Either choice works
+at a shared endpoint. Define
+\[
+             W=\frac{n/(r\mu)-L'(v_*)}{sC'(v_*)},\qquad a=\Re v_* .
+\]
+This choice makes \(F'(v_*)=0\). The following outward-rounded
+bounds hold on the full parameter intervals:
+\begin{equation}\label{neg:boxes}
+ \Im W>0,\qquad |W|<100,\qquad \Im(WC(v_*))<-0.02 .
+\end{equation}
+For \(|y-\Im v_*|\ge0.35,\ |y|\le\pi r\), the real part of
+\(F(a+iy)-F(v_*)\) is less than \(-0.002s\).
+Throughout \(|y-\Im v_*|\le0.35\) the derivative bounds are
+\[
+ \Re F''>0.4,\quad |F''|<5,\quad |F'''|<15,\quad
+       |WC'|<100,\quad |WC''|<240 .
+\]
+
+For clarity, we specify the removable divisions and the infinite
+tails in this finite certificate. Set \(p_0=1\),
+\(p_h=\prod_{\ell=1}^h(\kappa+\ell s)^{-1}\). Factoring the first
+term from the exponential tail gives, for \(0\le q\le3\),
+\[
+ C^{(q)}(v)=
+ e^{\kappa v}\frac{\sum_{h\ge0}p_h(\kappa+hs)^q e^{hsv}}
+                    {\sum_{h\ge0}p_h}.
+\]
+At \(\Re v=a\le0\) the numerator sum starting at \(108\) has
+absolute value \(<10^{-14}\), by comparison with
+\(\kappa^{-h}(\kappa+0.067h)^3\) and its successive ratio.
+The same estimate bounds the denominator tail. With
+\(E_\ell(z)=\sum_{m\ge0}z^m/(m+\ell)!\) put
+\(p_*=d+v_*^2 E_2(sv_*)\). Since \(L(v_*)=e^{s p_*}\),
+\[
+ W=\frac{(n-r\mu)/\mu-(p_*+v_*)E_1(s(p_*+v_*))}{C'(v_*)}.
+\]
+The rounding term lies in \([-\tfrac12 e^{-1/s},\tfrac12 e^{-1/s}]\).
+These formulas extend to the endpoint \(s=0\). For \(\ell=1,2\)
+and \(|z|<1.9\) the first \(31\) terms of \(E_\ell\) leave an error
+less than \(10^{-18}\); for other arguments the exponential identity
+or the bound \(e^{|z|}/\ell!\) applies.
+
+Writing \(y=2\pi k+\theta,\ v=a+iy,\ p=\Re d+v^2 E_2(sv)\) gives
+\[
+ \frac{\Re(L(v)-L(v_*))}{s}
+ =-\frac{2\sin^2(\theta/2)}s+
+    \Re\{e^{i\theta}p E_1(sp)-p_*E_1(sp_*)\}.
+\]
+For an upper bound on the first term use the right endpoint of the
+\(s\)-interval. The linear drift in \(F\) has the same real part on
+the entire vertical line. For \(25\le |y|\le\pi r\),
+\(|L(a+iy)|\le |L(a+25i)|\) and \(|C(a+iy)|\le C(a)\). The
+remaining comparisons belong to a bounded rectangle. Subdivision in
+\texttt{check\_failure\_threshold\_continuum.py} certifies
+\eqref{neg:boxes} on \(72,27,40,223\) parameter subintervals in the
+four respective ranges. Its local derivative bounds use a closed
+interval slightly wider than the discarded central portion.
+
+Normalize both integrals by \(e^{\mu F(v_*)}\). Put \(h=y-\Im v_*\),
+\(D=F''(v_*)\), \(J=\exp(\mu(F(v_*+ih)-F(v_*)))\) and
+\(g=\exp(-\mu D h^2/2)\). On \(|h|\le0.35\), Taylor's formula and
+\(\Re F''>0.4\) give
+\[
+ |J|,|g|\le e^{-0.2\mu h^2},\qquad
+ |J-g|\le(15/6)\mu |h|^3 e^{-0.2\mu h^2}.
+\]
+Integration bounds the last error by \(62.5/\mu\).
+The full Gaussian integral has modulus at least
+\(\sqrt{2\pi/(5\mu)}\), and its tails cost at most
+\(2e^{-0.2\mu(0.35)^2}/(0.4\mu\cdot0.35)\).
+The rest of the true contour contributes at most
+\(2\pi r e^{-0.002\mu/r}<\mu^{-2}\), since
+\(0.002 e^r/r>3r\) and \(2\pi r<e^r\) for \(r\ge1/0.067\).
+As \(\mu>3\cdot10^6\), the actual denominator has modulus
+\(>\mu^{-1/2}\).
+
+Subtract \(WC(v_*)\) times this denominator from the normalized
+numerator. The linear term \(ihWC'(v_*)\) integrates to zero
+against \(g\) on the symmetric central arc. There the amplitude
+Taylor remainder is bounded by \(120h^2\); the product of the
+linear term with \(J-g\) costs at most
+\(250\mu h^4e^{-0.2\mu h^2}\). The two Gaussian moments and the
+complementary arc give a total bounded by
+\[
+ \frac{120\sqrt{2\pi}}{(0.4\mu)^{3/2}}+
+ \frac{750\mu\sqrt{2\pi}}{(0.4\mu)^{5/2}}+200\mu^{-2}
+ <20000\mu^{-3/2}+200\mu^{-2}.
+\]
+Dividing by the denominator gives an error \(<0.007\). Thus
+\(\Im(wT'/(\mu sT))<-0.013\), contradicting \eqref{neg:pick}.
+
+\emph{The remaining thresholds.}
+Proposition~\ref{finite:first} gives \(j=9\). For \(j=10,\ldots,22\),
+in increasing order, the following rows suffice:
+\[
+\begin{gathered}
+26685,\ 31578,\ 42720,\ 94133,\ 206193,\ 449351,\ 974908,\\
+2106889,\ 4537476,\ 9741919,\ 20857871,\ 44545965,\ 94920679 .
+\end{gathered}
+\]
+The file \texttt{check\_failure\_threshold\_base.py} specifies the
+upper-half-plane rational \(w\), two radii \(r_c>r_o>0\), angle
+\(c\in(0,\pi)\) and anchor \(z_0\) for each row. Integrate on the
+radius-\(r_c\) central arc \(|\arg z|\le c\), the radius-\(r_o\)
+complement and their two radial connectors. Set
+\[
+ S=e^z+wB(z)-e^{z_0}-wB(z_0)-n\log(z/z_0),\qquad
+ V=w(B(z)-B(z_0))/10000 .
+\]
+The common factor cancels in the two contour integrals. The desired
+ratio is \(wB(z_0)/10000+\int Ve^S\,dz/z\,\big/\int e^S\,dz/z\).
+Subarcs and connectors where \(\Re S<-32\) contribute at most
+\(e^{-32}\int |dz/z|\) to the denominator and that quantity times
+\(|w|(B(r_c)+|B(z_0)|)/10000\) to the centered numerator.
+
+On any retained angular interval \([m-h,m+h]\), enclose
+\(K\ge\sup|S''|,\ b\ge\sup|V'|\) using \(z\partial_z\).
+Put \(q=Kh^2/2,\ d=hS'(m),\ E=2h e^{\Re S(m)+|\Re d|}\).
+The linearized integral is \(I=2h e^{S(m)}\sinh(d)/d\).
+Its error is at most \(e=E(e^q-1)\); if \(|d|<10^{-5}\), replace
+the quotient by \(1+d^2/6\) and add \(10^{-21}E\) to \(e\).
+The error of the numerator approximation \(V(m)I\) is at most
+\(|V(m)|e+E e^q bh\). Subdivision to \(q,bh<10^{-4}\) on the
+retained intervals excludes zero from the denominator and gives
+\(\Im(wT'/(10000T))<-9\) in every one of the thirteen cases.
+This completes the proof.
+\end{proof}
+
+% Input after defining theorem and lemma environments.  The companion
+% positive-details.tex supplies the proofs of the uniform estimates cited below.
+\section{Negative zeros and the directed interlacing window}
+\label{sec:positive-audit}
+Let \(P_{n,j}(t)\) count the partitions of \([n]\) into unordered blocks,
+with weight \(t\) for each block of size at least \(j\). Put \(m=\lfloor n/j\rfloor\).
+Taking \(k\) disjoint blocks of size \(j\) and leaving all remaining
+elements as singletons shows that every coefficient from \(0\) to \(m\)
+is positive. We order negative real zeros from left to right. Write
+\(P\prec Q\) when all the zeros are simple and negative and their lists
+\((a_i),(b_i)\) satisfy
+\[
+ \begin{array}{ll}
+ a_1<b_1<\cdots<a_m<b_m,&\deg Q=\deg P=m,\\
+ b_1<a_1<b_2<\cdots<a_m<b_{m+1},&\deg Q=m+1.
+ \end{array}
+\]
+For a constant the list is empty. The polynomials \(tP_{n,j}\) in
+Alexandersson's formulation share their zero at the origin.
+
+\begin{theorem}\label{pos:main}
+For \(j=4\) and every \(n\ge0\), all \(m\) zeros of \(P_{n,4}\) are
+simple and negative, and \(P_{n,4}\prec P_{n+l,4}\) for \(1\le l\le4\).
+For every fixed integer \(j\ge4\) there is an integer \(N(j)\) such
+that, for all \(n\ge N(j)\), all \(m\) zeros of \(P_{n,j}\) are simple
+and negative and \(P_{n,j}\prec P_{n+l,j}\) for \(1\le l\le j\).
+\end{theorem}
+
+Taking \(l=j+1\) can increase the degree by two. Thus \(j\) is the largest
+lag for which the degree condition permits every sufficiently late pair.
+For \(j=5,6,7,8\) the same strict inequalities also hold whenever the
+larger row is at most \(4096\). The proof for general \(j\) gives no
+numerical upper bound for \(N(j)\).
+
+\paragraph{A sign criterion.}
+If \(a_1<\cdots<a_m<0\) are the zeros of \(P_{n,j}\) and
+\begin{equation}\label{pos:sign}
+  \mathop{\rm sgn}P_{n+l,j}(a_k)=(-1)^{m-k+1}\qquad(1\le k\le m),
+\end{equation}
+then every gap \((a_k,a_{k+1})\) and \((a_m,0)\) contains a later-row
+zero. If the degree increases, the leading sign gives a further zero
+in \((-\infty,a_1)\). These disjoint gaps exhaust the later degree, so
+all the inequalities are strict. For \(m=0\), the positive constant
+and leading coefficients give the convention directly.
+
+\subsection{A fixed threshold}
+Put \(p=j-1\), \(A(z)=\sum_{i=1}^p z^i/i!\),
+\(B(z)=e^z-1-A(z)\), \(D=z\partial_z\), \(h=DA\), \(H=DB\), and \(K=DH\).
+The exponential formula gives \(P_{n,j}(t)=n![z^n]\exp(A+tB)\).
+For \(t=-x<0\), write \(E(z)=A(z)-xB(z)-n\log z\), and let
+\[
+ I_l=\frac1{2\pi i}\oint e^{E(z)}(R/z)^l\,\frac{dz}{z}
+     =\frac{R^lP_{n+l,j}(-x)}{(n+l)!},\qquad I=I_0.
+\]
+Here \(R>0\) will be the radius of a chosen saddle. All coefficient
+normalizations below are positive on the real \(x\)-axis.
+
+\paragraph{The two ends.}
+Write \(n=jm+s\), \(0\le s<j\), and \(c=j!/(j+1)^j\). Reversing the
+polynomial in \(u=c m^{j+1}/t\) and setting its constant coefficient to
+one gives, locally uniformly in complex \(u\),
+\[
+ Q_{m,s}(u)=s!\sum_{i\ge0}\frac{u^i}{(ji+s)!}
+              +m^{-1}E_s(u)+o(m^{-1}).
+\]
+The coefficient proof and the ordering of the zeros of the exponential
+sections are given in \S\ref{pos:outerdetail}. If \(u_{s,k}>0\) is the
+magnitude of its \(k\)-th zero, then
+\[
+ u_{0,k}<u_{1,k}<\cdots<u_{j-1,k}<u_{0,k+1}.
+\]
+The first \(T\) reciprocal roots are simple and real for any fixed \(T\)
+and all sufficiently large \(n\). They give the prescribed interlacing
+between different residues. At the same residue the magnitude of the
+original rank-\(k\) root is
+\(c m^{j+1}u_{s,k}^{-1}(1+d_{s,k}/m+o(m^{-1}))\).
+Its ratio at \(m+1\) and \(m\) is \(1+(j+1)/m+o(1/m)>1\).
+One extra fixed rank yields the inequality on the other side.
+
+For large fixed \(T\) set
+\(Y=(T+s/j)\pi/\sin(\pi/j)\). The limiting section has precisely
+\(T\) zeros in \(|u|<Y^j\). Indeed, trace the upper semicircle by
+\(u=z^j,\ z=Y e^{iv},\ 0\le v\le\pi/j\). The roots-of-unity filter,
+after removing \(e^z/(jz^s)\), gives
+\[
+ 1+e^{2\pi i s/j}\exp((e^{-2\pi i/j}-1)z)+O_j(e^{-c_jY}).
+\]
+The other exponential roots of unity lose a fixed positive fraction
+of \(Y\) in real part. If \(d=\pi/j-v\ge C/Y\), the second term has
+modulus \(e^{-2Y\sin(\pi/j)\sin d}<1/2\), for a suitable fixed \(C\).
+For \(d<C/Y\) its argument is \(-2T\pi+O_j(C^2/Y)\). The bracket
+stays in the right half-plane and is real at both ends. The extracted
+factor winds by \(T\pi\) on the upper semicircle. Conjugation and the
+argument principle give the count and exclude boundary zeros.
+
+At the other end let \(r>0\) solve \(h(r)=n\), put
+\(L=h'(r)/r\asymp r^{p-2}\), and define \(X=(h-n)/H\). There is a real
+critical point \(a=r+1+O_j(r^{-1})\) of \(X\). Put
+\[
+ x_*=X(a),\quad L_3=-E'''(a,x_*)\sim L,\quad
+ d=(2/L_3)^{1/3},\qquad \Delta=1/(dB'(a)).
+\]
+One can use \(n\) throughout by retaining \(dz/z\) in the integral.
+On bounded \(\xi\)-sets the normalized coefficient satisfies
+\[
+ \frac{aP_{n,j}(-x_*-\xi\Delta)}
+ {n!d\exp E(a,x_*+\xi\Delta)}\longrightarrow \operatorname{Ai}(-\xi).
+\]
+At a zero near the positive Airy level \(d_k\), the rank-matched
+displacement of row \(n+l\) in \(x\) is
+\(-l/(aB'(a))(1+o(1))\).
+A separate estimate of each zero to \(o(\Delta)\) would be insufficient
+to determine the sign of this displacement. Subtracting the two
+integrals before scaling supplies the smaller error
+(\S\ref{pos:innerdetail}). In the global degree count below, one only
+needs the distinct real zeros near the specified \(d_k\)'s. That count
+will itself exclude any further real or complex zeros.
+
+\paragraph{Transporting both row signs.}
+For \(R=\rho\) in a fixed compact subinterval of \((0,\infty)\), the
+upper minimum of \(\Re B(\rho e^{iv})\) is unique and satisfies
+\[
+ 0<\theta<\pi/j,\qquad H(\rho e^{i\theta})<0,\quad
+ \Re K(\rho e^{i\theta})<0,\quad \Im B(\rho e^{i\theta})>0 .
+\]
+Section~\ref{pos:angdetail} proves these four assertions for every
+\(j\ge4\). Write \(z=\rho e^{i\theta}\), \(\tau=-1/H(z)\), \(x=n\tau\).
+Implicit differentiation gives
+\(dH/d\log\rho=|K|^2/\Re K<0\), hence \(x\) decreases with \(\rho\).
+With principal curvature argument take
+\[
+ G=n(\Im B(z)/H(z)-\theta)+\Im A(z)-\tfrac12\arg(-\tau K(z)).
+\]
+On this compact range a positive peak normalization \(C_n\) gives
+\begin{equation}\label{pos:two}
+ I/C_n=\cos G+o(1),\qquad
+ (I_l-\cos(l\theta)I)/(C_n\sin(l\theta))=\sin G+o(1).
+\end{equation}
+The upper saddle value of the centered insertion is \(-i\). Taking
+the real part of the upper peak together with its conjugate accounts
+for the sine, including its sign.
+
+At the small-radius cut \(\rho=j(j+1)Y/n\), one has
+\[
+ G=(-m+T)\pi+o(1),\qquad c m^{j+1}/x\longrightarrow Y^j.
+\]
+This follows from \(\theta=\pi/j-\rho\sin(\pi/j)/j^2+O_j(\rho^2)\) and
+\(\Im B/H-\theta=-\pi/j+\rho\sin(\pi/j)/(j(j+1))+O_j(\rho^2)\).
+Exactly \(T\) of the roots constructed above precede this cut on the
+negative axis. On the small-radius side of a fixed compact range the
+errors in \eqref{pos:two} are \(o_n(1)+O_j(e^{-c_j n\rho})\) for
+\(l<j\). For \(l=j\), where \(\sin(j\theta)\) tends to zero, use
+\[
+ (n+j)I_j=I[(\rho/z)^j(h(z)-xH(z))].
+\]
+Subtracting the real saddle value of this insertion, after division by
+\(n+j\), leaves a weight of order \(\rho\) uniformly on the circle.
+After division by \(\rho\) its value at the upper saddle tends to
+\(-i\sin(\pi/j)/j\). At a zero of \(I\) this real subtraction leaves
+the test unchanged. Thus the sign of \(I_j\) equals that of \(\sin G\)
+whenever \(|\sin G|\ge1/2\), for \(T\) and then \(n\) sufficiently large.
+
+On the remaining moving range use the exact upper saddle \(z\), with
+\(h(z)-xH(z)=n\), \(\theta=\arg z\) and \(R=|z|\). Its phase is
+\[
+ G=\Im E(z)-\tfrac12\arg\big(z(h'(z)-xH'(z))\big).
+\]
+The continuous argument is chosen to match the preceding phase.
+Section~\ref{pos:bridgedetail} proves \eqref{pos:two} uniformly to
+the inner cut \(L y^3=3\pi(U+1/4)\), where \(y=\Im z\) and \(U\) is
+a sufficiently large fixed positive integer. Its errors in the fold
+region are \(O_j((Ly^3)^{-1/2})+o(1)\); centering the insertion before
+estimating it makes this error uniform even as \(\theta\to0\).
+The two phase assignments differ by \(o(1)\) on a compact overlap.
+At the inner cut,
+\[
+ G=-U\pi+o(1),\qquad
+ (x-x_*)/\Delta\longrightarrow
+   \bigl(3\pi(U+1/4)/2\bigr)^{2/3}.
+\]
+The indexed Airy-zero expansion puts this number strictly between
+\(d_U\) and \(d_{U+1}\) for all sufficiently large \(U\). The \(U\)
+Airy zeros closer to zero are therefore on the other side of the cut.
+
+\paragraph{Counting and locating the signs.}
+Choose \(T,U\) first to make the uniform errors smaller than \(1/8\),
+and smaller than one quarter of the limiting sine amplitude at the
+exceptional \(l=j\) test. Then choose \(n\) large. The unwrapped phase
+goes continuously from \((-m+T)\pi+o(1)\) to \(-U\pi+o(1)\)
+as \(t\) increases. On an overlap interpolate between phases which
+differ by \(o(1)\), enlarging the errors in \eqref{pos:two} by \(o(1)\).
+The cut endpoints and successive first hits of the intermediate
+integer multiples of \(\pi\) give alternating coefficient signs, hence
+at least \(m-T-U\) different roots. Together with the \(T\) outer and
+\(U\) inner roots this exhausts the degree.
+
+Between endpoints with phases \(b\pi\) and \((b+1)\pi\), use the first
+hit of \((b+5/6)\pi\), then the last preceding hit of \((b+1/6)\pi\).
+On the open interval between these two hits the sine has sign
+\((-1)^b\) and magnitude \(>1/2\). The scalar cosines at its ends have
+opposite signs, so it contains the unique root of the cell. This
+argument allows the \(o(1)\) perturbations at the first and last cut.
+The centered tests therefore give \eqref{pos:sign} throughout the
+middle, even without monotonicity of the corrected phase.
+Applying the just-proved degree count to the finitely many later rows
+also identifies their absolute edge ranks. The strict fixed-rank
+displacements at the two ends give \eqref{pos:sign} there. The sign
+criterion proves the fixed-threshold assertion.
+
+\subsection{An explicit joining row for threshold four}
+\label{pos:four}
+For \(j=4\), put \(n=4m+s\) and write
+\(x=24m^5/(2500X^4)\). The five outermost roots have separately
+isolated, residue-dependent windows for \(m\ge500\) \cite[Theorem~6]{v2}. That theorem includes their
+strict order across the four gaps. In particular it gives
+\eqref{pos:sign} for old ranks \(1,\ldots,4\); on a degree jump the
+later fifth root bounds the old fourth from the right. The old fifth
+root requires the following extension.
+
+For \(n\ge2000\) take the exact saddle \(z=Re^{iq}\) from \(R=250/n\)
+to \(R=13\), write \(\Theta=\Im E(z)\), and
+\(G=\Theta-\arg(D^2(A-xB)(z))/2\).
+The verified estimates of \S\ref{pos:fourdetail} give
+\(|G-\Theta|<\pi/4\), normalized scalar error \(<1/2\) and normalized
+centered sine error \(<4/5\) for each \(l=1,\dots,4\).
+In particular, at a root with \(b\pi<\Theta<(b+1)\pi\),
+\(|\cos G|<1/2\) implies that \(\sin G\) has sign \((-1)^b\)
+and magnitude \(>\sqrt3/2\). For \(l=4\) at small radii the
+integration-by-parts insertion above supplies the positive
+normalization. The exact action increases with \(t=-x\).
+The fifth-root \(X\)-windows are
+\[
+ (13.74,14.30),\ (14.52,15.08),\
+ (15.31,15.87),\ (16.09,16.65)\qquad(s=0,1,2,3).
+\]
+On the small-radius joining interval
+\(0.97X<\Theta+n\pi/4<1.04X\). Its left endpoint has \(X<9.3\);
+its right endpoint has \(X>16.9\). Thus the fifth root lies strictly
+in \(4\pi<\Theta+m\pi<5\pi\) for each residue. At \(R=13\),
+\(0.685<1+4\Theta/(n\pi)<0.99\): the action is above
+\((-m+5)\pi\) and below \(-1\) for every \(n\ge2000\).
+
+The saddle continues uniquely to its real fold with strictly increasing
+\(\Theta\) and terminal value \(0\). On the portion \(\Theta\le-1\)
+let \(U\) be the complex upper-half coefficient integral after removing
+the saddle exponential and a positive scalar, \(U_l\) the corresponding
+integral with \((|z|/z')^l\) inserted, and
+\[
+ V_l=(U_l-\cos(lq)U)/\sin(lq).
+\]
+The second enclosure in \S\ref{pos:fourdetail} is
+\[
+ \Re U>0,\qquad \Re(e^{-i}U)>0,\qquad
+ |V_l+iU|<\Re U,\qquad 0<lq<\pi .
+\]
+At any integer action \(b\pi\), the sign of \(\Re(e^{i\Theta}U)\)
+is \((-1)^b\). At \(\Theta=-1\) it is positive. The middle test gives
+the same integer-action signs up to the join. Starting after the fifth
+root with the anchor \((-m+5)\pi\), we have \(m-5\) new sign changes
+by the terminal cut. These and the five known roots exhaust degree
+\(m\). A cell straddling \(R=13\) has the same action and endpoint
+signs from both sides.
+
+At an inner root write \(e^{i\Theta}U=iY\). Then
+\(\Re U=Y\sin\Theta>0\) and \(|V_l+iU|<|U|\) implies
+\(\Im(V_l/U)<0\). Thus \(\Re(e^{i\Theta}V_l)=-Y\Im(V_l/U)\)
+has the sign of \(\sin\Theta\). The subtracted scalar term vanishes
+there. Since \(\sin(lq)>0\), the sign of the later polynomial is
+\eqref{pos:sign}. The middle test already supplies that sign before
+the join, including at rank five.
+
+For the finite end, construct \(P_0=1\) and, with \(P_n=P_{n,j}\),
+\begin{equation}\label{pos:rec}
+ P_{n+1}=P_n+tP_n'+\sum_{h=1}^{j-2}\binom nh P_{n-h}
+                     +t\binom n{j-1}P_{n-j+1}.
+\end{equation}
+Terms with an unavailable index vanish. Inserting \(n+1\) as a
+singleton or into a previously large block gives the first two terms.
+For a previously small block of size \(h\) choose its \(h\) old
+labels. The new block gains weight \(t\) precisely at \(h=j-1\).
+For \(4\le n\le2004\) the dyadic endpoint certificate gives \(m\)
+disjoint negative sign brackets for each exact integer polynomial
+and strict interval separation across all four gaps. There are
+\(2000,1999,1998,1997\) nonconstant pairs respectively. If the old
+row has \(n\le1999\), its largest possible partner has \(n+l\le2003\);
+if \(n\ge2000\), the contour proof applies directly. Constants cover
+\(0\le n<4\). This proves the first assertion of Theorem~\ref{pos:main}.
+
+
+\section{The all-row real-rootedness threshold}\label{sec:all-class}
+
+\begin{theorem}\label{all:classification}
+Every row \(P_{n,j}\) has only real zeros if and only if \(1\le j\le8\).
+For \(j=5,6,7,8\), every row has exactly \(\lfloor n/j\rfloor\)
+distinct negative zeros.
+\end{theorem}
+
+For \(j=1\), the recurrence is \(P_{n+1,1}=t(P_{n,1}+P_{n,1}')\).
+The roots of \(P_{n,1}+P_{n,1}'\) lie between those of \(P_{n,1}\)
+and to their left, by alternating derivative signs and the leading
+sign at \(-\infty\). The factor \(t\) gives the additional root at
+zero, beginning with \(P_{1,1}=t\). For \(j=2\) the recurrence is
+\(P_{n+1,2}=P_{n,2}+t(P_{n,2}'+nP_{n-1,2})\).
+At each old root \(\rho<0\), consecutive directed interlacing
+implies \(P_{n-1,2}(\rho)/P_{n,2}'(\rho)>0\), hence the later
+row has strictly negative ratio to the old derivative. This
+propagates directed interlacing by the sign criterion, beginning
+with the constant and linear rows. The case \(j=3\) is the
+upstream all-row splitness theorem for A355144, whose insertion
+recurrence is the one for \(P_{n,3}\) \cite{bkw,reachable}.
+The case \(j=4\) is Theorem~\ref{pos:main} and
+Theorem~\ref{negative:all} gives the converse. The following proof treats \(j=5,6,7,8\) together. Its threshold-five
+specialization also has the independent treatment in \cite{allfive}.
+The interval certificates are distributed with the paper \cite{allsmall}.
+
+The classification has a probabilistic interpretation. Under the uniform law
+on set partitions, let \(X\) count blocks of size at least \(j\).
+By the classical factorization of real-rooted probability generating functions \cite{pitman}, one can read this directly from the roots. Its generating function is \(P_{n,j}(t)/P_{n,j}(1)\). Each nonpositive
+real root \(r\) contributes a Bernoulli factor \(1-p+pt\) with
+\(p=1/(1-r)\). Conversely a sum of independent Bernoulli variables has
+only such roots. Thus the law of \(X\) is a sum of independent Bernoulli
+laws for every \(n\) precisely when \(j\le8\). This is an equality in
+distribution. For a fixed \(j\ge9\) it still holds for all sufficiently large \(n\).
+
+\subsection{Counting by the phase of the first saddle}
+Put \(m=j-1\), \(A(z)=\sum_{h=1}^m z^h/h!\), \(B=e^z-1-A\), and \(E=A-xB-n\log z\). Then \(P_{n,j}(-x)=n![z^n]\exp(A-xB)\). On the genuine upper saddle write \(z=Re^{iq}=a+iy\). Appendix~\ref{app:first-saddle} gives \(0<q<\pi/j\), \(q+y<\pi\), \(E'(z)=0\). Its phase \(\Theta=\Im E\) traverses \(( -n\pi/j,0)\) strictly monotonically. At each \(\Theta=-l\pi\) with \(1\le l<\lfloor n/j\rfloor\) we prove sign \((-1)^l\). Together with the positive constant term and the leading sign \((-1)^{\lfloor n/j\rfloor}\), these signs exhaust the degree. This argument uses no assumption of row interlacing.
+
+Use \(N=4097\) for all four thresholds. The finite-row recurrence and strict sign tests directly isolate the roots below \(N\). Henceforth \(n\ge N\). For \(R<1/4\), use the small-disk argument of Appendix~\ref{app:sector} with \(V=(j-1)!DB/z^j\), \(D=z\partial_z\). The factorial series gives \(|V-1|\le (1/20)/(1-1/20)\) and \(|DA/n|\le e^{1/4}/(4N)\). Thus \(w=z[V/(1-DA/n)]^{1/j}\) has \(|w|<0.255\), its argument differs from \(q\) by less than \(0.02\), and \(w^j=-n(j-1)!/x\) forces \(\arg w=\pi/j\). Here the ratio of successive terms in \(V\) is at most \(1/(4j)\le1/20\). The unique analytic sector saddle equals \(z\). Since \((1+1/8)0.255<(1-1/8)j/13\), all these integer-phase cuts are covered by the small-disk sign theorem. If \(n=jM+s\), its reciprocal-polynomial cut has index \(M-l\). Multiplication by the sign \((-1)^M\) of \(w^{n-s}\) gives \((-1)^l\) for the original polynomial.
+
+\subsection{Intermediate radii}\label{intermediate-radii}
+
+For \(1/4\le R\le9\) and \(a<8\), use the compact-circle proof at threshold five \cite{allfive}. Its Gaussian replacement and tail estimates use \(f(v)=A(Re^{iv})/n-(x/n)B(Re^{iv})-iv\). Write \(C_0=-f''(q)\), take \(h=1/16\) in the first
+verifier, and let \(M\) bound \(|f'''|\) on the core \(|v-q|\le h\).
+Set \(\kappa=\Re C_0-Mh/3>0\).
+Taylor's inequality bounds the real parts of both the true exponent
+difference and its quadratic approximation by \(-\kappa(v-q)^2/2\).
+After normalization by \(\sqrt{n|C_0|/(2\pi)}\), the real part of the
+untruncated Gaussian is \(\cos(\arg C_0/2)>1/\sqrt2\). The cubic error and
+omitted Gaussian tail have sum at most
+\[
+ E_c=\sqrt{\frac{n|C_0|}{2\pi}}
+ \left(\frac{4M}{6n\kappa^2}+\frac{2e^{-n\kappa h^2/2}}{n\kappa h}\right).
+\]
+Indeed \(|e^v-e^w|\le |v-w|\max(e^{\Re v},e^{\Re w})\).
+On the rest of the semicircle use a certified height loss \(g>0\).
+The sufficient test is \(Ng>1/2\) and
+\(E_c(N)+\pi\sqrt{N|C_0|/(2\pi)}e^{-Ng}<0.70\).
+Both error bounds decrease for \(n\ge N\). The harmonic verifier below
+uses the same comparison with its own core width and error bounds. The circle verifier encloses \(D^k B\) after dividing by \(R^j/j!\). For \(j\ge6\) it uses the terms \(h=0,\ldots,55\) with coefficients \(j!(h+j)^k/(h+j)!\). After the rotation by \(e^{ijv}\) the tail in each complex component is bounded by \(2 j!(56+j)^3 9^{56}/(56+j)!<10^{-17}\) for \(0\le k\le3\), by the successive term ratio.
+
+For completeness put \(u=1/n\) and \(H=\Im[(1-uDA)\overline{DB}]\) at angle \(q\). True saddles satisfy \(H=0\) and \((uDA-1)/DB>0\). A positive real part of \(DB\) excludes a box only if \(u\Re DA<1\). Near zero the verifier may use that \[
+        H' = \Re[-uD^2A\,\overline{DB}-(1-uDA)\overline{D^2B}].
+\] A strict derivative sign throughout \([0,q_{\max}]\) and \(H(0)=0\) exclude all positive roots there. The radius-dependent cutoff removes only boxes entirely in \(a\ge8\). For the remaining angles the verifier proves the stated core and remote inequalities. It encloses the third derivative on the whole Gaussian window at threshold five and over eight subintervals at the larger thresholds. The trial angle used for the height comparison is within the local Gaussian window of the true saddle. The quadratic real-part estimate there bounds its height by that of the saddle. Every point of each parameter rectangle is either excluded by an exact necessary condition or covered by a sign estimate.
+
+A second compact-circle verifier works in \((R,q)\) coordinates and eliminates \(1/n\). Set \(b_0=R^j/j!\), \(\gamma=1/(xb_0)\), \(U=DA\), \(V=DB/b_0\) and \(L=\gamma\Re U-\Re V\). The two saddle equations are \(\gamma\Im U=\Im V\), \(L=n\gamma>0\). Thus \((N-\Re U)\gamma+\Re V\le0\), and the angular exponent divided by \(n\) has harmonic weights \(\gamma R^h/(Lh!)\) below \(j\) and \(-R^h/(Lb_0h!)\) from \(j\) on. At \(q=0\) the imaginary parts divided by \(q\) use the sinc series. This proof uses 62 harmonics, a Gaussian window of half-width \(3/50\), and a uniform normalized loss of at least \(1/500\) outside that window (\(3/2000\) for \(j=8\) on \(R\le2\)). A box meeting the window boundary can certify the loss just on its exterior part by the local Taylor bound. Strict full-circle dominance supplies the height at any trial angle. At \(N=4097\) the second method certifies 91, 97, 142 and 421 feasible boxes for thresholds five through eight. At threshold eight the first verifier runs from row 4500, where the second accepts 280 feasible boxes. The second verifier alone supplies the compact estimate on rows 4097 through 4499 of that threshold. The coefficient bounds, angular search and subdivisions are independent of the first verifier.
+
+\subsection{\texorpdfstring{The fold for \(a\ge8\)}{The fold for a\textbackslash ge8}}\label{the-fold-for-age8}
+
+This includes every remaining radius \(R>9\), since \(y<\pi\). Set \(p=1/a\), \(Z=1+ipy\), \(s=\sin(y)/y\), \(L=\Im A'(z)/y\), and \[
+ K=\Re A'(z)+aL,\qquad d=(\cos y+a s)/K,\qquad Q=s-dL,\qquad \Lambda=xe^a .
+\] The two real stationary equations give \(1+x=\Lambda d\), \(\beta=1/\Lambda=d-e^{-a}>0\), and \(n=\Lambda R^2Q\). Write \(K_s=p^{m-1}K\) and \(d_0=d/p^{m-2}=(s+p\cos y)/K_s\). Positivity of \(K_s\) on the full rectangle is verified before use. We compactify \(0\le p\le1/8\), \(0\le y\le\pi\), including the corner at infinity.
+
+Let \(C=E''(z)/\Lambda=dA''(z)-e^{iy}+Q\bar z/z\). Set \(\eta=\sqrt{\beta/y}\), \(k=\eta/y\). Taylor expansion at the saddle gives \[
+ \frac{E(z+b)-E(z)}{\Lambda}=Cb^2/2+b^3G(b),
+\] \[
+ G(b)=d\sum_{h=3}^{m}\frac{A^{(h)}(z)b^{h-3}}{h!}
+ -e^{iy}\frac{e^b-1-b-b^2/2}{b^3}
+ -\frac{pQ\bar Z}{Z^2}\frac{\log(1+w)-w+w^2/2}{w^3},\qquad w=pb/Z .
+\] At \(b=-iy\) this yields \(\Theta k^2=\Im(C/y)/2-\Re G(-iy)\). Direct interval bounds for that right-hand side give \(k<0.62\) at every required integer phase. The cancellation-free real and imaginary parts used for \(C/y\) are \[
+ y\left[\frac{s-\cos y}{y^2}
+ +d\frac{\Re A''(z)-L}{y^2}-\frac{2Qp^2}{1+p^2y^2}\right],\qquad
+ d\frac{\Im A''(z)}{y}-s-\frac{2pQ}{1+p^2y^2}.
+\] These polynomial quotients have removable singularities. To see the divisibility explicitly put \(T=p^2y^2\) and \(R_h=\Re Z^h\), \(I_h=\Im Z^h/(py)\). Then \(K_s=\sum_{h=0}^{m-1}p^{m-1-h}(R_h+I_h)/h!\). In the curvature correction the coefficient of \(T^b\) in \(R_h-I_{h+1}/(h+1)\) is \((-1)^b\binom h{2b}2b/(2b+1)\), with zero constant term. The factor \(d A^{(h)}(z)\) for \(h\ge3\) is \(d_0\sum_{b=0}^{m-h}p^{m-2-b} Z^b/b!\). All evaluations now have nonnegative powers of \(p\). The exact symbolic audit expands the original polynomials independently and checks these identities.
+
+The local path uses \(D=v-y\), \(0\le v\le6\) and \(b=iD-\delta\operatorname{sgn}(D)\min(|D|,(2-|D|)_+)\) with \(\delta=(1-y/2.8)_+/2\). For each of the four thresholds the first interval cover bounds the real exponent by \(-(D/\eta)^2/40\). Writing \(S=D/\eta\), \(W=b/\eta\), the second proves a lower sum greater than \(1/2\) for the real part of \[
+       \frac{1+i\delta\sigma}{Z+pb}
+       \exp\bigl((C/y)W^2/2+k W^3G(b)\bigr)
+\] on \(-12\le S\le12\). Here \(\sigma=1,-1,0\) on the three consecutive ranges of \(|D|\) separated by 1 and 2. The program imposes \(\beta=y^3k^2\), includes zero on bins meeting \(v=0\), and checks \(y+12\eta<6\) on every nonempty accepted box. The omitted tails cost less than \(0.11\) in the normalization \(a/\eta\), since the amplitude is bounded by \((16/15)\sqrt{5/4}\) and the two Gaussian tails together have mass at most \((40/12)e^{-144/40}\). At \(j=5\) the unified fold verifier gives 303 positive core boxes on its default mesh and 279 on the finer mesh. The following estimate keeps the closing error below \(0.28\).
+
+\subsection{Closing the contour}\label{closing-the-contour}
+
+From \(a+6i\) return horizontally to \(\xi+6i\), \(\xi=\sqrt{R^2-36}\), then follow the circle to \(-R\). We have \(|z'|\ge R\), so the logarithmic term can only decrease the real exponent. The total logarithmic length is at most \(\pi+1\). Write \(\rho=R/a\), \(X=\xi/a\), \(J=(36-y^2)/(1+X)\), so \(a-\xi=pJ\). A sufficient lower bound for the exponent loss \emph{after division by} \(\Lambda\) is either
+
+\[
+      0.4p+0.1d_0p^{m-4}\quad\text{or}\quad
+      \beta\log\!\left(\frac{(\pi+1)\sqrt\pi}{0.28p\sqrt\beta}\right).
+\]
+
+The first implies loss at least \(0.10a^2+0.4\Lambda/a\) before division, since \(\beta\le d\). Maximizing \(\sqrt\Lambda e^{-0.4\Lambda/a}\) bounds the normalized closing error by \(0.20\). The second directly bounds \((\pi+1)a\sqrt{\Lambda y}\) times the closing exponential by \(0.28\). For the second bound the program requires \(p_{\min}>0\) and \(0<\beta_{\max}<1\), where its right-hand side is increasing in \(\beta\) and decreasing in \(p\). A box can use either sufficient inequality.
+
+On the horizontal segment put \(\Re z'=at\) with \(t=1-\lambda p^2J\), \(0\le\lambda\le1\). The exact normalized polynomial loss \([\Re A(z)-\Re A(z')]/a^{m-2}\) is \[
+ F=\lambda J\sum_{h=1}^m\frac{p^{m-h}}{h!}\sum_{b=0}^{h-1}t^b
+       +V(6,t)-V(y,1),
+\] \[
+ V(v,t)=\sum_{h=2}^m\sum_{k=1}^{\lfloor h/2\rfloor}
+ \frac{(-1)^{k+1}}{h!}\binom h{2k} v^{2k}p^{m-h+2k-2}t^{h-2k}.
+\] Thus the upper bound for the signed change divided by \(\Lambda\) is \(-d_0F+\cos y-e^{-p\lambda J}\cos6\).
+
+If the initial circular angle is below \(\pi/m\), all the first \(m\) cosines decrease up to \(\pi/m\). The same lower polynomial loss works with \(\lambda=1\). The exponential increase is at most \(\cos y+e^{-pJ}\). Put \(b=1.29\) when \(y\ge2\), otherwise \(b=2\). Then \(1+\cos y\le b s\), \(1-e^{-pJ}\ge6.4p\) for \(a\ge8\), and \(s=d_0K_s-p\cos y\). The verified inequality \(F>bK_s+0.1p^{m-4}\) implies the first sufficient bound above. This form handles \(p\to0,\ y\to\pi\) without subtracting two vanishing quantities.
+
+On the far circular arc \(\pi/m\le v\le\pi\) the normalized polynomial loss is \(F_v-y^2H\), where \[
+ F_v=\sum_{h=1}^m\frac{p^{m-2-h}\rho^h(1-\cos hv)}{h!},\qquad
+ H=\sum_{h=1}^m\frac{p^{m-h}}{h!}\frac{\rho^h-\Re Z^h}{p^2y^2}.
+\] In \(H\) use \((\rho^h-1)/(\rho^2-1)=\sum_{b<h}\rho^b/(\rho+1)\) and the binomial expansion of \(\Re Z^h\). For the two negative powers in \(F_v\) substitute \(1/p_{\max}\) for \(1/p\) in the nonnegative terms. The exponential increase is at most \(\cos y+\exp[(\rho\cos v-1)/p]\). On boxes bounded away from \(p=0\) we also use the actual term \(-\exp[(\rho\cos v-1)/p]\cos(\rho\sin v/p)\) in place of its absolute bound. On every accepted box \(\rho\cos v-1<0\), so a uniform upper bound remains available all the way to \(p=0\). These tests prove the asserted closing estimates throughout the parameter domain.
+
+\paragraph{A direct bound at infinity.}
+All the closing pieces admit an analytic bound for \(a\ge1024\), including \(m=4\). First, \(K=\sum_{h=1}^m\Im z^h/[y(h-1)!]>0\) because \(m q\le7\arctan(\pi/8)<\pi\). In \(KQ=s\Re A'(z)-\cos(y)L\), the term from \(z^k/k!\) is \(R^k\sin(y-kq)/(yk!)>0\), since \(kq\le6y/8<y\). The near-arc reasoning above applies to any closing point \(w\) for which \(p^{m-2}\Re(A(z)-A(w))\ge2K_s+0.1p^{m-4}\). On the horizontal piece its exponential term has favorable sign, and on the circular pieces \(\Re w\le\xi\).
+
+Set \(V_h=p^{m-h}\rho^h/h!\). A geometric sum gives \(\sum_h V_h\le \rho^m/[m!(1-mp)]<1.01/m!\). Hence \(K_s\le\sum_h h^2V_h\le1.01m^2/m!\) by \(\sin(hq)\le h\sin q\). The normalized saddle deficit \(S=p^{-2}\sum_h V_h(1-\cos hq)\) is below \(5m^2/m!\) since \(q\le py\). For \(\pi/m\le v\le\pi\),
+
+\[
+   (1-\cos mv)+(1-\cos((m-1)v))
+       \ge 2(1-\cos(v/2))\ge 2(1-\cos(\pi/14))>1/20 .
+\]
+
+The two weights \(V_m,V_{m-1}\) are at least \(mp/m!\). Consequently \(F_v-S\ge(m/(20p)-5m^2)/m!>2K_s+0.1p^{m-4}\). Here \(S=y^2H\) in the earlier notation. On the horizontal segment \(\Re A'(t+6i)>0\) for \(\xi\le t\le a\), since \((m-1)\arctan(6/\xi)<\pi/2\). The polynomial loss is smallest at \(a+6i\). For \(0\le t\le6\), \(\Re A''(a+it)\ge0.99a^{m-2}/(m-2)!\) by the top term and positivity of all other terms. Integrating first from \(0\) to \(u\) for \(\Im A'(a+iu)\) and then from \(y\) to \(6\) gives normalized loss greater than \(12/(m-2)!>2K_s+0.1p^{m-4}\). The near circular arc inherits the bound at its join by angular monotonicity. The \href{https://github.com/F1Justin/MathLab/blob/a54440bb0a241d968f7b5b83197a4be1b5123852/research/phase-three/check_remaining_folds.py}{scalar verifier} checks the constants at \(p=1/1024\) for each \(m=4,5,6,7\); the inequalities improve as \(p\) decreases. The \href{https://github.com/F1Justin/MathLab/blob/a54440bb0a241d968f7b5b83197a4be1b5123852/research/phase-three/audit_remaining_folds.py}{rational audit} also obtains these constants using \(157/50<\pi<22/7\), \(1-z^2/2\le\cos z\le1-z^2/2+z^4/24\) for \(0\le z\le1\), and \(\arctan z\le z\). This second proof needs no interval subdivision at the noncompact endpoint.
+
+The upper path starts on the positive real axis and ends at the negative real point. Its interior lies in the open upper half-plane. Closing it by the reversed reflected path therefore gives winding number one about zero. Since \(1/2-0.11-0.28>0\), the normalized upper integral has positive real part at each required integer phase. This proves the required sign at every integer phase. The degree count proves Theorem~\ref{all:classification}.
+
+The choice of the return path matters. For \(j=6\), take \(a=6\), \(n=336\), \(q_*=(690-n)/(6-ne^{-a})\), \(\rho_*=\sqrt{a^2+4\pi^2}\) and \(w=1+i\sqrt{\rho_*^2-1}\). For \(\mathcal H(z)=A(z)-q_*e^{z-a}-n(1-q_*e^{-a})\log(z/a)\) we have \(\mathcal H'(a)=0\) and \(\Re\mathcal H(w)-\mathcal H(a)>120\). The point \(w\) lies on the circular return at height \(2\pi\) from \(a+2\pi i\). The fold verifier checks the strict comparison directly.
+
+
+
+\section{All gaps at thresholds five through eight}
+\label{sec:allgaps}
+
+\begin{theorem}\label{all:allgaps}
+For \(j=5,6,7,8\), \(n\ge0\), and \(1\le l\le j\),
+the rows satisfy \(P_{n,j}\prec P_{n+l,j}\).
+\end{theorem}
+
+\begin{proof}
+Let \(m=\lfloor n/j\rfloor\). All roots are simple and negative
+by Theorem~\ref{all:classification}. For \(n\ge4097\) use the
+strictly monotone first-saddle phase \(\Theta\) on
+\((-n\pi/j,0)\) from Appendix~\ref{app:first-saddle}.
+The integer cuts \((k-m)\pi\), \(1\le k<m\), have sign
+\((-1)^{m-k}\) and the terminal cut \(\Theta=-1\) has positive
+sign. With the leading sign this gives one root in every phase
+cell, by the degree count. For \(k\ge5\), the centered contour
+bounds of Appendix~\ref{app:directed} show the later row has the
+sign of \(\sin\Theta\) at the old root. In its cell that sign
+is \((-1)^{m-k+1}\).
+
+The first four old ranks are compared by the five reciprocal
+windows of Appendix~\ref{app:outer-five}. At equal degree the
+later roots straddling old rank \(k\) have ranks \(k-1,k\), with
+the leading end used at \(k=1\). At a degree rise the corresponding
+later ranks are \(k,k+1\). Thus the sign criterion
+\eqref{pos:sign} completes the infinite part. For larger row index
+at most \(4096\), finite sign brackets give the same strict order.
+For the remaining pairs across the boundary, recompute all roots
+from \(4097-j\) through \(4096+j\) using disjoint sign intervals of
+the original polynomials. There are \(j(j+1)/2\) such pairs per
+threshold. This removes any possible gap in the row index.
+\end{proof}
+
+The directed argument needs a bound on the later coefficient at
+an old root. A positive real part of the unweighted saddle
+integral at integer phase cuts gives the scalar zero count.
+For the later coefficient we also need the centered insertion
+on the same contour. The maximal gap \(l=j\) needs an integration
+by parts at the outer end because the uncorrected angular sine
+vanishes in the small-radius limit.
 
 \appendix
-\input{positive-details}
+\section{Estimates for the interlacing theorem}
+
+\subsection{The reciprocal polynomial}\label{pos:outerdetail}
+Write \(B=bz^jJ(z)\), \(b=1/j!\), \(J(0)=1\), \(J'(0)=h_1=1/(j+1)\),
+\(D_0=e^A\) and \(a_i=[t^i]P_{n,j}(t)\). Exactly,
+\[
+ \frac{a_{m-i}}{a_m}=(m)_i b^{-i}
+   \frac{[z^{ji+s}]D_0(z)J(z)^{m-i}}{[z^s]D_0(z)J(z)^m}.
+\]
+The coefficient of \(u^i\) in the normalized reciprocal is this ratio
+divided by \((h_1^jm^{j+1}/b)^i\). For \(|u|\le V\) choose
+\(M>V^{1/j}/h_1\). Uniformly on \(|w|=M\), \(0\le i\le m\),
+\[
+ D_0(w/m)J(w/m)^{m-i}=e^{h_1w}+O_M((1+i)/m).
+\]
+This follows by expanding the analytic log at zero; at fixed \(i\)
+the entire left side has a first-order expansion in \(1/m\). The
+rescaled denominator tends to \(h_1^s/s!>0\) with the same expansion.
+The extra factor \((m)_i/m^i\) differs from one by at most
+\(i(i-1)/(2m)\). Cauchy's inequality now bounds \(m\) times the
+difference of the \(i\)-th summands by
+\(C_{M,s}(1+i^2)(V/(h_1M)^j)^i\), also for the missing terms \(i>m\).
+Dominated summation gives the asserted locally uniform expansion.
+
+Put \(f_s(v)=\sum_{i\ge0}(-v)^i/(ji+s)!\).
+The upper Toeplitz matrix of the coefficients of \((1+z/N)^N\)
+is totally nonnegative, being a power of a nonnegative bidiagonal
+matrix. Selecting rows \(ji\) and columns \(jk+s\) preserves total
+nonnegativity. The finite Aissen--Schoenberg--Whitney theorem \cite{asw} makes
+each corresponding residue-section polynomial real-rooted with
+nonpositive zeros. Locally uniform convergence of the factorial
+series, followed by Hurwitz, puts all zeros of \(f_s\) on the positive
+real axis. Its order \(1/j<1\) and its infinitely many nonzero
+coefficients give a genus-zero product with infinitely many zeros.
+For \(1\le s<j\),
+\(f_{s-1}=s f_s+jv f_s'\); the wrap is \(f_{j-1}=-j f_0'\).
+Off the zeros \(a\) of \(f_s\), counted with multiplicity,
+\[
+ (vf_s'/f_s)'=-\sum_a a/(v-a)^2,\qquad
+ (f_s'/f_s)'=-\sum_a1/(v-a)^2 .
+\]
+Both are strictly negative on the real axis off their poles. A
+multiple zero of a predecessor would therefore force the successor to
+have higher multiplicity at that same point. Passing round the cycle
+gives a contradiction. Adjacent sections have no common zero.
+The first ratio \(s+jv f_s'/f_s\) starts positive, decreases to
+\(-\infty\) at the first pole, and crosses zero once between every
+successive pair of poles. The wrap ratio \(f_0'/f_0\) has no zero
+before its first pole and one between every two poles. This proves
+the stated cyclic order. Rouch\'e on disjoint disks around the simple
+zeros of the limit transfers multiplicity one, and conjugation gives
+real zeros of the approximants. Taylor's theorem at a simple zero
+transfers the first-order correction in \(1/m\).
+
+\subsection{The Airy end with a common coefficient parameter}\label{pos:innerdetail}
+The factor \(1/z\) in \(I\) permits the same parameter \(n\) in the
+outer, middle and inner phases. On fixed \(w\)-disks,
+\[
+ \frac{X(r+w)}{Le^{-r}}=we^{-w}(1+O_j(1/r)),\qquad
+ \frac{E(r+w,0)-E(r,0)}L=w^2/2+O_j(1/r).
+\]
+Factor \(w\) from \(h(r+w)-h(r)\) and use \(H=z e^z-h\).
+The second formula follows since the linear term vanishes and all
+derivatives of order at least three on smaller fixed disks are
+\(O_j(L/r)\). Cauchy estimates give differentiated convergence.
+The unique nearby zero of \(X'\) is real and
+\(a=r+1+O_j(1/r)\). From \(E_z=B'(X-x)\) one obtains
+\[
+ x_*\sim Le^{-r-1},\quad X''(a)\sim-x_*,\quad
+ E'''(a,x_*)\sim-L,\quad E^{(4)}(a,x_*)\sim-L,\quad
+ \Delta/x_*\asymp L^{-2/3}.
+\]
+
+For \(x=x_*+\xi\Delta\) use the circle of radius \(a-d\), replacing
+its right arc by the vertical segment at \(\Re z=a-d\), up to
+heights \(\pm Y\), and horizontal connectors. Here \(Y\) is large
+and fixed. This is a positively oriented coefficient contour.
+On its small-angle circular part beyond the join, the highest
+polynomial power costs at least \(c_j r^p\theta^2\ge c'_j LY^2\)
+up to \(|\theta|=\pi/p\). On the remainder the two highest powers
+lose at least \(c_j r^{p-1}\): their cosine deficits have no common
+zero there. The change in \(xB\) is \(O(L)\).
+On a connector, \(\Re z=a-d+O_Y(1/r)\), \(|\Im z|=Y\).
+In units of \(L\) the loss is at least \(Y^2/2-O(1)-o_Y(1)\)
+from the expansion above and the bounded exponential amplitude.
+The \(O(1)\) is independent of the fixed \(Y\). These bounds also
+apply to bounded real saddle offsets and \(|xe^r/L|\le C\) in the
+next subsection, with \(Y\) chosen after \(C\).
+
+At \(z=a+dw\) the exponent difference from \(E(a,x)\) converges
+locally uniformly to \(-w^3/3-\xi w\). On \(\Re z=a-d\), writing
+\(z=a-d+iv\), a uniform integrable bound for \(|v|\le\delta\) is
+\[
+ \Re(E(z,x)-E(a-d,x))
+ \le C|v|/d-c(v/d)^2-cLv^4.
+\]
+Indeed \(E_z(a-d,x)=O(d^{-1})\), \(\Re E''(a-d,x)\sim Ld\),
+\(\Im E'''(a-d,x)=O(d^{-1})\), \(\Re E^{(4)}(a-d,x)\sim-L\),
+and \(E^{(5)}=O(L)\) there. Choose fixed \(\delta>0\) small.
+On the remaining bounded vertical arc the limiting real exponent
+difference in units of \(L\) is \(1-\cos v-v^2/2<0\).
+These estimates justify the local uniform Airy limit using the
+vertical-line integral for \(\operatorname{Ai}\). The factor \(a/z\)
+tends to one on the scaled line and stays bounded on the rest of
+the contour. For the shifted row insert \((a/z)^l\). Subtracting the
+unshifted integral and dividing by \(ld/a\) gives limiting insertion
+\(-w\), hence the limit \(d\operatorname{Ai}(-\xi)/d\xi\).
+The normalized difference insertion is bounded by
+\(C_l(1+|v|/d)\) on the local arc and by \(O_l(a/d)\) elsewhere.
+The same majorant and exponential losses apply.
+
+Rouch\'e gives one simple real zero near each fixed Airy zero
+\(d_k\), simultaneously for both rows in the same coordinates.
+The shifted derivative converges to the nonzero Airy derivative
+there. The mean-value theorem applied at the two zeros and the
+normalized difference just proved give a shift
+\(-ld/a(1+o(1))\) in \(\xi\), as asserted. Adjacent fixed Airy
+levels have limiting separation \(d_{k+1}-d_k>0\). To check that
+the root selected from the later row is also its \(k\)-th Airy
+root, allow the critical equations to depend on a real \(n\).
+Differentiating \(X(a,n)\) at its critical point gives
+\(\partial_n x_*=-1/H(a)\). Over a bounded change in \(n\),
+\(r\) and \(a\) change by \(o(1)\) and the ratio of the two
+\(\Delta\)'s tends to one. Thus the shift in \(x_*\) is
+\(O(1/H(a))=o(\Delta)\). The two rank labels agree.
+
+\subsection{The angular minimum for each fixed threshold}\label{pos:angdetail}
+The case \(j=4\) was established in \cite[Section~2]{v2}.
+The estimates below cover every integer \(j\ge4\). Let \(X\) be Poisson of
+parameter \(\rho\) conditioned on \(X\ge j\), with mean \(\mu\),
+variance \(v\) and characteristic function
+\(\phi(t)=B(\rho e^{it})/B(\rho)\). If \(p_j=\Pr(X=j)\), series
+shifts give \(\mu=\rho+jp_j\) and
+\(v-\mu=jp_j(j-1-\mu)\le0\).
+
+For \(\mu\ge128\) the following estimates apply to any nonconstant
+log-concave integer law with \(v\le\mu\). Its symmetrization
+\(Y=X-X'\), with an independent \(X'\), has a symmetric log-concave
+law (convolution preserves nonnegative order-two Toeplitz minors).
+For \(v_0=2v\),
+\(\mathbb EY^4\le v_0+6v_0^2\): compare with the symmetric
+two-sided geometric law of variance \(v_0\), whose characteristic
+function is \(1/[1+v_0(1-\cos t)]\). On nonnegative indices the
+ratio to its geometric masses is log-concave. Its difference of
+masses is positive on an interval, negative on either side unless
+the laws coincide, by equality of mass and variance. Multiplying
+the difference by \((k^2-b)(k^2-c)\), with \(b,c\) at the sign
+changes, proves the fourth moment comparison. In particular
+\(\mathbb E(X-\mu)^4\le v+9v^2\).
+
+Write the symmetric unimodal law as a mixture of uniforms on
+\(\{-k,\ldots,k\}\), with mixing weights
+\((2k+1)(\Pr(Y=k)-\Pr(Y=k+1))\). Its component variance is
+\(w=k(k+1)/3\), its fourth moment \((9w^2-w)/5\). Thus
+\(\mathbb Ew=2v\) and \(\mathbb Ew^2/\mathbb Ew\le(2+20v)/3\).
+Set \(a_0=2/\pi^2\). The uniform component loss
+\(1-\mathbb E\cos(tY)\) is at least \(a_0wt^2\) for \(kt\le\pi\).
+For \(kt\ge\pi,\ 0<t\le\pi\), the normalized Dirichlet kernel has
+modulus at most \(\pi/((2k+1)t)<1/2\). Both estimates dominate
+\(a_0wt^2/(1+2a_0wt^2)\). Cauchy--Schwarz after mixing gives
+\[
+ 1-|\phi(t)|^2\ge
+ \frac{2a_0vt^2}{1+2a_0t^2(2+20v)/3}.
+\]
+The trial at \(t=\pi/\mu\) gives \(1+\Re\phi(t)\le v\pi^2/(2\mu^2)\).
+For \(t\ge2.3\pi/\mu\) the preceding loss, divided by two, exceeds
+this trial bound: the ratio is at least
+\[
+ \frac{4(2.3)^2/\pi^2}{1+4(2.3)^2(2+20\mu)/(3\mu^2)}>1
+ \quad(\mu\ge128).
+\]
+For \(\mu t\in[0,0.8\pi]\cup[1.2\pi,1.5\pi]\cup[1.5\pi,2.3\pi]\),
+\(|\phi(t)-e^{it\mu}|\le vt^2/2\) also gives a larger real part:
+use \(\cos(\mu t)\ge-\cos(\pi/5)\) on the first two intervals and
+\(\cos(\mu t)\ge0\) on the third. On the remaining interval,
+for \(s=1,2\),
+\[
+ |\mathbb E(X/\mu)^s e^{itX}-e^{it\mu}|
+ \le 2/\sqrt{\mu}+1/\mu+(1.2\pi)^2/(2\mu)<1/4 .
+\]
+The real parts are negative, giving strict convexity for
+\(\Re\phi\) and a unique minimum \(\theta\).
+At this point \(\mathbb EX\sin(\theta X)=0\).
+For \(\delta=X-\mu\),
+\(\left|\mathbb E\delta e^{it\delta}-itv\right|
+ \le t^2v\sqrt{1+9v}/2\); at \(\theta\) the ratio of this error
+to \(\theta v\) is below \(0.51\). Since \(\cos(\mu\theta)\le
+-\cos(\pi/5)\), it follows that \(\mathbb E\delta\sin(\theta X)<0\),
+hence \(\Im\phi(\theta)>0\).
+
+To obtain \(\theta<\pi/j\) put \(U=X-j,\ b=\mathbb EU>0\). If
+\(b\ge j/5\) use \(\theta<1.2\pi/\mu\). Otherwise \(j>106\).
+The log-concave tails \(q_i=\Pr(U\ge i)\) satisfy
+\(q_{i_1+\cdots+i_k}\le\prod q_{i_h}\), hence
+\(\mathbb E\binom Uk\le b^k\). Using the third and fourth raw
+moments from these factorial moments gives
+\[
+ \frac{\mathbb E[XU^3]}{j^2\mathbb E[XU]}
+ \le0.432+2.64/j+3.8/j^2+1/j^3<6/\pi^2.
+\]
+Now \(\sin y\ge y-y^3/6\) for \(y\ge0\) makes
+\((\Re\phi)'(\pi/j)=\mathbb E X\sin(\pi U/j)>0\).
+This angle lies in the interval of strict convexity, proving the
+claimed bound.
+
+For \(4\le j\le127\) the two unbounded radius intervals have direct
+uniform estimates. If \(e=\rho/(j+1)\le1/8\), divide \(B\) by
+\(\rho^j/j!\), obtaining \(e^{ijt}G(e^{it})\) with coefficients
+\(c_0=1,c_1=e,c_{k+1}/c_k\le e\) in \(G\). Its autocorrelations
+\(b_d=\sum c_kc_{k+d}\) satisfy \(b_d/b_1\le e^{d-1}\).
+The inequality \(|\sin dt|\le d\sin t\) and
+\(\sum_{d\ge2}d^2(1/8)^{d-1}<1\) make \(|G(e^{it})|\) strictly
+decreasing on \((0,\pi)\). Since \(|G-1|\le1/7\) and
+\(|\partial_tG|\le e/(1-e)^2\), the total argument strictly
+increases. At \(\pi/j\), the first imaginary part \(e\sin t\)
+of \(G\) dominates the rest since
+\(\sum_{k\ge2}k e^{k-1}<1\). Its first negative-real crossing
+is therefore at \(t_c<\pi/j\); decreasing modulus excludes
+every \(t>t_c\) as a minimum. At \(t_c\) the real-part derivative
+is positive. Testing at \(\pi/j\) confines all minima to the
+single pre-crossing interval with \(\cos(jt)\le-1+2/7\).
+For \(H/j,K/j^2\) the normalized real parts on that interval
+differ from \(\cos(jt)\) by at most
+\(\sum_{k\ge1}(1+k/4)^2(1/8)^k<0.3\).
+Strict convexity and the positive imaginary part before the
+crossing prove all four assertions.
+
+For \(\rho\ge\max(64,4j)\) Chernoff's Poisson lower-tail estimate
+bounds the removed Taylor polynomial by \(e^{0.6\rho}\) and its
+first two logarithmic derivatives by \(\rho^2e^{0.6\rho}\).
+Write \(y=\rho\sin t\) and \(u_y=\sqrt{\rho^2-y^2}\) on the
+right semicircle. Test \(y=\pi\), so \(u_\pi>\rho-1/8\).
+The left semicircle has real part at least \(-1-e^{0.6\rho}\).
+For \(y\ge2\pi\),
+\(e^{u_\pi}-e^{u_{2\pi}}\ge e^{\rho-1/8}/(2\rho)>2e^{0.6\rho}\).
+For \(0\le y\le2\pi\) outside \([3\pi/4,5\pi/4]\) use
+\(\cos y\ge-1/\sqrt2\). On the surviving interval
+\(t<4/\rho<\pi/j\), \(u_y>\rho-1\), and
+\(\cos(y+t),\cos(y+2t)<-0.4\). The exponential terms give
+\(\Re H<-\rho e^{\rho-1}/3,\ \Re K<0\) after allowing the polynomial
+error. At the unique minimum \(H\) is real, so
+\(B=H/z-z^{j-1}/(j-1)!\) gives
+\(\Im B\ge e^{\rho-1}\sin(t)/3-e^{0.6\rho}>0\).
+
+For \(4\le j\le8\), the direct angular certificate on
+\([1/16,64]\) covers what remains between these two analytic
+intervals. For \(9\le j\le127\) it suffices to cover
+\([(j+1)/8,\min(128,\max(64,4j))]\), since \(\mu\ge\rho\).
+The direct test brackets a zero of \(\Im H\) by opposite signs,
+checks \(\Re K<0\) throughout the bracket and compares all
+complementary angles to an interior trial for \(\Re B\).
+One-sided bisections sharpen the stationary enclosure, on which
+\(\Re H<0,\Im B>0,\theta<\pi/j\) are tested. Code
+\texttt{check\_small\_threshold\_saddles.py} uses the radius-normalized
+Taylor series through excess degree 52 for \(\rho\le8\). All errors
+are at most \(2j!(j+53)^2 8^{53}/(j+53)!<10^{-18}\).
+Above 8 it uses exact finite exponential complements. The
+intermediate-threshold checker uses variable Taylor cutoffs with the
+same verified error and normalization, or its following alternative
+moment test.
+
+Write \(m_3,m_4\) for the third and fourth central moments and
+\(\kappa=2[5(m_4/v+3v)+1]/27\). The preceding uniform mixture also
+gives the sharper bound
+\[
+   1-|\phi(t)|^2\ge vt^2/(1+\kappa t^2),\qquad 0\le t\le\pi.
+\]
+Indeed each uniform component has loss at least
+\(wt^2/[2(1+2wt^2/3)]\). For \(kt\ge2\pi\) its Dirichlet kernel
+has modulus \(<1/4\); for \(\pi\le kt\le2\pi\) its kernel is at
+most \(1/(2k+1)\le1/5\) (\(k=1,t=\pi\) is immediate).
+For \(kt\le\pi,\ wt^2\le5\), use the fourth-order cosine bound,
+giving \((wt^2/2)(1-3wt^2/20)\).
+The remaining case \(wt^2>5,\ kt\le\pi\) has \(k=1,t>\pi/2\);
+the exact loss suffices. Cauchy--Schwarz and the component fourth
+moment formula give \(\kappa\).
+
+In a radius interval the program chooses
+\(\alpha<\pi<\beta\le\gamma\), \(a=\alpha/\mu,b=\beta/\mu\).
+The inequality \(\gamma^{-2}+\kappa/\mu^2<\pi^{-2}\) excludes
+\(t\ge\gamma/\mu\) by the modulus loss. Direct comparisons of
+\(\cos(\mu t)-vt^2/2\) to the trial \(-1+v(\pi/\mu)^2/2\)
+exclude \(0\le t\le a\) and \(b\le t\le\gamma/\mu\).
+For each \(s=1,2\), let \(\mu_s,v_s\) be the mean and variance
+of the law tilted by \(X^s\). The tests \(b\mu_s<2\pi\) and
+\(\max(\cos(a\mu_s),\cos(b\mu_s))+b^2v_s/2<0\) prove
+the two curvature signs. The test \(b^2(m_4/v+3v)<6\) makes
+\((|\phi|^2)'(t)<0\) on \((0,b]\), since
+\(Y\sin(tY)\ge tY^2-t^3Y^4/6\). At the minimum this supplies
+\(\Im B>0\). Finally either \(b<\pi/j\) or the checker compares
+\(\pi^2\mathbb E[X(X-j)^3]<6j^2\mathbb E[X(X-j)]\) and uses
+the positive derivative test above.
+
+The program \texttt{check\_medium\_threshold\_saddles.py} obtains
+moment boxes from positive and negative parts of \((X-c)^k\)
+at the endpoints of each radius interval, by monotone likelihood
+ratio. For \(M_k=\mathbb E[(X-c)^k\mathbf1_{X\ge l}]\) it uses
+\[
+ M_{k+1}=(\rho-c)M_k+\rho\sum_{i<k}\binom ki M_i+
+                 l\,\Pr(X=l)(l-c)^k,
+\]
+by shifting the defining series. The normalization tail from
+\(X=512\) is \(<10^{-60}\), checked by a factorial bound.
+The accepted direct covers for \(j=4,5,6,7,8\) have \(175,154,149,150,178\)
+radius slabs. For \(9\le j\le127\) the complete check covers
+119 integers, with direct angular fallback only for \(j\le20\).
+
+\subsection{Uniform passage between the three saddle regimes}
+\label{pos:bridgedetail}
+On compact radius intervals the stationary condition for
+\(-\tau B-i\arg z\) is \(H=-1/\tau\). The angular curvature is
+\(\tau K\) with negative real part. Outside fixed neighborhoods of
+the two conjugate maxima the real normalized exponent loses a
+positive constant uniformly by compactness. Inside, the usual
+Taylor expansion with bounded third derivative and a Gaussian
+majorant gives \eqref{pos:two}. As \(\rho\to0\) expand the normalized
+series \(j!B/\rho^j=e^{ijv}(1+\rho e^{iv}/(j+1)+O_j(\rho^2))\)
+with any fixed number of derivatives. Each of the \(j\) maxima of
+the negative leading cosine persists as a nondegenerate local
+maximum of the real part. At \(\alpha=(2b+1)\pi/j\) the next
+height correction is proportional to \(\rho\cos\alpha\).
+Only \(\alpha=\pm\pi/j\) survives with height advantage
+\(\ge c_j n\rho\) above the other peaks. The latter have Gaussian
+width \(O_j(n^{-1/2})\) from their real curvature, including
+when they are not complex stationary points. This gives the stated
+\(O_j(e^{-c_j n\rho})\) relative contribution, uniformly down to
+\(\rho\asymp T/n\). The angular derivative and global norm of the
+\(l=j\) insertion after centering and division by \(\rho\) are
+bounded, since \(H/z^j=1/(j-1)!+z/j!+O_j(\rho^2)\), \(h=O_j(\rho)\),
+and \(x\rho^j/(n+j)=(j-1)!(1+O_j(\rho+1/n))\).
+
+Choose large fixed \(P,M\); the constants implicit below may depend on
+\(j\). For \(P\le b\le r-M\) set \(N=n-h(b)\ge Mh'(b)\).
+There is a unique saddle \(z=b+iy\) with \(|y-\pi|\le1/2\) and
+\(x=(h-n)/H>0\). Its real argument equation is
+\[
+ y+\arg z+\Im\log(1-h(z)/(ze^z))-\arg(n-h(z))=\pi.
+\]
+The left side is \(y+O(1/b+b^{p-1}e^{-b}+b^{p-1}/N)\), and its
+\(y\)-derivative is one plus that same error. The complex logarithmic
+derivative of \((h-n)/H\) is \(-1+O(1/b+b^{p-1}e^{-b}+b^{p-1}/N)\).
+Hence \(d\log x/db<0\): for a holomorphic log derivative \(v\), this
+derivative along a real level of its imaginary part is
+\(|v|^2/\Re v\). Put
+\[
+ \Lambda=xe^b\asymp N/b,\qquad q=b^{-1}+(1+x)b^{p-2}/\Lambda .
+\]
+Then \(|y-\pi|\le Cq\), \(q\) is uniformly small by the choices of
+\(P,M\), and \(\Lambda\to\infty\) uniformly. For the last assertion
+use \(N/b\ge Mh'(b)/b\) if \(b\to\infty\), and \(N\to\infty\)
+if \(b\) is bounded.
+
+On the right of the coefficient circle of radius \(|z|\), the real
+exponent, up to a constant, is
+\((1+x)\Re A(z')-xe^{\Re z'}\cos(\Im z')\).
+Its upper envelope obtained by replacing \(-\cos\) by \(1\) exceeds
+the value at the saddle by \(O(\Lambda q^2)\) at \(\Im z'=y\).
+From \(y\) to \(2\pi\) that envelope loses at least
+\(c[(1+x)b^{p-2}+\Lambda/b]\). Indeed each power of \(A\)
+decreases in angle there, the leading power drops by
+\(\gg b^{p-2}\), and the real coordinate drops by \(\gg1/b\).
+The envelope continues decreasing up to a small fixed angle below
+\(\pi/p\). At larger angles the exponential is
+\(O(\Lambda e^{-c'b})\), whereas replacing \(\Re A(z)\) by
+\(A(|z|)\) costs only \(O(b^{p-2})\). For \(0\le\Im z'\le2\pi\)
+on the right away from a fixed neighborhood of \(\pi\), the cosine
+itself costs \(c\Lambda\), since \(|z|-b=O(1/b)\).
+Thus the separated arcs lose at least
+\(c\Lambda q\gg\max(\Lambda/b,b^{p-2})\gg\sqrt\Lambda\);
+the final comparison uses \(p\ge3\) and \(b\ge1\).
+The lengths and the insertion norms are polynomial in \(\Lambda\).
+On a fixed small arclength neighborhood of the saddle the real
+curvature is at most \(-c\Lambda\); the exponential part has this
+sign near \(\Im z'=\pi\), and the polynomial error is
+\(O(q\Lambda)\). The third derivatives are \(O(\Lambda)\).
+The derivative in arclength of the normalized sine multiplier is
+\(O_l(1)\) since \(|z|\sin(l\theta)\asymp_l y\). Gaussian integration
+gives \eqref{pos:two} using the exact phase in \S\ref{sec:positive-audit}.
+On a fixed large-\(b\) overlap, \(x/n\) lies in a compact subinterval
+of \((0,\infty)\). Dividing the height inequalities by \(n\) and
+taking subsequential limits identifies the limiting saddle as the
+unique angular minimum. At the same \(x/n\) the two saddles differ
+by \(O(1/n)\), since \(K\ne0\). Stationarity then bounds the difference
+of unwrapped exponent values by \(O(1/n)\); the curvature arguments
+agree to \(o(1)\). This establishes the phase join.
+
+For \(0\le y\le y_1<\pi\), the real-saddle condition has the branch
+\(z=r+u_n(y)+iy\), where \(u_n(y)\to u(y)=y\cot y,\ u(0)=1\),
+with all fixed derivatives. Indeed \(\Im X(r+v+iy)/(yLe^{-r})\)
+extends evenly to \(y=0\) and tends to
+\(e^{-v}(\cos y-v\sin y/y)\), whose \(v\)-derivative does not
+vanish at the zero. The analytic implicit function theorem applies
+on this compact \(y\)-range. The positive parameter \(x_n(y)=X(z)\)
+increases with \(y\): its scaled limit \(ye^{-u(y)}/\sin y\)
+has positive log derivative \(((1-y\cot y)^2+y^2)/y\).
+Near zero use evenness and the uniformly positive limit of
+\(x_n'(y)/(yLe^{-r})\). Choose \(y_1\) so \(u(y_1)<-M-1\).
+The previous branch near \(b=r-M\) then agrees by uniqueness.
+
+On a compact subinterval of \(0<y\le y_1\), integrate on the vertical
+line through the saddle as above. At height \(v\), the limiting real
+part in units of \(L\) is a constant minus
+\(v^2/2+(y/\sin y)\cos v\). Reflecting into \([-\pi,\pi]\)
+decreases \(v^2\), and the strict decrease of \(\sin v/v\) on
+\([0,\pi]\) gives precisely the pair of maxima at \(v=\pm y\).
+The second derivative there is \(-1+y\cot y<0\). The remote bounds
+in \S\ref{pos:innerdetail} apply. The oriented vertical Gaussian
+has phase \(\Im E-\arg z-\arg E''/2\); this agrees on the overlap
+with \(\Im E-\arg(z^2E'')/2\) since \(\arg z=o(1)\) and
+\(\Re E''/L\) stays positive. The centered insertion has local
+arclength derivative \(O_l(1/y)\).
+
+For small \(y>0\), exact analytic expansion at the fold gives
+\[
+ \begin{aligned}
+ z&=a+iy+O(y^2),& x_n(y)&=x_*-\tfrac12X''(a)y^2+O(x_*y^4),\\
+ E''(z)&=-iL_3 y+O(Ly^2),& E'''(z)&=-L_3+O(Ly).
+ \end{aligned}
+\]
+These estimates follow by differentiating the locally uniform
+expansions for \(X\), using evenness and \(B'(a)X''(a)=-L_3\).
+Write \(w=v-y\). Near the upper saddle tilt the vertical segment to
+\(z'=z+(-\delta+i)w\), \(\delta=1/2\), for \(0\le v\le\eta\),
+with fixed small \(\eta>0\), and use a horizontal connector at
+\(v=\eta\). Reflect this contour below the real axis. The real
+exponent difference is
+\[
+ L_3 w^2\left[-\delta y-(3\delta-\delta^3)w/6
+                        +O(y^2+y|w|+w^2)\right]
+ \le-cLw^2(y+|w|).
+\]
+For negative \(w\), use \(|w|\le y\).
+At height \(\eta\) the limiting derivative in the real direction
+is \((\eta^2-(\Re z'-r-1)^2)/2+O(\eta^3)>0\) along the connector
+for \(y\to0\); its highest endpoint on the original line has
+strict loss by \(1-\cos\eta<\eta^2/2\).
+On scaling \(w\) by \(\sqrt{Ly}\), the Gaussian tail omitted at
+\(v=0\) starts at \(-\sqrt{Ly^3}\), and the cubic correction is
+\(O(|w\sqrt{Ly}|^3/\sqrt{Ly^3})\).
+The inequality \(|e^z-e^{z'}|\le|z-z'|\max(e^{\Re z},e^{\Re z'})\)
+allows both exponentials to use their Gaussian majorants. Variation
+of the normalized insertion is \(O_l(|w|/y)\) near the peak, with
+global bound \(O_l(r/y)\) harmless on the separated arcs.
+The oriented square root agrees with the vertical one since
+\((1+i\delta)\sqrt{E''/|E''|}\) has positive real part.
+These estimates prove the claimed error \(O((Ly^3)^{-1/2})+o(1)\)
+uniformly at and above the cut. Finally,
+\(\Im E(z)=-L_3y^3/3+O(Ly^4)\) and \(\arg E''\to-\pi/2\).
+Substituting \(Ly^3=3\pi(U+1/4)\) gives both cut formulas in the text;
+for the Airy coordinate use \(-X''(a)=L_3/B'(a)\). The standard
+expansion \(d_k^{3/2}=(3\pi/2)(k-1/4)+O(k^{-1})\) yields the
+stated strict separation for sufficiently large fixed \(U\).
+
+\subsection{The two signed enclosures used at threshold four}
+\label{pos:fourdetail}
+\paragraph{Five outer roots.}
+We reproduce the finite-radius argument of \cite[Theorem~6]{v2},
+including the displacement for a full lag.
+Write \(A=A_4,\ B=B_4,\ b(z)=24B(z)/z^4,\ c_{\mathrm o}=24/625\). Put \(n=4m+s\), \(q=1/m\), \(y=500q\), \(v=4X^4\), and \(t=-c_{\mathrm o}m^5/v\). For \(m\ge500\) the certified open \(X\)-intervals have the following rational endpoints.
+\begin{center}
+\small
+\begin{tabular}{c@{\quad}ccccc}
+\toprule
+\(s\) & First & Second & Third & Fourth & Fifth\\
+\midrule
+0 & \(1.17,1.73\) & \(4.31,4.87\) & \(7.45,8.01\) & \(10.60,11.16\) & \(13.74,14.30\)\\
+1 & \(1.96,2.52\) & \(5.10,5.66\) & \(8.24,8.80\) & \(11.38,11.94\) & \(14.52,15.08\)\\
+2 & \(2.74,3.30\) & \(5.88,6.44\) & \(9.02,9.58\) & \(12.17,12.73\) & \(15.31,15.87\)\\
+3 & \(3.53,4.09\) & \(6.67,7.23\) & \(9.81,10.37\) & \(12.95,13.51\) & \(16.09,16.65\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+After removing \(t^m\) and a positive common factor the reciprocal expression is
+\[
+ S(q,v)=\sum_{\ell=0}^m(-v)^\ell p_\ell(y),\qquad
+ p_\ell(y)=\prod_{0\le h<\ell}(1-hq)\,[w^{4\ell+s}]
+                 \mathrm{e}^{A(5qw)} b(5qw)^{m-\ell}.
+\]
+It need not have unit constant term. For \(d=4\ell+s\) the retained \(p_\ell\) have an exact polynomial expression in \(y\), by the binomial expansion
+\begin{equation}
+ p_\ell(y)=\sum_{i=0}^d [w^d]\frac{\mathrm{e}^{A(5w)}(b(5w)-1)^i}{i!}
+             q^{d-i}\prod_{0\le h<\ell+i}(1-hq).
+\end{equation}
+Retain \(\ell\le40\), where \(\ell+d<500\), and set \(q_*=1/500\), \(R_*=82\),
+\[
+ a_*=A(5q_*R_*),\qquad D_*=(b(5q_*R_*)-1)/q_*,\qquad M_*=\mathrm{e}^{a_*+D_*}.
+\]
+On \(|w|=R_*\) positive coefficients give \(b(5qR_*)-1\le qD_*\), and consequently \(|p_\ell|\le M_*R_*^{-4\ell-s}\) by Cauchy's estimate, with \(p_\ell=0\) for \(\ell>m\). For \(|v|\le V<R_*^4\) the coefficient absolute sum of the omitted terms on the rescaled unit disk is at most
+\[
+ M_*R_*^{-s}\frac{(V/R_*^4)^{41}}{1-V/R_*^4}.
+\]
+
+On all of \(0\le y\le1\), the companion checker \texttt{effective\_outer.py} uses Arb to compare this error with the signed retained value at both endpoints of each window. For the complex count, let \(X_*\) be the fifth right endpoint plus one, and normalize \(|v|\le4X_*^4\) to the unit disk. If \(f(z)=f_{\rm e}(z^2)+z f_{\rm o}(z^2)\), its Graeffe transform is \(f_{\rm e}(z)^2-z f_{\rm o}(z)^2\), which squares its roots, preserving multiplicity. If the perturbation in coefficient \(\ell^1\) norm is at most \(\epsilon\), the transformed error is at most \(\epsilon(2\|f\|_1+\epsilon)\) by multiplication of \(f(w)f(-w)\). In the archived run, two transforms suffice on each slab and the checker verifies that the absolute fifth-degree coefficient of the retained transform exceeds the sum of all other absolute coefficients and the propagated error. Rouché's theorem gives exactly five roots in the disk and none on its boundary. The real sign-change windows exhaust them, so they are simple and any remaining roots have smaller original modulus. Each of the four residue checks covers the entire closed interval \(y\in[0,1]\), with \(64,128,128,256\) dyadic slabs respectively.
+
+When residues differ, comparing the rational brackets suffices, with the degree-jump rescaling \(X\mapsto X/(1+q)^{5/4}\). The checker compares fourth powers using \(0<q\le q_*\). When the residue repeats, increasing \(m\) by one at fixed \(t\) takes \((y,v)\) to \((y/(1+q),v(1+q)^5)\). Let \(S_{40}\) be the retained sum and parametrize this path by \(u\in[0,q]\) in place of \(q\) in the two denominators or factors. Its derivative is \((5v\partial_v-y\partial_y)S_{40}/(1+u)\) evaluated along the path. The following bound supplies a tail for the \emph{difference} between the two integer rows.
+
+Use the norm of the power series in \(w\) given by the sum of absolute coefficients weighted by \(R_*^h\) in degree \(h\). Set
+\[
+ D_2=\frac{b(5q_*R_*)-1-q_*R_*+\mathrm{e}^{q_*R_*}-1-q_*R_*}{q_*^2}.
+\]
+The constant and linear terms cancel in \(b(5qw)-\mathrm{e}^{qw}\), whose norm is bounded by \(q^2D_2\). Telescoping the \(m-\ell\) powers incurs error at most \(qD_2\mathrm{e}^{D_*}\), as both powers are bounded by \(\mathrm{e}^{D_*}\) and \(D_*\ge R_*\). Replacing \(\mathrm{e}^{(1-\ell q)w}\) by \(\mathrm{e}^w\) costs at most \(\ell q R_*\mathrm{e}^{R_*}\), and replacing \(\mathrm{e}^{A(5qw)}\) by one costs at most \(q(a_*/q_*)\mathrm{e}^{a_*}\). The falling product differs from one by at most \(q\ell(\ell-1)/2\) for \(\ell\le m\). Together these yield
+\[
+ |p_\ell(500q)-1/d!|
+ \le q M_*R_*^{-d}\bigl(a_*/q_*+D_2+\ell R_*+\ell^2/2\bigr).
+\]
+For \(\ell>m\), the same estimate bounds the zero extension since \(q\ell^2/2\ge1\) and \(R_*^d/d!\le\mathrm{e}^{R_*}\). Compare both rows to \(1/d!\) and use \(((1+q)^{5\ell}-1)/q\le5\ell(1+q)^{5\ell}\). The absolute difference of omitted tails, divided by \(q\), is at most
+\[
+ T=M_*R_*^{-s}\sum_{\ell>40}
+ \left(\frac{V(1+q_*)^5}{R_*^4}\right)^\ell
+ \bigl[2(a_*/q_*+D_2+\ell R_*+\ell^2/2)+5\ell\bigr].
+\]
+The program bounds this series geometrically, as the bracketed term grows by a factor at most \((42/41)^2\) in one step.
+
+In the \(k\)-th window \((a_k,b_k)\), let \(V=4b_k^4\) and use \(4a_k^4\le v\le V(1+q_*)^5\). On 32 closed \(y\)-slabs the checker verifies that all degree-40 Bernstein coefficients in the rescaled \(v\) of
+\((-1)^k(5v\partial_v-y\partial_y)S_{40}\) exceed \((1+q_*)T\).
+The Bernstein basis is nonnegative and sums to one. Integrating along the path then shows the full neighboring expression has sign \((-1)^k\) at the old \(k\)-th reciprocal root, the sign immediately to the right of its own \(k\)-th reciprocal root. Bracket separation keeps the test point after the previous and before the next window, and inside the disk of five roots. Thus in the original variable the later root is strictly more negative at each fixed rank, and bracket separation gives the other half of the alternation. The finite check reaches \(2004\), including every comparison across \(2000\), which completes the proof.
+
+\paragraph{A coefficient circle up to \(R=13\).}
+Set \(u=1/n,\ f(v)=uA(Re^{iv})-\tau B(Re^{iv})-iv\), \(x=n\tau\).
+At the proposed saddle angle \(q\), \(uh-\tau H=1\) and
+\(C=uD^2 A-\tau D^2B\). On \(0\le R\le13,\ 0\le2000u\le1\)
+the checker first selects the branch. It interpolates the proposed
+angles bilinearly at radii \(0,1/4,1/2,1,2,\ldots,13\) and the two
+endpoint values of \(2000u\). On a tube of half-width \(0.012\)
+around that continuous predictor it proves opposite strict signs of
+\(\Im[(1-uh)\overline H]\) at the ends and
+\[
+ -\Re\frac{(DH)(1-uh)+uH\,Dh}{(1-uh)^2}>0 .
+\]
+At small \(R\) the four leading radius powers are divided out before
+these evaluations. The selected zero is unique throughout the tube.
+Two independent one-sided bisections sharpen it. At that zero the
+program verifies \(\tau>0,\Re C>0,\Re(H/C)<0,\tau\Im B>0\).
+The formulas \(d\log z/d\tau=H/C\) and
+\(d\Theta/d\tau=-n\Im B\) give strict monotonicity.
+
+Normalize the real part of the upper integral
+\(\int_0^\pi e^{nf(v)}V(v)\,dv\) by
+\(e^{n\Re f(q)}\sqrt{2\pi/(n|C|)}\).
+For \(V=1\) its Gaussian contribution is \(\cos G\).
+For \(V=(e^{-ilv}-\cos(lq))/\sin(lq)\) it is \(\sin G\).
+Their scalar and centered errors are \(<1/2\) and \(<4/5\).
+Here \(lq\in(0,\pi)\) where the denominator is used. For
+\(l=4,R\le4\), integrate the angular derivative to replace the
+shift at a coefficient zero by the weight
+\[
+ L(v)=u e^{-4iv}h(Re^{iv})/R
+       -4t_0e^{iv}\sum_{k\ge1}\frac{6(Re^{iv})^{k-1}}{(k+3)!},
+ \qquad t_0=\tau R^4/24 .
+\]
+Specifically \((1+4u)I[e^{-4iv}]=I[e^{-4iv}(uh-\tau H)]\);
+the right-hand weight minus a real constant is \(RL(v)\).
+The checker proves \(-\Im L(q)>0\) throughout, so
+\([L(v)-\Re L(q)]/[-\Im L(q)]\) is the required centered
+insertion and has saddle value \(-i\).
+
+Here are the error bounds used in the program. On the local arc
+\(|v-q|\le\eta=\min(0.116,0.54/R_{\max})\), let
+\(\kappa\le\Re[-f''(v)]\), \(M\ge|f'''(v)|\), \(S\ge|V'(v)|\).
+Writing \(D_n=\sqrt{n|C|/(2\pi)}\), the cubic Taylor error and
+insertion variation cost at most
+\[
+ D_n\frac{4M}{6n\kappa^2},\qquad D_n\frac{2S}{n\kappa}.
+\]
+These follow by integrating \(nM|v-q|^3e^{-n\kappa(v-q)^2/2}/6\)
+and \(S|v-q|e^{-n\kappa(v-q)^2/2}\). Extending the Gaussian costs
+\(D_n2e^{-n\kappa\eta^2/2}/(n\kappa\eta)\). From the endpoints
+continue only over segments on which the real exponent decreases
+outwards, and verify height loss \(>1/200\) on the remaining arcs
+by angular subdivision. The absolute contribution is then
+\(D_n\pi\|V\|_\infty e^{-n\min(1/200,\kappa\eta^2/2)}\).
+For \(0<R\le1/4,\ nR\ge250\), the second peak centered at
+\(q+\pi/2\) requires a sharper estimate. Comparing heights at
+\(v,v+\pi/2\) throughout the first core gives a difference \(>R/25\)
+in \(\Re f\), since after division by \(R\) the compared analytic
+remainder is
+\[
+ u e^{iv}\{(1-i)+(1-i^2)z/2+(1-i^3)z^2/6\}
+   +t_0e^{5iv}\sum_{k\ge1}\frac{24(i^k-1)z^{k-1}}{(k+4)!},
+ \qquad z=Re^{iv}.
+\]
+Its contribution is at most
+\(\|V\|_\infty e^{-10}\sqrt{|C|/\kappa}\). The Gaussian
+normalization has thereby canceled even for unbounded \(n\).
+
+The finite cover bounds all summands over each \((R,2000u)\)-box.
+For \(R\le4\), \(24D^kB/R^4\) is evaluated through excess degree
+31, with absolute remainder at most
+\(2\cdot24\cdot4^{32}36^3/36!<10^{-13}\); elsewhere the exact
+exponential complement is scaled by \(e^{-R_{\rm mid}}\). The
+fixed auxiliary parameter \(u=0\) is only a boundary for the
+uniform inequalities. At \(R=13\) the checker proves \(q<0.24\)
+and the two action bounds in the text. For the small-radius join,
+put \(H_1=6H/z^4\), \(J=\tau(B-H/4)+uh/4\).
+The argument equation gives
+\(4q=\pi-\Im\log H_1+\Im\log(1-uh)\), with logs continued from one;
+at the saddle \(\Im J=\tau\Im B\). Thus
+\[
+ (\Theta/n+\pi/4)/R
+ =u\,\Im(A/R)-\Im(J/R)
+       +\tfrac14\Im\{(\log H_1-\log(1-uh))/R\}.
+\]
+All quotients extend to \(R=0\). The program checks
+\(0.21<t_0<0.29\) and \(0.97<(\Theta+n\pi/4)/X<1.04\) using
+\(X/(nR)=[(1-su)/4]^{5/4}/(5\sqrt2\,t_0^{1/4})\).
+It checks the complete bounds on 3280 accepted boxes with
+\texttt{check\_effective\_bulk.py}, via the four-shift entry point
+of \texttt{check\_interlacing\_four.py}.
+
+\paragraph{A coefficient contour from \(R=13\) to the fold.}
+Write \(z=a+iy,\ a\ge12,\ 0<y<\pi\), and put
+\[
+ \begin{gathered}
+ s_0=\sin y/y,\qquad c=y\cot y,\qquad K_0=1+2a+(3a^2-y^2)/2,\\
+ d_0=(\cos y+a s_0)/K_0,\qquad \beta=d_0-e^{-a},\qquad Q=s_0-(1+a)d_0 .
+ \end{gathered}
+\]
+Separating the real and imaginary parts of \(E'=0\) gives
+\[
+ \Lambda=xe^a=1/\beta,\qquad n=(a^2+y^2)Q/\beta
+  =(a^2+y^2)\frac{1+a+(a^2-y^2)/2-(1+a)c}
+                         {a+c-e^{-a}K_0/s_0}.
+\]
+At fixed \(a\ge12\) the denominator decreases from a positive number
+to negative before \(\pi\), while the numerator increases. Indeed
+\(c'\le-2y/3,\ 1-c\ge y^2/3\) by the partial fractions of \(y\cot y\),
+so \((K_0/s_0)'=[-y+K_0(1-c)/y]/s_0>0\).
+Thus \(n\) runs strictly increasingly from
+\[
+ n_f(a)=a^4/[2(a+1-e^{-a}(1+2a+3a^2/2))]
+\]
+to infinity as \(y\) increases through the region \(\beta>0\).
+The fold value increases strictly with \(a\ge12\): its derivative
+has the sign of \(3a+4-e^{-a}[(4+a)J-aJ']>0\),
+\(J=1+2a+3a^2/2\). The radius-13 saddle has \(a>12,\ y<\pi\)
+and continues to the unique real fold of its row.
+Since \(\Im H=e^ay(\cos y+a s_0-e^{-a}K_0)>0\), the identity
+\(\Im((h-n)/H)=(\Im H)[n-n(a,y)]/|H|^2\) implies
+\(\Re X'<0,\ dx/da=|X'|^2/\Re X'<0\). Also
+\[
+ \Im B/y=e^a s_0-(1+a+a^2/2-y^2/6)>0.
+\]
+For \(y\le2\pi/3\) use monotonicity of \(\sin y/y\); for larger \(y\)
+use \(\cos y+a s_0>0\), hence \(s_0>1/(2a)\). Consequently
+\(d\Theta/dx=-\Im B<0\), and \(\Theta=0\) at the real fold.
+
+Put \(p_0=1/a,\ Z=1+ip_0y,\ \eta=\sqrt{\beta/y},\ k=\eta/y\)
+and \(C=E''(z)/\Lambda\). Exact expansion of the exponent gives
+\[
+ \frac{E(z+b)-E(z)}{\Lambda}=\tfrac12Cb^2+b^3 G(b),
+\]
+\[
+ \frac Cy=y\left[\frac{s_0-\cos y}{y^2}
+              -\frac{2Qp_0^2}{1+p_0^2y^2}\right]
+       +i\left[d_0-s_0-\frac{2p_0Q}{1+p_0^2y^2}\right],
+\]
+\[
+ G(b)=\frac{d_0}{6}
+ -e^{iy}\frac{e^b-1-b-b^2/2}{b^3}
+ -\frac{p_0Q\overline Z}{Z^2}
+       \frac{\log(1+w)-w+w^2/2}{w^3},\qquad w=p_0b/Z .
+\]
+Inserting \(b=-iy\) yields
+\(\Theta k^2=\Im(C/y)/2-\Re G(-iy)\). Since
+\(0<d_0<0.07,\ 0<Q\le1\), the exponential quotient at this
+imaginary argument has modulus \(\le1/6\), and the logarithmic
+quotient is bounded by \(1/[3(1-\pi/12)]\).
+Hence \(|\Theta|k^2<0.81\) and \(\Theta\le-1\) implies \(k<0.9\).
+
+On the upper arc \(0\le v\le6\), write \(D=v-y\) and use
+\[
+ z'=z+b,\quad b=iD-\delta\,\mathop{\rm sgn}(D)
+                       \min(|D|,(2-|D|)_+),\qquad
+ \delta=\tfrac12(1-y/2.8)_+ .
+\]
+Close by the horizontal connector ending at
+\(\sqrt{a^2+y^2-36}+6i\), then the coefficient circle to the
+negative axis. This and its conjugate enclose zero once; the
+deformation takes place in the right half-plane. With
+\(s=D/\eta,\ T=b/\eta,\ \sigma=1,-1,0\) on the successive ranges
+\(|D|<1,\ 1<|D|<2,\ 2<|D|\), the upper integral normalized
+by \(a/\eta\), after removal of \(e^{E(z)}\), has exponent
+\({\cal H}=(C/y)T^2/2+kT^3G(b)\) and amplitude
+\({\cal A}=(1+i\delta\sigma)/(Z+p_0b)\) in measure \(ds\).
+For the centered error \(-V_l-iU\), the insertion is exactly
+\[
+ M_l=\frac{\overline Z^{\,l}}{Z S_l(p_0y)}\, kT
+          \sum_{h=1}^l(1+p_0 b/Z)^{-h},\qquad
+ (S_1,S_2,S_3,S_4)=(1,2,3-v^2,4(1-v^2)),
+\]
+where in the last tuple the argument is \(v=p_0y\).
+This follows by factoring \(1-(1+w)^{-l}\) and using
+\(\sin(lq)=p_0yS_l(p_0y)/|Z|^l\).
+
+The pointwise majorant on this top arc is \(\Re{\cal H}\le-s^2/40\).
+It is checked by subdividing \((p_0,y,D)\); for \(D\le0\)
+write \(D=-yx,\ 0\le x\le1\). If \(\omega=b/D\), the compared
+left side after canceling \(s^2\) is
+\(\Re[(C/y)\omega^2/2]-x\Re[\omega^3 G(b)]\).
+For \(D\ge0\), multiply the comparison by \(y\), so the box at
+\(y=0\) is harmless. The closed parameter cover uses 479 boxes.
+The central integrals on \(|s|\le16\) are interval Riemann sums
+of width \(1/8\). Test the constraint \(\beta=y^3 k^2\) and discard
+only boxes disjoint from it or from
+\(\Re G(-iy)-\Im(C/y)/2\ge k^2\).
+Include zero in every integrand enclosure whose physical interval
+\(s\ge-1/k,\ y+\eta s\le6\) is uncertain. Taylor series bound
+the sinc quantities through \(y^{22}\), the exponential quotient
+through degree 24 and the logarithmic quotient through degree 29.
+For each accepted box \(|b|<7,\ |w|<11/20\) are checked, so the
+remainders are bounded by \(2\,7^{25}/28!\) and
+\((11/20)^{30}/[33(1-11/20)]\), respectively.
+
+For completeness, the portions outside the central rectangle have
+uniform absolute bounds. On the joining segment and circle
+\(|z'|\ge|z|\), so the logarithmic exponent change is nonpositive.
+Put \(\xi=\sqrt{a^2+y^2-36}\).
+The exponential term is at most \(\Lambda(e^{\xi-a}+\cos y)\).
+Let \(b_y=2\) for \(y\le2.3\) and \(b_y=1.1\) above.
+Then \(1+\cos y\le b_y s_0\) and
+\(a(1-e^{\xi-a})\ge12(1-e^{-13/12})>7.8\).
+Since \(a s_0=K_0\beta+e^{-a}K_0-\cos y\) and
+\(K_0 e^{-a}<0.002\), the exponential term is bounded above by
+\(b_yK_0/a-5\Lambda/a\). The loss in \(\Re A\) exceeds
+\(10a\) on the connector: \(\Re A(\zeta+6i)=A(\zeta)-18(1+\zeta)\),
+\(\sqrt3a/2\le\zeta\le a\), and
+\(\Re A(a+iy)=A(a)-(1+a)y^2/2\).
+This lower bound continues on the circle to angle \(\pi/3\) by
+monotonicity of all three cosines. For \(\pi/3\le t\le\pi\) put
+\(w_0=\sqrt{1+p_0^2 y^2}\). The loss divided by \(a\) is at least
+\[
+ (1-\cos t)+6(1-\cos2t)+24(1-\cos3t)
+ -y^2\left[\tfrac12+
+ \tfrac{w_0^2+w_0+1}{6(w_0+1)}\cos3t+
+ \tfrac{p_0}{2}(1+\cos2t)+\tfrac{p_0^2}{w_0+1}\cos t\right].
+\]
+On 1600 closed angle intervals this lower bound exceeds \(6\) for
+\(y\le2.3\) and \(2.5\) on the whole range. As \(K_0/a^2\le
+3/2+2/12+1/144\), the complete real exponent loss on the closing
+arc is at least \(0.6a+5\Lambda/a\).
+
+Let \(r_0=\sqrt{1+(\pi/12)^2}\),
+\(J_0=(24/23)\sqrt{5/4}\) and
+\(D_0=r_0^3(24r_0/23)^4\sqrt{5/4}/(1-(\pi/12)^2)\).
+Then \(|{\cal A}|\le J_0,\ |M_l|\le k|s|D_0\).
+The two top tails \(|s|>16\) cost at most
+\(J_0(40/16)e^{-256/40}\) for \(U\) and
+\(J_0D_0(0.9)40e^{-256/40}\) for the centered error.
+On the connector and circle the centered insertion costs at most
+\(2r_0 a/y\). Here \(1/y<\Lambda^{1/3}\) and
+\(t_0=\Lambda/a\ge18/13\) because
+\(K_0\ge3a^2/2,\ \cos y+a s_0\le a+1\). The closing-arc
+contributions are bounded respectively by
+\[
+ (\pi+1)\sqrt\pi\,a^{3/2}\sqrt{t_0}\,e^{-0.6a-5t_0},
+ \qquad 2r_0(\pi+1)\sqrt\pi\,a^{17/6}t_0^{5/6}e^{-0.6a-5t_0}.
+\]
+Both decrease for \(a\ge12,t_0\ge18/13\). Adding top and remote
+bounds costs less than \(1/40\) for \(U\) and \(1/5\) for each
+centered error. After these allowances,
+\texttt{check\_interlacing\_four.py} proves exactly the three
+strict bounds used in \S\ref{pos:four} on 1868 accepted boxes,
+with 1822 discarded as infeasible.
+
+\section{Existence and phase of the first
+saddle}\label{existence-and-phase-of-the-first-saddle}
+
+\label{app:first-saddle}
+
+Let \(j\ge2\) be any integer, \(A=\sum_{h=1}^{j-1}z^h/h!\),
+\(B=e^z-1-A\) and \(D=z\partial_z\). For each real \(n>0\), the equation
+\(D(A-xB)=n\) has a unique positive real double saddle at a value
+\(x_f>0\). For every \(x>x_f\) there is a unique upper saddle in the
+angular region \[
+ z=Re^{iq},\qquad 0<q<\pi/j,\quad q+\Im z<\pi,\quad \Im DB(z)>0.
+\] Its curvature satisfies \(\Re D^2(A-xB)>0\). As \(x\) increases from
+\(x_f\) to infinity, its action \(\Theta=\Im(A-xB-n\log z)\) decreases
+strictly from zero to \(-n\pi/j\).
+
+The previous first-saddle proof established this result at \(j=5,6,7,8\)
+using interval verification for \(R\le j\). The pointwise inequality
+below treats arbitrary thresholds without interval certificates. In
+particular the first branch is regular throughout the threshold-nine
+counterexample. The sign of its full Cauchy integral also depends on the
+other angular regions.
+
+\subsection{A pointwise angular
+comparison}\label{a-pointwise-angular-comparison}
+
+Write \(a=R\cos q\), \(y=R\sin q\), \(U=\Im DA(z)>0\) and
+\(V=\Im DB(z)\). Throughout this proof a prime on \(U,V\) means angle
+derivative at fixed \(R\). First suppose \(0<R\le j\). Since \[
+ DB(z)=\frac{z^j}{(j-2)!}\int_0^1(1-u)^{j-2}e^{uz}\,du ,
+\] the angles in the integral have imaginary weight proportional to
+\(V_u=e^{ua}\sin(jq+s)\), where \(s=uy\). A direct subtraction gives \[
+ j\cot(jq)V_u-V_u'
+ =uRe^{ua}\left[\frac{j\sin q}{\sin(jq)}\operatorname{sinc}(s)
+                              -\cos((j+1)q+s)\right].
+\tag{1}
+\] For \(0<u<1\) put \(T=j\sin q\) and \(Q=jq\). Then \(0<s<T<Q<\pi\),
+and \(\sin Q\le T\).
+
+\begin{itemize}
+
+\item
+  If \(Q+T\ge\pi\), the identity
+  \(\sin Q-\sin T=2\cos((Q+T)/2)\sin((Q-T)/2)\) gives
+  \(\sin Q\le\sin T\). Since sinc is strictly decreasing from 1 to 0 on
+  \((0,\pi)\),
+  \(T\operatorname{sinc}s>T\operatorname{sinc}T=\sin T\ge\sin Q\).
+\item
+  If \(Q+T<\pi\), then \((j+1)q/2+s<\pi\) and
+  \(\cos((j+1)q+s)-\cos s=-2\sin((j+1)q/2)\sin((j+1)q/2+s)<0\). Also
+  \(\cos s<\operatorname{sinc}s\), by integrating \(v\sin v\) from 0 to
+  \(s\). If the cosine on the right of (1) is positive, apply
+  \(\sin Q\le T\); if it is nonpositive, the positive sinc already gives
+  strictness.
+\end{itemize}
+
+Consequently \((V/\sin(jq))'<0\) on \(0<q<\pi/j\). Also \(U'/U\) is a
+weighted mean of \(h\cot(hq)\), \(1\le h<j\), all greater than
+\(j\cot(jq)\) by strict decrease of \(w\cot w\) on \((0,\pi)\). In
+particular \((V/U)'<0\) wherever \(V>0\), and every zero of \(V\) in
+this sector has \(V'<0\).
+
+For \(R\ge j\), \(a\ge j\cos(\pi/j)\ge j-2\), by concavity of cosine on
+\([0,\pi/2]\). Let \(w=q+y\in(0,\pi)\). Then \(U+V=Re^a\sin w>0\) and \[
+    (\log(U+V))'=-y+(1+a)\cot w .
+\] For each \(1\le h<j\), \(h\le1+a\le w/q\) and \(hq\le w\). If
+\(w\le\pi/2\), compare \((1+a)\cot w\le(w/q)\cot w\le h\cot(hq)\) by the
+decrease of \(w\cot w\). For \(w>\pi/2\) use the negative \(\cot w\),
+\(1+a\ge h\), and decreasing cotangent. Thus \((\log(U+V))'<U'/U\). This
+gives \((V/U)'<0\) on the full angular region for \(R\ge j\).
+
+At \(q=0\), \(V/U\) tends to \(D^2B(R)/D^2A(R)>0\). At the boundary
+\(q+y=\pi\), \(V=-U<0\). At the other boundary \(q=\pi/j\) with
+\(q+y\le\pi\), \(z^j<0\) and the integral in (1)'s derivation has
+positive imaginary part, hence \(V<0\). For either radius range, \(V\)
+has a unique zero \(q_B\) before the boundary. On \(0<q<q_B\), \(U/V\)
+increases strictly up to infinity. Its range begins at
+\(D^2A(R)/D^2B(R)\).
+
+\subsection{Constructing the complete
+branch}\label{constructing-the-complete-branch}
+
+For fixed \(x>0\), \(D^2A(R)/D^2B(R)\) decreases strictly from infinity
+to zero: its logarithmic derivative is the difference of the means of
+two strictly ordered sets of exponent indices. There is one \(R_f(x)\)
+where this ratio equals \(x\). For every \(R>R_f(x)\), the angular
+equation \(U=xV\) has one solution on the first branch, with
+\(\Re K=U'-xV'>0\), \(K=D^2(A-xB)\). Implicit differentiation,
+preserving \(\Im D(A-xB)=0\), gives \[
+  \frac{d}{d\log R}\Re D(A-xB)=|K|^2/\Re K>0 .
+\] At \(R=R_f\) its starting value \(n_f=DA(R_f)-xDB(R_f)>0\) follows
+from the same strictly ordered supports. As \(R\to\infty\), \(y<\pi\),
+\(a\sim R\), \(q\to0\), and \(\sin(q+y)=O_x(R^{j-2}e^{-a}(q+y))\) by
+\(x\Im(ze^z)=(1+x)U\). Thus \(q+y\to\pi\) and
+\(\Re D(A-xB)\sim xR e^a\to\infty\). At the real fold the derivative in
+\(R\) of \(D^2(A-xB)\) is strictly negative by the strictly decreasing
+ratio. This makes the stationary-point multiplicity exactly two.
+
+The function \(n_f(x)\) decreases with derivative \(-DB(R_f)<0\). It
+tends to zero as \(x\to\infty\), because \(R_f\to0\) and
+\(0<n_f<DA(R_f)\). As \(x\downarrow0\), \(R_f\to\infty\),
+\(DA(R_f)\to\infty\), and \(xDB(R_f)/DA(R_f)=(D^2A/DA)/(D^2B/DB)\to0\),
+because the numerator is bounded by \(j-1\) and the denominator grows
+like \(R_f\). This proves existence and uniqueness at fixed \(n\).
+
+For the action, set \(I_b(z)=\int_0^1(1-u)^b e^{uz}\,du\). Since
+\(0<y<\pi\), these integrals have arguments in \((0,y)\), and
+\(\arg I_b<\arg I_{b-1}\) for each \(b\ge1\): pair \(u>v\) with its
+reverse in \(\Im(I_{b-1}\overline{I_b})\). Its paired integrand is
+proportional to \((u-v)\sin((u-v)y)>0\). On the first branch \(V>0\), so
+\(jq+\arg I_{j-2}<\pi\); each term is positive and their sum is below
+\(2\pi\). As \(B=z^j I_{j-1}/(j-1)!\), this also gives \(\Im B(z)>0\).
+Stationarity now yields \(d\Theta/dx=-\Im B(z)<0\). At \(x_f\) the
+limiting saddle is real and has zero phase. As \(x\to\infty\), the
+saddle with any fixed positive trial radius tends in angle to \(q_B\),
+where \(DB\) is negative real by the same integral argument. Its trial
+row index consequently tends to infinity. Since row index increases
+strictly with radius along each such branch, the saddle radius at fixed
+\(n\) tends to zero. Then \(DB\sim z^j/(j-1)!\) and \(xDB=DA-n\) imply
+\(q\to\pi/j\) and \(xB\to-n/j\), giving the limiting action \(-n\pi/j\).
+
+\subsection{An explicit bound on the saddle
+radius}\label{an-explicit-bound-on-the-saddle-radius}
+
+Let \(m=j-1\). At every such upper saddle with \(a\ge m-1\), \[
+             n>\frac{a^m}{(m-1)!\,(1+1/a)}.
+\tag{2}
+\] To derive it set \(s=\sin(y)/y\), \(L=\Im A'(z)/y\),
+\(K=\Re A'(z)+aL\), \(\Lambda=xe^a\), \(d=(1+x)/\Lambda\), \(Q=s-dL\).
+Real and imaginary parts of \(z((1+x)A'(z)-xe^z)=n\) give
+\(dK=\cos y+a s\) and \(n=\Lambda R^2Q\). Here \(K>0\): expanding
+\(zA'(z)\) gives a positive imaginary part because \(0<hq<\pi\) for
+\(1\le h\le m\), and \(K=\Im(zA'(z))/y\). Thus
+\(KQ=s\Re A'(z)-\cos(y)L\). Termwise, \[
+ KQ=\sum_{h=0}^{m-1}\frac{R^h\sin(y-hq)}{y h!}
+ \ge s\sum_{h=0}^{m-1}\frac{a^h(1-h/a)}{h!}
+ =s\frac{a^{m-1}}{(m-1)!}.
+\] In fact \(q=\arctan(y/a)<y/a\), so \(0\le hq<y<\pi\), including the
+obvious equality at \(h=0\); concavity of sine gives
+\(\sin(y-hq)\ge(1-hq/y)\sin y\). The last sum telescopes. Moreover
+\(\cos y\le s\) follows from \(\sin y-y\cos y\ge0\). Since
+\(1/\Lambda=d/(1+x)<d\), the relation for \(n\) gives
+\(n>R^2KQ/((a+1)s)\), which implies (2). In particular at threshold nine
+every row up to 18,420 has \(a<41/4\), since the right-hand side is
+increasing in \(a\) and its value at \(41/4\) exceeds 22,025. This bound
+concerns saddle locations and does not determine the first failing row.
+
+\section{Integer-phase cuts at small
+radii}\label{integer-phase-cuts-at-small-radii}
+
+\label{app:sector}
+
+For the large-block polynomials, write
+\(n=jm+s,\ 0\le s<j,\ \alpha=\pi/j\) and \(\mu=1+n/[j(j+1)]\). Take
+\(5\le j\le8\).
+
+\textbf{Theorem.} The first \[
+ K=\left\lfloor (1-e)\mu R_*\sin(\alpha)/\pi-s/j\right\rfloor
+\] zeros in decreasing order of modulus are simple and negative whenever
+\(K>0\). There is strict separation in modulus from the remaining zeros.
+For \(2000\le n<10000\) take \((R_*,e)=(j/13,1/8)\); for \(n\ge10000\)
+take \((j/5,3/10)\). Combining this with the uniform twelve-root theorem
+gives the larger of the two bounds, capped at the degree. For example,
+at \(j=8,n=20000\) this gives 38 outer roots.
+
+The earlier eventual all-row argument has a threshold depending on
+\(j\). Here both the rank and the starting row are explicit. The proof
+needs a count on a complex circle because consecutive real sign changes
+alone cannot establish the ranks by modulus.
+
+\subsection{A single analytic saddle}\label{a-single-analytic-saddle}
+
+Put \(A(z)=\sum_{k=1}^{j-1}z^k/k!\), \(B(z)=e^z-1-A(z)\) and
+\(P=P_{n,j}(t)=n![z^n]e^{A(z)+tB(z)}\). Put
+\(\nu=n/j,\ U=j! B/z^j,\ V=(j-1)!B'/z^{j-1},\ h=zA'\). For
+\(|w|\le R_*\) define \(z=z(w)\), \(d=z/w\) and \(\Phi\) by
+
+\[
+ z=w\big((1-h(z)/n)/V(z)\big)^{1/j},\qquad
+ \Phi(w)=A(z)+\nu d^j U(z)-n\log d-\nu.
+\]
+
+Take the logarithmic branches from 1. At \(w=0\), define \(d\) by the
+analytic factor multiplying \(w\) in the saddle equation, so \(d(0)=1\).
+The two solutions on overlapping disks agree by the uniqueness proved
+below. We first establish \[
+              |\Phi'(w)-\mu|\le e\mu. \tag{1}
+\] Let \(a=2/25\) on the small disk and \(a=43/200\) on the large disk.
+Write \(Z=aj,\ v_0=a/(1-a),\ \kappa=Ze^Z/n\), and
+\(J=-\log(1-\kappa)-\log(1-v_0)\). On \(|z|\le Z\), factorial-series
+bounds give \(|V-1|\le v_0,\ |h/n|\le\kappa\). The absolute logarithm of
+the multiplying factor in the saddle equation is at most \(J/j\). Since
+\(R_*\exp(J/j)<Z\), Rouché gives one root, counted with multiplicity,
+inside the circle \(|z|=Z\). This unique simple root depends
+analytically on \(w\). Thus \(j|\log d|\le J,\ |d-1|\le d_0-1\) with
+\(d_0=\exp(J/j)\).
+
+Let \(D=\sum_{k\ge0}(k+1)(j+1)!z^k/(j+k+1)!\). Differentiating at the
+saddle, using \(V-U=zD/[j(j+1)]\), gives \[
+ \Phi'=d A'(z)+\frac{n}{j(j+1)}d(1-h/n)D/V .
+\] On the small disk a bound for \(\eta=|D/V-1|\) is
+\((3a/5+\sum_{k\ge2} k a^k)/(1-v_0)\). Indeed the ratio of the
+degree-\(k\) coefficients of \(D,V\) is \((k+1)j(j+1)/[(j+k)(j+k+1)]\),
+which differs from 1 by at most \(3/5\) for \(k=1\) and at most \(k\)
+thereafter. On the large disk multiply both series by \(1-z/j\). The new
+denominator differs from 1 by at most \(b=a^2/[j(1-a)^2]\), by comparing
+consecutive coefficients. For \(k\ge1\) the transformed numerator has
+coefficient \((1-k(k+1)/j)(j+1)!/(j+k+1)!\). Consequently \[
+ \eta\le\frac{3a/5+4a^2/25+\sum_{k\ge3} k(k+1)(4a/5)^k/5+b}{1-b}.
+\] The bound \((d_0 e^Z-1)/\mu+d_0-1+d_0(\eta+\kappa(1+\eta))<e\) proves
+(1). The Arb verifier proves these and the scalar inequalities below at
+the worst permitted \(n\) in each regime. Their left sides decrease or
+stay fixed as \(n\) increases, except for the cut-coverage lower bound,
+which increases.
+
+\subsection{\texorpdfstring{Relative error in each of the \(j\)
+sectors}{Relative error in each of the j sectors}}\label{relative-error-in-each-of-the-j-sectors}
+
+Put \(t=n(j-1)!/w^j,\ F=A+tB,\ \omega=e^{2\pi i/j}\). Splitting the
+Cauchy circle into equally long arcs yields the exact identity \[
+ w^n P(t)/n!=\sum_{b=0}^{j-1}\omega^{-bn}I(\omega^b w),\qquad
+ I(w)=\frac1{2\pi j}\int_{-\pi}^{\pi}\exp(F(we^{iu/j})-i\nu u)\,du .
+\] The marking \(t\) is unchanged by rotation. All expressions at
+\(w=0\) are interpreted by continuity. We will use
+\(I=C_\nu e^\Phi(1+\epsilon)\), with \(C_\nu>0\) independent of \(w\),
+and \(|\epsilon|<0.015\) or \(0.075\) in the small or large disk,
+respectively.
+
+In the log coordinate \(\log(z'/w)\), shift the integration segment by
+\(\log d\). Join its ends with straight segments. At \(z'=z e^{iu/j}\)
+subtract the peak exponent \(\nu+\Phi\). The remainder is
+\(\nu(e^{iu}-1-iu)+\Delta\), where \[
+ |\Delta|\le \tfrac12\nu M u^2,\qquad
+ M=\sum_{k\ne j}\frac{k|[z^k]F|\,|z|^k}{n}|k/j-1|
+ \le \kappa+\frac{1+\kappa}{1-v_0}\frac{a}{j(1-a)^2}.
+\] Here \(\sum k[z^k]F\,z^k=n\) by stationarity. For \(b\ge0\),
+integrating the derivative gives
+\(|e^{ibu}-1-b(e^{iu}-1)|\le b|b-1|u^2/2\). The terms \(k<j\) are
+bounded by \(\kappa\). For \(k=j+l,\ l\ge1\), the coefficients in \(V\)
+contribute at most \(a^l\), with the additional factor \(l/j\).
+
+For \(H_\nu=\int_{-\pi}^{\pi}e^{\nu(e^{iu}-1-iu)}du\), conjugation gives
+reality and the Gaussian comparison gives \(H_\nu>0.95\sqrt{2\pi/\nu}\).
+On \(|u|\le1\), the exponent differs from \(-\nu u^2/2\) by at most
+\(\nu|u|^3/6\), with both real parts at most \(-11\nu u^2/24\). Off this
+interval, use \(1-\cos u\ge2u^2/\pi^2\) on \([-\pi,\pi]\) and bound the
+Gaussian tail out to infinity. The integral error due to \(\Delta\) on
+\(|u|\le1\), divided by \(H_\nu\), is at most
+\(M/[2(0.95)(11/12-M)^{3/2}]\), by
+\(|e^v-e^w|\le |v-w|\max(e^{\Re v},e^{\Re w})\). The remaining integrand
+difference is bounded by \(2e^{-0.15\nu u^2}\).
+
+On a connector \(z'=w e^{\pm i\alpha}d^\lambda,\ 0\le\lambda\le1\), the
+real exponent relative to the peak is bounded by \[
+ 2(e^Z-1)-2\nu\{2-e^J(1+v_0)\}+\nu J<-\nu/10 .
+\] Indeed the two terms \(d^{\lambda j}U(z'),d^jU(z)\) occur with
+negative signs and have real parts at least \(2-e^J(1+v_0)\). The
+connector lengths in the \(u\) coordinate total \(2j|\log d|\). Dividing
+all errors by \(H_\nu\) proves the asserted bounds with
+\(C_\nu=e^\nu H_\nu/(2\pi j)\). The tail integrals in the verifier use
+\(\int_{|u|\ge1}e^{-c\nu u^2}du\le e^{-c\nu}/(c\nu)\).
+
+\subsection{Absolute ranks from
+winding}\label{absolute-ranks-from-winding}
+
+Write \(\psi(R)=\Im\Phi(Re^{i\alpha})\). From (1),
+\(\psi'(R)\ge\mu(\sin\alpha-e)>0\). Integration of \(\Phi'-\mu\) along
+the chord between conjugate arguments gives
+\(|\psi(R)-\mu R\sin\alpha|\le e\mu R\sin\alpha\). For every
+\(1\le k\le K\) there is a unique cut \(R_k\le R_*\) with
+\(\psi(R_k)=\pi(k+s/j)\).
+
+The normalized left side \(w^{n-s}P(t)/n!\) is a polynomial in \(w^j\),
+with positive constant term. On the cut write
+\(w=R_k e^{iv},\,0\le v\le\alpha\), and factor
+\(C_\nu w^{-s}e^{\Phi(w)}\) out of this polynomial. We show the
+remaining factor stays in the open right half-plane. Put \(Y=\mu R_k\).
+For a competitor with absolute principal angle \(\beta\ge v\), dividing
+by the main exponential gives modulus at most \[
+ \exp\{-2Y\sin((\beta-v)/2)[\sin((\beta+v)/2)-e]\} .
+\] This follows by integrating (1) on a chord, using conjugation for
+negative angles. Keep the nearest competitor, of angle \(v-2\alpha\),
+and denote its relative term, including its root of unity and before
+sector error, by \(q_1\). The next absolute angle is \(2\alpha+v\), and
+the others are at least \(4\alpha-v\). Since
+\(Y\sin\alpha\ge\pi k/(1+e)\), their combined modulus is bounded by \[
+ S=e^{-2\pi k(\sin\alpha-e)/(1+e)}
+       +5e^{-2\pi k(\sin(2\alpha)-e)/(1+e)} .
+\] For the latter group, \(\sin((\beta+v)/2)\ge\sin(2\alpha)\) follows
+from \(j\ge5\) and \(\beta\le\pi\).
+
+At \(v=\alpha\), \(\arg q_1=2s\alpha-2\psi=-2\pi k\). Set
+\(b=\alpha-v\). The variation from this phase is at most
+\(Yb(\sin\alpha\, b+2e)\), by computing the linear part \(\mu w\)
+exactly and bounding the error along the two arcs. Also
+\(|q_1|\le e^{-2Y\sin b(\sin\alpha-e)}\). Take \(h=1/2\) on the small
+disk or \(h=3/4\) on the large disk. If \(|q_1|>h\), then
+\(Yb\le(-\log h)(\alpha/\sin\alpha)/[2(\sin\alpha-e)]\), and this phase
+variation is less than \(\pi/2\). Otherwise \(\Re q_1\ge-h\). With
+\(\epsilon_*\) the sector error bound, the verifier checks
+\(S+\epsilon_*(1+h+S)<1-h\) and \(S+\epsilon_*(2+S)<1\). These estimates
+give strict positivity of the real part in both cases. They apply for
+\(k\ge1\) on the small disk and \(k\ge6\) on the large disk. At
+\(n\ge10000\) the first five cuts already lie in the small disk.
+
+At both ends of the arc the bracket is real and positive, as the
+polynomial is real there and the prefactor phase is respectively
+\(0,\pi k\). Hence its net argument change is zero. The polynomial's
+change is \(\pi k\), and conjugation supplies the other semicircle. The
+argument principle counts exactly \(k\) zeros inside \(|w^j|<R_k^j\),
+with no boundary zero. Its sign at the negative endpoint is \((-1)^k\).
+Between successive cuts it therefore gains one simple negative zero and
+no other zero. Finally \(t=n(j-1)!/w^j\) inverts moduli, giving the
+asserted outer ranks.
+
+The sector decomposition and explicit constants were proposed by a
+project-funded reasoning API. A second independent API referee examined
+the nonintegral sector contours, the removable origin, the close pair of
+sectors and the winding count. The coefficient definitions and the
+common-branch identification above incorporate its corrections. Run
+python3 sector\_ranks.py with python-flint 0.9.0 to verify all numerical
+inequalities used in both regimes. The explicit coefficient identities
+and disk counts were also checked in the project. The subsequent all-row
+classification uses the small-radius sign tests here and proves the
+signs on the complementary parameter ranges.
+
+\section{Centered contour estimates for the directed
+comparison}\label{centered-contour-estimates-for-the-directed-comparison}
+
+\label{app:directed}
+
+For the unrestricted set-partition polynomial \(P_{n,j}\), fix
+\(j\in\{5,6,7,8\}\) and \(1\le l\le j\). Write its negative roots in
+increasing order as \(t_1<\cdots<t_m\), where \(m=\lfloor n/j\rfloor\).
+For every \(n\ge4097\) and \(5\le k\le m\), \[
+                 \operatorname{sgn}P_{n+l,j}(t_k)=(-1)^{m-k+1}.
+\tag{1}
+\] The estimates prove the signed comparison for \textbf{every}
+admissible gap at once. Four fixed outer ranks suffice to finish the
+unrestricted interlacing problem in
+\href{https://mathoverflow.net/questions/462360/set-partitions-with-big-blocks-real-rooted-polynomials}{Alexandersson's
+original question}. See the all-row simple-root theorem, effective
+threshold-four interlacing and eventual fixed-threshold interlacing for
+the antecedents. This proof uses the existing scalar sign and
+full-circle height theorems. It adds the centered coefficient
+insertions, the small-radius comparison of competing Gaussian integrals,
+and effective control of the terminal fold.
+
+\subsection{A determinant criterion}\label{a-determinant-criterion}
+
+Set \(A=\sum_{h=1}^{j-1} z^h/h!\), \(B=e^z-1-A\), \(F=A-xB\) and
+\(E=F-n\log z\). Write \(z=Re^{iq}=a+iy\) for the genuine first saddle
+at \(t=-x\) and \(\Theta=\Im E(z)\). For \(x>x_f\), the saddle theorem
+proves that \(0<q<\pi/j\), \(q+y<\pi\), and \(\Theta\) rises strictly
+from \(-n\pi/j\) to zero as \(t\) increases to the fold. Define \(U\) by
+integrating \(e^{E(z')-E(z)}dz'/(iz')\) on the upper contour, up to a
+positive common factor. Its reflection gives the real coefficient as a
+positive multiple of \(\Re(e^{i\Theta}U)\). Insert \((R/z')^l\) for the
+later row and call the resulting integral \(U_l\). Put \[
+ V_l=(U_l-\cos(lq)U)/\sin(lq),\qquad B_l=-iU-V_l.
+\] Then \(B_l\) has zero insertion at the saddle. If \(\Re U>0\) and
+\(|B_l|<\Re U\), then \(\Im(V_l\overline U)<0\). At an old root write
+\(e^{i\Theta}U=iY\). Since \(\Re U=Y\sin\Theta\), the later row has the
+sign of \(Y\), hence of \(\sin\Theta\). This criterion also holds for
+any replacement of the insertion whose real coefficient at the old root
+is a positive multiple of the intended one.
+
+In a circle chart let \(f(v)=F(Re^{iv})/n-iv\), \(C=D^2F(z)/n\),
+\(D=z\partial_z\). The full quadratic Gaussian at \(q\) is
+\(G=\sqrt{2\pi/(nC)}\); its real part divided by its modulus is
+\(b=[(1+\Re C/|C|)/2]^{1/2}\). It suffices to prove
+\((|U-G|+|B_l|)/|G|<b\). In a core \(|v-q|\le h\), enclose
+\(|f'''|\le M\), \(K=\Re C-Mh/3>0\). Taylor's formula and the
+interpolated exponential bound \[
+ |e^v-e^w|\le |v-w|\max(e^{\Re v},e^{\Re w})
+\] give a scalar core error at most \(4M/(6nK^2)+2e^{-nKh^2/2}/(nKh)\),
+including the omitted quadratic tails. A centered insertion with angular
+Lipschitz constant \(L_l\) contributes at most \(2L_l/(nK)\) on the same
+core. Both estimates precede division by \(|G|\). All uniform bounds are
+evaluated at the first row \(N=4097\). A remote exponential multiplied
+by \(\sqrt n\) is evaluated there only after checking twice its exponent
+loss exceeds one.
+
+For \(l<j\) the centered difference uses
+\((e^{-ilq}-e^{-ilv})/\sin(lq)\). For \(l=j\) also use \[
+ H(v)=e^{-ijv}DF(Re^{iv})/n.
+\] Integration of the periodic angular derivative gives
+\(I[H]=(1+j/n)I[e^{-ijv}]\) on the \textbf{full} coefficient circle;
+\(H(q)=e^{-ijq}\). At an old root the normalized insertion
+\((H(v)-\Re H(q))/\sin(jq)\) gives a positive multiple of the target.
+Only this real-coefficient identity is needed; the individual upper
+integrals need not be proportional. Write
+\(F(Re^{iv})/n=\sum p_h e^{ihv}\). The constant harmonic of \(H\)
+disappears from its centered difference, giving bounds
+\(\sum_{h\ne j}|h-j|h|p_h|/\sin(jq)\) for its derivative and
+\(2\sum_{h\ne j}h|p_h|/\sin(jq)\) for its absolute value. Also \[
+ \sin(jq)=-\sum_{h\ne j}h p_h\sin((h-j)q).
+\tag{2}
+\]
+
+\subsection{The compact circles}\label{the-compact-circles}
+
+On \(1/4\le R\le9,\ a<8\), circle\_shifts.py uses the harmonic
+normalization and saddle exclusions of the second scalar circle
+verifier. For threshold five it additionally covers \(3/16\le R\le1/4\).
+With \(b_0=R^j/j!\), define \(\gamma=1/(xb_0)\),
+\(L=n\gamma=\gamma\Re DA-\Re(DB/b_0)\). Then \(p_h=\gamma R^h/(h!L)\)
+for \(h<j\) and \(p_h=-j!R^{h-j}/(h!L)\) thereafter. Each surviving box
+has \(L>0\). The first 62 harmonics and the scalar factorial tail bound
+enclose derivatives through order three, including (2). The code tests
+\(N(\sum p_h\sin(hq)-q)<-1\).
+
+The uniform factorial bound also absorbs the inverse normalization
+\(1/L\) in the residual harmonics. Indeed \(L=|DB/b_0|/|1-DA/n|\) and
+\(|1-DA/n|\le1+(9/4097)\sum_{h=0}^6 9^h/h!<5\). In the integral
+\(DB/b_0=j(j-1)e^{ijq}\int_0^1(1-u)^{j-2} e^{uz}du\), rotate by
+\(-jq-y/2\). The real part of \(e^{u a+i(u-1/2)y}\) is nonnegative
+throughout and is at least \(2u\) for \(0\le u\le1/2\), since
+\(0<y<\pi\) and \(\sin(\pi u)\ge2u\). It follows that
+\(|DB/b_0|\ge2(1-(j+1)/2^j)\) and \(L>0.3\). With
+\(R<\sqrt{64+\pi^2}<8.6\) and \((8.6/9)^{55}<0.3\) one has
+\(R^{63-j}/L<9^{63-j}\) throughout this chart. This also bounds the
+successive higher factorial-tail harmonics.
+
+On the core take \(h=3/50\). For each surviving saddle box, the
+difference between the Gaussian real part and the two core errors leaves
+a strict positive budget. To use it on every complementary angular
+interval the code compares the saddle height with the height at the
+midpoint of its angle box, which is a valid lower comparison by the
+earlier global dominance theorem. When the interval meets a core
+endpoint it may instead use the quadratic lower loss
+\((\Re C-M_{\rm global}\,d/3)h^2/2\) on its outside part, where \(d\)
+bounds \(|v-q|\). The imported cover starts with each radius slab
+\([k/4,(k+1)/4]\), \(1\le k\le35\), and for \(j=5\) also \([3/16,1/4]\).
+Its angle slabs cover \([0,41/64]\), which contains \([0,\pi/j]\). Every
+binary subdivision uses a shared endpoint. For each harmonic moment
+\(b\le3\) its tail is at most \(2j!9^{63-j}63^b/63!\) by the
+successive-ratio bound. Here the callback and its cover both use
+\(N=4097\). The midpoint is also within the verified local Gaussian
+window, since the initial angle width is \(1/64<h\) and subdivision only
+narrows it. Every remote density, including the scalar and largest
+centered insertion together, is less than its budget divided by \(\pi\).
+The \(\sin(jq)\) bound uses the stronger of direct evaluation and (2);
+either the direct or the integrated-by-parts insertion is used
+consistently on each box. These inequalities certify the determinant
+throughout this radius range.
+
+\subsection{Resolving the competing peaks at small
+radii}\label{resolving-the-competing-peaks-at-small-radii}
+
+Put \(\alpha=\pi/j\) and \(C_j=3\pi j(j+1)/\sin\alpha\). For
+\(0<R\le1/4\), \(nR\ge C_j\), small\_shifts.py certifies the determinant
+uniformly all the way to the compactifying limit \(R=0\). Write
+\(q=\alpha-Rt\) and \(W=xR^j/(nj!)\). Then \(p_j=-W\) and \(p_h=Rd_h\)
+otherwise. The real stationarity equation determines \(W\), using the
+positive series for \(DA\) and the exponential tail for \(DB\). To see
+the angle box, write \[
+ DB(z)=\frac{z^j}{(j-2)!}\int_0^1(1-v)^{j-2}e^{vz}\,dv .
+\] The integral argument is between 0 and \(y\le R\); the argument of
+\(1-DA/n\) has absolute value at most
+\(R e^{1/4}/(4097-R e^{1/4})<R/1000\). Thus
+\(0<t<(1+1/1000)/j<0.2109375\). Equation (2) divided by \(R\) supplies a
+narrow strictly positive interval for \(\sin(jq)/R\), and excludes boxes
+inconsistent with \(jt\operatorname{sinc}(jRt)\). Here
+\(d_h=R^{h-1}/(nh!)\) for \(h<j\), \(d_h=-Wj!R^{h-j-1}/h!\) for \(h>j\).
+Summation to harmonic 40 and a geometric bound with ratio below one half
+control \(\sum_{h>40}h^3|d_h|\). The rescaled maximal-gap multiplier
+therefore has a bounded size and slope even at \(R=0\).
+
+The principal sector is \(0\le v\le2\alpha\), and its core has
+half-width \(1/8\). Outside the core use
+\(\Re(f(q)-f(v))\ge\kappa(v-q)^2\), \(\kappa=j/8\). Indeed stationarity
+removes the linear angular term. The \(j\)-th harmonic contributes at
+least \[
+ \frac{W j^2}{2}\left[\cos(jRt)\operatorname{sinc}^2\bigl(j(\alpha+Rt)/2\bigr)-|\sin(jRt)|\right](v-q)^2.
+\] This follows from \(1-\cos w=w^2\operatorname{sinc}^2(w/2)/2\),
+\(|w-\sin w|\le w^2/2\), and the decrease of sinc up to \(\pi\). All
+other harmonics together cost at most \(R\sum h^2|d_h|(v-q)^2/2\), by
+the integral Taylor remainder. The code checks the resulting lower bound
+exceeds \(\kappa\).
+
+Every competing sector is centered at \(\beta=(2b+1)\alpha\), \(b\ge1\);
+include only its intersection with \([0,\pi]\). Write
+\(v=\beta+\delta\), \(|\delta|\le\alpha\). The certificate establishes
+\[
+ \Re(f(q)-f(v))>\kappa\delta^2+R g_0,
+ \qquad g_0=\frac{4\sin\alpha\sin(2\alpha)}{3j(j+1)} .
+\tag{3}
+\] Specifically \(\cos(jRt)\ge1-j^2R^2t^2/2\). After subtracting
+\(\kappa\delta^2\) and dividing by \(R\), a lower bound for (3)'s left
+side is \[
+ \left(\tfrac12 Wj^2\operatorname{sinc}^2(j\delta/2)-\kappa\right)\frac{\delta^2}{R}
+ -\tfrac12 Wj^2Rt^2+\sum_{h\ne j}d_h(\cos(hq)-\cos(hv)).
+\] The coefficient in parentheses is checked positive before replacing
+\(1/R\) by the reciprocal of the upper box endpoint. Thus the bound
+includes \(R\downarrow0\) without division by a vanishing interval.
+Integrating (3) gives at most \(\sqrt{\pi/(n\kappa)}e^{-C_jg_0}\) per
+sector. The \(n^{-1/2}\) from its own Gaussian width is necessary at the
+moving boundary \(nR=C_j\). Adding these contributions with the centered
+weights and the principal-sector errors gives a strict margin against
+the Gaussian real part in all four cases.
+
+For \(0<R\le1/4\) and \(nR<C_j\), the sector phase theorem identifies
+\(\Theta+n\alpha=\psi=\Im\Phi(w)\) at \(w=e^{i\alpha}|w|\) with
+\(|w|=R|V/(1-DA/n)|^{1/j}\), \(V=(j-1)!DB/z^j\). Indeed
+\(|V-1|\le (R/j)/(1-R/j)\); the logarithmic factors change the angle by
+less than \(1/10\) and \(w^j<0\) forces the stated argument. This is an
+identity of lifted arguments. On the radial segment from zero to \(z\)
+both factors in \(w/z\) stay in their near-identity logarithm branches,
+and \(|w|<1.02|z|<j/13\). The analytic sector saddle equals \(z\) by
+uniqueness on this disk. Hence the logarithm in the sector action
+satisfies \(\Im(F+n\log(w/z))=\Im F+n(\alpha-q)=\Theta+n\alpha\) at the
+negative marking. The omitted sector constant is real. The disk has
+\(|w|<1.02R<j/13\) and its chord estimate gives \[
+ \psi\le\frac98(1+n/[j(j+1)])\,1.02R\sin\alpha<3.52\pi.
+\tag{4}
+\] The final displayed strict inequality uses \(nR<C_j\). The first
+bound also gives \(\Theta<-1\) throughout \(R\le1/4\), even when
+\(nR\ge C_j\), by substituting \(R=1/4\) and using the strictly negative
+slope in \(n\). Since \(\Theta+m\pi=\psi-(n-jm)\alpha\), (4) leaves at
+most the first four old roots.
+
+\subsection{The folded contour}\label{the-folded-contour}
+
+Use the height-six contour, scaled curvature and Gaussian envelope of
+the fold theorem on \(a\ge8\). Set \(p=1/a\), \(Z=1+ipy\),
+\(\Lambda=xe^a\), \(\beta=1/\Lambda\), \(\eta=\sqrt{\beta/y}\),
+\(k_0=\eta/y\). The established exact action identity and its uniform
+bound give \(|\Theta|k_0^2<\pi(31/50)^2\), so \(k_0<1.1015625\) on
+\(\Theta\le-1\). The verifier also imposes \(\beta=y^3k_0^2\) and
+\(4097p^2\beta\le(1+p^2y^2)Q\), the latter from the exact saddle
+equation \(n=\Lambda R^2Q\).
+
+Normalize \(U\) by \(a/\eta\). On the top path write \(z'=z+b\),
+\(T=b/\eta\); the insertion in \(B_l\) is \[
+ M_l=\frac{\overline Z^{\,l}}{Z S_l((py)^2)} k_0 T\sum_{r=1}^l (1+pb/Z)^{-r},
+ \quad S_l(t)=\sum_{h\ge0}(-1)^h{l\choose 2h+1}t^h .
+\] This follows by subtracting the two reciprocal powers and using
+\(\sin(lq)=py S_l((py)^2)/|Z|^l\). fold\_shifts.py verifies
+\(\sin(lq)>py/3\) on the full physical range. On \(|s|\le24\),
+\(s=(\Im z'-y)/\eta\), interval Riemann sums enclose the scalar integral
+and the complex integral for each \(M_l\). The height cover is
+\(0\le y\le3217/1024\), with \(\pi<3217/1024<22/7\), so it includes all
+physical \(y<\pi\) and lies in the validated Taylor disk. For
+\(u=|\Im z'-y|\), the imported profile supplies the shape 1 on
+\(u\le1\), \(2/u-1\) on \(1\le u\le2\), and 0 for \(u\ge2\). Its
+corresponding signed slopes are \(1,-1,0\). The code takes the hull of
+the adjacent pieces and slopes when a box straddles either breakpoint,
+and the full hull \([0,1]\times[-1,1]\) when it straddles both. A bin
+meeting \(\Im z'=0\) or 6 includes zero. The published envelope
+\(e^{-s^2/40}\) bounds the upper real exponential and both omitted top
+tails. The top amplitude is at most \(\sqrt{5/4}/(1-p/2)\). Put
+\(\rho=(1+(\pi/8)^2)^{1/2}\); then \[
+ |M_l|\le k_0 |s|\sqrt{5/4}\,\frac{\rho^{l-1}l}{S_l((py)^2)}
+       \left(\frac{\rho}{1-p/2}\right)^l.
+\] Integration outside \([-24,24]\) gives scalar error below \(1/1000\),
+and centered error below \(1/40\).
+
+On the closing pieces \(|z'|\ge R\), and the centered multiplier has
+modulus at most \(2/\sin(lq)\le6/(py)\). On the near arc the code can
+return directly from the polynomial inequality \(F>bK_s+p^{m-4}/10\),
+where \(m=j-1\), \(b=2\) or \(1.29\) for \(y\ge2\),
+\(d_0K_s=\operatorname{sinc}y+p\cos y\), and \(d=p^{m-2}d_0\ge\beta\).
+With \(J=(36-y^2)/(1+\sqrt{1+p^2(y^2-36)})>13\), monotonicity of
+\(y\cot(y/2)\) gives \(1+\cos y\le b\operatorname{sinc}y\). Concavity of
+\(1-e^{-13p}\) gives \(1-e^{-pJ}\ge24(1-e^{-13/24})p>2.4p\) at
+\(0<p\le1/24\). Thus \(bd_0K_s\ge \cos y+e^{-pJ}+0.4p\), using
+\(b\cos y\ge-2\). The polynomial loss \(d_0F\), less the exponential
+increase \(\cos y+e^{-pJ}\), exceeds
+\(0.4p+d_0p^{m-4}/10\ge0.4p+\beta/(10p^2)\). Multiplication by
+\(\Lambda=1/\beta\) gives \(a^2/10+0.4\Lambda/a\) on this early-return
+branch.
+
+For \(a\ge24\) a sufficient unscaled loss is \(a^2/10+0.4\Lambda/a\),
+verified through the polynomial comparisons of the earlier fold proof
+wherever this shortcut is used. It bounds both closing errors by
+\(1/100\) and \(1/10\), respectively: use
+\(1/y=k_0^{2/3}\Lambda^{1/3}\), the length bound \(\pi+1\), and maximize
+\(\Lambda^{1/2}e^{-0.4\Lambda/a}\) and
+\(\Lambda^{5/6}e^{-0.4\Lambda/a}\) separately. The resulting bounds
+decrease for \(a\ge24\). On compact boxes a second test requires loss
+divided by \(\Lambda\) to exceed \[
+ \beta\log\left[\frac{(\pi+1)\sqrt\pi}{p\sqrt\beta}
+                 \max(50,20D)\right],
+ \quad D=\min\left(\frac{3(1.1015625)^{2/3}}{p\beta^{1/3}},\,
+                   \frac1{\min_{1\le l\le j}\sin(lq)}\right).
+\] Either upper bound for \(D\) can be used. At fixed \(p\) each
+complete cost is increasing in \(0<\beta<1\) and the code uses the upper
+endpoint. This yields scalar error \(<1/50\) and centered error
+\(<1/10\). The net errors on the entire contour fit inside \(1/40\) and
+\(1/5\). For all accepted boxes the quadrature verifies \[
+                 \Re U>0,\qquad \Re(e^{-i}U)>0,\qquad
+                       |B_l|<\Re U \quad(1\le l\le j).
+\tag{5}
+\] The real-coordinate implication from the centered error to the
+determinant sign, and from that sign to the shifted coefficient at an
+old root, are separately checked in DirectedShift.lean. The two lemmas
+compile with Lean 4.35.0 and the repository mathlib lock, using only the
+standard axioms \texttt{propext}, \texttt{Classical.choice} and
+\texttt{Quot.sound}. These tests include the terminal action \(-1\).
+
+\subsection{Counting, scope and replay}\label{counting-scope-and-replay}
+
+The saddle at \(\Theta=-1\) lies on the folded contour. The small and
+compact circles have \(\Theta<-1\), and \(R>9\) implies \(a>8\) since
+\(y<\pi\). The terminal cut is therefore positive by (5). For each
+\(1\le i<m\) let \(c_i\) be the unique cut with
+\(\Theta(c_i)=(i-m)\pi\). The threshold-five scalar proof, ``What signs
+suffice'' and the threshold-six through eight scalar proof, ``The
+coefficient and its phase'' establish
+\(\operatorname{sgn} P_{n,j}(c_i)=(-1)^{m-i}\) at those actual cuts. In
+the outer coordinates the same cut has \(\Im\Phi=\pi(i+(n-jm)/j)\), and
+the sign of the reciprocal factor is \((-1)^m\). These cut signs
+together with this new cut and the leading sign already exhaust the
+degree. Each root \(k\ge2\) lies in its integer phase cell
+\((k-1-m)\pi<\Theta<(k-m)\pi\); for the last root the upper endpoint can
+be lowered to \(-1\). A root with \(k\ge5\) cannot satisfy (4). The
+determinant gives (1) on every remaining part of its cell. For ranks one
+through four the outer-rank proof supplies the remaining signs,
+including at the degree jumps. Combining them gives the full interlacing
+theorem.
+
+Starting at rows with larger index at most 4096, the previously
+published integer-row runs establish all finite comparisons. Crossings
+of that boundary have at most \(j(j+1)/2\) pairs per threshold. The
+independent finite bridge verifier forms the exact integer rows and uses
+repeated Graeffe transforms only to propose centers. It certifies each
+sign bracket directly against the original polynomial and checks the
+strict inequalities between endpoints, counting every pair with old
+index at most 4096 and larger index above 4096.
+
+Run the following from the directed-contour directory in the companion archive. The finite
+bridge and the continuum covers are separate checks.
+
+\begin{verbatim}
+for j in 5 6 7 8; do
+    python3 small_shifts.py "$j"
+    python3 circle_shifts.py "$j"
+    python3 fold_shifts.py "$j" closing
+    python3 fold_shifts.py "$j" core
+    python3 fold_shifts.py "$j" core --bins 12
+    python3 finite_bridge.py "$j"
+done
+\end{verbatim}
+
+
+\begin{center}\small
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+ \(j\) & Small / compact boxes & Closing path boxes & Fold core (8 / 12 bins)\\
+\midrule
+ 5 & \(4 / 90\) & \(284 / 37 / 2232\) & \(1083 / 656\)\\
+ 6 & \(4 / 98\) & \(473 / 50 / 3576\) & \(1405 / 776\)\\
+ 7 & \(5 / 157\) & \(1066 / 46 / 7135\) & \(1774 / 974\)\\
+ 8 & \(5 / 510\) & \(4361 / 53 / 37262\) & \(2297 / 1294\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+As a separate finite replay, the original row checker ran from row zero
+through 4104 at thresholds five, six and seven, in 550, 384 and 463
+seconds respectively. Use
+\texttt{python3\ ../../../priority-frontier/partitions/check\_small\_threshold\_rows.py\ 5\ 4104}
+and change the threshold to 6 or 7. Threshold eight already has the
+earlier full run through 6000. The finite bridge certified 15, 21, 28
+and 36 crossing pairs in 73, 54, 44 and 30 seconds, respectively; these
+100 pairs were directly reverified on 29 November 2026. The twelve-bin
+alternate mesh took 32, 40, 54 and 68 wall-clock seconds on the project
+host with concurrent jobs. The four small-circle runs each took less
+than a second. The continuum calculations are computer-assisted analytic
+proofs. They have not undergone human review or end-to-end
+formalization.
+
+\section{Five effective reciprocal-root
+windows}\label{five-effective-reciprocal-root-windows}
+
+\label{app:outer-five}
+
+For \(5\le j\le8\), put \(n=jm+s\), \(0\le s<j\), and
+\(m_0=\lfloor4090/j\rfloor\). For \(m\ge m_0\), the five most negative
+roots of \(P_{n,j}\) and the corresponding five of \(P_{n+l,j}\)
+alternate strictly for every \(1\le l\le j\). The earlier row starts in
+increasing order at equal degree, and the later row starts when the
+degree increases.
+
+Write \(c=j!/(j+1)^j\), \(y=m_0/m\), \(q=1/m\) and \(t=-cm^{j+1}/v\). Up
+to multiplication by the nonzero leading monomial and a positive
+normalization, the equation for the roots is
+\(Q_m(v)=\sum_{a\ge0}(-v)^a p_a(y)=0\). For \(d=s+ja\) and
+\(H(z)=j!z^{-j}(e^z-1-A(z))\), \(A(z)=\sum_{1\le k<j}z^k/k!\), the
+coefficient is
+
+\[p_a(y)=\frac{(m)_a}{m^a}[u^d]e^{A((j+1)qu)}H((j+1)qu)^{m-a}.\]
+
+We set \(p_a=0\) for \(a>m\). For \(a\le L=26\) these are evaluated as
+polynomials in \(y\) by the published reciprocal-coefficient
+construction. The limiting coefficient is \(1/d!\). The positive
+coordinate \(x=v^{1/j}\) increases with \(t\) on the negative axis.
+
+\textbf{Tail and rescaling.} Set \(S=92\), \(q_0=1/m_0\),
+\(z_0=(j+1)q_0S\), \(a_0=A(z_0)\), \(d_0=(H(z_0)-1)/q_0\),
+\(M=e^{a_0+d_0}\) and
+
+\[D_2=\frac{H(z_0)-1-q_0S+e^{q_0S}-1-q_0S}{q_0^2}.\]
+
+Use the sum of absolute power-series coefficients weighted by \(S^h\).
+Positivity gives \(\|H((j+1)qu)-1\|\le qd_0\),
+\(\|A((j+1)qu)\|\le qa_0/q_0\) and \(d_0\ge S\). Comparing the two
+series starting in degree two gives \(\|H((j+1)qu)-e^{qu}\|\le q^2D_2\).
+Telescoping \(m-a\) powers, comparing \(e^{(1-aq)u}\) with \(e^u\),
+removing \(e^A\), and using \(1-\prod_{h<a}(1-hq)\le qa(a-1)/2\) gives
+
+\[|p_a(y)-1/d!|\le q M S^{-d}(a_0/q_0+D_2+aS+a^2/2).\]
+
+The bound for \(a>m\) follows from \(qa^2/2\ge1\) and \(S^d/d!\le e^S\).
+Also \(|p_a(y)|\le MS^{-d}\). The tail after \(L\) at radius \(v\) has
+absolute coefficient norm at most \(MS^{-s}(v/S^j)^{L+1}/(1-v/S^j)\).
+Between \(m\) and \(m+1\), fixed original \(t\) changes \((y,v)\) to
+\((y/(1+q),v(1+q)^{j+1})\). Compare each endpoint coefficient to
+\(1/d!\) and apply \(((1+q)^h-1)/q\le h(1+q)^h\). The change in the two
+tails \textbf{divided by \(q\)} is bounded by
+
+\[T=MS^{-s}\sum_{a>L}\left(\frac{v(1+q_0)^{j+1}}{S^j}\right)^a
+ [2(a_0/q_0+D_2+aS+a^2/2)+(j+1)a].\]
+
+The positive quadratic factor grows by at most \(((L+2)/(L+1))^2\) per
+step. These estimates adapt the threshold-four displacement argument.
+
+\textbf{Ordering roots.} On dyadic slabs \([b,e]\) tiling
+\(0\le y\le1\), the checker uses the enlarged interval
+\([b/(1+q_0),e]\), containing the whole move. For each residue and rank
+it verifies opposite signed endpoint values at rational windows
+\(a_i<x<b_i\) using the scalar tail. For the fifth rank it verifies a
+circle count at \(v=(b_5+1)^j\) by Graeffe iteration of the truncated
+polynomial. Under a squaring step the tail norm \(E\) is at most
+\(E(2\|Q_{\le L}\|_1+E)\) in the new polynomial. Strict dominance of the
+fifth coefficient over all the other coefficients and this error implies
+exactly five zeros inside by Rouché. The five sign changes exhaust them.
+All endpoints refer to the actual ordered roots, including when
+reciprocal magnitudes are very different.
+
+For distinct residues the windows are disjoint in their required order.
+In the case of a degree jump, comparing both lists in the original row's
+coordinate divides the later \(x\) by \((1+q)^{(j+1)/j}\). The code
+checks the worst allowed scaling in every ordering inequality where it
+can reduce the margin.
+
+When \(l=j\), put \(Q^{[L]}(y,v)=\sum_{a\le L}(-v)^ap_a(y)\). Along the
+fixed-\(t\) move parametrized by \(u\in[0,q]\) its derivative is
+\([(j+1)v\partial_v-y\partial_y]Q^{[L]}/(1+u)\) at the moving point. On
+the entire rectangular tube that contains the move from the \(i\)th old
+root, the checker proves that \((-1)^i\) times the numerator exceeds
+\((1+q_0)T\). It evaluates the numerator as a polynomial in \(y\) at the
+midpoint in \(v\), and bounds all higher Taylor terms over the tube by
+interval arithmetic. Integration and the difference-tail bound put the
+new value strictly on the side of its own \(i\)th root with sign
+\((-1)^i\). The tests also keep the scaled old window below the next
+window, or below the counted disk edge at \(i=5\). Thus the new root of
+equal rank is strictly more negative. Adjacent ranks alternate.
+
+The four frozen certificates have 64, 64, 64 and 73 slabs respectively.
+Replay performs only outward-rounded Arb and rational checks, with
+224-bit precision. The floating-point proposal stage is unnecessary.
+From this directory run \texttt{python3\ outer.py\ 5\ -\/-replay} and
+repeat with 6, 7, 8. Dependencies for replay are Python and python-flint
+0.9.0. Discovery also uses NumPy and SciPy.
+
+
 
 \paragraph{Reproduction and contributions.}
-The finite counterexample package contains the exact recurrence,
-the independent integer enclosure, their derivations and the tests
-at both real points. The full archive includes the interval programs,
-dyadic data and their verifier, the earlier reciprocal-root checker,
-and source and build instructions. An independent
-rational Sturm-chain calculation also reconstructs the small rows
-from the block of a distinguished label. The two Lean files check necessary real-zero tests, a degree-saturation
-lemma and two algebraic implications for the closing contour.
-The particular large rows are certified by integer arithmetic.
-The continuum estimates use the written arguments and outward-rounded
-interval programs. Chengyi Fang initiated, funded and directed the work
-and is the contact for corrections. AI systems derived and checked the
-arguments, wrote the programs and prepared the manuscript. The sponsor
-has not independently checked the proofs.
+The \href{https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v4.0.0}{companion archive} supplies the checked inputs, the interval code,
+finite certificates and their provenance. It contains the earlier
+threshold-four outer-window proof and the original-row signs. The
+main analytic estimates and the proof that those checks imply the
+stated all-row theorems appear above. The separately published
+threshold-three theorem is cited via its upstream record.
+The Lean single-row results check the original coefficient recurrence,
+Horner identities and the real-split obstruction. The positive
+classification and interlacing also require the written arguments and
+interval certificates. AI systems developed the derivations,
+programs and manuscript. Chengyi Fang initiated, funded and directed
+the project and is the contact for corrections. He has not
+independently checked the proofs.
 
 \begingroup\small
 \begin{thebibliography}{99}
@@ -241,6 +2391,7 @@ has not independently checked the proofs.
 \bibitem{otherrow} C. Fang, \emph{An independent logarithmic-derivative test at row 18682}. \href{https://github.com/F1Justin/MathLab/blob/e59de7ab8de07a809ff8b3cb25a55419fb4d1524/research/phase-three/counterexamples.md}{Proof and verifier}.
 \bibitem{outerprogress} C. Fang, \emph{Twelve outer zeros at every order} and \emph{A linear number of certified outer partition roots}. \href{https://github.com/F1Justin/MathLab/blob/b6230f4552d9ff5d719f914f7d8bc817d06fb263/research/phase-three/outer_roots.md}{Finite-rank bounds}; \href{https://github.com/F1Justin/MathLab/blob/51b47756e4a8106593183473cd9f78192d9ef87d/research/phase-three/sector_ranks.md}{sector bounds}.
 \bibitem{allfive} C. Fang, \emph{Real-rootedness of all threshold-five set-partition polynomials}, 29 November 2026. \href{https://github.com/F1Justin/MathLab/blob/2164c86a7d464903263d1bb78b41d4b1ba6b01d9/papers/partitions/all-rows-five.pdf}{Companion proof} and \href{https://github.com/F1Justin/MathLab/tree/ed7647a72a5b4a2d25f988662a76c58ad06a6c42/research/phase-three}{interval certificates}.
+\bibitem{kurtz} D. C. Kurtz, \emph{A sufficient condition for all the roots of a polynomial to be real}, Amer. Math. Monthly \textbf{99} (1992), 259--263. \href{https://doi.org/10.1080/00029890.1992.11995845}{Article}.
 \bibitem{pitman} J. Pitman, \emph{Probabilistic bounds on the coefficients of polynomials with only real zeros}, J. Combin. Theory Ser. A \textbf{77} (1997), 279--303. \href{https://www.stat.berkeley.edu/~pitman/453.pdf}{Article}.
 \bibitem{allsmall} C. Fang, \emph{The real-rootedness threshold for unordered set partitions}, 29 November 2026. \href{https://github.com/F1Justin/MathLab/blob/58dbff7ba3472659f5f2219bfdba138a192a0ac1/research/phase-three/partition_classification.md}{Proof and independent interval certificates}.
 \bibitem{asw} M. Aissen, I. J. Schoenberg and A. Whitney, \emph{On the generating functions of totally positive sequences I}, J. Analyse Math. \textbf{2} (1952), 93--103. \href{https://doi.org/10.1007/BF02786970}{Article}.

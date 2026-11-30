@@ -1,0 +1,80 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs}
+\usepackage[a4paper,margin=28mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A small rational test for a nonreal partition root}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\begin{document}
+{\LARGE\bfseries A small rational test for a nonreal partition root\par}
+\vspace{2mm}
+{\large Chengyi Fang \enspace\textperiodcentered\enspace 30 November 2026\par}
+\vspace{3mm}
+
+For a labelled set partition of \([n]\), mark each block of size at
+least nine by \(t\) and let \(P_n(t)\) be the sum over all partitions.
+Then \(P_{18420}\), of degree \(2046\), has a nonreal conjugate pair.
+At \(x=-41/85\), it satisfies
+\[
+ 0<P_{18420}(x)P_{18420}''(x),
+ \qquad
+ 10^6P_{18420}'(x)^2
+   < 437561P_{18420}(x)P_{18420}''(x).
+\]
+If all zeros \(r_i\) of a polynomial \(P\) are real, logarithmic
+differentiation gives \((P'^2-PP'')/P^2=\sum_i(x-r_i)^{-2}\ge0\)
+where \(P(x)\ne0\). The displayed inequality violates this test.
+
+\textbf{Integer replay.}
+Start from \(P_0=1\) and put \(P_m=0\) for \(m<0\). Inserting the new
+label, either into a marked block or into an unmarked block of
+specified size, gives
+\[
+ P_{m+1}=P_m+tP_m'
+       +\sum_{h=1}^{7}\binom{m}{h}P_{m-h}
+       +\binom m8\,tP_{m-8}.
+\]
+Read the coefficients of \(P_n\) from highest to lowest. For
+\(x=a/b\), initialize \((Y,V,W,B)=(0,0,0,1)\). At each coefficient
+\(c\), update all four entries simultaneously by
+\[
+ (Y,V,W,B)\longmapsto(aY+cB,\ aV+Y,\ aW+2V,\ bB).
+\]
+The first three outputs are the value and two derivatives of
+\(b^{\deg P_n}P_n(X/b)\) at \(X=a\). The ratio \(V^2/(YW)\) is the
+original Laguerre ratio. All arithmetic is integral.
+
+\begin{center}
+\begin{tabular}{@{}rrcr@{}}
+\toprule
+Row & Degree & Rational test point & \(10^6V^2/(YW)\) is less than\\
+\midrule
+\(18420\) & \(2046\) & \(-41/85\) & \(437561\)\\
+\(18420\) & \(2046\) & \(-60293/125000\) & \(38162\)\\
+\(18517\) & \(2057\) & \(-1/2\) & \(191069\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Run \texttt{python3 check\_laguerre.py} with \texttt{python-flint 0.9.0}.
+The faster replay \texttt{python3 -I check\_laguerre\_dyadic.py} uses only
+the Python standard library.
+The single-row tests establish nonreal roots. Separately, the archived
+prefix certificate covers every row through \(18419\), and \(2044\)
+disjoint sign changes of the original row \(18420\) exhaust its other
+roots.
+
+\textbf{Lean scope.}
+The recurrence-based proofs for rows \(18420\) and \(18517\) derive
+failure to split over \(\mathbb R\) from integer Laguerre tests using
+\texttt{native\_decide}. The formal test for \(18420\) uses
+\(-60293/125000\). The prefix sweep and the all-threshold classification
+are separate computer-assisted arguments.
+
+\small
+The underlying question is \href{https://mathoverflow.net/q/462360}{MathOverflow
+462360} by Per Alexandersson. The classification is written up in
+\href{https://doi.org/10.5281/zenodo.24644189}{the MathLab preprint}.
+AI systems developed the derivations and verification programs. Chengyi Fang initiated and directed the project and has not independently checked the proofs.
+\end{document}
