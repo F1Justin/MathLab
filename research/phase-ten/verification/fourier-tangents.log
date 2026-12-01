@@ -1,0 +1,26 @@
+kanako_before {"available": 8898768896, "swap_free": 290816, "memory_stall_10s": 0.0, "disk_free": 3261653131264}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{
+  "eta": "711/50000",
+  "gap": "7/20000000",
+  "step": "16/5",
+  "vector": [
+    145,
+    -493,
+    851,
+    -1000,
+    851,
+    -493,
+    145
+  ],
+  "tangents": [
+    "527/500",
+    "1213/1000",
+    "1001/1000"
+  ],
+  "pieces": 256,
+  "constant_upper": "-11720241781/1000000000000",
+  "oscillation_upper": "822660479029/500000000000",
+  "integral_upper": "-22009769/1000000000000"
+}
+peak_bytes 14336000

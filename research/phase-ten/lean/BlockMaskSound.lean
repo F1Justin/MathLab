@@ -28,6 +28,44 @@ private theorem guard_of_bound {z : ℤ} (h : z.natAbs < 2^(width-1)) :
   rw [e]
   exact guard_of_natAbs_lt width (by decide) z h
 
+private theorem upper_lane (L n : ℕ) (hn : 3*L≤n) : L≤n ∧ L≤n-L := by omega
+
+private theorem middle_index (L first j : ℕ) (hj : first+j<L) :
+    L+first+j<3*L := by omega
+
+private theorem mask_support (plus : Bool) (L n : ℕ) (P J : Polynomial ℤ)
+    (leftZero : ∀ i, L≤i → P.coeff i=0) (rightZero : J.coeff n=0)
+    (hn : 3*L≤n) : (maskOp plus (Polynomial.X^L*P) J).coeff n=0 := by
+  have shift := (Polynomial.coeff_X_pow_mul' P L n).trans
+    ((if_pos (upper_lane L n hn).1).trans (leftZero _ (upper_lane L n hn).2))
+  cases plus
+  · change (Polynomial.X^L*P-J).coeff n=0
+    rw [Polynomial.coeff_sub, shift, rightZero, sub_zero]
+  · change (Polynomial.X^L*P+J).coeff n=0
+    rw [Polynomial.coeff_add, shift, rightZero, add_zero]
+
+private theorem mask_carry (plus : Bool) (L b n A X D H : ℕ) (a x : ℕ → ℤ) (P : Polynomial ℤ)
+    (kh : ∀ i, (a i).natAbs≤A) (xh : ∀ i, (x i).natAbs≤X)
+    (direct : ∀ i, (P.coeff i).natAbs≤D) (capacity : D+2*(b+1)*L*A*X<H) :
+    ((maskOp plus (Polynomial.X^L*P) (joinedPoly L b a x)).coeff n).natAbs<H := by
+  have c := checkBlock_coeff_bounds L b n A X D a x P kh xh direct
+  cases plus
+  · exact Nat.lt_of_le_of_lt c.2 capacity
+  · exact Nat.lt_of_le_of_lt c.1 capacity
+
+private theorem local_mask_support (plus : Bool) (L b n : ℕ) (a x : ℕ → ℤ)
+    (xs : List ℤ) (cap slope : ℤ) (size : xs.length≤L) (hn : 3*L≤n) :
+    (maskOp plus (Polynomial.X^L*localRow (b*L) L xs cap slope)
+      (joinedPoly L b a x)).coeff n=0 :=
+  mask_support plus L n (localRow (b*L) L xs cap slope) (joinedPoly L b a x)
+    (fun i hi => localRow_zero (b*L) L i xs cap slope size hi)
+    (joined_support L b n a x hn) hn
+
+#print axioms mask_support
+#print axioms mask_carry
+#print axioms local_mask_support
+
+set_option maxRecDepth 4096 in
 /-- A single true mask yields its ordinary convolution inequality for a
 stored lane. The two operation signs use the same carry and support proof. -/
 theorem actual_mask_lane (plus : Bool) (b first count j : ℕ) (hb : b<288)
@@ -49,30 +87,21 @@ theorem actual_mask_lane (plus : Bool) (b first count j : ℕ) (hb : b<288)
   let P := localRow (b*length) length xs cap slope
   let J := joinedPoly length b a x
   let W := maskOp plus (Polynomial.X^length*P) J
-  have support (n : ℕ) (hn : 3*length≤n) : W.coeff n=0 := by
-    have hs' : ((Polynomial.X^length*P).coeff n)=0 := by
-      rw [Polynomial.coeff_X_pow_mul', if_pos (by omega)]
-      exact localRow_zero _ _ _ xs cap slope size (by omega)
-    have hj' := joined_support length b n a x hn
-    change J.coeff n=0 at hj'
-    cases plus <;> simp only [W, maskOp, Bool.false_eq_true, if_false, if_true,
-      Polynomial.coeff_add, Polynomial.coeff_sub, hs', hj', add_zero, sub_zero]
+  have support (n : ℕ) (hn : 3*length≤n) : W.coeff n=0 :=
+    local_mask_support plus length b n a x xs cap slope size hn
   have guard (n : ℕ) (_ : n<3*length) : 0≤W.coeff n+(half:ℤ) ∧
       (W.coeff n+(half:ℤ)).toNat < 2^width := by
-    have local_bound (v : ℕ) : (P.coeff v).natAbs≤2^14770 :=
+    have local_bound := fun v : ℕ =>
       actual_localRow_bound b v xs cap slope hb size entries hc hs
-    have both := checkBlock_coeff_bounds length b n (2^7720) (2^7050) (2^14770)
-      a x P kh xh local_bound
-    apply guard_of_bound
-    cases plus
-    · exact both.2.trans_lt (actual_carry_limit b hb)
-    · exact both.1.trans_lt (actual_carry_limit b hb)
+    exact guard_of_bound (mask_carry plus length b n (2^7720) (2^7050) (2^14770)
+      (2^(width-1)) a x P kh xh local_bound (actual_carry_limit b hb))
   have accept : middleNonneg (W.eval radix) first count = true := by
     change middleNonneg ((maskOp plus (Polynomial.X^length*P) J).eval radix) _ _ = true
     rw [maskOp_eval, ← packet_pitch, show P.eval radix = _ from
       localRow_eval (b*length) length xs cap slope]
     exact test
-  have hn := middle_polynomial W first count j support guard kind hj (by omega) accept
+  have hn := middle_polynomial W first count j support guard kind hj
+    (middle_index length first j hl) accept
   rw [Nat.add_assoc, show W.coeff (length+(first+j)) =
     maskOp plus (P.coeff (first+j)) (J.coeff (length+(first+j))) from maskOp_coeff ..] at hn
   have hP : P.coeff (first+j) =

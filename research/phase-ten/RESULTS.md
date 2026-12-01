@@ -10,6 +10,8 @@
 
 对任意固定列数，所有长列都足够近满时，整板有 \(n\) 个互异负根。三条长列还允许首列低比例、末列至少固定正比例、中间列任意慢地增长。任意固定的自由商严格正的前缀都可反复添列。每一步选足够高的新列，结论就同时覆盖其上的全部秩。具体可从任意一个固定高度开始，也可从已核验的任意一对高度开始。不同步变化的连续添列阈值依赖已有前缀。[近满多列证明](schubert/many-flags.md) · [独立审查](verification/many-flags-review.md) · [三列的尺度衔接](schubert/three-separated-heights.md) · [反复添列定理](schubert/iterated-separated-flags.md) · [独立审查](verification/iterated-flags-review.md) · [有明确常数的有限秩角带](schubert/angular-two-cut.md) · [中心的 Catalan 分块](schubert/free-central-blocks.md)
 
+自由极限中的双截断量现在有固定长度的端点公式。它在全部高度、所有角度 $0<\theta\le1/1000$ 下给出四种所需符号。有限秩还可把反转递推写成各项非负权重的相邻配对展开。当角度随秩接近谱端时，前缀各项可有不同符号。存在一个在整个谱区间非负的显式多项式，它在真实最大节点的反转泛函上取负值，排除了用正测度把有限秩直接平均为自由情形的路线。[自由端点](schubert/free-double-endpoints.md) · [小角证明](schubert/free-small-angle.md) · [独立复核](verification/free-double-review.md) · [反转泛函反例](schubert/reverse-chebyshev-measure.md)
+
 ## WT
 
 给定充分小的自相关误差 \(\varepsilon=\|V*V-A\|_1+\|V*V-A\|_\infty\) 及任意有限 \(\tau>0\)，存在满足全部约束的窗口和确定性对称表，误差恰为 \(\varepsilon\)，支撑外一阶矩恰为 \(\tau\)。声明半径的最优量级为
@@ -22,11 +24,15 @@
 
 反向的新定理证明，对内区误差充分小的任意非负偶卷积平方，外区一阶矩至少为 \(e^{-(\rho-d)r}\)，其中 \(d>0\)。归一化完整 WT 表因而都满足 \(\Delta\ge c e^{-(\rho-d)r}\)，包括随机表。正性把损失直接传入一阶矩与成本。有符号平方在内区误差为 \(O(r^{-2})\) 时，其锐利绝对外矩为 \(r^{-1/2}e^{-\rho r}\)。正平方按单独半径优化的精确指数仍在 \(\rho/2\) 至 \(\rho-d\) 之间。[严格外区损失](wt/strict-exterior-loss.md) · [独立复核](verification/strict-exterior-review.md) · [有符号卷积平方下界](wt/adaptive-band-moment.md) · [频带审查](verification/band-limited-moment-review.md)
 
+在有符号窗的总绝对外矩达到 $\exp(-\rho r+o(r))$ 时，每个比例区间 $[r,(1+\alpha)r]$ 内的负质量本身也有指数 $\rho$。另对非负对称单窗与任意允许的表，七项整数谱因子和三个有理切点给出成本至少 $8/9+7/20{,}000{,}000$。全部上下舍入都用有理数完成。[负质量的定位](wt/adaptive-band-moment.md) · [有理分离证明](wt/tilted-fourier-separator.md) · [精确回放](verification/fourier-tangents.log)
+
 ## Gamma 集合划分
 
 第 14712、15105、15733、16769 行在阈值九的整行实根形状集合均不连通。第 14712 行在 \(\kappa=2333\pm10^{-8}\) 的整个闭区间有非实根。在第 15733 行，四个不相交参数盒各有一个横截二重根，另一个实标记把每个盒均置于整行非实区域的内部。加上该区域的全局边界，至少有六个不同的正临界形状。[四行证明与证书](ordered/smaller-disconnected.md) · [四次折叠及独立标记](ordered/small-row-folds.md)
 
 记 \(d=\lfloor n/j\rfloor\ge2\)。若 \(j\ge(d+2)^{40d^2}\)，全部 \(0<\kappa\le1\) 都有 \(d\) 个简单负根。沿 \(d^3\log(d+2)=o(\log j)\) 的序列，结论最终同时覆盖所有正形状及普通极限。固定阈值的全阶结论和 \(\kappa=1\) 一般有序猜想仍开放。固定行反演公式还经第 48 行六个系数与独立递推直接核对。[统一证明](ordered/reciprocal-rod-gaps.md) · [独立审查](verification/gamma-proportional-review.md) · [反演公式](ordered/fixed-row-reversion.md) · [第 48 行回放](verification/row-reversion-48.json)
+
+对所有 $j\ge2$，次数 $d=\lfloor n/j\rfloor\le3$ 的每一行在 $0<\kappa\le1$ 都有恰好 $d$ 个互异负根。由高阈值的全形状定理以及剩余有限行判别式的连续性，存在一个共同的 $\kappa_*>1$，使同一结论对全部 $0<\kappa<\kappa_*$ 成立。三次情形用两个无量纲系数比控制其判别式，两变量分别凹。小阈值的 779 个三次判别式在逆形状参数上所有系数均严格为正，所以这些行还覆盖全部形状和普通极限。[二次行](ordered/quadratic-all-cutoffs.md) · [三次行及参数范围](ordered/cubic-all-cutoffs.md) · [779 行证书](verification/gamma-cubic-small-all.json) · [独立复核](verification/gamma-cubic-all-review.md)
 
 ## 阈值四的采样不等式
 
@@ -34,4 +40,4 @@
 
 ## 第 18420 行 Lean
 
-第 18420 行的 288 个区块、23 个乘子区块、46 个平方核区块和末端数值比较均已由 Kanako 的 Lean 4.35.0 内核检查。288 个区块已经并成一个对所有有效块编号成立的定理，23 个乘子也有相同的统一定理。检查点保留源文件和对象哈希。符号卷积重叠、符号位掩码和真实乘子舍入误差的通用定理也已实际构建。具体布尔证书使用 `propext`，汇总证书使用 `propext, Quot.sound`，部分实数和多项式定理使用 `propext, Classical.choice, Quot.sound`。完整终结定理仍需将具体的卷积系数、三条实数误差带与原多项式连接。[整数证书](lean/true-jets.md) · [区块及哈希](verification/lean-all-blocks.json) · [全行汇总](verification/lean-merged-row.log) · [乘子汇总](verification/lean-merged-inputs.log) · [实际整数带、基数位及卷积系数的公理输出](verification/lean-packet-meaning.log) · [舍入定理](verification/lean-multiplier-meaning.log) · [原始多项式导数](verification/lean-original-jets.log) · [由末端区间推出 Laguerre 严格反号](verification/lean-terminal-sound.log)
+阈值九的原始无序集合划分多项式 $P_{18420}$ 已获端到端纯内核证明。在精确有理点 $t=-60293/125000$ 有 $P'(t)^2<P(t)P''(t)$，所以 $P_{18420}$ 在实数域上不能分裂。系数从带标签集合的非空块划分计数出发。Lean 将 288 个行区块、23 个乘子区块、46 个平方区块接到实际递推，传播全部 18420 个系数误差，再验证三个有理区间的最坏端点。两个最终定理在 Kanako 的 Lean 4.35.0 给出同一公理列表 `[propext, Classical.choice, Quot.sound]`。最终模块在已核验依赖上用时 1.07 秒，该次作业峰值 456,454,144 字节。[纯内核定理](lean/Row18420PureKernel.lean) · [完整证书推导](lean/true-jets.md) · [最终内核输出与分模块哈希](verification/lean-original-row.json) · [整数区块及哈希](verification/lean-all-blocks.json)

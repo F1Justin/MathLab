@@ -1,0 +1,129 @@
+{
+  "modules": {
+    "Row18420AllSquares": {
+      "input_sha256": "05515888871b2bf1b7296c9eb3dd9a9d3eaf0e475995ce25cabd1926d43c87f4",
+      "object_sha256": "334d7f2bd10badb2811cae096bfbb5dfd18b7e40168ef60f00f9b3a6826a0450",
+      "axiom_output": [
+        "'MathLab.PhaseTen.Packets.allSquarePackets' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "peak_bytes": 268894208
+    },
+    "Row18420DotProducts": {
+      "input_sha256": "588453582de4e5e4c664ab15c766404ff3d87134acb60956a736432578e0c073",
+      "object_sha256": "021ebb671153c90e8475ab5c4ba448f80624e711017ad043a37a88f62e27da40",
+      "axiom_output": [
+        "'MathLab.PhaseTen.Packets.finalDEq' does not depend on any axioms",
+        "'MathLab.PhaseTen.Packets.finalHEq' does not depend on any axioms"
+      ],
+      "peak_bytes": 453427200
+    },
+    "PositiveDigits": {
+      "input_sha256": "914b500fe635102dcb4ae05dae7ee4fb53776ac3f608b66824662a73bac766a4",
+      "object_sha256": "124d75b48fbae85a64e3e0cc2e5c7daa2009d080f17b4afcf74e009f4d875511",
+      "axiom_output": [
+        "'_private.PositiveDigits.0.MathLab.PhaseTen.Square.positive_target' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+        "'MathLab.PhaseTen.Square.digit_in_slice' depends on axioms: [propext, Quot.sound]",
+        "'MathLab.PhaseTen.Square.polynomial_digit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MathLab.PhaseTen.Square.squareBlock_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "peak_bytes": 247201792
+    },
+    "SquareMeaning": {
+      "input_sha256": "8cbcaa2ed669a81c57cd660ef5aa4a6006dc59dda9bf3340735e6cfa54e5a52f",
+      "object_sha256": "f0e38914cbb2a8af5f5924fd69ba4c1822005662d9c5b9196d06fd9bfb2c68aa",
+      "axiom_output": [
+        "'MathLab.PhaseTen.Square.mark_bounds' depends on axioms: [propext, Quot.sound]",
+        "'MathLab.PhaseTen.Square.square_entry' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "peak_bytes": 533446656
+    },
+    "BackwardsDot": {
+      "input_sha256": "85fd3b630d87f3eab63aa6a935569119cda891302647bddb75e5daa7c0fc84a4",
+      "object_sha256": "f151e6aeaca0c4931e3de42b8a91236c92c0a03fd6d3b2eefc657d1df19d8890",
+      "axiom_output": [
+        "'MathLab.PhaseTen.Square.back_entry' depends on axioms: [propext, Quot.sound]",
+        "'MathLab.PhaseTen.Square.sum_compact_dots' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MathLab.PhaseTen.Square.convolution_assoc' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "peak_bytes": 247857152
+    },
+    "BlockMaskSound": {
+      "input_sha256": "d8c1f8d29852654fca2b361e9ce8550c220e743bcde7073fe09c9592adbfe688",
+      "object_sha256": "70ec2e20c5c5710679f226cc3e25df1702ba506146107a5fc89de4aa18842185",
+      "axiom_output": [
+        "'_private.BlockMaskSound.0.MathLab.PhaseTen.BlockConvolution.mask_support' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+        "'_private.BlockMaskSound.0.MathLab.PhaseTen.BlockConvolution.mask_carry' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+        "'_private.BlockMaskSound.0.MathLab.PhaseTen.BlockConvolution.local_mask_support' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+        "'MathLab.PhaseTen.BlockConvolution.actual_mask_lane' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "peak_bytes": 242221056
+    },
+    "RowMaskSemantics": {
+      "input_sha256": "95e8d9bfb3c07316826c7ee33a186a183f64b4b61d51d8fdfd261d8d0504ec4e",
+      "object_sha256": "6c6f205570692e5ba4ba3971c73ad2ee5308e926f093fc3086afd5f030d9c1cf",
+      "axiom_output": [
+        "'_private.RowMaskSemantics.0.MathLab.PhaseTen.Actual.row_joins' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+        "'_private.RowMaskSemantics.0.MathLab.PhaseTen.Actual.compose_masks' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+        "'MathLab.PhaseTen.Actual.actual_block_residual' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MathLab.PhaseTen.Actual.actual_row_residual' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "peak_bytes": 280956928
+    },
+    "ActualEndpoints": {
+      "input_sha256": "6985f002e3d44498644a9316dbb412a02c996d5f0b83570e850edc889c8f7f4c",
+      "object_sha256": "e2a63089f1d26db6db04cf15e7e41359bb235e6cb95ab642a68901ce84370af6",
+      "axiom_output": [
+        "'MathLab.PhaseTen.Square.value_exact' depends on axioms: [propext, Quot.sound]",
+        "'MathLab.PhaseTen.Square.first_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MathLab.PhaseTen.Square.second_exact' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "peak_bytes": 510541824
+    },
+    "ActualScalarRecurrence": {
+      "input_sha256": "bf530a10d7e87cfe61178f6145228f8f4f886a99c26dce377e0a28447cbeb293",
+      "object_sha256": "7760a4ed4da157bb77cb2da7272c1abbcd8346e4bbf45517c77cf339c13588c3",
+      "axiom_output": [
+        "'MathLab.PhaseTen.Actual.kernel_formula' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MathLab.PhaseTen.Actual.trueX_step' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MathLab.PhaseTen.Actual.trueX_zero' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "peak_bytes": 288206848
+    },
+    "ActualRowEnclosure": {
+      "input_sha256": "b0c06cb9303131034b1ebc29b8859097117e0eaef6cddc0c2c902600b2b7956e",
+      "object_sha256": "d4ec2c1059fb9b104f1e4032c8d554edd76c56a9263f6100805eabd926f788ec",
+      "axiom_output": [
+        "'_private.ActualRowEnclosure.0.MathLab.PhaseTen.Actual.cast_step' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]",
+        "'MathLab.PhaseTen.Actual.true_row_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "peak_bytes": 287465472
+    },
+    "JetBands": {
+      "input_sha256": "c6eed84525c5599865bb50d9495169bd033e47accfa5f0b7f4bbd82695eb5dcf",
+      "object_sha256": "b5f525c73d1c0c4d9c887eee4ac1ebc5b77dbd834e6708234c00d598356b9cb8",
+      "axiom_output": [
+        "'MathLab.PhaseTen.Scalar.jet_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "peak_bytes": 260681728
+    },
+    "ActualJetCaps": {
+      "input_sha256": "68aeb1dd99bdafc68caedc597cda46dd6cac38d3872ef0000d4d84ee68c301f2",
+      "object_sha256": "2d15087a75b51d198e6037ed6b3db6288490a0728f93d5ebe62e9bf71c522862",
+      "axiom_output": [
+        "'MathLab.PhaseTen.Actual.cap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MathLab.PhaseTen.Actual.exact_mark' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "peak_bytes": 428429312
+    },
+    "Row18420PureKernel": {
+      "input_sha256": "17b2265371f5f8562b4995698767c1d5200347a39aeb68eeb9696b9ac59c4e78",
+      "object_sha256": "5d8ee622aae82ddaf611e6a6a2fb8f1ebc549e2acdfe52924abf1c54162b7315",
+      "axiom_output": [
+        "'MathLab.PhaseTen.Counterexample.row18420_laguerre' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MathLab.PhaseTen.Counterexample.row18420_not_splits' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "peak_bytes": 456454144
+    }
+  },
+  "terminal_run": "kanako_before {\"available\": 8779223040, \"swap_free\": 258048, \"memory_stall_10s\": 0.0, \"disk_free\": 3261548859392}\nenforced {\"memory.max\": \"2147483648\", \"memory.high\": \"1610612736\", \"memory.swap.max\": \"0\", \"cpu.max\": \"100000 100000\", \"pids.max\": \"32\"}\nLean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)\nRow18420PureKernel 1.07 seconds 'MathLab.PhaseTen.Counterexample.row18420_laguerre' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MathLab.PhaseTen.Counterexample.row18420_not_splits' depends on axioms: [propext, Classical.choice, Quot.sound]\npeak_bytes 456454144\n"
+}

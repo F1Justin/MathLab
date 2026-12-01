@@ -53,7 +53,9 @@ theorem polynomial_digit (w N j : ℕ) (P : Polynomial ℤ) (hj : j<N)
     rw [if_pos bound, List.getElem?_eq_getElem i.isLt] at entry
     rw [← hi]
     change 0≤xs[i.val] ∧ (xs[i.val]).toNat < 2^w
-    exact entry ▸ guard _ bound
+    change xs[i.val] = P.coeff i.val at entry
+    rw [entry]
+    exact guard _ bound
   have h := list_digit w xs j (size ▸ hj) valid
   rw [poly] at h
   simpa only [xs,coefficients_entry,if_pos hj] using h
@@ -61,10 +63,46 @@ theorem polynomial_digit (w N j : ℕ) (P : Polynomial ℤ) (hj : j<N)
 private theorem shift_as_power (w : ℕ) : ((1 <<< w : ℕ) : ℤ) = (2:ℤ)^w := by
   simp [Nat.shiftLeft_eq]
 
+private theorem nonnegative_size (z : ℤ) (hz : 0≤z) : z.toNat=z.natAbs := by
+  cases z <;> simp_all
+
 theorem encode_positive_eval (xs : List ℤ) :
     encodePositive xs = (listPoly xs).eval ((2:ℤ)^positiveRadixWidth) := by
   rw [eval_listPoly, encodePositive, ← shift_as_power]
   rfl
+
+private theorem positive_target (w L : ℕ) (target : List ℤ) (P : Polynomial ℤ)
+    (size : target.length=L) (targetGuard : ∀ z ∈ target, 0≤z ∧ z.toNat<2^w)
+    (supp : ∀ i, 3*L≤i → P.coeff i=0)
+    (guard : ∀ i<3*L, 0≤P.coeff i ∧ (P.coeff i).toNat<2^w)
+    (word : ((P.eval ((2:ℤ)^w)).toNat >>> (w*L)) % 2^(w*L) =
+      ((listPoly target).eval ((2:ℤ)^w)).toNat)
+    (j : ℕ) (hj : j<L) : target[j]?.getD 0 = P.coeff (L+j) := by
+  have lt : L+j < 3*L := by omega
+  have ht : j<target.length := size ▸ hj
+  have eq := congrArg (digit w j) word
+  change digit w j (((P.eval ((2:ℤ)^w)).toNat >>> (w*L)) % 2^(w*L)) =
+    digit w j ((listPoly target).eval ((2:ℤ)^w)).toNat at eq
+  rw [digit_in_slice w L j _ hj, polynomial_digit w (3*L) (L+j) P lt supp guard,
+    list_digit w target j ht targetGuard] at eq
+  have pos : 0≤target[j]?.getD 0 := by
+    rw [List.getElem?_eq_getElem ht]
+    exact (targetGuard _ (List.getElem_mem ht)).1
+  exact (Int.toNat_of_nonneg pos).symm.trans ((congrArg Int.ofNat eq.symm).trans
+    (Int.toNat_of_nonneg (guard _ lt).1))
+
+private theorem unsigned_slice (x y : ℤ) (w n : ℕ)
+    (ok : Int.ofNat ((x.toNat >>> (w*n)) % (1 <<< (w*n)))=y) :
+    (x.toNat >>> (w*n)) % 2^(w*n) = y.toNat := by
+  have eq := congrArg Int.toNat ok
+  change (x.toNat >>> (w*n)) % (1 <<< (w*n))=y.toNat at eq
+  simpa only [Nat.shiftLeft_eq,Nat.one_mul] using eq
+
+private theorem target_guard (z : ℤ) (w : ℕ) (hz : 0≤z)
+    (hb : z.natAbs<1 <<< w) {v : ℕ} (limit : (1 <<< w : ℕ) ≤ 2^v) :
+    0≤z ∧ z.toNat<2^v := ⟨hz,(nonnegative_size z hz).symm ▸ hb.trans_le limit⟩
+
+#print axioms positive_target
 
 /-- The accepted central slice contains exactly the specified
 nonnegative coefficients of the integer product polynomial. -/
@@ -77,25 +115,14 @@ theorem squareBlock_coeff (target : List ℤ) (current previous : ℤ) (P : Poly
     (j : ℕ) (hj : j<length) : target[j]?.getD 0 = P.coeff (length+j) := by
   simp only [squareBlock,Bool.and_eq_true,beq_iff_eq,List.all_eq_true,
     decide_eq_true_eq] at ok
-  have size := ok.1.1
-  have small : (1 <<< 15510 : ℕ) ≤ 2^positiveRadixWidth := by decide +kernel
-  have targetGuard (z : ℤ) (hz : z∈target) : 0≤z ∧ z.toNat<2^positiveRadixWidth := by
-    obtain ⟨h0,h1⟩ := ok.1.2 z hz
-    exact ⟨h0, (show z.toNat=z.natAbs by cases z <;> simp_all) ▸ h1.trans_le small⟩
-  have targetEq := congrArg Int.toNat ok.2
-  rw [Int.toNat_natCast,repr,encode_positive_eval] at targetEq
-  have eq := congrArg (digit positiveRadixWidth j) targetEq
-  have powEq (m : ℕ) : (1 <<< m : ℕ) = 2^m := by simp [Nat.shiftLeft_eq]
-  simp only at eq
-  rw [powEq, digit_in_slice _ _ _ _ hj,
-    polynomial_digit _ _ _ P (by omega : length+j<3*length) supp guard,
-    list_digit _ _ _ (size ▸ hj) targetGuard] at eq
-  have hget := List.getElem_mem (l := target) (n := j) (size ▸ hj)
-  have hpos := (targetGuard _ hget).1
-  have hpos' := (guard (length+j) (by omega)).1
-  rw [List.getElem?_eq_getElem (size ▸ hj)] at *
-  simp only [Option.getD_some] at *
-  omega
+  have lim : (1 <<< 15510 : ℕ) ≤ 2^positiveRadixWidth := by decide +kernel
+  have tg (z : ℤ) (hz : z∈target) : 0≤z ∧ z.toNat<2^positiveRadixWidth :=
+    target_guard z 15510 (ok.1.2 z hz).1 (ok.1.2 z hz).2 lim
+  have lhs := unsigned_slice _ _ positiveRadixWidth length ok.2
+  change previous + Int.ofNat (1 <<< (positiveRadixWidth*length))*current =
+    P.eval ((2:ℤ)^positiveRadixWidth) at repr
+  rw [repr, encode_positive_eval] at lhs
+  exact positive_target _ _ target P ok.1.1 tg supp guard lhs j hj
 
 #print axioms digit_in_slice
 #print axioms polynomial_digit

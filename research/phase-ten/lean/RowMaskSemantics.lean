@@ -149,14 +149,14 @@ theorem actual_block_residual (b j : ℕ) (hb : b<288)
   have jr : (joinedPoly length b ak r).eval radix=pitch*dr+pr := (row_joins b hb).2
   have low := actual_mask_lane false b f count z hb k p (centers b) (defectLimit-1) scale
     kernel_cap (fun i => (caps i).1) (row_sizes b).1 (center_entries b)
-    (fun i hi => by simpa only [if_pos hi] using tape_entries length centers (fun v => (row_sizes v).1) b i)
+    (fun i hi => by simpa only [p, if_pos hi] using tape_entries length centers (fun v => (row_sizes v).1) b i)
     (local_limits 7735).1 (local_limits 7700).2.2.1 kind hz hl (by
       change middleNonneg (_ - (joinedPoly length b k p).eval radix) f count=true
       rw [jc, hraw.1, cc]
       exact checks.1)
   have up := actual_mask_lane true b f count z hb k p (centers b) (defectLimit-1) (-scale)
     kernel_cap (fun i => (caps i).1) (row_sizes b).1 (center_entries b)
-    (fun i hi => by simpa only [if_pos hi] using tape_entries length centers (fun v => (row_sizes v).1) b i)
+    (fun i hi => by simpa only [p, if_pos hi] using tape_entries length centers (fun v => (row_sizes v).1) b i)
     (local_limits 7735).1 (local_limits 7700).2.2.2 kind hz hl (by
       change middleNonneg (_ + (joinedPoly length b k p).eval radix) f count=true
       rw [jc, hraw.2.1, cc]
@@ -164,7 +164,7 @@ theorem actual_block_residual (b j : ℕ) (hb : b<288)
   have rad := actual_mask_lane false b f count z hb ak r (radii b) (-(2*defectLimit)) scale
     (fun i => kernel_cap i) (fun i => (caps i).2.trans radius_up)
     (row_sizes b).2 (fun t ht => (radius_entries b t ht).2.trans radius_up)
-    (fun i hi => by simpa only [if_pos hi] using tape_entries length radii (fun v => (row_sizes v).2) b i)
+    (fun i hi => by simpa only [r, if_pos hi] using tape_entries length radii (fun v => (row_sizes v).2) b i)
     (local_limits 7735).2.1 (local_limits 7700).2.2.1 kind hz hl (by
       change middleNonneg (_ - (joinedPoly length b ak r).eval radix) f count=true
       rw [jr, hraw.2.2, rr]

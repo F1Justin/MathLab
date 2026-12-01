@@ -23,6 +23,12 @@ The three centers in common \(QT^2\) units are \(p_NT^2,\ T[Up]_N,\ [U^2p]_N\). 
 
 The signed row check packs 64 coefficients at a time in radix \(2^{15104}\). A block receives its own diagonal of products of input blocks and the high coefficients of the preceding diagonal. Adding half the radix to all three block lengths turns signed coefficientwise lower bounds into one bit-mask comparison per inequality. The marking square has nonnegative coefficients and uses radix \(2^{15872}\). Its scalar products with the last center blocks give the two derivatives. Each proposed integer is an ordinary Lean numeral. [Row checks](ConvolutionPackets.lean) · [Endpoint checks](EndpointPackets.lean)
 
+## The original polynomial in the Lean kernel
+
+The [terminal module](Row18420PureKernel.lean) proves `row18420_laguerre` at the rational mark above and `row18420_not_splits` for `polynomial (coefficients 18420)`. The [labelled counting equivalence](../../phase-nine/lean/PartitionBridge.lean) identifies these coefficients with the number of set partitions having each possible number of blocks of size at least nine. The [derivative identity](OriginalDisproof.lean) uses the two convolutions of the actual marking series. The [row enclosures](ActualRowEnclosure.lean) cover every index through 18420, and the [actual endpoints](ActualEndpoints.lean) identify both finite convolution results. The [three interval bounds](JetBands.lean) and the terminal Boolean then give the strict inequality after cancellation of the common scale.
+
+Both final theorems printed `[propext, Classical.choice, Quot.sound]` under Lean 4.35.0. The actual compiler output, dependency fingerprints and resource peaks are in the [recorded run](../verification/lean-original-row.json). The [individual block receipt archive](../verification/lean-all-blocks.json) records the earlier arithmetic jobs. Inputs proposed by Python enter the proof as integer constants checked by the kernel.
+
 ## A uniform tilt bound independent of the tape
 
 Let \(F(z)=\exp(\sum_{s\ge1} c_s z^s)\). Suppose \(v_0=1\) and \(\left|i v_i-\sum_{s\le i}s c_s v_{i-s}\right|\le\eta\) through degree \(N\). For \(0<r<1\) put \(K(r)=\sum_{s=1}^N |c_s|r^s\). Then
