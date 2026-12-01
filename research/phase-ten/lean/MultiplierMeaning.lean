@@ -6,13 +6,15 @@ import Mathlib.Tactic.Ring
 
 namespace MathLab.PhaseTen.Input
 
+set_option maxRecDepth 4096
+
 theorem factorial_true (n : ℕ) : factorial n = n.factorial := by
   induction n with
   | zero => rfl
   | succ n ih => rw [factorial, Nat.factorial_succ, ih]
 
 def knum (s : ℕ) : ℤ :=
-  (s : ℤ) * (if s < 9 then 125000 else -60293) * (T*9^s : ℕ)
+  Int.ofNat s * (if s < 9 then 125000 else -60293) * Int.ofNat (T*9^s)
 def unum (s : ℕ) : ℤ := if 9 ≤ s then Int.ofNat (T*9^s) else 0
 noncomputable def exactK (s : ℕ) : ℝ := (knum s : ℝ)/(125000*factorial s : ℕ)
 noncomputable def exactU (s : ℕ) : ℝ := (unum s : ℝ)/(factorial s : ℕ)
@@ -38,10 +40,10 @@ theorem entry_sound (s : ℕ) (k u : ℤ) (ok : entry s k u = true) :
   · apply rounded (Nat.mul_pos (by decide) dpos)
     simp only [Nat.cast_mul, Nat.cast_ofNat]
     unfold knum
-    omega
+    first | exact ok.1 | exact ok.1.1.1.1
   · apply rounded dpos
     unfold unum
-    omega
+    first | exact ok.2.1 | exact ok.1.1.1.2
 
 theorem tail_factorial (m : ℕ) (hm : 1450 ≤ m) : T*9^(m+1) ≤ factorial m := by
   induction m, hm using Nat.le_induction with
@@ -60,9 +62,12 @@ theorem tail_sound (s : ℕ) (hs : 1451 ≤ s) : |exactK s| ≤ 1 ∧ |exactU s|
   have dpos : 0 < factorial (m+1) := by rw [factorial_true]; exact Nat.factorial_pos _
   have hk : (knum (m+1)).natAbs ≤ 125000*factorial (m+1) := by
     have q := Nat.mul_le_mul (by decide : 60293 ≤ 125000) h1
-    simpa [knum, show ¬m+1<9 by omega, Int.natAbs_mul, Nat.mul_assoc, Nat.mul_left_comm,
-      Nat.mul_comm] using q
-  have hu : (unum (m+1)).natAbs ≤ factorial (m+1) := by simpa [unum,show 9≤m+1 by omega] using h2
+    rw [knum,if_neg (show ¬m+1<9 by omega),Int.natAbs_mul,Int.natAbs_mul]
+    change ((m+1)*60293)*(T*9^(m+1)) ≤ _
+    simpa only [Nat.mul_assoc, Nat.mul_left_comm, Nat.mul_comm] using q
+  have hu : (unum (m+1)).natAbs ≤ factorial (m+1) := by
+    rw [unum,if_pos (show 9≤m+1 by omega)]
+    exact h2
   have k := rounded (num:=knum (m+1)) (k:=0) (Nat.mul_pos (by decide : 0<125000) dpos)
       (by simpa using hk)
   have u := rounded (num:=unum (m+1)) (k:=0) dpos (by simpa using hu)

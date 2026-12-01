@@ -12,6 +12,8 @@ The realized table cost also has this order. In fact the infimum over **all wind
 Conversely every such window with error at most \(C\eta\) has support radius
 \(\Omega_C(\log(1/\eta)+\log^+(1/\tau)+\tau/\eta)\). All implied constants are independent of the targets. When \(\tau\ge\eta^N\) for fixed \(N\), the middle term is absorbed in the first one. The individual numbers \(\|B-A\|_1+\|B-A\|_\infty\) and \(T\) can both be prescribed exactly, as shown below.
 
+For the small-moment contribution, all sufficiently accurate feasible windows satisfy the quantitative radius lower bound \(R\ge\log(1/\tau)/(\rho-d)\) at large radii for some fixed \(d>0\). [Nonnegative-square exterior obstruction](strict-exterior-loss.md)
+
 Use the [prescribed-window construction](prescribed-tail-cost.md) with \(r=C(\log(1/\eta)+\log^+(1/\tau))\), where \(C\gamma\ge4\). Then \(p=e^{-\gamma r}\le\eta^4\min(1,\tau)^4\), so \(rp=o(\min(\eta^2,\tau))\) uniformly as \(\eta\to0\). In fact \(z^3\log(1/z)\) is bounded for \(0<z\le1\). Take
 \[
  h=\max(3,3\tau/(c_0\eta)),\qquad 0\le\theta\le3\tau/h\le c_0\eta.

@@ -41,9 +41,10 @@ theorem coefficients_listPoly (vs : List ℤ) :
   intro i _ hi
   simp [coefficients, listPoly_coeff, List.getElem?_eq_getElem hi]
 
-private theorem radix_eq_two_pow : radix = (2:ℤ)^width := by
-  change ((1 <<< width : ℕ) : ℤ) = _
+private theorem shifted_unit (w : ℕ) : ((1 <<< w : ℕ) : ℤ) = (2:ℤ)^w := by
   simp [Nat.shiftLeft_eq]
+
+private theorem radix_eq_two_pow : radix = (2:ℤ)^width := shifted_unit width
 
 theorem signed_fold_eq_encode (vs : List ℤ) :
     vs.foldr (fun z acc => (2:ℤ)^width*acc+z) 0 = encode vs := by

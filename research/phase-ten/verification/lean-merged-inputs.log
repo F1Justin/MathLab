@@ -1,0 +1,7 @@
+kanako_before {"available": 8741302272, "swap_free": 7725056, "memory_stall_10s": 0.0, "disk_free": 3261854343168}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+PacketFamily 0.19 seconds 
+Row18420KernelBank 0.19 seconds 
+Row18420AllInputs 0.22 seconds 'MathLab.PhaseTen.Packets.allInputPackets' depends on axioms: [propext, Quot.sound]
+peak_bytes 97402880

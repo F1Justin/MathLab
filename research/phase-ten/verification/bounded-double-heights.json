@@ -287,5 +287,100 @@
     "newton_polynomials": 1440,
     "positive_low_nodes": 1460,
     "second_height": 20
+  },
+  {
+    "all_integer_ranks_from": 84,
+    "bernstein_leaves": 5627,
+    "centered_signs": 19,
+    "first_heights": [
+      3,
+      21
+    ],
+    "low_node_signs": 122512,
+    "low_rank_range": [
+      22,
+      83
+    ],
+    "maximum_exact_jacobi_bisections": 0,
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 1596,
+    "positive_low_nodes": 1612,
+    "second_height": 21
+  },
+  {
+    "all_integer_ranks_from": 88,
+    "bernstein_leaves": 6546,
+    "centered_signs": 247,
+    "first_heights": [
+      3,
+      22
+    ],
+    "low_node_signs": 141680,
+    "low_rank_range": [
+      23,
+      87
+    ],
+    "maximum_exact_jacobi_bisections": 0,
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 1760,
+    "positive_low_nodes": 1771,
+    "second_height": 22
+  },
+  {
+    "all_integer_ranks_from": 92,
+    "bernstein_leaves": 7059,
+    "centered_signs": 1480,
+    "first_heights": [
+      3,
+      23
+    ],
+    "low_node_signs": 162792,
+    "low_rank_range": [
+      24,
+      91
+    ],
+    "maximum_exact_jacobi_bisections": 0,
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 1932,
+    "positive_low_nodes": 1938,
+    "second_height": 23
+  },
+  {
+    "all_integer_ranks_from": 96,
+    "bernstein_leaves": 8335,
+    "centered_signs": 19616,
+    "first_heights": [
+      3,
+      24
+    ],
+    "low_node_signs": 185856,
+    "low_rank_range": [
+      25,
+      95
+    ],
+    "maximum_exact_jacobi_bisections": 0,
+    "maximum_subdivision_depth": 3,
+    "newton_polynomials": 2112,
+    "positive_low_nodes": 2112,
+    "second_height": 24
+  },
+  {
+    "all_integer_ranks_from": 100,
+    "bernstein_leaves": 9165,
+    "centered_signs": 50236,
+    "first_heights": [
+      3,
+      25
+    ],
+    "low_node_signs": 211048,
+    "low_rank_range": [
+      26,
+      99
+    ],
+    "maximum_exact_jacobi_bisections": 0,
+    "maximum_subdivision_depth": 3,
+    "newton_polynomials": 2300,
+    "positive_low_nodes": 2294,
+    "second_height": 25
   }
 ]

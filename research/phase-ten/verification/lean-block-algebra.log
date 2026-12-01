@@ -1,0 +1,40 @@
+kanako_before {"available": 8948277248, "swap_free": 7704576, "memory_stall_10s": 0.01, "disk_free": 3261854343168}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+BlockConvolution 1.79 seconds /data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw/repo/research/phase-ten/lean/BlockConvolution.lean:60:8: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw/repo/research/phase-ten/lean/BlockConvolution.lean:60:20: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw/repo/research/phase-ten/lean/BlockConvolution.lean:64:8: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw/repo/research/phase-ten/lean/BlockConvolution.lean:64:20: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw/repo/research/phase-ten/lean/BlockConvolution.lean:170:4: warning: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [blockPoly, Polynomial.finsetSum_coeff, Polynomial.coeff_monomial]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw/repo/research/phase-ten/lean/BlockConvolution.lean:205:17: warning: This simp argument is unused:
+  Nat.lt_succ_iff
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [f, h1, h2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MathLab.PhaseTen.BlockConvolution.convolution_eq_diagonals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.last_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.diagonal_truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.polynomial_block_convolution' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+peak_bytes 285061120

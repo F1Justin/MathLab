@@ -26,7 +26,9 @@ theorem listPoly_coeff (vs : List ℤ) (i : ℕ) :
   | cons v vs ih =>
     cases i with
     | zero => simp [listPoly]
-    | succ i => simp [listPoly, ih]
+    | succ i =>
+      rw [listPoly, Polynomial.coeff_add, Polynomial.coeff_C_succ]
+      simp [ih]
 
 theorem encode_eq_eval (vs : List ℤ) :
     encode vs = (listPoly vs).eval radix := (eval_listPoly radix vs).symm

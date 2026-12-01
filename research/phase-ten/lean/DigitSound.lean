@@ -44,7 +44,10 @@ theorem selected_nonneg (w bias mask : ℕ) (xs : List ℤ)
   rw [← h, Int.toNat_natCast] at test
   have eq := congrArg (digit w i) test
   rw [digit_and, digit_pack w xs _ (fun z hz => (guard z hz).2) i] at eq
-  have bound := selected.trans (eq ▸ Nat.and_le_left ((xs.get i+(bias:ℤ)).toNat) (digit w i mask))
+  have bound : bias ≤ (xs.get i+(bias:ℤ)).toNat := calc
+    bias ≤ digit w i mask := selected
+    _ = (xs.get i+(bias:ℤ)).toNat &&& digit w i mask := eq.symm
+    _ ≤ _ := Nat.and_le_left
   have hz := (guard (xs.get i) (List.get_mem xs i)).1
   omega
 

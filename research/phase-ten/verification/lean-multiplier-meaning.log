@@ -1,0 +1,27 @@
+kanako_before {"available": 8838119424, "swap_free": 24576, "memory_stall_10s": 0.0, "disk_free": 3261846208512}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+MultiplierMeaning 1.19 seconds /data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw/repo/research/phase-ten/lean/MultiplierMeaning.lean:26:66: warning: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw/repo/research/phase-ten/lean/MultiplierMeaning.lean:26:66: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw/repo/research/phase-ten/lean/MultiplierMeaning.lean:43:12: warning: Unused tactic linter: `exact ok.1` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw/repo/research/phase-ten/lean/MultiplierMeaning.lean:46:12: warning: Unused tactic linter: `exact ok.2.1` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw/repo/research/phase-ten/lean/MultiplierMeaning.lean:50:18: warning: exponent 1451 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+/data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw/repo/research/phase-ten/lean/MultiplierMeaning.lean:65:13: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw/repo/research/phase-ten/lean/MultiplierMeaning.lean:69:13: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'MathLab.PhaseTen.Input.entry_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.Input.tail_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak_bytes 260902912

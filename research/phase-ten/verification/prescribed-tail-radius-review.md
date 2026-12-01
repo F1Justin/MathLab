@@ -21,6 +21,8 @@ Evenness expresses the interior transform through the cosine, so its contributio
 
 For the ramp one may write the resulting prefactor entirely through its first zero. Put $s=i z_0$ and $H(s)=2(e^{-s}-1+s)/s^2$. At a nonzero root $e^{-s}=1-s$, so $H'(s)=2/s$ and $H(-s)=2/(1-s)$. Since $\widehat A(z)=H(iz)H(-iz)$, this gives $a=4/(|z_0|\,|1-i z_0|)=4e^{-\rho}/\sqrt{y^2+\rho^2}$. Thus the lower bound when $Re\to0$ is $4e^{-\rho-1}/\sqrt{y^2+\rho^2}$.
 
+The [band-limited lower bound](../wt/band-limited-moment.md) improves the exponential coefficient to $\rho$ when $e\to0$. Its matching construction applies in the signed relaxation. [Independent review of the stronger estimate](band-limited-moment-review.md)
+
 ## The simultaneous prescription and the radius quantifiers
 
 Put $L_0=\log(1/\eta)$, $L_1=\log^+(1/\tau)$ and $t=\min(1,\tau)$. With $r=C(L_0+L_1)$ and $C\gamma\ge4$, the error satisfies $rp\le C\eta^4t^4(L_0+L_1)$. Dividing first by $\eta^2$ and then by $\tau$ gives quantities tending uniformly to zero, using $\sup_{0<t\le1} t^k\log(1/t)<\infty$ for every fixed $k>0$. At $h=\max(3,3\tau/(c_0\eta))$, all $\theta\in[0,3\tau/h]$ satisfy $\theta\le\min(c_0\eta,\tau)$ and $h\theta\le3\tau$. These bounds include arbitrarily large translations and arbitrarily small target moments.

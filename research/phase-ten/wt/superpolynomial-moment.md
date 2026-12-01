@@ -63,4 +63,4 @@ The polynomials $Q_R(w)=e^{-2s_R}P_R(w-is_R)/(1+s_R)$ have unit norm on the disk
 \]
 The lemma again gives a simple zero and Rouché again rules out this limit of squares. This exhausts the possibilities and proves (1).
 
-Finally $\rho_R\le\rho+C e_B$. In (1) choose a polynomial power larger than $m+2C\sup_R(Re_B/\log R)$ along a sequence as in (2). This absorbs the displacement and proves (2). In this regime, whenever $T_B\to0$, $(2\rho R-\log(1/T_B))/\log R\to+\infty$. The argument allows losses between every fixed polynomial and an exponential in $R$. It does not determine whether the optimal exterior-moment exponential constant is strictly below $2\rho$.
+Finally $\rho_R\le\rho+C e_B$. In (1) choose a polynomial power larger than $m+2C\sup_R(Re_B/\log R)$ along a sequence as in (2). This absorbs the displacement and proves (2). In this regime, whenever $T_B\to0$, $(2\rho R-\log(1/T_B))/\log R\to+\infty$. A separate [band-limited argument](band-limited-moment.md) obtains the stronger exponential constant $\rho$ whenever $e_B\to0$, and a matching polynomial factor for the signed relaxation when $e_B$ decreases exponentially.
