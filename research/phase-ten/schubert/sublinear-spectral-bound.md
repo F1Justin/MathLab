@@ -1,4 +1,6 @@
-# All-node signs for at least order $n^{3/4}$ full-height selections
+# All-node signs for at least order $n^{3/5}$ full-height selections
+
+**Theorem.** There are absolute $C,N$ such that $n\ge N$, $m\ge C n^{3/5}$ suffice for all four present grouped coefficients of any specified set of $m$ full-height columns to have the strict outward sign at every positive Jacobi node. All short-column counts and nonnegative weights are allowed. The proof below first establishes a direct contour estimate at exponent $3/4$, then sums the reverse-order residues before estimating them to obtain the exponent $3/5$. Combined with the [fixed-count theorem](many-flags.md), any unbounded-rank sequence of failures must have, after passage to a subsequence, $m\to\infty$ and $m=O(n^{3/5})$.
 
 There are absolute constants $C_*,N$ such that, for $n\ge N$, any specified set of $m\ge C_*n^{3/4}$ labelled columns of height $n-1$ has strictly positive outward quotients in all four present short groups, simultaneously at all positive Jacobi nodes. This includes arbitrary short columns and nonnegative weights. The contribution of each smaller selected subset to the full weighted board is a separate coefficient. For the full-height family the only possible sequence of failing grouped signs at unbounded ranks therefore has, along a subsequence, $m\to\infty$ and $m=O(n^{3/4})$, by the [fixed-count theorem](many-flags.md).
 
@@ -51,4 +53,38 @@ gives $|\partial_q\Phi_S|\le C b^{-5}$ throughout the parameter interval. The re
 
 The [explicit four numerators](positive-density-full-columns.md) give a lower bound $c\tau/b^4$ for the empty group and $c(\tau^3+u^2)/b^4$ for each short group. For the single first and both-short groups this follows directly from their positive expansions. The combined second numerator is concave in $x=r^2$ with its value at $0$ bounded below by an absolute positive constant when $q\ge1/2$ and its value at $1$ at least $2\tau^3$. The linear chord therefore supplies the same lower bound.
 
-The ratio of (1) to any margin is $O(1/(n\tau^4))$. In detail, for $u\le\tau$ we have $b^3\le8\tau^3$ and $h\ge\tau$, and both margin numerators are at least $c\tau^3$. For $u\ge\tau$, $b^3\le8u^3$. Dividing by the short-group numerator costs at most $1/u^2$ and $u\le1$. For the empty group, $u^3\le h$ and $h\ge\tau$. These give $b^3/[h^4(\tau^3+u^2)]$ and $b^3/(h^4\tau)$ both at most $8\tau^{-4}$. Choosing $C_*$ to dominate the absolute constant proves strictness simultaneously for every actual positive node.
+The ratio of (1) to any margin is $O(1/(n\tau^4))$. In detail, for $u\le\tau$ we have $b^3\le8\tau^3$ and $h\ge\tau$, and both margin numerators are at least $c\tau^3$. For $u\ge\tau$, $b^3\le8u^3$. Dividing by the short-group numerator costs at most $1/u^2$ and $u\le1$. For the empty group, $u^3\le h$ and $h\ge\tau$. These give $b^3/[h^4(\tau^3+u^2)]$ and $b^3/(h^4\tau)$ both at most $8\tau^{-4}$. This proves the preliminary exponent $3/4$.
+
+## Summing the reverse-order residues before estimating them
+
+Assume now $n\tau^{5/2}\ge C_1$ for a sufficiently large fixed $C_1$, and $q\ge1/2$ as above. The same $K,J$ satisfy $2(K+5)/n\le n^{-1/2}$ for large $n$, since $K=O(n^{2/5}\log n)$. Thus the tail beyond $K$ of the finite sum and the reverse expansion error through $J-1$ are still $O(n^{-14}/\tau)+O(n^{-15})$.
+
+On the original small contours $|r-\xi|\le C(d+u)$ for each $\xi$ in all the nested disks. Every composition term of length $\ell$ in the recurrence therefore costs at most $CQ(d+u)(Cp/d)^{\ell-1}$, where $Q=1/[d(d+u)]$. Indeed the factor $r-\xi$ is included in the holomorphic function to which the nested Cauchy estimates are applied. Hence the order factor $(Cp/h^2)^p$ in (2) can be replaced by $(Cp/d)^p$. In addition the divided difference for a nonempty mask costs only $C(1+kb)\chi^k$ on these contours. All the nonempty masks satisfy $U_S(1)+D_S(1)=0$ at $r=1$. The contour values obey $|z-1|+|r-1|+|C_\pm-1|\le Cb$, so $|U_SC_\pm+D_S|\le Cb$. In the divided difference of $(U_SC+D_S)C^k$, the linear factor contributes $U_SC_+^k$ and the difference of powers contributes at most $C kb\chi^{k-1}$. On the fixed contours for $r\le1/2$, $b$ stays bounded below, and the same bound follows. All statements in this paragraph include $p=0$, with its order factor equal to one.
+
+Since $d^{-1}=c^{-1}(h^{-1}+u h^{-2})\le C\tau^{-3/2}$, we have $CJ/(nd)\le C/(n\tau^{5/2})\le1/2$ on increasing $C_1$. Thus the sum of the absolute estimates for all $p<J$, with weights $n^{-p}$, costs at most twice the preceding zeroth-order envelope. In replacing the falling weights by the geometric weights at **all** retained orders, use the sharper bound
+\[
+                 0\le q^k-w_k\le \frac{\tau k^2}{L-k}q^{k-1}
+                            \quad(1\le k\le K).
+\]
+It follows by telescoping because $q-\max(0,(L-m-j)/(L-j))\le \tau j/(L-j)$. The geometrically summed error is at most $C\tau/(nbh^4)$ for the empty mask and $C\tau/(nh^4)$ for the short masks: in the latter case the sum of $k^2(1+kb)(q\chi)^k$ is $O(h^{-3}+b h^{-4})=O(b h^{-4})$. Extending the geometric sums at every retained reverse order past $K$ costs $O(b^{-1}h^{-2}e^{-3\tau K/8})$ by the same absolute envelopes.
+
+For each reverse order $p$, the radical polynomial in the geometric sum is exactly the rational function
+\[
+              \sum_{k\ge0}q^k P_{k,S}(z)
+              =-\frac{U_S(z)+qD_S(z)}{2(1-qC_+(z))(1-qC_-(z))}.    \tag{3}
+\]
+This follows by the divided difference of $(U_SC+D_S)/(1-qC)$ on the small contours, where $q\max|C_\pm|<1$. For (3) we can enlarge their radii to $\tilde d=c' b$, with small fixed $c'>0$ and the earlier $c$ chosen smaller as necessary. On the whole union of the enlarged disks $|C_\pm(z)-w|\le C\sqrt{c'}\,b$ relative to the value $w$ of the nearest center (conjugated at $\bar a$), since $u\le b$. At either center $|1-qw|\ge c_3 b$ by the exact denominator identity. Taking $c'$ sufficiently small shows that neither denominator in (3) vanishes anywhere in the enlarged disks. The integral is unchanged by this contour deformation. The bound for (3) is $C b^{-2}$ for the empty group and $C b^{-1}$ for each short mask, since $U_S+qD_S=O(b)$ there by its vanishing at $(q,r,z)=(1,1,1)$. For $r\le1/2$ the original small fixed contours already give these bounds with $b\asymp1$.
+
+The enlarged contour has length $O(b)$, and $Q=O(b^{-2})$ and $|r-\xi|=O(b)$ on its reciprocal pole neighborhoods. Repeating the nested-disk recurrence estimate there gives $|\widehat G_p(1/z)|\le C b^{-2}(C p/b)^p$ at positive orders. The removable $1/r$ at $r=0$ is handled on the fixed parameter disk as before. Consequently the nonconstant reverse orders after summing (3) are bounded by $C/(n b^4)$ for the empty group and $C/(n b^3)$ for the short groups. Here $CJ/(nb)\le C/(n\tau^2)=o(1)$, so $\sum_{p=1}^J(Cp/(nb))^p=O(1/(nb))$. The constant order is the exact free limit.
+
+The change of capacity in the combined group costs only $O(1/n)$ **relative to its margin**. The two $q$ values differ by $O(\tau/n)$. For its second raw mask $J_2(q,1)=5\tau^3$ by the two endpoint formulas $J_1(q,1)=2\tau^3$ and $J_1(q,1)+qJ_2(q,1)=(2+5q)\tau^3$. Since $J_2$ is a polynomial in $q,x$, subtracting its value at $x=1$ gives $|J_2|\le C(\tau^3+u^2)$ and $|\partial_qJ_2|\le C(\tau^2+u^2)$. On the interval between the two $q$ values all $\tau,h,b$ are comparable. The derivative of $|1-qw|^{-4}$ is $O(b^{-5})$. Dividing the resulting absolute error by the combined margin $c(\tau^3+u^2)/b^4$ costs at most
+\[
+            \frac Cn\left(\frac{\tau(\tau^2+u^2)}{\tau^3+u^2}+\frac{\tau}{b}\right)=O(1/n).
+\]
+
+For the empty group the relative geometric and sampling errors are $O(1/(n\tau))$ and $O(b^3/(nh^4))$, respectively. The latter is $O(1/(n\tau^{5/2}))$ since $b\le2\sqrt h$. For each short group the corresponding relative errors are bounded by
+\[
+     \frac{Cb}{n(\tau^3+u^2)}
+       +\frac{C\tau b^4}{nh^4(\tau^3+u^2)}=O(1/(n\tau^2)).
+\]
+For $u\le\tau$ use $b\le2\tau$ and $h\ge\tau$. For $u\ge\tau$ use $b\le2u$, $u^2\le h$ and $h\ge\tau$. The polynomially small discarded tails are negligible even against the smallest margin $c\tau^3$. Choosing $C_1$ large makes every relative error strictly below one. Since $L\le n$, the hypothesis follows from $m\ge C_*n^{3/5}$ for an absolute $C_*$. This proves the theorem.

@@ -1,0 +1,88 @@
+{
+  "results": [
+    {
+      "group": 0,
+      "frequency_bound": 4,
+      "spectral_interval": [
+        "9",
+        "16"
+      ],
+      "cutoff": 23,
+      "gap_degree": 49,
+      "height_floor": 26,
+      "gap_floors": [
+        0,
+        0
+      ],
+      "newton_columns": 1272,
+      "negative_before": 0,
+      "negative_after": 0,
+      "examples": [],
+      "proved": true,
+      "peak_bytes": 27013120
+    },
+    {
+      "group": 1,
+      "frequency_bound": 4,
+      "spectral_interval": [
+        "9",
+        "16"
+      ],
+      "cutoff": 23,
+      "gap_degree": 48,
+      "height_floor": 26,
+      "gap_floors": [
+        0,
+        0
+      ],
+      "newton_columns": 1224,
+      "negative_before": 0,
+      "negative_after": 0,
+      "examples": [],
+      "proved": true,
+      "peak_bytes": 27619328
+    },
+    {
+      "group": 2,
+      "frequency_bound": 4,
+      "spectral_interval": [
+        "9",
+        "16"
+      ],
+      "cutoff": 23,
+      "gap_degree": 48,
+      "height_floor": 26,
+      "gap_floors": [
+        0,
+        0
+      ],
+      "newton_columns": 1224,
+      "negative_before": 0,
+      "negative_after": 0,
+      "examples": [],
+      "proved": true,
+      "peak_bytes": 26492928
+    },
+    {
+      "group": 3,
+      "frequency_bound": 4,
+      "spectral_interval": [
+        "9",
+        "16"
+      ],
+      "cutoff": 23,
+      "gap_degree": 48,
+      "height_floor": 26,
+      "gap_floors": [
+        0,
+        0
+      ],
+      "newton_columns": 1223,
+      "negative_before": 0,
+      "negative_after": 0,
+      "examples": [],
+      "proved": true,
+      "peak_bytes": 26427392
+    }
+  ]
+}

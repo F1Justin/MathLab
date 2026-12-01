@@ -14,7 +14,11 @@
 
 双长列的前三个正 Jacobi 节点已对所有允许秩和高度完成。按 Dyck 路的上步数分层，三个节点分别只需深度 8、13、17 的整数多项式。三长列也在最大节点取得全高度、全秩的四组符号。自由极限中，所有高度在整个中心谱区 $0\le r\le1/2$ 都严格为正。一般第 $i$ 个真实节点只需深度 $12i$ 即可把相对于首层的截断误差压到 $1/60000$ 以下。[最大节点](schubert/dyck-degree-reduction.md) · [第二、三节点及一般深度](schubert/dyck-interior-nodes.md) · [锥的独立复核](verification/dyck-interior-review.md) · [三长列与小秩精确余量](schubert/dyck-many-heights.md) · [自由中心谱](schubert/free-central-certificate.md)
 
-对任意固定 $\delta>0$，若所选满高列数 $m\ge\delta(n-1)$，充分大秩处的全部真实正节点和四种短列组同时严格具有所需符号。这一结论覆盖指定列的混合系数。整板还涉及所有较小子集。[正密度证明](schubert/positive-density-full-columns.md) · [独立审查](verification/full-density-review.md)
+在充分大秩，指定至少 $C\sqrt n$ 条满高列时，四组混合系数在全部真实正节点同时具有严格符号。若指定列占固定正比例，还可把其共同高度改为 $n-1-d$，容许 $d\le c_\delta\sqrt n$。这些是指定子集系数的定理。整板还涉及更小的子集。[满高列数证明](schubert/square-root-full-columns.md) · [独立审查](verification/square-root-full-columns-review.md) · [可增长的共同亏高](schubert/growing-terminal-deficit.md) · [独立审查](verification/growing-terminal-deficit-review.md)
+
+在真实中心谱 $0<r\le1/2$，若 $K\ge30000$ 或 $n\ge220000$，双长列四组混合系数均有严格符号。实际全谱还覆盖 $K\sin\theta\ge10^6$。这两条有效界无须逐个检查高秩节点。[中心谱与明确秩界](schubert/finite-central-cutoff.md) · [中心卷积复核](verification/finite-central-cutoff-review.md) · [高频界](schubert/finite-upper-frequency.md) · [高频界复核](verification/finite-upper-frequency-review.md)
+
+固定上步数 $p\ge1$ 的均匀 Motzkin 游走，其正高度内部时刻总数与从 $[n]$ 均匀选取 $p+1$ 个数的次大值同分布。由此得到满高棋盘的两指标计数矩阵在 $p\ge1$ 上所有子式严格为正。增加任一满高列权时，新旧 Gamma 系数之比随 $p$ 严格增加。还可任意固定满高列权，增加高度一列的总权重，得到同样的严格比较。[次大值定律和严格全正性](schubert/full-columns-total-positivity.md) · [首行短装饰](schubert/first-row-total-positivity.md)
 
 ## WT
 
@@ -44,7 +48,7 @@
 
 固定行的 Gamma 判别式在逆参数上的确切次数为 $L=(d-1)(2(n-1)-(j-1)d)$。在负倒数 $-1/m$ 处有 $d-m$ 个射影根汇于无穷远，排出强制因子 $\prod_{m=1}^{d-2}(1+m\beta)^{d-m-1}$。固定 $m,j$ 后，强制重数对所有充分大 $n$ 恰好达到等号。还有无限族有限行出现额外重数。余下次数给出正临界参数数目及实根区域连通分支的上界。独立整数结式验算同时证明 $2\le j\le5$、次数四至六的 42 行在全部正形状和普通极限均有简单负根。[判别式与共振族](ordered/discriminant-divisors.md) · [精确重数的独立证明](verification/gamma-divisors-review.md) · [42 行结果](verification/gamma-divisors.json)
 
-在 $\kappa=7138\pm10^{-12}$ 的整个闭区间，第 15733 行同时至少有六对互不相同的非实共轭根。分别在闭区间的严格左侧、严格右侧，正参数判别式零点的重数之和都至少为六。六个有理标记上的对数导数差商已足以证明这一点。独立审查直接用对角占优复核了符号。[采样矩阵与两侧重数证明](ordered/sampled-logarithmic-inertia.md) · [全部区间数据](verification/gamma-inertia-15733.json) · [独立审查](verification/gamma-inertia-review.md)
+第 15733 行有至少十八个不同的正临界形状。十八个互不相交的有理盒各有一个横截二重根，其中十个随 $\kappa$ 增大发生实根对离开实轴，八个发生恢复。整个 $\kappa=7138\pm10^{-12}$ 闭区间同时有至少六对不同非实共轭根。结合每次变化的方向，正判别式零点的总重数至少二十四，闭区间严格左侧至少十八，严格右侧至少六。[十八次折叠与计数](ordered/eighteen-folds.md) · [全部有理盒](verification/gamma-fold-family-15733.json) · [六对根的采样证明](ordered/sampled-logarithmic-inertia.md) · [负惯性独立审查](verification/gamma-inertia-review.md)
 
 ## 阈值四的采样不等式
 
@@ -52,7 +56,7 @@
 
 对所有实际标签数，根点 Turán 式还可等价写为一个活动变量的分数幂在指定点的严格凹性。第九行、九个合格标签、普通标记 $-100$ 给出严格反例，排除了以“活动多项式全实根”作为闭合条件。同一反例在整个负活动半轴仍满足所需曲率。阈值四的第 6 至 42 行共 703 个可比较的标签位置，其曲率经精确 Sturm 检查在整条非正实轴为正。阈值二则有纯代数的全阶定理，允许每个单元素块拥有独立的标记概率。[活动曲率](elementary/label-activity.md) · [703 项全半轴回放](verification/full-label-curvature.log) · [独立单元素权与删标签交错](elementary/weighted-singleton-interlacing.md)
 
-每个固定阈值 $j\ge4$、每个固定标签数 $e\ge j-1$ 的相邻实际行最终严格交错。额外的极远根由不重叠标签组的计数多项式的同余截面决定。另有随秩增长的标签区间与强度区间，证明给出了各自的量词与仍需补齐的初始行。[阈值四的极远根位置](elementary/arbitrary-fixed-tags.md) · [全部固定阈值和标签](elementary/fixed-tags-all-thresholds.md) · [随秩增长的标签区间](elementary/growing-tags.md) · [活动曲率的独立复核](verification/label-activity-review.md)
+固定 $j\ge4$，记 $E=e+1$。当 $E^2\log^2(2E)\le c_{j,K}n$、$0<\eta E^{j-1}\le K n^{j-3}$，任意固定 $K$ 下，充分大行的上下两个实际多项式所有根均简单、为负且严格交错。阈值四、普通活动 $\eta=1$ 时，任意固定倍数的 $n^{1/3}$ 个标签均可使用。双边指数 $\exp(Az+D/z)$ 的各同余截面给出临界尺度全部有限位置的根。每个截面的零点简单、为负，相邻截面严格交错。[全行及任意固定密度](elementary/bounded-density-tags.md) · [临界根与截面](elementary/critical-density-edge.md) · [小密度下的全行证明](elementary/mixed-anchor-transfer.md) · [混合截面及小密度传递的独立审查](verification/mixed-anchor-review.md)
 
 ## 第 18420 行 Lean
 

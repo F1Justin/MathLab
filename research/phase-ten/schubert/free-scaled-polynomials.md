@@ -88,7 +88,7 @@ A single fixed rational polynomial sufficient for positivity throughout this str
  \sum_{p=0}^{D} b_{G,p}(H,K)\sigma^p K^{2D-2p}
                     - J K^{2D}/60000\ \ge\ 0.                      \tag{3}
 \]
-Its total degree in the integer gaps \(H-3,K-H\) is at most \(2D+3\) for empty and \(2D+2\) for decorated, and its continuous degree is at most \(D\). The ranks do not occur. Any narrow band \(\sigma_0\le\sigma\le B^2\) may use the same polynomial. For heights \(K<3B\) and at fixed \(B\), only finitely many pairs remain. Equations (1)–(3) supply the polynomial tests; their coefficient signs over the full compact upper triangle remain to be certified.
+Its total degree in the integer gaps \(H-3,K-H\) is at most \(2D+3\) for empty and \(2D+2\) for decorated, and its continuous degree is at most \(D\). The ranks do not occur. Any narrow band \(\sigma_0\le\sigma\le B^2\) may use the same polynomial. For heights \(K<3B\) and at fixed \(B\), only finitely many pairs remain. For \(B=4\), Kanako certified (3) for the empty group throughout \(9\le\sigma\le16,\ 26\le K,\ 3\le H\le K\). All 1,272 Newton columns had nonnegative Bernstein coefficients at \(D=23\) before any degree elevation. This proves the strict free empty sign in this frequency band at every such height. [Exact certificate record](../verification/scaled-four-empty.json)
 
 For (1), the Taylor coefficients of \(A_j(\sqrt{1-s})\) and \(U_{j-1}(\sqrt{1-s})\) are respectively
 \[

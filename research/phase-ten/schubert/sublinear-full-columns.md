@@ -1,6 +1,6 @@
 # A power-saving bound for selected full-height columns
 
-The [angular refinement](sublinear-spectral-bound.md) improves the exponent below to $3/4$ by using the separation and the branch values of the two poles.
+The [angular refinement](sublinear-spectral-bound.md) improves the exponent below to $3/5$ by using the separation and the branch values of the two poles and summing the geometric residues.
 
 There are absolute constants $C_*,N$ such that, at every rank $n\ge N$, every specified set of $m\ge C_*n^{17/18}$ columns of height $n-1$ has strictly positive quotients at every positive Jacobi node in all four present short groups. Short-column counts and independent nonnegative weights are arbitrary. This improves the [positive-density theorem](positive-density-full-columns.md) to an explicit sublinear power. The result concerns the coefficient of the specified set. Together with the [fixed-count theorem](many-flags.md) it confines any unbounded-rank sequence of failures to unbounded $m=O(n^{17/18})$ after passing to a subsequence.
 
