@@ -1,0 +1,14 @@
+{
+  "row": 18421,
+  "threshold": 9,
+  "degree": 2046,
+  "circle_simple_negative_roots": 2046,
+  "dyadic_original_circle_probes": 2045,
+  "proposal_Graeffe_stage": 20,
+  "precision_bits": 6800,
+  "all_real_for_kappa_at_most_2_to_negative_power": 4032,
+  "last_worst_dyadic_probe": [
+    49927246631174607,
+    -60
+  ]
+}

@@ -1,0 +1,31 @@
+kanako_before {"available": 8929177600, "swap_free": 241664, "memory_stall_10s": 0.0, "disk_free": 3269311279104}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+proposal complete, seconds 9.42
+integer verification complete, seconds 11.72
+{
+  "row": 18420,
+  "threshold": 9,
+  "mark": [
+    -60293,
+    125000
+  ],
+  "polynomial_coefficients": 18421,
+  "coefficient_scale_bits": 3750,
+  "exponent_scale_bits": 7700,
+  "polynomial_total_magnitude_bits": 118745462,
+  "max_coefficient_bits": 7040,
+  "jet_common_denominator_exponent": 19150,
+  "exponent_norm_integer_bound": 5819,
+  "long_series_norm_bound": 4411,
+  "amplification_power_of_two": 6839,
+  "geometric_blocks": 79,
+  "exact_residual_numerator_bits": 7727,
+  "jet_relative_error_bits": [
+    162,
+    163,
+    170
+  ],
+  "laguerre_ratio_upper_millionths": 38162,
+  "p_and_h_negative": true
+}
+peak_bytes 876740608

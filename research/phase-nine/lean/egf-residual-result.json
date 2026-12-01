@@ -1,0 +1,26 @@
+{
+  "row": 18420,
+  "threshold": 9,
+  "mark": [
+    -60293,
+    125000
+  ],
+  "polynomial_coefficients": 18421,
+  "coefficient_scale_bits": 3750,
+  "exponent_scale_bits": 7700,
+  "polynomial_total_magnitude_bits": 118745462,
+  "max_coefficient_bits": 7040,
+  "jet_common_denominator_exponent": 19150,
+  "exponent_norm_integer_bound": 5819,
+  "long_series_norm_bound": 4411,
+  "amplification_power_of_two": 6839,
+  "geometric_blocks": 79,
+  "exact_residual_numerator_bits": 7727,
+  "jet_relative_error_bits": [
+    162,
+    163,
+    170
+  ],
+  "laguerre_ratio_upper_millionths": 38162,
+  "p_and_h_negative": true
+}

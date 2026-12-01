@@ -1,0 +1,35 @@
+{
+  "circle": {
+    "rows": 440,
+    "ordered_shift_pairs": 2575,
+    "thresholds": [
+      2,
+      11
+    ],
+    "row_range": [
+      1,
+      44
+    ],
+    "isolation_precision": "1/10^12",
+    "strong_mixing_exponent": 2339008645
+  },
+  "fourier": {
+    "arb_version": "0.9.0",
+    "angular_subintervals": 8192,
+    "precision": 160,
+    "scale_denominator": 1000000000000,
+    "kernel_range_scaled": [
+      -466367788573,
+      1248040439459
+    ],
+    "centered_upper_scaled": -4701695,
+    "uncentered_supnorm_majorant_scaled": [
+      5427923228,
+      5427923229
+    ],
+    "separate_frequency_majorant_scaled": [
+      5427920588,
+      5427920589
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "lean": "4.35.0",
+  "ordinary_segmented_kernel_replays": [
+    {
+      "target": 48,
+      "precision": 8,
+      "block": 12,
+      "source_bytes": 9683,
+      "sha256": "3cdfb344e6192ecde510e06d8b805bd04209a1382175e754989e7db6c65994be",
+      "elapsed_seconds": 12.15,
+      "cpu_seconds": 5.42,
+      "axiom_output": [
+        "'MathLab.PhaseNine.RowReplay.certified_row' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MathLab.PhaseNine.RowReplay.terminal_boxes' does not depend on any axioms"
+      ]
+    },
+    {
+      "target": 256,
+      "precision": 128,
+      "block": 32,
+      "source_bytes": 763438,
+      "sha256": "7d6570dcfbb3a09b20faf0e92e1086e5625cfb92ab93f9c20bd92bbdb6b92f68",
+      "elapsed_seconds": 104.88,
+      "cpu_seconds": 92.7,
+      "axiom_output": [
+        "'MathLab.PhaseNine.RowReplay.certified_row' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'MathLab.PhaseNine.RowReplay.terminal_boxes' does not depend on any axioms"
+      ]
+    }
+  ],
+  "guarded_packet_kernel_equalities": [
+    {
+      "target": 256,
+      "precision": 128,
+      "source_bytes": 7409,
+      "sha256": "cd115968f4dd3a778988658de087848d37f26b0c99fe0919f55194b43daab177",
+      "elapsed_seconds": 5.93,
+      "cpu_seconds": 4.71
+    },
+    {
+      "target": 512,
+      "precision": 192,
+      "source_bytes": 22941,
+      "sha256": "6bf21798cab4b506aef5d3e0de014e1a7bc2a9541fe1432a3d08d55aa2ad5ac6",
+      "elapsed_seconds": 31.44,
+      "cpu_seconds": 26.81
+    }
+  ],
+  "guarded_packet_axioms": "'MathLab.PhaseNine.PackedReplay.guarded_packet' depends on axioms: [propext, Quot.sound]",
+  "explicit_row_18420_precision_3600": {
+    "noninitial_cells": 18861057,
+    "total_endpoint_bitlength": 243515673038,
+    "maximum_endpoint_bitlength": 7775
+  },
+  "measurement": "Two separate integer endpoints per valid coefficient. GMP mpz_sizeinbase(0,2) counts a zero as one bit; the total describes the uncompressed explicit representation."
+}

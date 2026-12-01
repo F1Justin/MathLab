@@ -1,0 +1,9 @@
+{
+  "mask_and_end_shift_cases": 92,
+  "exact_deleted_empty_rows": 18,
+  "checked_beta_margins": 80,
+  "beta_binomial_adjacent_ratios": 3160,
+  "parity_mass_cutoffs": 79,
+  "rational_sine_bounds": 600,
+  "status": "all identities verified"
+}

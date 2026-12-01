@@ -1,0 +1,9 @@
+# Independent analytic check of the flat-shoulder WT window
+
+I checked the [construction](../wt/flat-shoulder.md) from the cutoff through the complete-table estimate.
+
+For \(y=|x|/R\le a\), either deleted leg forces \(|t|+|x-t|\ge2aR-|x|\). For \(y\ge a\) the retained integrand has cost at least \(|x|\). Applying the weighted \(L^2\) estimate to the appropriate domain gives the stated joined lower bound even after dividing by the squared cutoff mass. On \(y\le 1-\eta\), both cutoff indicators eventually equal one for every fixed bounded set of integration variables, uniformly in \(x\). The common majorant \(|W(t)|e^{\lambda|t|}\) and positivity of the real Laplace transform give the uniform positive mixed term. When \(a\le y\le2a\), the required exponent gap follows from \(\phi(a)=0\) and \(\lambda<\rho\).
+
+On \(1-\eta\le y\le1+a\), the centered integration interval of length two stays within both supports for large \(R\). The repair square divided by the absolute mixed-term bound grows at least as \(cZ_R^{-1}\exp\{R[D(1-\eta)-\gamma]\}\), uniformly on the band. The interval \(a\in(\gamma/\rho,1/2)\), the slope \(\lambda\in(2\gamma,\rho)\), and sufficiently small \(\delta,\eta>0\) meet all strict inequalities simultaneously. Beyond \(1+a\) both terms involving the hard cutoff vanish.
+
+The pre-smoothing \(L^1,L^2\) errors are \(O(e^{-\gamma R})\). The earlier smoothing and dilation argument preserves the positive autocorrelation and consumes less than the two units of support reserved in \(R=r-2\). The [two-cover bound](../wt/feasible-windows.md) with \(q=\lceil\gamma r/\log2\rceil\) gives the stated \(O(r e^{-\gamma r})\) cost and declared radius. This audit covers each fixed \(\gamma<\rho/2\). The constants may depend on \(\gamma\). It uses the inherited tail and table lemmas and contains no additional machine computation.

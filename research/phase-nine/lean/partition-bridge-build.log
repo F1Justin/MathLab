@@ -1,0 +1,5 @@
+'MathLab.PhaseNine.Partitions.blockFiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Partitions.large_branch_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Partitions.labelled_set_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Partitions.binomial_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Partitions.executable_labelled_counts' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,45 @@
+{
+  "mode": "original-row root census",
+  "n": 18420,
+  "j": 9,
+  "shape": 1000000,
+  "degree": 2046,
+  "precision_bits": 7400,
+  "interior_dyadics": 2031,
+  "simple_negative_roots": 2032,
+  "simple_nonreal_pairs": 7,
+  "upper_half_plane_centers": [
+    [
+      -4954029410821,
+      702720561
+    ],
+    [
+      -4899769821431,
+      548133019
+    ],
+    [
+      -4884156882318,
+      2103268517
+    ],
+    [
+      -4868602761502,
+      1753801621
+    ],
+    [
+      -4815570018571,
+      1280786150
+    ],
+    [
+      -4800298434556,
+      1988310467
+    ],
+    [
+      -4785102674913,
+      1113648119
+    ]
+  ],
+  "complex_center_denominator": 10000000000000,
+  "complex_radius_units": 10,
+  "min_relative_coefficient_bits": 7382,
+  "regenerated_coefficients": true
+}

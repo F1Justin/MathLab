@@ -1,0 +1,7 @@
+'MathLab.PhaseNine.Packed.select_lanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Packed.index_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Packed.outward_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Packed.digit_pack' depends on axioms: [propext, Quot.sound]
+'MathLab.PhaseNine.Packed.rounded_packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Packed.guarded_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Packed.nine_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]

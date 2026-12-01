@@ -1,0 +1,8 @@
+{
+  "roots": 50,
+  "panels": 517696,
+  "mesh": "1/128",
+  "bits": 144,
+  "method": "midpoint and chord error",
+  "certified_strict_lower_bound": "L(T)>T/8 for 0<T<=c"
+}

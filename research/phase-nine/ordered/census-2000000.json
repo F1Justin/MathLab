@@ -1,0 +1,29 @@
+{
+  "mode": "original-row root census",
+  "n": 18420,
+  "j": 9,
+  "shape": 2000000,
+  "degree": 2046,
+  "precision_bits": 7400,
+  "interior_dyadics": 2039,
+  "simple_negative_roots": 2040,
+  "simple_nonreal_pairs": 3,
+  "upper_half_plane_centers": [
+    [
+      -4895999323886,
+      1231873552
+    ],
+    [
+      -4880406860788,
+      787988201
+    ],
+    [
+      -4811830143001,
+      1411556375
+    ]
+  ],
+  "complex_center_denominator": 10000000000000,
+  "complex_radius_units": 10,
+  "min_relative_coefficient_bits": 7383,
+  "regenerated_coefficients": true
+}
