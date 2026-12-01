@@ -1,0 +1,10 @@
+{
+  "n": 48,
+  "cutoff": 9,
+  "shape": "7138",
+  "bits": 512,
+  "degree": 5,
+  "worst_relative_bits": 496,
+  "independent_comparison": "all translated coefficients overlap",
+  "seconds": 0.016
+}

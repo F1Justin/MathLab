@@ -1,0 +1,92 @@
+kanako_before {"available": 9001525248, "swap_free": 176128, "memory_stall_10s": 0.0, "disk_free": 3266139680768}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+MultiplierChecks 0.19 seconds 'MathLab.PhaseTen.Input.tail_start' does not depend on any axioms
+InputCheck0 0.17 seconds 'MathLab.PhaseTen.Packets.inRange0' does not depend on any axioms
+InputCheck1 0.2 seconds 'MathLab.PhaseTen.Packets.inRange1' does not depend on any axioms
+InputCheck2 0.2 seconds 'MathLab.PhaseTen.Packets.inRange2' does not depend on any axioms
+InputCheck3 0.19 seconds 'MathLab.PhaseTen.Packets.inRange3' does not depend on any axioms
+InputCheck4 0.22 seconds 'MathLab.PhaseTen.Packets.inRange4' does not depend on any axioms
+InputCheck5 0.21 seconds 'MathLab.PhaseTen.Packets.inRange5' does not depend on any axioms
+InputCheck6 0.21 seconds 'MathLab.PhaseTen.Packets.inRange6' does not depend on any axioms
+InputCheck7 0.19 seconds 'MathLab.PhaseTen.Packets.inRange7' does not depend on any axioms
+InputCheck8 0.21 seconds 'MathLab.PhaseTen.Packets.inRange8' does not depend on any axioms
+InputCheck9 0.23 seconds 'MathLab.PhaseTen.Packets.inRange9' does not depend on any axioms
+InputCheck10 0.26 seconds 'MathLab.PhaseTen.Packets.inRange10' does not depend on any axioms
+InputCheck11 0.24 seconds 'MathLab.PhaseTen.Packets.inRange11' does not depend on any axioms
+InputCheck12 0.24 seconds 'MathLab.PhaseTen.Packets.inRange12' does not depend on any axioms
+InputCheck13 0.23 seconds 'MathLab.PhaseTen.Packets.inRange13' does not depend on any axioms
+InputCheck14 0.21 seconds 'MathLab.PhaseTen.Packets.inRange14' does not depend on any axioms
+InputCheck15 0.2 seconds 'MathLab.PhaseTen.Packets.inRange15' does not depend on any axioms
+InputCheck16 0.2 seconds 'MathLab.PhaseTen.Packets.inRange16' does not depend on any axioms
+InputCheck17 0.25 seconds 'MathLab.PhaseTen.Packets.inRange17' does not depend on any axioms
+InputCheck18 0.21 seconds 'MathLab.PhaseTen.Packets.inRange18' does not depend on any axioms
+InputCheck19 0.21 seconds 'MathLab.PhaseTen.Packets.inRange19' does not depend on any axioms
+InputCheck20 0.21 seconds 'MathLab.PhaseTen.Packets.inRange20' does not depend on any axioms
+InputCheck21 0.19 seconds 'MathLab.PhaseTen.Packets.inRange21' does not depend on any axioms
+InputCheck22 0.19 seconds 'MathLab.PhaseTen.Packets.inRange22' does not depend on any axioms
+Check144 3.6 seconds 'MathLab.PhaseTen.Packets.checked144' depends on axioms: [propext]
+Check145 3.52 seconds 'MathLab.PhaseTen.Packets.checked145' depends on axioms: [propext]
+Check146 3.7 seconds 'MathLab.PhaseTen.Packets.checked146' depends on axioms: [propext]
+Check147 3.63 seconds 'MathLab.PhaseTen.Packets.checked147' depends on axioms: [propext]
+Check148 3.63 seconds 'MathLab.PhaseTen.Packets.checked148' depends on axioms: [propext]
+Check149 3.39 seconds 'MathLab.PhaseTen.Packets.checked149' depends on axioms: [propext]
+Check150 3.58 seconds 'MathLab.PhaseTen.Packets.checked150' depends on axioms: [propext]
+Check151 3.55 seconds 'MathLab.PhaseTen.Packets.checked151' depends on axioms: [propext]
+Check152 3.52 seconds 'MathLab.PhaseTen.Packets.checked152' depends on axioms: [propext]
+Check153 3.71 seconds 'MathLab.PhaseTen.Packets.checked153' depends on axioms: [propext]
+Check154 3.52 seconds 'MathLab.PhaseTen.Packets.checked154' depends on axioms: [propext]
+Check155 3.44 seconds 'MathLab.PhaseTen.Packets.checked155' depends on axioms: [propext]
+Check156 3.48 seconds 'MathLab.PhaseTen.Packets.checked156' depends on axioms: [propext]
+Check157 3.52 seconds 'MathLab.PhaseTen.Packets.checked157' depends on axioms: [propext]
+Check158 3.63 seconds 'MathLab.PhaseTen.Packets.checked158' depends on axioms: [propext]
+Check159 3.48 seconds 'MathLab.PhaseTen.Packets.checked159' depends on axioms: [propext]
+Check160 3.45 seconds 'MathLab.PhaseTen.Packets.checked160' depends on axioms: [propext]
+Check161 3.76 seconds 'MathLab.PhaseTen.Packets.checked161' depends on axioms: [propext]
+Check162 3.54 seconds 'MathLab.PhaseTen.Packets.checked162' depends on axioms: [propext]
+Check163 3.52 seconds 'MathLab.PhaseTen.Packets.checked163' depends on axioms: [propext]
+Check164 3.51 seconds 'MathLab.PhaseTen.Packets.checked164' depends on axioms: [propext]
+Check165 3.48 seconds 'MathLab.PhaseTen.Packets.checked165' depends on axioms: [propext]
+Check166 3.64 seconds 'MathLab.PhaseTen.Packets.checked166' depends on axioms: [propext]
+Check167 3.52 seconds 'MathLab.PhaseTen.Packets.checked167' depends on axioms: [propext]
+Check168 3.49 seconds 'MathLab.PhaseTen.Packets.checked168' depends on axioms: [propext]
+Check169 3.49 seconds 'MathLab.PhaseTen.Packets.checked169' depends on axioms: [propext]
+Check170 3.53 seconds 'MathLab.PhaseTen.Packets.checked170' depends on axioms: [propext]
+Check171 3.45 seconds 'MathLab.PhaseTen.Packets.checked171' depends on axioms: [propext]
+Check172 3.46 seconds 'MathLab.PhaseTen.Packets.checked172' depends on axioms: [propext]
+Check173 3.52 seconds 'MathLab.PhaseTen.Packets.checked173' depends on axioms: [propext]
+Check174 3.55 seconds 'MathLab.PhaseTen.Packets.checked174' depends on axioms: [propext]
+Check175 3.68 seconds 'MathLab.PhaseTen.Packets.checked175' depends on axioms: [propext]
+Check176 3.56 seconds 'MathLab.PhaseTen.Packets.checked176' depends on axioms: [propext]
+Check177 3.72 seconds 'MathLab.PhaseTen.Packets.checked177' depends on axioms: [propext]
+Check178 3.5 seconds 'MathLab.PhaseTen.Packets.checked178' depends on axioms: [propext]
+Check179 3.5 seconds 'MathLab.PhaseTen.Packets.checked179' depends on axioms: [propext]
+Check180 3.67 seconds 'MathLab.PhaseTen.Packets.checked180' depends on axioms: [propext]
+Check181 3.46 seconds 'MathLab.PhaseTen.Packets.checked181' depends on axioms: [propext]
+Check182 3.45 seconds 'MathLab.PhaseTen.Packets.checked182' depends on axioms: [propext]
+Check183 3.71 seconds 'MathLab.PhaseTen.Packets.checked183' depends on axioms: [propext]
+Check184 3.48 seconds 'MathLab.PhaseTen.Packets.checked184' depends on axioms: [propext]
+Check185 3.57 seconds 'MathLab.PhaseTen.Packets.checked185' depends on axioms: [propext]
+Check186 3.49 seconds 'MathLab.PhaseTen.Packets.checked186' depends on axioms: [propext]
+Check187 3.54 seconds 'MathLab.PhaseTen.Packets.checked187' depends on axioms: [propext]
+Check188 3.5 seconds 'MathLab.PhaseTen.Packets.checked188' depends on axioms: [propext]
+Check189 3.53 seconds 'MathLab.PhaseTen.Packets.checked189' depends on axioms: [propext]
+Check190 3.45 seconds 'MathLab.PhaseTen.Packets.checked190' depends on axioms: [propext]
+Check191 3.52 seconds 'MathLab.PhaseTen.Packets.checked191' depends on axioms: [propext]
+Check192 3.59 seconds 'MathLab.PhaseTen.Packets.checked192' depends on axioms: [propext]
+Check193 3.59 seconds 'MathLab.PhaseTen.Packets.checked193' depends on axioms: [propext]
+Check194 3.59 seconds 'MathLab.PhaseTen.Packets.checked194' depends on axioms: [propext]
+Check195 3.64 seconds 'MathLab.PhaseTen.Packets.checked195' depends on axioms: [propext]
+Check196 3.52 seconds 'MathLab.PhaseTen.Packets.checked196' depends on axioms: [propext]
+Check197 3.7 seconds 'MathLab.PhaseTen.Packets.checked197' depends on axioms: [propext]
+Check198 3.51 seconds 'MathLab.PhaseTen.Packets.checked198' depends on axioms: [propext]
+Check199 3.44 seconds 'MathLab.PhaseTen.Packets.checked199' depends on axioms: [propext]
+Check200 3.64 seconds 'MathLab.PhaseTen.Packets.checked200' depends on axioms: [propext]
+Check201 3.51 seconds 'MathLab.PhaseTen.Packets.checked201' depends on axioms: [propext]
+Check202 3.5 seconds 'MathLab.PhaseTen.Packets.checked202' depends on axioms: [propext]
+Check203 3.45 seconds 'MathLab.PhaseTen.Packets.checked203' depends on axioms: [propext]
+Check204 3.49 seconds 'MathLab.PhaseTen.Packets.checked204' depends on axioms: [propext]
+Check205 3.63 seconds 'MathLab.PhaseTen.Packets.checked205' depends on axioms: [propext]
+Check206 3.56 seconds 'MathLab.PhaseTen.Packets.checked206' depends on axioms: [propext]
+Check207 3.46 seconds 'MathLab.PhaseTen.Packets.checked207' depends on axioms: [propext]
+peak_bytes 1610862592

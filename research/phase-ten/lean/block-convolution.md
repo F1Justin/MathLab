@@ -1,0 +1,13 @@
+# The coefficients represented by two adjacent packet diagonals
+
+For block width \(L\), define \(A_h(T)=\sum_{r<L}a_{hL+r}T^r\), \(X_h(T)=\sum_{r<L}x_{hL+r}T^r\) and \(D_b(T)=\sum_{h=0}^b A_h(T)X_{b-h}(T)\). Put \(D_{-1}=0\). For \(0\le j<L\) the exact identity is
+\[
+    [T^{bL+j}](A X)=[T^j]D_b+[T^{L+j}]D_{b-1}.
+\]
+An index \(hL+r\) with \(r\le j\) pairs with \((b-h)L+(j-r)\). If \(r>j\), its partner is \((b-h-1)L+(L+j-r)\), and this case necessarily has \(h<b\). These two range decompositions prove the identity over an arbitrary semiring without changing the order of a coefficient product. Equivalently the ordinary coefficient is the central lane \(L+j\) of \(T^L D_b+D_{b-1}\). [Block coefficient and polynomial theorems](BlockConvolution.lean)
+
+For an exclusive end index \(N\), the checker's bound \(j<\min(L,N-bL)\) is equivalent to \(j<L\) and \(bL+j<N\). Replacing both inputs by their zero-padded prefixes through \(N-1\) preserves the target. A multiplier supported before \(HL\) reduces the diagonal to \(0\le h<\min(b+1,H)\). In particular the first block has an empty previous diagonal, while a last block of fewer than 64 coefficients uses precisely its valid lanes.
+
+For a stored list \(v_0,\dots,v_{k-1}\), its Horner polynomial evaluates at the packet radix \(Q=2^{15104}\) to the signed integer produced by the existing \(\mathrm{encode}\). Multiplication and finite sums commute with this evaluation. Therefore the integer \(Q^L d_b+d_{b-1}\) is the value at \(Q\) of \(T^LD_b+D_{b-1}\), with exactly the multiplier cutoff above. The actual packet pitch is \(Q^{64}\). Reading lane \(n\bmod L\) in block \(\lfloor n/L\rfloor\), with a zero default, defines both global input tapes directly. The stored-family theorem needs only a width bound for each packet and empty multiplier packets after the cutoff. Whether a central signed coefficient has the indicated sign is a distinct digit-decoding assertion. [Packet evaluation and central-lane theorems](BlockPacketEvaluation.lean) · [Integer checker](ConvolutionPackets.lean) · [Kernel input emitter](kernel_packets.py)
+
+Both product diagonals have zero coefficients from \(2L\) onward. Their shifted sum therefore has no coefficient from \(3L\) onward. The list of its first \(3L\) coefficients reconstructs exactly that polynomial, and its signed radix fold equals the polynomial evaluation. For a general integer polynomial \(P\), reconstruction from \(N\) lanes is equivalent to all coefficients from \(N\) onward vanishing. This supplies the finite-list representation used by the digit checker. [Coefficient-list equivalence and the central entry](PacketCoefficientList.lean)

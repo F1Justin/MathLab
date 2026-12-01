@@ -1,0 +1,24 @@
+{
+  "row": 15733,
+  "cutoff": 9,
+  "shape": "7031472054275572441/1000000000000000",
+  "shape_radius": "1/100000000",
+  "mark": "-627851051/1000000000",
+  "radius": "212/25",
+  "outer": "7109/800",
+  "bits": 144,
+  "outer_bound": "harmonic real-part maximum",
+  "points": 16384,
+  "retained_half_nodes": 896,
+  "discarded_half_nodes": 7297,
+  "shift": 1699,
+  "center": -716,
+  "base_alias_upper": "[5.78902139801291559266007057617161788958324e-178 +/- 4.60e-220]",
+  "discard_base": "2^-84",
+  "centered_values": [
+    "[-8.7e-9 +/- 6.70e-11]",
+    "[2e-7 +/- 6.67e-8]",
+    "[-0.133 +/- 1.51e-4]"
+  ],
+  "centered_laguerre_ratio": "[+/- 4.63e-5]"
+}

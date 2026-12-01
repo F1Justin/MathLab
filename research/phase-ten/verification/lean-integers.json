@@ -1,0 +1,15 @@
+{
+  "row": 18420,
+  "cutoff": 1450,
+  "radix_bits": 15104,
+  "max_defect_bits": 7715,
+  "minimum_slack_floor_log2": 7750,
+  "proposal_max_bits": 7040,
+  "radius_max_bits": 6884,
+  "terminal_relative_error_bits": [
+    127,
+    114,
+    107
+  ],
+  "ratio_ceiling_millionths": 38162
+}

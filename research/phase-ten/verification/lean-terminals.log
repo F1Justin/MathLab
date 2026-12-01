@@ -1,0 +1,153 @@
+kanako_before {"available": 9047191552, "swap_free": 155648, "memory_stall_10s": 0.0, "disk_free": 3268947562496}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+EndpointPackets 0.18 seconds 
+LongWord0 0.14 seconds 
+Square0 0.58 seconds 'MathLab.PhaseTen.Packets.square0' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet0 0.13 seconds 
+LongWord1 0.13 seconds 
+Square1 0.78 seconds 'MathLab.PhaseTen.Packets.square1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet1 0.14 seconds 
+LongWord2 0.13 seconds 
+Square2 0.73 seconds 'MathLab.PhaseTen.Packets.square2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet2 0.14 seconds 
+LongWord3 0.13 seconds 
+Square3 0.75 seconds 'MathLab.PhaseTen.Packets.square3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet3 0.13 seconds 
+LongWord4 0.13 seconds 
+Square4 0.81 seconds 'MathLab.PhaseTen.Packets.square4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet4 0.14 seconds 
+LongWord5 0.13 seconds 
+Square5 0.78 seconds 'MathLab.PhaseTen.Packets.square5' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet5 0.14 seconds 
+LongWord6 0.13 seconds 
+Square6 0.81 seconds 'MathLab.PhaseTen.Packets.square6' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet6 0.13 seconds 
+LongWord7 0.13 seconds 
+Square7 0.82 seconds 'MathLab.PhaseTen.Packets.square7' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet7 0.14 seconds 
+LongWord8 0.13 seconds 
+Square8 0.84 seconds 'MathLab.PhaseTen.Packets.square8' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet8 0.14 seconds 
+LongWord9 0.13 seconds 
+Square9 0.88 seconds 'MathLab.PhaseTen.Packets.square9' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet9 0.15 seconds 
+LongWord10 0.16 seconds 
+Square10 1.0 seconds 'MathLab.PhaseTen.Packets.square10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet10 0.14 seconds 
+LongWord11 0.14 seconds 
+Square11 0.93 seconds 'MathLab.PhaseTen.Packets.square11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet11 0.13 seconds 
+LongWord12 0.14 seconds 
+Square12 0.91 seconds 'MathLab.PhaseTen.Packets.square12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet12 0.14 seconds 
+LongWord13 0.13 seconds 
+Square13 0.94 seconds 'MathLab.PhaseTen.Packets.square13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet13 0.13 seconds 
+LongWord14 0.13 seconds 
+Square14 0.99 seconds 'MathLab.PhaseTen.Packets.square14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet14 0.13 seconds 
+LongWord15 0.13 seconds 
+Square15 0.96 seconds 'MathLab.PhaseTen.Packets.square15' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet15 0.16 seconds 
+LongWord16 0.14 seconds 
+Square16 0.97 seconds 'MathLab.PhaseTen.Packets.square16' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet16 0.14 seconds 
+LongWord17 0.13 seconds 
+Square17 0.98 seconds 'MathLab.PhaseTen.Packets.square17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet17 0.14 seconds 
+LongWord18 0.13 seconds 
+Square18 1.01 seconds 'MathLab.PhaseTen.Packets.square18' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet18 0.14 seconds 
+LongWord19 0.14 seconds 
+Square19 1.11 seconds 'MathLab.PhaseTen.Packets.square19' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet19 0.24 seconds 
+LongWord20 0.15 seconds 
+Square20 1.06 seconds 'MathLab.PhaseTen.Packets.square20' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet20 0.13 seconds 
+LongWord21 0.13 seconds 
+Square21 1.03 seconds 'MathLab.PhaseTen.Packets.square21' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet21 0.14 seconds 
+LongWord22 0.14 seconds 
+Square22 1.0 seconds 'MathLab.PhaseTen.Packets.square22' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet22 0.13 seconds 
+Square23 0.96 seconds 'MathLab.PhaseTen.Packets.square23' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet23 0.13 seconds 
+Square24 0.95 seconds 'MathLab.PhaseTen.Packets.square24' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet24 0.13 seconds 
+Square25 0.88 seconds 'MathLab.PhaseTen.Packets.square25' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet25 0.13 seconds 
+Square26 0.84 seconds 'MathLab.PhaseTen.Packets.square26' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet26 0.13 seconds 
+Square27 0.8 seconds 'MathLab.PhaseTen.Packets.square27' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet27 0.13 seconds 
+Square28 0.77 seconds 'MathLab.PhaseTen.Packets.square28' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet28 0.13 seconds 
+Square29 0.73 seconds 'MathLab.PhaseTen.Packets.square29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet29 0.13 seconds 
+Square30 0.68 seconds 'MathLab.PhaseTen.Packets.square30' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet30 0.13 seconds 
+Square31 0.64 seconds 'MathLab.PhaseTen.Packets.square31' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet31 0.14 seconds 
+Square32 0.61 seconds 'MathLab.PhaseTen.Packets.square32' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet32 0.14 seconds 
+Square33 0.57 seconds 'MathLab.PhaseTen.Packets.square33' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet33 0.14 seconds 
+Square34 0.59 seconds 'MathLab.PhaseTen.Packets.square34' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet34 0.13 seconds 
+Square35 0.51 seconds 'MathLab.PhaseTen.Packets.square35' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet35 0.15 seconds 
+Square36 0.5 seconds 'MathLab.PhaseTen.Packets.square36' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet36 0.15 seconds 
+Square37 0.43 seconds 'MathLab.PhaseTen.Packets.square37' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet37 0.14 seconds 
+Square38 0.4 seconds 'MathLab.PhaseTen.Packets.square38' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet38 0.13 seconds 
+Square39 0.35 seconds 'MathLab.PhaseTen.Packets.square39' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet39 0.14 seconds 
+Square40 0.32 seconds 'MathLab.PhaseTen.Packets.square40' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet40 0.14 seconds 
+Square41 0.26 seconds 'MathLab.PhaseTen.Packets.square41' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet41 0.13 seconds 
+Square42 0.21 seconds 'MathLab.PhaseTen.Packets.square42' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet42 0.14 seconds 
+Square43 0.18 seconds 'MathLab.PhaseTen.Packets.square43' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet43 0.14 seconds 
+Square44 0.16 seconds 'MathLab.PhaseTen.Packets.square44' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet44 0.13 seconds 
+Square45 0.17 seconds 'MathLab.PhaseTen.Packets.square45' depends on axioms: [propext, Classical.choice, Quot.sound]
+Jet45 0.14 seconds 
+Row18420Terminal 1.11 seconds 'MathLab.PhaseTen.Packets.terminal18420' depends on axioms: [propext]
+Check48 3.26 seconds 'MathLab.PhaseTen.Packets.checked48' depends on axioms: [propext]
+Check49 3.11 seconds 'MathLab.PhaseTen.Packets.checked49' depends on axioms: [propext]
+Check50 3.19 seconds 'MathLab.PhaseTen.Packets.checked50' depends on axioms: [propext]
+Check51 3.29 seconds 'MathLab.PhaseTen.Packets.checked51' depends on axioms: [propext]
+Check52 3.12 seconds 'MathLab.PhaseTen.Packets.checked52' depends on axioms: [propext]
+Check53 3.12 seconds 'MathLab.PhaseTen.Packets.checked53' depends on axioms: [propext]
+Check54 3.17 seconds 'MathLab.PhaseTen.Packets.checked54' depends on axioms: [propext]
+Check55 3.14 seconds 'MathLab.PhaseTen.Packets.checked55' depends on axioms: [propext]
+Check56 3.25 seconds 'MathLab.PhaseTen.Packets.checked56' depends on axioms: [propext]
+Check57 3.25 seconds 'MathLab.PhaseTen.Packets.checked57' depends on axioms: [propext]
+Check58 3.11 seconds 'MathLab.PhaseTen.Packets.checked58' depends on axioms: [propext]
+Check59 3.25 seconds 'MathLab.PhaseTen.Packets.checked59' depends on axioms: [propext]
+Check60 3.1 seconds 'MathLab.PhaseTen.Packets.checked60' depends on axioms: [propext]
+Check61 3.15 seconds 'MathLab.PhaseTen.Packets.checked61' depends on axioms: [propext]
+Check62 3.24 seconds 'MathLab.PhaseTen.Packets.checked62' depends on axioms: [propext]
+Check63 3.14 seconds 'MathLab.PhaseTen.Packets.checked63' depends on axioms: [propext]
+Check64 3.13 seconds 'MathLab.PhaseTen.Packets.checked64' depends on axioms: [propext]
+Check65 3.16 seconds 'MathLab.PhaseTen.Packets.checked65' depends on axioms: [propext]
+Check66 3.13 seconds 'MathLab.PhaseTen.Packets.checked66' depends on axioms: [propext]
+Check67 3.18 seconds 'MathLab.PhaseTen.Packets.checked67' depends on axioms: [propext]
+Check68 3.37 seconds 'MathLab.PhaseTen.Packets.checked68' depends on axioms: [propext]
+Check69 3.27 seconds 'MathLab.PhaseTen.Packets.checked69' depends on axioms: [propext]
+Check70 3.13 seconds 'MathLab.PhaseTen.Packets.checked70' depends on axioms: [propext]
+Check71 3.15 seconds 'MathLab.PhaseTen.Packets.checked71' depends on axioms: [propext]
+Check72 3.14 seconds 'MathLab.PhaseTen.Packets.checked72' depends on axioms: [propext]
+Check73 3.23 seconds 'MathLab.PhaseTen.Packets.checked73' depends on axioms: [propext]
+Check74 3.24 seconds 'MathLab.PhaseTen.Packets.checked74' depends on axioms: [propext]
+Check75 3.15 seconds 'MathLab.PhaseTen.Packets.checked75' depends on axioms: [propext]
+Check76 3.28 seconds 'MathLab.PhaseTen.Packets.checked76' depends on axioms: [propext]
+Check77 3.18 seconds 'MathLab.PhaseTen.Packets.checked77' depends on axioms: [propext]
+Check78 3.2 seconds 'MathLab.PhaseTen.Packets.checked78' depends on axioms: [propext]
+Check79 3.21 seconds 'MathLab.PhaseTen.Packets.checked79' depends on axioms: [propext]
+peak_bytes 1612701696
