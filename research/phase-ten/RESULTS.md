@@ -12,6 +12,8 @@
 
 自由极限中的双截断量现在有固定长度的端点公式。它在全部高度、所有角度 $0<\theta\le1/1000$ 下给出四种所需符号。有限秩还可把反转递推写成各项非负权重的相邻配对展开。当角度随秩接近谱端时，前缀各项可有不同符号。存在一个在整个谱区间非负的显式多项式，它在真实最大节点的反转泛函上取负值，排除了用正测度把有限秩直接平均为自由情形的路线。[自由端点](schubert/free-double-endpoints.md) · [小角证明](schubert/free-small-angle.md) · [独立复核](verification/free-double-review.md) · [反转泛函反例](schubert/reverse-chebyshev-measure.md)
 
+双长列的最大、次大正 Jacobi 节点现已对所有秩和高度完成。以 Dyck 路中的上步数分层，将大节点所需的符号分别归约为深度 8 和 13 的整数多项式。最大节点的四个无平移格点锥全部通过。次大节点的十二个平移锥也全部通过，余下的小秩由已有全节点证书覆盖。一般第 $i$ 个节点在任意秩只需深度 $12i$ 即可使相对首层的截断误差小于 $1/60000$；剩下的是有限维符号问题。自由极限另已获得 $K\sin\theta\ge128$ 的添列正性与中心区 $K\ge750$ 的正性。[最大节点及误差](schubert/dyck-degree-reduction.md) · [次大节点与任意指标的截断深度](schubert/dyck-interior-nodes.md) · [最大节点复核](verification/dyck-cones-review.md) · [次大节点复核](verification/dyck-interior-review.md) · [自由频率归约](schubert/free-frequency-cutoff.md)
+
 ## WT
 
 给定充分小的自相关误差 \(\varepsilon=\|V*V-A\|_1+\|V*V-A\|_\infty\) 及任意有限 \(\tau>0\)，存在满足全部约束的窗口和确定性对称表，误差恰为 \(\varepsilon\)，支撑外一阶矩恰为 \(\tau\)。声明半径的最优量级为
@@ -26,6 +28,8 @@
 
 在有符号窗的总绝对外矩达到 $\exp(-\rho r+o(r))$ 时，每个比例区间 $[r,(1+\alpha)r]$ 内的负质量本身也有指数 $\rho$。另对非负对称单窗与任意允许的表，七项整数谱因子和三个有理切点给出成本至少 $8/9+7/20{,}000{,}000$。全部上下舍入都用有理数完成。[负质量的定位](wt/adaptive-band-moment.md) · [有理分离证明](wt/tilted-fourier-separator.md) · [精确回放](verification/fourier-tangents.log)
 
+对锐利规模的截窗修复再增加一个可直接检验的尾部条件，就能严格确定半径。若 $\int_a^R e^{\rho t}|V(t)|dt=O(a^{-1/2})$，最小支撑放大倍数恰为 2；已构造的窗达到 2，且该积分为 $O(a^{-1})$。证明在一个完整振荡周期采样滞后，低于两倍半径时，非负性将迫使支撑在 $[1,B]$ 上的测度具有另一支撑在 $(0,1)$ 内的非零测度的全体矩。[精确倍数与支撑矛盾](wt/doubling-tail-rigidity.md) · [独立复核和定量加强](verification/doubling-tail-review.md)
+
 ## Gamma 集合划分
 
 第 14712、15105、15733、16769 行在阈值九的整行实根形状集合均不连通。第 14712 行在 \(\kappa=2333\pm10^{-8}\) 的整个闭区间有非实根。在第 15733 行，四个不相交参数盒各有一个横截二重根，另一个实标记把每个盒均置于整行非实区域的内部。加上该区域的全局边界，至少有六个不同的正临界形状。[四行证明与证书](ordered/smaller-disconnected.md) · [四次折叠及独立标记](ordered/small-row-folds.md)
@@ -34,10 +38,16 @@
 
 对所有 $j\ge2$，次数 $d=\lfloor n/j\rfloor\le3$ 的每一行在 $0<\kappa\le1$ 都有恰好 $d$ 个互异负根。由高阈值的全形状定理以及剩余有限行判别式的连续性，存在一个共同的 $\kappa_*>1$，使同一结论对全部 $0<\kappa<\kappa_*$ 成立。三次情形用两个无量纲系数比控制其判别式，两变量分别凹。小阈值的 779 个三次判别式在逆形状参数上所有系数均严格为正，所以这些行还覆盖全部形状和普通极限。[二次行](ordered/quadratic-all-cutoffs.md) · [三次行及参数范围](ordered/cubic-all-cutoffs.md) · [779 行证书](verification/gamma-cubic-small-all.json) · [独立复核](verification/gamma-cubic-all-review.md)
 
+固定行的 Gamma 判别式在逆参数上的确切次数为 $L=(d-1)(2(n-1)-(j-1)d)$。在负倒数 $-1/m$ 处有 $d-m$ 个射影根汇于无穷远，排出强制因子 $\prod_{m=1}^{d-2}(1+m\beta)^{d-m-1}$。固定 $m,j$ 后，强制重数对所有充分大 $n$ 恰好达到等号。还有无限族有限行出现额外重数。余下次数给出正临界参数数目及实根区域连通分支的上界。独立整数结式验算同时证明 $2\le j\le5$、次数四至六的 42 行在全部正形状和普通极限均有简单负根。[判别式与共振族](ordered/discriminant-divisors.md) · [精确重数的独立证明](verification/gamma-divisors-review.md) · [42 行结果](verification/gamma-divisors.json)
+
 ## 阈值四的采样不等式
 
 \(p=7\) 的 \(10B(z)^2-A(z)C(z)>0\) 已覆盖全部允许行和全部根位，双标记的 \(p=8,9\) 也得到全阶交错。对 \(n\ge2006\)，证明控制外端、中间和内折区的实际根。之前的有限行用二进有理分离点衔接，其中第 10 至 2005 行按强度 10 重放了 501,994 个分离点。第 9 行的特例表明更强的 \(AC<0\) 条件可以失效。全阶证明仍使用鞍点积分。另有纯代数的双系数交错区域和唯一临界强度公式；一般阈值八、九之间的纯代数分界尚未建立。[全阶定理](elementary/all-rows.md) · [渐近起点审查](verification/effective-turan-review.md) · [代数参数域](elementary/two-coefficient-interlacing.md) · [分离点](verification/turan-separators.gz) · [回放范围与哈希](verification/turan-evidence.json)
 
+对所有实际标签数，根点 Turán 式还可等价写为一个活动变量的分数幂在指定点的严格凹性。第九行、九个合格标签、普通标记 $-100$ 给出严格反例，排除了以“活动多项式全实根”作为闭合条件。同一反例在整个负活动半轴仍满足所需曲率。阈值四的第 6 至 42 行共 703 个可比较的标签位置，其曲率经精确 Sturm 检查在整条非正实轴为正。阈值二则有纯代数的全阶定理，允许每个单元素块拥有独立的标记概率。[活动曲率](elementary/label-activity.md) · [703 项全半轴回放](verification/full-label-curvature.log) · [独立单元素权与删标签交错](elementary/weighted-singleton-interlacing.md)
+
+每个固定阈值 $j\ge4$、每个固定标签数 $e\ge j-1$ 的相邻实际行最终严格交错。额外的极远根由不重叠标签组的计数多项式的同余截面决定。另有随秩增长的标签区间与强度区间，证明给出了各自的量词与仍需补齐的初始行。[阈值四的极远根位置](elementary/arbitrary-fixed-tags.md) · [全部固定阈值和标签](elementary/fixed-tags-all-thresholds.md) · [随秩增长的标签区间](elementary/growing-tags.md) · [活动曲率的独立复核](verification/label-activity-review.md)
+
 ## 第 18420 行 Lean
 
-阈值九的原始无序集合划分多项式 $P_{18420}$ 已获端到端纯内核证明。在精确有理点 $t=-60293/125000$ 有 $P'(t)^2<P(t)P''(t)$，所以 $P_{18420}$ 在实数域上不能分裂。系数从带标签集合的非空块划分计数出发。Lean 将 288 个行区块、23 个乘子区块、46 个平方区块接到实际递推，传播全部 18420 个系数误差，再验证三个有理区间的最坏端点。两个最终定理在 Kanako 的 Lean 4.35.0 给出同一公理列表 `[propext, Classical.choice, Quot.sound]`。最终模块在已核验依赖上用时 1.07 秒，该次作业峰值 456,454,144 字节。[纯内核定理](lean/Row18420PureKernel.lean) · [完整证书推导](lean/true-jets.md) · [最终内核输出与分模块哈希](verification/lean-original-row.json) · [整数区块及哈希](verification/lean-all-blocks.json)
+阈值九的原始无序集合划分多项式 $P_{18420}$ 已获端到端纯内核证明。在精确有理点 $t=-60293/125000$ 有 $P'(t)^2<P(t)P''(t)$，所以 $P_{18420}$ 在实数域上不能分裂。系数从带标签集合的非空块划分计数出发。Lean 将 288 个行区块、23 个乘子区块、46 个平方区块接到实际递推，传播全部 18420 个系数误差，再验证三个有理区间的最坏端点。两个最终定理在 Kanako 的 Lean 4.35.0 给出同一公理列表 `[propext, Classical.choice, Quot.sound]`。最终模块在已核验依赖上用时 1.07 秒，该次作业峰值 456,454,144 字节。[纯内核定理](lean/Row18420PureKernel.lean) · [完整证书推导](lean/true-jets.md) · [最终内核输出与分模块哈希](verification/lean-original-row.json) · [整数区块及哈希](verification/lean-all-blocks.json) [独立重编译与字面命题检查](verification/lean-independent-row.log) · [复现入口](lean/replay_row18420.py) · [组合对象与信任边界复核](verification/row18420-review.md)

@@ -1,0 +1,785 @@
+{
+  "checked": 74501,
+  "range": [
+    26,
+    749
+  ],
+  "peaks_bytes": [
+    132341760,
+    90288128,
+    86917120,
+    85680128,
+    85561344,
+    86953984
+  ],
+  "batches": [
+    {
+      "range": [
+        26,
+        32
+      ],
+      "density": 4,
+      "panels": 128,
+      "checked": 728,
+      "failed": 0,
+      "minimum_times_65536": 854897,
+      "at": [
+        3,
+        26,
+        3
+      ]
+    },
+    {
+      "range": [
+        33,
+        48
+      ],
+      "density": 4,
+      "panels": 192,
+      "checked": 2400,
+      "failed": 0,
+      "minimum_times_65536": 1148305,
+      "at": [
+        3,
+        33,
+        3
+      ]
+    },
+    {
+      "range": [
+        49,
+        64
+      ],
+      "density": 4,
+      "panels": 256,
+      "checked": 3052,
+      "failed": 0,
+      "minimum_times_65536": 1721303,
+      "at": [
+        3,
+        49,
+        3
+      ]
+    },
+    {
+      "range": [
+        65,
+        80
+      ],
+      "density": 4,
+      "panels": 320,
+      "checked": 2957,
+      "failed": 0,
+      "minimum_times_65536": 2283523,
+      "at": [
+        3,
+        65,
+        3
+      ]
+    },
+    {
+      "range": [
+        81,
+        96
+      ],
+      "density": 4,
+      "panels": 384,
+      "checked": 2901,
+      "failed": 0,
+      "minimum_times_65536": 2840123,
+      "at": [
+        3,
+        81,
+        3
+      ]
+    },
+    {
+      "range": [
+        97,
+        112
+      ],
+      "density": 4,
+      "panels": 448,
+      "checked": 2908,
+      "failed": 0,
+      "minimum_times_65536": 3393343,
+      "at": [
+        3,
+        97,
+        3
+      ]
+    },
+    {
+      "range": [
+        113,
+        128
+      ],
+      "density": 4,
+      "panels": 512,
+      "checked": 2960,
+      "failed": 0,
+      "minimum_times_65536": 3944089,
+      "at": [
+        3,
+        113,
+        3
+      ]
+    },
+    {
+      "range": [
+        129,
+        144
+      ],
+      "density": 4,
+      "panels": 576,
+      "checked": 3057,
+      "failed": 0,
+      "minimum_times_65536": 4493280,
+      "at": [
+        3,
+        129,
+        3
+      ]
+    },
+    {
+      "range": [
+        145,
+        159
+      ],
+      "density": 4,
+      "panels": 636,
+      "checked": 2982,
+      "failed": 0,
+      "minimum_times_65536": 5030337,
+      "at": [
+        3,
+        145,
+        3
+      ]
+    },
+    {
+      "range": [
+        160,
+        175
+      ],
+      "density": 4,
+      "panels": 700,
+      "checked": 3328,
+      "failed": 0,
+      "minimum_times_65536": 5554828,
+      "at": [
+        3,
+        160,
+        3
+      ]
+    },
+    {
+      "range": [
+        176,
+        191
+      ],
+      "density": 4,
+      "panels": 764,
+      "checked": 3494,
+      "failed": 0,
+      "minimum_times_65536": 6101366,
+      "at": [
+        3,
+        176,
+        3
+      ]
+    },
+    {
+      "range": [
+        192,
+        207
+      ],
+      "density": 4,
+      "panels": 828,
+      "checked": 3687,
+      "failed": 0,
+      "minimum_times_65536": 6647404,
+      "at": [
+        3,
+        192,
+        3
+      ]
+    },
+    {
+      "range": [
+        208,
+        223
+      ],
+      "density": 4,
+      "panels": 892,
+      "checked": 3880,
+      "failed": 0,
+      "minimum_times_65536": 7193072,
+      "at": [
+        3,
+        208,
+        3
+      ]
+    },
+    {
+      "range": [
+        224,
+        239
+      ],
+      "density": 4,
+      "panels": 956,
+      "checked": 4088,
+      "failed": 0,
+      "minimum_times_65536": 7738356,
+      "at": [
+        3,
+        224,
+        3
+      ]
+    },
+    {
+      "range": [
+        240,
+        255
+      ],
+      "density": 4,
+      "panels": 1020,
+      "checked": 4296,
+      "failed": 0,
+      "minimum_times_65536": 8283380,
+      "at": [
+        3,
+        240,
+        3
+      ]
+    },
+    {
+      "range": [
+        256,
+        271
+      ],
+      "density": 4,
+      "panels": 1084,
+      "checked": 4513,
+      "failed": 0,
+      "minimum_times_65536": 8828206,
+      "at": [
+        3,
+        256,
+        3
+      ]
+    },
+    {
+      "range": [
+        272,
+        287
+      ],
+      "density": 4,
+      "panels": 1148,
+      "checked": 4745,
+      "failed": 0,
+      "minimum_times_65536": 9372805,
+      "at": [
+        3,
+        272,
+        3
+      ]
+    },
+    {
+      "range": [
+        288,
+        303
+      ],
+      "density": 4,
+      "panels": 1212,
+      "checked": 4968,
+      "failed": 0,
+      "minimum_times_65536": 9917251,
+      "at": [
+        3,
+        288,
+        3
+      ]
+    },
+    {
+      "range": [
+        304,
+        319
+      ],
+      "density": 4,
+      "panels": 1276,
+      "checked": 5203,
+      "failed": 0,
+      "minimum_times_65536": 10461582,
+      "at": [
+        3,
+        304,
+        3
+      ]
+    },
+    {
+      "range": [
+        320,
+        329
+      ],
+      "density": 4,
+      "panels": 1316,
+      "checked": 3365,
+      "failed": 0,
+      "minimum_times_65536": 10922704,
+      "at": [
+        3,
+        320,
+        3
+      ]
+    },
+    {
+      "range": [
+        330,
+        336
+      ],
+      "density": 4,
+      "panels": 1344,
+      "checked": 2415,
+      "failed": 0,
+      "minimum_times_65536": 11218700,
+      "at": [
+        3,
+        330,
+        3
+      ]
+    },
+    {
+      "range": [
+        337,
+        352
+      ],
+      "density": 4,
+      "panels": 1408,
+      "checked": 234,
+      "failed": 0,
+      "minimum_times_65536": 11583554,
+      "at": [
+        3,
+        337,
+        3
+      ]
+    },
+    {
+      "range": [
+        353,
+        368
+      ],
+      "density": 4,
+      "panels": 1472,
+      "checked": 192,
+      "failed": 0,
+      "minimum_times_65536": 12127544,
+      "at": [
+        3,
+        353,
+        3
+      ]
+    },
+    {
+      "range": [
+        369,
+        384
+      ],
+      "density": 4,
+      "panels": 1536,
+      "checked": 192,
+      "failed": 0,
+      "minimum_times_65536": 12671460,
+      "at": [
+        3,
+        369,
+        3
+      ]
+    },
+    {
+      "range": [
+        385,
+        400
+      ],
+      "density": 4,
+      "panels": 1600,
+      "checked": 192,
+      "failed": 0,
+      "minimum_times_65536": 13215322,
+      "at": [
+        3,
+        385,
+        3
+      ]
+    },
+    {
+      "range": [
+        401,
+        416
+      ],
+      "density": 4,
+      "panels": 1664,
+      "checked": 144,
+      "failed": 0,
+      "minimum_times_65536": 13759102,
+      "at": [
+        3,
+        401,
+        3
+      ]
+    },
+    {
+      "range": [
+        417,
+        432
+      ],
+      "density": 4,
+      "panels": 1728,
+      "checked": 144,
+      "failed": 0,
+      "minimum_times_65536": 14302830,
+      "at": [
+        3,
+        417,
+        3
+      ]
+    },
+    {
+      "range": [
+        433,
+        448
+      ],
+      "density": 4,
+      "panels": 1792,
+      "checked": 144,
+      "failed": 0,
+      "minimum_times_65536": 14846522,
+      "at": [
+        3,
+        433,
+        3
+      ]
+    },
+    {
+      "range": [
+        449,
+        464
+      ],
+      "density": 4,
+      "panels": 1856,
+      "checked": 144,
+      "failed": 0,
+      "minimum_times_65536": 15390152,
+      "at": [
+        3,
+        449,
+        3
+      ]
+    },
+    {
+      "range": [
+        465,
+        480
+      ],
+      "density": 4,
+      "panels": 1920,
+      "checked": 111,
+      "failed": 0,
+      "minimum_times_65536": 15933745,
+      "at": [
+        3,
+        465,
+        3
+      ]
+    },
+    {
+      "range": [
+        481,
+        496
+      ],
+      "density": 4,
+      "panels": 1984,
+      "checked": 96,
+      "failed": 0,
+      "minimum_times_65536": 16477312,
+      "at": [
+        3,
+        481,
+        3
+      ]
+    },
+    {
+      "range": [
+        497,
+        512
+      ],
+      "density": 4,
+      "panels": 2048,
+      "checked": 96,
+      "failed": 0,
+      "minimum_times_65536": 17020831,
+      "at": [
+        3,
+        497,
+        3
+      ]
+    },
+    {
+      "range": [
+        513,
+        528
+      ],
+      "density": 4,
+      "panels": 2112,
+      "checked": 96,
+      "failed": 0,
+      "minimum_times_65536": 17564323,
+      "at": [
+        3,
+        513,
+        3
+      ]
+    },
+    {
+      "range": [
+        529,
+        544
+      ],
+      "density": 4,
+      "panels": 2176,
+      "checked": 96,
+      "failed": 0,
+      "minimum_times_65536": 18107796,
+      "at": [
+        3,
+        529,
+        3
+      ]
+    },
+    {
+      "range": [
+        545,
+        549
+      ],
+      "density": 4,
+      "panels": 2196,
+      "checked": 30,
+      "failed": 0,
+      "minimum_times_65536": 18486855,
+      "at": [
+        3,
+        545,
+        3
+      ]
+    },
+    {
+      "range": [
+        550,
+        565
+      ],
+      "density": 4,
+      "panels": 2260,
+      "checked": 96,
+      "failed": 0,
+      "minimum_times_65536": 18821383,
+      "at": [
+        3,
+        550,
+        3
+      ]
+    },
+    {
+      "range": [
+        566,
+        581
+      ],
+      "density": 4,
+      "panels": 2324,
+      "checked": 72,
+      "failed": 0,
+      "minimum_times_65536": 19364792,
+      "at": [
+        3,
+        566,
+        3
+      ]
+    },
+    {
+      "range": [
+        582,
+        597
+      ],
+      "density": 4,
+      "panels": 2388,
+      "checked": 48,
+      "failed": 0,
+      "minimum_times_65536": 19908185,
+      "at": [
+        3,
+        582,
+        3
+      ]
+    },
+    {
+      "range": [
+        598,
+        613
+      ],
+      "density": 4,
+      "panels": 2452,
+      "checked": 48,
+      "failed": 0,
+      "minimum_times_65536": 20451565,
+      "at": [
+        3,
+        598,
+        3
+      ]
+    },
+    {
+      "range": [
+        614,
+        629
+      ],
+      "density": 4,
+      "panels": 2516,
+      "checked": 48,
+      "failed": 0,
+      "minimum_times_65536": 20994919,
+      "at": [
+        3,
+        614,
+        3
+      ]
+    },
+    {
+      "range": [
+        630,
+        645
+      ],
+      "density": 4,
+      "panels": 2580,
+      "checked": 48,
+      "failed": 0,
+      "minimum_times_65536": 21538257,
+      "at": [
+        3,
+        630,
+        3
+      ]
+    },
+    {
+      "range": [
+        646,
+        661
+      ],
+      "density": 4,
+      "panels": 2644,
+      "checked": 48,
+      "failed": 0,
+      "minimum_times_65536": 22081587,
+      "at": [
+        3,
+        646,
+        3
+      ]
+    },
+    {
+      "range": [
+        662,
+        677
+      ],
+      "density": 4,
+      "panels": 2708,
+      "checked": 48,
+      "failed": 0,
+      "minimum_times_65536": 22624895,
+      "at": [
+        3,
+        662,
+        3
+      ]
+    },
+    {
+      "range": [
+        678,
+        693
+      ],
+      "density": 4,
+      "panels": 2772,
+      "checked": 48,
+      "failed": 0,
+      "minimum_times_65536": 23168190,
+      "at": [
+        3,
+        678,
+        3
+      ]
+    },
+    {
+      "range": [
+        694,
+        709
+      ],
+      "density": 4,
+      "panels": 2836,
+      "checked": 48,
+      "failed": 0,
+      "minimum_times_65536": 23711479,
+      "at": [
+        3,
+        694,
+        3
+      ]
+    },
+    {
+      "range": [
+        710,
+        725
+      ],
+      "density": 4,
+      "panels": 2900,
+      "checked": 48,
+      "failed": 0,
+      "minimum_times_65536": 24254734,
+      "at": [
+        3,
+        710,
+        3
+      ]
+    },
+    {
+      "range": [
+        726,
+        741
+      ],
+      "density": 4,
+      "panels": 2964,
+      "checked": 48,
+      "failed": 0,
+      "minimum_times_65536": 24797978,
+      "at": [
+        3,
+        726,
+        3
+      ]
+    },
+    {
+      "range": [
+        742,
+        749
+      ],
+      "density": 4,
+      "panels": 2996,
+      "checked": 15,
+      "failed": 0,
+      "minimum_times_65536": 25220284,
+      "at": [
+        3,
+        742,
+        3
+      ]
+    }
+  ]
+}

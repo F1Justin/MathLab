@@ -1,0 +1,62 @@
+{
+  "flags": 3,
+  "gap_floors": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "actual_rank_floor": 20,
+  "spectral_interval": [
+    "14",
+    "15"
+  ],
+  "jacobi_interval_tests": [
+    true,
+    true
+  ],
+  "relative_tail_upper": "12716/797272875",
+  "depth": 8,
+  "direct_count_controls": [
+    [
+      [
+        3,
+        3,
+        3
+      ],
+      7
+    ],
+    [
+      [
+        3,
+        4,
+        5
+      ],
+      8
+    ]
+  ],
+  "results": [
+    {
+      "floors": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rank_floor": 4,
+      "coefficients": 8204,
+      "failing": 0,
+      "rank_elevation_threshold": 16,
+      "failing_after_rank_elevation": 0,
+      "strict_origin": true,
+      "strict_x": true,
+      "strict_y": true,
+      "examples": [],
+      "worst_ratio": null,
+      "worst_newton": null,
+      "mask": "empty",
+      "proved_at_actual_nodes": true
+    }
+  ],
+  "cgroup_peak_bytes": 33763328
+}

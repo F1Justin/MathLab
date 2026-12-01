@@ -1,0 +1,10 @@
+kanako_before {"available": 8870658048, "swap_free": 28672, "memory_stall_10s": 0.0, "disk_free": 3261414948864}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Row18420PureKernel verified checkpoint 'MathLab.PhaseTen.Counterexample.row18420_laguerre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.Counterexample.row18420_not_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'MathLab.PhaseTen.Counterexample.row18420_laguerre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.Counterexample.row18420_not_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exact rational mark and labelled-partition coefficient type checked.
+peak_bytes 688349184

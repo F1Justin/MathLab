@@ -1,0 +1,48 @@
+# Independent review of the original row-18420 kernel certificate
+
+The two public declarations prove a strict Laguerre violation at \(t=-60293/125000\) and failure to split over \(\mathbb R\) for
+\[
+ P(t)=\sum_{\pi\text{ a set partition of }[18420]}
+       t^{\#\{S\in\pi:\ |S|\ge9\}} .
+\]
+The elements are labelled; the blocks form an unordered set. This is precisely Alexandersson's \(T_{n,j}\) at \((18420,9)\). The terminal declarations themselves give the strict derivative comparison and the nonsplitting conclusion. The number and locations of individual nonreal pairs are separate questions. [Original question and definition](https://mathoverflow.net/questions/462360/set-partitions-with-big-blocks-real-rooted-polynomials) · [Terminal Lean source](../lean/Row18420PureKernel.lean)
+
+## Which polynomial the kernel sees
+
+* The full declaration names are `PartitionCounterexample.coefficients`, defined in `Arithmetic.lean`, and `PartitionCounterexample.polynomial`, defined in `Horner.lean`. The former reads the latest of the rolling nine coefficient arrays. The latter interprets its list low-first as \(c_0+X(c_1+X(\cdots))\). The older Boolean `rowFails` checks a separate sufficient condition at \(-1/2\). This certificate uses the same polynomial and proves its violation directly at the rational mark above. [Integer coefficients](../../../formal/MathLab/PartitionCounterexample/Arithmetic.lean) · [Horner polynomial](../../../formal/MathLab/PartitionCounterexample/Horner.lean)
+* In phase nine, a partition is a finite set of nonempty subsets covering each element exactly once; `marks j` counts blocks of size at least \(j\). The statement `executable_labelled_counts` proves equality of the entire executable coefficient list with the map of those finite cardinalities over \(k=0,\ldots,\lfloor n/9\rfloor\), for every \(n\). `original_jet_value` relates the derivatives of this same polynomial to marked block convolutions. The present proof uses a common mark limit of 18420, covering every prefix needed by the scalar recurrence. [Labelled counts and executable equality](../../phase-nine/lean/PartitionBridge.lean) · [Original jets](../../phase-nine/lean/OriginalJet.lean)
+* For each physical index \(1\le i\le18420\), `actual_row_residual` decodes one of the checked middle lanes from two adjacent block diagonals. The admissible masks skip only the initial condition and the padded tail. `true_row_enclosed` applies the proved recurrence to the exact factorial-normalized value, beginning with \(p_0=2^{3750}\). The two additional marked convolutions give the first and second derivatives with one common scale. The three exact terminal integers are identified with the stored last value and the first and second convolution at index 18420, including the reversal at the block boundary. [Physical residuals](../lean/RowMaskSemantics.lean) · [Inductive enclosure](../lean/ActualRowEnclosure.lean) · [Exact endpoint integers](../lean/ActualEndpoints.lean) · [Common scale](../lean/OriginalDisproof.lean)
+* In `actual_bands`, the exact bound on the marking multiplier, its integer approximation error, the verified row enclosure and the two finite dot products feed the terminal inequalities. The terminal calculation has negative upper bounds for value and curvature and a strict integer comparison with factor \(38162/10^6\). The exported theorem records \((P')^2<PP''\). The cancellation proof multiplies a putative opposite inequality by a nonnegative square and contradicts the strict scaled inequality. Finally `RealZeroTests.laguerre_nonneg` for every real split polynomial contradicts this strict result. The internal integer ratio is stronger than the exported derivative inequality. [Jet bounds](../lean/JetBands.lean) · [Terminal inequalities](../lean/TerminalSound.lean) · [Laguerre necessity](../../../formal/MathLab/PartitionCounterexample/RealZeroTests.lean)
+
+The retained Kanako terminal invocation used Lean 4.35.0 at commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`. Its final source compiled in 1.07 seconds with the previously checked objects loaded, at a cgroup peak of 456,454,144 bytes. The recorded final object SHA-256 is `5d8ee622aae82ddaf611e6a6a2fb8f1ebc549e2acdfe52924abf1c54162b7315`. The two recorded outputs are reproduced verbatim below. They count the transitive dependencies of the statements, including imported theorems. [Terminal receipt and run](lean-original-row.json)
+
+```text
+'MathLab.PhaseTen.Counterexample.row18420_laguerre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.Counterexample.row18420_not_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+```
+
+The raw tests use `decide +kernel`. A proposed tape, its Python/FLINT generation, and a hash provide no mathematical assumption in these two declarations. The comparable Python inequality in the previous phase had an external numerical acceptance step. The present terminal proof obtains all its required inequalities from Lean declarations. [Raw proof templates](../lean/kernel_packets.py) · [Endpoint proof templates](../lean/terminal_input.py) · [Receipts for 288 row blocks, 23 input blocks and 46 square blocks](lean-all-blocks.json)
+
+## Replaying one terminal certificate
+
+The public checkout was on `main` at `529dca03680f98aca20f9e06b7ee059aa4e2dc5b`. Phase eight was inherited from the archived research submission `48457ced4426d5b3e2db0fe31da29bab92d1e0c2`; 26 archived source fingerprints were checked in phase nine. The phase-nine and phase-ten working sources used here are additional to that public checkout. A reproduction needs those sources, the owning `formal` package and its pinned Mathlib/Lean environment. [Archived source audit](../../phase-nine/verification/phase-eight-source-check.json) · [Owning toolchain](../../../formal/lean-toolchain) · [Pinned package dependency manifest](../../../formal/lake-manifest.json)
+
+The following is the cached route on the recorded Kanako paths. Set the project's usual `LEAN_PATH` when using further external dependencies. The script places the generated objects, the phase-nine objects, the owning package and Mathlib's package libraries on the import path. The builder verifies source/dependency fingerprints and object digests before reusing a receipt. A stale or missing raw row, input, square or final integer-comparison checkpoint stops this route before invoking Lean on that raw check. The first fresh Lean process elaborates the final source and emits its object and the two axiom sets above. A second process imports this new object and checks the literal rational point and the polynomial written directly from the labelled cardinalities. Kanako completed both stages. The worker reported `Exact rational mark and labelled-partition coefficient type checked.` Its cgroup peak was 688,349,184 bytes, with no worker swap permitted. [Independent replay output](lean-independent-row.log)
+
+```sh
+r=/data/justin/mathlab-runs/phase-nine-20261201-vBPyVaXw
+p=/home/justin/mathlab-publication-20261126.yWdPBm
+python3 -B "$r/repo/research/phase-nine/run_on_kanako.py" --work "$r/tmp" -- \
+  python3 -B "$r/repo/research/phase-ten/lean/replay_row18420.py" \
+    --dir "$r/tmp/ten-packets" --phase-nine-objects "$r/tmp/checked" \
+    --formal-objects "$p/formal/.lake/build/lib/lean" \
+    --mathlib "$p/formal/.lake/packages/mathlib" --lean "$p/lean-4.35.0-linux/bin/lean"
+```
+
+Fresh generation uses `--from-sources` with a fresh directory under `/data`. An existing scalar proposal may be supplied with `--tape`. Otherwise the phase-nine EGF code generates the 18,421 signed entries. The source order is as follows.
+
+1. Build or supply the owning arithmetic, real-zero, recurrence and Horner objects, then the phase-nine `PartitionBridge`, `ScalarBridge`, `ScalarResidual`, `MarkedScalar`, `MarkedJets` and `OriginalJet` dependencies. Omit `--phase-nine-objects` and `--formal-objects` to rebuild these from the corresponding source directories.
+2. `row_witness.py` validates the proposal and emits the stored row data, all row blocks, input checks, positive square blocks, reversed dot-product data and the terminal integer inequality. `gather_packets.py` connects the rows to the global tapes. `gather_squares.py` connects the square and dot-product families. All 288 row blocks are selected in source mode.
+3. `build_packets.py` resolves imports and compiles the terminal module transitively, one compiler process at a time. Its per-module receipt includes the source/dependency input digest and the object digest, enabling restart. The two fresh terminal and external-type processes run sequentially. The retained raw checks and the cached independent replay have actual run records. A single clean invocation of this new front end through all source-generation and compilation stages remains unmeasured. [Replay entry](../lean/replay_row18420.py) · [Checkpoint builder](../lean/build_packets.py)
+
+The guarded runner starts only on Kanako with at least 6 GiB of available RAM, 20 GiB of free disk and full memory pressure below 1% on the ten-second reading. Its service allows one CPU, a 1.5 GiB memory-high threshold, a 2 GiB hard memory limit, zero cgroup swap and at most 32 tasks. It samples host headroom every five seconds and terminates the worker on pressure or less than 4 GiB available RAM. A cutoff returns status 75; committed module receipts remain reusable. The 1.07-second measurement above is for the terminal module, excluding historical block and import generation. [Guard and host checks](../../phase-nine/run_on_kanako.py) · [Cgroup enforcement](../../phase-nine/compute_guard.py)
