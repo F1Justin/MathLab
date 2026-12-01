@@ -1,5 +1,7 @@
 # Certifying the central free spectrum with rational samples
 
+**Theorem.** For every \(3\le H\le K\), every \(0\le r\le1/2\) and every present free mixed group of the two long columns, \(Q^*_{G,H,K}(r)>0\). Kanako certified all 74,501 required whole-interval inequalities at \(26\le K\le749\). The remaining cases follow from the stated analytic bounds, the exact diagonal identity and the bounded-height certificates at \(K\le25\). This result covers the entire central half of the free spectrum at arbitrary heights. [All batches and their lower enclosures](../verification/free-central-all.json)
+
 The [bounded-frequency theorem](free-frequency-cutoff.md) reduces \(0\le r\le1/2\) to finitely many heights. The [worker entry point](check_free_central.py) and [integer kernel](check_free_central.cpp) certify whole intervals of \(r\) for a chosen batch of second heights. The compiled calculation uses integer arithmetic throughout. This document gives the error and coverage argument independently of the numerical minima returned by a successful batch.
 
 For \(26\le K\le749\), test the empty group whenever \(K<337\) and a decorated group whenever

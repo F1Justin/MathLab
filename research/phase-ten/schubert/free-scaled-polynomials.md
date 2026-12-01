@@ -25,6 +25,33 @@ For the empty mask, \(|A_k-A_jA_{k-j}|\le ju/2\) by the [semicircle covariance b
 \]
 The first bound uses the Jacobi derivative bound at one and the second uses \(\theta\le u/r\). Thus the first term contributes more than \(j/2\) before division by \(r\), exceeding the possible covariance loss. At \(j=1\) the first term is \(r>1/2\). The endpoint \(u=0\) follows by the free polynomial values. These estimates prove the assertion for all raw masks separately.
 
+## The full first half-wave
+
+If \(r\ge63/64\) and \(K\theta\le\pi\), **every admissible raw pair is strictly positive**. For the empty mask fix \(j<k\), \(z=j\theta, w=k\theta\). Differencing both powers in the semicircle covariance gives \(|A_k-A_jA_{k-j}|\le j(k-j)u^2/4\). Since \(0<z<w\le\pi\), multiplying the empty pair by \(ru\) leaves a main term \(A_j\sin z\) and a possible loss bounded by
+\[
+ \tfrac14 z(w-z)\sin w\le\tfrac14 z(w-z)(\pi-w)\le z(\pi-z)^2/16 .
+\]
+At \(z\le\pi/2\) it suffices that \(A_j>\pi(\pi-z)^2/32\), since \(\sin z\ge2z/\pi\). The lower bound \(A_j\ge1-(z^2+0.54z)/[4(1+63/64)]\) follows from \(ju\le z, u<0.18\). Subtracting \(\pi(\pi-z)^2/32\) from this quadratic gives a concave function strictly positive at both 0 and \(\pi/2\), as is seen using \(\pi<22/7\).
+
+For \(\pi/2\le z<\pi\), \(\sin z\ge2(\pi-z)/\pi\), so it suffices that \(A_j>\pi z(\pi-z)/32\). Put \(d_0=(1-r)/2\) and \(T=j(j+3)d_0\le T_*(z)=(32/127)(z^2+0.54z)<3\). The [Jacobi expansion at one](marked-arches.md) gives the uniform lower bound
+\[
+ A_j\ge1-T/2+T^2/12-T^3/144-d_0T/3
+       \ge 1-(193/384)T_*(z)+T_*(z)^2/16=:\mathcal A(z).
+\]
+The successive absolute terms decrease after the first power since \(T<3\). The same lower bound for \(j=1,2\) follows directly by dropping the zero later factors (for \(j=1\), \(T=4d_0\)). The quadratic used for the lower bound decreases through \(0\le T\le3\). Both \(\mathcal A(z)\) and \(\pi z(\pi-z)/32\) decrease for \(z\ge\pi/2\). The following conservative rational bounds follow by evaluating the first expression at the right endpoint and the second at the left, using \(\pi<22/7\).
+
+| angular interval | lower bound for \(\mathcal A\) | upper bound for \(\pi z(\pi-z)/32\) |
+| --- | ---: | ---: |
+| \([\pi/2,2.3]\) | 0.32 | 0.25 |
+| \([2.3,2.6]\) | 0.22 | 0.20 |
+| \([2.6,2.8]\) | 0.15 | 0.14 |
+| \([2.8,3]\) | 0.10 | 0.095 |
+| \([3,\pi]\) | 0.06 | 0.043 |
+
+This proves the strict empty sign and also gives \(A_m>0\) for all degrees \(m\le K\) on this first half-wave.
+
+For the decorated terms, write \(B_l=P_l^{(2,2)}(r)/P_l^{(2,2)}(1)\). The Jacobi derivative identities give \(D_{i,1}=-(i-1)u^2 B_{i-2}/4\) for \(i\ge2\) and \(B_l\ge1-l(l+5)u^2/[6(1+r)]\). In the last estimate one uses \(|B_l'(r)|\le B_l'(1)\) from the positive-parameter Jacobi integral. For \(i\le9\) we have \(B_{i-2}>3/4\), using \(iu<9(0.18)\). For \(i\ge10\), using \(iu\le\pi\) gives \(B_{i-2}\ge1-(\pi^2+0.18\pi)/[6(1+63/64)]>0.12\). Thus \((i-1)B_{i-2}>1\ge A_{i-2}\) whenever \(i\ge3\). It follows that \(D_{i,12}=D_{i,1}+u^2A_{i-2}/4\le0\) and \(D_{i,2}=D_{i,12}+rD_{i-1,1}\le0\). The nonnegative shift also gives \(|D_{i,12}|/u\le3/7\) and \(|D_{i,2}|/u\le6/7\). In each raw mask the subtracted triple \(F_j A_{k-j}U_{k-1}/r\) is nonpositive. The two possible single-term losses together are bounded by \(2(3/7)/r\) in the first and two-short masks and by \(2(6/7)/r\) in the second mask. Their respective drifts \(1,1-u^2/2,2-5u^2/2\) strictly exceed those bounds. This proves the full half-wave assertion, including its upper endpoint.
+
 ## All larger second frequencies at the outer angles
 
 Assume \(r\ge63/64\), so \(u<0.18\), and put \(X=Hu,\ Y=ku\ge25\). For the empty increment its scaled main term is \(r u^2S_H\), as in [the increment identity](free-frequency-cutoff.md). If \(X\le17/20\) the pointwise result above applies. When \(17/20\le X\le2\), every \(j\le H\) has

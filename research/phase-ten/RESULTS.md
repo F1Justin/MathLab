@@ -12,7 +12,9 @@
 
 自由极限中的双截断量现在有固定长度的端点公式。它在全部高度、所有角度 $0<\theta\le1/1000$ 下给出四种所需符号。有限秩还可把反转递推写成各项非负权重的相邻配对展开。当角度随秩接近谱端时，前缀各项可有不同符号。存在一个在整个谱区间非负的显式多项式，它在真实最大节点的反转泛函上取负值，排除了用正测度把有限秩直接平均为自由情形的路线。[自由端点](schubert/free-double-endpoints.md) · [小角证明](schubert/free-small-angle.md) · [独立复核](verification/free-double-review.md) · [反转泛函反例](schubert/reverse-chebyshev-measure.md)
 
-双长列的最大、次大正 Jacobi 节点现已对所有秩和高度完成。以 Dyck 路中的上步数分层，将大节点所需的符号分别归约为深度 8 和 13 的整数多项式。最大节点的四个无平移格点锥全部通过。次大节点的十二个平移锥也全部通过，余下的小秩由已有全节点证书覆盖。一般第 $i$ 个节点在任意秩只需深度 $12i$ 即可使相对首层的截断误差小于 $1/60000$；剩下的是有限维符号问题。自由极限另已获得 $K\sin\theta\ge128$ 的添列正性与中心区 $K\ge750$ 的正性。[最大节点及误差](schubert/dyck-degree-reduction.md) · [次大节点与任意指标的截断深度](schubert/dyck-interior-nodes.md) · [最大节点复核](verification/dyck-cones-review.md) · [次大节点复核](verification/dyck-interior-review.md) · [自由频率归约](schubert/free-frequency-cutoff.md)
+双长列的前三个正 Jacobi 节点已对所有允许秩和高度完成。按 Dyck 路的上步数分层，三个节点分别只需深度 8、13、17 的整数多项式。三长列也在最大节点取得全高度、全秩的四组符号。自由极限中，所有高度在整个中心谱区 $0\le r\le1/2$ 都严格为正。一般第 $i$ 个真实节点只需深度 $12i$ 即可把相对于首层的截断误差压到 $1/60000$ 以下。[最大节点](schubert/dyck-degree-reduction.md) · [第二、三节点及一般深度](schubert/dyck-interior-nodes.md) · [锥的独立复核](verification/dyck-interior-review.md) · [三长列与小秩精确余量](schubert/dyck-many-heights.md) · [自由中心谱](schubert/free-central-certificate.md)
+
+对任意固定 $\delta>0$，若所选满高列数 $m\ge\delta(n-1)$，充分大秩处的全部真实正节点和四种短列组同时严格具有所需符号。这一结论覆盖指定列的混合系数。整板还涉及所有较小子集。[正密度证明](schubert/positive-density-full-columns.md) · [独立审查](verification/full-density-review.md)
 
 ## WT
 
@@ -26,9 +28,11 @@
 
 反向的新定理证明，对内区误差充分小的任意非负偶卷积平方，外区一阶矩至少为 \(e^{-(\rho-d)r}\)，其中 \(d>0\)。归一化完整 WT 表因而都满足 \(\Delta\ge c e^{-(\rho-d)r}\)，包括随机表。正性把损失直接传入一阶矩与成本。有符号平方在内区误差为 \(O(r^{-2})\) 时，其锐利绝对外矩为 \(r^{-1/2}e^{-\rho r}\)。正平方按单独半径优化的精确指数仍在 \(\rho/2\) 至 \(\rho-d\) 之间。[严格外区损失](wt/strict-exterior-loss.md) · [独立复核](verification/strict-exterior-review.md) · [有符号卷积平方下界](wt/adaptive-band-moment.md) · [频带审查](verification/band-limited-moment-review.md)
 
-在有符号窗的总绝对外矩达到 $\exp(-\rho r+o(r))$ 时，每个比例区间 $[r,(1+\alpha)r]$ 内的负质量本身也有指数 $\rho$。另对非负对称单窗与任意允许的表，七项整数谱因子和三个有理切点给出成本至少 $8/9+7/20{,}000{,}000$。全部上下舍入都用有理数完成。[负质量的定位](wt/adaptive-band-moment.md) · [有理分离证明](wt/tilted-fourier-separator.md) · [精确回放](verification/fourier-tangents.log)
+在有符号窗的总绝对外矩达到 $\exp(-\rho r+o(r))$ 时，每个比例区间 $[r,(1+\alpha)r]$ 内的负质量本身也有指数 $\rho$。对非负对称单窗与任意允许的表，七项整数谱因子和三个有理切点给出成本严格大于 $8/9+701/2{,}000{,}000{,}000$。[负质量的定位](wt/adaptive-band-moment.md) · [有理分离证明](wt/tilted-fourier-separator.md) · [锐利常数换算](verification/fourier-separator-review.md)
 
 对锐利规模的截窗修复再增加一个可直接检验的尾部条件，就能严格确定半径。若 $\int_a^R e^{\rho t}|V(t)|dt=O(a^{-1/2})$，最小支撑放大倍数恰为 2；已构造的窗达到 2，且该积分为 $O(a^{-1})$。证明在一个完整振荡周期采样滞后，低于两倍半径时，非负性将迫使支撑在 $[1,B]$ 上的测度具有另一支撑在 $(0,1)$ 内的非零测度的全体矩。[精确倍数与支撑矛盾](wt/doubling-tail-rigidity.md) · [独立复核和定量加强](verification/doubling-tail-review.md)
+
+若最终半径为 $R$ 的窗满足 $\log(1+\int e^{\rho t}|V(t)|dt)=o(R)$，三个量的最优指数都恰为 $\rho/2$，分别是自相关的 $L^1$ 误差、内区误差趋零时的外区一阶矩，以及完整单偶窗的最优表成本。支撑为 $2a+O(1)$ 的构造同时取到三个指数。更弱的标量条件只需控制 $\widehat V(i\rho)$。严格低于两倍半径的同阶修复必须产生指数大的带符号右尾净积分。任意完整可行窗的无条件最优指数仍开放。[指数定理](wt/subexponential-tilt-exponent.md) · [独立审查](verification/subexponential-tilt-review.md) · [标量条件和半径余量](wt/single-laplace-exponent.md)
 
 ## Gamma 集合划分
 
@@ -39,6 +43,8 @@
 对所有 $j\ge2$，次数 $d=\lfloor n/j\rfloor\le3$ 的每一行在 $0<\kappa\le1$ 都有恰好 $d$ 个互异负根。由高阈值的全形状定理以及剩余有限行判别式的连续性，存在一个共同的 $\kappa_*>1$，使同一结论对全部 $0<\kappa<\kappa_*$ 成立。三次情形用两个无量纲系数比控制其判别式，两变量分别凹。小阈值的 779 个三次判别式在逆形状参数上所有系数均严格为正，所以这些行还覆盖全部形状和普通极限。[二次行](ordered/quadratic-all-cutoffs.md) · [三次行及参数范围](ordered/cubic-all-cutoffs.md) · [779 行证书](verification/gamma-cubic-small-all.json) · [独立复核](verification/gamma-cubic-all-review.md)
 
 固定行的 Gamma 判别式在逆参数上的确切次数为 $L=(d-1)(2(n-1)-(j-1)d)$。在负倒数 $-1/m$ 处有 $d-m$ 个射影根汇于无穷远，排出强制因子 $\prod_{m=1}^{d-2}(1+m\beta)^{d-m-1}$。固定 $m,j$ 后，强制重数对所有充分大 $n$ 恰好达到等号。还有无限族有限行出现额外重数。余下次数给出正临界参数数目及实根区域连通分支的上界。独立整数结式验算同时证明 $2\le j\le5$、次数四至六的 42 行在全部正形状和普通极限均有简单负根。[判别式与共振族](ordered/discriminant-divisors.md) · [精确重数的独立证明](verification/gamma-divisors-review.md) · [42 行结果](verification/gamma-divisors.json)
+
+在 $\kappa=7138\pm10^{-12}$ 的整个闭区间，第 15733 行同时至少有六对互不相同的非实共轭根。分别在闭区间的严格左侧、严格右侧，正参数判别式零点的重数之和都至少为六。六个有理标记上的对数导数差商已足以证明这一点。独立审查直接用对角占优复核了符号。[采样矩阵与两侧重数证明](ordered/sampled-logarithmic-inertia.md) · [全部区间数据](verification/gamma-inertia-15733.json) · [独立审查](verification/gamma-inertia-review.md)
 
 ## 阈值四的采样不等式
 

@@ -1,6 +1,6 @@
 # Signed finite-degree tests at later Jacobi nodes
 
-**Theorem.** For every $n\ge4$, every $1\le H\le K<n$ and every present mixed group, the board $1^p,2^q,H,K$ has a strictly positive node quotient at the second largest positive Jacobi node. Together with [the largest-node theorem](dyck-degree-reduction.md), this gives both outer positive-node signs in every rank where both exist. Arbitrary independent nonnegative column weights are allowed, and any effective positive weight gives the strict full-board signs.
+**Theorem.** For every $1\le H\le K<n$ and every present mixed group, the board $1^p,2^q,H,K$ has a strictly positive node quotient at the second largest positive Jacobi node for $n\ge4$, and at the third largest for $n\ge6$. Together with [the largest-node theorem](dyck-degree-reduction.md), this proves the signs at the first $\min(3,\lfloor n/2\rfloor)$ positive Jacobi nodes counted from the right, in every rank. Arbitrary independent nonnegative column weights are allowed, and any effective positive weight gives the strict full-board signs.
 
 Order the positive Jacobi nodes from largest to smallest and put $d_i=n(n+3)(1-r_i^2)$, $\Lambda=n(n+3)$. At the $i$th node the sign of $A_{n-1}(r_i)$ is $\sigma_i=(-1)^{i-1}$ by positive leading coefficient and strict interlacing. Thus the polynomial whose positive sign is required is $\sigma_i[-F/(r^n z)]$, where $z=d_i/[4(\Lambda-d_i)]$. The Motzkin coefficients $T_p$ from [the first-node proof](dyck-degree-reduction.md) are independent of $i$.
 
@@ -17,6 +17,8 @@ For $n\ge20$ the first $d$ is below 15. The third, when present, is above 60. To
 
 The [second-node run](../verification/dyck-second-cones.json) used $D=13$, $47\le d\le197/4$, and the three cones where at least one of $H-3,K-H,n-K-1$ is at least eight. All twelve combinations of cone and original grouped test passed, including the exact anchor endpoint signs. The [independent edge brackets](finite-edge-brackets.md) give the same second-node isolation. If all three gap variables are at most seven, then $n\le4+3\cdot7=25$ and $K\le24$. Every such case is contained in the existing [all-node bounded-height theorem](double-large-height.md). The same theorem handles $n<20$, the rank floor of the spectral check, and the single-column result absorbs a height below three. This proves the theorem.
 
+At the third node $\sigma_3=1$. The [third-node run](../verification/dyck-third-cones.json) uses the same three translations by eight, now at $95\le d\le104$ with $D=17$. At ranks $n\ge20$ the bound $n^2z\le2600/89$ follows by minimizing $1+3/n-104/n^2$ at one of $n=20,\infty$. The recorded rational first-omitted-term bound is below $1/60000$. The rank Newton tests put opposite anchor signs at the two endpoints. Every second-node parameter is below $197/4$ and every fourth-node parameter above 154 in this rank range, by [the independently proved brackets](finite-edge-brackets.md), so this is precisely the third node. All four groups pass on all three cones. Their finite complement and the ranks below twenty are covered by the same all-node bounded-height theorem. This completes the third-node assertion.
+
 ## Isolation and truncation at arbitrary index
 
 For $1\le i\le\lfloor n/2\rfloor$, $M=n+3/2$, and $\theta_i=\arccos r_i$, one has the disjoint bounds
@@ -32,7 +34,7 @@ For any $m\ge1$ and $n\ge4m^{3/2}$ the first $m$ parameters satisfy the rank-ind
 \]
 The upper bound is immediate. On the lower side use (1), $\Lambda/M^2=1-9/(4M^2)$ and $\sin t\ge t-t^3/6$ to obtain $d_i>\pi^2i^2[1-(9/4+\pi^2 i^2/3)/M^2]$. The subtracted fraction is at most $67/(192i)<1/(2i)-1/(16i^2)$ by $M^2\ge16i^3$. This gives (2) with positive gaps between adjacent brackets.
 
-**Uniform truncation theorem.** For every positive node index $i$, every rank with that index, and every nonempty mark set or nonnegative aggregation, the relative tail in (1) of the [Dyck reduction](dyck-degree-reduction.md) is below $1/60000$ after $12i$ up-down pairs. The normalization is the first Dyck count $T_1$. For absolute relative tolerance $2^{-b}$ with any integer $b\ge0$, it suffices to retain $12i+2b$ pairs. These are sign-test degrees; positivity at indices greater than two still requires control of the finite polynomial.
+**Uniform truncation theorem.** For every positive node index $i$, every rank with that index, and every nonempty mark set or nonnegative aggregation, the relative tail in (1) of the [Dyck reduction](dyck-degree-reduction.md) is below $1/60000$ after $12i$ up-down pairs. The normalization is the first Dyck count $T_1$. For absolute relative tolerance $2^{-b}$ with any integer $b\ge0$, it suffices to retain $12i+2b$ pairs. These are sign-test degrees; positivity at indices greater than three still requires control of the finite polynomial.
 
 Indeed if $n<8i$, the path can contain fewer than $4i$ up steps and the truncation is exact. For $n\ge8i$, (1) and $\pi<22/7$ give $n\theta_i<(33/7)i$, $\theta_i<33/56$ and $\cos\theta_i>4/5$. Therefore $n^2z=n^2\tan^2\theta_i/4<9i^2=:B$. Bound the tail by the sum of
 \[
