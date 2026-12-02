@@ -49,3 +49,29 @@ For any of the four full-height grouped numerators let $T=(r\tau+iu(1+\tau)/2)^2
 Choose $c>0$ with $c\log B_2<1/4$. If $0\le b\le c\log d$, (5) tends to zero as $d\to\infty$ and is below $1/2$ after one absolute lower threshold on $d$. This proves the uniform limiting numerator margin $J/2$. At $\tau=1$ the conditional law converges to the uniform distribution on maximal-cardinality admissible sets, agreeing with the finite terminal rule, so the margin extends there. For the raw second mask the relative one-row reduction in central capacity tends to $1-\tau$ by the same bounded-$e$ binomial ratio as in the [top-three proof](mixed-last-three-heights.md). Thus the grouped multiplier in (5) is the correct one.
 
 For each fixed $d$, only finitely many deadline patterns occur, and the terminal convergence at positive limiting density gives all actual positive-density signs once the rank is sufficiently large. The all-pattern dilute theorem covers every sequence approaching zero density. Together these yield the stated quantifiers.
+
+## Removing permanently unavailable terminal rows
+
+The same conclusion holds after a block of always unavailable latest rows is removed from the ground set. More precisely, let $d_0$ latest rows be individually impossible and let $D_*=d-d_0$ be the size of the remaining active interval. Compute the smallest forbidden cardinality $g$ in that remaining interval. For all sufficiently large $D_*$, the uniform sufficient condition becomes
+\[
+                   d_0+D_*-g\le c'\log D_*
+\]
+with an absolute $c'>0$. If all active sets are possible the common-$d_0$ theorem already applies without this condition.
+
+Indeed the conditioning fixes those $d_0$ latest rows to absence, independently of the other Bernoulli variables. Their contributions to (1) give exactly $\tau\sum_{\ell=1}^{d_0}A_\ell a^\ell$, producing the common-$d_0$ multiplier. The exchange proof on the active interval still gives $\beta_\ell\le\tau(D_*-g+1)/(g-1)$. At such a pivotal position the number of possible unmarked internal returns is at most $d_0+D_*-g$, including the permanently unavailable positions. Thus the error relative to the original full $J$ in (5) is bounded by
+\[
+        (1+C_0)B_2^{d_0+D_*-g+1}
+                  \frac{(D_*-g+1)\sqrt{D_*+d_0}}{g-1}.
+\]
+The common-$d_0$ numerator has a positive absolute fraction of $J$ uniformly in $d_0,\tau,r$. For all sufficiently large $d_0$ this is the explicit $0.11J$ [uniform Fejér margin](growing-terminal-deficit.md). For the finitely many remaining $d_0$, equation (3) of the terminal theorem gives $B\ge b_0/2$, $0\le P\le b_0-\delta_0$ with $\delta_0>0$. Using $\Re T\ge-(1+\tau)u^2 J/(4\tau)$, their relative margins are bounded below by
+\[
+  q+\tau b_0/2-(1+\tau)(b_0-\delta_0)/4
+             =q(1-b_0/4)+(1+\tau)\delta_0/4>0 .
+\]
+Taking $c'$ sufficiently small and then $D_*$ sufficiently large makes the preceding error smaller than this absolute fraction. The same limiting argument gives the actual signs.
+
+## An angular band for every terminal pattern
+
+For every fixed $d$ there are $\varepsilon_d>0$ and $N_d$ such that at every actual positive Jacobi node $r\ge1-\varepsilon_d$ and all $n\ge N_d$, **every** terminal profile with heights in $[n-1-d,n-1]$ has all present strict mixed signs, at every selection density. This band has no restriction on the forbidden cardinalities or the number of physical long columns.
+
+Use the common dilute theorem near $\tau=0$. In the remaining closed positive-density band use (1), which still holds if $g=1$. At $r=1$, $A_{\ell,D_{<\ell}}(1)$ is 1 if the suffix has no internal forced mark and 0 otherwise, since any positive excursion requires a factor $y$. Each term in (1) therefore has nonnegative real value and nonnegative removable value of its imaginary part divided by $ru$, the latter being $\ell A_{\ell,D_{<\ell}}(1)$. Hence $\Re E(1)\ge1$, and the normalized imaginary part of $E$ is nonnegative there. For all four grouped multipliers $\Re T(1)=\tau^2 M(1)\ge0$ and $J(1)>0$ for $\tau>0$. This gives strict positivity on the angular face, including $\tau=1$ by the maximal-set law. For fixed $d$ the finite collection of polynomials, with conditional Bernoulli weights continuous through that endpoint, gives one neighborhood of $r=1$ uniformly on the closed density band by compactness. The uniform terminal transfer gives the actual signs, and the dilute theorem completes the density range.

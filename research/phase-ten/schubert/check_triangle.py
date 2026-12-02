@@ -16,7 +16,7 @@ SCALE=1<<20
 LIMIT=1<<60
 
 
-def certify(index,mesh):
+def certify(index,mesh,coercivity_bits=None):
     import numpy as np
     from flint import arb,ctx
     from check_full_second import bessel_value,root
@@ -68,6 +68,17 @@ def certify(index,mesh):
     first_empty=plus(product(take(g,0),dq0),product(q,plus(dwide,product(lost,diff))))[0]
     first_decorated=plus(plus(one,product(take(dg,0),take(q,0))),
                         product(q,minus(dg,product(take(dg,0),diff))))[0]
+    debit = 0 if coercivity_bits is None else SCALE >> coercivity_bits
+    def subtract_debit(values, amount):
+        if amount == 0:
+            return values
+        if maxabs(values) + amount >= LIMIT:
+            raise OverflowError('integrand margin debit')
+        return values - amount
+    # The existing first empty row encloses e0/s. The debit on e0 itself
+    # is eta*s on [0,1], and the decorated debit is eta everywhere.
+    first_empty = subtract_debit(first_empty, debit)
+    first_decorated = subtract_debit(first_decorated, debit)
     def prefix(values):
         if not len(values):
             return np.zeros(1,dtype=np.int64)
@@ -110,6 +121,11 @@ def certify(index,mesh):
                 firstterm=product(take(g,i),slope)
                 improved=product(sbox,plus(firstterm,product(take(q,tail),diffquot)))[0]
                 row=np.maximum(row,improved)
+            if debit:
+                if k:
+                    row = subtract_debit(row, debit)
+                elif i < mesh:
+                    row = subtract_debit(row, (debit*(i+1) + mesh-1)//mesh)
             if int(maxabs(row))*6*mesh*n>=LIMIT:
                 raise OverflowError('cell integration')
             incr=mesh*(3*row[0]+6*prefix(row[1:]))
@@ -128,8 +144,11 @@ def certify(index,mesh):
             if minimum[k] is None or margin<minimum[k]:
                 minimum[k]=margin
             curs[k]=after
-    return dict(index=index,panels=n,panels_per_unit=mesh,fixed_point_denominator=SCALE,
+    result=dict(index=index,panels=n,panels_per_unit=mesh,fixed_point_denominator=SCALE,
                 minimum_vertex_slack=minimum)
+    if coercivity_bits is not None:
+        result['integrand_margin_denominator'] = 1 << coercivity_bits
+    return result
 
 
 if __name__=='__main__':
@@ -139,17 +158,20 @@ if __name__=='__main__':
     parser.add_argument('--last',type=int,required=True)
     parser.add_argument('--mesh',type=int,required=True)
     parser.add_argument('--max-mesh',type=int)
+    parser.add_argument('--coercivity-bits',type=int)
     parser.add_argument('--output',type=Path)
     args=parser.parse_args()
     cap=args.max_mesh or args.mesh
     if not 1<=args.first<=args.last<=509 or not 8<=args.mesh<=cap<=512:
         parser.error('Use valid node and mesh bounds')
+    if args.coercivity_bits is not None and not 0 <= args.coercivity_bits <= 20:
+        parser.error('The dyadic integrand margin needs 0..20 bits')
     results=[]
     for i in range(args.first,args.last+1):
         mesh=args.mesh
         while True:
             try:
-                result=certify(i,mesh)
+                result=certify(i,mesh,args.coercivity_bits)
                 break
             except OverflowError:
                 raise
