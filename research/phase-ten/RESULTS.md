@@ -4,21 +4,21 @@
 
 ## Schubert 棋盘
 
-存在绝对整数 \(K_0\)，对所有 \(n>K\ge K_0\)、\(1\le H\le K\)，棋盘 \(1^p,2^q,H,K\) 在任意短列数量与独立非负列权下有恰好 \(n\) 个互异负根。两个 Bessel 积分已在每个真实节点、每个连续切点 \(0<X\le Y\le c\) 证明严格正。一个显式原函数给出 \(c\ge160\) 的统一估计，前五十个节点通过一套定向区间证书。仅第一个节点需要每单位 32 个小区间，其余用 8 个。此有限步骤在 Kanako 的 cgroup 峰值为 29,114,368 字节。[整板定理与量词](schubert/double-large-height.md) · [卷积原函数](schubert/incomplete-convolution.md) · [高频证明](schubert/fifty-interior-nodes.md) · [全部节点的证书](verification/all-bessel-triangles.json) · [解析复核](verification/schubert-endpoint-review.md) · [区间复核](verification/triangle-review.md)
+对所有 \(n>K\ge10^{120}\)、\(1\le H\le K\)，棋盘 \(1^p,2^q,H,K\) 在任意短列数量与独立非负列权下有恰好 \(n\) 个互异负根。两个 Bessel 积分已在每个真实节点、每个连续切点 \(0<X\le Y\le c\) 证明严格正。一个显式原函数给出 \(c\ge160\) 的统一估计，前五十个节点通过一套定向区间证书。仅第一个节点需要每单位 32 个小区间，其余用 8 个。此有限步骤在 Kanako 的 cgroup 峰值为 29,114,368 字节。[显式统一界](schubert/effective-double-height.md) · [独立复核](verification/effective-double-height-review.md) · [整板定理与量词](schubert/double-large-height.md) · [卷积原函数](schubert/incomplete-convolution.md) · [高频证明](schubert/fifty-interior-nodes.md) · [全部节点的证书](verification/all-bessel-triangles.json) · [解析复核](verification/schubert-endpoint-review.md) · [区间复核](verification/triangle-review.md)
 
-对有界的较高列，\(K=3\) 有直接证明，已有 \(4\le K\le25\) 的全秩证书。\(K_0\) 目前是存在性截止，两个范围之间的衔接仍开放。有限 Jacobi 秩还得到精确的部分卷积公式，只需固定个数的 Gegenbauer 端值即可求一个切段。三段的一般形式可按最短间距求和。第 21 至 25 个高度增加了 823,888 项低秩节点符号。区间端值不够紧时，围绕同一根包围区间的中点作泰勒展开，全部通过，无须进一步二分。[有界高度证书](verification/bounded-double-heights.json) · [离散端值公式](schubert/finite-prefix-primitive.md) · [三段公式和适用边界](schubert/three-piece-endpoints.md)
+对有界的较高列，\(K=3\) 有直接证明，已有 \(4\le K\le25\) 的全秩证书。尚待衔接的是 \(26\le K<10^{120}\) 中已有部分定理没有覆盖的参数。有限 Jacobi 秩还得到精确的部分卷积公式，只需固定个数的 Gegenbauer 端值即可求一个切段。三段的一般形式可按最短间距求和。第 21 至 25 个高度增加了 823,888 项低秩节点符号。区间端值不够紧时，围绕同一根包围区间的中点作泰勒展开，全部通过，无须进一步二分。[有界高度证书](verification/bounded-double-heights.json) · [离散端值公式](schubert/finite-prefix-primitive.md) · [三段公式和适用边界](schubert/three-piece-endpoints.md)
 
 对任意固定列数，所有长列都足够近满时，整板有 \(n\) 个互异负根。三条长列还允许首列低比例、末列至少固定正比例、中间列任意慢地增长。任意固定的自由商严格正的前缀都可反复添列。每一步选足够高的新列，结论就同时覆盖其上的全部秩。具体可从任意一个固定高度开始，也可从已核验的任意一对高度开始。不同步变化的连续添列阈值依赖已有前缀。[近满多列证明](schubert/many-flags.md) · [独立审查](verification/many-flags-review.md) · [三列的尺度衔接](schubert/three-separated-heights.md) · [反复添列定理](schubert/iterated-separated-flags.md) · [独立审查](verification/iterated-flags-review.md) · [有明确常数的有限秩角带](schubert/angular-two-cut.md) · [中心的 Catalan 分块](schubert/free-central-blocks.md)
 
 自由极限中的双截断量现在有固定长度的端点公式。它在全部高度、所有角度 $0<\theta\le1/1000$ 下给出四种所需符号。有限秩还可把反转递推写成各项非负权重的相邻配对展开。当角度随秩接近谱端时，前缀各项可有不同符号。存在一个在整个谱区间非负的显式多项式，它在真实最大节点的反转泛函上取负值，排除了用正测度把有限秩直接平均为自由情形的路线。[自由端点](schubert/free-double-endpoints.md) · [小角证明](schubert/free-small-angle.md) · [独立复核](verification/free-double-review.md) · [反转泛函反例](schubert/reverse-chebyshev-measure.md)
 
-双长列的前三个正 Jacobi 节点已对所有允许秩和高度完成。按 Dyck 路的上步数分层，三个节点分别只需深度 8、13、17 的整数多项式。三长列也在最大节点取得全高度、全秩的四组符号。自由极限中，所有高度在整个中心谱区 $0\le r\le1/2$ 都严格为正。一般第 $i$ 个真实节点只需深度 $12i$ 即可把相对于首层的截断误差压到 $1/60000$ 以下。[最大节点](schubert/dyck-degree-reduction.md) · [第二、三节点及一般深度](schubert/dyck-interior-nodes.md) · [锥的独立复核](verification/dyck-interior-review.md) · [三长列与小秩精确余量](schubert/dyck-many-heights.md) · [自由中心谱](schubert/free-central-certificate.md)
+双长列的前三个正 Jacobi 节点已对所有允许秩和高度完成。按 Dyck 路的上步数分层，三个节点分别只需深度 8、13、17 的整数多项式。三长列也在最大节点取得全高度、全秩的四组符号。自由极限中，所有高度在全谱 $0\le r\le1$ 均具有所需严格符号。最后的角带通过精确的整数高度插值归约为同一个三变量不等式，其统一下界超过 $1/4$。一般第 $i$ 个真实节点只需深度 $12i$ 即可把相对于首层的截断误差压到 $1/60000$ 以下。[最大节点](schubert/dyck-degree-reduction.md) · [第二、三节点及一般深度](schubert/dyck-interior-nodes.md) · [锥的独立复核](verification/dyck-interior-review.md) · [三长列与小秩精确余量](schubert/dyck-many-heights.md) · [自由中心谱](schubert/free-central-certificate.md) · [自由角带与任意高度](schubert/free-angular-interpolation.md) · [整数回执](verification/free-angular-all.json) · [独立复核](verification/angular-interpolation-review.md)
 
-在充分大秩，指定至少 $C\sqrt n$ 条满高列时，四组混合系数在全部真实正节点同时具有严格符号。若指定列占固定正比例，还可把其共同高度改为 $n-1-d$，容许 $d\le c_\delta\sqrt n$。这些是指定子集系数的定理。整板还涉及更小的子集。[满高列数证明](schubert/square-root-full-columns.md) · [独立审查](verification/square-root-full-columns-review.md) · [可增长的共同亏高](schubert/growing-terminal-deficit.md) · [独立审查](verification/growing-terminal-deficit-review.md)
+在充分大秩，指定至少 $C\sqrt n$ 条满高列时，四组混合系数在全部真实正节点同时具有严格符号。若指定列占固定正比例，还可把其共同高度改为 $n-1-d$，容许 $d\le c_\delta\sqrt n$。对实际满高列，径向矩公式进一步控制到每个选择数，并允许任意多独立列权。[含两种短列的整板证明](schubert/full-column-all-short-groups.md) · [无短组独立复核](verification/full-column-radial-review.md) · [四组整板独立复核](verification/full-column-all-short-review.md) · [满高列数证明](schubert/square-root-full-columns.md) · [独立审查](verification/square-root-full-columns-review.md) · [可增长的共同亏高](schubert/growing-terminal-deficit.md) · [独立审查](verification/growing-terminal-deficit-review.md)
 
 在真实中心谱 $0<r\le1/2$，若 $K\ge30000$ 或 $n\ge220000$，双长列四组混合系数均有严格符号。实际全谱还覆盖 $K\sin\theta\ge10^6$。这两条有效界无须逐个检查高秩节点。[中心谱与明确秩界](schubert/finite-central-cutoff.md) · [中心卷积复核](verification/finite-central-cutoff-review.md) · [高频界](schubert/finite-upper-frequency.md) · [高频界复核](verification/finite-upper-frequency-review.md)
 
-固定上步数 $p\ge1$ 的均匀 Motzkin 游走，其正高度内部时刻总数与从 $[n]$ 均匀选取 $p+1$ 个数的次大值同分布。由此得到满高棋盘的两指标计数矩阵在 $p\ge1$ 上所有子式严格为正。增加任一满高列权时，新旧 Gamma 系数之比随 $p$ 严格增加。还可任意固定满高列权，增加高度一列的总权重，得到同样的严格比较。[次大值定律和严格全正性](schubert/full-columns-total-positivity.md) · [首行短装饰](schubert/first-row-total-positivity.md)
+固定上步数 $p\ge1$ 的均匀 Motzkin 游走，其正高度内部时刻总数与从 $[n]$ 均匀选取 $p+1$ 个数的次大值同分布。由此得到满高棋盘的两指标计数矩阵在 $p\ge1$ 上所有子式严格为正。增加任一满高列权时，新旧 Gamma 系数之比随 $p$ 严格增加。还可任意固定满高列权，增加高度一列的总权重，得到同样的严格比较。[次大值定律和严格全正性](schubert/full-columns-total-positivity.md) · [首行短装饰](schubert/first-row-total-positivity.md) · [直接路径计数回放](verification/positive-time-law.log) · [两前缀联合分布及单调性的边界](schubert/two-prefix-occupation.md)
 
 ## WT
 
@@ -40,15 +40,17 @@
 
 ## Gamma 集合划分
 
-第 14712、15105、15733、16769 行在阈值九的整行实根形状集合均不连通。第 14712 行在 \(\kappa=2333\pm10^{-8}\) 的整个闭区间有非实根。在第 15733 行，四个不相交参数盒各有一个横截二重根，另一个实标记把每个盒均置于整行非实区域的内部。加上该区域的全局边界，至少有六个不同的正临界形状。[四行证明与证书](ordered/smaller-disconnected.md) · [四次折叠及独立标记](ordered/small-row-folds.md)
+第 14712、15105、15733、16769 行在阈值九的整行实根形状集合均不连通。第 14712 行在 \(\kappa=2333\pm10^{-8}\) 的整个闭区间有非实根。第 15733 行的十八个局部折叠及两处整行边界见下文。[四行证明与证书](ordered/smaller-disconnected.md)
 
-记 \(d=\lfloor n/j\rfloor\ge2\)。若 \(j\ge(d+2)^{40d^2}\)，全部 \(0<\kappa\le1\) 都有 \(d\) 个简单负根。沿 \(d^3\log(d+2)=o(\log j)\) 的序列，结论最终同时覆盖所有正形状及普通极限。固定阈值的全阶结论和 \(\kappa=1\) 一般有序猜想仍开放。固定行反演公式还经第 48 行六个系数与独立递推直接核对。[统一证明](ordered/reciprocal-rod-gaps.md) · [独立审查](verification/gamma-proportional-review.md) · [反演公式](ordered/fixed-row-reversion.md) · [第 48 行回放](verification/row-reversion-48.json)
+记 \(d=\lfloor n/j\rfloor\ge2\)。若 \(j\ge(d+2)^{40d^2}\)，全部 \(0<\kappa\le1\) 都有 \(d\) 个简单负根。沿 \(d^3\log(d+2)=o(\log j)\) 的序列，结论最终同时覆盖所有正形状及普通极限。各阈值同时覆盖形状全区间的全阶结论仍开放。阈值二、三、四的有序端点已有全阶交错定理。[Schubr 原文范围](../phase-nine/ordered/schubr-audit.md)固定行反演公式还经第 48 行六个系数与独立递推直接核对。[统一证明](ordered/reciprocal-rod-gaps.md) · [独立审查](verification/gamma-proportional-review.md) · [反演公式](ordered/fixed-row-reversion.md) · [第 48 行回放](verification/row-reversion-48.json)
 
 对所有 $j\ge2$，次数 $d=\lfloor n/j\rfloor\le3$ 的每一行在 $0<\kappa\le1$ 都有恰好 $d$ 个互异负根。由高阈值的全形状定理以及剩余有限行判别式的连续性，存在一个共同的 $\kappa_*>1$，使同一结论对全部 $0<\kappa<\kappa_*$ 成立。三次情形用两个无量纲系数比控制其判别式，两变量分别凹。小阈值的 779 个三次判别式在逆形状参数上所有系数均严格为正，所以这些行还覆盖全部形状和普通极限。[二次行](ordered/quadratic-all-cutoffs.md) · [三次行及参数范围](ordered/cubic-all-cutoffs.md) · [779 行证书](verification/gamma-cubic-small-all.json) · [独立复核](verification/gamma-cubic-all-review.md)
 
+对阈值二，每个 $n\ge2$、每个 $0<\kappa\le1/16$ 都有恰好 $\lfloor n/2\rfloor$ 个互异负根。这个形状范围与行号无关。证明令生成函数的两个奇点按指定夹角移动，在同一组 Gegenbauer 分离点上同时控制所有低次系数。对一般解析的二次分母扰动也有相应的全行实根保持定理。[一般定理](ordered/quadratic-denominator-stability.md) · [有明确常数的证明](ordered/explicit-quadratic-shapes.md) · [独立复核](verification/quadratic-denominator-review.md) 在 $0<\kappa\le10^{-4}$，第 $n$ 行与第 $n+1,n+2$ 行都严格交错。另有一个共同的定性起始行，此后阈值二的整行实根性同时覆盖全部 $0<\kappa\le1$。[两个行间移位](ordered/quadratic-interlacing-window.md) · [全形状统一渐近证明](ordered/quadratic-all-shapes-asymptotic.md)
+
 固定行的 Gamma 判别式在逆参数上的确切次数为 $L=(d-1)(2(n-1)-(j-1)d)$。在负倒数 $-1/m$ 处有 $d-m$ 个射影根汇于无穷远，排出强制因子 $\prod_{m=1}^{d-2}(1+m\beta)^{d-m-1}$。固定 $m,j$ 后，强制重数对所有充分大 $n$ 恰好达到等号。还有无限族有限行出现额外重数。余下次数给出正临界参数数目及实根区域连通分支的上界。独立整数结式验算同时证明 $2\le j\le5$、次数四至六的 42 行在全部正形状和普通极限均有简单负根。[判别式与共振族](ordered/discriminant-divisors.md) · [精确重数的独立证明](verification/gamma-divisors-review.md) · [42 行结果](verification/gamma-divisors.json)
 
-第 15733 行有至少十八个不同的正临界形状。十八个互不相交的有理盒各有一个横截二重根，其中十个随 $\kappa$ 增大发生实根对离开实轴，八个发生恢复。整个 $\kappa=7138\pm10^{-12}$ 闭区间同时有至少六对不同非实共轭根。结合每次变化的方向，正判别式零点的总重数至少二十四，闭区间严格左侧至少十八，严格右侧至少六。[十八次折叠与计数](ordered/eighteen-folds.md) · [全部有理盒](verification/gamma-fold-family-15733.json) · [六对根的采样证明](ordered/sampled-logarithmic-inertia.md) · [负惯性独立审查](verification/gamma-inertia-review.md)
+第 15733 行有至少二十个不同的正临界形状。十八个互不相交的有理盒各有一个横截二重根，其中十个随 $\kappa$ 增大发生实根对离开实轴，八个发生恢复。每个盒内另有严格的逆 Laguerre 不等式，故其中的折叠都与至少两处整行实根边界不同。整个 $\kappa=7138\pm10^{-12}$ 闭区间同时有至少六对不同非实共轭根。结合每次变化的方向，正判别式零点的总重数至少二十四，闭区间严格左侧至少十八，严格右侧至少六。[十八次折叠与计数](ordered/eighteen-folds.md) · [全部有理盒](verification/gamma-fold-family-15733.json) · [六对根的采样证明](ordered/sampled-logarithmic-inertia.md) · [负惯性独立审查](verification/gamma-inertia-review.md) · [十八个同步非实标记](verification/gamma-fold-family-markers.json) · [折叠及判别式计数复核](verification/eighteen-folds-review.md)
 
 ## 阈值四的采样不等式
 
@@ -56,7 +58,7 @@
 
 对所有实际标签数，根点 Turán 式还可等价写为一个活动变量的分数幂在指定点的严格凹性。第九行、九个合格标签、普通标记 $-100$ 给出严格反例，排除了以“活动多项式全实根”作为闭合条件。同一反例在整个负活动半轴仍满足所需曲率。阈值四的第 6 至 42 行共 703 个可比较的标签位置，其曲率经精确 Sturm 检查在整条非正实轴为正。阈值二则有纯代数的全阶定理，允许每个单元素块拥有独立的标记概率。[活动曲率](elementary/label-activity.md) · [703 项全半轴回放](verification/full-label-curvature.log) · [独立单元素权与删标签交错](elementary/weighted-singleton-interlacing.md)
 
-固定 $j\ge4$，记 $E=e+1$。当 $E^2\log^2(2E)\le c_{j,K}n$、$0<\eta E^{j-1}\le K n^{j-3}$，任意固定 $K$ 下，充分大行的上下两个实际多项式所有根均简单、为负且严格交错。阈值四、普通活动 $\eta=1$ 时，任意固定倍数的 $n^{1/3}$ 个标签均可使用。双边指数 $\exp(Az+D/z)$ 的各同余截面给出临界尺度全部有限位置的根。每个截面的零点简单、为负，相邻截面严格交错。[全行及任意固定密度](elementary/bounded-density-tags.md) · [临界根与截面](elementary/critical-density-edge.md) · [小密度下的全行证明](elementary/mixed-anchor-transfer.md) · [混合截面及小密度传递的独立审查](verification/mixed-anchor-review.md)
+固定 $j\ge4$，记 $E=e+1$。当 $E^2\log^2(2E)\le c_{j,K}n$、$0<\eta E^{j-1}\le K n^{j-3}$，任意固定 $K$ 下，充分大行的上下两个实际多项式所有根均简单、为负且严格交错。阈值四、普通活动 $\eta=1$ 时，任意固定倍数的 $n^{1/3}$ 个标签均可使用。双边指数 $\exp(Az+D/z)$ 的各同余截面给出临界尺度全部有限位置的根。每个截面的零点简单、为负，相邻截面严格交错。[全行及任意固定密度](elementary/bounded-density-tags.md) · [临界根与截面](elementary/critical-density-edge.md) · [小密度下的全行证明](elementary/mixed-anchor-transfer.md) · [混合截面及小密度传递的独立审查](verification/mixed-anchor-review.md) · [有界密度与双边截面独立复核](verification/critical-density-tags-review.md)
 
 ## 第 18420 行 Lean
 

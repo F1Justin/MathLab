@@ -1,5 +1,7 @@
 # A finite radial moment formula at a full-column node
 
+**All selection counts, empty short mask.** There is an absolute $n_0$ such that, at every rank $n\ge n_0$, for every $1\le m<n$ and every positive Jacobi node, the mixed coefficient of any specified $m$ full-height columns with empty short mask has its strict outward sign. Thus the board with arbitrarily many columns all of height $n-1$ and arbitrary independent nonnegative weights has the inherited strict alternating signs at the nodes whenever a positive effective weight occurs. The proof below treats the thin region of increasing selection counts, as well as fixed counts. For the three decorated groups the [all-node square-root bound](square-root-full-columns.md) is available.
+
 Let $n=2N+\epsilon$, $\epsilon\in\{0,1\}$, $B=N+\epsilon+3/2$, $D=N+1/2$, $X=1-r^2$, and $r>0$ a root of $A_n$. Define the polynomial
 \[
           f(x)={}_2F_1(-N,B;2;x),\qquad \phi(s)=f(Xs),
@@ -60,4 +62,58 @@ In particular $\mu_j>0$ for every $j\ge N+\epsilon$ at every positive node admit
 \[
         \mu_j=\frac1{j(j+1)}+\frac{X|D_{j+1}|}{j(j+1)}\mu_{j+1}.
 \]
-The coefficient tends to $X<1$ at infinity. The integral defining $M_j$ is bounded and tends to zero for this fixed polynomial, so iteration makes the final boundary term vanish and leaves a strictly positive series. Also $\mu_1=1/(XD_1)>0$. In the lower range $b_j=XD_j\mu_j$ satisfies $b_1=1$ and $b_j=1-t_jb_{j-1}$ with $t_j=j(j-1)/(X D_{j-1})$. These are exact finite-rank analogues of the [Bessel node moments](many-flags.md). For smaller growing $m$, positivity of the particular combination in (1) is a further sign problem; (4) and the positive upper boundary constrain it.
+The coefficient tends to $X<1$ at infinity. The integral defining $M_j$ is bounded and tends to zero for this fixed polynomial, so iteration makes the final boundary term vanish and leaves a strictly positive series. Also $\mu_1=1/(XD_1)>0$. In the lower range $b_j=XD_j\mu_j$ satisfies $b_1=1$ and $b_j=1-t_jb_{j-1}$ with $t_j=j(j-1)/(X D_{j-1})$. These are exact finite-rank analogues of the [Bessel node moments](many-flags.md).
+
+## Strict monotonicity of the finite Jacobi node moments
+
+Put $J=N+\epsilon$, $a=NB$, $c=\epsilon+3/2$, so $D_{j-1}=a+cj-j^2$. At every sufficiently large rank, uniformly at every positive Jacobi node,
+\[
+ b_1>b_2>\cdots>b_J>0>b_{J+1},\qquad
+              0<2\mu_1<6\mu_2<\cdots<J(J+1)\mu_J.                 \tag{5}
+\]
+Here the second sequence is $j(j+1)\mu_j=1-b_{j+1}$. We give both boundary conditions, because the first-order recurrence in the middle can amplify an arbitrary initialization error.
+
+First $\mu_J=[J(J+1)]^{-1}+O(J^{-3})$ uniformly in the node. Indeed for $j=J+l$ with $0\le l\le6$ the multiplier in the positive backward recurrence is at most $C(l+1)/J$. Its boundary term after seven steps is negligible: $|\mu_j|\le C n^3$ for every $j$. To see this, $|\phi(s)|=|A_n(\sqrt{1-Xs})|/(1-Xs)^{\epsilon/2}\le r^{-\epsilon}$. At the node, $u^2 A_n'=nA_{n-1}$ gives $(1-X)\phi'(1)=-n r^{1-\epsilon}A_{n-1}/2$. The [Christoffel–Darboux and endpoint bounds](positive-density-full-columns.md) yield $|A_{n-1}|\ge c_0u/n^2$, $u,r\ge c_1/n$. Thus $2/(nr|A_{n-1}|)\le C n^3$. Multiplying this last bound by seven $O(J^{-1})$ factors costs $O(J^{-4})$, and the six intermediate positive terms after the first contribute $O(J^{-3})$ in total. This proves the estimate. Since $D_J=(N+J+1)/2>0$, $D_{J+1}<0$, the positive integral tail gives $b_J>0>b_{J+1}$.
+
+For $1\le j\le J$ write $p_j=(1+t_{j+1})^{-1}$, $p_0=1$, $q_j=p_{j-1}-p_j$. One has
+\[
+                               p_J<b_J<p_{J-1}.                    \tag{6}
+\]
+The backward recurrence and $\mu_{J+1}>0$ give $b_J>XD_J/[J(J+1)]=1/t_{J+1}>p_J$. For the upper bound the preceding uniform expansion gives $b_J\le (1+O(J^{-1}))XD_J/[J(J+1)]$. On the other hand $p_{J-1}=XD_{J-1}/[J(J-1)+XD_{J-1}]$, and $D_{J-1}=3(N+J)/2$. The ratio of that upper estimate to $p_{J-1}$ tends uniformly to $1/3$ since $0<X<1$. This proves (6) at every sufficiently large $n$.
+
+For $j\le J$ set $A_j^*=Xa+(Xc-1)j+(1-X)j^2$. These are positive and strictly increasing at positive integer $j$, since $A_{j+1}^*-A_j^*=2j(1-X)+X(c-1)>0$. Algebra gives
+\[
+ q_j=\frac{Xj[2a+(c-1)(j+1)]}{A_j^* A_{j+1}^*}>0.
+\]
+Set $T_1=1$, $T_j=\prod_{i=2}^j t_i$, $Q_j=q_j/T_j$. This positive sequence is unimodal, with at most a two-point plateau. Indeed for $2\le j\le J$,
+\[
+ \frac{Q_j}{Q_{j-1}}=
+ \frac{2a+(c-1)(j+1)}{2a+(c-1)j}\;X D_{j-1}\;
+                  \frac{A_{j-1}^*/(j-1)^2}{A_{j+1}^*}.           \tag{7}
+\]
+Before any increase of the function $A_s^*/s^2=(1-X)+(Xc-1)/s+Xa/s^2$, the right side strictly decreases: its first factor and $D_{j-1}$ strictly decrease from $j=2$ onwards and $A_{j+1}^*$ strictly increases. If $Xc\ge1$ this monotonic interval covers all positive $s$. Otherwise the function decreases to $s_0=2Xa/(1-Xc)$ and then increases. For $j-1\ge s_0$ one has $Xa\le(j-1)/2$. When $j\ge3$, $D_{j-1}\le a$, $A_{j-1}^*/A_{j+1}^*<1$, and (7) is at most $(1+1/j)/[2(j-1)]<1$. If $j=2$ lies in this range then $XD_1\le X(a+1)\le(1+1/a)/2$, and (7) is less than one already for $a>3$. Thus all ratios after the decreasing interval lie below one, including the first integer at or beyond the threshold. This proves the unimodality assertion.
+
+Let $E_j=(b_j-p_j)/T_j$. The recurrence gives $E_1=Q_1$ and $E_j=Q_j-E_{j-1}$. Through the strictly increasing side $E_j>0$ by induction. At the far end (6) gives $0<E_J<Q_J$. On the nonincreasing side of $Q_j$ this strict pair propagates backward because $E_{j-1}=Q_j-E_j\in(0,Q_j)\subseteq(0,Q_{j-1}]$, with the upper inequality strict. A two-point plateau is covered from the latter side. Hence $b_j>p_j$ everywhere, and $b_j-b_{j+1}=(1+t_{j+1})(b_j-p_j)>0$. This proves (5).
+
+## The single sign change suffices
+
+For $1\le m\le N$ the rational coefficient multiplier (3) has $H_m(0)=0$ by $[w^m](1+w)^{n+1}(1+w)^{-n-1}=0$. Its partial fractions therefore give
+\[
+        \sum_{j=0}^{m-1}\frac{c_{n,m,j}}{(j+1)(j+2)}
+                         =H_m(-1)-H_m(0)=H_m(-1)<0.               \tag{8}
+\]
+To verify the sign, the $k$th rational factor in (3) at $p=-1$ is $(k+1)(B-1)/(B-1+k)=(B-1)-(B-1)(B-2)/(B-1+k)$. The constant cancels as above. Thus $H_m(-1)=-(B-1)(B-2)I$, where
+\[
+ I=[w^m]\int_0^1 t^{B-2}\left(\frac{1+w}{1+tw}\right)^{n+1}dt
+ =\frac{(n+1)_{\underline m}}{(B-1)_{m+1}}
+       \frac{(n+3-m-B)_{m-1}}{(n+2-m)_{m-1}}>0.
+\]
+For the equality expand $(1+(1-t)w/(1+tw))^{n+1}$, integrate the term with $j$ numerator powers using $\int_0^1t^{B-2+m-j}(1-t)^jdt=(B-1)_{m-j}j!/(B-1)_{m+1}$, and apply terminating Vandermonde to ${}_2F_1(1-m,B-1;n+2-m;1)$. Positivity uses $n+3-m-B=D+1-m>0$ in the stated range.
+
+By (2), the $c_{n,m,j}$ are initially nonnegative and then negative, possibly negative throughout; the last one is strictly negative. By (5), $\nu_{j+1}=(j+1)(j+2)\mu_{j+1}$ is positive and increasing. At the index where the signs change, replacing all these factors by their common crossing value increases the sum $\sum_j c_{n,m,j}\nu_{j+1}/[(j+1)(j+2)]$. If all coefficients are negative use the first value. Equation (8) shows that this upper bound is strictly negative. Finally (1) and the derivative relation above give
+\[
+          \frac{F_{n,m}(r)}{y r A_{n-1}(r)}
+                  =\frac{n}{2y}\sum_j c_{n,m,j}\mu_{j+1}>0,
+              \qquad y=(r^2-1)/4<0.
+\]
+This proves the empty-group sign for $m\le N$. All remaining $m>N$ are covered for large $n$ by the independently established [positive-density result](positive-density-full-columns.md), completing the theorem.

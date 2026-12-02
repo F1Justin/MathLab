@@ -1,0 +1,4 @@
+kanako_before {"available": 9395716096, "swap_free": 53248, "memory_stall_10s": 0.0, "disk_free": 3260996759552}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+[{"rank": 3, "excursions": 4, "occupied_classes": 4}, {"rank": 4, "excursions": 9, "occupied_classes": 8}, {"rank": 5, "excursions": 21, "occupied_classes": 13}, {"rank": 6, "excursions": 51, "occupied_classes": 20}, {"rank": 7, "excursions": 127, "occupied_classes": 28}, {"rank": 8, "excursions": 323, "occupied_classes": 38}, {"rank": 9, "excursions": 835, "occupied_classes": 49}, {"rank": 10, "excursions": 2188, "occupied_classes": 62}]
+peak_bytes 13844480
