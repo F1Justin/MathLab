@@ -65,3 +65,21 @@ There is a consequence directly in physical lags. For a differentiability point 
        \frac{e^{s t}B(t)\,dt}{m_V(s)^2}
 \]
 concentrates at \(t/L=2k'(s)\) along that subsequence: every fixed complement \(|t/L-2k'(s)|\ge\delta\) has exponentially small mass. For the upper tail, exponential Markov with increment \(h>0\) gives normalized log upper bound \(2k(s+h)-2k(s)-h(2k'(s)+\delta)\), strictly negative for some small fixed \(h\); the lower tail uses \(-h\). Distinct differentiability points have strictly different slopes by strict convexity. Consequently a faster window has a continuum of distinct preferred macroscopic lags under these nearby positive tilts.
+
+## Locations required in the window itself
+
+Fix a nonnegative smooth compact probability density \(\phi\), independent of \(L\), with support radius \(D\), and put \(F=V*\phi\), \(Z_L(s)=\int e^{st}|F(t)|dt\). Uniformly for \(s\) in any compact real interval,
+\[
+       m_\phi(s)m_V(s)\le Z_L(s)\le C\sqrt{L+1}\,m_V(s).
+\]
+The lower estimate follows by retaining the signed integral. For the upper estimate, Plancherel applied to \(e^{st}F\) and \(|\widehat V(x+is)|\le m_V(s)\) gives an \(L^2\) bound \(m_V(s)\|e^{s\cdot}\phi\|_2\). Cauchy–Schwarz on the \(O(L)\) support completes the estimate. Thus \(\log Z_L(s)/L\to k(s)\) on the chosen subsequence. The same exponential Markov argument, now with the positive probability \(e^{st}|F(t)|dt/Z_L(s)\), yields concentration at \(t/L=k'(s)\) for every differentiability point \(s\in J\). This argument allows arbitrary signs and cancellation in the original window and needs no bound on its unweighted variation.
+
+For a sharp cutoff repair with \(L=a,\ R_a\le B_0a\), these locations lie strictly outside the core on a fixed neighborhood \(J_0\) of \(\rho\). Indeed \(k(\rho)>0\) by the [signed Laplace theorem](single-laplace-exponent.md). Shrink \(J_0\) so that \(s>0,\ k(s)\ge k(\rho)/2,\ |s-\rho|<k(\rho)/8\). The core's smoothed absolute tilt has rate at most \(|s-\rho|\), since \(\int e^{\rho t}|b_a(t)|dt=O(1)\); the contribution from \(V-b_a\) to the absolute tilt below \((1+\tau)a\) has rate at most \(s(1+\tau)-\rho\) by \(\|V-b_a\|_1=O(\sqrt a\,\delta_a)\). A sufficiently small fixed \(\tau>0\) puts both rates strictly below \(k(s)\) throughout \(J_0\). The tilted probability below \((1+\tau)a\) is thus exponentially small. Its concentration points \(u=k'(s)\) obey \(u\ge1+\tau\).
+
+For each such \(u\) and sufficiently small fixed \(\delta>0\), along the subsequence the original unsmoothed exterior must satisfy
+\[
+ \liminf_{a\to\infty}\frac1a\log
+   \int_{|t/a-u|\le\delta+D/a}|V(t)|dt
+       \ \ge\ k(s)-s(u+\delta),\qquad su-k(s)\ge\rho .
+\]
+The local lower bound follows from the concentration of \(|F|\), removing the tilt on the indicated interval, and \(|V*\phi|\le |V|*\phi\). For the other inequality the integral is at most \(O(\sqrt a\,\delta_a)\) once the enlarged interval lies beyond the core, and then one sends \(\delta\downarrow0\). Strict convexity of \(k\) forces a continuum of distinct exterior source locations in every sharp repair with a fixed support ratio below two.
