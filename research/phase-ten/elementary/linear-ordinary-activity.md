@@ -17,10 +17,10 @@ The logarithm exists on all the normalized contour disks below by the [two-delet
 
 ## Bounds that preserve the ordinary angular gaps
 
-Let \(H(w)=w M'(w)/M(w)\). On the needed disks \((\log M)'=1+o(1),\ H'=1+o(1)\), and \((\log M)^{(h)}=O_{j,h}(e^{1-h})\) for each \(h\ge2\); here \(e\) is the number of eligible labels. The last bound follows from Cauchy on the linear disk. More precisely, if \(\log M(w)=\sum_{l\ge1} c_lw^l\), with real coefficients, Cauchy gives \(|c_l|\le C_j e/(c'_j e)^l,\ c_1=1\). Therefore on the circle \(|z|=R\),
+Let \(H(w)=w M'(w)/M(w)\). On the needed disks \((\log M)'=1+o(1),\ H'=1+o(1)\), and \((\log M)^{(h)}=O_{j,h}(e^{1-h})\) for each \(h\ge2\); here \(e\) is the number of eligible labels. The last bound follows from Cauchy on the linear disk. More precisely, if \(\log M(w)=\sum_{l\ge1} c_lw^l\), with real coefficients, Cauchy gives \(|c_l|\le C_j e/(c'_j e)^l,\ c_1=n^r/(n)_{\underline r}=1+O_j(1/n)\). Therefore on the circle \(|z|=R\),
 \[
       \log|M(-\beta e^{ir\phi})|=f_\beta(\cos r\phi),\qquad
-      f_\beta'(x)=-\beta+O_j(\beta^2/e)\quad(-1\le x\le1).            \tag{3}
+      f_\beta'(x)=-c_1\beta+O_j(\beta^2/e)\quad(-1\le x\le1).            \tag{3}
 \]
 Use the Chebyshev expansion and \(\sup|T_l'|\le l^2\), obtained from \(|\sin(lv)|\le l|\sin v|\). The greatest ordinary power has coefficient \((1+u)R^r/r!\). Its real part and (3) together are a function of \(\cos(r\phi)\) whose derivative is \((1+o(1))(1+u)R^r/r!\), since \(\beta/((1+u)R^r)=\eta\binom er/n^r=o(1)\). This controls even the remote directions in which the leading harmonic recovers its maximum.
 

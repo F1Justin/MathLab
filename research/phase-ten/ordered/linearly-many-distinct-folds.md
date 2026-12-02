@@ -70,3 +70,26 @@ Indeed expanding the exponents in \(\lambda-\lambda_*\) gives \(\ell u\) and \(h
 The map consisting of the normalized coefficient and its \(u\)-derivative therefore has a real zero near \((u_*(\eta_{n,k}),0)\): the limiting Jacobian determinant is \(-F_\phi F_{uu}\ne0\), bounded away from zero on the fixed compact interval. This follows from the inverse function theorem with a small \(C^1\) perturbation, or from degree on a small disk and uniform invertibility there. The exact second mark derivative and the exact phase derivative remain nonzero. The \(v\)-windows of radius less than \(\pi\) about the different integers are disjoint in the actual shape coordinate, giving distinct parameters. The mark tends to \(s_\kappa\lambda_*(\eta)<0\) on these windows. Changing from \((u,v)\) to the physical mark and shape preserves transversality: the mark derivative is zero at the fold, the normalization is nonzero and \(X'(\eta)>0\).
 
 Finally \(F_{uu}>0\), and the derivative in increasing physical shape has the sign of \(F_\phi\Theta_*'\), namely the sign of \(h\). Thus the local pair becomes nonreal when \(h>0\), and becomes real again when \(h<0\). Formula (1) supplies arbitrarily many successive shape bands with either choice of sign. This is a count of actual double-root parameters, in addition to the [global lower bound for discriminant multiplicity](linear-collision-growth.md).
+
+## Counting measure and strength of the splitting
+
+The [fixed-width tube proof](../verification/distinct-folds-review.md) also counts every real-mark collision in \(|\lambda-\lambda_*(\eta)|\le\delta_J\), for a fixed \(\delta_J>0\). If \(n(M-\log w_0)\) is large positive the real branch dominates; if it is large negative, a real zero has sine phase bounded away from zero and the normalized mark derivative has magnitude at least \(c_J n\). The remaining bounded \(u\)-strip contains a unique frozen double zero modulo \(2\pi\). Uniform \(C^1\) convergence of the two-equation map gives uniqueness and an \(O_J(n^{-1})\) displacement in the \((u,v)\) chart. Thus for every interior \([a',d']\subset J\), the number of actual folds in this tube is
+\[
+       \frac n{2\pi}\,|\Theta_*(d')-\Theta_*(a')|+O_J(1).
+\]
+Their limiting counting measure divided by \(n\), in \((\eta,u)\), is the image of \(|\Theta_*'|\,d\eta/(2\pi)\) on the graph \(u=u_*(\eta)\). In physical shape the density is divided by \(X'(\eta)\). If \(\widehat\eta\) denotes an exact fold near the predicted center \(\eta_{n,k}\), then \(\widehat\eta=\eta_{n,k}+O_J(n^{-2})\), and its mark is \(\lambda_*(\widehat\eta)+u_*(\widehat\eta)/n+O_J(n^{-2})\). Successive shapes measured in the \(\eta\) variable are spaced by \(2\pi/(n|\Theta_*'(\widehat\eta)|)+O_J(n^{-2})\).
+
+The curvature of the physical collision can also be read off the frozen solution. Write \(R(t,\kappa)\) for the actual row in its physical mark \(t=s_\kappa\lambda\), so that \(R=R_t=0\) at the fold. Uniformly on any compact interior subinterval of the band, its physical derivative ratio satisfies
+\[
+ n\,\frac{R_\kappa}{R_{tt}}
+   =-\frac{s_\kappa^2}{X'(\eta)}
+         \frac{\Theta_*'(\eta)\ell}{h(\ell^2+h^2)}
+           +O_J(n^{-1}).                                                \tag{3}
+\]
+Indeed \(\partial_t=(n/s_\kappa)\partial_u\). In \(\partial_\kappa\) the term involving \(\partial_\kappa u\) vanishes at the double root, leaving \(X'(\eta)^{-1}(n\Theta_*'+O_J(1))\partial_v\). All derivatives of the nonvanishing normalization also drop out of this quotient there. At the model fold,
+\(F_\phi/F_{uu}=-\ell/[h(\ell^2+h^2)]\). The \(C^2\) error \(O_J(n^{-1})\) and the already established position estimate give (3). For each fixed row, the marked pair has leading local splitting
+\[
+ (t-t_{\mathrm f})^2\ \sim\
+        -2\,\frac{R_\kappa}{R_{tt}}\,(\kappa-\kappa_{\mathrm f}).
+\]
+This last limit takes \(\kappa\) to its own finite-row fold. Formula (3) subsequently gives the large-row coefficient of that local expansion.

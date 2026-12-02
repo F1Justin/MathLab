@@ -4,6 +4,10 @@
 
 ## Schubert 棋盘
 
+在第四个真实 Jacobi 节点，所有 \(n\ge11200\)、任意 \(H,K\) 的每个存在的双长列混合组均已证明有严格符号。该节点自 \(n=140000\) 起每一秩都有正比例数量的逐对负贡献。把末高方向缩成三个截面，再控制完整有符号和，得以覆盖这些实际负项。在 Kanako 串行核验三个截面时，两个严格余量分别超过 0.00122 和 0.02475，峰值 43,630,592 字节。[全首高与末高的证明](schubert/fourth-node-hermite.md) · [三截面回执](verification/fourth-sections.log) · [负项矩形](schubert/fourth-wave-marked-pair.md)
+
+对每个充分大的固定缺口 \(d\)，存在 \(N_d\)，使所有 \(n\ge N_d\) 时，高度取自 \(1,2,n-1-d,n-1\) 的任何多重列、任意非负列权，均有 \(n\) 个互异负根。把末端 Bessel 积分写成圆盘上的正密度，再用对称单峰 Fourier 系数证明全部选择数的三个符号，消除了逐个选择数检验的缺口。[全选择数定理](schubert/all-cardinality-disk.md) · [随缺口变化的离散传递](schubert/binomial-terminal-cardinality.md)
+
 双长列所有实际节点已统一覆盖到 \(K\theta\le3\pi\)。第三半波的宽区间估计在 \(900/128\) 起失效；改为枚举真实整数行并保留 Bessel 主项后，所有有理下界严格为正。[第三半波定理](schubert/true-third-wave.md) · [失败包围与新证书的推导](verification/true-third-wave-certificate.md) · [实际通过回执](verification/true-third-nodes.log) 对一般 Gegenbauer 参数，固定总次数并平衡两因子次数所得的线性化概率矩阵，所有不超过 \(s\) 阶的子式在各总次数均非负，当且仅当 \(\lambda\) 为正整数或 \(\lambda>s-1\)。实际 Schubert 升阶协方差矩阵在总次数 14 有严格负的四阶子式。[全部参数的分类与精确负对照](schubert/gegenbauer-consecutive-minors.md)
 
 对任意 \(1\le H\le K<n\)，实际 Jacobi 节点 \(r=\cos\theta\) 满足 \(K\theta\le2\pi\) 时，双长列各个非空混合组都有严格向外符号。在第四个及以后的节点与较长列高度至少 26 的新增范围，三个装饰组逐对为正，空组由截段前缀的下界控制。整板定理还须覆盖同一秩上其余节点。[第二半波与 Gegenbauer 协方差恒等式](schubert/true-second-wave.md) · [证书推导](verification/true-second-wave-certificate.md) · [Kanako 原始回执](verification/true-second-wave.log) 任取充分大的固定缺口 \(d\)，当 \(n\ge N_d\) 时，还可在任意数量的高度 \(n-1-d\) 列中加入至多一条高度介于 \(n-1-d\) 和 \(n-1\) 的列。[连续证书的独立复核](verification/arbitrary-exceptional-height-review.md) 更一般的单调行权在已证的秩和截段条件下也继承实根性。[随机前缀与相关截断](schubert/random-prefix-profiles.md)
@@ -34,6 +38,8 @@
 
 ## WT
 
+充分大的核心半径 \(a\) 已有完整可行修正，半径至多 \((983/500)a+o(1)\)，窗改动为 \(O(\delta_a)\)，外区一阶矩和相应最佳表的成本余量均为 \(\Theta(a\delta_a)\)。按最终半径 \(R\)，成本为 \(\Theta(R^{-1/2}e^{-500\rho R/983})\)。同一单割线 Green 势与高斯修正的充分条件要求放大倍数严格大于 1.95。无条件最小倍数仍开放。[1.966 的构造](wt/green-radius-1966.md) · [1.95 的机制下界](wt/arcsine-radius-barrier.md) · [独立复核](verification/green-arcsine-radius-review.md)
+
 完整 WT 修正已达到支撑半径 \(1.97a+o(1)\)，保持 \(O(\delta_a)\) 改动、精确能量、全滞后非负与双覆盖。按最终半径 \(R\) 计，其最佳可行表的成本余量为 \(\asymp R^{-1/2}e^{-100\rho R/197}\)。单对割线的 Green 势与高斯肩这一充分条件还受到来自物理系数和外轮廓的下界。[1.97 构造](wt/green-radius-197.md) · [独立复核](verification/green-radius-197-review.md) · [与采样密度无关的机制下界](wt/green-radius-barrier.md)
 
 非负对称单窗配任意可行表时，\(\alpha\beta>8/9+1/12500\)。把整条六频 Fourier 测试多项式代入真实续生方程的伴随算子，以同一张 Gram 矩阵控制交叉项。这把上一次 \(1/65000\) 的严格间隙放大了 5.2 倍。[证明](wt/reflected-fourier.md) · [有理证书回执](verification/reflected-fourier.log) · [独立复核](verification/reflected-fourier-review.md)
@@ -62,6 +68,8 @@
 
 ## Gamma 集合划分
 
+对每个固定阈值 \(j\ge6\)，所有充分大行的整行实根形状区域都不连通。在同一个固定有限形状区间里，第 \(n\) 行至少有 \(c_j n\) 个不同的横截二重根形状。三个主奇点等模的标记附近，每个相位周期恰有一次碰撞，临界点的间距、密度和局部平方根分裂系数均有渐近公式；形状增加时，实根对在某些区间离开实轴，在另一些区间恢复。另有只有两个主奇点的窄形状区间，其中每次碰撞都恢复一对实根。后者的局部分裂系数与前者有不同的行号阶数。[整行不连通](ordered/linear-collision-growth.md) · [三奇点折叠](ordered/linearly-many-distinct-folds.md) · [管内精确计数复核](verification/distinct-folds-review.md) · [双奇点折叠](ordered/stationary-two-branch-folds.md) · [独立复核及四臂根分布](verification/stationary-two-branch-folds-review.md)
+
 对每个固定阈值 \(j\ge6\)，取任何充分大的**有限**形状 \(\kappa\)，则充分大行有正比例非实根。设 \(X(\eta)=\kappa\)、\(b=1-\cos(2\pi/(j-1))\)。在真实标记尺度 \(X'(\eta)e^{-\eta}\)，短块多项式的非实根分支与 \(z+\lambda e^z=0\) 的近实分支发生竞争，产生两条带正质量的非实曲线。直接局部证明给出非实比例乘 \(\eta\) 的下极限至少 \(j\sqrt{1-b^2}/\pi\)。阈值九也在此范围内。[独立局部证明](ordered/nonreal-large-shape-arcs.md) · [完整极限层](ordered/large-shape-complex-edge.md) · [任意阈值的深度分布](ordered/all-cutoff-large-shape-scales.md) · [通常尺度的极限分布](ordered/typical-large-shape-law.md)
 
 每个固定阈值 \(j\ge2\) 都存在一个正形状区间，其内全部行在所有 \(1,\ldots,j\) 移位上严格交错。按单位几何平均数缩放零点后，根绝对值的对数方差在零形状的导数，阈值二为 \(4/3\)，所有 \(j\ge3\) 为 \(-j(j-1)/(j+1)\)。对每个较高阈值，这个方差在某个有限正形状达到全局最小。在全部正形状，即使极限零点含复数，方差仍有精确的主辐角平方修正。[全行小形状定理](ordered/small-shape-all-fixed-cutoffs.md) · [Mellin 变分](ordered/cutoff-mellin-contraction.md) · [复零点与全局极小](ordered/complex-logarithmic-spread.md) · [独立复核](verification/cutoff-mellin-review.md)
@@ -87,6 +95,8 @@
 第 15733 行有至少二十个不同的正临界形状。十八个互不相交的有理盒各有一个横截二重根，其中十个随 $\kappa$ 增大发生实根对离开实轴，八个发生恢复。每个盒内另有严格的逆 Laguerre 不等式，故其中的折叠都与至少两处整行实根边界不同。整个 $\kappa=7138\pm10^{-12}$ 闭区间同时有至少六对不同非实共轭根。结合每次变化的方向，正判别式零点的总重数至少二十四，闭区间严格左侧至少十八，严格右侧至少六。[十八次折叠与计数](ordered/eighteen-folds.md) · [全部有理盒](verification/gamma-fold-family-15733.json) · [六对根的采样证明](ordered/sampled-logarithmic-inertia.md) · [负惯性独立审查](verification/gamma-inertia-review.md) · [十八个同步非实标记](verification/gamma-fold-family-markers.json) · [折叠及判别式计数复核](verification/eighteen-folds-review.md)
 
 ## 阈值四的采样不等式
+
+对每个固定 \(j\ge4\)，存在 \(c_j>0,N_j\)，使 \(n\ge N_j\)、\(j-1\le e\le c_j n\) 时，全部真实活动强度 \(0<\eta\le1\) 上下两行都严格负交错，上行的每个根随活动严格向右移动。这覆盖全部次线性标签列数，也覆盖一个固定的正比例。另在满活动时，真实常数项的 \(n\log n\) 主系数在标签比例 \((j-2)/(j-1)\) 出现折角；阈值四为 \(2/3\)。这个折角给出组成与鞍点的转变，交错的最优密度仍开放。[正密度定理](elementary/linear-ordinary-activity.md) · [双删除恒等式](elementary/ordinary-amplitude-deletions.md) · [独立复核](verification/linear-ordinary-activity-review.md) · [常数项的组成转变](elementary/eligible-density-transition.md)
 
 保留 Airy 转折点随活动移动的一阶项后，对每个固定 \(M\) 已覆盖普通活动 \(e\le M n^{22/27}\)。对任意标签密度，已证活动尺度内每个固定的近零 Airy 窗均有唯一简单实根，速度也有带相对误差的首项。[平移转折点](elementary/translated-airy-activity.md) · [独立复核](verification/translated-airy-activity-review.md) · [根速度](elementary/airy-root-velocity.md)
 

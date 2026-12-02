@@ -10,4 +10,4 @@ At \(a=m\in\mathbb Z_{\ge0}\), the two factorial ratios give exactly \(\prod_{h=
 
 For the two exact examples the [independent checker](../schubert/check_gegenbauer_obstructions.py) computes each entry directly from normalized DLMF 18.18.22 and computes determinants by the signed permutation sum. It checks every probability sum at the two degrees and every one of the sixteen printed rational upper tails, so its arithmetic uses neither the production row-ratio recurrence nor determinant elimination.
 
-The independent replay is pending. The Kanako launch guard observed 5.57 GiB available against its 6 GiB entry threshold, so that attempt did not start the checker.
+Kanako completed the independent replay after free memory recovered. The direct permutation sums returned \(-2/347633\) and \(-322543/1318261040819850\). Peak memory for the three serial scalar checkers was 13,881,344 bytes. [Worker receipt](fourth-node-and-covariance.log)
