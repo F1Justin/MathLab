@@ -76,7 +76,7 @@ The final term accounts for the signed horizontal boundary displaced by at most 
 
 ## Endpoint form of the signed long-row sum
 
-There is also an exact one-dimensional representation in the remaining finite ranks. It is convenient to use the same positive normalization as above and to take \(f_m=A_m\) for empty, \(f_m=D_{m,S}/(m_Su)\) for an original mask. In the empty case \(f_n=0\); in a marked case \(f_n=(C_S/m_S)d_n\) by the exact node relation. Put \(a=\max S\), using zero for empty, and define the two-piece prefixes
+The [three-piece endpoint decomposition](three-piece-endpoints.md) already bounds the number of two-series primitives by the shortest of the first height, the separation or the final deficit, up to fixed endpoints. Specializing it to the full signed fourth-node quotient gives the following row and terminal forms in the remaining finite ranks. It is convenient to use the same positive normalization as above and to take \(f_m=A_m\) for empty, \(f_m=D_{m,S}/(m_Su)\) for an original mask. In the empty case \(f_n=0\); in a marked case \(f_n=(C_S/m_S)d_n\) by the exact node relation. Put \(a=\max S\), using zero for empty, and define the two-piece prefixes
 \[
  P(L;N)=\sum_{b=0}^L A_b A_{N-b},\qquad
  L_f(H;N)=\sum_{a<j\le H}f_j A_{N-j}.
@@ -105,3 +105,20 @@ In fact \(T(H,n-1)\) itself has a finite endpoint expression. Using \(\sum_{m=0}
 \end{split}                                                     \tag{7}
 \]
 For the last line, for each \(j\) the nonempty two other segments have combined length \(n-j\); their convolution is \([z^{n-j}]A(z)^2-2 A_{n-j}\). The two singles in the second line count each admissible row in both of its roles. Thus (6) has at most \(n-K-1\) scalar endpoint evaluations; (5) offers the alternative of \(H-a\) evaluations. At the fourth node \(K\theta>3\pi\) forces \((n-K)\theta<c-3\pi<3.9\). Once \(K\theta\ge9.5\), each \(A_b\) in (6) is strictly positive: \((b+3/2)\theta\le x-(K+1)\theta<c-9.5<3.824\) because \(x-c<\theta\), whereas the first Bessel zero exceeds 3.83. The positive dilation represents all such indices by positive first-lobe values. The differences in braces still require signed control.
+
+## The shorter terminal sum gives a lower rank floor
+
+The [archived one-dimensional full-second-cut certificate](../verification/full-second.log) gives at \(c=j_{1,4}\), simultaneously for \(0.3\le X\le c\),
+\[
+                    E_0(X,c)>0.557,\qquad E_1(X,c)>3.65 .
+\]
+Together with terminal cancellation, this proves **every first-height group at this node for \(n\ge500000,\ K\ge999n/1000\)**, and also for \(n\ge10^6,\ K\ge499n/500\). The argument uses the actual signed row sum, including the negative individual pairs.
+
+Here (1)–(3) and their quadrature constants remain valid at \(\theta<2.7\cdot10^{-5}\): the \(O(\theta^2)\) residuals still fit the displayed constants, \(n\theta>13\), and \(d_n>0\). Write \(\zeta=c-Y\), so \(0\le\zeta<(n-K+3/2)\theta\). The continuous counterpart of the summand cancellation at \(b=0\) in (6) is \(e_i(s,c)=0\) for both masks and every \(s\). Therefore
+\[
+ |d(E_0(X,Y)-E_0(X,c))|\le0.75X\zeta^2,\qquad
+ |d(E_1(X,Y)-E_1(X,c))|\le0.5X\zeta^2
+\]
+by integrating the coordinate derivative bound already proved. At \(n\ge500000,\ K\ge0.999n\) one has \(\zeta<0.01341\) and \(\theta<13.36/500000\). The empty losses at \(X\ge0.3\) sum to less than \(490(13.36/500000)+0.75(13.324)(0.01341)^2<0.0150<0.03(0.557)\). At \(n\ge10^6,\ K\ge0.998n\) use \(\zeta<0.02675\): the corresponding sum is less than \(0.0138\). The marked losses \(751\theta+0.5(13.324)\zeta^2\) are below \(0.03(3.65)\) in each case.
+
+At \(0<X\le0.3\), the [full second cut origin inequalities](full-second-boundary.md) give \(E_0(X,c)>5.8X^2,\ E_1(X,c)>11.9X\), by substitution of \(13.323<c<13.324\). The mass-preserving empty comparison works unchanged through \(a_H\le0.301\). Indeed \((1-g(s))/s<0.038\) there, \(|J|\le0.79\), its two coordinate derivatives remain below one, and the two divided-difference sample errors still total less than \(1.1\theta\). The transfer cost is \(<22\theta a_H^2\) as before. Since \(J(s,c)=0\) and \(|\partial_t J|<1\), the terminal loss is at most \(a_H^2\zeta^2/4\). If \(a_H\le0.3\) use the origin margin at \(a_H\); if \(X<0.3\le a_H<0.301\), use \(E_0(a_H,c)>0.557>5.8 a_H^2\). For marked use the previous relative cost \(110\theta X\) and the terminal loss \(0.5 X\zeta^2\). These comparisons cover even the shortest present rows and complete the two terminal claims.

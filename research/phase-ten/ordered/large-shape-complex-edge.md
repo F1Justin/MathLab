@@ -27,6 +27,8 @@ The negative-ray component starts at \(x_b=(v_b/\sin v_b)e^{-b}\), and has mass 
 \]
 Each fixed shape in this range has nonreal roots in every sufficiently high finite row by weak convergence. The large-row limit is taken first. The proportional result applies also at any independent fixed positive exponent of the same denominator.
 
+Together with the simple small-shape and ordinary endpoints, (3) gives disconnected positive-shape real-root regions for every sufficiently large row at each \(j\ge6\), and a linear lower bound for its positive real collision multiplicity. The [finite-row theorem](linear-collision-growth.md) gives both arguments and the quantitative shape-dependent bound. Its eventual statement leaves the specific starting index open.
+
 ## All possible minimal roots
 
 Let \(r_\kappa(x)\) be the least modulus of a root of \(\kappa-X(w)-xY(w)\), \(Y=e^w-1-X(w)\). Locally uniformly in \(\lambda\in\mathbb C\) one has
@@ -40,7 +42,7 @@ Every other \(m\)th root of unity \(\zeta\ne1\) supplies competing polynomial ro
 \[
               w_\zeta=(\eta+1)\zeta-1+O_m(\eta^{-1}).
 \]
-Indeed the two highest powers give \(m!X(w)=(w+1)^m+O_m(\eta^{m-2})\) on \(|w|=O(\eta)\), and the derivative at these separated simple roots has magnitude \(\asymp_m\eta^{m-1}\). The exponential perturbation is uniformly exponentially small relative to that derivative in a fixed neighborhood of each such \(w_\zeta\), since \(\Re\zeta<1\). Their actual perturbed moduli are \(\eta+1-\Re\zeta+o(1)\). There are none of this type for \(m=1\).
+For \(m\ge2\) the two highest powers give \(m!X(w)=(w+1)^m+O_m(\eta^{m-2})\) on \(|w|=O(\eta)\), and the derivative at these separated simple roots has magnitude \(\asymp_m\eta^{m-1}\). The exponential perturbation is uniformly exponentially small relative to that derivative in a fixed neighborhood of each such \(w_\zeta\), since \(\Re\zeta<1\). Their actual perturbed moduli are \(\eta+1-\Re\zeta+o(1)\). For \(m=1\), \(X(w)=w\) and there is no other polynomial root.
 
 Conversely, for any actual root of modulus \(\le\eta+C\), pass to a limit of \(w/\eta\) in the closed unit disk. If its real part is below one, then \(xY(w)/\kappa\to0\), and \(X(w)/\kappa\to1\) forces a nontrivial \(m\)th root of unity. In this neighborhood the perturbation is exponentially small and the remaining \(m-1\) polynomial root distances are \(\asymp\eta\), so this root is within \(o(1)\) of the indicated polynomial root. If the scaled limit has real part one it is \(1\). Put \(u=w-\eta=o(\eta)\), with \(\Re u\le C\). Taylor expansion divided by \(X'(\eta)\) gives
 \[
