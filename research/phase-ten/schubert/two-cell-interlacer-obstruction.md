@@ -52,3 +52,5 @@ At every angle \(rA_{k-1}-A_k=(k-1)u^2 B_{k-2}/4\), with \(B_m=C_m^{5/2}(r)/C_m^
  n^2 G_n\ \longrightarrow\ g(c)(1+c^2)+C\,g(c/2)\,c^2 b(c/2)/8 .
 \]
 Here \(g(c)<0\). Also \(g(c/2),b(c/2)>0\): at \(y=(c/2)^2/4<1.65\) the alternating defining series are bounded below by \(1-y/2>.17\) and \(1-y/3>.45\), respectively. The preceding brackets give \(|g(c)|<.134\), so \(C=20\) already suffices: the positive coefficient is greater than \(20(.17)(5.135)^2(.45)/8>5\), and the adverse term has magnitude below \(.134(1+5.136^2)<3.7\). The limit is strictly positive, opposite to the ordinary value. This produces the stated obstruction under every fixed cap \(>1\) at all sufficiently large even ranks, with just one strong cell.
+
+The five rational Bessel brackets were replayed on Kanako. The positive comparison before the last \(1/1000\) bound gave \(76091404339/48000000000000\). [Worker receipt](../verification/bounded-convolution-31-33.log).

@@ -1,0 +1,8 @@
+cutoff=3 strip leaves=142 visits=283 depth=8 lower=0x1.26e5fadee7e3fp-9 > 1/512
+cutoff=3 mean cells=351 squared gap=0x1.1e4624a77bcebp-2 > 0
+cutoff=4 strip leaves=154 visits=307 depth=8 lower=0x1.60d4c0cbc896fp-9 > 1/512
+cutoff=4 mean cells=408 squared gap=0x1.feafe80184952p+1 > 0
+cutoff=5 strip leaves=105 visits=209 depth=7 lower=0x1.2fc823401795fp-9 > 1/512
+cutoff=5 mean cells=394 squared gap=0x1.a43b9beea9639p+1 > 0
+cutoff=6 strip leaves=73 visits=145 depth=7 lower=0x1.528d82afe5b9fp-9 > 1/512
+cutoff=6 mean cells=394 squared gap=0x1.7ac27572084a3p+1 > 0

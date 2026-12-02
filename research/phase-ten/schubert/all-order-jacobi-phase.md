@@ -198,3 +198,51 @@ For its sign expand \(B=\sum_{m\ge1}a_m h^{2m}\), \(a_m=2\zeta(2m)/\pi^{2m}\), w
 The coefficient at \(m=3\) is \(-2/315\). For every \(m\ge3\), \(6a_{m-1}/a_m\le6\pi^2\zeta(4)<65\) while \(42m^2-45m+12\ge255\); all subsequent coefficients are strictly negative. This proves the signed bound on the full positive angular interval.
 
 Finally \(G_i(h)=\xi_i(h)^2-c_i^2-\overline W-C(h)/c_i^2\) is holomorphic and uniformly \(O(c_i^{-3})\) on \(|h|\le8/5\). Its Taylor expansion vanishes through degree six, by (3), the expansion of \(B\), and the coefficient of \(h^6\) just computed. The maximum principle applied to \(G_i(h)/h^8\) gives \(G_i=O(h^8 c_i^{-3})\) uniformly through \(\pi/2\). Since \(h^2\le\pi^2/4\), (10) proves (8) at all sufficiently high indices at once.
+
+## An exact determinant and resolvent order at every energy
+
+For every real \(0<h\le\pi/2\), the convergent determinant ratio
+\[
+  D_h(s)=\prod_{i\ge1}\frac{s+\xi_i(h)^2}{s+c_i^2+\overline W},
+                     \qquad s\ge0,
+\]
+is strictly below one, strictly increasing, and tends to one. Its logarithmic derivative is strictly positive, including at zero. In operator terms,
+\[
+ \operatorname{Tr}[(H_0+W_h+s)^{-1}-(H_0+\overline W+s)^{-1}]>0,
+                         \qquad s\ge0.                              \tag{11}
+\]
+This comparison involves all indices, including those outside the separate individual bounds above.
+
+The constant-mean potential has Mehler multiplier \(K(y)=\sinh(\sqrt{\overline W y})/\sqrt{\overline W y}\) in place of \(H(y)\). In fact, against the semicircle law the term of \(K(1-v^2)\) of degree \(j\) in \(\overline W\) has Fourier transform \(2^{1-j}J_{j+1}(z)/(j!z^{j+1})\). This follows from the raised moment formula above and \((3/2)_j=(2j+1)!/(4^j j!)\). The same coefficients follow by Taylor expanding \(g(\sqrt{z^2-\overline W})\) in the squared argument. Thus the transform with the constant potential is exactly this shifted Bessel function.
+
+The first two coefficients of \(H(y)^2\) and \(K(y)^2\) coincide, and their coefficient ratios \([y^m]K^2/[y^m]H^2\) strictly increase from \(m=1\) onward. To prove this let \(j_m\) denote the spherical Bessel function, so \(j_0(h)=\sin h/h\). Successive differentiation of \(\cos(h\sqrt{1-y})\), or the spherical Bessel derivative recurrence, gives
+\[
+ [y^m]H^2=\frac{h^m j_m(h)}{2^m(m+1)!j_0(h)},\qquad
+ [y^m]K^2=\frac{2^{2m+1}\overline W^m}{(2m+2)!}.
+\]
+All coefficients are positive. The ratios of consecutive coefficients of these two series compare through
+\[
+ R_m=\frac{(2m+1)j_m(h)}{h j_{m-1}(h)},\qquad
+ \frac{([y^m]K^2)/([y^{m-1}]K^2)}{([y^m]H^2)/([y^{m-1}]H^2)}
+                       =\frac{4\overline W}{h^2R_m}.
+\]
+Here \(R_1=3B/h^2=4\overline W/h^2\). The spherical Bessel recurrence gives \(R_m=(1-\alpha_m R_{m+1})^{-1}\), \(\alpha_m=h^2/[(2m+1)(2m+3)]<1/6\). The regular sequence is bounded in \([1,2]\): the normalized \((2m+1)!!j_m(h)/h^m\) is the Fourier transform of the probability density proportional to \((1-v^2)^m\), and belongs to \([1-h^2/(2(2m+3)),1]\). This bounds its ratio with the preceding order by two; the recurrence gives the lower bound one. The maps \(t\mapsto(1-\alpha_m t)^{-1}\) preserve \([1,2]\) and have Lipschitz constant at most \(3/8\). Starting from a constant tail of ones and taking successive levels therefore converges uniformly to the regular solution. Each finite approximation decreases in \(m\), since \(\alpha_m\) decreases. The limiting sequence decreases strictly, by the recurrence and the strict decrease of \(\alpha_m\). This proves the coefficient-ratio claim.
+
+It follows that \(K(y)/H(y)\) is strictly increasing for \(y>0\), with value one at zero. Indeed multiplying the derivative of \(K^2/H^2\) by \(H^4\) gives pair contributions \((m-l)(K_m H_l-K_l H_m)y^{m+l-1}\) for \(m>l\), where \(K_m,H_m\) here denote the coefficients of the squares. They are nonnegative, and strictly positive pairs occur. Both power series converge throughout the required \(0\le y\le1\).
+
+At \(s=t^2\) the normalized determinant product equals \(F_h(it)/g(i\sqrt{t^2+\overline W})\), by the same paired product proof as for (7): both transforms have leading endpoint multiplier one, so their ratio tends to one and fixes the constant. This ratio is the expectation of \(H(1-v^2)/K(1-v^2)\) under the positive law with density proportional to \(K(1-v^2)\cosh(tv)\,d\mu(v)\). The integrand is strictly less than one in the interior and strictly increasing in \(|v|\). For \(t>0\) its derivative with respect to \(t\) is its covariance with \(|v|\tanh(t|v|)\), strictly positive by the two-copy covariance identity. At \(s=0\) the derivative with respect to \(s\) is the covariance with \(v^2/2\), again strictly positive. Taking the logarithmic derivative of the locally uniformly convergent product now gives (11).
+
+The prefix estimate (5) gives a second proof of (11) and strengthens it to **strict heat and resolvent inequalities at every spectral cutoff**. Set \(e=2h^6/315\) and \(b_i^*=c_i^2+\overline W-e/c_i^2\), an increasing positive sequence. For every \(t>0\) and \(N\ge1\),
+\[
+ \sum_{i=1}^N e^{-t\xi_i^2}>\sum_{i=1}^N e^{-t b_i^*}
+      \ge e^{-t\overline W}\sum_{i=1}^N e^{-tc_i^2}(1+te/c_i^2).     \tag{12}
+\]
+Indeed for any increasing list \(a_i\), \(\sum_{i\le N}(v-a_i)_+=\max_{0\le k\le N}(kv-\sum_{i\le k}a_i)\). The prefix bounds show that the hinge sum for \(\xi_i^2\) dominates that for \(b_i^*\), strictly at every \(v>b_1^*\). Integrate this comparison against \(t^2e^{-tv}\,dv\) to obtain the first strict inequality. The same hinge proof applies to every twice differentiable decreasing convex test tending to zero with its derivative at infinity, via its nonnegative second derivative. Strictness holds whenever that second derivative is positive on some interval above \(b_1^*\). In particular this covers \((s+x)^{-p}\) at all \(s\ge0,p>0\) for every finite cutoff. Infinite heat traces follow by the same proof or by the explicit lower gain over the uncorrected comparison in (12).
+
+For the full determinant, \(-\log D_h(s)\) is completely monotone and all alternating derivatives are strict on \(s\ge0\). In fact
+\[
+ -\log D_h(s)=\int_0^\infty e^{-st}
+ \left[\sum_i e^{-t\xi_i^2}-e^{-t\overline W}\sum_i e^{-tc_i^2}\right]
+                            \frac{dt}{t}.
+\]
+The bracket is strictly positive by (12). Passage from the scalar log identity to the sum is justified absolutely: \(\sum_i|\xi_i^2-c_i^2-\overline W|<\infty\), and a summand divided by \(t\) is bounded by the absolute shift times \(\exp[-t\min(\xi_i^2,c_i^2+\overline W)]\). The same bound with powers of \(t\) justifies every derivative at zero. Consequently \(D_h(s)^{-a}\) is completely monotone for each \(a>0\): exponentiating the Laplace transform of the displayed finite positive measure times \(a\) gives the Laplace transform of its positive convolution exponential.

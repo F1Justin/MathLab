@@ -7,7 +7,7 @@ For \(j=6\), the full-radius angular theorem, and therefore the negative-real ty
            \frac{(-1)^\ell b^{2\ell}(2-b)^{10-2\ell}}{2k+2\ell+1}.
  \tag{1}
 \]
-The [Bernstein checker](check_cutoff_six_strip.py) transforms this fixed degree-24 polynomial to \([1/2,1]\) and bisects only if a Bernstein coefficient is at most \(1/1000\), with an explicit maximum depth eight. At writing no execution receipt is asserted here.
+The [directed binary64 certificate](../verification/low-cutoff-binary64.log) proves (1) with lower bound above \(1/512\); hence the theorem at cutoff six holds. Its arithmetic and uniform derivative bound have a [separate audit](../verification/low-cutoff-binary64-independent-review.md). The [alternative Bernstein checker](check_cutoff_six_strip.py) transforms the same fixed degree-24 polynomial to \([1/2,1]\) and bisects only if a Bernstein coefficient is at most \(1/1000\), with an explicit maximum depth eight.
 
 ## The first strip extends to imaginary part \(11/2\)
 

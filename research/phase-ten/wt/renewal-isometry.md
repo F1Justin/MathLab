@@ -4,7 +4,7 @@ Let \(U=\mathbf1_{[0,1)}\,dt\) and \(K=\sum_{n\ge0}U^{*n}\). For every real \(h\
 \[
                             \boxed{\|K*h\|_{L^2(\mathbb R)}=\|h\|_2.}    \tag{1}
 \]
-Thus the renewal transform on the codimension-one subspace of individual source intervals preserves all inner products by polarization.
+Thus the renewal transform on the codimension-one subspace of individual source intervals preserves all inner products by polarization. Akwei's original ramp-duality argument already establishes constancy of the associated autocorrelation weight on the first window. The telescoping calculation below gives a direct norm proof and identifies the resulting physical-space WT cost. [Akwei's description of the first-window weight](https://github.com/johnakwei/Science)
 
 Set \(f=K*h\), \(F(x)=\int_{-\infty}^x f\), and \(b(x)=F(x)-F(x-1)=U*f(x)\). They vanish on the negative half-line. By mass cancellation in the constant renewal-density term, \(f\) is exponentially decreasing for \(x>1\) and is \(L^2\) on \([0,1]\). In particular \(F\) tends to a finite limit \(a\) at infinity. The renewal equation gives \(h=f-b\), and \(f(x)=b(x)\) for \(x>1\). Using \(f(x+1)=F(x+1)-F(x)\) for positive \(x\),
 \[
