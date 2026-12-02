@@ -66,7 +66,9 @@ Indeed write the original linearization as \(A_j A_d=\mathbb E A_L\). Orthogonal
 \]
 To check normalization differentiate the polynomial identity at one. From \(A_m'(1)=m(m+3)/4\) the derivative of \(A_k-A_j A_d\) at one is \(jd/2\). Each \(B_\ell(1)=1\), giving exactly \(\sum w_q=1\). Both sides of (1) take their continuous values at \(r=\pm1\).
 
-The same argument on the sphere in \(\mathbb R^{2\lambda+2}\) works for every positive integer or half-integer \(\lambda\). With \(A_m^{[\lambda]}=C_m^\lambda/C_m^\lambda(1)\), replace 4 by \(2\lambda+1\) and \(B_\ell\) by \(A_\ell^{[\lambda+1]}\) in (1). The degree-step identity used here follows from the Gegenbauer recurrence and derivative, or by matching their power series:
+The identity extends to **every real \(\lambda>0\)**. For integer or half-integer \(\lambda\) use the sphere in \(\mathbb R^{2\lambda+2}\) as above. For general positive \(\lambda\), the classical Gegenbauer product formula has strictly positive coefficients on precisely the same degree interval, and normalization at one again turns them into probabilities. [NIST Digital Library of Mathematical Functions, equation 18.18.22](https://dlmf.nist.gov/18.18.E22)
+
+With \(A_m^{[\lambda]}=C_m^\lambda/C_m^\lambda(1)\), replace 4 by \(2\lambda+1\) and \(B_\ell\) by \(A_\ell^{[\lambda+1]}\) in (1). The degree-step identity used here follows from the Gegenbauer recurrence and derivative, or by matching their power series:
 \[
  A_m^{[\lambda]}-A_{m-2}^{[\lambda]}
    =-{2(m+\lambda-1)\over2\lambda+1}(1-r^2) A_{m-2}^{[\lambda+1]} .

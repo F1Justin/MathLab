@@ -1,5 +1,7 @@
 # A one-variable test for any fixed number of full-height exceptions
 
+**Eight full-height exceptions.** There is an integer \(d_8\) such that for every fixed integer \(d\ge d_8\) there is \(N_{d,8}\ge d+4\) with the following property. For every integer \(n\ge N_{d,8}\), take arbitrarily many columns of height \(n-1-d\), at most eight columns of height \(n-1\), and arbitrary numbers of columns of heights one and two. At every assignment of finite nonnegative column weights the Schubert polynomial has exactly \(n\) simple negative roots. All four present signed groups have their strict signs at every positive Jacobi node, for every feasible choice of columns. At each fixed \(d\) the rank floor is independent of the multiplicities, the weights, and the number of selected full-height columns. The proof gives an existential threshold for \(d\), followed by an existential rank floor at each such \(d\). A separate [finite-profile theorem](terminal-cardinality-certificate.md) applies to \(0\le d\le8\) with every mixture of heights from \(n-1-d\) through \(n-1\).
+
 Fix \(k\ge0\). Take a terminal interval of length \(d>k\) with the single constraint \(|D|\le k\). Put \(g(t)=2J_1(t)/t\), \(h_q=g^{*q}\) for ordinary half-line convolution, and
 \[
  H_q(X)=\int_0^X e^{it}h_q(t)\,dt,\qquad
@@ -21,7 +23,7 @@ Thus every Taylor coefficient after removal of the explicit powers of \(i\) is p
 
 ## The continuum integral and the coefficient measure
 
-The [finite cardinality formula](terminal-cardinality-transfer.md) expresses \(W_{d,k}\) by an alternating sum of \(q=m+1\) positive-length excursion convolutions, with weight \(\binom{k}m/\binom{d-1}m\). When \(d\to\infty,\ u\to0,\ du\to X\in(0,\infty)\), the semicircle integral gives \(p_i=e^{ii\theta}g(i\theta)+o(1)\) uniformly through \(d\). Multiplying the simplex sum by \(u^q\) turns it into the integral \(H_q(X)\). Consequently \(uW_{d,k}\to L_k(X)\).
+The [finite cardinality formula](terminal-cardinality-transfer.md) expresses \(W_{d,k}\) by an alternating sum of \(q=m+1\) positive-length excursion convolutions, with weight \(\binom{k}m/\binom{d-1}m\). When \(d\to\infty,\ u\to0,\ du\to X\in(0,\infty)\), the semicircle integral gives \(p_\nu=e^{i\nu\theta}g(\nu\theta)+o(1)\) uniformly through \(d\). Multiplying the simplex sum by \(u^q\) turns it into the integral \(H_q(X)\). Consequently \(uW_{d,k}\to L_k(X)\).
 
 For \(q\ge1\), write \(Y_q\) for the random variable of density proportional to \((1-y^2)^{q-1/2}\) on \([-1,1]\). Then
 \[
@@ -56,3 +58,63 @@ It remains to take \(u\to0\). If \(du\to\infty\), the \(q\ge2\) terms multiplied
 If \(du\to0\), each product of total length \(\ell\le d\) has real part \(1+o(1)\) and normalized imaginary part \(\ell(1+o(1))\), uniformly, by its real Jacobi factors tending uniformly to one and \(\sin(\ell\theta)/(\ell ru)\to1\). Counting positive compositions in the finite cardinality formula yields \(\Re W/d\to c_0(k)\), \(I/d^2\to c_1(k)\): for \(q=m+1\) the two unweighted sums have leading terms \(d^q/q!\) and \(q d^{q+1}/(q+1)!\), respectively. Thus both coordinates are positive and the negative group contribution costs \(O_k((du)^2)\).
 
 At \(du\to X\in(0,\infty)\), \(u\Re W\to\Re L_k>0,\ u^2I\to\Im L_k\in(0,4)\). For bounded \(\tau/u\), \(\tau\to0\) and the group inequality gives a strictly positive lower limit. For \(\tau/u\to\infty\), the group real ratio is positive, and both coordinates of \(W\) are positive. These contradictions give strictness for every sufficiently large fixed \(d\). At such a \(d\) the [dilute theorem](dilute-mixed-terminal-heights.md) handles vanishing selected density as the actual rank grows, and the positive-density fixed-profile transfer handles the other rank sequences.
+
+## Two uniform ranges for all cardinality ceilings
+
+The three strict inequalities for \(L_k\) hold for all \(k\) when \(0<X\le1\), and when \(X\ge\max(64,8k)\).
+
+For the small range we first sharpen the moment bound to \(c_\ell(k)\le 2^\ell c_1(k)\) for \(\ell\ge1\). For \(\ell=2r\) or \(2r+1\) with \(r\ge1\), write the first numerator factor in (4) as \(m+c\), so \(2<c\le\ell+1\). The product of that first ratio with \(1/(m+\ell+1)\) is a convex combination of \(1/(m+2)\) and \(1/(m+\ell+1)\). Its moment measure has density bounded by \(t\) on \([0,1]\). Multiplying by \(1+\alpha/(m+2+b)\), \(1\le b<r\), multiplies this density bound by at most \(1+\alpha/b\) by the product measure formula, since the negative second moment of the additional measure is \(1+\alpha/b\). Here \(\alpha=r-1/2\) for even \(\ell\) and \(r+1/2\) for odd \(\ell\). Hence the full bound is at most \(t\prod_{b=1}^{r-1}(1+(r+1)/b)=t\binom{2r}{r-1}\le 2^\ell t\). For \(\ell=2,3\) there are no extra factors and \(c_2,c_3\le c_1\). Integration against \((1-t)^k\) proves the claim.
+
+All coefficients have the same positive sign before the powers of \(i\). For \(X\le1\),
+\[
+ \Re L_k/X\ \ge c_0-c_1\left(\tfrac12+
+              \sum_{\ell\ge6}2^\ell/\ell!\right)>0,\qquad
+ \Im L_k/X^2\ \ge c_1\left(1-\tfrac16-
+              \sum_{\ell\ge7}2^\ell/\ell!\right)>0.
+\]
+The two series are less than \(1/8,1/25\) respectively by the first term and a geometric bound. Also \(|\Im L_k|\le c_1\sinh(2)<4\).
+
+At the other end, let \(D=(J_0(X)^2+J_1(X)^2)^{1/2}\le1.1/\sqrt X\) and \(z=e^{iX}g(X)\). With \(H_0=1\), the convolution identity \(h_2=-4g'\) and the Bessel recurrence give
+\[
+ H_2=4+4iH_1-4z,\qquad
+ H_{q+2}=4H_q+4iH_{q+1}-4e^{iX}h_{q+1}(X)\quad(q\ge1).
+\]
+Indeed \(h_{q+2}=4h_q-4h'_{q+1}\), and \(h_{q+1}(0)=0\) for \(q\ge1\). Therefore \(d_q=H_q/(2i)^q-1\) starts at \(d_0=0,\ |d_1|=D\). Its second difference at indices \(l-1,l,l+1\) is bounded by \(2l|J_l(X)|/X\le 2l/X\), including \(l=1\). The last bound follows from the integer-order Fourier integral. Summing the second differences twice gives
+\[
+ |d_q|\le qD+(q^3-q)/(3X).
+\]
+Put \(v=2k/X\le1/4\). In (1) the terms with \(m\ge2\) have total absolute value at most
+\[
+ \frac{2v^2}{1-v}+
+ \frac{2Dv^2(3-2v)}{(1-v)^2}
+ +\frac{4v}{X}\left((1-v)^{-4}-1\right)<\frac65v \quad(v>0).
+\]
+This follows by elementary geometric differentiation and the bounds \(D\le11/80,\ X\ge64\); after dividing by \(v\), each term increases with \(v\). Also \(|H_2+4|\le8D+4|g(X)|\le8D+8X^{-3/2}<6/5\). Hence \(-\Re H_2>14/5\). The \(m=1\) term alone supplies positive real part greater than \(7v/5\), and \(\Re H_1>0\). Its imaginary contribution has absolute value less than \(3v/5\), so the total change from \(\Im H_1\) is less than \(9v/5\). Since \(\Im H_1\in[2-2D,2+2D]\), this proves both imaginary inequalities. At \(k=0\) the \(H_1\) estimates suffice.
+
+## The limit of many allowed exceptions at bounded frequency
+
+Uniformly for \(X\) on compact real intervals,
+\[
+ \frac{kL_k(X)}X\longrightarrow1,\qquad
+ \frac{k^2\Im L_k(X)}{X^2}
+   \longrightarrow \frac12+\frac12\,\mathbb E\frac{\sin(XY)}{XY},
+ \tag{5}
+\]
+where \(Y/2\) has the arcsine distribution on \([0,1]\) and both ratios have their removable values at zero. The second limit is at least \((1-1/\pi)/2\) for \(X\ge0\), since \(\sin s/s\ge-1/\pi\). Thus for any fixed bounded frequency interval, the three strict tests hold on its positive part for all sufficiently large \(k\).
+
+To see (5), (4) has only distinct simple poles at negative integers when \(\ell\ge1\). For \(\ell\ge2\) the coefficient of \(1/(m+2)\) is the limit of \((m+2)a_\ell(m)\) at \(m=-2\). In the beta quotient the single vanishing denominator factor is \(2(m+2)\), and this residue is
+\[
+ A_\ell=\frac{2^{\ell-2}(1/2)_{\ell-1}}{(\ell-1)!}
+       =\tfrac12\,\mathbb E Y^{\ell-1}.
+\]
+The other poles have indices \(a>2\), giving \(k^2 B(a,k+1)\to0\) in the binomial difference. Thus \(k^2 c_\ell(k)\to A_\ell\) for \(\ell\ge2\), while \(k^2c_1(k)\to1\). The sharpened bound above gives \(k^2c_\ell(k)\le2^\ell\), justifying compact uniform termwise limits. Summing the odd terms gives the sinc in (5).
+
+## Directed compact test
+
+The [checker](check_fixed_cardinality_bessel.py) encloses the real, imaginary and complementary imaginary components at the endpoints and midpoint of each cell by 160-bit ball arithmetic using the recurrence for \(H_q\). In the unit-simplex expression from (3), each summand is
+\[
+ (-1)^m\binom km X\int_0^1 t^m\mathbb E e^{iXt(1+Y_{m+1})}\,dt .
+\]
+Consequently the third derivative of any component has absolute value at most \(2^k(8X+12)\). On a cell of width \(h\) with upper endpoint \(b\), the quadratic interpolation error is at most \(2^k(8b+12)h^3/48\), because \(|s(s-1/2)(s-1)|\le1/8\) on \([0,1]\). The three Bernstein coefficients of that interpolant are its endpoint values and twice its midpoint value less half the sum of its endpoints. A lower bound for the smallest coefficient, less the rounded-up interpolation error, applies to every point in the cell. Each ceiling is decided separately. A negative upper bound at a sampled point separately records a strict violation of the tested sufficient inequality.
+
+The [directed Kanako result](../verification/fixed-cardinality-bessel-8.json) at mesh \(1/64\) gave strictly positive cell bounds for all three components and each \(k=2,\ldots,8\) on \([1,64]\). Its smallest bound including interpolation was \(81268483/8589934592\), for the imaginary component at \(k=8\) on \([1,65/64]\). The process exited successfully and peaked at \(41807872\) bytes. The two uniform ranges above complete the positive-frequency axis for each of these seven ceilings. The cases zero and one were proved in the [common-height theorem](equal-terminal-all-counts.md) and the [one-exception theorem](one-exceptional-full-height.md). Taking the maximum of their finitely many threshold and rank requirements gives the physical-board statement.

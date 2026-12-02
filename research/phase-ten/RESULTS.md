@@ -4,6 +4,8 @@
 
 ## Schubert 棋盘
 
+双长列所有实际节点已统一覆盖到 \(K\theta\le3\pi\)。第三半波的宽区间估计在 \(900/128\) 起失效；改为枚举真实整数行并保留 Bessel 主项后，所有有理下界严格为正。[第三半波定理](schubert/true-third-wave.md) · [失败包围与新证书的推导](verification/true-third-wave-certificate.md) · [实际通过回执](verification/true-third-nodes.log) 对一般 Gegenbauer 参数，固定总次数并平衡两因子次数所得的线性化概率矩阵，所有不超过 \(s\) 阶的子式在各总次数均非负，当且仅当 \(\lambda\) 为正整数或 \(\lambda>s-1\)。实际 Schubert 升阶协方差矩阵在总次数 14 有严格负的四阶子式。[全部参数的分类与精确负对照](schubert/gegenbauer-consecutive-minors.md)
+
 对任意 \(1\le H\le K<n\)，实际 Jacobi 节点 \(r=\cos\theta\) 满足 \(K\theta\le2\pi\) 时，双长列各个非空混合组都有严格向外符号。在第四个及以后的节点与较长列高度至少 26 的新增范围，三个装饰组逐对为正，空组由截段前缀的下界控制。整板定理还须覆盖同一秩上其余节点。[第二半波与 Gegenbauer 协方差恒等式](schubert/true-second-wave.md) · [证书推导](verification/true-second-wave-certificate.md) · [Kanako 原始回执](verification/true-second-wave.log) 任取充分大的固定缺口 \(d\)，当 \(n\ge N_d\) 时，还可在任意数量的高度 \(n-1-d\) 列中加入至多一条高度介于 \(n-1-d\) 和 \(n-1\) 的列。[连续证书的独立复核](verification/arbitrary-exceptional-height-review.md) 更一般的单调行权在已证的秩和截段条件下也继承实根性。[随机前缀与相关截断](schubert/random-prefix-profiles.md)
 
 对所有 \(n>K\ge10^{120}\)、\(1\le H\le K\)，棋盘 \(1^p,2^q,H,K\) 在任意短列数量与独立非负列权下有恰好 \(n\) 个互异负根。两个 Bessel 积分已在每个真实节点、每个连续切点 \(0<X\le Y\le c\) 证明严格正。一个显式原函数给出 \(c\ge160\) 的统一估计，前五十个节点通过一套定向区间证书。仅第一个节点需要每单位 32 个小区间，其余用 8 个。此有限步骤在 Kanako 的 cgroup 峰值为 29,114,368 字节。[显式统一界](schubert/effective-double-height.md) · [独立复核](verification/effective-double-height-review.md) · [整板定理与量词](schubert/double-large-height.md) · [卷积原函数](schubert/incomplete-convolution.md) · [高频证明](schubert/fifty-interior-nodes.md) · [全部节点的证书](verification/all-bessel-triangles.json) · [解析复核](verification/schubert-endpoint-review.md) · [区间复核](verification/triangle-review.md)
@@ -31,6 +33,8 @@
 固定上步数 $p\ge1$ 的均匀 Motzkin 游走，其正高度内部时刻总数与从 $[n]$ 均匀选取 $p+1$ 个数的次大值同分布。由此得到满高棋盘的两指标计数矩阵在 $p\ge1$ 上所有子式严格为正。增加任一满高列权时，新旧 Gamma 系数之比随 $p$ 严格增加。还可任意固定满高列权，增加高度一列的总权重，得到同样的严格比较。[次大值定律和严格全正性](schubert/full-columns-total-positivity.md) · [首行短装饰](schubert/first-row-total-positivity.md) · [直接路径计数回放](verification/positive-time-law.log) · [两前缀联合分布及单调性的边界](schubert/two-prefix-occupation.md)
 
 ## WT
+
+非负对称单窗配任意可行表时，\(\alpha\beta>8/9+1/12500\)。把整条六频 Fourier 测试多项式代入真实续生方程的伴随算子，以同一张 Gram 矩阵控制交叉项。这把上一次 \(1/65000\) 的严格间隙放大了 5.2 倍。[证明](wt/reflected-fourier.md) · [有理证书回执](verification/reflected-fourier.log) · [独立复核](verification/reflected-fourier-review.md)
 
 给定充分小的自相关误差 \(\varepsilon=\|V*V-A\|_1+\|V*V-A\|_\infty\) 及任意有限 \(\tau>0\)，存在满足全部约束的窗口和确定性对称表，误差恰为 \(\varepsilon\)，支撑外一阶矩恰为 \(\tau\)。声明半径的最优量级为
 \[
@@ -79,6 +83,8 @@
 第 15733 行有至少二十个不同的正临界形状。十八个互不相交的有理盒各有一个横截二重根，其中十个随 $\kappa$ 增大发生实根对离开实轴，八个发生恢复。每个盒内另有严格的逆 Laguerre 不等式，故其中的折叠都与至少两处整行实根边界不同。整个 $\kappa=7138\pm10^{-12}$ 闭区间同时有至少六对不同非实共轭根。结合每次变化的方向，正判别式零点的总重数至少二十四，闭区间严格左侧至少十八，严格右侧至少六。[十八次折叠与计数](ordered/eighteen-folds.md) · [全部有理盒](verification/gamma-fold-family-15733.json) · [六对根的采样证明](ordered/sampled-logarithmic-inertia.md) · [负惯性独立审查](verification/gamma-inertia-review.md) · [十八个同步非实标记](verification/gamma-fold-family-markers.json) · [折叠及判别式计数复核](verification/eighteen-folds-review.md)
 
 ## 阈值四的采样不等式
+
+对某个绝对常数 \(c>0\)，阈值四在普通活动下现已覆盖 \(3\le e\le c n^{7/9}\) 的所有标签数和充分大的行。把有限标记因子的 Gamma 积分相对于同方向的零点乘积估计，使移动鞍点上活动导数的相对误差仍趋零。[幂次增强](elementary/polynomial-ordinary-activity.md) · [复 Gamma 小尾、圆鞍及折点独审](verification/polynomial-ordinary-activity-review.md)
 
 阈值四取普通活动 \(\eta=1\) 时，对每个预先给定的 \(M<\infty\)，充分大的第 \(n\) 行容许全部 \(3\le e\le M n^{2/3}\) 的标签数，上下两行严格负交错。一般 \(j\ge4\) 的相应指数是 \((j-2)/(j-1)\)。另由配对的 Euler 乘子得到任意有限标签密度的起始多项式及逐次删标签交错。[任意固定倍数的证明](elementary/bounded-ordinary-activity.md) · [鞍点与 Airy 过渡独审](verification/bounded-ordinary-activity-review.md) · [全密度起始与删标签](elementary/finite-high-label-deletion.md)
 
