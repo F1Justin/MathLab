@@ -4,6 +4,8 @@
 
 ## Schubert 棋盘
 
+对任意 \(1\le H\le K<n\)，实际 Jacobi 节点 \(r=\cos\theta\) 满足 \(K\theta\le2\pi\) 时，双长列各个非空混合组都有严格向外符号。在第四个及以后的节点与较长列高度至少 26 的新增范围，三个装饰组逐对为正，空组由截段前缀的下界控制。整板定理还须覆盖同一秩上其余节点。[第二半波与 Gegenbauer 协方差恒等式](schubert/true-second-wave.md) · [证书推导](verification/true-second-wave-certificate.md) · [Kanako 原始回执](verification/true-second-wave.log) 任取充分大的固定缺口 \(d\)，当 \(n\ge N_d\) 时，还可在任意数量的高度 \(n-1-d\) 列中加入至多一条高度介于 \(n-1-d\) 和 \(n-1\) 的列。[连续证书的独立复核](verification/arbitrary-exceptional-height-review.md) 更一般的单调行权在已证的秩和截段条件下也继承实根性。[随机前缀与相关截断](schubert/random-prefix-profiles.md)
+
 对所有 \(n>K\ge10^{120}\)、\(1\le H\le K\)，棋盘 \(1^p,2^q,H,K\) 在任意短列数量与独立非负列权下有恰好 \(n\) 个互异负根。两个 Bessel 积分已在每个真实节点、每个连续切点 \(0<X\le Y\le c\) 证明严格正。一个显式原函数给出 \(c\ge160\) 的统一估计，前五十个节点通过一套定向区间证书。仅第一个节点需要每单位 32 个小区间，其余用 8 个。此有限步骤在 Kanako 的 cgroup 峰值为 29,114,368 字节。[显式统一界](schubert/effective-double-height.md) · [独立复核](verification/effective-double-height-review.md) · [整板定理与量词](schubert/double-large-height.md) · [卷积原函数](schubert/incomplete-convolution.md) · [高频证明](schubert/fifty-interior-nodes.md) · [全部节点的证书](verification/all-bessel-triangles.json) · [解析复核](verification/schubert-endpoint-review.md) · [区间复核](verification/triangle-review.md)
 
 利用带权 Jacobi–Bessel 逼近，可把无条件全秩范围推进到 $K\ge2\cdot10^{32}$，因而 $n\ge4\cdot10^{35}$ 的任意高度均成立。估计同时覆盖所有真实节点角 $0<\theta\le10^{-26}$。[配对误差](schubert/paired-edge-cutoff.md) · [可求和的两端传递](schubert/weighted-edge-transfer.md) 进一步直接读取原五十个节点的整数余量，并比较首行的局部误差，得到 $K\ge2\cdot10^{19}$、任意秩，或 $n\ge4\cdot10^{22}$、任意高度。真实角 $\theta\le10^{-13}$ 同时全部覆盖。[归一化余量](schubert/normalized-edge-slack.md) · [原证书极小值](verification/bessel-summary-minima.json) · [独立复核](verification/normalized-edge-slack-review.md)
@@ -54,6 +56,8 @@
 
 ## Gamma 集合划分
 
+每个固定阈值 \(j\ge2\) 都存在一个正形状区间，其内全部行在所有 \(1,\ldots,j\) 移位上严格交错。按单位几何平均数缩放零点后，根绝对值的对数方差在零形状的导数，阈值二为 \(4/3\)，所有 \(j\ge3\) 为 \(-j(j-1)/(j+1)\)。对每个较高阈值，这个方差在某个有限正形状达到全局最小。在全部正形状，即使极限零点含复数，方差仍有精确的主辐角平方修正。[全行小形状定理](ordered/small-shape-all-fixed-cutoffs.md) · [Mellin 变分](ordered/cutoff-mellin-contraction.md) · [复零点与全局极小](ordered/complex-logarithmic-spread.md) · [独立复核](verification/cutoff-mellin-review.md)
+
 第 14712、15105、15733、16769 行在阈值九的整行实根形状集合均不连通。第 14712 行在 \(\kappa=2333\pm10^{-8}\) 的整个闭区间有非实根。第 15733 行的十八个局部折叠及两处整行边界见下文。[四行证明与证书](ordered/smaller-disconnected.md)
 
 记 \(d=\lfloor n/j\rfloor\ge2\)。若 \(j\ge(d+2)^{40d^2}\)，全部 \(0<\kappa\le1\) 都有 \(d\) 个简单负根。沿 \(d^3\log(d+2)=o(\log j)\) 的序列，结论最终同时覆盖所有正形状及普通极限。各阈值同时覆盖形状全区间的全阶结论仍开放。阈值二、三、四的有序端点已有全阶交错定理。[Schubr 原文范围](../phase-nine/ordered/schubr-audit.md)固定行反演公式还经第 48 行六个系数与独立递推直接核对。[统一证明](ordered/reciprocal-rod-gaps.md) · [独立审查](verification/gamma-proportional-review.md) · [反演公式](ordered/fixed-row-reversion.md) · [第 48 行回放](verification/row-reversion-48.json)
@@ -75,6 +79,8 @@
 第 15733 行有至少二十个不同的正临界形状。十八个互不相交的有理盒各有一个横截二重根，其中十个随 $\kappa$ 增大发生实根对离开实轴，八个发生恢复。每个盒内另有严格的逆 Laguerre 不等式，故其中的折叠都与至少两处整行实根边界不同。整个 $\kappa=7138\pm10^{-12}$ 闭区间同时有至少六对不同非实共轭根。结合每次变化的方向，正判别式零点的总重数至少二十四，闭区间严格左侧至少十八，严格右侧至少六。[十八次折叠与计数](ordered/eighteen-folds.md) · [全部有理盒](verification/gamma-fold-family-15733.json) · [六对根的采样证明](ordered/sampled-logarithmic-inertia.md) · [负惯性独立审查](verification/gamma-inertia-review.md) · [十八个同步非实标记](verification/gamma-fold-family-markers.json) · [折叠及判别式计数复核](verification/eighteen-folds-review.md)
 
 ## 阈值四的采样不等式
+
+阈值四取普通活动 \(\eta=1\) 时，对每个预先给定的 \(M<\infty\)，充分大的第 \(n\) 行容许全部 \(3\le e\le M n^{2/3}\) 的标签数，上下两行严格负交错。一般 \(j\ge4\) 的相应指数是 \((j-2)/(j-1)\)。另由配对的 Euler 乘子得到任意有限标签密度的起始多项式及逐次删标签交错。[任意固定倍数的证明](elementary/bounded-ordinary-activity.md) · [鞍点与 Airy 过渡独审](verification/bounded-ordinary-activity-review.md) · [全密度起始与删标签](elementary/finite-high-label-deletion.md)
 
 \(p=7\) 的 \(10B(z)^2-A(z)C(z)>0\) 已覆盖全部允许行和全部根位，双标记的 \(p=8,9\) 也得到全阶交错。对 \(n\ge2006\)，证明控制外端、中间和内折区的实际根。之前的有限行用二进有理分离点衔接，其中第 10 至 2005 行按强度 10 重放了 501,994 个分离点。第 9 行的特例表明更强的 \(AC<0\) 条件可以失效。全阶证明仍使用鞍点积分。另有纯代数的双系数交错区域和唯一临界强度公式；一般阈值八、九之间的纯代数分界尚未建立。[全阶定理](elementary/all-rows.md) · [渐近起点审查](verification/effective-turan-review.md) · [代数参数域](elementary/two-coefficient-interlacing.md) · [分离点](verification/turan-separators.gz) · [回放范围与哈希](verification/turan-evidence.json)
 

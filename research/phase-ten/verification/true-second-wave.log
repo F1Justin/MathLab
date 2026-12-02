@@ -1,0 +1,7 @@
+kanako_before {"available": 8020410368, "swap_free": 204800, "memory_stall_10s": 0.0, "disk_free": 3257803661312}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+angle-frequency strips 808 marked cells 122816 empty integration cells 62264
+raw marked lower numerators, denominator 1048576 : 284423 343331 337372
+empty prefix lower numerator, denominator 134217728 : 1482256
+peak_bytes 16486400
+exit_code 0
