@@ -22,7 +22,7 @@
 
 在充分大秩，给任意固定的共同亏高 $d$，可以同时放入任意多列 $n-1-d$ 和任意两种短列，每个权重独立。允许两种长列高度 $n-2,n-1$ 自由混合的结论也已得到。[固定亏高的全列数证明](schubert/equal-terminal-all-counts.md) · [独立复核](verification/equal-terminal-all-counts-review.md) · [两种末端高度](schubert/one-terminal-row.md) · [独立复核](verification/one-terminal-row-review.md)
 
-最高三种长列 $n-3,n-2,n-1$ 可任意混合，物理列数与权重均无上限。对任意固定末端亏高上界 $d$，所有混合模式在选列密度低于一个只依赖 $d$ 的正常数时也成立。[最高三种高度](schubert/mixed-last-three-heights.md) · [独立复核](verification/mixed-last-three-review.md) · [有界亏高混合的低密度定理](schubert/dilute-mixed-terminal-heights.md) 在充分大秩，九种长列高度 $n-9,\ldots,n-1$ 现可任意混合，各高度的重数和非负权重均任取。按选中行数分层的有理证书验证了末端长度 $d\le8$ 的全部截止型。[分层准则与整板定理](schubert/terminal-cardinality-certificate.md) · [长度 4、5 的运行记录](verification/terminal-profiles-4-5.json) · [长度 6 至 8 的运行记录](verification/terminal-profiles-6-8.json)
+最高三种长列 $n-3,n-2,n-1$ 可任意混合，物理列数与权重均无上限。对任意固定末端亏高上界 $d$，所有混合模式在选列密度低于一个只依赖 $d$ 的正常数时也成立。[最高三种高度](schubert/mixed-last-three-heights.md) · [独立复核](verification/mixed-last-three-review.md) · [有界亏高混合的低密度定理](schubert/dilute-mixed-terminal-heights.md) 在充分大秩，九种长列高度 $n-9,\ldots,n-1$ 现可任意混合，各高度的重数和非负权重均任取。按选中行数分层的有理证书验证了末端长度 $d\le8$ 的全部截止型。[分层准则与整板定理](schubert/terminal-cardinality-certificate.md) · [长度 4、5 的运行记录](verification/terminal-profiles-4-5.json) · [长度 6 至 8 的运行记录](verification/terminal-profiles-6-8.json) · [终端分层证书独立复核](verification/terminal-cardinality-review.md)
 
 在真实中心谱 $0<r\le1/2$，若 $K\ge30000$ 或 $n\ge220000$，双长列四组混合系数均有严格符号。实际全谱还覆盖 $K\sin\theta\ge10^6$。这两条有效界无须逐个检查高秩节点。[中心谱与明确秩界](schubert/finite-central-cutoff.md) · [中心卷积复核](verification/finite-central-cutoff-review.md) · [高频界](schubert/finite-upper-frequency.md) · [高频界复核](verification/finite-upper-frequency-review.md)
 
@@ -40,11 +40,13 @@
 
 完整约束允许严格小于 2 的放大倍数。存在固定 $\beta<2$，每个充分大的硬截半径 $s$ 都有支撑在 $[-\beta s,\beta s]$ 的完整可行同阶修复。按最终半径 $R$ 衡量，同一机制给出 $\eta>\rho/2$，在每个充分大的 $R$ 取得自相关误差 $\Theta(e^{-\eta R})$、外区一阶矩和最优表成本 $\Theta(Re^{-\eta R})$。这两个无条件指数与放大倍数的最优值仍开放。[修复、能量与表覆盖证明](wt/subdoubling-gaussian-window.md) · [外区插值](wt/exterior-cut-interpolation.md) · [独立复核](verification/subdoubling-gaussian-review.md)
 
-给定充分大的原硬截半径 $a$，现可取支撑半径 $Ba+o(1)$、改动 $O(\delta_a)$，其中 $B=199/100$。给定最终半径 $R$，自相关误差为 $\Theta(R^{-3/2}e^{-\rho R/B})$，外区一阶矩与该窗口的最优成本均为 $\Theta(R^{-1/2}e^{-\rho R/B})$。两个局部正峰控制原截窗的单位尺度凹陷，外侧有符号修正同时抵消整条射线上的 Fourier 分支贡献。[1.99 倍的严格证明](wt/one-percent-repair.md) · [该组常数的独立复核](verification/one-percent-review.md) · [正峰构造](wt/positive-core-repair.md) · [独立复核](verification/positive-core-review.md) · [外区插值独立复核](verification/wide-cut-review.md) · [较弱前因子的直接证明](wt/endpoint-gaussian-rate.md) · [其独立复核](verification/endpoint-gaussian-review.md)
+给定充分大的原硬截半径 $a$，现可取支撑半径 $Ba+o(1)$、改动 $O(\delta_a)$，其中 $B=199/100$。给定最终半径 $R$，自相关误差为 $\Theta(R^{-3/2}e^{-\rho R/B})$，外区一阶矩与该窗口的最优成本均为 $\Theta(R^{-1/2}e^{-\rho R/B})$。两个局部正峰控制原截窗的单位尺度凹陷，外侧有符号修正同时抵消整条射线上的 Fourier 分支贡献。[1.99 倍的严格证明](wt/one-percent-repair.md) · [该组常数的独立复核](verification/one-percent-review.md) · [正峰构造](wt/positive-core-repair.md) · [独立复核](verification/positive-core-review.md) · [外区插值独立复核](verification/wide-cut-review.md) · [较弱前因子的直接证明](wt/endpoint-gaussian-rate.md) · [其独立复核](verification/endpoint-gaussian-review.md) 半平面解析插值进一步允许使用与半径无关的光滑脉冲。节点密度的连续优化有精确对偶；这种对通用解析核使用两套固定相位采样的方法有 $7/4$ 倍的自身障碍。[连续半径准则](wt/half-plane-cut-radii.md) · [对偶与最优密度](wt/cut-potential-duality.md) · [独立复核](verification/half-plane-potential-review.md)
 
 反向的新定理证明，对内区误差充分小的任意非负偶卷积平方，外区一阶矩至少为 \(e^{-(\rho-d)r}\)，其中 \(d>0\)。归一化完整 WT 表因而都满足 \(\Delta\ge c e^{-(\rho-d)r}\)，包括随机表。正性把损失直接传入一阶矩与成本。有符号平方在内区误差为 \(O(r^{-2})\) 时，其锐利绝对外矩为 \(r^{-1/2}e^{-\rho r}\)。正平方按单独半径优化的精确指数仍在 \(\rho/2\) 至 \(\rho-d\) 之间。[严格外区损失](wt/strict-exterior-loss.md) · [独立复核](verification/strict-exterior-review.md) · [有符号卷积平方下界](wt/adaptive-band-moment.md) · [频带审查](verification/band-limited-moment-review.md)
 
 在有符号窗的总绝对外矩达到 $\exp(-\rho r+o(r))$ 时，每个比例区间 $[r,(1+\alpha)r]$ 内的负质量本身也有指数 $\rho$。对非负对称单窗与任意允许的表，七项整数谱因子和三个有理切点给出成本严格大于 $8/9+701/2{,}000{,}000{,}000$。[负质量的定位](wt/adaptive-band-moment.md) · [有理分离证明](wt/tilted-fourier-separator.md) · [锐利常数换算](verification/fourier-separator-review.md)
+
+对非负对称单窗，现已把全部允许的表的成本下界提高到 $\alpha\beta>8/9+1/65000$。把更新方程在正负两个半轴相反射，可以显式求出自相关误差在 $[0,1]$ 内的积分算子，并用真实的表能量余量约束它。原七项整数 Fourier 证书随之给出上述界。[更新方程的反演与稳定性](wt/renewal-reflection-stability.md) · [独立复核及改进常数](verification/renewal-reflection-review.md)
 
 对锐利规模的截窗修复再增加一个可直接检验的尾部条件，就能严格确定半径。若 $\int_a^R e^{\rho t}|V(t)|dt=O(a^{-1/2})$，最小支撑放大倍数恰为 2；已构造的窗达到 2，且该积分为 $O(a^{-1})$。证明在一个完整振荡周期采样滞后，低于两倍半径时，非负性将迫使支撑在 $[1,B]$ 上的测度具有另一支撑在 $(0,1)$ 内的非零测度的全体矩。[精确倍数与支撑矛盾](wt/doubling-tail-rigidity.md) · [独立复核和定量加强](verification/doubling-tail-review.md)
 
@@ -62,7 +64,11 @@
 
 阈值二整行负根绝对值有极限分布。以主 Lambert 根的辐角作坐标，极限测度是 $[0,\pi/2]$ 的均匀分布，整条实轴上的分布函数误差为 $O(1/n)$。在二参数扩展中固定尾部尺度，分布与分母指数无关；其 Stieltjes 变换和所有逆矩均有显式公式。[分布及其两端的证明](ordered/quadratic-bulk-law.md) · [独立复核](verification/quadratic-bulk-review.md)
 
+实际形状 $\kappa$ 改变时，阈值二的物理根绝对值的对数均值为 $\log(2/\kappa)$，方差为 $\pi^2/3+4\int_0^\kappa \log U(v)\,dv/v$。先取大行极限、再令 $\kappa\to\infty$，典型根绝对值为 $\kappa$ 阶，同时在 $e^{-\kappa}$ 尺度存在精确可辨的根群，按 $\kappa$ 放大累计根质量后其极限总质量为 2。[精确对数方差与 Mellin 公式](ordered/quadratic-log-spread.md) · [三个尺度及先后极限](ordered/quadratic-large-shape.md)
+
 对于每个固定阈值 $j\ge2$ 和每个固定正的有限形状，存在与行号无关的圆盘，所有充分大行在盘外的根都是简单负实根。移位 $1,\ldots,j$ 的各行在外区两两严格交错；固定序号的最外端根还允许行距达到 $cn$。给出了外根计数的有界误差、固定序号根的 $n^j$ 尺度以及同余数邻行的 $n^{j-1}$ 间距。全复平面的经验零点测度也有唯一极限，等于最近生成函数奇点模长的对数的负 Laplacian 乘 $j/(2\pi)$。固定尾部尺度后，该测度与分母指数无关。[外根定位与计数](ordered/fixed-cutoff-exterior.md) · [外区交错和间距](ordered/exterior-interlacing-window.md) · [随根增长的交错行距](ordered/root-dependent-exterior-interlacing.md) · [外部定理独立复核](verification/fixed-cutoff-exterior-review.md) · [复零点测度](ordered/fixed-cutoff-zero-measure.md) · [测度独立复核](verification/fixed-cutoff-zero-measure-review.md)
+
+对每个固定 $j\ge2$，现已证明存在一个与行号无关的 $\kappa_j>0$，使全部 $0<\kappa\le\kappa_j$ 上的每一行都有简单负根，且所有行距 $1,\ldots,j$ 都严格交错。包括阈值九。证明用圆杆递推确定起始次序，并排除首个重根或共根进入三个不同的谱区。[全部行与全部移位的证明](ordered/small-shape-all-fixed-cutoffs.md)
 
 固定行的 Gamma 判别式在逆参数上的确切次数为 $L=(d-1)(2(n-1)-(j-1)d)$。在负倒数 $-1/m$ 处有 $d-m$ 个射影根汇于无穷远，排出强制因子 $\prod_{m=1}^{d-2}(1+m\beta)^{d-m-1}$。固定 $m,j$ 后，强制重数对所有充分大 $n$ 恰好达到等号。还有无限族有限行出现额外重数。余下次数给出正临界参数数目及实根区域连通分支的上界。独立整数结式验算同时证明 $2\le j\le5$、次数四至六的 42 行在全部正形状和普通极限均有简单负根。[判别式与共振族](ordered/discriminant-divisors.md) · [精确重数的独立证明](verification/gamma-divisors-review.md) · [42 行结果](verification/gamma-divisors.json)
 

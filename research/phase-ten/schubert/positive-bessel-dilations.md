@@ -110,3 +110,93 @@ For the mixed empty coefficient, set \(T=(\theta/u)^{3/2},\ a=3\theta/2,\ s=j\th
        -T F_\theta(s+a)F_\theta(t-s+a)F_\theta(\xi-t)}{g'(c)}.       \tag{10}
 \]
 The [finite mixed quotient](../../phase-nine/schubert/two-flag-theorem.md) is obtained from this sum by multiplication by the positive number \(-T^2g'(c)/(rA_{n-1})\). Positivity of that number uses the index signs of \(g'(c)\) and \(A_{n-1}\). Each marked forward factor is an explicit one- or two-step finite difference of the same \(T F_\theta\) via its raw short mask, and its full-rank drift can be kept exactly. Thus (7)–(10) apply at arbitrarily high Bessel index with no condition on \(\theta\sqrt c\). Proving the aggregate sign in (10) for the remaining finite ranks still requires control of both permitted cuts.
+
+## All Gegenbauer parameters \(\lambda\ge1\) and monotonicity of the measure
+
+For \(\alpha\ge0\) put \(g_\alpha(x)=\mathbb E_\alpha\cos(xV)\), using density proportional to \((1-v^2)^\alpha\) on \([-1,1]\). For \(\lambda=\alpha+1\) and every \(j\ge0\),
+\[
+ \frac{C_j^\lambda(\cos\theta)}{C_j^\lambda(1)}
+   =(\theta/\sin\theta)^\lambda\int_{[0,1]}
+      g_\alpha((j+\lambda)\theta\sqrt t)\,\mu_{\theta,\alpha}(dt).   \tag{11}
+\]
+Here \(\mu_{\theta,\alpha}=\delta_1+\nu_{\theta,\alpha}\) is finite and positive. The second term is absolutely continuous and supported in \((0,1)\). For \(\alpha>0\) and \(0<\theta_1<\theta_2<\pi\) the difference \(\nu_{\theta_2,\alpha}-\nu_{\theta_1,\alpha}\) is a positive nonzero measure. For \(\alpha=0\) the extra measure vanishes. Formula (11) includes both the original \(\lambda=3/2\) and all the raised \(\lambda=5/2\) short-mask polynomials.
+
+For the angle representation replace \(1/2\) in the earlier trigonometric integral by \(\alpha\), and replace \(M_j\) by \(j+\alpha+1\). Integrating the derivative of \((\cos t-r)^{\alpha+1}\sin((j+\lambda)t)\) gives the normalized Gegenbauer recurrence. The normalization at \(j=0\) also has an elementary integral evaluation. On the arc \(z=e^{it}\), \(-\theta\le t\le\theta\), the differential
+\[
+  (\cos t-r)^\alpha e^{i(\alpha+1)t}\,dt
+       =\frac{[(z-e^{i\theta})(z-e^{-i\theta})]^\alpha}{i2^\alpha}\,dz
+\]
+uses the branch positive at \(z=1\). Deform the unit arc to its vertical chord \(z=r+iv,\ -u\le v\le u\). The branch is positive on the open chord where its argument is \(u^2-v^2\); the integrable endpoint singularities give no added terms. The full integral equals \(2^{-\alpha}u^{2\alpha+1}\int_{-1}^1(1-v^2)^\alpha dv\). Thus the transformed density at \(x=(j+\lambda)\theta\) is exactly the original normalized density times \(H(1-v^2)^{2\alpha}\), with outside factor \((\theta/u)^\lambda\).
+
+It remains to prove a positivity-preserving multiplication rule. Write \(z=t-v^2,\ b=1-t\). For any \(\sigma\ge0\), multiplication of the density \((t-v^2)_+^\alpha\) by \((1-v^2)/(1+\sigma(1-v^2))\) yields a nonnegative mixture of the same densities with scale at most \(t\). Indeed on its support
+\[
+ \frac{b+z}{1+\sigma(b+z)}
+   =\frac{b}{1+\sigma b}+
+     \frac{z}{(1+\sigma b)^2(1+\sigma z/(1+\sigma b))}.
+\]
+The first summand preserves the original scale. For the second use the identity
+\[
+ \frac{z^{\alpha+1}}{1+\tau z}
+       =(\alpha+1)\int_0^z
+            \frac{(z-w)^\alpha}{(1+\tau w)^{\alpha+2}}\,dw           \tag{12}
+\]
+with \(\tau=\sigma/(1+\sigma b)\). It follows by integrating the derivative of \(((z-w)/(1+\tau w))^{\alpha+1}\). The density at \(z-w\) has exactly the new scale \(t-w\).
+
+For \(0\le\rho_1\le\rho_2\) and \(\beta>0\), the multiplier
+\[
+ \left(\frac{1+\rho_2 y}{1+\rho_1y}\right)^\beta
+   =\exp\left(\beta\int_{\rho_1}^{\rho_2}\frac{y}{1+\sigma y}\,d\sigma\right),
+                   \qquad y=1-v^2,
+\]
+therefore preserves the old mixture and adds a nonnegative one, by the exponential series and (12). The addition to a unit mass at \(t=1\) is absolutely continuous and is nonzero when \(\rho_2>\rho_1\). For an old density in \(t\) the preserved-scale term is a multiplication by a function, and all smaller-scale contributions are again absolutely continuous. The passage from the unnormalized density at \(t\) to the probability scale \(g_\alpha(x\sqrt t)\) requires the positive factor \(t^{\alpha+1/2}\).
+
+Apply this rule to the factors in (3), each taken to power \(2\alpha\), starting at the unit atom. Their partial products increase uniformly to \(H^{2\alpha}\). The increasing measures have total mass bounded by \(H(1)^{2\alpha}\), as follows by integrating their Fourier densities at \(x=0\). Monotone convergence proves (11) with unchanged atom at one, no atom at zero, and an absolutely continuous remainder. Uniqueness also follows from compact support: the coefficient of \(x^{2k}\) in the transform is a nonzero constant times the \(k\)-th moment in \(t\). Finally, every \(\gamma_{m,\pm}(\theta)^{-1}\) grows strictly with \(\theta\) on \((0,\pi)\). Applying the same positive multiplication rule to the ratio of the two products proves the asserted ordering at every Borel set.
+
+For \(0<\lambda<1\), the same trigonometric integral and chord proof remain valid since \(\alpha=\lambda-1>-1\). The normalized transform has value \(\mathbb E_\alpha H(1-V^2)^{2\alpha}<1\) at \(x=0\). It cannot have the unit atom at dilation one plus an additional nonnegative measure as an identity in the continuous frequency. Thus \(\lambda=1\) is the exact threshold for this form of the transform.
+
+## One elementary bracket for the entire genuine Jacobi spectrum
+
+At any fixed \(0<\theta\le\pi/2\), let \(\xi_i(\theta)\) be the \(i\)-th positive zero of the continuous-frequency \(F_\theta\) in (1), \(i\ge1\), and \(b_i=(i+1/4)\pi\). Then
+\[
+ \frac14\left(\frac{\pi^2}4-\theta^2\right)
+ \ \le\ b_i^2-\xi_i(\theta)^2
+ \ \le\ \frac34\left(\frac{\pi^2}4-\frac{\theta^2}{\sin^2\theta}\right)
+ <1.101 .                                                          \tag{13}
+\]
+In particular \(\xi_i(\pi/2)=b_i\). At the \(i\)-th positive node from the right of every integer rank \(n\), one has \(\xi_i(\theta)=(n+3/2)\theta\). The \(\theta\downarrow0\) limit of (13) encloses all Bessel zeros \(c_i\) simultaneously with constants independent of \(i\). The width of the interval for the squared parameter stays bounded and its width for the phase is \(O(i^{-1})\), without evaluating an individual root.
+
+To prove this, the regular solution on \(0<v\le1\) is
+\[
+  \Phi_z(v)=v^{3/2}F_{\theta v}(zv),\qquad
+  -\Phi_z''+U_\theta(v)\Phi_z=z^2\Phi_z,\qquad
+          U_\theta(v)=\frac{3\theta^2}{4\sin^2(\theta v)}.           \tag{14}
+\]
+Here \(F_0=g\) and \(\Phi_z/v^{3/2}\to1\). For a direct derivation for every real or complex \(z\), first use \(\theta<\pi/2\). Put \(\beta=z/\theta-3/2\). The chord deformation in (11), now with the analytic additional factor \(z_0^\beta\) in the chord variable \(z_0\), gives the continuous-degree Jacobi function \(\mathbb E(\cos t+iV\sin t)^\beta\). Write \(Z=\cos t+iV\sin t\), so \(Z'^2+Z^2=1-V^2\) and \(Z+\cot(t)Z'=iV/\sin t\). Twice differentiating and applying \(\mathbb E[(1-V^2)f'(V)]=3\mathbb E[Vf(V)]\) to \(f(V)=Z^{\beta-1}\) gives the angular Jacobi equation with eigenvalue \(\beta(\beta+3)\). Multiplication by \((\sin t)^{3/2}\) and \(t=\theta v\) give precisely (14). The Fourier side and its differential equation have continuous limits at \(\theta=\pi/2\) up to the ordinary right endpoint.
+
+The positive zeros of \(F_\theta\) are consequently the square roots of the simple Dirichlet eigenvalues of (14), with its regular left endpoint condition. The potential is positive and the second branch at zero behaves as a non-square-integrable multiple of \(v^{-1/2}\). At the right endpoint \(\theta=\pi/2\), all odd Jacobi rows \(A_{2i-1}\) vanish and each has exactly \(i-1\) zeros at smaller angles, identifying the complete spectrum there as \(b_i^2\). The same zero count identifies the index of every actual finite node.
+
+The continuous function \(D(v)=U_{\pi/2}(v)-U_\theta(v)\) is nondecreasing on \([0,1]\). To see this, expand \(x^2\csc^2x\) at zero using the sine product or its logarithmic derivative. Pairing the poles at \(\pm m\pi\) shows that every positive even power has a positive coefficient and the first two terms are \(1+x^2/3\). Subtraction at \(\pi v/2,\theta v\) and division by \(v^2\) proves the assertion, with endpoints \(D(0),D(1)\) exactly the two quantities in (13). The forms have the same domain since their difference is bounded. Min–max comparison with these two constants proves (13). This also shows that \(\xi_i(\theta)^2\) increases strictly with \(\theta\) for every fixed \(i\). The exact mean of the comparison potential is \(\int_0^1 D(v)\,dv=3\theta\cot\theta/4\), by integrating the two cotangent derivatives and taking their common limit at zero.
+
+Combining the elementary center with the all-frequency expansion removes the Bessel zeros even from the leading phase correction. For all \(i\ge1\) and \(0\le\theta\le\pi/2\),
+\[
+ \left|\xi_i(\theta)-b_i+\frac{3\theta\cot\theta}{8b_i}\right|
+       <\frac{196}{(i\pi)^3},\qquad
+ \left|b_i^2-\xi_i(\theta)^2-\frac34\theta\cot\theta\right|
+       <\frac{420}{(i\pi)^2}.                                      \tag{16}
+\]
+Use the removable value at zero. At a general \(\xi_i(\theta)\), the Sturm comparison with \(U_0(v)=3/(4v^2)\) gives \(0\le\xi_i-c_i\le\theta^2/\xi_i\) exactly as for integer ranks in (2). Indeed \(0\le U_\theta-U_0\le\theta^2\), so \(\xi_i^2-c_i^2\le\theta^2\). The proof of (2) used only this bound and \(F_\theta(\xi_i)=0\), and so applies on the full continuous spectrum, including \(\theta=\pi/2\). Subtract it at that angle and at \(\theta\). The two remainders total less than \(32(\pi/2)^4/c_i^3<195/c_i^3\), and \(k_{\pi/2}-k_\theta=3\theta\cot\theta/8\). Equation (13) at zero gives \(0<b_i-c_i<0.551/c_i\). Replacing \(1/c_i\) by \(1/b_i\) costs less than \(0.21/c_i^3\). This proves the first bound since \(c_i>i\pi\). Multiplying by \(b_i+\xi_i\le2b_i<2.112c_i\), and allowing the additional \(0.21/c_i^2\) from the leading correction, proves the second.
+
+The same representation gives a positive Christoffel–Darboux kernel. For \(B_\theta(z)=\partial_v\Phi_z(1)\), real \(s,t\), set
+\[
+ {\cal K}_\theta(s,t)=\int_0^1\Phi_s(v)\Phi_t(v)\,dv
+   =\frac{B_\theta(s)F_\theta(t)-F_\theta(s)B_\theta(t)}
+                {t^2-s^2}.
+\]
+The removable diagonal is understood. Integration of the Wronskian proves the identity, and the resulting kernel matrices are positive semidefinite. Writing \(\xi=\xi_i(\theta)\) and \(L_i(t)={\cal K}_\theta(\xi,t)/{\cal K}_\theta(\xi,\xi)\) gives the exact reverse factor
+\[
+   -\frac{F_\theta(\xi-s)}{F_\theta'(\xi)}
+              =s\left(1-\frac{s}{2\xi}\right)L_i(\xi-s),\qquad
+   L_i(t)=\frac{2\xi F_\theta(t)}{(t^2-\xi^2)F_\theta'(\xi)}.       \tag{15}
+\]
+Indeed \(\|\Phi_\xi\|_2^2=B_\theta(\xi)F_\theta'(\xi)/(2\xi)>0\). Completeness of the Dirichlet eigenfunctions further gives the Gram expansion
+\({\cal K}_\theta(s,t)=\sum_i\|\Phi_{\xi_i}\|_2^2L_i(s)L_i(t)\), by Parseval. Formula (15) exhibits the linear first-cut weight of the [mass-preserving quadrature](weighted-first-cell.md) directly at every finite Jacobi node, with its complementary factor \(1-s/(2\xi)\).
