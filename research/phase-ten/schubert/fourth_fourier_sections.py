@@ -10,6 +10,26 @@ from flint import arb_poly
 ORDER = 96
 
 
+def fourth_root():
+    # The general checker isolates with 75 bisections. Polynomial translations
+    # in several directions also need a narrow radius on this shared constant.
+    certified = root(4)
+    assert certified > 13 and certified < 14
+    lo, hi = arb(13), arb(14)
+    for _ in range(min(ctx.prec-40, 260)):
+        mid = (lo+hi)/2
+        value = mid.bessel_j(1)
+        if value < 0:
+            lo = mid
+        elif value > 0:
+            hi = mid
+        else:
+            raise ArithmeticError("fourth Bessel zero sign")
+    refined = lo.union(hi)
+    assert certified.contains(refined)
+    return refined
+
+
 def polysum(terms):
     return sum(terms, arb_poly([]))
 
@@ -144,7 +164,7 @@ class FiniteKernel:
 def check_samples():
     from check_fourth_sections import jets, row_controls, scalar_knot_data
     ctx.prec = 256
-    c = root(4)
+    c = fourth_root()
     anchor = list(jets(c))
     anchor[0] = arb(0)
     old = row_controls(arb(1), c, anchor, scalar_knot_data(c, anchor))

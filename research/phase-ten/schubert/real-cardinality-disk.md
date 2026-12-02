@@ -43,3 +43,23 @@ Here \(\sin y/y\ge-1/4\): up to \(\pi\) it is nonnegative, from \(\pi\) to \(4\)
 \[
                 \Im L_\kappa(X)\le5-4/\pi<4 .
 \]
+
+## Uniform bounds at the two frequency endpoints
+
+There are constants \(X_0<\infty\) and \(\epsilon>0\) with the following properties:
+
+- \(\Re L_\kappa(X)>0\) for every \(\kappa\ge0\) whenever \(0<X\le\pi/4\) or \(X\ge X_0\).
+- \(\Re L_\kappa(X)>0\) for every \(X>0\) whenever \(0\le\kappa\le\epsilon\) or \(\kappa\ge1/2-\epsilon\).
+
+In particular any possible real-part obstruction belongs to a compact rectangle in \((0,1/2)\times(0,\infty)\). The following estimate handles the unbounded-frequency end uniformly even as the exponent tends to zero:
+\[
+ \sup_{0\le\kappa\le1/2}|L_\kappa(X)-L_0(X)|
+                 \ll (1+\log X)/X,\qquad X\ge16.                       \tag{2}
+\]
+Put \(r=|z|,\ t=|z-1|,\ B=1-t^2\), and let \(D_\kappa(z)=B(t^{2\kappa}-1)/r^2\) in \(t<1\), extended by zero elsewhere. For \(r\le1/4\) inside this disk, \(3/4\le t\le1\) and \(0\le B=2\Re z-r^2\le2r\). The mean value theorem applied to \((1-B)^\kappa\) gives \(|t^{2\kappa}-1|\ll B\), and its first two spatial derivatives are bounded uniformly in \(\kappa\in[0,1/2]\). Differentiating the product and \(r^{-2}\) gives \(|\partial_x^jD_\kappa|\ll r^{-j}\) for \(0\le j\le2\) and \(r>0\). Along the circle \(t=1\) away from the origin the numerator vanishes through its first derivatives. Thus these bounds apply distributionally to the zero extension without boundary measures.
+
+On \(r\ge1/8\) the \(L^1\) norms of each of these three derivatives are uniformly bounded. Indeed the only interior singularity is at \(t=0\). The first and second derivatives of \(t^{2\kappa}\) are respectively \(O(\kappa t^{2\kappa-1})\) and \(O(\kappa t^{2\kappa-2})\). For \(\kappa>0\) the more singular term has bounded two-dimensional integral since \(\kappa\int_0^1 t^{2\kappa-1}dt=1/2\). The integration-by-parts boundary term at radius \(t\) for the first derivative is \(O_\kappa(t^{2\kappa})\), which tends to zero. For \(\kappa=0\), \(D_0=0\) almost everywhere.
+
+Choose a smooth radial cutoff \(\chi(Xr)\) equal to zero on \(Xr\le1\) and one on \(Xr\ge2\). The discarded part of \(D_\kappa\) has \(L^1\) norm \(O(X^{-2})\). For the retained part, integrating \(r^{-2}\) over \(1/X<r<1/4\) costs \(O(1+\log X)\). Terms differentiating the cutoff have \(L^1\) norm \(O(1)\) by the annular area and the first two pointwise bounds above. Twice integrating by parts in \(x=\Re z\) now gives \(|\int D_\kappa e^{iXx}\,dA|\ll(1+\log X)/X^2\). Multiplication by \(X/\pi\) proves (2).
+
+The [zero-cardinality Bessel estimate](fixed-cardinality-bessel.md) gives \(\Re L_0(X)\ge X^{-1/2}\) for \(X\ge64\). Equation (2) therefore gives one common \(X_0\) on \(0\le\kappa\le1/2\). At the other end, \(0<x<2\) in the disk, so the cosine integrand is strictly positive at \(0<X\le\pi/4\). On the compact strip \([0,1/2]\times[\pi/4,X_0]\) the integral depends continuously on \((\kappa,X)\) by domination with the integrable disk kernel at exponent zero. At each of the two parameter endpoints its real part has a strictly positive minimum. Uniform continuity then supplies a common \(\epsilon\in(0,1/4)\). The convexity theorem above handles all larger exponents.

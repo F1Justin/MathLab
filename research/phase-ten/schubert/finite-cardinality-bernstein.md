@@ -105,6 +105,8 @@ For any \(L\subset[d]\sqcup[d]'\) define \(f_L(U)=\mathbf1_{L\subset D(U)}\) and
 \]
 This also proves positive semidefiniteness of the intersection kernel before noise averaging, since its feature coordinates are \(\sqrt{t!}f_L\). Every multiplier in (6) is nonnegative and its alternating differences in \(k\) are nonnegative. Equations (6)–(7) give the claimed square certificate at all finite deficits.
 
+In fact every ordinary coefficient, including after an alternating difference of any admissible order \(b\), is **strictly** positive. In that difference take the summand \(a=b\) in (6), whose falling factorial has nonzero order-\(b\) difference. Among its \(b+1\) primed labels choose one to be \(d'\). The corresponding feature is exactly \(\mathbf1_{U=\varnothing}\), with every Walsh coefficient equal to \(2^{-d}\). For \(b=0\) this yields the simple bound \([z^j]W_{d,k}\ge\binom dj/(d4^d)\) simultaneously in all ceilings.
+
 ## An explicit outer angular range for every deficit
 
 For every \(d\ge1\), every ceiling \(0\le k<d\), and \(0\le d\theta\le\pi/2\), all four limiting signs have relative margin at least \(1/4\). This covers every selection at each fixed deficit, and transfers to all sufficiently high actual ranks on this closed angular range. There is no unknown lower threshold on the deficit.
@@ -124,6 +126,20 @@ On \([0,\pi]\) one has \(1-\cos y\le4y/5\). A possible interior minimum of \(4y/
            \ge 1-3\pi/10>0\qquad(d\ge2).
 \]
 The full-group lower inequality with \(\gamma\le\tau\) now yields relative value at least \(1-(1+\tau)(3/2)/4\ge1/4\). At \(d=1\), \(W=c\), \(I=1\) and \(\Re W=r^2\) give the stronger lower bound \(1/2\). The positive-density and dilute fixed-deficit transfers used for (1) apply uniformly on the stated band.
+
+There is also a completely explicit central neighborhood. For every \(d\ge2\), all ceilings and densities have relative margin at least \(5/16\) when
+\[
+   0\le r^2\le\frac{3(k+1)(k+2)}{16d(d+1)(d^2-1)} .
+\]
+To verify this let \(R_0,I_0^*\) be the two central values in (5) and \(\epsilon=\pi/2-\theta\). By (7)–(8) and \(|\sin(l\epsilon)|\le l r\),
+\[
+ |\Re W-R_0|\le2r^2\sum_l l^2 a_l\le2r^2 d W'(1)\le1/8.
+\]
+Further \(I=2\sum_{l\ge1}a_lU_{l-1}(2r^2-1)\), with \(U\) the Chebyshev polynomial of the second kind. Its first derivative has absolute value at most \(l(l^2-1)/3\) on the interval: sum the exponentials of modes \(l-1,l-3,\ldots,1-l\) as cosines, and apply \(|T_h'|\le h^2\) to each term. Hence
+\[
+ |I-I_0^*|\le\tfrac43r^2(d^2-1)W'(1)\le1/8 .
+\]
+In particular \(I>0\) and \(u^2 I\le I_0^*+1/8\). The full-group lower expression at the same \(\gamma,\tau\) loses at most \(1/8+1/16\) from the sharp central \(1/2\) bound, proving the claim.
 
 ## An all-angle selected-cardinality interval
 

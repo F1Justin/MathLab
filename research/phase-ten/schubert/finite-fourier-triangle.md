@@ -111,7 +111,7 @@ On the real interval the tenth terminal derivative of the surrogate is bounded b
 \[
             h^4(.72A+.22L)+.00064L+6\cdot10^{-9}
 \]
-is sufficient throughout the physical domain. This is a sufficient signed polynomial test with explicit debits, not an assertion that its coefficients have already been checked.
+is sufficient throughout the physical domain. The remaining finite proof obligation is strict positivity after these debits.
 
 An even smaller degree avoids differentiating in \(h\). Sample each of the ten terminal Bernstein coefficients only at the 13 rational sections \(h_j=j/120,\ 0\le j\le12\), and interpolate in \(h\) with degree 12. On \([0,.1]\), letting \(\omega(h)=\prod_{j=0}^{12}(h-h_j)\),
 \[
@@ -127,3 +127,34 @@ The factor \((.9)^{13}\) bounds the contour nodal product from below, and the la
 ## The exact first-row divisors
 
 At fixed true \(h>0\) and terminal \(Y\), the continuous function (1) is entire in the first cut \(X\). For a marked mask it vanishes at \(X=U\). For empty it vanishes at **both** \(X=0\) and \(X=-h\). In fact \(C_h(\beta)\int_0^{-h} e^{i\beta s}ds=-h\) at every \(\beta\), as also holds for \(\beta+\gamma\). Thus at \(X=-h\) the atom in (1) depends only on \(\gamma\). As above the projection of the exact empty measure onto that coordinate is zero. It follows that \(T_{\rm empty}(X,Y)/[X(X+h)]\) and \(T_{\rm marked}(X,Y)/(X-U)\) have removable values on their entire first-cut lines. At \(X=Hh\) these denominators are the exact first-row mass \(H(H+1)h^2\) and the admitted length \((H-a)h\), respectively. The vanishing at the second, negative cutoff explains the mass-preserving cells used in the finite-to-Bessel comparison.
+
+## A uniform transfer over all nodes
+
+Equations (1)–(3), including the absolute bound on the spectral measure, are independent of node index. For \(h\le.1\) and any true positive node, let \(c_i\) be its same-index Bessel zero, and replace the reflected phase by \(c_i+3(1-h\cot h)/(8c_i)\). Its error is below \(5h^4/c_i^3<.090h^4\), since \(c_i>3.83\). Thus in the construction of (4) one may use reflected error \(.146h^4\), marked drift error \(.159h^4\), and unchanged forward errors .055 and .060 times \(h^4\). Telescoping the same two singles and triple gives pair measure error below \(.89h^4\). Consequently for **every** positive node and all cuts, the corresponding two-cut transfer obeys
+\[
+             |T_n-T_{*,i}|< h^4(1.12 A+.22L).
+\]
+At \(i\ge4\) the original sharper .72 coefficient applies. Signs of the unscaled quotient still use the true anchor orientation. This absolute transfer remains valid for Bessel index growing along the rank sequence. In particular its error tends to zero uniformly in both cuts when \(c_i=o(n^{2/3})\), since \(h=O(c_i/n)\) and \(A+L=O(c_i^2)\).
+
+More generally fix \(p\ge2\). Truncate the even part of \(C_h\) and the even density \(d\sigma_h/d\mu\) at degree \(2p-2\) in \(h\), retaining the linear imaginary term of \(C_h\). Both even series are analytic on a common complex disk \(|h|<1\) uniformly in \(|v|\le2\) for \(C_h(v)\) and \(|v|\le1\) for the density. The density coefficients are polynomials in \(v\), by the logarithmic sine product. Cauchy estimates on a fixed circle of radius greater than .1 bound each remainder by \(C_p h^{2p}\); the derivative in the bounded real frequency of the cotangent remainder has the same order, directly from its even series. Real marked multipliers stay below 1.08 at every order. Retaining the exact true phase gives a finite ordinary Bessel differential expression with absolute error \(O_p(h^{2p}(A+L))\) by the proof of (2) and product telescoping. Using instead the explicit phase above adds \(O_p(h^4 A/c_i^3)\). In either case the absolute error vanishes uniformly in the cuts whenever \(c_i=o(n^{p/(p+1)})\): the first term is \(O_p(c_i^{2p+2}/n^{2p})\), and the explicit-phase term is \(O_p(h^4/c_i)\). This is a transfer of the signed values; establishing a sign still requires the corresponding finite Bessel expression to dominate the error.
+
+## A geometric transfer on the full positive spectrum
+
+For every node index, every angle \(0<h\le\pi/2\), every pair of integer cuts, every original mask and every integer \(p\ge1\), the exact signed sum \(T_n\) admits an explicit ordinary-Bessel approximation \(T_{p,i}\) with
+\[
+ |T_n-T_{p,i}|\le 100000\,(A+L)\frac{q^p}{1-q},\qquad
+           q=25h^2/144\le25\pi^2/576<.429.                          \tag{6}
+\]
+Use the degree-\((2p-2)\) even truncations of the lattice multiplier and of the Jacobi Fourier density, keep the linear imaginary lattice term, and use \(c_i+\sum_{m<p}b_m(1/c_i)h^{2m}\) for the reflected and drift phases. The \(b_m\) are the [rational Bessel phase polynomials](all-order-jacobi-phase.md), with the sum starting at one. Thus (6) has no rank-dependent Jacobi evaluation or implicit phase and no residual of fixed order as \(p\) increases. The sign orientation at an odd or even index is still the original one. Since \(A+L=O((n+1)^2)\), choosing \(p\) proportional to \(\log(n+1)\) gives any fixed inverse power of the rank as uniform absolute accuracy.
+
+For the constants put \(R=12/5,\ \varepsilon=q^p/(1-q)\). The sine product gives \(|\operatorname{sinc}w|\ge\operatorname{sinc}R>5/18\) for \(|w|\le R\). On that disk \(|\sin w|,|\cos w|<7\) and \(|\operatorname{sinc}w|\le\sinh R/R<3\). The Mehler density relative to the semicircle law therefore has modulus below \((18/5)^2 3<40\) for \(|h|\le R,\ |v|\le1\). At real \(h\le\pi/2\) all Taylor coefficients in \(h^2\) of that density are nonnegative. Indeed the logarithmic coefficient is the positive coefficient of \(-\log\operatorname{sinc}h\) times \(2-[(1+v)/2]^{2m}/2-[(1-v)/2]^{2m}/2\). Thus both the true measure and its truncation have total mass at most \((\pi/2)^2<2.5\), while their variation difference is at most \(40\varepsilon\) by Cauchy's estimate.
+
+For \(x=hv/2,\ |v|\le2\) the even lattice multiplier \(\cos x/\operatorname{sinc}x\) has modulus below 26 on the same complex \(h\)-disk. Its derivative with respect to \(v\) has modulus below 420: \(|\operatorname{sinc}'x|\le\sinh R/2<3.5\) by its cosine integral, so the quotient rule gives \((R/2)[7(18/5)+7(3.5)(18/5)^2]<420\). Thus the respective errors in the multiplier and its frequency derivative are bounded by \(26\varepsilon,420\varepsilon\). On the real interval the nonconstant even coefficients of \(x\cot x\) are negative, and \(0\le x\cot x\le1\). The truncated even part belongs to \([0,1]\), so both full multipliers have modulus below two. The absolute derivative in \(x\) of the full even part increases up to \(\pi/2\) on \([0,\pi/2]\), by the same series, and dominates the truncated derivatives. Restoring the linear imaginary part gives a uniform real \(v\)-derivative bound below three.
+
+The first mark multiplier has modulus at most \(\tan(h/2)+h\cot h\le2\), and each of the other original marks is bounded by \(9/4\). Every marked measure therefore has mass at most \(45/8\); each ordinary or reflected measure has mass at most \(5/2\). The entire surrogate pair has mass below 70. The phase discrepancy is below \(9\varepsilon/c_i<3\varepsilon\) by the spectral estimate. Consequently the ordinary, marked, reflected and scalar drift errors are at most \(40,90,48,108\) times \(\varepsilon\), respectively. This uses \(|e^{iav}-e^{ibv}|\le|a-b|\) for real phases and \(|v|\le1\). Tensor telescoping in two singles and one triple costs less than
+\[
+ 108+2[90(2.5)+(45/8)48]+90(2.5)^2+(45/8)40(2.5)+(45/8)(2.5)48<3000
+\]
+times \(\varepsilon\) for the pair measure. In the unaltered true lattice formula this debits at most \(3000\varepsilon A\).
+
+Finally replace the lattice multipliers using row formula (3). In its integral term the product error is at most \(104\varepsilon\); the divided difference at the diagonal costs at most \([26(3)+2(420)]\varepsilon\) by the frequency derivative bound. The one-dimensional mean-value integral applies also at \(\gamma=0\). Multiplication by the surrogate pair mass and integration in the first cut give (6). All powers retained in either frequency variable become ordinary Bessel derivatives or the endpoint operators of (5).

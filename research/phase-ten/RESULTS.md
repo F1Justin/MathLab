@@ -4,6 +4,8 @@
 
 ## Schubert 棋盘
 
+任意秩、任意多长列，甚至给每个格子独立非负权重 \(w_e\) 时，若 \(\sum_e w_e/(1+w_e)\le1/3\)，整个 \(Z\) 多项式有 \(n\) 个互异负根，普通 Jacobi 行的临界点逐根交错。若该和至多 \(1/10\)，追加单位行所得的新旧两行也严格交错，包括两个极根。初等钩形与仅两个有权格的例子均可在活动量趋于 1 时破坏指定的 Jacobi 临界点交错。[全高度活动定理](schubert/one-third-cell-activity.md) · [独立复核](verification/one-third-cell-activity-review.md) · [相邻秩交错](schubert/one-tenth-adjacent-activity.md) · [钩形临界活动](schubert/critical-interlacer-activity-barrier.md) · [两格障碍](schubert/two-cell-interlacer-obstruction.md)
+
 实际升阶协方差权重的全参数分类成立。对所有总次数，不超过 \(s\) 阶的子式全非负，当且仅当 Gegenbauer 参数 \(\lambda\) 为正整数或 \(\lambda>s-2\)。严格上尾把每个非整数参数的最大阶数恰好提高一阶；实际 Schubert 参数 \(3/2\) 精确到三阶，已有总次数 14 的负四阶子式。[一般分类](schubert/raised-covariance-classification.md) · [Schubert 参数的另一证明](schubert/raised-covariance-order-three.md) · [极点及留数复核](verification/raised-residues-review.md) · [三阶独立复核](verification/raised-covariance-order-three-review.md) · [全参数格点与必要性复核](verification/raised-covariance-classification-review.md)
 
 双长列整板已覆盖所有第二高度 \(K\le30\)、全部 \(n>K\)、全部首高及非负列权。把真实节点上的末段卷积在四组之间复用，可直接用一套定点整数控制低秩；较高秩沿用精确 Newton 证书。未决有界高度从 31 开始。[证明与各高度范围](schubert/bounded-height-convolutions.md) · [第 26 高](verification/bounded-convolution-26.log) · [第 27 至 30 高](verification/bounded-convolution-27-30.log) · [卷积与误差复核](verification/bounded-convolution-review.md)
@@ -42,6 +44,8 @@
 
 ## WT
 
+对给定的光滑内部自相关靶 \(B\)，完整有限表的最优极限成本等于一个显式 Fourier 积分减去正测度凸集的加权投影距离平方项。最优测度唯一；对任意固定光滑方向的小扰动，距离项恰好为零，因而得到全部阶数的成本。另有任意逼近坡形自相关的一族靶，使真实成本与该 Fourier 积分之比趋零。对给定的实际紧窗，还得到允许谱零点的全表对偶式。盒窗在第一个非零谱零点处已经展示有限时域证书的 \(1/M\) 锐阶。[精确积分](wt/exact-interior-cost.md) · [一般投影与有限表恢复](wt/positive-measure-projection-cost.md) · [独立复核](verification/positive-measure-projection-cost-review.md) · [定量反例](wt/vanishing-entropy-ratio.md) · [任意紧窗的对偶](wt/every-window-table-dual.md) · [盒窗锐阶](wt/table-horizon-rate.md)
+
 给定光滑偶扰动 \(E\) 且 \(\operatorname{supp}E\subset(-1,1)\)、\(\int E=E(0)=0\)，若 \(V*V=A+\eta E+o_{L^1}(\eta)\)，所有完整表的成本偏差除以 \(\eta^2\) 的下极限至少为 \(\frac{2}{3\pi}\int |\widehat E(\xi)|^2/(\xi^2\widehat A(\xi)^2)\,d\xi\)。一族半径 \(O(\log(1/\eta))\) 的完整可行表达到同一系数。半线方程的最小范数解把差一阶原函数的能量恰好平分。[证明及可行表](wt/directional-quadratic-cost.md) · [独立的实空间核证明](verification/directional-quadratic-cost-review.md)
 
 非负对称单窗的严格成本间隙已提高到 \(3/12500\)，是第八期 \(3/20000000\) 的 1600 倍。任意符号的窗若达到该成本预算，负质量至少为 \(523336697/(5\cdot10^{11})\)。在成本偏差趋零时，最优有限 Fourier 测试的极限等于规范偶根的全部负质量。另已证明，若成本指数超过 \(\rho/2\)，外区至少要有 \(c\log(1/\delta)\) 个彼此分离的长至 \(2\delta R\) 的区间，各自承载指数大的加权净质量。[双约束有理分离](wt/two-constraint-fourier.md) · [独立复核](verification/two-constraint-fourier-review.md) · [极限分离值](wt/limit-fourier-negative-mass.md) · [外区间数量下界](wt/logarithmic-exterior-packets.md)
@@ -75,6 +79,8 @@
 若最终半径为 $R$ 的窗满足 $\log(1+\int e^{\rho t}|V(t)|dt)=o(R)$，三个量的最优指数都恰为 $\rho/2$，分别是自相关的 $L^1$ 误差、内区误差趋零时的外区一阶矩，以及完整单偶窗的最优表成本。支撑为 $2a+O(1)$ 的构造同时取到三个指数。更弱的标量条件只需控制 $\widehat V(i\rho)$。严格低于两倍半径的同阶修复必须产生指数大的带符号右尾净积分。任意完整可行窗的无条件最优指数仍开放。[指数定理](wt/subexponential-tilt-exponent.md) · [独立审查](verification/subexponential-tilt-review.md) · [标量条件和半径余量](wt/single-laplace-exponent.md)
 
 ## Gamma 集合划分
+
+通常标记的全半径负实分布已覆盖每个 \(j\ge7\)，包括原反例的阈值九。由截断指数微分方程可直接比较整圈上任意逆支的模；七是其中单位弦充分条件的精确门槛。在 Pareto 极限的边界点 1 左侧，有限阈值的质量为 \(\sqrt{2/(\pi j)}(1+o(1))\)，临界带函数及阈下固定点的首项也已求出。[阈值七及精确机制障碍](ordered/cutoff-seven-parabolic-bound.md) · [阈值九的另一证明](ordered/cutoff-nine-global-real.md) · [Pareto 临界带](ordered/pareto-transition-layer.md)
 
 对每个充分大的固定阈值 \(j\)，依次取行号 \(n\to\infty\)、形状 \(\kappa\to\infty\)，通常标记 \(s=x/\kappa\) 的极限零点分布全部支撑在负实射线上，有限行的非实根比例也依次趋零。再令 \(j\to\infty\)，\(-j^{-1}\log|s|\) 收敛到生存函数为 \(1/a\)（\(a\ge1\)）的 Pareto 律。证明通过截断 Poisson 分布的特征函数比较每个圆上全部逆支，只在负射线出现共轭竞争。[全半径及真实行计数](ordered/high-cutoff-global-real-law.md) · [独立复核](verification/high-cutoff-global-real-review.md) · [Pareto 律及内端余项](ordered/high-cutoff-typical-pareto.md) · [内端估计复核](verification/high-cutoff-pareto-review.md)
 

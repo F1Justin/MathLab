@@ -5,7 +5,7 @@ from fractions import Fraction as F
 from functools import lru_cache
 from math import comb, factorial, lcm
 
-from fourth_fourier_sections import FiniteKernel, arb, ctx, polysum, root
+from fourth_fourier_sections import FiniteKernel, arb, ctx, fourth_root, polysum
 
 
 SCALE = 1 << 50
@@ -147,7 +147,7 @@ def main():
     if not 0 <= args.first_tile <= args.last_tile <= 53:
         parser.error("use a closed tile interval in 0..53")
     ctx.prec = 320
-    c = root(4)
+    c = fourth_root()
     polynomials = section_polynomials(args.mask, c)
     faces, worst = 0, None
     for tile in range(args.first_tile, args.last_tile+1):
