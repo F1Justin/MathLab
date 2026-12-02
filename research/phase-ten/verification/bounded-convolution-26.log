@@ -1,0 +1,4 @@
+kanako_before {"available": 7120850944, "swap_free": 1503232, "memory_stall_10s": 0.0, "disk_free": 3257294417920}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"floor": 104, "margin_denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376", "max_depth": 3, "minimum_scaled_margin": "808574680494671141505506724563162294794749423968105144205887378361457357597093132896262", "mixed_signs": 238368, "newton_coefficients": 2496, "positive_leaves": 10108, "positive_nodes": 2483, "second": 26}
+peak_bytes 45895680

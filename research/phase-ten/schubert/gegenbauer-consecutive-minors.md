@@ -67,4 +67,4 @@ For direct rational reproduction, start the unnormalized row at one and multiply
  \frac{k-l-1+\lambda}{k-l-1+2\lambda}
  \frac{(j-l)(k-j-l)}{(j-l+\lambda-1)(k-j-l+\lambda-1)}
 \]
-for \(0\le l<j\), then divide by the row sum. The actual covariance weights multiply the upper tail by \(2(k-2q+\lambda-1)/(j(k-j))\), a positive column factor times a positive row factor. The fourth-order obstruction is therefore on the actual covariance mixture. The status of order three for the raised kernel is separate.
+for \(0\le l<j\), then divide by the row sum. The actual covariance weights multiply the upper tail by \(2(k-2q+\lambda-1)/(j(k-j))\), a positive column factor times a positive row factor. The fourth-order obstruction is therefore on the actual covariance mixture. The [all-parameter strict-tail theorem](raised-covariance-classification.md) proves order three for the Schubert kernel and determines its exact order at every Gegenbauer parameter.

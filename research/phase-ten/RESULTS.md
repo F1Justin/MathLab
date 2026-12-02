@@ -4,6 +4,10 @@
 
 ## Schubert 棋盘
 
+实际升阶协方差权重的全参数分类成立。对所有总次数，不超过 \(s\) 阶的子式全非负，当且仅当 Gegenbauer 参数 \(\lambda\) 为正整数或 \(\lambda>s-2\)。严格上尾把每个非整数参数的最大阶数恰好提高一阶；实际 Schubert 参数 \(3/2\) 精确到三阶，已有总次数 14 的负四阶子式。[一般分类](schubert/raised-covariance-classification.md) · [Schubert 参数的另一证明](schubert/raised-covariance-order-three.md) · [极点及留数复核](verification/raised-residues-review.md) · [三阶独立复核](verification/raised-covariance-order-three-review.md) · [全参数格点与必要性复核](verification/raised-covariance-classification-review.md)
+
+双长列整板已覆盖所有第二高度 \(K\le30\)、全部 \(n>K\)、全部首高及非负列权。把真实节点上的末段卷积在四组之间复用，可直接用一套定点整数控制低秩；较高秩沿用精确 Newton 证书。未决有界高度从 31 开始。[证明与各高度范围](schubert/bounded-height-convolutions.md) · [第 26 高](verification/bounded-convolution-26.log) · [第 27 至 30 高](verification/bounded-convolution-27-30.log) · [卷积与误差复核](verification/bounded-convolution-review.md)
+
 在第四个真实 Jacobi 节点，所有 \(n\ge11200\)、任意 \(H,K\) 的每个存在的双长列混合组均已证明有严格符号。该节点自 \(n=140000\) 起每一秩都有正比例数量的逐对负贡献。把末高方向缩成三个截面，再控制完整有符号和，得以覆盖这些实际负项。在 Kanako 串行核验三个截面时，两个严格余量分别超过 0.00122 和 0.02475，峰值 43,630,592 字节。[全首高与末高的证明](schubert/fourth-node-hermite.md) · [三截面回执](verification/fourth-sections.log) · [负项矩形](schubert/fourth-wave-marked-pair.md)
 
 对每个充分大的固定缺口 \(d\)，存在 \(N_d\)，使所有 \(n\ge N_d\) 时，高度取自 \(1,2,n-1-d,n-1\) 的任何多重列、任意非负列权，均有 \(n\) 个互异负根。把末端 Bessel 积分写成圆盘上的正密度，再用对称单峰 Fourier 系数证明全部选择数的三个符号，消除了逐个选择数检验的缺口。[全选择数定理](schubert/all-cardinality-disk.md) · [随缺口变化的离散传递](schubert/binomial-terminal-cardinality.md)
