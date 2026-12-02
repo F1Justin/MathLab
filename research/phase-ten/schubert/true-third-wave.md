@@ -13,3 +13,6 @@ For each added index \(k\) with \(2\pi\le k\theta\le3\pi\), \(k\ge26\), the [int
 The run covered 4,204 angle-frequency tasks. In units \(2^{-20}\) the positive lower numerators were \(629486\) for the short-row slope and \(127667,217212,185572\) for the first, second and two-short original marked pairs. The least retained empty-prefix lower numerator was \(1509440\) in units \(1/(128\cdot2^{20})\). The terminating integer frequency is \(1207/128>3\pi\). The original all-row continuous enclosures had failed at \(900/128\), as recorded separately; the eligible-row and sharper signed-factor enclosures prove every required sign. [Kanako output](../verification/true-third-nodes.log)
 
 The height induction adds each certified increment for \(H<K\) and uses the exact identity \(Q_{K,K}=Q_{K-1,K}\) for the diagonal. The grouped one-short contribution keeps the extra first-mask-only row; the other two masks start at row three. A group is zero if it has no allowed placement. This proves the theorem for all stated weights and heights.
+
+
+The marked-pair assertion already encounters genuine opposite signs in the next half-wave: [the rank-13322 witness and a negative rectangle at every rank at least 140000](fourth-wave-marked-pair.md). A fourth-half-wave proof for complete groups therefore requires signed summation or another criterion.

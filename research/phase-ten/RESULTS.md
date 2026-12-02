@@ -34,6 +34,8 @@
 
 ## WT
 
+完整 WT 修正已达到支撑半径 \(1.97a+o(1)\)，保持 \(O(\delta_a)\) 改动、精确能量、全滞后非负与双覆盖。按最终半径 \(R\) 计，其最佳可行表的成本余量为 \(\asymp R^{-1/2}e^{-100\rho R/197}\)。单对割线的 Green 势与高斯肩这一充分条件还受到来自物理系数和外轮廓的下界。[1.97 构造](wt/green-radius-197.md) · [独立复核](verification/green-radius-197-review.md) · [与采样密度无关的机制下界](wt/green-radius-barrier.md)
+
 非负对称单窗配任意可行表时，\(\alpha\beta>8/9+1/12500\)。把整条六频 Fourier 测试多项式代入真实续生方程的伴随算子，以同一张 Gram 矩阵控制交叉项。这把上一次 \(1/65000\) 的严格间隙放大了 5.2 倍。[证明](wt/reflected-fourier.md) · [有理证书回执](verification/reflected-fourier.log) · [独立复核](verification/reflected-fourier-review.md)
 
 给定充分小的自相关误差 \(\varepsilon=\|V*V-A\|_1+\|V*V-A\|_\infty\) 及任意有限 \(\tau>0\)，存在满足全部约束的窗口和确定性对称表，误差恰为 \(\varepsilon\)，支撑外一阶矩恰为 \(\tau\)。声明半径的最优量级为
@@ -60,6 +62,8 @@
 
 ## Gamma 集合划分
 
+对每个固定阈值 \(j\ge6\)，取任何充分大的**有限**形状 \(\kappa\)，则充分大行有正比例非实根。设 \(X(\eta)=\kappa\)、\(b=1-\cos(2\pi/(j-1))\)。在真实标记尺度 \(X'(\eta)e^{-\eta}\)，短块多项式的非实根分支与 \(z+\lambda e^z=0\) 的近实分支发生竞争，产生两条带正质量的非实曲线。直接局部证明给出非实比例乘 \(\eta\) 的下极限至少 \(j\sqrt{1-b^2}/\pi\)。阈值九也在此范围内。[独立局部证明](ordered/nonreal-large-shape-arcs.md) · [完整极限层](ordered/large-shape-complex-edge.md) · [任意阈值的深度分布](ordered/all-cutoff-large-shape-scales.md) · [通常尺度的极限分布](ordered/typical-large-shape-law.md)
+
 每个固定阈值 \(j\ge2\) 都存在一个正形状区间，其内全部行在所有 \(1,\ldots,j\) 移位上严格交错。按单位几何平均数缩放零点后，根绝对值的对数方差在零形状的导数，阈值二为 \(4/3\)，所有 \(j\ge3\) 为 \(-j(j-1)/(j+1)\)。对每个较高阈值，这个方差在某个有限正形状达到全局最小。在全部正形状，即使极限零点含复数，方差仍有精确的主辐角平方修正。[全行小形状定理](ordered/small-shape-all-fixed-cutoffs.md) · [Mellin 变分](ordered/cutoff-mellin-contraction.md) · [复零点与全局极小](ordered/complex-logarithmic-spread.md) · [独立复核](verification/cutoff-mellin-review.md)
 
 第 14712、15105、15733、16769 行在阈值九的整行实根形状集合均不连通。第 14712 行在 \(\kappa=2333\pm10^{-8}\) 的整个闭区间有非实根。第 15733 行的十八个局部折叠及两处整行边界见下文。[四行证明与证书](ordered/smaller-disconnected.md)
@@ -83,6 +87,8 @@
 第 15733 行有至少二十个不同的正临界形状。十八个互不相交的有理盒各有一个横截二重根，其中十个随 $\kappa$ 增大发生实根对离开实轴，八个发生恢复。每个盒内另有严格的逆 Laguerre 不等式，故其中的折叠都与至少两处整行实根边界不同。整个 $\kappa=7138\pm10^{-12}$ 闭区间同时有至少六对不同非实共轭根。结合每次变化的方向，正判别式零点的总重数至少二十四，闭区间严格左侧至少十八，严格右侧至少六。[十八次折叠与计数](ordered/eighteen-folds.md) · [全部有理盒](verification/gamma-fold-family-15733.json) · [六对根的采样证明](ordered/sampled-logarithmic-inertia.md) · [负惯性独立审查](verification/gamma-inertia-review.md) · [十八个同步非实标记](verification/gamma-fold-family-markers.json) · [折叠及判别式计数复核](verification/eighteen-folds-review.md)
 
 ## 阈值四的采样不等式
+
+保留 Airy 转折点随活动移动的一阶项后，对每个固定 \(M\) 已覆盖普通活动 \(e\le M n^{22/27}\)。对任意标签密度，已证活动尺度内每个固定的近零 Airy 窗均有唯一简单实根，速度也有带相对误差的首项。[平移转折点](elementary/translated-airy-activity.md) · [独立复核](verification/translated-airy-activity-review.md) · [根速度](elementary/airy-root-velocity.md)
 
 对某个绝对常数 \(c>0\)，阈值四在普通活动下现已覆盖 \(3\le e\le c n^{7/9}\) 的所有标签数和充分大的行。把有限标记因子的 Gamma 积分相对于同方向的零点乘积估计，使移动鞍点上活动导数的相对误差仍趋零。[幂次增强](elementary/polynomial-ordinary-activity.md) · [复 Gamma 小尾、圆鞍及折点独审](verification/polynomial-ordinary-activity-review.md)
 
