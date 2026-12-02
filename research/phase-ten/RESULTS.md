@@ -42,6 +42,10 @@
 
 ## WT
 
+给定光滑偶扰动 \(E\) 且 \(\operatorname{supp}E\subset(-1,1)\)、\(\int E=E(0)=0\)，若 \(V*V=A+\eta E+o_{L^1}(\eta)\)，所有完整表的成本偏差除以 \(\eta^2\) 的下极限至少为 \(\frac{2}{3\pi}\int |\widehat E(\xi)|^2/(\xi^2\widehat A(\xi)^2)\,d\xi\)。一族半径 \(O(\log(1/\eta))\) 的完整可行表达到同一系数。半线方程的最小范数解把差一阶原函数的能量恰好平分。[证明及可行表](wt/directional-quadratic-cost.md) · [独立的实空间核证明](verification/directional-quadratic-cost-review.md)
+
+非负对称单窗的严格成本间隙已提高到 \(3/12500\)，是第八期 \(3/20000000\) 的 1600 倍。任意符号的窗若达到该成本预算，负质量至少为 \(523336697/(5\cdot10^{11})\)。在成本偏差趋零时，最优有限 Fourier 测试的极限等于规范偶根的全部负质量。另已证明，若成本指数超过 \(\rho/2\)，外区至少要有 \(c\log(1/\delta)\) 个彼此分离的长至 \(2\delta R\) 的区间，各自承载指数大的加权净质量。[双约束有理分离](wt/two-constraint-fourier.md) · [独立复核](verification/two-constraint-fourier-review.md) · [极限分离值](wt/limit-fourier-negative-mass.md) · [外区间数量下界](wt/logarithmic-exterior-packets.md)
+
 充分大的核心半径 \(a\) 已有完整可行修正，半径至多 \((983/500)a+o(1)\)，窗改动为 \(O(\delta_a)\)，外区一阶矩和相应最佳表的成本余量均为 \(\Theta(a\delta_a)\)。按最终半径 \(R\)，成本为 \(\Theta(R^{-1/2}e^{-500\rho R/983})\)。同一单割线 Green 势与高斯修正的充分条件要求放大倍数严格大于 1.95。无条件最小倍数仍开放。[1.966 的构造](wt/green-radius-1966.md) · [1.95 的机制下界](wt/arcsine-radius-barrier.md) · [独立复核](verification/green-arcsine-radius-review.md)
 
 完整 WT 修正已达到支撑半径 \(1.97a+o(1)\)，保持 \(O(\delta_a)\) 改动、精确能量、全滞后非负与双覆盖。按最终半径 \(R\) 计，其最佳可行表的成本余量为 \(\asymp R^{-1/2}e^{-100\rho R/197}\)。单对割线的 Green 势与高斯肩这一充分条件还受到来自物理系数和外轮廓的下界。[1.97 构造](wt/green-radius-197.md) · [独立复核](verification/green-radius-197-review.md) · [与采样密度无关的机制下界](wt/green-radius-barrier.md)
@@ -71,6 +75,8 @@
 若最终半径为 $R$ 的窗满足 $\log(1+\int e^{\rho t}|V(t)|dt)=o(R)$，三个量的最优指数都恰为 $\rho/2$，分别是自相关的 $L^1$ 误差、内区误差趋零时的外区一阶矩，以及完整单偶窗的最优表成本。支撑为 $2a+O(1)$ 的构造同时取到三个指数。更弱的标量条件只需控制 $\widehat V(i\rho)$。严格低于两倍半径的同阶修复必须产生指数大的带符号右尾净积分。任意完整可行窗的无条件最优指数仍开放。[指数定理](wt/subexponential-tilt-exponent.md) · [独立审查](verification/subexponential-tilt-review.md) · [标量条件和半径余量](wt/single-laplace-exponent.md)
 
 ## Gamma 集合划分
+
+对每个充分大的固定阈值 \(j\)，依次取行号 \(n\to\infty\)、形状 \(\kappa\to\infty\)，通常标记 \(s=x/\kappa\) 的极限零点分布全部支撑在负实射线上，有限行的非实根比例也依次趋零。再令 \(j\to\infty\)，\(-j^{-1}\log|s|\) 收敛到生存函数为 \(1/a\)（\(a\ge1\)）的 Pareto 律。证明通过截断 Poisson 分布的特征函数比较每个圆上全部逆支，只在负射线出现共轭竞争。[全半径及真实行计数](ordered/high-cutoff-global-real-law.md) · [独立复核](verification/high-cutoff-global-real-review.md) · [Pareto 律及内端余项](ordered/high-cutoff-typical-pareto.md) · [内端估计复核](verification/high-cutoff-pareto-review.md)
 
 对每个固定阈值 \(j\ge6\)，所有充分大行的整行实根形状区域都不连通。在同一个固定有限形状区间里，第 \(n\) 行至少有 \(c_j n\) 个不同的横截二重根形状。三个主奇点等模的标记附近，每个相位周期恰有一次碰撞，临界点的间距、密度和局部平方根分裂系数均有渐近公式；形状增加时，实根对在某些区间离开实轴，在另一些区间恢复。另有只有两个主奇点的窄形状区间，其中每次碰撞都恢复一对实根。后者的局部分裂系数与前者有不同的行号阶数。[整行不连通](ordered/linear-collision-growth.md) · [三奇点折叠](ordered/linearly-many-distinct-folds.md) · [管内精确计数复核](verification/distinct-folds-review.md) · [双奇点折叠](ordered/stationary-two-branch-folds.md) · [独立复核及四臂根分布](verification/stationary-two-branch-folds-review.md)
 

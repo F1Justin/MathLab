@@ -1,5 +1,6 @@
 """Fourth-node signed sums from three terminal sections and Hermite interpolation."""
 
+import argparse
 from math import comb, factorial
 
 from check_full_second import arb, bessel_value as g, ctx, phase_nine, root
@@ -99,9 +100,27 @@ def row_controls(s, c, anchor, knots):
             for jets_at in by_group]
 
 
+def quadratic_cost(x, y, group, local):
+    h = arb(8)/1000
+    area = x*(y-x/2)
+    if group == 0:
+        bulk = (arb(694)/1000+arb(15)/100*x)*x*x if local else arb(266)/10
+        edges = ((arb(156)/100+arb(401)/1000*x+arb(42)/1000*x*x)*x
+                 if local else 3*(y-x)+arb(236)/100)
+        return h*(bulk+edges/2)+h*h*(10*area+6*x)
+    bulk = (arb(36)/10+arb(55)/100*x)*x if local else arb(36)
+    edges = ((arb(57)/100+arb(43)/100*x+arb(6)/1000*x*x)*x
+             if local else arb(116)/100*(y-x)+3)
+    return h*(bulk+edges/2+arb(25)/10)+h*h*(23*area+6*x)
+
+
 def main():
     from compute_guard import require_worker
     require_worker()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--quadratic", action="store_true",
+                        help="use the quadratic transfer at theta up to 0.008")
+    args = parser.parse_args()
     ctx.prec = 96
     c = root(4)
     anchor = list(jets(c))
@@ -126,23 +145,31 @@ def main():
                 totals = sums[group][band]
                 for i in range(10):
                     totals[i] += h*row[group][band][i]
-                if k+1 < MESH//8:
+                if k+1 < (MESH//4 if args.quadratic else MESH//8):
                     continue
                 # One-sided bounds at each lattice site imply the entire next
                 # cell by linear interpolation, with a uniform curvature debit.
                 debit = x*h*h*140/24+71*h*h/8+x*arb(1024)/factorial(10)
-                for mode in ((0, 1) if group == 0 else (2,)):
+                modes = (3, 4) if args.quadratic else ((0, 1) if group == 0 else (2,))
+                for mode in modes:
                     if mode == 0 and k+1 > MESH+2:
                         continue
                     if mode == 1 and k+1 < MESH-1:
                         continue
+                    if mode == 3 and k+1 > 3*MESH:
+                        continue
+                    if mode == 4 and k+1 < 3*MESH:
+                        continue
                     adjusted = []
                     for i, total in enumerate(totals):
                         y = c-(2*band+arb(2*i)/9)
-                        cost = (26*x*x if mode == 0 else
-                                x*((arb(526)/100 if mode == 1 else 8)*(y-x/2)
-                                   +(arb(15)/10 if mode == 1 else arb(29)/10)))
-                        adjusted.append(total-theta*cost-debit)
+                        if args.quadratic:
+                            cost = quadratic_cost(x, y, group, mode == 3)
+                        else:
+                            cost = theta*(26*x*x if mode == 0 else
+                                          x*((arb(526)/100 if mode == 1 else 8)*(y-x/2)
+                                             +(arb(15)/10 if mode == 1 else arb(29)/10)))
+                        adjusted.append(total-cost-debit)
                     for part, piece in enumerate(quarters(adjusted)):
                         # Include both endpoints whenever the intervening
                         # x-cell has a physical point for this z range.
