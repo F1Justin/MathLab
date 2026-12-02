@@ -42,3 +42,47 @@ One also has
 along these sequences. For the first apply the factorial tail in (2) of the [full short-group proof](full-column-all-short-groups.md), dividing by denominators of order $t^2$. For the second, retain $\lambda=t^2/n$ in its proof: the bound on $|c_{t-l}^{(s)}|/L_t$ is at most $C_A n(t+1)(1+l)(\lambda^l+\lambda^{l-1})/l!$ for $l\ge1$. For $t\ge(\log n)^4$ its factorial tail defeats every power of $n$; below this threshold use $\lambda\le n^{-9/10}$ and $l>t/2\to\infty$. The argument allows a fixed larger power than 10 as needed.
 
 The rank-$n$ sum is $(n/2)\sum d_j\nu_{j+1}$ with $\nu_j=j(j+1)\mu_j$. For a lower bound fix a sign crossing at $j_0\ge t/2-1$, so that the terms $d_j(\nu_{j+1}-\nu_{j_0+1})$ are nonnegative. The crossing occurs strictly before or at $t$. Independently, the last Abel tail at level $t+1$ is $d_t>0$: writing the sum as $Z\nu_1+\sum_{i=1}^t(\nu_{i+1}-\nu_i)\sum_{j\ge i}d_j$, all tails are positive (before the crossing they are at least $Z$). Hence the sum is at least the larger of $Z\nu_{\lfloor t/2\rfloor}$ and $d_t(\nu_{t+1}-\nu_t)$. The [two-sided moment-slope bounds](radial-moment-slopes.md) give $c_A L_t T(t)/n$. For the upper bound expand at $\nu_{t+1}$, use the uniform slope bound for $t/2\le j\le t+1$, and use (4) and $0<\nu_j\le1$ on the distant tail. This gives $C_A L_t T(t)/n$ since $z\le a=O(n^2)$, and proves the first assertion of (2).
+
+For rank $n-1$, formula (3) of the full short-group proof has a bounded constant, and moments with weights $d_j\gamma_j$ and an extra factor between zero and one, where $\gamma_j=1+O_A(t/n)$ and $|\gamma_{j+1}-\gamma_j|\le C/n$. For rank $n-2$ the base radial coefficient relative to rank $n$ is $(N-p)(B-1)/[N(B+p-1)]$. Its partial fraction after division by $p+j+2$, using $f_n(X)=0$, replaces $M_{j+1}$ by
+\[
+  \gamma_j M_{j+1}-\frac{f_{n-2}(X)}{B-j-3},\qquad
+  \gamma_j=\frac{(N+j+2)(B-1)}{N(B-j-3)}.
+\]
+The scalar on its moment sum is $nr^2/2$. Its constant part equals $rA_{n-2}/A_{n-1}$ times $[C^{(n-2)}-\sum_jc^{(n-2)}_j/(B-j-3)]/L_t$. Both factors are bounded: $A_{n-2}=\alpha_n r A_{n-1}$, and one replaces the smooth reciprocal by its value at $j=t$ using (2) of the full short-group proof. For either shift, expand the weight at $\gamma_t\nu_{t+1}$. Relative to the original unweighted estimate the extra error after division by $L_t$ is $O_A((n/t)\nu_{t+1}/n)$ before multiplication by $n/2$, by (4). Its contribution costs at most $C_A nt/(z+t^2)$. This proves the remaining two bounds in (2).
+
+## The three nonempty masks
+
+We may take $m\to\infty$, $m\le A\sqrt n$. Normalize throughout by $yrA_{n-1}L_m$. On every potentially failing sequence we can pass to $nX/m\to0$ or $X\ge c_0 m/n$. In the first case $U=P^1_{n,m}/(yrA_{n-1}L_m)\to\infty$ by (4) of the full short-group proof, while $V=rP^1_{n-1,m}/(yrA_{n-1}L_m)\ge-8-o(1)$. Consequently all three full-height short groups have positive normalized values at least $c_A(1+T(m))$, by (2) and the two exact short-row identities. In the second case their normalized values exceed $c/X$ by (6) of the same proof. Since $T(m)\le C_{A,c_0}/X$, this again supplies a fixed positive multiple of $1+T(m)$.
+
+Expand the exact identity (1) at $w=0$. Apart from its leading term $P^S_{n,m}$ its $t<m$ terms are, up to signs, $P^S_{n,t}$ and $rP^S_{n-1,t}$. The two exact short-row identities apply at both ranks, including away from their own roots; their additional explicit terms involve $A_{n-2}$ or $rA_{n-3}$ times $y$ and a binomial. The reverse recurrence bounds their normalized values at this node by a constant (at the second shift $A_{n-3}/A_{n-1}$ is a bounded quadratic). By (2) the total error for $t\ge m/2$ is therefore at most
+\[
+ C_A\sum_{m/2\le t<m}\frac{L_t}{L_m}(1+T(t))
+       = O_A\big((m/n)(1+T(m))\big).
+\]
+Here $T(t)\le C T(m)$ and $L_t/L_m\le(2m/n)^{m-t}$. At $t<m/2$, include bounded $t$ by using the absolute $C_A n^7 L_t$ bound, in units of $|yrA_{n-1}|$, from the same explicit formulas: $|\mu_j|\le Cn^3$, $\sum |c_j^{(s)}|/L_t\le C_A n(t+1)$, and the two neighbor constants are bounded. The binomial ratio makes their summed cost $o(1)$. Thus the nonempty shortened coefficients have all required signs.
+
+## The empty group
+
+Let $F_{n,m}=P^\varnothing_{n,m}$. Reversal yields $D^\varnothing_{n,m}=F_{n,m}-P^1_{n,m-1}$. We compare in units of $yrA_{n-1}L_{m-1}$, at $m\to\infty$, $m\le A\sqrt n$. Let $c_j$ be the [empty residues](full-column-radial-moments.md) and $e_j=-c_j/[(j+1)(j+2)]$. Their total is strictly positive and their signs cross at most once, from negative to positive. The last Abel tail has size
+\[
+                e_{m-1}/L_{m-1}\ge c_A n/m,
+\]
+by the explicit formula (2) there, comparing products of length $m$ against their leading powers within $e^{\pm C_A}$. Hence the normalized $F_{n,m}$ is bounded below by
+\[
+ \frac{2n}{X}\frac{e_{m-1}}{L_{m-1}}(\nu_m-\nu_{m-1})
+                  \ge c_A\frac{n^2a}{(z+m^2)^2}.                 \tag{5}
+\]
+Indeed every tail in its Abel sum is positive, and multiplication by $-n/(2y)$ converts $\sum e_j\nu_{j+1}$ into its quotient by $yrA_{n-1}$. If $X\to0$, the right side of (5) divided by the two terms of $T(m-1)$ is bounded below by constant multiples of $na/[m(z+m^2)]$ and $1/X$, respectively. Both tend to infinity, because $m=O(\sqrt n)$, $a\asymp n^2$, and $X\to0$. Thus (2) bounds the deleted coefficient by $o(1)$ times $F_{n,m}$.
+
+It remains to consider $X\ge c_0>0$. In (3) of the empty radial proof the constant radial value vanishes at the node. The $1/p$ coefficient of $(p+B)_k/(p+2)_k$ is $k(B-2)$. Since $\binom{n+k}{k}(2)_k/(B)_k\le (k+1)3^k$ at $k\le A\sqrt n$, the $k=1$ term dominates the sum of residues at infinity, giving
+\[
+              -\sum_{j=0}^{m-1}c_j/L_{m-1}=(2+o(1))n .
+\]
+In detail the first term is $\binom{n+1}{m-1}(n+1)2(B-2)/B$, and the terms $k\ge2$ cost $O_A(m/n)$ of it by the adjacent binomial ratio. Also $\sum_j(1+m-1-j)|c_j|/L_{m-1}\le C_A nm$. Indeed compare the empty residue to the first-row residue (3) at rank $n+2$, selection count $m-1$, with radial parameters $B+1,D+1,N+1$. The linear brackets agree. The large products cancel by $(n+1)_{j+1}=(n+1)(n+2)_j$, $(B-2)_{\underline{j+1}}=(B-2-j)(B-2)_{\underline j}$ and $(B+1)_{m-1}/(B)_m=1/B$. This yields the exact identity
+\[
+       c^{\varnothing}_{n,m,j}
+          =-\frac{(N+1)(B-2-j)}{B(N+j+3)}\,c^1_{n+2,m-1,j}.     \tag{6}
+\]
+Together with the first-row concentration bound this proves the claimed absolute estimate. By (5) of the full short-group proof, $\mu_{j+1}=(1+o(1))/(Xa)$ near its last index, and replacing every $\mu_{j+1}$ by $\mu_m$ incurs $o(nL_{m-1}/(Xa))$ in their signed sum. It follows that the normalized $F_{n,m}$ is $(16+o(1))/X^2$, while the normalized $P^1_{n,m-1}$ is $(4+o(1))/X$. Their difference has strictly positive sign since $X\le1$.
+
+The two alternatives $X\to0$ and $\inf X>0$ cover a subsequence of every putative failure. This closes the increasing dilute selection range. Bounded counts and counts at least $C\sqrt n$ were covered above. For mixed long heights use the specified tallest-column reduction in the statement; the short-only terms and the Jacobi endpoint and parity count then give the asserted number of simple negative roots.
