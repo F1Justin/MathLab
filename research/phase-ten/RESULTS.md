@@ -12,6 +12,8 @@
 
 双长列整板已覆盖所有第二高度 \(K\le33\)、全部 \(n>K\)、全部首高及非负列权。把真实节点上的末段卷积在四组之间复用，可直接用一套定点整数控制低秩；较高秩沿用精确 Newton 证书。未决有界高度从 34 开始。[证明与各高度范围](schubert/bounded-height-convolutions.md) · [第 26 高](verification/bounded-convolution-26.log) · [第 27 至 30 高](verification/bounded-convolution-27-30.log) · [第 31 至 33 高](verification/bounded-convolution-31-33.log) · [卷积与误差复核](verification/bounded-convolution-review.md)
 
+全秩强列子族允许任意一列的权重没有上界。若这列格子的加权平均边界距离为 \(d\)，其余格总活动至多 \(d/(12000n)\)，普通 Jacobi 临界点给出严格交错。对两条常列权长列 \(H=o(n),\ K/n\to\beta\)，已求出这个指定交错首次失效的渐近权重。\(\beta=1\) 时最先失号的是最外一对；\(\beta\) 趋零时，首先失号的节点序号为 \(\Theta(1/\beta)\)。后一个结论先取大秩、再令高度比趋零。[任意强列和有权距离](schubert/distance-weighted-strong-column.md) · [全高第二列的精确判据](schubert/terminal-column-critical-envelope.md) · [强列证明复核](verification/strong-column-envelope-review.md) · [截断第二列相图](schubert/truncated-column-critical-phase.md) 进一步直接取 \(H=o(K), K=o(n), K\to\infty\)，只要强列权 \(W H^3/K^2\to\infty\)，临界第二权为 \((10H+14)C_*/(24K^2)\) 的渐近等价，首个失号节点序号为 \(\Theta(n/K)\)。这一带的整板对所有权重仍有简单负根。[联合极限及一维常数](schubert/joint-critical-height-scale.md)
+
 在第四个真实 Jacobi 节点，所有 \(n\ge11200\)、任意 \(H,K\) 的每个存在的双长列混合组均已证明有严格符号。该节点自 \(n=140000\) 起每一秩都有正比例数量的逐对负贡献。把末高方向缩成三个截面，再控制完整有符号和，得以覆盖这些实际负项。在 Kanako 串行核验三个截面时，两个严格余量分别超过 0.00122 和 0.02475，峰值 43,630,592 字节。[全首高与末高的证明](schubert/fourth-node-hermite.md) · [三截面回执](verification/fourth-sections.log) · [负项矩形](schubert/fourth-wave-marked-pair.md)
 
 对每个充分大的固定缺口 \(d\)，存在 \(N_d\)，使所有 \(n\ge N_d\) 时，高度取自 \(1,2,n-1-d,n-1\) 的任何多重列、任意非负列权，均有 \(n\) 个互异负根。把末端 Bessel 积分写成圆盘上的正密度，再用对称单峰 Fourier 系数证明全部选择数的三个符号，消除了逐个选择数检验的缺口。[全选择数定理](schubert/all-cardinality-disk.md) · [随缺口变化的离散传递](schubert/binomial-terminal-cardinality.md)
@@ -24,7 +26,7 @@
 
 利用带权 Jacobi–Bessel 逼近，可把无条件全秩范围推进到 $K\ge2\cdot10^{32}$，因而 $n\ge4\cdot10^{35}$ 的任意高度均成立。估计同时覆盖所有真实节点角 $0<\theta\le10^{-26}$。[配对误差](schubert/paired-edge-cutoff.md) · [可求和的两端传递](schubert/weighted-edge-transfer.md) 进一步直接读取原五十个节点的整数余量，并比较首行的局部误差，得到 $K\ge2\cdot10^{19}$、任意秩，或 $n\ge4\cdot10^{22}$、任意高度。真实角 $\theta\le10^{-13}$ 同时全部覆盖。[归一化余量](schubert/normalized-edge-slack.md) · [原证书极小值](verification/bessel-summary-minima.json) · [独立复核](verification/normalized-edge-slack-review.md)
 
-对有界的较高列，\(K=3\) 有直接证明，已有 \(4\le K\le33\) 的全秩证书。另一条全高度证明覆盖所有 \(n\ge2000K\)，因此任何尚余的反例都必须满足 \(34\le K<2\cdot10^{19}\)、\(K<n<2000K\)。这一结论消除了所有 \(n\ge4\cdot10^{22}\) 的可能性。[全角自由量到有限秩的传递](schubert/free-all-to-finite.md) · [独立复核](verification/free-angular-transfer-review.md) 有限 Jacobi 秩还得到精确的部分卷积公式，只需固定个数的 Gegenbauer 端值即可求一个切段。三段的一般形式可按最短间距求和。第 21 至 25 个高度增加了 823,888 项低秩节点符号。区间端值不够紧时，围绕同一根包围区间的中点作泰勒展开，全部通过，无须进一步二分。[有界高度证书](verification/bounded-double-heights.json) · [离散端值公式](schubert/finite-prefix-primitive.md) · [三段公式和适用边界](schubert/three-piece-endpoints.md)
+对有界的较高列，\(K=3\) 有直接证明，已有 \(4\le K\le33\) 的全秩证书。自由极限到实际节点的传递现已覆盖所有 \(n\ge512K\)，因此任何尚余的反例都必须满足 \(34\le K<2\cdot10^{19}\)、\(K<n<512K\)。这一结论消除了所有 \(n\ge1024\cdot10^{19}\) 的可能性。[512 倍秩的全角误差](schubert/short-proportion-512.md) · [512 倍秩独审](verification/short-proportion-512-independent-review.md) · [全角自由量到有限秩的传递](schubert/free-all-to-finite.md) · [独立复核](verification/free-angular-transfer-review.md) 有限 Jacobi 秩还得到精确的部分卷积公式，只需固定个数的 Gegenbauer 端值即可求一个切段。三段的一般形式可按最短间距求和。第 21 至 25 个高度增加了 823,888 项低秩节点符号。区间端值不够紧时，围绕同一根包围区间的中点作泰勒展开，全部通过，无须进一步二分。[有界高度证书](verification/bounded-double-heights.json) · [离散端值公式](schubert/finite-prefix-primitive.md) · [三段公式和适用边界](schubert/three-piece-endpoints.md)
 
 对任意固定列数，所有长列都足够近满时，整板有 \(n\) 个互异负根。三条长列还允许首列低比例、末列至少固定正比例、中间列任意慢地增长。任意固定的自由商严格正的前缀都可反复添列。每一步选足够高的新列，结论就同时覆盖其上的全部秩。具体可从任意一个固定高度开始，也可从已核验的任意一对高度开始。不同步变化的连续添列阈值依赖已有前缀。[近满多列证明](schubert/many-flags.md) · [独立审查](verification/many-flags-review.md) · [三列的尺度衔接](schubert/three-separated-heights.md) · [反复添列定理](schubert/iterated-separated-flags.md) · [独立审查](verification/iterated-flags-review.md) · [有明确常数的有限秩角带](schubert/angular-two-cut.md) · [中心的 Catalan 分块](schubert/free-central-blocks.md)
 
@@ -84,11 +86,13 @@
 
 每个固定阈值 \(j\ge2\) 的通常标记 \(s=x/\kappa\) 都有恰好支撑在 \((-\infty,0]\) 上的极限零点分布，分布函数由截断指数的第一负向逆支显式给出。极限顺序为先取行号、再取形状。阈值三至六另有直接的定向舍入证书。[全阈值证明](ordered/all-cutoffs-typical-real-law.md) · [纯解析的负射线比较](ordered/negative-mark-comparison.md) · [低阈值核验与独审](verification/low-cutoff-binary64-independent-review.md) · [Pareto 临界带](ordered/pareto-transition-layer.md)
 
+当 \(j=3,4,5\) 时，每个充分大的固定有限形状都有起始行，此后每个窗口 \(n,\ldots,n+j\) 中各行有简单负根，且两两严格交错。阈值二覆盖全部固定正形状；从阈值六起，充分大的固定形状出现正比例非实根。前五个阈值的中间形状一般仍有未决情形。[分离折点的整行计数和相邻符号](ordered/large-fixed-shape-small-cutoffs.md) · [阈值二全形状](ordered/quadratic-bounded-shapes.md)
+
 对每个充分大的固定阈值 \(j\)，依次取行号 \(n\to\infty\)、形状 \(\kappa\to\infty\)，通常标记 \(s=x/\kappa\) 的极限零点分布全部支撑在负实射线上，有限行的非实根比例也依次趋零。再令 \(j\to\infty\)，\(-j^{-1}\log|s|\) 收敛到生存函数为 \(1/a\)（\(a\ge1\)）的 Pareto 律。证明通过截断 Poisson 分布的特征函数比较每个圆上全部逆支，只在负射线出现共轭竞争。[全半径及真实行计数](ordered/high-cutoff-global-real-law.md) · [独立复核](verification/high-cutoff-global-real-review.md) · [Pareto 律及内端余项](ordered/high-cutoff-typical-pareto.md) · [内端估计复核](verification/high-cutoff-pareto-review.md)
 
 对每个固定阈值 \(j\ge6\)，所有充分大行的整行实根形状区域都不连通。在同一个固定有限形状区间里，第 \(n\) 行至少有 \(c_j n\) 个不同的横截二重根形状。三个主奇点等模的标记附近，每个相位周期恰有一次碰撞，临界点的间距、密度和局部平方根分裂系数均有渐近公式；形状增加时，实根对在某些区间离开实轴，在另一些区间恢复。另有只有两个主奇点的窄形状区间，其中每次碰撞都恢复一对实根。后者的局部分裂系数与前者有不同的行号阶数。[整行不连通](ordered/linear-collision-growth.md) · [三奇点折叠](ordered/linearly-many-distinct-folds.md) · [管内精确计数复核](verification/distinct-folds-review.md) · [双奇点折叠](ordered/stationary-two-branch-folds.md) · [独立复核及四臂根分布](verification/stationary-two-branch-folds-review.md)
 
-固定 \(j\ge6\)，记 \(X(\eta)=\sum_{k=1}^{j-1}\eta^k/k!=\kappa\)，取 \(v\in(0,\pi/2)\) 使 \(v\cot v=1-\cos(2\pi/(j-1))\)。先取大行极限，再增大形状，真实非实根比例的首项为 \(jv/(\pi\eta)\)。原阈值九的锐阶因而是 \(\kappa^{-1/8}\)。归一化后，这些非实根集中在两条显式 Lambert 弧上。两段互不重合的负实根计数与非实弧的质量给出相同的首项常数。在 \(2\le j\le5\) 这一级的常数为零。[锐比例证明](ordered/sharp-nonreal-fraction.md) · [独立复核](verification/sharp-nonreal-fraction-independent-review.md) · [条件分布](ordered/conditional-nonreal-law.md) · [大有限形状的全阶展开](ordered/finite-shape-nonreal-expansion.md)
+固定 \(j\ge6\)，记 \(X(\eta)=\sum_{k=1}^{j-1}\eta^k/k!=\kappa\)，取 \(v\in(0,\pi/2)\) 使 \(v\cot v=1-\cos(2\pi/(j-1))\)。先取大行极限，再增大形状，真实非实根比例的首项为 \(jv/(\pi\eta)\)。原阈值九的锐阶因而是 \(\kappa^{-1/8}\)。归一化后，这些非实根集中在两条显式 Lambert 弧上。两段互不重合的负实根计数与非实弧的质量给出相同的首项常数。在 \(2\le j\le5\) 这一级的常数为零。[锐比例证明](ordered/sharp-nonreal-fraction.md) · [独立复核](verification/sharp-nonreal-fraction-independent-review.md) · [条件分布](ordered/conditional-nonreal-law.md) · [大有限形状的全阶展开](ordered/finite-shape-nonreal-expansion.md) · [展开二阶系数与双切换复核](verification/finite-shape-nonreal-expansion-review.md)
 
 每个固定阈值 \(j\ge2\) 都存在一个正形状区间，其内全部行在所有 \(1,\ldots,j\) 移位上严格交错。按单位几何平均数缩放零点后，根绝对值的对数方差在零形状的导数，阈值二为 \(4/3\)，所有 \(j\ge3\) 为 \(-j(j-1)/(j+1)\)。对每个较高阈值，这个方差在某个有限正形状达到全局最小。在全部正形状，即使极限零点含复数，方差仍有精确的主辐角平方修正。[全行小形状定理](ordered/small-shape-all-fixed-cutoffs.md) · [Mellin 变分](ordered/cutoff-mellin-contraction.md) · [复零点与全局极小](ordered/complex-logarithmic-spread.md) · [独立复核](verification/cutoff-mellin-review.md)
 
@@ -115,6 +119,8 @@
 ## 阈值四的采样不等式
 
 对每个固定 \(j\ge4\)，存在 \(c_j>0,N_j\)，使 \(n\ge N_j\)、\(j-1\le e\le c_j n\) 时，全部真实活动强度 \(0<\eta\le1\) 上下两行都严格负交错，上行的每个根随活动严格向右移动。这覆盖全部次线性标签列数，也覆盖一个固定的正比例。另在满活动时，真实常数项的 \(n\log n\) 主系数在标签比例 \((j-2)/(j-1)\) 出现折角；阈值四为 \(2/3\)。这个折角给出组成与鞍点的转变，交错的最优密度仍开放。[正密度定理](elementary/linear-ordinary-activity.md) · [双删除恒等式](elementary/ordinary-amplitude-deletions.md) · [独立复核](verification/linear-ordinary-activity-review.md) · [常数项的组成转变](elementary/eligible-density-transition.md)
+
+阈值四、物理活动 \(\eta=1\) 时，任取 \(\varepsilon>0\) 和固定根数 \(k\)，所有充分大秩、\(e/n\ge2/3+\varepsilon\) 的高密度行，在真实采样行离零最近的 \(k\) 个根上满足严格 Turán 不等式。证明给出了首项正余量与相邻根的位移。满标签在普通标记零处还有完整非负三块权的代数曲率定理。另有真实采样的反号例发生于延伸的活动范围。[高密度物理根](elementary/dense-physical-inner-phase.md) · [零标记代数定理](elementary/dense-zero-mark-curvature.md) · [扩展活动的反号](elementary/dense-negative-activity-samples.md)
 
 保留 Airy 转折点随活动移动的一阶项后，对每个固定 \(M\) 已覆盖普通活动 \(e\le M n^{22/27}\)。对任意标签密度，已证活动尺度内每个固定的近零 Airy 窗均有唯一简单实根，速度也有带相对误差的首项。[平移转折点](elementary/translated-airy-activity.md) · [独立复核](verification/translated-airy-activity-review.md) · [根速度](elementary/airy-root-velocity.md)
 
