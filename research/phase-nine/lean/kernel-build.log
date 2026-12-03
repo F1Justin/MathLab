@@ -1,0 +1,38 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+MathLab/PartitionCounterexample/Arithmetic.lean
+MathLab/PartitionCounterexample/Recurrence.lean
+MathLab/PartitionCounterexample/RealZeroTests.lean
+'RealZeroTests.vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealZeroTests.laguerre_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealZeroTests.not_splits_of_row_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealZeroTests.not_splits_of_vertical_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+MathLab/PartitionCounterexample/Horner.lean
+RoundedBoxes.lean
+'MathLab.PhaseNine.row18420_box_check' does not depend on any axioms
+'MathLab.PhaseNine.row18420_box_implication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Box.roundDiv_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Box.mul_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Rect.mulAt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.fails_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PartitionBridge.lean
+'MathLab.PhaseNine.Partitions.blockFiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Partitions.large_branch_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Partitions.labelled_set_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Partitions.binomial_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Partitions.executable_labelled_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+GammaHorner.lean
+'MathLab.PhaseNine.Gamma.horner_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Gamma.boxes_pass' does not depend on any axioms
+'MathLab.PhaseNine.Gamma.model_laguerre' depends on axioms: [propext, Classical.choice, Quot.sound]
+RowBoxes.lean
+'MathLab.PhaseNine.Rows.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Rows.tape_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Rows.checked_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Rows.jetAt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Rows.row_not_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+PackedDigits.lean
+'MathLab.PhaseNine.Packed.select_lanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Packed.index_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Packed.outward_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Packed.digit_pack' depends on axioms: [propext, Quot.sound]
+'MathLab.PhaseNine.Packed.rounded_packet' depends on axioms: [propext, Classical.choice, Quot.sound]

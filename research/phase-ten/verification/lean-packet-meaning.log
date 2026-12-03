@@ -1,0 +1,75 @@
+kanako_before {"available": 8958287872, "swap_free": 12288, "memory_stall_10s": 0.0, "disk_free": 3261840695296}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+BlockPacketEvaluation 2.59 seconds
+'MathLab.PhaseTen.BlockConvolution.encode_eq_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.packetDiagonal_eq_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.joinedPoly_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.joinedPoly_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.packet_pitch' depends on axioms: [propext]
+'MathLab.PhaseTen.BlockConvolution.stored_pair_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak_bytes 676749312
+kanako_before {"available": 9057353728, "swap_free": 438272, "memory_stall_10s": 0.0, "disk_free": 3261840363520}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+PacketCoefficientList 1.1 seconds
+'MathLab.PhaseTen.BlockConvolution.listPoly_coefficients_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.eval_eq_signed_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.joined_list_semantics' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak_bytes 225165312
+kanako_before {"available": 9072316416, "swap_free": 442368, "memory_stall_10s": 0.0, "disk_free": 3261840363520}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+BlockCoefficientBounds 1.22 seconds
+'MathLab.PhaseTen.BlockConvolution.joined_coeff_natAbs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.checkBlock_coeff_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.guard_of_natAbs_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.actual_carry_limit' depends on axioms: [propext, Quot.sound]
+peak_bytes 228401152
+kanako_before {"available": 9010196480, "swap_free": 1630208, "memory_stall_10s": 0.0, "disk_free": 3261839761408}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+PolynomialMasks 0.98 seconds
+'MathLab.PhaseTen.BlockConvolution.middle_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.row_mask_shape' depends on axioms: [propext, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.row_middle_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak_bytes 223952896
+kanako_before {"available": 9057964032, "swap_free": 1630208, "memory_stall_10s": 0.0, "disk_free": 3261839761408}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+TapeFacts 0.95 seconds
+'MathLab.PhaseTen.family_eq_packet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.within_entries' depends on axioms: [propext, Quot.sound]
+'MathLab.PhaseTen.good_entry' depends on axioms: [propext, Quot.sound]
+peak_bytes 221388800
+kanako_before {"available": 8983236608, "swap_free": 163840, "memory_stall_10s": 0.0, "disk_free": 3261674110976}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+PacketOnes 6.75 seconds
+'MathLab.PhaseTen.BlockConvolution.onesPoly_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.PacketOnes.0.MathLab.PhaseTen.BlockConvolution.geom_div' depends on axioms: [propext, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.ones_at_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.onesPoly_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak_bytes 1612681216
+kanako_before {"available": 8765329408, "swap_free": 167936, "memory_stall_10s": 0.0, "disk_free": 3261671120896}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+LocalRowPolynomial 3.14 seconds
+'MathLab.PhaseTen.BlockConvolution.indexedPoly_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.indexedPoly_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.localRow_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.localRow_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.localRow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.localRow_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.BlockConvolution.actual_localRow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak_bytes 1444245504
+kanako_before {"available": 9107890176, "swap_free": 167936, "memory_stall_10s": 0.0, "disk_free": 3261671120896}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+ActualTapes 1.63 seconds
+'MathLab.PhaseTen.Actual.caps' depends on axioms: [propext, Quot.sound]
+'MathLab.PhaseTen.Actual.rounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseTen.Actual.kernel_cap' depends on axioms: [propext, Quot.sound]
+peak_bytes 801746944
