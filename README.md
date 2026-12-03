@@ -1,5 +1,7 @@
 # MathLab
 
+*岁在丙午，孟冬十八，乙亥之夜，创数学之工坊，以机器穷数理之奥。越七日，诸稿既成，远方学者亦有应焉。*
+
 Mathematical research initiated by Chengyi Fang, with AI-generated derivations, software, formal proofs and manuscripts. The [phase-three research notes](research/phase-three/README.md) give proofs, arithmetic certificates and attribution for partition roots, odd covering systems, graph domination, minimum overlap and unit-distance graphs.
 
 [本阶段成果总表](research/phase-ten/成果总表.md) · [December release and DOI register](research/phase-ten/publications.md) · [Schubert evidence](research/phase-ten/verification/closeout-schubert.md) · [WT evidence](research/phase-ten/verification/closeout-wt.md) · [Partition evidence and literature](research/phase-ten/verification/closeout-ordered-elementary.md)
