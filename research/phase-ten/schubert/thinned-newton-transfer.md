@@ -38,7 +38,7 @@ On the full spectral interval \(0\le r\le1\), a sufficient uniform bound is
 \[
                  t/N\le1/(160000\sqrt K).                             \tag{2}
 \]
-In particular, for every height pair **all** Newton coefficients on the full interval are strictly positive at every integer floor \(N\ge160000(K-1)\sqrt K\). This controls polynomial signs away from the nodes as well. For the actual board the sharper [rank proportion \(n\ge512K\)](short-proportion-512.md) suffices.
+In particular, for every height pair **all** Newton coefficients on the full interval are strictly positive at every integer floor \(N\ge160000(K-1)\sqrt K\). This controls polynomial signs away from the nodes as well. For the actual board the sharper [rank proportion \(n\ge256K\)](short-proportion-256.md) suffices.
 
 To prove (2), first note that on \(0\le r\le1/2\) every free mixed group is greater than \(K/64\). The [central archive and analytic bounds](finite-central-cutoff.md) give \(K/4\) in every individually tested case. For untested empty cases \(K\ge337\), the free lower bound is \(0.23(K-1)+1.27H-71>K/64\). For untested decorated cases through \(749\) it is at least \(16\). At \(K\ge750\), use \((H^2+(K-63)H)/8-241.5\), already above \(K/64\) at \(H=3,K=750\) and increasing faster. Reduce the diagonal in these comparisons.
 

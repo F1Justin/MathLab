@@ -14,6 +14,8 @@ Let \(a_1<a_2<\cdots\) be the positive simple zeros of \(\Phi(u)=\sum_{k\ge0}(-u
 \]
 The corresponding roots of \(L\) and \(U^*\) have magnitude \(|z_{n,i}|(1-3/(2R)+o(1/R))\). Each of the three rows has precisely its first \(K\) negative roots and no further complex zeros in \(|t|<C e^{-s}\) for \(a_K<C<a_{K+1}\). The theorem allows every fixed density strictly above the [composition threshold](eligible-density-transition.md), including the full eligible set.
 
+The final two sections give the physical interval \(N(1-\eta)=O(1)\) and strict positivity of \(T\) throughout every compact inner marking interval, with an explicit limit for the curvature between samples as well.
+
 ## The positive coefficient array
 
 For a row with \(H\) ineligible labels let \(J\) be its eligible count minus \(2H\), so its total size is \(J+3H\). The rows used below have \(J=N+O(1)\), \(H=b+O(1)\). Write \(h_v(\lambda)=[x^v]\exp(\lambda x+x^2/2)\), and define
@@ -155,3 +157,73 @@ Here are details for the scalar index shifts near a truncated summation boundary
 On \(m\ge J/2\), scalar shifts by any fixed nonnegative \(l\) have the earlier uniform bounds with \(|i-3g|\) in place of \(i\). For fixed \(\lambda\) their first-order expansion is uniform on \(i+g\le M R\). If \(0\le m<J/2\), then \(g>J/7\) for large \(J\), and the shifted scalar ratios grow only polynomially in \(J\) for fixed \(l\), by \(r_j(\lambda)\le\sqrt j+\lambda\). If \(m<0\) while \(m+l\ge0\), give the numerator term its absolute shifted multiplier \(R_J^{i-3g+l}h_{m+l}(\lambda)/h_J(\lambda)\). Here \(0\le m+l<l\); the inverse recurrence to zero gives \(R_J^{-J}/h_J(\lambda)\le1\), and the remaining \(R_J^{m+l}h_{m+l}(\lambda)\) is polynomially bounded. These last two regions are absorbed by the same factorial tail. This yields (8) with \(\gamma-\sigma_0/2\) in place of \(\gamma\), including its \(O_L(1+\lambda)\) scaled difference bound. In particular a one-step index increase costs at most \(C_L/R\) uniformly throughout the enlarged \(J\)-range. Iterating this bound justifies the earlier nonnegative exponential majorant for the singleton-restoration series even when its index \(\ell\) grows.
 
 The ineligible-label recurrence and (9) still hold with the same coefficient \(2+4d_0\). The dominant-index limits remove \(\gamma-\sigma_0/2\) upon dividing by the baseline tilt, just as in (8). The proof of uniform summation at \(k\le LR\) continues to use \(\sqrt{J+i-3g}\le\sqrt{J+i}\) and the controlled upper tail in \(i\). At \(k>LR\), the bivariate Cauchy majorant gains only \(e^{\delta(R/2)^3/6}=e^{O(R)}\), which is absorbed in \(e^{C_0 N}\). This proves (3) and all its required first differences at the new common scale. Repeating the simple-root and deletion argument gives (1) throughout the stated physical interval.
+
+## Strict curvature on the full compact inner interval
+
+Under the same density and activity hypotheses take the adjusted \(s\) above. For every fixed \(M\), \(0\le u\le M\), \(t=-u e^{-s}\), one has uniformly
+\[
+\frac{N T(t)}{\binom{e-1}{2}L(0)^2}
+=\left(\frac92-\frac3{1+2d}\right)\Phi(u)^2
+   +\frac94\left[(\Theta\Phi(u))^2-\Phi(u)\Theta^2\Phi(u)\right]+o(1),
+\qquad \Theta=u\partial_u .                                           \tag{11}
+\]
+The right side before its error is bounded below by a positive constant on this compact interval, uniformly in \(d\ge0\). Thus \(T(t)>0\) at every such physical marking, including the points between the actual samples.
+
+For the second difference of the scalar coefficients set \(Y_m=h_{m+3}(\lambda)/h_m(\lambda)\), \(q_m=Y_{m+3}/Y_m\). For fixed \(\lambda\ge1\),
+\[
+          q_m=1-\frac9{2m}+O_\lambda(m^{-3/2}).
+\]
+One elementary derivation sharpens the involution recurrence by inserting the trial sequence
+\[
+ v_m=\sqrt m+\lambda/2+(\lambda^2-2)/(8\sqrt m)-\lambda/(8m).
+\]
+Expansion gives \(\lambda+(m-1)/v_{m-1}-v_m=O_\lambda(m^{-3/2})\). The propagation factor \((m-1)/(r_{m-1}v_{m-1})\le1-c_\lambda/\sqrt m\) for large \(m\), by the earlier two-sided bound. Induction gives \(|r_m-v_m|=O_\lambda(m^{-1})\). Multiplying three consecutive scalar ratios gives
+\[
+  Y_m=m^{-3/2}\big[1+3\lambda/(2\sqrt m)+C_\lambda/m+
+                              O_\lambda(m^{-3/2})\big],
+\]
+with a constant \(C_\lambda\), which proves the formula for \(q_m\). We also need the coarser bound \(|q_m-1|\le C/m\) uniformly over all \(\lambda\ge1,\ m\ge1\). Indeed for \(u_m=(\lambda+\sqrt{\lambda^2+4m})/2\), \(1\le r_{m+3}/r_m\le u_{m+3}/u_{m-1}\le1+C/m\); the lower bound uses \(u_{m+2}\ge u_m\). The three factorial denominators change relatively by \(O(1/m)\) as well.
+
+Use \(A=A^\delta\) for the actual positive array with the optional cubic factor and keep the same \(H=b\) at all three indices \(N,N+3,N+6\). Apart from the exponentially small absolute boundary terms treated in the preceding section, its ratio of second differences is
+\[
+ \frac{A_{N+6,H}(\lambda)A_{N,H}(\lambda)}
+          {A_{N+3,H}(\lambda)^2}
+               =\frac{\mathbb E_\lambda[Y_m^2 q_m]}
+                      {(\mathbb E_\lambda Y_m)^2},
+       \qquad m=N+i-3g .                                                \tag{12}
+\]
+For fixed \(\lambda\), the expansion used in (8) with \(l=3\) gives
+\[
+ R(R^3Y_m-1)\ \longrightarrow\
+        \tfrac32(\lambda-\gamma+\sigma_0/2)
+                              \quad\text{in }L^2(\mathbb P_\lambda).
+\]
+On \(m\ge N/2\) this follows from convergence of the effective deficit in every fixed moment and the bound \(C_\lambda(1+(i+g)/R)\). For \(m<N/2\) a polynomial factor in \(N\) is absorbed by the factorial tail. In particular \(\operatorname{Var}(Y_m)/(\mathbb E Y_m)^2=o(1/N)\). Also \(m/N\to1\) in probability, with the same tail control. Substitution into (12) proves, at every fixed marking tilt,
+\[
+ \frac{A_{N+6,H}(\lambda)A_{N,H}(\lambda)}
+          {A_{N+3,H}(\lambda)^2}
+                       =1-\frac9{2N}+o(N^{-1}).                        \tag{13}
+\]
+For \(1\le\lambda\le1+LR\) the absolute deviation of this ratio from one is at most \(C_L(1+\lambda)^2/N\). On \(m\ge N/2\), the product estimate after (8) bounds \(|R(R^3Y_m-1)|\) by \(C_L(1+\lambda+(i+g)/R)\). The exponential moment bounds give \(\mathbb E_\lambda(i+g)^2=O_L(R^2)\). Since \(m\le N+2H=O(N)\), \(R^3\mathbb E_\lambda Y_m\) is bounded away from zero by the lower scalar bound on the part \(m\ge N/2\). The uniform estimate for \(q_m\) and the negligible small-\(m\) terms in (12) prove the claim.
+
+Now write \(D_J^{\rm row}=M_{J+3H,J+2H}(t)/M_{J+3H,J+2H}(0)\), with activity \(\eta\) understood. Formula (3) approximates each row with error \(O(n e^{-s})\) on the compact disk, hence also after multiplication by \(N\). For the \(k\)-th normalized summand before its factorial weight, the forward difference at spacing three divided by its initial value is \(3k/(2R)+o(R^{-1})\) at fixed \(k\). Its consecutive multiplicative curvature is \(1+o(N^{-1})\) by dividing (13) at \(\lambda=1+k\) by the same formula at \(\lambda=1\). The elementary identity \(b_2-2b_1+b_0=b_0[(b_1/b_0-1)^2+(b_1/b_0)^2(b_0b_2/b_1^2-1)]\), for positive coefficient values \(b_j\), gives
+\[
+ N[D_{N+6}^{\rm row}-2D_{N+3}^{\rm row}+D_N^{\rm row}]
+                      \longrightarrow \tfrac94\Theta^2\Phi(u).
+\]
+For \(k\le LR\) the scaled relative second difference is bounded by \(C_L(1+k)^2\) using the uniform bounds after (8) and (13) and the bounded ratio of the adjacent normalized coefficients. For \(k>LR\) the bivariate majorant still sums to an exponentially small quantity after multiplication by \(N\). This justifies the displayed passage under the series including the derivatives on compact subdisks.
+
+The exact constant-term multiplier in \(T\), after division by \(\binom{e-1}2 L(0)^2\), equals
+\[
+ \frac{\binom{e-4}2 U(0)D(0)}{\binom{e-1}2 L(0)^2}
+  =\frac{e}{e-3}\frac{A_{N+6,H}(1)A_{N,H}(1)}{A_{N+3,H}(1)^2}
+  =1+\frac{3/(1+2d)-9/2}{N}+o(N^{-1}).
+\]
+Here \(e=N+2b+6\). Applying the first and second row differences to
+\((D_{N+3}^{\rm row})^2-D_N^{\rm row}D_{N+6}^{\rm row}\) gives exactly the bracket in (11). Finally for a polynomial \(p\) with only positive real roots \(\alpha_i\),
+\[
+    (\Theta p)^2-p\Theta^2p
+               =p^2\sum_i \frac{\alpha_i u}{(u-\alpha_i)^2}\ge0
+                  \qquad (u\ge0)
+\]
+with continuation at the zeros. The separated Jensen approximants give the same weak inequality for \(\Phi\). At every zero of \(\Phi\) its value on the left is \([a_i\Phi'(a_i)]^2>0\). Elsewhere the square term in (11) has coefficient at least \(3/2\). Compactness now gives the asserted strict lower bound.

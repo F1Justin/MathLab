@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "arithmetic": "exact fractions; Python standard library",
+  "n_inclusive": [
+    0,
+    8
+  ],
+  "thresholds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "alpha_values": [
+    "1",
+    "2",
+    "3/2"
+  ],
+  "three_way_row_equalities": 108,
+  "three_way_coefficient_equalities": 309,
+  "enumerated_partition_counts": [
+    1,
+    1,
+    2,
+    5,
+    15,
+    52,
+    203,
+    877,
+    4140
+  ],
+  "ordered_row_n4_j2": [
+    24,
+    45,
+    6
+  ],
+  "scope": "definition, EGF and recurrence agreement; not a root certificate"
+}

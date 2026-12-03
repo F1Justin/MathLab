@@ -1,0 +1,20 @@
+[
+  {
+    "n": 32,
+    "elapsed_seconds": 1.818,
+    "returncode": 0,
+    "output": "'PhaseEightKernelProbe.row_test' depends on axioms: [propext, Quot.sound]\n"
+  },
+  {
+    "n": 64,
+    "elapsed_seconds": 2.337,
+    "returncode": 0,
+    "output": "'PhaseEightKernelProbe.row_test' depends on axioms: [propext, Quot.sound]\n"
+  },
+  {
+    "n": 128,
+    "elapsed_seconds": 7.985,
+    "returncode": 0,
+    "output": "'PhaseEightKernelProbe.row_test' depends on axioms: [propext, Quot.sound]\n"
+  }
+]

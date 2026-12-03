@@ -1,0 +1,4 @@
+'MathLab.PhaseEight.HeightFour.numerator_0_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseEight.HeightFour.numerator_1_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseEight.HeightFour.numerator_2_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseEight.HeightFour.numerator_3_pos' depends on axioms: [propext, Classical.choice, Quot.sound]

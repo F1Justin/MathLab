@@ -89,7 +89,7 @@ class FiniteKernel:
             first = (long-affine(base, h/2)*h.cos())*(1/h.sin())
             both = first+affine(base, -h/2)*(h.sin()/4)
             forward = (first if mask == 1 else both if mask == 3
-                       else (both+affine(first, -h)*h.cos())/2)
+                       else (both+affine(first, -h)*h.cos())*(arb(1)/2))
         reverse = affine(base, xi, -1)
         self.b = derivatives(long, 7)
         self.f = derivatives(forward, 5)
@@ -161,20 +161,23 @@ class FiniteKernel:
                         for k in range(j+1, second+1)), arb(0))
 
 
-def check_samples():
+def check_samples(only_mask=None):
     from check_fourth_sections import jets, row_controls, scalar_knot_data
     ctx.prec = 256
     c = fourth_root()
-    anchor = list(jets(c))
-    anchor[0] = arb(0)
-    old = row_controls(arb(1), c, anchor, scalar_knot_data(c, anchor))
-    for mask in (0, 1):
-        kernel = FiniteKernel(0, 1, mask, c)
-        for knot in (0, 2, 4):
-            value = kernel.sections(c-knot)[0].derivative()(arb(1))
-            reference = old[mask][0 if knot < 4 else 1][0 if knot == 0 else -1]
-            assert abs(value-reference) < arb(1)/10**9
-    for mask in range(4):
+    masks = range(4) if only_mask is None else (only_mask,)
+    zero_step_masks = [mask for mask in masks if mask in (0, 1)]
+    if zero_step_masks:
+        anchor = list(jets(c))
+        anchor[0] = arb(0)
+        old = row_controls(arb(1), c, anchor, scalar_knot_data(c, anchor))
+        for mask in zero_step_masks:
+            kernel = FiniteKernel(0, 1, mask, c)
+            for knot in (0, 2, 4):
+                value = kernel.sections(c-knot)[0].derivative()(arb(1))
+                reference = old[mask][0 if knot < 4 else 1][0 if knot == 0 else -1]
+                assert abs(value-reference) < arb(1)/10**9
+    for mask in masks:
         kernel = FiniteKernel(1, 12, mask, c)
         x, y = 12*kernel.h, 140*kernel.h
         result = kernel.sections(y)[0](x)
@@ -187,6 +190,11 @@ def check_samples():
 
 
 if __name__ == "__main__":
+    import argparse
     from compute_guard import require_worker
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--mask", type=int, choices=range(4),
+                        help="check only this raw short mask")
+    args = parser.parse_args()
     require_worker()
-    check_samples()
+    check_samples(args.mask)

@@ -39,9 +39,10 @@ def interpolation(degree):
 
 def hermite(left, right):
     sides = []
+    scale = arb(1)/factorial(9)
     for jet, width in ((left, 2), (right, -2)):
         sides.append([polysum(jet[r]*(comb(k,r)*width**r*factorial(9-r))
-                              for r in range(k+1))/factorial(9) for k in range(5)])
+                              for r in range(k+1))*scale for k in range(5)])
     return sides[0]+sides[1][::-1]
 
 
@@ -51,7 +52,7 @@ def section_polynomials(mask, c):
         kernel = FiniteKernel(j, 120, mask, c)
         jets = [kernel.sections(c-z) for z in (0, 2, 4)]
         sampled.append([hermite(jets[k], jets[k+1]) for k in range(2)])
-    return [[[polysum(sampled[j][band][z]*w for j,w in enumerate(weights) if w)/den
+    return [[[polysum(sampled[j][band][z]*w for j,w in enumerate(weights) if w)*(arb(1)/den)
               for z in range(10)] for weights, den in interpolation(12)]
             for band in range(2)]
 

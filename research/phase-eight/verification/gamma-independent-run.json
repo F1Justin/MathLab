@@ -1,0 +1,21 @@
+{
+  "threshold": 9,
+  "row": 18420,
+  "t_numerator": -60293,
+  "t_denominator": 125000,
+  "alpha_lower_bound": 20000000,
+  "alpha_range": "all real alpha >= alpha_lower_bound",
+  "taylor_order": 16,
+  "parameter_bins": 256,
+  "fourier_nodes": 131072,
+  "visited_nodes": 4152,
+  "dyadic_precision_bits": 144,
+  "uniform_ratio_bound_millionths": 707170,
+  "normalized_tail_bounds": [
+    "673342487655097429162078568366167/22300745198530623141535718272648361505980416",
+    "5516021658870558098195640015789935243/22300745198530623141535718272648361505980416",
+    "45187249429467611940377182901734883806564/22300745198530623141535718272648361505980416"
+  ],
+  "all_parameter_boxes_passed": true,
+  "elapsed_seconds": 5.117
+}

@@ -2,6 +2,8 @@
 
 基线为本地研究提交 `d26de8113f17fb9dec1f26eafa6ba3633f131fcb`。[第九期结果及证明](../phase-nine/RESULTS.md)
 
+[本次成果总表](成果总表.md)列出最终范围、运行记录和开放问题。下文保留得到这些结论的中间界。
+
 ## Schubert 棋盘
 
 任意秩、任意多长列，甚至给每个格子独立非负权重 \(w_e\) 时，若 \(\sum_e w_e/(1+w_e)\le1/3\)，整个 \(Z\) 多项式有 \(n\) 个互异负根，普通 Jacobi 行的临界点逐根交错。若该和至多 \(1/10\)，追加单位行所得的新旧两行也严格交错，包括两个极根。旧棋盘的活动量至多 \(1/12\) 时，新末行的格数和权重可任意，两行仍严格交错。初等钩形与仅两个有权格的例子均可在活动量趋于 1 时破坏指定的 Jacobi 临界点交错。[全高度活动定理](schubert/one-third-cell-activity.md) · [独立复核](verification/one-third-cell-activity-review.md) · [相邻秩交错](schubert/one-tenth-adjacent-activity.md) · [钩形临界活动](schubert/critical-interlacer-activity-barrier.md) · [两格障碍](schubert/two-cell-interlacer-obstruction.md) · [任意新末行](schubert/unrestricted-last-cell-activity.md)
@@ -26,7 +28,7 @@
 
 利用带权 Jacobi–Bessel 逼近，可把无条件全秩范围推进到 $K\ge2\cdot10^{32}$，因而 $n\ge4\cdot10^{35}$ 的任意高度均成立。估计同时覆盖所有真实节点角 $0<\theta\le10^{-26}$。[配对误差](schubert/paired-edge-cutoff.md) · [可求和的两端传递](schubert/weighted-edge-transfer.md) 进一步直接读取原五十个节点的整数余量，并比较首行的局部误差，得到 $K\ge2\cdot10^{19}$、任意秩，或 $n\ge4\cdot10^{22}$、任意高度。真实角 $\theta\le10^{-13}$ 同时全部覆盖。[归一化余量](schubert/normalized-edge-slack.md) · [原证书极小值](verification/bessel-summary-minima.json) · [独立复核](verification/normalized-edge-slack-review.md)
 
-对有界的较高列，\(K=3\) 有直接证明，已有 \(4\le K\le33\) 的全秩证书。自由极限到实际节点的传递现已覆盖所有 \(n\ge512K\)，因此任何尚余的反例都必须满足 \(34\le K<2\cdot10^{19}\)、\(K<n<512K\)。这一结论消除了所有 \(n\ge1024\cdot10^{19}\) 的可能性。[512 倍秩的全角误差](schubert/short-proportion-512.md) · [512 倍秩独审](verification/short-proportion-512-independent-review.md) · [全角自由量到有限秩的传递](schubert/free-all-to-finite.md) · [独立复核](verification/free-angular-transfer-review.md) 有限 Jacobi 秩还得到精确的部分卷积公式，只需固定个数的 Gegenbauer 端值即可求一个切段。三段的一般形式可按最短间距求和。第 21 至 25 个高度增加了 823,888 项低秩节点符号。区间端值不够紧时，围绕同一根包围区间的中点作泰勒展开，全部通过，无须进一步二分。[有界高度证书](verification/bounded-double-heights.json) · [离散端值公式](schubert/finite-prefix-primitive.md) · [三段公式和适用边界](schubert/three-piece-endpoints.md)
+对有界的较高列，\(K=3\) 有直接证明，已有 \(4\le K\le33\) 的全秩证书。自由极限到实际节点的传递覆盖所有 \(n\ge256K\)，当 \(K\ge2904\) 时进一步覆盖 \(n\ge64K\)。尚余范围满足 \(34\le K<2\cdot10^{19}\)、\(K<n<256K\)，其中 \(K\ge2904\) 时还须有 \(n<64K\)。所以每个 \(n\ge128\cdot10^{19}\) 均已覆盖。[256 倍秩证明](schubert/short-proportion-256.md) · [64 倍秩与整数起点的独审](verification/short-proportion-256-review.md) · [512 倍秩的全角误差](schubert/short-proportion-512.md) · [512 倍秩独审](verification/short-proportion-512-independent-review.md) · [全角自由量到有限秩的传递](schubert/free-all-to-finite.md) · [独立复核](verification/free-angular-transfer-review.md) 有限 Jacobi 秩还得到精确的部分卷积公式，只需固定个数的 Gegenbauer 端值即可求一个切段。三段的一般形式可按最短间距求和。第 21 至 25 个高度增加了 823,888 项低秩节点符号。区间端值不够紧时，围绕同一根包围区间的中点作泰勒展开，全部通过，无须进一步二分。[有界高度证书](verification/bounded-double-heights.json) · [离散端值公式](schubert/finite-prefix-primitive.md) · [三段公式和适用边界](schubert/three-piece-endpoints.md)
 
 对任意固定列数，所有长列都足够近满时，整板有 \(n\) 个互异负根。三条长列还允许首列低比例、末列至少固定正比例、中间列任意慢地增长。任意固定的自由商严格正的前缀都可反复添列。每一步选足够高的新列，结论就同时覆盖其上的全部秩。具体可从任意一个固定高度开始，也可从已核验的任意一对高度开始。不同步变化的连续添列阈值依赖已有前缀。[近满多列证明](schubert/many-flags.md) · [独立审查](verification/many-flags-review.md) · [三列的尺度衔接](schubert/three-separated-heights.md) · [反复添列定理](schubert/iterated-separated-flags.md) · [独立审查](verification/iterated-flags-review.md) · [有明确常数的有限秩角带](schubert/angular-two-cut.md) · [中心的 Catalan 分块](schubert/free-central-blocks.md)
 
@@ -86,7 +88,7 @@
 
 每个固定阈值 \(j\ge2\) 的通常标记 \(s=x/\kappa\) 都有恰好支撑在 \((-\infty,0]\) 上的极限零点分布，分布函数由截断指数的第一负向逆支显式给出。极限顺序为先取行号、再取形状。阈值三至六另有直接的定向舍入证书。[全阈值证明](ordered/all-cutoffs-typical-real-law.md) · [纯解析的负射线比较](ordered/negative-mark-comparison.md) · [低阈值核验与独审](verification/low-cutoff-binary64-independent-review.md) · [Pareto 临界带](ordered/pareto-transition-layer.md)
 
-当 \(j=3,4,5\) 时，每个充分大的固定有限形状都有起始行，此后每个窗口 \(n,\ldots,n+j\) 中各行有简单负根，且两两严格交错。阈值二覆盖全部固定正形状；从阈值六起，充分大的固定形状出现正比例非实根。前五个阈值的中间形状一般仍有未决情形。[分离折点的整行计数和相邻符号](ordered/large-fixed-shape-small-cutoffs.md) · [阈值二全形状](ordered/quadratic-bounded-shapes.md)
+当 \(j=3,4,5\) 时，每个充分大的固定有限形状都有起始行，此后每个窗口 \(n,\ldots,n+j\) 中各行有简单负根，且两两严格交错。阈值二覆盖全部固定正形状；从阈值六起，充分大的固定形状出现正比例非实根。阈值三至五的中间形状仍有未决情形。[分离折点的整行计数和相邻符号](ordered/large-fixed-shape-small-cutoffs.md) · [阈值二全形状](ordered/quadratic-bounded-shapes.md)
 
 对每个充分大的固定阈值 \(j\)，依次取行号 \(n\to\infty\)、形状 \(\kappa\to\infty\)，通常标记 \(s=x/\kappa\) 的极限零点分布全部支撑在负实射线上，有限行的非实根比例也依次趋零。再令 \(j\to\infty\)，\(-j^{-1}\log|s|\) 收敛到生存函数为 \(1/a\)（\(a\ge1\)）的 Pareto 律。证明通过截断 Poisson 分布的特征函数比较每个圆上全部逆支，只在负射线出现共轭竞争。[全半径及真实行计数](ordered/high-cutoff-global-real-law.md) · [独立复核](verification/high-cutoff-global-real-review.md) · [Pareto 律及内端余项](ordered/high-cutoff-typical-pareto.md) · [内端估计复核](verification/high-cutoff-pareto-review.md)
 

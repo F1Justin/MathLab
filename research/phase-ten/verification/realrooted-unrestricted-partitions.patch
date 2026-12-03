@@ -1,0 +1,18 @@
+diff --git a/RealRooted/CombinatorialExamples/BigBlockSingletons.lean b/RealRooted/CombinatorialExamples/BigBlockSingletons.lean
+index aa80d0b5896324a3bae5d9660295f7dcdb828e2e..013ae995d4e7fe901166b0c45187e0cf936589db 100644
+--- a/RealRooted/CombinatorialExamples/BigBlockSingletons.lean
++++ b/RealRooted/CombinatorialExamples/BigBlockSingletons.lean
+@@ -15,6 +15,13 @@ and consecutive rows interlace in the oriented sense.
+ 
+ These are the recurrence-defined families from *Big blocks in set partitions*,
+ Section "The singleton layer", Theorem `thm:singletonLargeMain`.
++
++For unrestricted set partitions, blocks of every size below the threshold are allowed.
++Let `P` count partitions of a labelled 18420-element set by the number of blocks of size at
++least nine. At `x = -60293/125000`, the first Laguerre form `(P'(x))² - P(x) P''(x)` is
++negative, so this unrestricted row has a nonreal zero. See the external
++[Lean 4.35.0 certificate](https://github.com/F1Justin/MathLab/releases/tag/row18420-kernel-v1.0.0)
++and [issue #1773](https://github.com/PerAlexandersson/RealRooted/issues/1773).
+ -/
+ 
+ @[expose] public section

@@ -104,4 +104,4 @@ Use \(n(n+1)/(n+4)=n-3+O(1/n)\) and sum (3) against \(h_i\). After division by \
  \frac{1+(c_1^2/(8n^2))w(5\mu_2+3\mu_1)}
       {3w\mu_1-n}.
 \]
-The exact formula above continues to apply inside the narrow onset window. Heights proportional to \(n\), second heights different from \(n-1\), and the addition of arbitrary short columns have distinct coefficient comparisons that are open here.
+The exact formula above continues to apply inside the narrow onset window. Second heights with \(K/n\to1\) admit the same one-point criterion with an additional explicit deficit term. First heights proportional to \(n\) and the addition of arbitrary short columns retain separate coefficient comparisons. [Density-one extension](terminal-density-one-envelope.md)

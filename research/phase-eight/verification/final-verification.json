@@ -1,0 +1,112 @@
+{
+  "date_utc": "2026-12-01T09:49:26.928852+00:00",
+  "base_commit": "529dca03680f98aca20f9e06b7ee059aa4e2dc5b",
+  "python": "3.12.14",
+  "python_optimization": 0,
+  "source_sha256": {
+    "README.md": "6a73aefe8d96dcfb589a14bff504b2a1557bc4dfe7c2ce3dc1aeb3aa2a406486",
+    "elementary/handoff.md": "0da5008b4131c8ea53ae8ddb83b4638d04128dca272d2c29fd46346f4f5dfed2",
+    "lean/HeightFourPositivity.lean": "44ca562cd9f2a8c5185329ccf624c2d93c8cf7abbd6c9178af07e7fde5983610",
+    "lean/KernelProbe128.lean": "8fe2767b2a7ebb0a7e1a1777f366fe49dc44b84a5a9c08bc46aa664cdf788e3b",
+    "lean/KernelProbe32.lean": "8af66067608962c1df9182276265cf2377d77339c260c9cd354384c06b6af4e2",
+    "lean/KernelProbe64.lean": "87ba7d5423e446daf2379636fb47498142293eb6222ae0ae982aa8a8e509ac5e",
+    "lean/README.md": "53990fe35cdd03745d53454c29f62cba94942e1df7443c5069b9f1cb9eb6d047",
+    "ordered/check_gamma_bridge.py": "9f885ccc7d9b046a3e3678d55406c24d6bed3d463b3d4cd5f0270c54867dfaaf",
+    "ordered/gamma-bridge.md": "17419031f7be559482d5b433415befe89e2047d03c16a9e1c8fe9c2ce59d5431",
+    "ordered/refinement-obstruction.md": "25ae9597dc8a8297e5255e73efed02b9238a37c096bd891dcb1afda2a3e0b6d5",
+    "priority-and-sources.md": "5d706afb27cb5c5640d4d27168d1445ab477d508b376eedde5d427d14fb1dccd",
+    "schubert/fixed-height-theorem.md": "9df5320e0f747f8aad3fc0d7c9784add55b95ea0c0e3c1674ed11db0587cb670",
+    "schubert/verify_fixed_heights.py": "120414dbf66e0bb49e5a1015043b35056c98d3b78286bced61a070565ce1ae63",
+    "verification/benchmark_kernel.py": "419eb4ce5251bb84bfbfc828cac34c206bd2593c6369d5e3fcd79410855c3c90",
+    "verification/gamma-review.md": "fab2fc9cec9673f553423f9743580f549c57f23913898e3d8516cb3269d001c5",
+    "verification/gamma-small-check.py": "b5a0d1ac76658f61d75016d409bade24d0fe27997e10afcbb898bb979ee07952",
+    "verification/generate_lean_height4.py": "1fa62054743bd05d5b5d0031e4a3be273380dbde8cfd7e61377e487dca7c1841",
+    "verification/independent_motzkin_audit.py": "836cc23bc53f69e1a090ce11a4a4c1d86cf5cafa9dcda51b24b7596e06a00df4",
+    "verification/run_verifiers.py": "0ee373bfb74a28b31194acc5cae7d827917d85730f0743afe8f634f657d2a7e5",
+    "verification/wt-review.md": "4254191b1494961bc57f88fe5e7cacba80fd99446fe85b1ac537ccbde9374ab2",
+    "wt/README.md": "1364eca8afa3c096bab83720d2efd2737bf9cc96f498fa354e8dbaf2ab4f49a1",
+    "wt/grid_diagnostic.py": "cc274e8740d41ec0262994e8aeba6c803ba4055886c69691a93570af3b7b813d",
+    "wt/ramp-root.md": "6d6b7d6e1f15b0e79d397311dc93da810c9164f1f50f6caaebbf0a2a02b7e311",
+    "wt/verify_negative_mass.py": "ced6a703b37719fc95d79231c095815c4279a83d9dfb5d56e01420fc69ce665f",
+    "formal/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "formal/lake-manifest.json": "600b777e298d47dc3f163f2bb2c50323f80935ba6b1309c7572c4fe3ac8decb6"
+  },
+  "checks": [
+    {
+      "name": "gamma_continuous_halfline",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "research/phase-eight/ordered/check_gamma_bridge.py"
+      ],
+      "working_directory": ".",
+      "exit_code": 0,
+      "elapsed_seconds": 5.63,
+      "output": "{\n  \"threshold\": 9,\n  \"row\": 18420,\n  \"t_numerator\": -60293,\n  \"t_denominator\": 125000,\n  \"alpha_lower_bound\": 20000000,\n  \"alpha_range\": \"all real alpha >= alpha_lower_bound\",\n  \"taylor_order\": 16,\n  \"parameter_bins\": 256,\n  \"fourier_nodes\": 131072,\n  \"visited_nodes\": 4152,\n  \"dyadic_precision_bits\": 144,\n  \"uniform_ratio_bound_millionths\": 707170,\n  \"normalized_tail_bounds\": [\n    \"673342487655097429162078568366167/22300745198530623141535718272648361505980416\",\n    \"5516021658870558098195640015789935243/22300745198530623141535718272648361505980416\",\n    \"45187249429467611940377182901734883806564/22300745198530623141535718272648361505980416\"\n  ],\n  \"all_parameter_boxes_passed\": true,\n  \"elapsed_seconds\": 5.583\n}\n"
+    },
+    {
+      "name": "gamma_three_way_small_cases",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "research/phase-eight/verification/gamma-small-check.py"
+      ],
+      "working_directory": ".",
+      "exit_code": 0,
+      "elapsed_seconds": 0.144,
+      "output": "{\n  \"status\": \"passed\",\n  \"arithmetic\": \"exact fractions; Python standard library\",\n  \"n_inclusive\": [\n    0,\n    8\n  ],\n  \"thresholds\": [\n    1,\n    2,\n    3,\n    4\n  ],\n  \"alpha_values\": [\n    \"1\",\n    \"2\",\n    \"3/2\"\n  ],\n  \"three_way_row_equalities\": 108,\n  \"three_way_coefficient_equalities\": 309,\n  \"enumerated_partition_counts\": [\n    1,\n    1,\n    2,\n    5,\n    15,\n    52,\n    203,\n    877,\n    4140\n  ],\n  \"ordered_row_n4_j2\": [\n    24,\n    45,\n    6\n  ],\n  \"scope\": \"definition, EGF and recurrence agreement; not a root certificate\"\n}\n"
+    },
+    {
+      "name": "height_four_lean_kernel",
+      "command": [
+        "/workspace/scratch/e21f159c2218/toolchain/lean-4.35.0-linux/bin/lake",
+        "env",
+        "lean",
+        "../research/phase-eight/lean/HeightFourPositivity.lean"
+      ],
+      "working_directory": "formal",
+      "exit_code": 0,
+      "elapsed_seconds": 13.656,
+      "output": "'MathLab.PhaseEight.HeightFour.numerator_0_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MathLab.PhaseEight.HeightFour.numerator_1_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MathLab.PhaseEight.HeightFour.numerator_2_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MathLab.PhaseEight.HeightFour.numerator_3_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "name": "independent_motzkin_identities",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "research/phase-eight/verification/independent_motzkin_audit.py"
+      ],
+      "working_directory": ".",
+      "exit_code": 0,
+      "elapsed_seconds": 5.415,
+      "output": "{\"group_identity_checks\": 756, \"heights\": [4, 17], \"method\": \"exact constrained Motzkin DP; quotient-ring equality\", \"ranks\": [5, 24], \"status\": \"passed\"}\n"
+    },
+    {
+      "name": "schubert_all_ranks",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "research/phase-eight/schubert/verify_fixed_heights.py"
+      ],
+      "working_directory": ".",
+      "exit_code": 0,
+      "elapsed_seconds": 1.419,
+      "output": "{\"all_ranks_from\": 7, \"base_ranks\": [{\"maximum_bisection_depth\": 4, \"n\": 5, \"positive_nodes\": 2}, {\"maximum_bisection_depth\": 3, \"n\": 6, \"positive_nodes\": 3}], \"groups\": [{\"bernstein_intervals\": 8, \"group\": 0, \"m_coefficients\": 4, \"maximum_bernstein_depth\": 1, \"smallest_bernstein_coefficient\": \"3/4\"}, {\"bernstein_intervals\": 5, \"group\": 1, \"m_coefficients\": 4, \"maximum_bernstein_depth\": 1, \"smallest_bernstein_coefficient\": \"4/3\"}, {\"bernstein_intervals\": 5, \"group\": 2, \"m_coefficients\": 4, \"maximum_bernstein_depth\": 1, \"smallest_bernstein_coefficient\": \"7/4\"}, {\"bernstein_intervals\": 5, \"group\": 3, \"m_coefficients\": 4, \"maximum_bernstein_depth\": 1, \"smallest_bernstein_coefficient\": \"3/4\"}], \"height\": 4}\n{\"all_ranks_from\": 8, \"base_ranks\": [{\"maximum_bisection_depth\": 6, \"n\": 6, \"positive_nodes\": 3}, {\"maximum_bisection_depth\": 5, \"n\": 7, \"positive_nodes\": 3}], \"groups\": [{\"bernstein_intervals\": 11, \"group\": 0, \"m_coefficients\": 5, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"11/16\"}, {\"bernstein_intervals\": 7, \"group\": 1, \"m_coefficients\": 5, \"maximum_bernstein_depth\": 1, \"smallest_bernstein_coefficient\": \"3/2\"}, {\"bernstein_intervals\": 8, \"group\": 2, \"m_coefficients\": 5, \"maximum_bernstein_depth\": 1, \"smallest_bernstein_coefficient\": \"19/8\"}, {\"bernstein_intervals\": 7, \"group\": 3, \"m_coefficients\": 5, \"maximum_bernstein_depth\": 1, \"smallest_bernstein_coefficient\": \"1\"}], \"height\": 5}\n{\"all_ranks_from\": 9, \"base_ranks\": [{\"maximum_bisection_depth\": 8, \"n\": 7, \"positive_nodes\": 3}, {\"maximum_bisection_depth\": 8, \"n\": 8, \"positive_nodes\": 4}], \"groups\": [{\"bernstein_intervals\": 12, \"group\": 0, \"m_coefficients\": 6, \"maximum_bernstein_depth\": 1, \"smallest_bernstein_coefficient\": \"29/32\"}, {\"bernstein_intervals\": 10, \"group\": 1, \"m_coefficients\": 6, \"maximum_bernstein_depth\": 1, \"smallest_bernstein_coefficient\": \"3/2\"}, {\"bernstein_intervals\": 10, \"group\": 2, \"m_coefficients\": 6, \"maximum_bernstein_depth\": 1, \"smallest_bernstein_coefficient\": \"221/160\"}, {\"bernstein_intervals\": 10, \"group\": 3, \"m_coefficients\": 6, \"maximum_bernstein_depth\": 1, \"smallest_bernstein_coefficient\": \"65/64\"}], \"height\": 6}\n{\"all_ranks_from\": 10, \"base_ranks\": [{\"maximum_bisection_depth\": 11, \"n\": 8, \"positive_nodes\": 4}, {\"maximum_bisection_depth\": 10, \"n\": 9, \"positive_nodes\": 4}], \"groups\": [{\"bernstein_intervals\": 17, \"group\": 0, \"m_coefficients\": 7, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"509/768\"}, {\"bernstein_intervals\": 14, \"group\": 1, \"m_coefficients\": 7, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"1/80\"}, {\"bernstein_intervals\": 15, \"group\": 2, \"m_coefficients\": 7, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"1005/256\"}, {\"bernstein_intervals\": 15, \"group\": 3, \"m_coefficients\": 7, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"977/384\"}], \"height\": 7}\n{\"all_ranks_from\": 11, \"base_ranks\": [{\"maximum_bisection_depth\": 13, \"n\": 9, \"positive_nodes\": 4}, {\"maximum_bisection_depth\": 12, \"n\": 10, \"positive_nodes\": 5}], \"groups\": [{\"bernstein_intervals\": 22, \"group\": 0, \"m_coefficients\": 8, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"3575/5376\"}, {\"bernstein_intervals\": 18, \"group\": 1, \"m_coefficients\": 8, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"4\"}, {\"bernstein_intervals\": 18, \"group\": 2, \"m_coefficients\": 8, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"261/64\"}, {\"bernstein_intervals\": 18, \"group\": 3, \"m_coefficients\": 8, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"49/16\"}], \"height\": 8}\n{\"all_ranks_from\": 12, \"base_ranks\": [{\"maximum_bisection_depth\": 16, \"n\": 10, \"positive_nodes\": 5}, {\"maximum_bisection_depth\": 15, \"n\": 11, \"positive_nodes\": 5}], \"groups\": [{\"bernstein_intervals\": 29, \"group\": 0, \"m_coefficients\": 9, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"643/1024\"}, {\"bernstein_intervals\": 22, \"group\": 1, \"m_coefficients\": 9, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"17/4\"}, {\"bernstein_intervals\": 21, \"group\": 2, \"m_coefficients\": 9, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"5031/1024\"}, {\"bernstein_intervals\": 21, \"group\": 3, \"m_coefficients\": 9, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"3585/1024\"}], \"height\": 9}\n{\"all_ranks_from\": 13, \"base_ranks\": [{\"maximum_bisection_depth\": 18, \"n\": 11, \"positive_nodes\": 5}, {\"maximum_bisection_depth\": 17, \"n\": 12, \"positive_nodes\": 6}], \"groups\": [{\"bernstein_intervals\": 38, \"group\": 0, \"m_coefficients\": 10, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"5411/18432\"}, {\"bernstein_intervals\": 25, \"group\": 1, \"m_coefficients\": 10, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"53/12\"}, {\"bernstein_intervals\": 26, \"group\": 2, \"m_coefficients\": 10, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"83/16\"}, {\"bernstein_intervals\": 25, \"group\": 3, \"m_coefficients\": 10, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"71/18\"}], \"height\": 10}\n{\"all_ranks_from\": 14, \"base_ranks\": [{\"maximum_bisection_depth\": 20, \"n\": 12, \"positive_nodes\": 6}, {\"maximum_bisection_depth\": 20, \"n\": 13, \"positive_nodes\": 6}], \"groups\": [{\"bernstein_intervals\": 41, \"group\": 0, \"m_coefficients\": 11, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"6027/10240\"}, {\"bernstein_intervals\": 29, \"group\": 1, \"m_coefficients\": 11, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"9/2\"}, {\"bernstein_intervals\": 30, \"group\": 2, \"m_coefficients\": 11, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"3005/512\"}, {\"bernstein_intervals\": 29, \"group\": 3, \"m_coefficients\": 11, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"327/80\"}], \"height\": 11}\n{\"all_ranks_from\": 15, \"base_ranks\": [{\"maximum_bisection_depth\": 23, \"n\": 13, \"positive_nodes\": 6}, {\"maximum_bisection_depth\": 22, \"n\": 14, \"positive_nodes\": 7}], \"groups\": [{\"bernstein_intervals\": 48, \"group\": 0, \"m_coefficients\": 12, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"595/512\"}, {\"bernstein_intervals\": 33, \"group\": 1, \"m_coefficients\": 12, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"9/2\"}, {\"bernstein_intervals\": 37, \"group\": 2, \"m_coefficients\": 12, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"3213/512\"}, {\"bernstein_intervals\": 35, \"group\": 3, \"m_coefficients\": 12, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"365/88\"}], \"height\": 12}\n{\"all_ranks_from\": 16, \"base_ranks\": [{\"maximum_bisection_depth\": 25, \"n\": 14, \"positive_nodes\": 7}, {\"maximum_bisection_depth\": 25, \"n\": 15, \"positive_nodes\": 7}], \"groups\": [{\"bernstein_intervals\": 54, \"group\": 0, \"m_coefficients\": 13, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"3269/3072\"}, {\"bernstein_intervals\": 38, \"group\": 1, \"m_coefficients\": 13, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"53/12\"}, {\"bernstein_intervals\": 41, \"group\": 2, \"m_coefficients\": 13, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"167381/24576\"}, {\"bernstein_intervals\": 39, \"group\": 3, \"m_coefficients\": 13, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"33/8\"}], \"height\": 13}\n{\"all_ranks_from\": 17, \"base_ranks\": [{\"maximum_bisection_depth\": 28, \"n\": 15, \"positive_nodes\": 7}, {\"maximum_bisection_depth\": 27, \"n\": 16, \"positive_nodes\": 8}], \"groups\": [{\"bernstein_intervals\": 56, \"group\": 0, \"m_coefficients\": 14, \"maximum_bernstein_depth\": 2, \"smallest_bernstein_coefficient\": \"9949/8192\"}, {\"bernstein_intervals\": 44, \"group\": 1, \"m_coefficients\": 14, \"maximum_bernstein_depth\": 4, \"smallest_bernstein_coefficient\": \"17/4\"}, {\"bernstein_intervals\": 49, \"group\": 2, \"m_coefficients\": 14, \"maximum_bernstein_depth\": 4, \"smallest_bernstein_coefficient\": \"2808539/425984\"}, {\"bernstein_intervals\": 46, \"group\": 3, \"m_coefficients\": 14, \"maximum_bernstein_depth\": 4, \"smallest_bernstein_coefficient\": \"209/52\"}], \"height\": 14}\n{\"all_ranks_from\": 18, \"base_ranks\": [{\"maximum_bisection_depth\": 30, \"n\": 16, \"positive_nodes\": 8}, {\"maximum_bisection_depth\": 30, \"n\": 17, \"positive_nodes\": 8}], \"groups\": [{\"bernstein_intervals\": 65, \"group\": 0, \"m_coefficients\": 15, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"969021/917504\"}, {\"bernstein_intervals\": 50, \"group\": 1, \"m_coefficients\": 15, \"maximum_bernstein_depth\": 4, \"smallest_bernstein_coefficient\": \"4\"}, {\"bernstein_intervals\": 55, \"group\": 2, \"m_coefficients\": 15, \"maximum_bernstein_depth\": 4, \"smallest_bernstein_coefficient\": \"26157009/3670016\"}, {\"bernstein_intervals\": 53, \"group\": 3, \"m_coefficients\": 15, \"maximum_bernstein_depth\": 4, \"smallest_bernstein_coefficient\": \"429/112\"}], \"height\": 15}\n{\"all_ranks_from\": 19, \"base_ranks\": [{\"maximum_bisection_depth\": 33, \"n\": 17, \"positive_nodes\": 8}, {\"maximum_bisection_depth\": 32, \"n\": 18, \"positive_nodes\": 9}], \"groups\": [{\"bernstein_intervals\": 68, \"group\": 0, \"m_coefficients\": 16, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"20613/16384\"}, {\"bernstein_intervals\": 58, \"group\": 1, \"m_coefficients\": 16, \"maximum_bernstein_depth\": 5, \"smallest_bernstein_coefficient\": \"11/3\"}, {\"bernstein_intervals\": 63, \"group\": 2, \"m_coefficients\": 16, \"maximum_bernstein_depth\": 5, \"smallest_bernstein_coefficient\": \"2200681/327680\"}, {\"bernstein_intervals\": 59, \"group\": 3, \"m_coefficients\": 16, \"maximum_bernstein_depth\": 5, \"smallest_bernstein_coefficient\": \"427/120\"}], \"height\": 16}\n{\"all_ranks_from\": 20, \"base_ranks\": [{\"maximum_bisection_depth\": 35, \"n\": 18, \"positive_nodes\": 9}, {\"maximum_bisection_depth\": 35, \"n\": 19, \"positive_nodes\": 9}], \"groups\": [{\"bernstein_intervals\": 78, \"group\": 0, \"m_coefficients\": 17, \"maximum_bernstein_depth\": 3, \"smallest_bernstein_coefficient\": \"1096745/1048576\"}, {\"bernstein_intervals\": 67, \"group\": 1, \"m_coefficients\": 17, \"maximum_bernstein_depth\": 6, \"smallest_bernstein_coefficient\": \"13/4\"}, {\"bernstein_intervals\": 70, \"group\": 2, \"m_coefficients\": 17, \"maximum_bernstein_depth\": 5, \"smallest_bernstein_coefficient\": \"204457037/36700160\"}, {\"bernstein_intervals\": 69, \"group\": 3, \"m_coefficients\": 17, \"maximum_bernstein_depth\": 6, \"smallest_bernstein_coefficient\": \"205/64\"}], \"height\": 17}\n{\"all_admissible_ranks\": true, \"all_nonnegative_weights\": true, \"base_rank_node_checks\": 161, \"group_polynomials\": 56, \"rank_power_coefficient_polynomials\": 588, \"verified_heights\": [4, 17]}\n"
+    },
+    {
+      "name": "wt_fourier_certificates",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "research/phase-eight/wt/verify_negative_mass.py"
+      ],
+      "working_directory": ".",
+      "exit_code": 0,
+      "elapsed_seconds": 0.211,
+      "output": "Fourier test: -0.014974531 < integral(phi W) < -0.014974529\nCertified: integral(W_-) > 14974529/1000000000\nIf ||V*V-A||1 <= 3/500: integral(V_-) > 2834/1000000\nAW stability: Delta <= 1/20000000 implies ||V*V-A||1 < 3/500\nCertified nonnegative single-even WT gap: alpha beta > 8/9 + 1/20000000\nShort test eta<=93/10000: integral(V_-) > 116/1000000\nImproved certified WT gap: alpha beta > 8/9 + 3/20000000\nArithmetic: exact rational Taylor remainders and integer square roots\nALL CHECKS PASSED\n"
+    }
+  ],
+  "all_passed": true,
+  "scope": {
+    "full_ordered_conjecture": "open",
+    "full_signed_wt_sharp_width": "open",
+    "row_18420_pure_kernel_and_combinatorial_bridge": "open",
+    "elementary_partition_propagation": "open",
+    "schubert_lean": "four H=4 numerator positivity statements only"
+  }
+}
