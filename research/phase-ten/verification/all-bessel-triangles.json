@@ -1,0 +1,502 @@
+[
+  {
+    "index": 1,
+    "panels": 123,
+    "panels_per_unit": 32,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4192648,
+      402448896
+    ]
+  },
+  {
+    "index": 2,
+    "panels": 57,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4159360,
+      99855168
+    ]
+  },
+  {
+    "index": 3,
+    "panels": 82,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4168020,
+      99853728
+    ]
+  },
+  {
+    "index": 4,
+    "panels": 107,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4169300,
+      99865536
+    ]
+  },
+  {
+    "index": 5,
+    "panels": 132,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4146092,
+      99865824
+    ]
+  },
+  {
+    "index": 6,
+    "panels": 157,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4169272,
+      99868224
+    ]
+  },
+  {
+    "index": 7,
+    "panels": 183,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4155928,
+      99869664
+    ]
+  },
+  {
+    "index": 8,
+    "panels": 208,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4169296,
+      99870336
+    ]
+  },
+  {
+    "index": 9,
+    "panels": 233,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4165476,
+      99871968
+    ]
+  },
+  {
+    "index": 10,
+    "panels": 258,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4137508,
+      99868800
+    ]
+  },
+  {
+    "index": 11,
+    "panels": 283,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4169576,
+      99873024
+    ]
+  },
+  {
+    "index": 12,
+    "panels": 308,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4146624,
+      99871104
+    ]
+  },
+  {
+    "index": 13,
+    "panels": 333,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4160360,
+      99872832
+    ]
+  },
+  {
+    "index": 14,
+    "panels": 359,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4155676,
+      99872832
+    ]
+  },
+  {
+    "index": 15,
+    "panels": 384,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4146352,
+      99871776
+    ]
+  },
+  {
+    "index": 16,
+    "panels": 409,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4164664,
+      99874176
+    ]
+  },
+  {
+    "index": 17,
+    "panels": 434,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4133508,
+      99870432
+    ]
+  },
+  {
+    "index": 18,
+    "panels": 459,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4160416,
+      99874272
+    ]
+  },
+  {
+    "index": 19,
+    "panels": 484,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4145208,
+      99872256
+    ]
+  },
+  {
+    "index": 20,
+    "panels": 509,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4148816,
+      99873600
+    ]
+  },
+  {
+    "index": 21,
+    "panels": 535,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4154092,
+      99873696
+    ]
+  },
+  {
+    "index": 22,
+    "panels": 560,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4137704,
+      99872448
+    ]
+  },
+  {
+    "index": 23,
+    "panels": 585,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4158452,
+      99874752
+    ]
+  },
+  {
+    "index": 24,
+    "panels": 610,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4126972,
+      99871200
+    ]
+  },
+  {
+    "index": 25,
+    "panels": 635,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4154668,
+      99874752
+    ]
+  },
+  {
+    "index": 26,
+    "panels": 660,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4143312,
+      99872640
+    ]
+  },
+  {
+    "index": 27,
+    "panels": 685,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4144404,
+      99874080
+    ]
+  },
+  {
+    "index": 28,
+    "panels": 710,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4152148,
+      99873984
+    ]
+  },
+  {
+    "index": 29,
+    "panels": 736,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4134336,
+      99873024
+    ]
+  },
+  {
+    "index": 30,
+    "panels": 761,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4153472,
+      99874752
+    ]
+  },
+  {
+    "index": 31,
+    "panels": 786,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4124428,
+      99871776
+    ]
+  },
+  {
+    "index": 32,
+    "panels": 811,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4152424,
+      99875136
+    ]
+  },
+  {
+    "index": 33,
+    "panels": 836,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4141240,
+      99872640
+    ]
+  },
+  {
+    "index": 34,
+    "panels": 861,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4142748,
+      99874464
+    ]
+  },
+  {
+    "index": 35,
+    "panels": 886,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4150048,
+      99874080
+    ]
+  },
+  {
+    "index": 36,
+    "panels": 912,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4133168,
+      99873504
+    ]
+  },
+  {
+    "index": 37,
+    "panels": 937,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4150364,
+      99874752
+    ]
+  },
+  {
+    "index": 38,
+    "panels": 962,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4123668,
+      99872256
+    ]
+  },
+  {
+    "index": 39,
+    "panels": 987,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4149696,
+      99875136
+    ]
+  },
+  {
+    "index": 40,
+    "panels": 1012,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4139072,
+      99872448
+    ]
+  },
+  {
+    "index": 41,
+    "panels": 1037,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4142448,
+      99874752
+    ]
+  },
+  {
+    "index": 42,
+    "panels": 1062,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4147872,
+      99873984
+    ]
+  },
+  {
+    "index": 43,
+    "panels": 1087,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4133132,
+      99873888
+    ]
+  },
+  {
+    "index": 44,
+    "panels": 1113,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4148236,
+      99874752
+    ]
+  },
+  {
+    "index": 45,
+    "panels": 1138,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4123868,
+      99872640
+    ]
+  },
+  {
+    "index": 46,
+    "panels": 1163,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4147768,
+      99875136
+    ]
+  },
+  {
+    "index": 47,
+    "panels": 1188,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4136856,
+      99872256
+    ]
+  },
+  {
+    "index": 48,
+    "panels": 1213,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4142908,
+      99875040
+    ]
+  },
+  {
+    "index": 49,
+    "panels": 1238,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4145648,
+      99873792
+    ]
+  },
+  {
+    "index": 50,
+    "panels": 1263,
+    "panels_per_unit": 8,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4133756,
+      99874176
+    ]
+  }
+]

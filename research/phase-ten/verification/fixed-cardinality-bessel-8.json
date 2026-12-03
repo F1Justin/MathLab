@@ -1,0 +1,130 @@
+{
+  "denominator": 8589934592,
+  "interval": [
+    1,
+    64
+  ],
+  "mesh": 64,
+  "order": [
+    "real",
+    "imaginary",
+    "4-imaginary"
+  ],
+  "results": {
+    "2": {
+      "cells": [
+        4095,
+        64,
+        4095
+      ],
+      "floors": [
+        2122346274,
+        629821487,
+        18575312148
+      ],
+      "negative_grid_sample": null,
+      "passed": true
+    },
+    "3": {
+      "cells": [
+        64,
+        64,
+        4095
+      ],
+      "floors": [
+        2022861816,
+        379094984,
+        18700528293
+      ],
+      "negative_grid_sample": null,
+      "passed": true
+    },
+    "4": {
+      "cells": [
+        64,
+        64,
+        4095
+      ],
+      "floors": [
+        1638292279,
+        253132229,
+        18848626278
+      ],
+      "negative_grid_sample": null,
+      "passed": true
+    },
+    "5": {
+      "cells": [
+        64,
+        64,
+        4095
+      ],
+      "floors": [
+        1376344738,
+        180794912,
+        19016858489
+      ],
+      "negative_grid_sample": null,
+      "passed": true
+    },
+    "6": {
+      "cells": [
+        64,
+        64,
+        4095
+      ],
+      "floors": [
+        1186208413,
+        135191655,
+        19200852960
+      ],
+      "negative_grid_sample": null,
+      "passed": true
+    },
+    "7": {
+      "cells": [
+        64,
+        64,
+        4095
+      ],
+      "floors": [
+        1041526474,
+        104158620,
+        19393215069
+      ],
+      "negative_grid_sample": null,
+      "passed": true
+    },
+    "8": {
+      "cells": [
+        64,
+        64,
+        4095
+      ],
+      "floors": [
+        927006595,
+        81268483,
+        19580701026
+      ],
+      "negative_grid_sample": null,
+      "passed": true
+    }
+  },
+  "run": {
+    "host_before": {
+      "available": 7814172672,
+      "swap_free": 12288,
+      "memory_stall_10s": 0,
+      "disk_free": 3257780527104
+    },
+    "enforced": {
+      "memory.max": "2147483648",
+      "memory.high": "1610612736",
+      "memory.swap.max": "0",
+      "cpu.max": "100000 100000",
+      "pids.max": "32"
+    },
+    "peak_bytes": 41807872,
+    "exit_code": 0
+  }
+}

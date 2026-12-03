@@ -1,0 +1,10 @@
+{
+  "source": "all-bessel-triangles.json",
+  "sha256": "777fa83c2025d0befe61493bfa7f1e3793cedf60c20e4edeb0b0869ee570251b",
+  "ordered_node_indices": [1, 50],
+  "number_of_records": 50,
+  "minimum_first_vertex_slack": {"node_index": 38, "value": 4123668},
+  "minimum_second_vertex_slack_per_panel_density": {"node_index": 3, "numerator": 12481716, "denominator": 1},
+  "operation": "Read the existing JSON; minimize the integer first component and the exact Fraction(second component, panels_per_unit) over the 50 rows.",
+  "kanako_process_tree": {"peak_bytes": 13553664, "memory_limit_bytes": 2147483648, "swap_limit_bytes": 0, "cpu_quota": "100000 100000", "pid_limit": 32}
+}

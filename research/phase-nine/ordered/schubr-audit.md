@@ -1,0 +1,15 @@
+# Schubr's ordered-row results and their boundary
+
+Read against public edition 1, 27 November 2026, 24 pages, SHA-256 `bc3d906c1f08151c626445a8a39e2a396e384de2ef2c9bb33fb3dd389c4da902`. The row orders **all** blocks, exactly the point \(\kappa=1\) of the Gamma family. [Author's edition and abstract](https://research.luminaryoddities.org/all-research?edition=1&paper=interlacing-windows-ordered-set-partitions-large-blocks) · [Full text](https://research.luminaryoddities.org/interlacing-windows-ordered-set-partitions-large-blocks/v/1/files/Ordered_Set_Partitions_Interlacing_Windows.pdf)
+
+| Result in the manuscript | Parameters | Strict interlacing proved there |
+|---|---|---|
+| Theorem 1.4 | Every order, \(j=2,3,4\) | Every shift from 1 to \(j\). Constant starting rows use the empty-root convention. |
+| Theorem 1.2 | Each fixed \(j\ge2\), \(n\ge N_j\) | The full shift window; the zeros lie strictly left of a negative barrier. No numerical onset for \(j=9\) is supplied by this theorem. |
+| Theorem 1.3 | For each fixed \(\delta>0\), all \(n\ge N_\delta\) and \(\delta n\le j\le n\) | All pairs in the window of rows \(n,\ldots,n+j\). |
+
+The remaining ordered problem includes finite orders below the unknown fixed-cutoff onsets for \(j\ge5\) and uniform control when \(j\to\infty\), \(j/n\to0\). The second follows neither from a fixed-\(j\) assertion nor from an assertion with fixed positive \(\delta\). In particular the manuscript's fixed-\(j\) existence statement cannot on its own be substituted as an all-real certificate at \((18420,9)\). The author discusses parallel claims by other groups in §1.2 and does not claim priority for all-order cutoffs two through four or for the consecutive cases of his asymptotic theorems.
+
+Sections 2–6 use the reciprocal EGF, phase counting at two conjugate poles and separate control of competing poles. The cutoff-three argument controls the third real pole and the cutoff-four argument controls a second pair. Appendix A specifies interval continuation and the finite-row verifications supplementing those arguments. Section 6 matches the growing phase to the fixed-rank far-left exponential sections by an argument count. Section 7 changes the scaling to \(n/j\) and proves strict ordering for a continuum hard-rod limit on an interval, including escaping roots at integer limiting lengths. This is a scope and proof-architecture audit; the third-party numerical attachments were not independently replayed here.
+
+Two ingredients in the present work have different provenance. The cyclic ordering of the exponential-section zeros used in the unordered edge proof is Schubr's Lemma 2.4. The circular rod polynomials in our Gamma limit arise at fixed finite \(n,j\) as \(\kappa\to0\), from the maximal possible number of blocks at a fixed mark count. Section 7 of Schubr takes \(j\to\infty\) at \(\kappa=1\) and produces an interval of continuous length. The proof of the new finite cyclic recurrence and explicit shape bound is given in [strong-mixing.md](strong-mixing.md).

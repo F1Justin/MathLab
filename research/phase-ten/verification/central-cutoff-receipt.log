@@ -1,0 +1,6 @@
+kanako_before {"available": 9403068416, "swap_free": 8192, "memory_stall_10s": 0.0, "disk_free": 3261001093120}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+central minimum ratio to K/4 1148305/786432 [33, 48] 48 74501
+terminal [(0, 0), (1, 0), (2, 0), (3, 0), (4, 1), (5, 1), (6, 1)]
+scaled [(0, 1272), (1, 1224), (2, 1224), (3, 1223)]
+peak_bytes 13230080

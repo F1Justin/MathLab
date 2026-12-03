@@ -1,0 +1,7 @@
+kanako_before {"available": 8001253376, "swap_free": 12288, "memory_stall_10s": 0.0, "disk_free": 3257792843776}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+sample boxes 305424 first unproved frequency grid index or endpoint 900
+origin, three raw pairs, integrated prefix [(551299, (44, 1124)), (-1052702, (44, 1116, 1100)), (-926834, (44, 1120, 1104)), (-1035897, (44, 1116, 1100)), (-146997280, (44, 1156, 1156))]
+first four denominators 1048576 last denominator 134217728
+peak_bytes 24592384
+exit_code 1

@@ -1,0 +1,386 @@
+[
+  {
+    "all_integer_ranks_from": 16,
+    "bernstein_leaves": 34,
+    "first_heights": [
+      3,
+      4
+    ],
+    "low_node_signs": 416,
+    "low_rank_range": [
+      5,
+      15
+    ],
+    "maximum_subdivision_depth": 1,
+    "newton_polynomials": 32,
+    "positive_low_nodes": 52,
+    "second_height": 4
+  },
+  {
+    "all_integer_ranks_from": 20,
+    "bernstein_leaves": 80,
+    "first_heights": [
+      3,
+      5
+    ],
+    "low_node_signs": 1008,
+    "low_rank_range": [
+      6,
+      19
+    ],
+    "maximum_subdivision_depth": 1,
+    "newton_polynomials": 60,
+    "positive_low_nodes": 84,
+    "second_height": 5
+  },
+  {
+    "all_integer_ranks_from": 24,
+    "bernstein_leaves": 169,
+    "first_heights": [
+      3,
+      6
+    ],
+    "low_node_signs": 1968,
+    "low_rank_range": [
+      7,
+      23
+    ],
+    "maximum_subdivision_depth": 1,
+    "newton_polynomials": 96,
+    "positive_low_nodes": 123,
+    "second_height": 6
+  },
+  {
+    "all_integer_ranks_from": 28,
+    "bernstein_leaves": 280,
+    "first_heights": [
+      3,
+      7
+    ],
+    "low_node_signs": 3400,
+    "low_rank_range": [
+      8,
+      27
+    ],
+    "maximum_subdivision_depth": 1,
+    "newton_polynomials": 140,
+    "positive_low_nodes": 170,
+    "second_height": 7
+  },
+  {
+    "all_integer_ranks_from": 32,
+    "bernstein_leaves": 384,
+    "first_heights": [
+      3,
+      8
+    ],
+    "low_node_signs": 5376,
+    "low_rank_range": [
+      9,
+      31
+    ],
+    "maximum_subdivision_depth": 1,
+    "newton_polynomials": 192,
+    "positive_low_nodes": 224,
+    "second_height": 8
+  },
+  {
+    "all_integer_ranks_from": 36,
+    "bernstein_leaves": 504,
+    "first_heights": [
+      3,
+      9
+    ],
+    "low_node_signs": 8008,
+    "low_rank_range": [
+      10,
+      35
+    ],
+    "maximum_subdivision_depth": 1,
+    "newton_polynomials": 252,
+    "positive_low_nodes": 286,
+    "second_height": 9
+  },
+  {
+    "all_integer_ranks_from": 40,
+    "bernstein_leaves": 640,
+    "first_heights": [
+      3,
+      10
+    ],
+    "low_node_signs": 11360,
+    "low_rank_range": [
+      11,
+      39
+    ],
+    "maximum_subdivision_depth": 1,
+    "newton_polynomials": 320,
+    "positive_low_nodes": 355,
+    "second_height": 10
+  },
+  {
+    "all_integer_ranks_from": 44,
+    "bernstein_leaves": 810,
+    "first_heights": [
+      3,
+      11
+    ],
+    "low_node_signs": 15552,
+    "low_rank_range": [
+      12,
+      43
+    ],
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 396,
+    "positive_low_nodes": 432,
+    "second_height": 11
+  },
+  {
+    "all_integer_ranks_from": 48,
+    "bernstein_leaves": 1041,
+    "first_heights": [
+      3,
+      12
+    ],
+    "low_node_signs": 20640,
+    "low_rank_range": [
+      13,
+      47
+    ],
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 480,
+    "positive_low_nodes": 516,
+    "second_height": 12
+  },
+  {
+    "all_integer_ranks_from": 52,
+    "bernstein_leaves": 1273,
+    "first_heights": [
+      3,
+      13
+    ],
+    "low_node_signs": 26752,
+    "low_rank_range": [
+      14,
+      51
+    ],
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 572,
+    "positive_low_nodes": 608,
+    "second_height": 13
+  },
+  {
+    "all_integer_ranks_from": 56,
+    "bernstein_leaves": 1591,
+    "first_heights": [
+      3,
+      14
+    ],
+    "low_node_signs": 33936,
+    "low_rank_range": [
+      15,
+      55
+    ],
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 672,
+    "positive_low_nodes": 707,
+    "second_height": 14
+  },
+  {
+    "all_integer_ranks_from": 60,
+    "bernstein_leaves": 1962,
+    "first_heights": [
+      3,
+      15
+    ],
+    "low_node_signs": 42328,
+    "low_rank_range": [
+      16,
+      59
+    ],
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 780,
+    "positive_low_nodes": 814,
+    "second_height": 15
+  },
+  {
+    "all_integer_ranks_from": 64,
+    "bernstein_leaves": 2366,
+    "first_heights": [
+      3,
+      16
+    ],
+    "low_node_signs": 51968,
+    "low_rank_range": [
+      17,
+      63
+    ],
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 896,
+    "positive_low_nodes": 928,
+    "second_height": 16
+  },
+  {
+    "all_integer_ranks_from": 68,
+    "bernstein_leaves": 2976,
+    "first_heights": [
+      3,
+      17
+    ],
+    "low_node_signs": 63000,
+    "low_rank_range": [
+      18,
+      67
+    ],
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 1020,
+    "positive_low_nodes": 1050,
+    "second_height": 17
+  },
+  {
+    "all_integer_ranks_from": 72,
+    "bernstein_leaves": 3648,
+    "first_heights": [
+      3,
+      18
+    ],
+    "low_node_signs": 75456,
+    "low_rank_range": [
+      19,
+      71
+    ],
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 1152,
+    "positive_low_nodes": 1179,
+    "second_height": 18
+  },
+  {
+    "all_integer_ranks_from": 76,
+    "bernstein_leaves": 4391,
+    "first_heights": [
+      3,
+      19
+    ],
+    "low_node_signs": 89488,
+    "low_rank_range": [
+      20,
+      75
+    ],
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 1292,
+    "positive_low_nodes": 1316,
+    "second_height": 19
+  },
+  {
+    "all_integer_ranks_from": 80,
+    "bernstein_leaves": 4973,
+    "first_heights": [
+      3,
+      20
+    ],
+    "low_node_signs": 105120,
+    "low_rank_range": [
+      21,
+      79
+    ],
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 1440,
+    "positive_low_nodes": 1460,
+    "second_height": 20
+  },
+  {
+    "all_integer_ranks_from": 84,
+    "bernstein_leaves": 5627,
+    "centered_signs": 19,
+    "first_heights": [
+      3,
+      21
+    ],
+    "low_node_signs": 122512,
+    "low_rank_range": [
+      22,
+      83
+    ],
+    "maximum_exact_jacobi_bisections": 0,
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 1596,
+    "positive_low_nodes": 1612,
+    "second_height": 21
+  },
+  {
+    "all_integer_ranks_from": 88,
+    "bernstein_leaves": 6546,
+    "centered_signs": 247,
+    "first_heights": [
+      3,
+      22
+    ],
+    "low_node_signs": 141680,
+    "low_rank_range": [
+      23,
+      87
+    ],
+    "maximum_exact_jacobi_bisections": 0,
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 1760,
+    "positive_low_nodes": 1771,
+    "second_height": 22
+  },
+  {
+    "all_integer_ranks_from": 92,
+    "bernstein_leaves": 7059,
+    "centered_signs": 1480,
+    "first_heights": [
+      3,
+      23
+    ],
+    "low_node_signs": 162792,
+    "low_rank_range": [
+      24,
+      91
+    ],
+    "maximum_exact_jacobi_bisections": 0,
+    "maximum_subdivision_depth": 2,
+    "newton_polynomials": 1932,
+    "positive_low_nodes": 1938,
+    "second_height": 23
+  },
+  {
+    "all_integer_ranks_from": 96,
+    "bernstein_leaves": 8335,
+    "centered_signs": 19616,
+    "first_heights": [
+      3,
+      24
+    ],
+    "low_node_signs": 185856,
+    "low_rank_range": [
+      25,
+      95
+    ],
+    "maximum_exact_jacobi_bisections": 0,
+    "maximum_subdivision_depth": 3,
+    "newton_polynomials": 2112,
+    "positive_low_nodes": 2112,
+    "second_height": 24
+  },
+  {
+    "all_integer_ranks_from": 100,
+    "bernstein_leaves": 9165,
+    "centered_signs": 50236,
+    "first_heights": [
+      3,
+      25
+    ],
+    "low_node_signs": 211048,
+    "low_rank_range": [
+      26,
+      99
+    ],
+    "maximum_exact_jacobi_bisections": 0,
+    "maximum_subdivision_depth": 3,
+    "newton_polynomials": 2300,
+    "positive_low_nodes": 2294,
+    "second_height": 25
+  }
+]

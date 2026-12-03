@@ -1,0 +1,5 @@
+kanako_before {"available": 7071809536, "swap_free": 233472, "memory_stall_10s": 0.0, "disk_free": 3257466253312}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+fourth terminal dL lower [0.2965036291084848964298954126 +/- 4.33e-29]
+three terminal sections; X panels 1664 signed lower slacks [([0.001223652591768205940873586156 +/- 3.64e-31], 16, 0, 1, 3), ([0.02475724600172335000872182592 +/- 2.96e-31], 16, 2, 1, 3)]
+peak_bytes 43630592

@@ -1,0 +1,32 @@
+[
+  {
+    "index": 1,
+    "panels": 246,
+    "panels_per_unit": 64,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4193864,
+      805203456
+    ]
+  },
+  {
+    "index": 2,
+    "panels": 449,
+    "panels_per_unit": 64,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4193908,
+      805206528
+    ]
+  },
+  {
+    "index": 3,
+    "panels": 652,
+    "panels_per_unit": 64,
+    "fixed_point_denominator": 1048576,
+    "minimum_vertex_slack": [
+      4191496,
+      805206528
+    ]
+  }
+]

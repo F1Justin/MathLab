@@ -1,0 +1,269 @@
+{
+  "depth": 13,
+  "node": 2,
+  "relative_tail_upper": "854296875/61431607164928",
+  "large_gap": 8,
+  "d_interval": [
+    "47",
+    "197/4"
+  ],
+  "direct_count_controls": [
+    [
+      8,
+      3,
+      3
+    ],
+    [
+      9,
+      4,
+      7
+    ]
+  ],
+  "jacobi_interval_tests": [
+    true,
+    true
+  ],
+  "results": [
+    {
+      "floors": [
+        8,
+        0,
+        0
+      ],
+      "rank_floor": 12,
+      "coefficients": 4407,
+      "failing": 0,
+      "strict_origin": true,
+      "strict_x": true,
+      "strict_y": true,
+      "examples": [],
+      "worst_ratio": null,
+      "worst_newton": null,
+      "mask": "empty",
+      "axis": "x",
+      "proved_at_actual_nodes": true,
+      "actual_rank_floor": 20
+    },
+    {
+      "floors": [
+        0,
+        8,
+        0
+      ],
+      "rank_floor": 12,
+      "coefficients": 4407,
+      "failing": 0,
+      "strict_origin": true,
+      "strict_x": true,
+      "strict_y": true,
+      "examples": [],
+      "worst_ratio": null,
+      "worst_newton": null,
+      "mask": "empty",
+      "axis": "y",
+      "proved_at_actual_nodes": true,
+      "actual_rank_floor": 20
+    },
+    {
+      "floors": [
+        0,
+        0,
+        8
+      ],
+      "rank_floor": 12,
+      "coefficients": 4407,
+      "failing": 0,
+      "strict_origin": true,
+      "strict_x": true,
+      "strict_y": true,
+      "examples": [],
+      "worst_ratio": null,
+      "worst_newton": null,
+      "mask": "empty",
+      "axis": "z",
+      "proved_at_actual_nodes": true,
+      "actual_rank_floor": 20
+    },
+    {
+      "floors": [
+        8,
+        0,
+        0
+      ],
+      "rank_floor": 12,
+      "coefficients": 4030,
+      "failing": 0,
+      "strict_origin": true,
+      "strict_x": true,
+      "strict_y": true,
+      "examples": [],
+      "worst_ratio": null,
+      "worst_newton": null,
+      "mask": "one",
+      "axis": "x",
+      "proved_at_actual_nodes": true,
+      "actual_rank_floor": 20
+    },
+    {
+      "floors": [
+        0,
+        8,
+        0
+      ],
+      "rank_floor": 12,
+      "coefficients": 4030,
+      "failing": 0,
+      "strict_origin": true,
+      "strict_x": true,
+      "strict_y": true,
+      "examples": [],
+      "worst_ratio": null,
+      "worst_newton": null,
+      "mask": "one",
+      "axis": "y",
+      "proved_at_actual_nodes": true,
+      "actual_rank_floor": 20
+    },
+    {
+      "floors": [
+        0,
+        0,
+        8
+      ],
+      "rank_floor": 12,
+      "coefficients": 4030,
+      "failing": 0,
+      "strict_origin": true,
+      "strict_x": true,
+      "strict_y": true,
+      "examples": [],
+      "worst_ratio": null,
+      "worst_newton": null,
+      "mask": "one",
+      "axis": "z",
+      "proved_at_actual_nodes": true,
+      "actual_rank_floor": 20
+    },
+    {
+      "floors": [
+        8,
+        0,
+        0
+      ],
+      "rank_floor": 12,
+      "coefficients": 4030,
+      "failing": 0,
+      "strict_origin": true,
+      "strict_x": true,
+      "strict_y": true,
+      "examples": [],
+      "worst_ratio": null,
+      "worst_newton": null,
+      "mask": "two",
+      "axis": "x",
+      "proved_at_actual_nodes": true,
+      "actual_rank_floor": 20
+    },
+    {
+      "floors": [
+        0,
+        8,
+        0
+      ],
+      "rank_floor": 12,
+      "coefficients": 4030,
+      "failing": 0,
+      "strict_origin": true,
+      "strict_x": true,
+      "strict_y": true,
+      "examples": [],
+      "worst_ratio": null,
+      "worst_newton": null,
+      "mask": "two",
+      "axis": "y",
+      "proved_at_actual_nodes": true,
+      "actual_rank_floor": 20
+    },
+    {
+      "floors": [
+        0,
+        0,
+        8
+      ],
+      "rank_floor": 12,
+      "coefficients": 4030,
+      "failing": 0,
+      "strict_origin": true,
+      "strict_x": true,
+      "strict_y": true,
+      "examples": [],
+      "worst_ratio": null,
+      "worst_newton": null,
+      "mask": "two",
+      "axis": "z",
+      "proved_at_actual_nodes": true,
+      "actual_rank_floor": 20
+    },
+    {
+      "floors": [
+        8,
+        0,
+        0
+      ],
+      "rank_floor": 12,
+      "coefficients": 4030,
+      "failing": 0,
+      "strict_origin": true,
+      "strict_x": true,
+      "strict_y": true,
+      "examples": [],
+      "worst_ratio": null,
+      "worst_newton": null,
+      "mask": "twelve",
+      "axis": "x",
+      "proved_at_actual_nodes": true,
+      "actual_rank_floor": 20
+    },
+    {
+      "floors": [
+        0,
+        8,
+        0
+      ],
+      "rank_floor": 12,
+      "coefficients": 4030,
+      "failing": 0,
+      "strict_origin": true,
+      "strict_x": true,
+      "strict_y": true,
+      "examples": [],
+      "worst_ratio": null,
+      "worst_newton": null,
+      "mask": "twelve",
+      "axis": "y",
+      "proved_at_actual_nodes": true,
+      "actual_rank_floor": 20
+    },
+    {
+      "floors": [
+        0,
+        0,
+        8
+      ],
+      "rank_floor": 12,
+      "coefficients": 4004,
+      "failing": 0,
+      "strict_origin": false,
+      "strict_x": true,
+      "strict_y": true,
+      "examples": [],
+      "worst_ratio": null,
+      "worst_newton": null,
+      "mask": "twelve",
+      "axis": "z",
+      "proved_at_actual_nodes": true,
+      "actual_rank_floor": 20
+    }
+  ],
+  "cgroup_peak_bytes": 27123712
+}

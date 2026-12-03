@@ -1,0 +1,546 @@
+{
+  "row": 15733,
+  "cutoff": 9,
+  "markers": [
+    {
+      "shape_interval": [
+        "1572551415118263011/250000000000000",
+        "1572551415123263011/250000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "1572551415120763011/250000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-617966747/1000000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 896,
+        "discarded_half_nodes": 7297,
+        "shift": 1711,
+        "center": -583,
+        "base_alias_upper": "[3.9553639818025645791909801195752728529726073570e-163 +/- 4.98e-210]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[-1.156e-7 +/- 2.51e-11]",
+          "[-3.0e-6 +/- 7.10e-8]",
+          "[-0.098 +/- 5.39e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.0008 +/- 3.18e-5]"
+      }
+    },
+    {
+      "shape_interval": [
+        "33049807359043093/5000000000000",
+        "33049807359143093/5000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "33049807359093093/5000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-649792721/1000000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 864,
+        "discarded_half_nodes": 7329,
+        "shift": 1726,
+        "center": -840,
+        "base_alias_upper": "[1.0765502181108109795109159616867376028738140598e-141 +/- 1.96e-188]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[2.0809e-6 +/- 2.70e-11]",
+          "[0.0035004 +/- 4.95e-8]",
+          "[155.287 +/- 5.60e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.03792 +/- 2.96e-6]"
+      }
+    },
+    {
+      "shape_interval": [
+        "6694051495542436213/1000000000000000",
+        "6694051495562436213/1000000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "6694051495552436213/1000000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-652903569/1000000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 864,
+        "discarded_half_nodes": 7329,
+        "shift": 1726,
+        "center": -829,
+        "base_alias_upper": "[1.7710508045908072415340394139035195058370892511e-141 +/- 3.76e-188]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[4.2271e-6 +/- 7.19e-11]",
+          "[-0.0090178 +/- 8.89e-8]",
+          "[355.054 +/- 3.05e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.05418 +/- 5.16e-6]"
+      }
+    },
+    {
+      "shape_interval": [
+        "335566343889321519/50000000000000",
+        "335566343890321519/50000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "335566343889821519/50000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-319273793/500000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 880,
+        "discarded_half_nodes": 7313,
+        "shift": 1714,
+        "center": -735,
+        "base_alias_upper": "[1.2770651793163232585170910038303975973448242077e-156 +/- 4.34e-203]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[-3.8055e-6 +/- 5.54e-11]",
+          "[0.0001761 +/- 8.03e-8]",
+          "[-13.220 +/- 3.11e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.000617 +/- 9.45e-7]"
+      }
+    },
+    {
+      "shape_interval": [
+        "6731820944154441901/1000000000000000",
+        "6731820944174441901/1000000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "6731820944164441901/1000000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-624638413/1000000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 880,
+        "discarded_half_nodes": 7313,
+        "shift": 1703,
+        "center": -641,
+        "base_alias_upper": "[1.5095005296009842875677588791316207816818058691e-171 +/- 4.15e-219]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[9.00e-8 +/- 5.54e-11]",
+          "[-1.1e-5 +/- 2.05e-7]",
+          "[0.387 +/- 4.35e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.004 +/- 5.41e-4]"
+      }
+    },
+    {
+      "shape_interval": [
+        "1686613962087031857/250000000000000",
+        "1686613962092031857/250000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "1686613962089531857/250000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-40008987/62500000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 880,
+        "discarded_half_nodes": 7313,
+        "shift": 1714,
+        "center": -730,
+        "base_alias_upper": "[4.7274727000415881708091300568641364787200407571e-156 +/- 3.86e-203]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[-5.9221e-6 +/- 7.59e-11]",
+          "[-0.000407 +/- 1.17e-7]",
+          "[-24.250 +/- 7.32e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.001153 +/- 8.48e-7]"
+      }
+    },
+    {
+      "shape_interval": [
+        "846314307447131031/125000000000000",
+        "846314307449631031/125000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "846314307448381031/125000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-322126811/500000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 880,
+        "discarded_half_nodes": 7313,
+        "shift": 1717,
+        "center": -829,
+        "base_alias_upper": "[7.0499106715157406542691089378338976206625653595e-153 +/- 9.01e-201]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[-6.434e-7 +/- 4.93e-11]",
+          "[0.0026142 +/- 9.38e-8]",
+          "[-41.224 +/- 6.02e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.2577 +/- 5.10e-5]"
+      }
+    },
+    {
+      "shape_interval": [
+        "6810268930782193249/1000000000000000",
+        "6810268930802193249/1000000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "6810268930792193249/1000000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-156921967/250000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 880,
+        "discarded_half_nodes": 7313,
+        "shift": 1704,
+        "center": -736,
+        "base_alias_upper": "[2.7763073885175951128777606061922094543720809087e-171 +/- 2.03e-218]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[5.74e-8 +/- 2.81e-11]",
+          "[-1.01e-5 +/- 7.76e-8]",
+          "[0.321 +/- 6.21e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.0055 +/- 6.95e-5]"
+      }
+    },
+    {
+      "shape_interval": [
+        "693248996541869217/100000000000000",
+        "693248996543869217/100000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "693248996542869217/100000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-79568449/125000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 880,
+        "discarded_half_nodes": 7313,
+        "shift": 1707,
+        "center": -716,
+        "base_alias_upper": "[6.5836948210210243864027527724168690674898242726e-166 +/- 2.49e-213]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[3.657e-7 +/- 3.43e-11]",
+          "[-7.1e-5 +/- 4.58e-7]",
+          "[4.166 +/- 5.53e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.0033 +/- 3.39e-5]"
+      }
+    },
+    {
+      "shape_interval": [
+        "1393641793938415079/200000000000000",
+        "1393641793942415079/200000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "1393641793940415079/200000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-319081641/500000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 880,
+        "discarded_half_nodes": 7313,
+        "shift": 1707,
+        "center": -712,
+        "base_alias_upper": "[3.0844843948055463633664593146552585902242967621e-165 +/- 1.07e-212]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[4.889e-7 +/- 8.27e-11]",
+          "[0.000106 +/- 5.68e-7]",
+          "[8.244 +/- 5.47e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.0028 +/- 4.21e-5]"
+      }
+    },
+    {
+      "shape_interval": [
+        "3493510659343209277/500000000000000",
+        "3493510659353209277/500000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "3493510659348209277/500000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-311048133/500000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 880,
+        "discarded_half_nodes": 7313,
+        "shift": 1696,
+        "center": -621,
+        "base_alias_upper": "[1.6898033395394882639130461126933134328533507407e-182 +/- 1.46e-229]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[-1.5e-9 +/- 5.49e-11]",
+          "[-2.6e-6 +/- 7.98e-8]",
+          "[-0.024 +/- 3.75e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.2 +/- 0.0218]"
+      }
+    },
+    {
+      "shape_interval": [
+        "7031472054265572441/1000000000000000",
+        "7031472054285572441/1000000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "7031472054275572441/1000000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-627816051/1000000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 896,
+        "discarded_half_nodes": 7297,
+        "shift": 1699,
+        "center": -716,
+        "base_alias_upper": "[5.2054806223482829872075084644933873264405387820e-178 +/- 4.97e-225]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[-8.5e-9 +/- 2.60e-11]",
+          "[-4.3e-6 +/- 6.08e-8]",
+          "[-0.125 +/- 2.59e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.017 +/- 6.96e-4]"
+      }
+    },
+    {
+      "shape_interval": [
+        "707842658485728421/100000000000000",
+        "707842658487728421/100000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "707842658486728421/100000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-629287939/1000000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 880,
+        "discarded_half_nodes": 7313,
+        "shift": 1699,
+        "center": -711,
+        "base_alias_upper": "[6.6272973295669685401255551932426899218815006543e-178 +/- 2.67e-225]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[-8.9e-9 +/- 2.67e-11]",
+          "[-4.7e-6 +/- 5.76e-8]",
+          "[-0.161 +/- 4.68e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.016 +/- 8.15e-4]"
+      }
+    },
+    {
+      "shape_interval": [
+        "7081653616670915577/1000000000000000",
+        "7081653616690915577/1000000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "7081653616680915577/1000000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-501797/800000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 896,
+        "discarded_half_nodes": 7297,
+        "shift": 1697,
+        "center": -712,
+        "base_alias_upper": "[7.6294471457184970108227749693236044396063969061e-180 +/- 7.62e-229]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[-7.7e-9 +/- 5.97e-11]",
+          "[1.18e-5 +/- 8.12e-8]",
+          "[-0.148 +/- 4.36e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.12 +/- 4.73e-3]"
+      }
+    },
+    {
+      "shape_interval": [
+        "355874530764935083/50000000000000",
+        "355874530765935083/50000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "355874530765435083/50000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-628860747/1000000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 880,
+        "discarded_half_nodes": 7313,
+        "shift": 1698,
+        "center": -708,
+        "base_alias_upper": "[1.5572993682932369802266581462527753579627664775e-179 +/- 4.66e-226]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[-4.6e-9 +/- 1.73e-11]",
+          "[7.4e-6 +/- 5.85e-8]",
+          "[-0.109 +/- 3.31e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.11 +/- 1.71e-3]"
+      }
+    },
+    {
+      "shape_interval": [
+        "3564643268635136017/500000000000000",
+        "3564643268645136017/500000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "3564643268640136017/500000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-630724627/1000000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 880,
+        "discarded_half_nodes": 7313,
+        "shift": 1699,
+        "center": -705,
+        "base_alias_upper": "[5.6411330654485466049320196405349753058875885488e-178 +/- 4.36e-225]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[-7.4e-9 +/- 4.63e-11]",
+          "[-4.7e-6 +/- 7.27e-8]",
+          "[-0.185 +/- 4.23e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.016 +/- 4.43e-4]"
+      }
+    },
+    {
+      "shape_interval": [
+        "7152319056917770509/1000000000000000",
+        "7152319056937770509/1000000000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "7152319056927770509/1000000000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-630501851/1000000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 880,
+        "discarded_half_nodes": 7313,
+        "shift": 1698,
+        "center": -703,
+        "base_alias_upper": "[1.0441385508754047831964146830763025842169736840e-178 +/- 2.98e-225]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[-7.4e-9 +/- 3.24e-11]",
+          "[1.32e-5 +/- 8.89e-8]",
+          "[-0.233 +/- 1.94e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.10 +/- 1.73e-3]"
+      }
+    },
+    {
+      "shape_interval": [
+        "450970358544378769/62500000000000",
+        "450970358545628769/62500000000000"
+      ],
+      "laguerre_marker": {
+        "row": 15733,
+        "cutoff": 9,
+        "shape": "450970358545003769/62500000000000",
+        "shape_radius": "1/100000000",
+        "mark": "-158476623/250000000",
+        "radius": "212/25",
+        "outer": "7109/800",
+        "bits": 160,
+        "outer_bound": "harmonic real-part maximum",
+        "points": 16384,
+        "retained_half_nodes": 880,
+        "discarded_half_nodes": 7313,
+        "shift": 1699,
+        "center": -695,
+        "base_alias_upper": "[4.5886892044056999979992094007902979708427093833e-177 +/- 4.58e-224]",
+        "discard_base": "2^-84",
+        "centered_values": [
+          "[-3.6e-9 +/- 6.21e-11]",
+          "[1.8e-5 +/- 5.25e-7]",
+          "[-0.552 +/- 2.15e-4]"
+        ],
+        "centered_laguerre_ratio": "[0.15 +/- 5.37e-3]"
+      }
+    }
+  ]
+}

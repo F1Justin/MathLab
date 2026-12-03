@@ -1,0 +1,14 @@
+{
+  "row": 18421,
+  "threshold": 9,
+  "inverse_shape": 0,
+  "dyadic_original_row_probes": 2045,
+  "simple_negative_roots": 2046,
+  "proposal_Graeffe_stage": 10,
+  "precision_bits": 6800,
+  "all_real_for_kappa_at_least_2_to_power": 3252,
+  "last_worst_dyadic_probe": [
+    70277622509696434,
+    -57
+  ]
+}

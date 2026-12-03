@@ -1,0 +1,9 @@
+kanako_before {"available": 6627094528, "swap_free": 126976, "memory_stall_10s": 0.0, "disk_free": 3256711221248}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+all seven exact Bessel bounds at 1, 3.5, 5, 6.5, 9, 10 verified
+two-cell obstruction: five rational Bessel brackets; positive margin 76091404339/48000000000000
+{"floor": 124, "margin_denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376", "max_depth": 3, "minimum_scaled_margin": "641673861186762155689808073744476042760839491562655026528439548508881095470928743811392", "mixed_signs": 410872, "newton_coefficients": 3596, "positive_leaves": 15166, "positive_nodes": 3542, "second": 31}
+{"floor": 128, "margin_denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376", "max_depth": 3, "minimum_scaled_margin": "605999470117706089541227475004547206283432914454935634956440501746611105893260185342976", "mixed_signs": 453120, "newton_coefficients": 3840, "positive_leaves": 16484, "positive_nodes": 3776, "second": 32}
+{"absolute_node_derivative_lower": "3543024129851/164926744166400", "cells": 1850, "floor_denominator": 16777216, "grid": 32, "lower_cells": [[70, 463], [70, 463], [70, 463]], "lower_numerators": [147372, 144110, 147372]}
+{"floor": 132, "margin_denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376", "max_depth": 3, "minimum_scaled_margin": "587142504879723041336459290015384917878240621084161944519754036755494155276798805925764", "mixed_signs": 498232, "newton_coefficients": 4092, "positive_leaves": 17828, "positive_nodes": 4018, "second": 33}
+peak_bytes 54882304

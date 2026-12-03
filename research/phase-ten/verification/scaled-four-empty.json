@@ -1,0 +1,21 @@
+{
+  "group": 0,
+  "frequency_bound": 4,
+  "spectral_interval": [
+    "9",
+    "16"
+  ],
+  "cutoff": 23,
+  "gap_degree": 49,
+  "height_floor": 26,
+  "gap_floors": [
+    0,
+    0
+  ],
+  "newton_columns": 1272,
+  "negative_before": 0,
+  "negative_after": 0,
+  "examples": [],
+  "proved": true,
+  "cgroup_peak_bytes": 27013120
+}

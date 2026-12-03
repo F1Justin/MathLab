@@ -1,0 +1,264 @@
+{
+  "results": [
+    {
+      "deficit": 0,
+      "degrees": [
+        2,
+        5
+      ],
+      "results": [
+        {
+          "mask": "empty",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "one",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "two",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "twelve",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        }
+      ]
+    },
+    {
+      "deficit": 1,
+      "degrees": [
+        3,
+        5
+      ],
+      "results": [
+        {
+          "mask": "empty",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "one",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "two",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "twelve",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        }
+      ]
+    },
+    {
+      "deficit": 2,
+      "degrees": [
+        4,
+        5
+      ],
+      "results": [
+        {
+          "mask": "empty",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "one",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "two",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "twelve",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        }
+      ]
+    },
+    {
+      "deficit": 3,
+      "degrees": [
+        5,
+        5
+      ],
+      "results": [
+        {
+          "mask": "empty",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "one",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "two",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "twelve",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        }
+      ]
+    },
+    {
+      "deficit": 4,
+      "degrees": [
+        6,
+        5
+      ],
+      "results": [
+        {
+          "mask": "empty",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "one",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "two",
+          "proved": true,
+          "patches": 2,
+          "depth": 1,
+          "raw_minimum": "-7/120"
+        },
+        {
+          "mask": "twelve",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        }
+      ]
+    },
+    {
+      "deficit": 5,
+      "degrees": [
+        7,
+        5
+      ],
+      "results": [
+        {
+          "mask": "empty",
+          "proved": true,
+          "patches": 1,
+          "depth": 0,
+          "raw_minimum": "0"
+        },
+        {
+          "mask": "one",
+          "proved": true,
+          "patches": 2,
+          "depth": 1,
+          "raw_minimum": "-163/3360"
+        },
+        {
+          "mask": "two",
+          "proved": true,
+          "patches": 2,
+          "depth": 1,
+          "raw_minimum": "-859/840"
+        },
+        {
+          "mask": "twelve",
+          "proved": true,
+          "patches": 2,
+          "depth": 1,
+          "raw_minimum": "-67/210"
+        }
+      ]
+    },
+    {
+      "deficit": 6,
+      "degrees": [
+        8,
+        5
+      ],
+      "results": [
+        {
+          "mask": "empty",
+          "proved": true,
+          "patches": 2,
+          "depth": 1,
+          "raw_minimum": "-161/32"
+        },
+        {
+          "mask": "one",
+          "proved": true,
+          "patches": 2,
+          "depth": 1,
+          "raw_minimum": "-161/32"
+        },
+        {
+          "mask": "two",
+          "proved": true,
+          "patches": 2,
+          "depth": 1,
+          "raw_minimum": "-161/32"
+        },
+        {
+          "mask": "twelve",
+          "proved": true,
+          "patches": 2,
+          "depth": 1,
+          "raw_minimum": "-161/32"
+        }
+      ]
+    }
+  ],
+  "peak_bytes": 13139968
+}

@@ -1,0 +1,316 @@
+{
+  "reciprocal_shape_from": 0,
+  "rows": 44,
+  "maximum_subdivision_depth": 0,
+  "maximum_discriminant_degree": 34,
+  "results": [
+    {
+      "n": 4,
+      "j": 2,
+      "degree": 4,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 5,
+      "j": 2,
+      "degree": 6,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 6,
+      "j": 3,
+      "degree": 6,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 7,
+      "j": 3,
+      "degree": 8,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 8,
+      "j": 3,
+      "degree": 10,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 8,
+      "j": 4,
+      "degree": 8,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 9,
+      "j": 4,
+      "degree": 10,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 10,
+      "j": 4,
+      "degree": 12,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 11,
+      "j": 4,
+      "degree": 14,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 10,
+      "j": 5,
+      "degree": 10,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 11,
+      "j": 5,
+      "degree": 12,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 12,
+      "j": 5,
+      "degree": 14,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 13,
+      "j": 5,
+      "degree": 16,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 14,
+      "j": 5,
+      "degree": 18,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 12,
+      "j": 6,
+      "degree": 12,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 13,
+      "j": 6,
+      "degree": 14,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 14,
+      "j": 6,
+      "degree": 16,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 15,
+      "j": 6,
+      "degree": 18,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 16,
+      "j": 6,
+      "degree": 20,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 17,
+      "j": 6,
+      "degree": 22,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 14,
+      "j": 7,
+      "degree": 14,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 15,
+      "j": 7,
+      "degree": 16,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 16,
+      "j": 7,
+      "degree": 18,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 17,
+      "j": 7,
+      "degree": 20,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 18,
+      "j": 7,
+      "degree": 22,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 19,
+      "j": 7,
+      "degree": 24,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 20,
+      "j": 7,
+      "degree": 26,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 16,
+      "j": 8,
+      "degree": 16,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 17,
+      "j": 8,
+      "degree": 18,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 18,
+      "j": 8,
+      "degree": 20,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 19,
+      "j": 8,
+      "degree": 22,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 20,
+      "j": 8,
+      "degree": 24,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 21,
+      "j": 8,
+      "degree": 26,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 22,
+      "j": 8,
+      "degree": 28,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 23,
+      "j": 8,
+      "degree": 30,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 18,
+      "j": 9,
+      "degree": 18,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 19,
+      "j": 9,
+      "degree": 20,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 20,
+      "j": 9,
+      "degree": 22,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 21,
+      "j": 9,
+      "degree": 24,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 22,
+      "j": 9,
+      "degree": 26,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 23,
+      "j": 9,
+      "degree": 28,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 24,
+      "j": 9,
+      "degree": 30,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 25,
+      "j": 9,
+      "degree": 32,
+      "leaves": 1,
+      "depth": 0
+    },
+    {
+      "n": 26,
+      "j": 9,
+      "degree": 34,
+      "leaves": 1,
+      "depth": 0
+    }
+  ]
+}

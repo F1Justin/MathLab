@@ -1,0 +1,52 @@
+{
+  "source_file": "panic-full-2026-12-01-191511.0002.panic",
+  "report_timestamp": "2026-12-01 19:15:11.00 +0800",
+  "source_sha256": "1ae5c02a560caedc9780297355b1999ff6417153e4d7cc5123c3ee88e9bc142a",
+  "watchdog_summary": "watchdog timeout: no checkins from watchdogd in 91 seconds (1026 total checkins since monitoring last enabled)",
+  "compressor": "Compressor Info: 20% of compressed pages limit (OK) and 81% of segments limit (OK) with 15 swapfiles and LOW swap space",
+  "reported_free_bytes": 67321856,
+  "largest_lean_processes": [
+    {
+      "rss_bytes": 14268744312,
+      "ancestry": [
+        {
+          "pid": 68831,
+          "name": "lean"
+        },
+        {
+          "pid": 68808,
+          "name": "time"
+        },
+        {
+          "pid": 60104,
+          "name": "codex"
+        },
+        {
+          "pid": 60093,
+          "name": "Codex (Aperitif)"
+        }
+      ]
+    },
+    {
+      "rss_bytes": 7803119840,
+      "ancestry": [
+        {
+          "pid": 71051,
+          "name": "lean"
+        },
+        {
+          "pid": 71036,
+          "name": "time"
+        },
+        {
+          "pid": 60104,
+          "name": "codex"
+        },
+        {
+          "pid": 60093,
+          "name": "Codex (Aperitif)"
+        }
+      ]
+    }
+  ]
+}

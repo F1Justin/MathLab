@@ -1,0 +1,190 @@
+{
+  "mesh": 16,
+  "angular_intervals": 12,
+  "total_sites": 1055340,
+  "minimum_times_billion": 250698938,
+  "slices": [
+    {
+      "index": 0,
+      "lower_times_billion": 250698938,
+      "mesh": 16,
+      "numerator_pair": [
+        13,
+        48
+      ],
+      "passed": true,
+      "sites": 81180,
+      "slices": 12
+    },
+    {
+      "index": 1,
+      "lower_times_billion": 254651287,
+      "mesh": 16,
+      "numerator_pair": [
+        13,
+        48
+      ],
+      "passed": true,
+      "sites": 81180,
+      "slices": 12
+    },
+    {
+      "index": 2,
+      "lower_times_billion": 258541013,
+      "mesh": 16,
+      "numerator_pair": [
+        13,
+        48
+      ],
+      "passed": true,
+      "sites": 81180,
+      "slices": 12
+    },
+    {
+      "index": 3,
+      "lower_times_billion": 262367264,
+      "mesh": 16,
+      "numerator_pair": [
+        13,
+        48
+      ],
+      "passed": true,
+      "sites": 81180,
+      "slices": 12
+    },
+    {
+      "index": 4,
+      "lower_times_billion": 266129373,
+      "mesh": 16,
+      "numerator_pair": [
+        13,
+        48
+      ],
+      "passed": true,
+      "sites": 81180,
+      "slices": 12
+    },
+    {
+      "index": 5,
+      "lower_times_billion": 269826508,
+      "mesh": 16,
+      "numerator_pair": [
+        13,
+        48
+      ],
+      "passed": true,
+      "sites": 81180,
+      "slices": 12
+    },
+    {
+      "index": 6,
+      "lower_times_billion": 273457925,
+      "mesh": 16,
+      "numerator_pair": [
+        13,
+        48
+      ],
+      "passed": true,
+      "sites": 81180,
+      "slices": 12
+    },
+    {
+      "index": 7,
+      "lower_times_billion": 277022774,
+      "mesh": 16,
+      "numerator_pair": [
+        13,
+        48
+      ],
+      "passed": true,
+      "sites": 81180,
+      "slices": 12
+    },
+    {
+      "index": 8,
+      "lower_times_billion": 280520296,
+      "mesh": 16,
+      "numerator_pair": [
+        13,
+        48
+      ],
+      "passed": true,
+      "sites": 81180,
+      "slices": 12
+    },
+    {
+      "index": 9,
+      "lower_times_billion": 283949712,
+      "mesh": 16,
+      "numerator_pair": [
+        13,
+        48
+      ],
+      "passed": true,
+      "sites": 81180,
+      "slices": 12
+    },
+    {
+      "index": 10,
+      "lower_times_billion": 287310230,
+      "mesh": 16,
+      "numerator_pair": [
+        13,
+        48
+      ],
+      "passed": true,
+      "sites": 81180,
+      "slices": 12
+    },
+    {
+      "index": 11,
+      "lower_times_billion": 290600995,
+      "mesh": 16,
+      "numerator_pair": [
+        13,
+        48
+      ],
+      "passed": true,
+      "sites": 81180,
+      "slices": 12
+    },
+    {
+      "index": 12,
+      "lower_times_billion": 293821256,
+      "mesh": 16,
+      "numerator_pair": [
+        13,
+        48
+      ],
+      "passed": true,
+      "sites": 81180,
+      "slices": 12
+    }
+  ],
+  "runs": [
+    {
+      "chunk": "ten-angular-m16-i0-11.log",
+      "sha256": "1c536e9653edc3e23e1ed3140ec2755db45c8919c08b9284976ad4b3e89598ae",
+      "enforced": {
+        "memory.max": "2147483648",
+        "memory.high": "1610612736",
+        "memory.swap.max": "0",
+        "cpu.max": "100000 100000",
+        "pids.max": "32"
+      },
+      "peak_bytes": 23691264
+    },
+    {
+      "chunk": "ten-angular-m16-i12.log",
+      "sha256": "788643b6f5e25a927a656d16dc90b0d7c712c1c78c1e1e5924944a70ee740a0d",
+      "enforced": {
+        "memory.max": "2147483648",
+        "memory.high": "1610612736",
+        "memory.swap.max": "0",
+        "cpu.max": "100000 100000",
+        "pids.max": "32"
+      },
+      "peak_bytes": 42668032
+    }
+  ]
+}

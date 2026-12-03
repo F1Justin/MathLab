@@ -1,0 +1,6 @@
+kanako_before {"available": 8408330240, "swap_free": 131072, "memory_stall_10s": 0.06, "disk_free": 3258204925952}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"band": "32-48", "minima": [{"degree": 1, "value": "223301/671744", "interval": [26, 41]}, {"degree": 2, "value": "824481/305143808", "interval": [186, 193]}], "batches": 11}
+{"band": "48-60", "minima": [{"degree": 1, "value": "29041/75776", "interval": [26, 37]}, {"degree": 2, "value": "13164885/8826978304", "interval": [362, 367]}], "batches": 29}
+{"band": "60-63", "minima": [{"degree": 1, "value": "1234651/2424832", "interval": [26, 37]}, {"degree": 2, "value": "35956807/34542452736", "interval": [718, 726]}], "batches": 67}
+peak_bytes 12775424

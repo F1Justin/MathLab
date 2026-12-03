@@ -1,0 +1,7 @@
+kanako_before {"available": 7960633344, "swap_free": 20480, "memory_stall_10s": 0.0, "disk_free": 3257780043776}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+angle-frequency tasks 4204 refined spectral tasks 0 first unproved or endpoint 1207
+origin, first, second, two-short, empty prefix [(629486, (44, 46, 1144, 26)), (127667, (44, 46, 1144, 26)), (217212, (44, 46, 1144, 26)), (185572, (46, 48, 1196, 26)), (1509440, (16, 16, 1148, 72))]
+first failed task None units 1048576 134217728
+peak_bytes 70537216
+exit_code 0

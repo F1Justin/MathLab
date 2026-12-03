@@ -1,0 +1,22 @@
+kanako_before {"available": 8031842304, "swap_free": 0, "memory_stall_10s": 0.0, "disk_free": 3257796120576}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{
+  "product_gap": "1/12500",
+  "positive_phase_subintervals": 448,
+  "phase_squared_margin_lower": "9064327/1000000000000",
+  "odd_sample_squared_norm_upper": {
+    "1": "447063641361/500000000000",
+    "3": "280593087147/500000000000",
+    "5": "269305174933/500000000000"
+  },
+  "odd_error_bounds": {
+    "1": "21/1000",
+    "3": "83/5000",
+    "5": "161/10000"
+  },
+  "combined_squared_norm_upper": "212788701753/1000000000000",
+  "intercept_upper": "-453754299/40000000000",
+  "kernel_supremum_bound": "1215167794669/1000000000000",
+  "integral_upper": "-523336697/500000000000"
+}
+peak_bytes 17436672

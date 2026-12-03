@@ -1,0 +1,82 @@
+{
+  "mesh": 256,
+  "initial_strips": 1,
+  "precision": 96,
+  "nodes": [
+    {
+      "certified_margin": "[0.1069163580641669625199620986 +/- 4.51e-29]",
+      "index": 2,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.09827109566447560352467972908 +/- 1.59e-30]",
+      "index": 3,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.09042125769473920090986111075 +/- 3.86e-30]",
+      "index": 4,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.08435898903995376629947234156 +/- 2.05e-30]",
+      "index": 5,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.08080023138404540422115080170 +/- 4.16e-30]",
+      "index": 6,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.07967563616166003144251578864 +/- 4.26e-30]",
+      "index": 7,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.08111925996451412665451192204 +/- 1.32e-30]",
+      "index": 8,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.08322863545864733529161699293 +/- 3.84e-30]",
+      "index": 9,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.08477922978136789973444787753 +/- 3.45e-30]",
+      "index": 10,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.08687369394785682382607460652 +/- 4.59e-30]",
+      "index": 11,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.08684414286083898342600089847 +/- 1.51e-30]",
+      "index": 12,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.08720042692465186311966455068 +/- 4.11e-30]",
+      "index": 13,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.08598510761878441935799150127 +/- 3.85e-30]",
+      "index": 14,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.08476863483404148144004373729 +/- 1.22e-30]",
+      "index": 15,
+      "parameter_strips": 1
+    },
+    {
+      "certified_margin": "[0.08401293565971703521823685461 +/- 3.90e-30]",
+      "index": 16,
+      "parameter_strips": 1
+    }
+  ]
+}

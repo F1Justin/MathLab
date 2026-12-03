@@ -1,0 +1,20 @@
+{
+  "tape": "turan-separators.gz",
+  "sha256_on_kanako_and_mac": "38805e3f7fca59b3b9e3f382e22705b1262adbc6102e44ac7069b514ae420379",
+  "input": "Hexadecimal binary64 dyadics from certified left endpoints of ordinary row roots",
+  "acceptance": "Ordered dyadics, exact row degrees and constants, and outward-rounded signs of exact integer A, B and F at each supplied point",
+  "worker": "kanako",
+  "cpu_quota_cores": 1,
+  "memory_limit_bytes": 2147483648,
+  "swap_limit_bytes": 0,
+  "generation": [
+    {"first": 7, "last": 512, "strength": 1, "ordinary_root_separators": 32637},
+    {"first": 513, "last": 2005, "strength": 1, "ordinary_root_separators": 469362}
+  ],
+  "replay": [
+    {"first": 7, "last": 512, "strength": 1, "ordinary_root_separators": 32637},
+    {"first": 10, "last": 512, "strength": 10, "ordinary_root_separators": 32632},
+    {"first": 513, "last": 2005, "strength": 10, "ordinary_root_separators": 469362}
+  ],
+  "analytic_start_row": 2006
+}

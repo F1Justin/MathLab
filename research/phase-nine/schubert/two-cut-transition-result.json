@@ -1,0 +1,14 @@
+{
+  "centers": 296065,
+  "mesh": 32,
+  "minimum_at_numerators": [
+    32,
+    64
+  ],
+  "minimum_lower_bound": "[0.2207587942848287999328032292 +/- 3.61e-29]",
+  "precision": 96,
+  "triangle": [
+    1,
+    25
+  ]
+}

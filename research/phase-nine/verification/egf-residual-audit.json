@@ -1,0 +1,28 @@
+{
+  "row": 18420,
+  "mark": [
+    -60293,
+    125000
+  ],
+  "slope_terms_summed": 96,
+  "slope_blocks": 79,
+  "amplification_power": 6839,
+  "first_certified_small_18_power_term": 1545,
+  "long_norm_upper": 4411,
+  "integer_product_spot_indices": [
+    9,
+    512,
+    9210,
+    18419,
+    18420
+  ],
+  "uniform_residual_numerator_bits": 7715,
+  "common_jet_denominator_exponent": 11450,
+  "relative_jet_accuracy_lower_bits": [
+    174,
+    175,
+    182
+  ],
+  "p_and_h_negative": true,
+  "ratio_upper_millionths": 38162
+}

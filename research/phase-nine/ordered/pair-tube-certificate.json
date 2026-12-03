@@ -1,0 +1,22 @@
+{
+  "row": 18420,
+  "threshold": 9,
+  "x": "20000000/kappa in [0,9]",
+  "moving_mark_center": "-482341158783/1000000000000 - 371/1000/10000 * x",
+  "scaled_mark_radius": "3/2",
+  "mark_radius": "3/20000",
+  "nodes": 131072,
+  "retained_upper_half_nodes": 3148,
+  "x_samples": 136,
+  "x_interpolation_degree": 15,
+  "mark_taylor_degree": 22,
+  "number_of_x_boxes": 144,
+  "dyadic_bits": 144,
+  "Rouche_ratio_upper": "0.4400154023",
+  "negative_second_derivative_magnitude_lower": "0.000033029847",
+  "max_value_upper_on_0_to_8": "-0.000003285480",
+  "critical_point_abs_scaled_upper_on_8_to_9": "0.0852157417",
+  "maximizer_value_x_speed_lower_on_8_to_9": "0.000031434311",
+  "root_count_on_entire_tube": 2,
+  "multiplicities_included": true
+}

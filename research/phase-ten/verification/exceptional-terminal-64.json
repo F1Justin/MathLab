@@ -1,0 +1,41 @@
+{
+  "analytic_loss": "195/4096",
+  "denominator": 4294967296,
+  "mesh": 64,
+  "passed": true,
+  "spectral_interval": [
+    1,
+    64
+  ],
+  "worst": [
+    {
+      "X_index": 4075,
+      "floor": 603974568,
+      "x_index": 4072
+    },
+    {
+      "X_index": 4013,
+      "floor": 9107566133,
+      "x_index": 107
+    },
+    {
+      "X_index": 64,
+      "floor": 626373050,
+      "x_index": 0
+    }
+  ],
+  "peak_process_tree_bytes": 77778944,
+  "kanako_before": {
+    "available": 7980101632,
+    "swap_free": 65536,
+    "memory_stall_10s": 0,
+    "disk_free": 3257979314176
+  },
+  "enforced": {
+    "memory.max": "2147483648",
+    "memory.high": "1610612736",
+    "memory.swap.max": "0",
+    "cpu.max": "100000 100000",
+    "pids.max": "32"
+  }
+}

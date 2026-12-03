@@ -1,0 +1,8 @@
+kanako_before {"available": 7118090240, "swap_free": 28672, "memory_stall_10s": 0.0, "disk_free": 3257483845632}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+direct product determinant -2/347633 direct strict-tail determinant -322543/1318261040819850
+all 16 displayed strict-tail entries agree
+J1 fourth zero in (13.323, 13.324); all scalar enclosures verified
+common scaled triple-mask upper bound -1287/1000000
+fourth Bessel diagonal: 63 terminal panels; lower numerators 604955 1182797 over 1000000
+peak_bytes 13881344
