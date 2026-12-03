@@ -1,0 +1,51 @@
+{
+  "service": "Hexagon Mathematics Foundation",
+  "release_commit": "2eb35f3859e24f8f89d0f150066dd8766409fc65",
+  "anonymous_http_checked_utc": "2026-12-03T11:39:56+00:00",
+  "records": [
+    {
+      "title": "The real-rootedness threshold for set partitions counted by large blocks",
+      "identifier": "2611.01129",
+      "received_utc": "2026-12-03T11:31Z",
+      "version": 4,
+      "eventual_record": "https://hexagonmath.org/2611.01129v4",
+      "hexagon_package_sha256": "d5c35f99703e6599b0ac5db3b7e754869f1bd8a05bc137367c6014c4b3b65d1e",
+      "post_submission_compilation": "The PDF was compiled successfully.",
+      "public_state": "Awaiting moderator approval",
+      "public_http_status_at_check": 404
+    },
+    {
+      "title": "Weighted Schubert matroid Z-polynomials with one or two long columns",
+      "identifier": "2612.00305",
+      "received_utc": "2026-12-03T11:31Z",
+      "version": 1,
+      "eventual_record": "https://hexagonmath.org/2612.00305v1",
+      "hexagon_package_sha256": "353570880df120b72baccdbeef1b7bc1ba284815dc80373e79975f72873330d8",
+      "post_submission_compilation": "The PDF was compiled successfully.",
+      "public_state": "Awaiting moderator approval",
+      "public_http_status_at_check": 404
+    },
+    {
+      "title": "Real and nonreal zeros of Gamma-weighted set partitions",
+      "identifier": "2612.00306",
+      "version": 1,
+      "eventual_record": "https://hexagonmath.org/2612.00306v1",
+      "received_utc": "2026-12-03T11:35Z",
+      "hexagon_package_sha256": "989aa28855cfaea7379c6d89ddc4cec71a737b98d35d6be05035cac9e8c8f492",
+      "post_submission_compilation": "The PDF was compiled successfully.",
+      "public_state": "Awaiting moderator approval",
+      "public_http_status_at_check": 404
+    },
+    {
+      "title": "The even ramp factor in the Sidon window–table problem",
+      "identifier": "2612.00307",
+      "version": 1,
+      "eventual_record": "https://hexagonmath.org/2612.00307v1",
+      "received_utc": "2026-12-03T11:37Z",
+      "hexagon_package_sha256": "b20449d19d18ff868eec0f055fb29acb889ddac1bafbbd03344407ff35bbc1e6",
+      "post_submission_compilation": "The PDF was compiled successfully.",
+      "public_state": "Awaiting moderator approval",
+      "public_http_status_at_check": 404
+    }
+  ]
+}

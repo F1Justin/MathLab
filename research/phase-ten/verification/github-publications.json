@@ -1,0 +1,155 @@
+{
+  "checked_utc_date": "2026-12-03",
+  "research_commit": "5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8",
+  "paper_commit": "2eb35f3859e24f8f89d0f150066dd8766409fc65",
+  "kernel_commit": "86f811ff942271f620e01e80e89aeb11104ee037",
+  "releases": {
+    "gamma-large-blocks-v1.0.0": {
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/gamma-large-blocks-v1.0.0",
+      "id": 467647100,
+      "published": "2026-12-03T11:31:39Z",
+      "assets": {
+        "citation.bib": {
+          "size": 268,
+          "sha256": "3347e4fcda6cd4a431d0409a23d569a8b5ab563cccf93ebe789962fad1cd061b"
+        },
+        "gamma-large-blocks-proof-sources.zip": {
+          "size": 126033,
+          "sha256": "31b91c0369dced04d9337b3bca14ebf8814f27825e4129d092979d28a7e2ead5"
+        },
+        "gamma-large-blocks-proofs.pdf": {
+          "size": 875540,
+          "sha256": "a7b40316c4f9ea59077b1783bde4c64105f9836ae057166c581a5c1bdc02bc84"
+        },
+        "gamma-large-blocks-reproduction.zip": {
+          "size": 13587319,
+          "sha256": "930a5b6f7e7b4fdb5419b897d1c30e9abff527e663588a8343324fa20bfbfeae"
+        },
+        "gamma-large-blocks-source.zip": {
+          "size": 8976,
+          "sha256": "1c9bbc7f0836e91d4e732bb0741b74bbdfbd0ab4434b774dea69b63610dc4228"
+        },
+        "gamma-large-blocks.pdf": {
+          "size": 309700,
+          "sha256": "88d62adda4af3f5fd14815171e04cfb75b733f28f81153caff8f44b88ecfb5a5"
+        },
+        "SHA256SUMS": {
+          "size": 565,
+          "sha256": "47ed728f5c68dc363d0912cf7570bdcc9fa5a651c80e1ead9ab435fed93921e2"
+        }
+      }
+    },
+    "large-blocks-v5.0.0": {
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v5.0.0",
+      "id": 467648054,
+      "published": "2026-12-03T11:32:44Z",
+      "assets": {
+        "citation.bib": {
+          "size": 274,
+          "sha256": "2535840ed0977abad3b174a0d70caad76d82e4fc166cc7be56708686b26f7d04"
+        },
+        "eligible-triple-turan-proofs.pdf": {
+          "size": 772739,
+          "sha256": "22b2372724b853a779251b1d99480c071a7fcd854580bf70410c26c0c843f322"
+        },
+        "eligible-triple-turan.pdf": {
+          "size": 311170,
+          "sha256": "9d08fa9b18f5957a3a3b6cf7d67b18e886f0b3a19d6a3dd1e33e9767e74560d3"
+        },
+        "large-blocks-proof-sources.zip": {
+          "size": 114827,
+          "sha256": "546578af2b36915e5badd7cb191f5a5736de6a548f58fdb9035ad342f4338890"
+        },
+        "large-blocks-reproduction.zip": {
+          "size": 13587319,
+          "sha256": "930a5b6f7e7b4fdb5419b897d1c30e9abff527e663588a8343324fa20bfbfeae"
+        },
+        "large-blocks-source.zip": {
+          "size": 56309,
+          "sha256": "724da1ecc370e2a30894fc70e88ccacef312b7182c82db83e722d4d9d7ebe89c"
+        },
+        "large-blocks.pdf": {
+          "size": 573484,
+          "sha256": "e95cedc95a9f5164c342d39b372da1c56d485991c4787458ac9814d5550aaa3c"
+        },
+        "SHA256SUMS": {
+          "size": 636,
+          "sha256": "72a0a87102975b813ed2d437ec44e746a6b224b938d281b4a1a0c52b9a000677"
+        }
+      }
+    },
+    "schubert-jacobi-v2.0.0": {
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/schubert-jacobi-v2.0.0",
+      "id": 467646333,
+      "published": "2026-12-03T11:30:45Z",
+      "assets": {
+        "citation.bib": {
+          "size": 276,
+          "sha256": "75b32fcc99d3dfced28d3864603f7b51a822520b5de32587f11ccafed2e56d77"
+        },
+        "schubert-jacobi-reproduction.zip": {
+          "size": 13587319,
+          "sha256": "930a5b6f7e7b4fdb5419b897d1c30e9abff527e663588a8343324fa20bfbfeae"
+        },
+        "schubert-jacobi-source.zip": {
+          "size": 19372,
+          "sha256": "d10d99df92d948a45aef49ed1968595d3625c19bb550537b4b38b4e9c1478ca1"
+        },
+        "schubert.pdf": {
+          "size": 378599,
+          "sha256": "207bad27975fa2c7831e5f32fcb47a5e691677ba61c0b7a120e77f7997645c1f"
+        },
+        "SHA256SUMS": {
+          "size": 350,
+          "sha256": "4e4dec0c0d5097d302963c329c9f9fe76badc7b0b31ab873e2a5d4af2d623b6a"
+        }
+      }
+    },
+    "wt-width-v2.0.0": {
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/wt-width-v2.0.0",
+      "id": 467645409,
+      "published": "2026-12-03T11:30:05Z",
+      "assets": {
+        "canonical-ramp-reproduction.zip": {
+          "size": 13587319,
+          "sha256": "930a5b6f7e7b4fdb5419b897d1c30e9abff527e663588a8343324fa20bfbfeae"
+        },
+        "canonical-ramp-source.zip": {
+          "size": 200622,
+          "sha256": "332265ade663f1a1dd1230a10533351e91c3b1dffa5792d8b077411d6320dbd6"
+        },
+        "canonical-ramp.pdf": {
+          "size": 1334440,
+          "sha256": "8c55c5860f1a54a71128111d023e08274cb2181af9143727dc588ae201640535"
+        },
+        "citation.bib": {
+          "size": 256,
+          "sha256": "db96be51780d31f8a8d6a041c1cbf2b21de521dfde9ba03f0c7f2f8fdd6e949c"
+        },
+        "SHA256SUMS": {
+          "size": 354,
+          "sha256": "033941c71fd50ebb3a1839c56f60b1a58829d70d69508317592c55078a457e5f"
+        }
+      }
+    },
+    "row18420-kernel-v1.0.0": {
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/row18420-kernel-v1.0.0",
+      "id": 467607225,
+      "published": "2026-12-03T10:56:57Z",
+      "assets": {
+        "citation.bib": {
+          "size": 360,
+          "sha256": "dd029940bfc8fed2675163b8eb9964b3dec4f11676d7c880b312eda33ed431db"
+        },
+        "row18420-kernel.zip": {
+          "size": 35055190,
+          "sha256": "f7d59443b8f8d4f7b05eece5ef0d74a8a53e746a108f081cca13677f900b5c55"
+        },
+        "SHA256SUMS": {
+          "size": 86,
+          "sha256": "a889ec2923538c2b4ff2b92f7fef2b336a310dd4c945d9b288b95847d1d547ea"
+        }
+      }
+    }
+  }
+}

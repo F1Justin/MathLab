@@ -2,7 +2,7 @@
 
 Mathematical research initiated by Chengyi Fang, with AI-generated derivations, software, formal proofs and manuscripts. The [phase-three research notes](research/phase-three/README.md) give proofs, arithmetic certificates and attribution for partition roots, odd covering systems, graph domination, minimum overlap and unit-distance graphs.
 
-[本阶段成果总表](research/phase-ten/成果总表.md) · [Schubert evidence](research/phase-ten/verification/closeout-schubert.md) · [WT evidence](research/phase-ten/verification/closeout-wt.md) · [Partition evidence and literature](research/phase-ten/verification/closeout-ordered-elementary.md)
+[本阶段成果总表](research/phase-ten/成果总表.md) · [December release and DOI register](research/phase-ten/publications.md) · [Schubert evidence](research/phase-ten/verification/closeout-schubert.md) · [WT evidence](research/phase-ten/verification/closeout-wt.md) · [Partition evidence and literature](research/phase-ten/verification/closeout-ordered-elementary.md)
 
 [Phase-six results](research/phase-six/) · [Version and publication record](research/phase-six/publications.md) · [BibTeX](papers/editions/citations.bib)
 

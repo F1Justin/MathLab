@@ -1,0 +1,72 @@
+{
+  "publication_date": "2026-12-03",
+  "anonymous_verification_utc": "2026-12-03T11:44:20+00:00",
+  "paper_commit": "2eb35f3859e24f8f89d0f150066dd8766409fc65",
+  "evidence_commit": "5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8",
+  "method": "Anonymous HTTPS GET of the Zenodo records API. Every returned filename, byte length and server MD5 matched the frozen release. Every local payload SHA-256 matched the per-release SHA256SUMS. All four public descriptions identify both frozen commits. The description digests are SHA-256 of the API description HTML encoded as UTF-8.",
+  "files_verified": 25,
+  "records": [
+    {
+      "tag": "wt-width-v2.0.0",
+      "doi": "10.5281/zenodo.24780685",
+      "parent_record": 24780684,
+      "concept_doi": "10.5281/zenodo.24780684",
+      "version": "2.0.0",
+      "anonymous_api": "https://zenodo.org/api/records/24780685",
+      "status": "published",
+      "access": "open",
+      "files_verified": 5,
+      "bytes": 15122991,
+      "sha256sums_file_sha256": "033941c71fd50ebb3a1839c56f60b1a58829d70d69508317592c55078a457e5f",
+      "public_description_html_sha256": "0042d07ce69454447b732f3595b84fa8414e188ef1f58c6abc6fbae8dec0f5ad",
+      "earlier_joint_law_paper_cited": "10.5281/zenodo.24644408"
+    },
+    {
+      "tag": "schubert-jacobi-v2.0.0",
+      "doi": "10.5281/zenodo.24780805",
+      "parent_record": 24780804,
+      "concept_doi": "10.5281/zenodo.24780804",
+      "version": "2.0.0",
+      "anonymous_api": "https://zenodo.org/api/records/24780805",
+      "status": "published",
+      "access": "open",
+      "files_verified": 5,
+      "bytes": 13985916,
+      "sha256sums_file_sha256": "4e4dec0c0d5097d302963c329c9f9fe76badc7b0b31ab873e2a5d4af2d623b6a",
+      "public_description_html_sha256": "3d65ac9ec84e3682b5ab795e1a532c360a226dc04f4d96765ae656ddfcebfe5b"
+    },
+    {
+      "tag": "gamma-large-blocks-v1.0.0",
+      "doi": "10.5281/zenodo.24780945",
+      "parent_record": 24780944,
+      "concept_doi": "10.5281/zenodo.24780944",
+      "version": "1.0.0",
+      "anonymous_api": "https://zenodo.org/api/records/24780945",
+      "status": "published",
+      "access": "open",
+      "files_verified": 7,
+      "bytes": 14908401,
+      "sha256sums_file_sha256": "47ed728f5c68dc363d0912cf7570bdcc9fa5a651c80e1ead9ab435fed93921e2",
+      "public_description_html_sha256": "757c39e4a5a9447a92af0b2599d7cdb5e5f963e8357a5e8f5b5483e717f8b4ea"
+    },
+    {
+      "tag": "large-blocks-v5.0.0",
+      "doi": "10.5281/zenodo.24780977",
+      "parent_record": 24644188,
+      "concept_doi": "10.5281/zenodo.24644188",
+      "version": "5.0.0",
+      "anonymous_api": "https://zenodo.org/api/records/24780977",
+      "status": "published",
+      "access": "open",
+      "files_verified": 8,
+      "bytes": 15416758,
+      "sha256sums_file_sha256": "72a0a87102975b813ed2d437ec44e746a6b224b938d281b4a1a0c52b9a000677",
+      "public_description_html_sha256": "35defdc433067257655612b4953076b8334fa976a977cc06917e2a9a74158c45",
+      "prior_public_version": {
+        "doi": "10.5281/zenodo.24644189",
+        "version": "3.0.0",
+        "same_parent_verified": true
+      }
+    }
+  ]
+}
