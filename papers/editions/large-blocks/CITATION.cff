@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the manuscript when using its proof or verification materials."
 type: software
 title: "The real-rootedness threshold for set partitions counted by large blocks — reproduction materials"
-version: "4.0.0"
+version: "5.0.0"
 authors:
   - family-names: Fang
     given-names: Chengyi
@@ -26,7 +26,7 @@ preferred-citation:
     - family-names: Fang
       given-names: Chengyi
       orcid: "https://orcid.org/0009-0006-1237-7763"
-  version: "4.0.0"
-  url: "https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v4.0.0"
-  abstract: "The polynomials marking blocks of size at least j in unordered labelled set partitions have only real zeros in every row exactly when 1 ≤ j ≤ 8. For j = 4, …, 8 each row strictly interlaces the next j rows in the directed order. At j = 9 the first failing row is 18420, with 2044 simple negative roots and one conjugate pair. The Laguerre inequality fails there at −41/85. For every fixed j ≥ 4 the strict interlacing conclusion holds eventually. The proof combines complex saddle estimates and reproducible integer and interval certificates."
+  version: "5.0.0"
+  url: "https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v5.0.0"
+  abstract: "All-row real-rootedness holds exactly at cutoffs one through eight. The first failure at cutoff nine is row 18420. This edition connects the labelled-partition definition to a Lean kernel proof for that row and adds the three all-row sampled Turán transfers at cutoff four. The earlier analytic and interval proofs give minimality, the full root count and interlacing."
   notes: "Chengyi Fang initiated, funded and directed the research and is the contact for corrections. AI systems derived and checked the mathematics, wrote the verification programs and prepared the manuscript. The sponsor has not independently checked the proofs."

@@ -13,7 +13,7 @@
 \setlength{\parskip}{1.5pt}
 \title{The real-rootedness threshold for set partitions\\counted by large blocks}
 \author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
-\date{30 November 2026 \\ \small Version 4}
+\date{3 December 2026 \\ \small Version 5}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -29,7 +29,10 @@ simple negative zeros and strictly interlaces each of the next \(j\)
 rows in the directed order. For every fixed \(j\ge4\) this interlacing
 holds from some row onward, even when the threshold has earlier
 failures. The proof uses complex saddle estimates and reproducible
-integer and interval certificates.
+integer and interval certificates. For row \(18420\) we also give a
+source-only Lean kernel certificate for the original combinatorial polynomial.
+At threshold four we prove a sampled Tur\'an inequality at each of the
+first three two-block label transfers, in every admissible row.
 \end{abstract}
 
 \section{The statistic and the two quantifiers}
@@ -165,9 +168,11 @@ The recurrence and Horner updates comprise the direct integer program
 verifies the three earlier bounds using integer dyadic enclosures
 of a finite Fourier sum. The archived Lean proofs establish failure
 to split at \(18420\) and \(18517\) from the original coefficient
-recurrence. Their integer comparisons use \texttt{native\_decide}.
-The Lean test at \(18420\) uses \(-60293/125000\). The prefix and
-the disks use separate certificates.
+recurrence. Those earlier implementations use \texttt{native\_decide}.
+The new source-only Lean proof at \(18420\) starts from cardinalities
+of labelled set partitions and reaches the strict inequality at
+\(-60293/125000\) entirely in the kernel. The certificates for the
+prefix and the disks are separate.
 
 At row \(18421\) there is a global recovery to \(2046\) distinct
 negative roots. The later finite rectangle tests in the supplementary
@@ -2359,6 +2364,45 @@ repeat with 6, 7, 8. Dependencies for replay are Python and python-flint
 0.9.0. Discovery also uses NumPy and SciPy.
 
 
+
+\section{A kernel certificate and three label transfers}
+Let \(P=P_{18420,9}\), with coefficients counting unordered partitions
+of a labelled ground set. At \(x=-60293/125000\), the kernel checks
+\((P'(x))^2<P(x)P''(x)\). The formal real-split obstruction therefore
+gives a nonreal zero. The proof connects the partition cardinalities to
+the integer recurrence, checks the \(288+23+46=357\) arithmetic blocks,
+and derives the strict sign by exact arithmetic. Both final declarations
+report exactly \texttt{propext}, \texttt{Classical.choice} and
+\texttt{Quot.sound}. The individual receipts and the 872 local source
+modules are in the \href{https://github.com/F1Justin/MathLab/releases/tag/row18420-kernel-v1.0.0}{source-only Lean release}.
+Alexandersson reported an independent integer check at this rational
+point in the \href{https://github.com/PerAlexandersson/RealRooted/issues/1773}{original discussion}.
+The number of nonreal pairs at this row and minimality of the row are
+established by the interval and prefix arguments above.
+
+For the label refinement at threshold four, mark each block of size at
+least four and also each triple all of whose labels belong to a fixed
+eligible set. Let \(p\in\{7,8,9\}\) be the number of eligible labels
+before deletion. For \(n\ge p\) write
+\(A=P_{n,4}\), \(B=P_{n-3,4}\), \(C=P_{n-6,4}\),
+\(c=\binom{p-1}{3}\), and \(d=\binom{p-4}{3}\).
+The sampling row \(F_d=B-d(1-t)C\) has simple negative roots.
+At each such root \(z\),
+\[
+               \frac{c}{2d}B(z)^2>A(z)C(z).
+\]
+The constants are \(10,35/8,14/5\), respectively. Counting one or two
+distinguished eligible triples gives the updated upper row
+\(A-c(1-t)B+cd(1-t)^2C/2\).
+At a zero of \(F_d\) its product with \(C\) equals
+\(AC-cB^2/(2d)\). Strict negativity there and the signs at the endpoints
+give strict interlacing of the updated rows. The proof of the sampled
+inequality uses the ordinary contour theorem, finite sign certificates
+and an exceptional evaluation at \(p=n=9\). The companion paper
+\emph{Sampled Tur\'an inequalities for large blocks with eligible labels}
+and its proofs appear in the
+\href{https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v5.0.0}{version 5 release}.
+A uniform elementary induction at all eligible label counts remains open.
 
 \paragraph{Reproduction and contributions.}
 The \href{https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v4.0.0}{companion archive} supplies the checked inputs, the interval code,

@@ -1,0 +1,398 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs}
+\usepackage[a4paper,margin=26mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Real and nonreal zeros of Gamma-weighted set partitions},pdfauthor={Chengyi Fang}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\dd}{\mathrm d}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\title{Real and nonreal zeros of Gamma-weighted set partitions}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Give an unordered partition with \(b\) blocks weight
+\(\prod_{i=0}^{b-1}(1+i/\kappa)\) and mark each block of size at least
+\(j\). This family contains fully ordered partitions at \(\kappa=1\)
+and ordinary partitions at \(\kappa=\infty\). For each fixed \(j\),
+a positive interval of shapes adjacent to zero has simple negative roots
+and the complete \(j\)-step interlacing window at every order.
+At every \(j\ge6\), the set of real-rooted shapes is disconnected in
+every sufficiently large row. For each sufficiently large finite shape
+the fraction of nonreal roots has a row limit. Its leading term is
+\(jv/(\pi\eta)\), where
+\(\sum_{s=1}^{j-1}\eta^s/s!=\kappa\) and
+\(v\cot v=1-\cos(2\pi/(j-1))\).
+Two competing families of singularities account for this fraction.
+At \(j=9\), exact counts and interval certificates distinguish the
+collision of an individual pair in row \(18420\) from a boundary of
+the entire real-rooted locus. Row \(18421\) has two explicit
+real-rooted tails separated by a certified interval of nonreality.
+\end{abstract}
+
+\section{The finite polynomial and the three parameter limits}
+Let \(\Pi_n\) be the set of partitions of \([n]\), \(b(\pi)\) its total
+number of blocks, and \(k_j(\pi)\) the number of blocks of size at least
+\(j\), where \(j\ge2\). Our polynomial and its degree are
+\begin{equation}\label{g:def}
+ R_{n,j}^{(\kappa)}(t)=
+ \sum_{\pi\in\Pi_n}\prod_{i=0}^{b(\pi)-1}(1+i/\kappa)\,t^{k_j(\pi)},
+ \qquad d=\lfloor n/j\rfloor .
+\end{equation}
+Every coefficient through degree \(d\) is positive. At \(\kappa=1\)
+the factor is \(b!\), giving every order of all the blocks. At
+\(\kappa=\infty\) it is one. For a Gamma variable of shape and rate
+\(\kappa\), the factor is its \(b\)-th moment. Write
+\[
+ X(z)=\sum_{s=1}^{j-1}z^s/s!,\qquad Y(z)=e^z-1-X(z).
+\]
+Applying the labelled exponential formula conditionally on the block
+activity and then integrating gives
+\begin{equation}\label{g:egf}
+ \sum_{n\ge0}R_{n,j}^{(\kappa)}(t)\frac{z^n}{n!}
+   =\bigl(1-(X(z)+tY(z))/\kappa\bigr)^{-\kappa}.
+\end{equation}
+The binomial expansion also proves this identity formally.
+Put \(\HH_{n,j}=\{\kappa>0:R_{n,j}^{(\kappa)}\text{ has only real zeros}\}\).
+We distinguish a fixed row and varying \(\kappa\), a fixed positive
+shape and growing row, and the subsequent large-shape limit of that row
+law. Root multiplicities are included in distributional statements.
+
+Alexandersson's question on ordinary partitions includes all directed
+shifts \(1,\ldots,j\), after removing a common zero in his normalization
+\cite{alex}. The classification for the ordinary endpoint proves eventual
+strict interlacing for each fixed \(j\ge4\), including cutoffs having
+finite counterexamples \cite{fang}. The completely ordered problem is
+listed separately in the Symmetric Functions Catalog \cite{catalogue}.
+Schubr proves the complete directed window at all orders for \(j=2,3,4\),
+at sufficiently large orders for every fixed \(j\), and uniformly for
+\(j\ge\delta n\) for each fixed \(\delta>0\) \cite[Thms.~1.2--1.4]{schubr}.
+His last two conclusions have existential starting ranks. His cyclic
+ordering of exponential sections enters our exterior analysis.
+Davis's dominant-pole argument gives interlacing for a positive
+fraction of the rightmost roots at each fixed cutoff \cite{davis}.
+Zuo treats adjacent ordered rows through the first quartic and full
+windows at bounded rank-to-cutoff ratio for sufficiently large cutoffs
+\cite{zuo,zuowindow}. The ProgramComputer project records consecutive
+interlacing at every old rank below \(5j\), and a separate uniform
+eventual consecutive theorem \cite{program}. These endpoint results and
+their independent overlaps bear on priority whenever \(\kappa=1\).
+Our phase transitions concern the continuous physical family
+\eqref{g:def}.
+
+\section{Real intervals}
+Write \(f\prec g\) for strict alternation with the larger rightmost
+root in \(g\). When the degree increases by one, \(g\) has a root in
+each outside interval. Constant initial rows use empty root lists.
+\begin{theorem}\label{g:small}
+For every fixed \(j\ge2\) there is \(\kappa_j>0\) such that for every
+\(0<\kappa\le\kappa_j\), every \(n\ge1\), and every \(1\le h\le j\),
+\(R_{n,j}^{(\kappa)}\prec R_{n+h,j}^{(\kappa)}\), with all zeros
+simple and negative. For every \(\delta>0\) there is also \(N_\delta\)
+such that \(n\ge N_\delta,\ \delta n\le j\le n\) gives simple negative
+roots simultaneously for every \(0<\kappa\le\infty\).
+\end{theorem}
+
+The finite starting order for the second statement is uniform in shape.
+The interval in the first statement may depend on \(j\). For \(j=2\)
+all ranks have simple negative roots through shape \(1/16\); all shifts
+hold through \(10^{-4}\). At each fixed positive finite shape the
+two-shift window holds eventually, uniformly on \(0<\kappa\le K\)
+for each finite \(K\). The analogous eventual window at \(j=3,4,5\)
+holds at every sufficiently large fixed finite shape.
+
+Here is the all-order argument at the small-shape boundary. Under
+\(t=j!x/\kappa^{j-1}\), multiplication by \(\kappa^{n-1}\) gives a
+polynomial in \((\kappa,x)\). In its constant coefficient in \(\kappa\)
+only singleton blocks and \(j\)-blocks survive. The result is
+\((n-1)!C_n(x)\), where
+\[
+ C_n(x)=\sum_{q=0}^{\lfloor n/j\rfloor}\frac{n}{n-(j-1)q}
+              \binom{n-(j-1)q}{q}x^q .
+\]
+Counting tiles on a labelled circle gives
+\(C_n=C_{n-1}+xC_{n-j}\), with \(C_0=j\) and
+\(C_1=\cdots=C_{j-1}=1\). At a root \(a\) of \(C_m\), summing this
+recurrence through \(m+h\) gives
+\(C_{m+h}(a)/C_m'(a)=a\sum_{i=1}^h C_{m+i-j}(a)/C_m'(a)<0\).
+The preceding window makes the summands nonnegative, and the first
+one is positive. Endpoint signs prove the strict window inductively.
+Each finite window persists by simplicity and continuity.
+
+Uniformity over all \(n\) requires excluding a first common root
+along a parameter path with \(n\to\infty\). The rescaled generating
+function is
+\[
+ \bigl(1-X_\xi(z)-xz^j U(\xi z)\bigr)^{-a},\quad
+ X_\xi=\sum_{h=1}^{j-1}\xi^{h-1}z^h/h!,\quad
+ U(z)=j!\sum_{s\ge0}z^s/(j+s)! .
+\]
+The diagonal \(a=\xi=\kappa\) is physical. At \(x=-b\), the limiting
+denominator is \(1-z+bz^j\): equal moduli place candidate roots on the
+two circles \(|z|=R\) and \(|z-1|=bR^j\). Its principal pair is born
+at \(z=j/(j-1)\). Before that point a single real singularity gives
+the sign, at the double point the two-root model gives a beta Fourier
+transform, and away from it the phase separates shifts. Escaping marks
+require the exponential sections at infinity. The uniform estimates at
+the three boundaries and the proportional-cutoff proof are in the
+accompanying proofs, Parts I and II. The quantifier over unbounded
+\(n\) uses all three exclusions.
+
+For a useful finite parameter range, if \(d\ge2\) and
+\(j\ge(d+2)^{40d^2}\), all \(0<\kappa\le1\) give \(d\) simple negative
+roots. Along \(d^3\log(d+2)=o(\log j)\) the conclusion holds
+eventually for all \(0<\kappa\le\infty\). For \(d\le3\) it holds at
+every rank through shape one and, by the proportional theorem and
+finite continuity, on a common interval \(0<\kappa<\kappa_*\)
+with \(\kappa_*>1\). The corresponding finite ordered quartic
+calculation proves a common open interval about one through degree
+four. The explicit coefficient comparisons and finite Sturm calculation
+appear in Part II. Single-row separation in these strips does not
+assert directed interlacing of adjacent Gamma rows.
+
+\section{One row, three collisions, and a disconnected neighbor}
+\begin{theorem}\label{g:finite}
+At \(n=18420,j=9\), the pair obtained by continuity from the nonreal
+ordinary pair becomes real as \(\kappa\) decreases through a unique
+local collision, with
+\[
+ \begin{aligned}
+ 2349711.96337950700&<\kappa_*<2349711.96337956222,\\
+ -0.48265844242343247615&<t_*<-0.48265844242343227614 .
+ \end{aligned}
+\]
+A disk following this pair has total multiplicity two throughout
+\(0\le 20000000/\kappa\le9\). Another conjugate pair persists near
+the collision. The entire row is nonreal-rooted for every
+\(\kappa>\kappa_*\). The six complete counts in Table~\ref{g:census}
+are exact.
+\end{theorem}
+\begin{table}[ht]\centering
+\caption{The complete degree \(2046\) census at threshold nine,
+order \(18420\). All roots in these six rows are simple.}\label{g:census}
+\begin{tabular}{rrr}\toprule
+Shape \(\kappa\)&Negative roots&Nonreal conjugate pairs\\\midrule
+1&2046&0\\250000&2002&22\\1000000&2032&7\\2000000&2040&3\\
+2349700&2042&2\\2500000&2040&3\\\bottomrule\end{tabular}
+\end{table}
+
+Two further certified collisions occur in
+\((625395.09283682162,625395.09283682554)\) and
+\((491206.37372709713,491206.37372709956)\).
+As \(\kappa\) decreases, the real pair at each of those marks
+becomes nonreal. Their identification uses local boxes. The continued
+ordinary pair has the additional whole-tube identification of
+Theorem~\ref{g:finite}.
+
+We describe the two certificates. With \(A=20000000,\ x=A/\kappa\),
+\(t_0=-482341158783/10^{12}\), set
+\(G(x,v)=e^{-2285}9^{18420}R_{18420,9}^{(\kappa)}
+(t_0+(v-0.371x)/10000)/18420!\).
+Enclosures for the constant, linear and quadratic terms and a Cauchy
+tail give quadratic dominance on \(|v|=3/2\) throughout \(0\le x\le9\).
+Inside the collision rectangle \(G_v=0\) is a unique real graph
+by a strict sign of \(G_{vv}\) and opposite endpoint derivative signs.
+The derivative of its critical value equals \(G_x\), of strict
+constant sign. Opposite signs at the two parameter faces give the
+unique double root, and its quadratic Taylor polynomial gives the
+square-root splitting. On \(8.50\le x\le8.52\), the independent mark
+\(-48113/100000\) has \(RR_{tt}>0\) and \(R_t^2/(RR_{tt})<0.051\).
+Since a real-rooted polynomial obeys
+\(R_t^2-RR_{tt}\ge0\), the fold is in the interior of the region of
+nonreality. Full bounds and rational endpoints are in Part III.
+
+For the census, the width-\(j\) recurrence from \eqref{g:egf} computes
+the original row independently of the Fourier jets. With
+\(\beta=1/\kappa,\ D=t\partial_t,\ R_m=R_{m,j}^{(\kappa)}\), it is
+\begin{align*}
+ R_{m+1}={}&(1+\beta m)R_m+(1+\beta)D R_m\\
+ &+\sum_{h=1}^{\min(m,j-2)}
+     \bigl[\tbinom mh+\beta\tbinom m{h+1}\bigr]R_{m-h}\\
+ &+\tbinom m{j-1}\{tR_{m-j+1}+\beta(t-1)D R_{m-j+1}\}.
+\end{align*}
+Omit unavailable indices. This follows from
+\((1-\beta X)F_z=(X+C)F+t(1+\beta C)F_t\), where
+\(C=1+(t-1)z^{j-1}/(j-1)!\). Real sign changes and disjoint conjugate
+Rouch\'e disks exhaust degree \(2046\) at every tabulated shape.
+Thus the nonreal-pair count is nonmonotone. Determining the number
+of components of \(\HH_{18420,9}\) remains open.
+
+\begin{proposition}
+The set \(\HH_{18421,9}\) contains \((0,2^{-4032}]\) and
+\([2^{3252},\infty)\) and avoids the closed interval
+\(\bigl[2000000000000/1000001,2000000000000/999999\bigr]\).
+The sets for rows \(14712,15105,15733,16769\) at the same cutoff
+are also disconnected.
+\end{proposition}
+At the small-shape endpoint one uses the circular rod polynomial
+and controls all coefficients relatively. At the other endpoint the
+ordinary row has \(2046\) alternating sign intervals. At any positive
+probe \(r\), positivity of the block-weight expansion gives
+\[
+ |R_{n,j}^{(\kappa)}(-r)-R_{n,j}^{(\infty)}(-r)|
+ \le \kappa^{-1}n(n-1)R_{n,j}^{(\infty)}(r)
+ \quad\bigl(n^2/\kappa\le 1/2\bigr).
+\]
+The recorded ratios preserve the alternating signs. In the middle
+interval the ratio \(R_t^2/(RR_{tt})\) is strictly below
+\(0.000834792429\) at \(-9729/20000\) with \(RR_{tt}>0\).
+This proves disconnectedness. In row \(15733\), eighteen disjoint
+boxes certify transverse folds, ten losses and eight recoveries
+as shape increases. A second mark stays nonreal in each box, and
+the component containing \(7138\) has two further boundary points.
+There are at least twenty distinct positive critical shapes and at
+least twenty-four positive discriminant zeros with multiplicity.
+
+\section{The limiting zero measure and the onset at cutoff six}
+Fix a finite positive shape. Let \(r(t)\) be the smallest modulus of
+a zero in \(w\) of \(D_t(w)=1-(X(w)+tY(w))/\kappa\).
+For a fixed denominator one may replace its exponent by any \(a>0\).
+The limiting empirical measure, with mass \(1/d\) at each zero, is
+\begin{equation}\label{g:potential}
+                  \mu_{j,\kappa}=-\frac{j}{2\pi}\Delta\log r(t).
+\end{equation}
+It is atomless. To see the mechanism, outside the equimodular sets a
+simple unique nearest zero gives
+\(n^{-1}\log|[w^n]D_t(w)^{-a}|\to-\log r(t)\).
+Two moving inverse branches of \((\kappa-X)/Y\) cannot have constant
+modulus ratio on an open set. Their quotient would be a rotation,
+while the first two Laurent terms at zero force the rotation to be
+one. Fixed conjugate zeros require a subsequence argument controlling
+the two leading amplitudes. Local compactness of the subharmonic
+logarithms and the large-mark estimate give the distributional limit
+and total mass one. Part IV supplies these details, including fixed
+ties. On two simple transverse minimal branches the line density is
+\[
+   \frac{j}{2\pi}
+        \left|\frac{w_1'}{w_1}-\frac{w_2'}{w_2}\right|\,|\dd t| .
+\]
+
+\begin{theorem}\label{g:rare}
+Fix \(j\ge6\) and put \(m=j-1,\ X(\eta)=\kappa\),
+\(\varphi=2\pi/m,\ b=1-\cos\varphi\). There is a unique
+\(v\in(0,\pi/2)\) with \(v\cot v=b\). At each sufficiently large
+fixed finite shape the ordinary row limit \(p_j(\kappa)\) of the
+nonreal fraction exists. With \(H=(m-1)/2,\ D=(m-\tfrac12)\sin^2\varphi\),
+\[
+ p_j(\kappa)=\frac{j}{\pi}\left\{\frac{v}{\eta}
+  +\frac{(H-b)v+
+   v(D-v^2/2-Hb)/(b(1-b)-v^2)}{\eta^2}\right\}
+   +O_j(\eta^{-3}).
+\]
+Up to an \(O_j(e^{-c_j\eta})\) error this is real analytic in
+\(1/\eta\) near zero. At \(j=2,3,4,5\) every sufficiently large
+fixed finite shape instead has eventual full-window interlacing;
+for \(j=2\) this holds at every fixed positive finite shape.
+\end{theorem}
+For the competition, introduce \(s_\kappa=X'(\eta)e^{-\eta}\) and
+\(t=-s_\kappa a\). The scalar roots \(w=\eta+z\) satisfy
+\(ze^{-z}=a+O_j(1/\eta)\) on compact sets. Among the other short-block
+directions, the leading competitors lie near
+\((\eta+1)e^{\pm i\varphi}-1\). Their limiting radial offset is \(b\).
+The principal scalar solution is real up to \(a=e^{-1}\). Afterwards
+it is a conjugate pair with
+\(\Re z=v\cot v,\ a=(v/\sin v)e^{-v\cot v}\).
+When \(m\ge5\), \(0<b<1\), and the polynomial competitors take over
+between two real switches. Holomorphic implicit functions locate both
+switches, the scalar angular variation at the second being
+\(v/\eta+O_j(\eta^{-2})\). The polynomial angle varies exponentially
+little. On the real parts of the cut, asymptotic sign changes in actual
+rows exhaust the limiting real mass. This last step is needed because
+weak convergence alone allows conjugate pairs to approach the real
+axis. The all-direction comparisons, both switch expansions and the
+finite-row sign accounting are proved in Part IV.
+
+At the ordinary scale \(t/\kappa\), the iterated limiting law (first
+\(n\to\infty\), then \(\kappa\to\infty\)) has support exactly
+\((-\infty,0]\) for every fixed \(j\ge2\). The smaller scale
+\(s_\kappa\) accounts for the nonreal mass in Theorem~\ref{g:rare}.
+For \(j=9\), \(\eta\sim(8!\kappa)^{1/8}\), so its fraction has
+order \(\kappa^{-1/8}\). Taking \(\kappa\to\infty\) at fixed \(n\)
+recovers the ordinary finite row and is a different limit.
+
+\begin{theorem}
+For every \(j\ge6\), every sufficiently large \(n\) has disconnected
+\(\HH_{n,j}\). A fixed compact positive shape interval contains at
+least \(c_j n\) distinct transverse folds for every sufficiently
+large \(n\).
+\end{theorem}
+\begin{proof}
+Choose any sufficiently large finite \(K\) in Theorem~\ref{g:rare}.
+For all sufficiently large \(n\), a positive fraction of roots at
+\(K\) are nonreal. A whole interval about \(K\) retains a nonreal
+root. Theorem~\ref{g:small} gives the small-shape real tail for every
+row. At each sufficiently large fixed \(n\) the ordinary row has
+only simple negative roots \cite{fang}, giving a real neighborhood of
+\(\kappa=\infty\), whose starting value may depend on \(n\).
+These two real intervals and the intermediate nonreal interval give
+the asserted disconnectedness.
+
+For the distinct-shape count, the three competing singularities
+give a real contribution and a conjugate oscillation. Along their
+transverse equal-modulus locus the phase has a nonzero derivative in
+shape on a fixed interval. In an \(O(1/n)\) rescaled mark
+neighborhood, the conditions that the row and its mark derivative
+vanish have one nonsingular solution per full phase period. The
+uniform derivative estimates and the periodic model in Part V show
+that the solutions persist in the original polynomial, with different
+shape coordinates. Thus their number is bounded below by a positive
+constant times \(n\). Counting discriminant orders alone would only
+bound total multiplicity.
+\end{proof}
+
+\section{What the phase diagram leaves open}
+It remains to determine whether all \(0<\kappa\le1\) give exclusively
+real zeros for every cutoff and every order, and whether a fixed
+positive shape has a sharp all-row cutoff classification analogous
+to the ordinary endpoint. For \(j=3,4,5\) the intermediate fixed
+shapes between the established windows do not yet have a general
+eventual classification. At row \(18420\) the known local recovery
+leaves another nonreal pair, so a complete description of
+\(\HH_{18420,9}\) requires other whole-row boundaries.
+
+\paragraph{Proofs, data and provenance.}
+The accompanying \emph{Proofs for real and nonreal zeros of
+Gamma-weighted set partitions} gives the analytical arguments by
+regime and the finite certificate acceptance tests. The reproduction
+collection contains the integer or directed-rounding witnesses and
+the separate review calculations. The ordinary all-row theorem is
+used in the version cited below. Chengyi Fang initiated, funded and
+directed this AI-assisted research. AI systems derived and checked
+the mathematics, wrote verification programs and prepared the text.
+The sponsor has not independently verified the mathematical proofs.
+
+\begin{thebibliography}{9}
+\bibitem{alex} P. Alexandersson, \emph{Set partitions with big blocks:
+real-rooted polynomials?} MathOverflow 462360, 17 January 2024.
+\href{https://mathoverflow.net/q/462360}{Original question}.
+\bibitem{catalogue} P. Alexandersson, \emph{Open problems on
+real-rootedness}, The Symmetric Functions Catalog, section on set
+partitions and trees. \href{https://www.symmetricfunctions.com/realRootedOpenProblems.htm}{Catalogue}.
+\bibitem{schubr} S. Schubr, \emph{Interlacing windows for ordered
+set partitions counted by large blocks}, edition 1, 27 November 2026.
+\href{https://doi.org/10.5281/zenodo.24575152}{doi:10.5281/zenodo.24575152}.
+\bibitem{davis} C. Davis, \emph{Ordered set partitions with large
+blocks}, research note, updated 26 November 2026.
+\href{https://itsdavis.com/solved-conjectures/docs/research-results/alexandersson-ordered-set-partitions/progress/}{Author's research record}.
+\bibitem{zuo} B. Zuo, \emph{Large blocks in ordered set partitions},
+version 1.1.0, 27 November 2026.
+\href{https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/v1.1.0}{Versioned paper}.
+\bibitem{zuowindow} B. Zuo, \emph{Full interlacing windows for
+ordered set partitions at bounded ratio}, version 1.0.0.
+\href{https://github.com/AlexZander-666/ordered-partition-large-blocks/releases/tag/bounded-window-v1.0.0}{Versioned paper}.
+\bibitem{program} ProgramComputer, \emph{Zeros of ordered partitions
+counted by large blocks}, manuscripts and verification records,
+consulted 3 December 2026.
+\href{https://github.com/ProgramComputer/open-math-research/tree/main/topics/ordered-large-blocks}{Research collection}.
+\bibitem{fang} C. Fang, \emph{The real-rootedness threshold for set
+partitions counted by large blocks}, version 4, 30 November 2026.
+\href{https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v4.0.0}{Manuscript and certificate}.
+\end{thebibliography}
+\end{document}

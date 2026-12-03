@@ -1,0 +1,363 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amssymb,amsmath,amsthm,booktabs}
+\usepackage[a4paper,margin=26mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Sampled Turan inequalities for large blocks with eligible labels},pdfauthor={Chengyi Fang}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{2em}
+\title{Sampled Tur\'an inequalities for large blocks\\with eligible labels}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+In an unordered set partition, mark blocks of size at least four and
+also triples all of whose labels belong to a specified set. Removing
+one eligible label leads to a Tur\'an inequality evaluated at zeros of
+an actual lower row. We prove the first three two-block transfers for
+every permissible order and every sampling root. The first transfer
+gives \(10P_{n-3}^2-P_nP_{n-6}>0\) at every zero of
+\(P_{n-3}-(1-t)P_{n-6}\), for every \(n\ge7\). A stronger sign fails
+already at the third transfer in order nine. The proof combines an
+algebraic separation criterion with exact dyadic signs at finite orders
+and quantitative saddle estimates at large orders. For general fixed
+thresholds, all physical activities permit a positive density of
+eligible labels at sufficiently large orders. At threshold four a
+second analysis above eligible density \(2/3\) covers every fixed
+number of roots nearest zero.
+\end{abstract}
+
+\section{Deleting an eligible label}
+Write \(P_{n,j}(t)=\sum_{\pi\in\Pi_n}t^{k_j(\pi)}\) for the ordinary
+unordered row. In the problem of Alexandersson \cite{alex}, the threshold
+is applied to arbitrary set partitions. The ordinary all-order theorem
+through threshold eight, the counterexample at threshold nine and the
+eventual fixed-threshold theorem are inputs from the companion
+classification \cite{fang}. The recurrence for actual label columns
+addresses the independent-proof question in the RealRooted project
+\cite{reachable}. The ordered model has weight \(b!\) on partitions
+with \(b\) blocks and a different generating function \cite{schubr}.
+
+Fix \(r=j-1\), and choose \(e\) eligible labels among \(n\). A block of
+size at least \(j\) has weight \(t\). A block of size \(r\) entirely
+eligible has weight \(1+\eta(t-1)\); every other block has weight one.
+Write \(U_{n,e,\eta}\) for the sum of the resulting products. The
+physical interval is \(0\le\eta\le1\). At \(\eta=1\) abbreviate this
+to \(M_{n,e}\). In particular \(M_{n,0}=P_{n,j}\) and
+\(M_{n,n}=P_{n,r}\). Marking disjoint sets of eligible \(r\)-blocks
+gives the exact polynomial
+\begin{equation}\label{t:x}
+ X_{n,e}(y;t)=\sum_{q=0}^{\lfloor e/r\rfloor}
+    \frac{e!}{(e-rq)!(r!)^q q!}\,P_{n-rq,j}(t)y^q,\qquad
+ U_{n,e,\eta}=X_{n,e}(\eta(t-1);t).
+\end{equation}
+In particular \(M_{n,e}\) has degree
+\(\lfloor(n+\lfloor e/r\rfloor)/(r+1)\rfloor\), by the minimal number
+of labels consumed by marked blocks.
+
+With \(U=U_{n,e,\eta}, L=U_{n-r,e-r,\eta}, D=U_{n-2r,e-2r,\eta}\)
+put \(a=\binom{e-1}{r-1}, b=\binom{e-r-1}{r-1}, s=1-t\).
+On deleting one eligible label, the two updated rows become
+\[
+ U^*=U+\eta a s L,\qquad F=L+\eta b sD .
+\]
+This follows by counting the eligible \(r\)-block containing that
+label. The curvature that controls one side of the updated interlacing
+is \(T=aL^2-bUD\) at roots of \(F\).
+Indeed \(bD U^*=bDU-aL^2\) there. An equivalent identity, valid as a
+polynomial in \(y\), is
+\begin{equation}\label{t:curve}
+ (e-r)X_y^2-eXX_{yy}
+ =\frac{e(e-r)}{r}\binom er\bigl(aL_y^2-bU_yD_y\bigr).
+\end{equation}
+Here the subscripts on \(U_y,L_y,D_y\) mean their values at the same
+independent activity \(y\); \(X_y,X_{yy}\) on the left denote
+derivatives. Equation \eqref{t:curve} follows by choosing one or two
+distinguished eligible blocks in \eqref{t:x}. At \(X\ne0\) the sign
+is the sign of strict concavity of \(|X|^{r/e}\).
+
+\section{Three complete transfers at threshold four}
+For this section \(j=4,r=3,\ P_i=P_{i,4}\), and
+\(A=P_n,\ B=P_{n-3},\ C=P_{n-6}\). Let \(p\) denote the
+number of eligible labels \emph{before} removal, and set
+\[
+ c=\binom{p-1}{3},\qquad d=\binom{p-4}{3},\qquad F_d=B-dsC .
+\]
+\begin{theorem}\label{t:main}
+For \(p=7,8,9\) and every integer \(n\ge p\), \(F_d\) has only simple
+negative roots. At every one of them,
+\[
+        \frac{c}{2d}B(t)^2-A(t)C(t)>0 .
+\]
+The updated rows \(M_{n-3,p-4}\prec M_{n,p-1}\) strictly interlace.
+The three strengths \(d\) are \(1,4,10\), and their Tur\'an
+coefficients \(c/(2d)\) are respectively \(10,35/8,14/5\).
+\end{theorem}
+\begin{proof}
+After removing a label, the upper row has \(p-1\le8\) eligible
+labels and the lower row \(p-4\le5\). They can hold at most two and
+one disjoint eligible triples. Expansion of \eqref{t:x} gives
+\begin{equation}\label{t:two}
+ U^*=A-csB+\tfrac12cds^2C,\qquad F_d=B-dsC .
+\end{equation}
+This argument includes \(p=9\), when the row before deletion can hold
+three triples. At a root \(z\) of \(F_d\),
+\(U^*(z)C(z)=A(z)C(z)-(c/(2d))B(z)^2\).
+The ordinary classification gives \(C\prec B\prec A\).
+The function \(H=B/(sC)\) has negative residues at each
+\(C\)-root and at \(1\), where its residue is \(-B(1)/C(1)\).
+The polynomial part is constant. Thus \(H'>0\) off its poles.
+At each negative crossing \(H=d\),
+\(F'_d(z)/C(z)=(1-z)H'(z)>0\).
+
+Sections~\ref{t:finite} and \ref{t:large} establish \(AC<0\) at
+all the relevant roots except at \(p=n=9\), where the actual
+inequality is checked directly. Thus \(U^*(z)F_d'(z)<0\).
+The upper degree exceeds the lower degree by one. Positive leading
+and constant coefficients and the signs at the ordered \(F_d\)-roots
+put one simple \(U^*\)-root in every intervening gap and one in each
+outside interval before zero.
+\end{proof}
+
+\subsection{A simultaneous certificate at finite orders}\label{t:finite}
+Let \(m=\deg A\), \(D_0>0\) and \(F_{D_0}(0)>0\). Suppose dyadic
+\(q_1<\cdots<q_m<0\) satisfy, with \(s_i=(-1)^{m-i}\),
+\begin{equation}\label{t:seps}
+ -s_i A(q_i)>0,\qquad s_iB(q_i)>0,\qquad
+ s_i F_{D_0}(q_i)>0 .
+\end{equation}
+The \(i\)-th ordinary \(A\)-root \(a_i\) then lies just to the right
+of \(q_i\), before the next separator (before zero for the last).
+Interlacing and the \(B\)-sign in \eqref{t:seps} exclude a \(B\)-root
+between \(q_i\) and \(a_i\). On this interval the function \(sC/B\)
+is decreasing, as the reciprocal of \(H\). Hence
+\((sC/B)(a_i)<(sC/B)(q_i)<1/D_0\).
+No moving branch \(F_d=0\) meets an \(A\)-root at
+\(0<d\le D_0\). It cannot intersect a \(C\)-root. At \(d=0\) all
+finite branches start at the \(B\)-roots, where \(AC<0\) by the
+ordinary directed signs. If the degrees of \(B,C\) agree, the extra
+branch starts at \(-\infty\) with \(AC<0\) there by its leading
+sign. The levels of \(H\) move strictly right; \(F_{D_0}(0)>0\)
+keeps them negative. This proves the stronger sign simultaneously
+throughout the interval.
+
+The finite data comprise 32632 points for \(10\le n\le512\) and
+469362 for \(513\le n\le2005\), at \(D_0=10\). The rows are generated
+from the labelled partition recurrence. Every supplied \(q=-h/2^k\)
+is an exact dyadic. Directed evaluations certify the three signs of
+\eqref{t:seps}; multiplication by \(2^{k\deg P}\) gives an integer
+Horner test for the same signs. The file with the 501994
+strength-ten witnesses also contains the three initial rows used
+for strength one in the smaller replay. The accepted checks use
+the supplied numbers and the original rows. No zero approximation
+is an assumption of \eqref{t:seps}.
+
+For \(p=7,n=7\), \(A=652+225t,\ B=14+t,\ C=1\):
+the root is \(-13/2\) and the required margin is \(1373\).
+At \(n=8\) the strength-one root is \(-11/2\) and
+\(AC=-13795/2\). For \(p=8,n=8\) the strength-four root is
+\(-19/7\) with \(A=-27370/49\). In row nine
+\[
+ A=12644+8062t+441t^2,\qquad B=166+37t,\qquad C=5.
+\]
+The strength-four root is \(-146/57\in(-3,-2)\). The convex \(A\)
+is negative at both endpoints. At strength ten the root is \(-4/3\),
+with
+\[
+       AC=40180/3>0,\qquad (14/5)B^2-AC=222460/9>0 .
+\]
+In particular the strengthened sign cannot replace the sampled one at
+this actual row. Together with continuity along the increasing branches
+these checks give \(AC<0\) for \(n\ge7,\ 0<d\le1\), for \(n\ge8,\
+0<d\le4\), and for \(n\ge10,\ 0<d\le10\).
+
+\subsection{Unbounded orders and the true first contact}\label{t:large}
+For \(n\ge2006\) and every \(0<d\le(n-3)^2/50000\) all roots of
+\(F_d\) are simple negative, with \(AC<0\) at each. The lower
+endpoint \(n=2006\) already covers strength ten. The proof in the
+accompanying analytical details combines the ordinary saddle estimates
+of \cite{fang} with bounds on backward coefficient ratios at actual
+ordinary roots. We indicate where the quadratic strength enters.
+At an \(A\)-root use its circle \(z=Re^{i\theta}\) with
+\(S=z+z^2/2+z^3/6,\ V=e^z-1-S\). If \(X_{-k}\) is the common
+positively normalized coefficient integral with angular multiplier
+\(e^{ik\theta}\), integration of a periodic derivative gives exactly
+\[
+ 4t_0 X_{-6}=-(1-2/n)X_{-2}
+  +{\cal J}\!\left[e^{2i\theta}
+       \bigl\{zS'(z)/n-(|t|/n)(zV'(z)-z^4/6)\bigr\}\right],
+ \qquad t_0=|t|R^4/(24n).
+\]
+On \(250/n\le R\le1/10\) the last integral has modulus below
+\(0.048\) in peak units. It controls the relative sign of the sixth
+backward coefficient even near cancellation of the leading cosine.
+The five exterior windows, the regular middle arc and the inner fold
+complete the comparison. The finite and unbounded parts meet in
+consecutive rows.
+
+For general fixed \(j\ge4\), take \(r=j-1\) and the analogous
+three ordinary rows spaced by \(r\). Let \(d_n^*\) be the first
+positive strength admitting a strictly negative common zero of
+\(A\) and \(F_d\). Then
+\[
+ d_n^*=\left(\max_{A(z)=0}\left((1-z)C(z)/B(z)\right)_+\right)^{-1}
+       \sim\frac{n^{j-2}}{2(j-2)!}.
+\]
+At threshold four this is \(n^2/4\). At the contact the sampled
+quantity still equals \(10B^2>0\), since \(A,B\) have disjoint roots.
+The sharp scale is thus the one for the strengthened comparison.
+
+There is also a sharp eventual bound independent of the pencil.
+For each fixed \(j\ge4\), with the ordinary rows spaced by \(r=j-1\),
+\[
+ \lim_{n\to\infty}\ 
+ \sup_{\substack{t\le1\\B(t)\ne0}}\frac{A(t)C(t)}{B(t)^2}=1.
+\]
+Consequently every fixed \(\mu>1\) gives
+\(\mu B(t)^2-A(t)C(t)>0\) simultaneously for all \(t\le1\) at all
+sufficiently large orders. At a \(B\)-root strictness uses ordinary
+directed interlacing. The proof controls both signs of the backward
+insertion at the same saddle, with a separate estimate as the phase
+approaches its double point. This bound extends the domain in the
+mark; Theorem~\ref{t:main} supplies the missing finite orders for
+the three stated transfers.
+
+\section{A positive density of eligible labels}
+\begin{theorem}\label{t:density}
+Fix \(j\ge4\). There exist \(c_j>0,\ N_j\) such that
+\(n\ge N_j,\ r\le e\le c_j n,\ 0<\eta\le1\) imply
+\(U_{n-r,e-r,\eta}\prec U_{n,e,\eta}\).
+Both rows have simple negative roots and each upper root moves strictly
+right as \(\eta\) increases.
+\end{theorem}
+The constants can depend on \(j\). The assertion covers all
+sublinear eligible counts and some fixed positive density. An important
+step is the simultaneous control of two deletions in the auxiliary
+polynomial
+\[
+ F_{N,E}(z)=\sum_{k\ge0}\frac{(E)_{\underline{rk}}}
+               {(N)_{\underline{rk}}k!}\,z^k .
+\]
+In the useful normalization the finite originating amplitude is
+\(F_{n,e}(w n^r/(e)_{\underline r})\). Subtracting the two falling
+factorial numerators, or the reciprocals of the two denominators,
+gives exact vertical and horizontal difference identities. Iterating
+their ratios proves a zero-free disk \(|w|\le c'_r e\) when
+\(e=o(n)\). Its logarithm and its first two derivatives can be used
+inside the ordinary saddle phase. The real angular loss, the regular
+two-saddle comparison, the moving Airy transition and the finite
+outer ranks exclude a first common root. Diagonalizing a hypothetical
+failure for every positive density would produce a failing sequence
+\(e=o(n)\). The full argument, including the normalized deletion
+differences when \(\eta\) tends to zero, is in the accompanying
+proofs. Differentiating \eqref{t:x} gives
+\(\partial_\eta U_{n,e,\eta}=\binom er(t-1)U_{n-r,e-r,\eta}\).
+At a simple upper root this yields the asserted strict velocity.
+
+\section{The high-density boundary at threshold four}
+At full activity the constant term only counts blocks of size at most
+\(r\), each with at most \(r-1\) eligible labels. With \(e\) eligible
+and \(b=n-e\) ineligible, the minimum possible block count is
+\[
+ B_*=\max\{\lceil n/r\rceil,\lceil e/(r-1)\rceil\}.
+\]
+Both capacities can be attained by distributing eligible labels among
+\(B_*\) boxes and then filling empty places with the other labels.
+For any fixed color profile with \(B_*\) blocks its contribution is at
+least \(e!b!/(B_*!(r!)^{B_*})\). For an upper bound, order the
+blocks, sum the bounded compositions and forget the order, giving
+at most \(e^{O_r(n)}n!/B_*!\). Stirling's bounds therefore yield
+\[
+ \log U_{n,e,1}(0)=(n-B_*)\log n+O_r(n).
+\]
+At any fixed \(\eta<1\) the all-eligible \(r\)-block carries a positive
+unmarked weight, so the same leading term has \(B_*=\lceil n/r\rceil\)
+at every density. The kink at \(e/n=(r-1)/r\) for \(\eta=1\)
+concerns the constant term.
+
+For \(j=4\), fix \(\epsilon>0\) and a positive integer \(K\).
+Let \(e/n\ge2/3+\epsilon,\ b=n-e,\ N=n-3b-6\),
+\(h=b/N,\ s=\sqrt{N}-1/2+3h+3h^2\).
+At full activity set \(a=\binom{e-1}2,\ b_1=\binom{e-4}2\),
+\(T=aL^2-b_1UD\) as above, and let \(F=M_{n-3,e-4}\).
+The \(K\) negative zeros \(z_i\) of \(F\) closest to zero are
+simple for all sufficiently large \(n\). With \(a_i\) the increasing
+positive simple zeros of
+\(\Phi(u)=\sum_{k\ge0}(-u)^k e^{-k^2/4}/k!\), one has
+\[
+       -e^s z_i=a_i+o(1),\qquad
+       \frac{N\,T(z_i)}{L(0)U^*(0)}
+           =\frac94[a_i\Phi'(a_i)]^2+o(1)>0 .
+\]
+The bounds are uniform over the stated counts and \(i\le K\). The
+two-color coefficient proof also treats \(N(1-\eta)\) bounded; it
+translates \(s\) by \(-N(1-\eta)/4\). The range of ranks here is a
+fixed number at the inner edge. The critical density and a general
+positive fraction above it still lack a whole-row comparison.
+
+\section{Algebraic scope and failure tests}
+At a strength where \(AC<0\) at all \(F_d\)-zeros, take
+\(V=A-usB+vs^2C\) with \(u,v>0\).
+By \eqref{t:two} and the residue sign, \(V\) brackets every
+\(F_d\)-root strictly if and only if
+\[
+ v-ud<\min_{F_d(z)=0}\frac{-A(z)}{(1-z)^2C(z)} .
+\]
+Its last zero is below one since \(V(1)>0\); it lies below zero
+precisely when \(A(0)-uB(0)+vC(0)>0\). This exact two-parameter
+region is a purely algebraic consequence of the ordinary-row input.
+At a physical stationary mark, real-rootedness of the entire activity
+polynomial would suffice by Newton's inequality. At \(e=n=9\) and
+\(t=-100\), the genuine polynomial instead equals
+\[
+       X=3616444-296856y+4200y^2+280y^3 ;
+\]
+its discriminant is negative, though its required curvature is positive
+throughout \(y\le0\). With all labels eligible and ordinary mark zero
+the true normalized curvature is positive for every nonnegative
+triple weight and all \(n\ge6\), by the involution recurrence and
+a weighted variance bound. Removing the physical activity restriction
+does change the root-sampled statement: at \(n=e=3m+2\), for all
+sufficiently large \(m\) and for \(-\delta\le t\le0\) with a fixed
+\(\delta>0\), there is an actual lower-row sample of negative
+curvature at a strength of order \(m\).
+
+The earlier abstract state and finite-moment obstructions and the
+actual ordinary failure at \((18420,9)\) remain controls for any
+proposed all-threshold induction. The complete \(p=7,8,9\) proof
+above relies on the ordinary contour theorem and a finite certificate.
+An elementary propagation rule covering all eligible counts and
+explaining the boundary between ordinary cutoffs eight and nine
+remains open.
+
+\paragraph{Proofs, data and provenance.}
+The companion \emph{Proofs for sampled Tur\'an inequalities with
+eligible labels} contains the contour estimates, deletion identities,
+inner limits and comparison examples. The dyadic finite tape and its
+integer acceptance rule are specified there. Chengyi Fang initiated,
+funded and directed this AI-assisted research. AI systems derived
+and checked the mathematics, wrote the verification programs and
+prepared the text. The sponsor has not independently verified the
+mathematical proofs.
+\begin{thebibliography}{9}
+\bibitem{alex} P. Alexandersson, \emph{Set partitions with big blocks:
+real-rooted polynomials?}, MathOverflow 462360 (2024).
+\href{https://mathoverflow.net/q/462360}{Original question}.
+\bibitem{reachable} P. Alexandersson, \emph{Big-block thresholds
+4--8: independent proof after the \(j=9\) counterexample}, RealRooted,
+issue 1773. \href{https://github.com/PerAlexandersson/RealRooted/issues/1773}{Research record}.
+\bibitem{fang} C. Fang, \emph{The real-rootedness threshold for set
+partitions counted by large blocks}, version 4, 30 November 2026.
+\href{https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v4.0.0}{Version 4 manuscript and certificates}.
+The earlier \href{https://hexagonmath.org/2611.01129v3}{Hexagon
+2611.01129v3} gives the obstruction at row 18517. The release also
+links an \href{https://doi.org/10.5281/zenodo.24644189}{earlier Zenodo edition}.
+\bibitem{schubr} S. Schubr, \emph{Interlacing windows for ordered set
+partitions counted by large blocks}, edition 1 (2026).
+\href{https://doi.org/10.5281/zenodo.24575152}{Versioned paper}.
+\end{thebibliography}
+\end{document}

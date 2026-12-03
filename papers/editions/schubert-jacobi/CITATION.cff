@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "Please cite the manuscript when using its proof or verification materials."
 type: software
-title: "Jacobi-node signs for Schubert matroid Z-polynomials with a decorated column — reproduction materials"
-version: "1.0.0"
-date-released: 2026-11-30
+title: "Weighted Schubert matroid Z-polynomials with one or two long columns — reproduction materials"
+version: "2.0.0"
+date-released: 2026-12-03
 authors:
   - family-names: Fang
     given-names: Chengyi
@@ -14,13 +14,13 @@ license:
   - CC-BY-4.0
 preferred-citation:
   type: unpublished
-  title: "Jacobi-node signs for Schubert matroid Z-polynomials with a decorated column"
+  title: "Weighted Schubert matroid Z-polynomials with one or two long columns"
   year: 2026
   authors:
     - family-names: Fang
       given-names: Chengyi
       orcid: "https://orcid.org/0009-0006-1237-7763"
-  version: "1.0.0"
-  url: "https://github.com/F1Justin/MathLab/releases/tag/schubert-jacobi-v1.0.0"
-  abstract: "Using the Motzkin–rook formula, we prove simple negative roots in every admissible rank for boards with column heights 1^p, 2^q and a final column of height 2, 3, n−2 or n−1. Arbitrary nonnegative multiplicative column weights are allowed. For a single column, a nonnegative Chebyshev expansion of a normalized Jacobi convolution proves the required node sign at every truncation height."
+  version: "2.0.0"
+  url: "https://github.com/F1Justin/MathLab/releases/tag/schubert-jacobi-v2.0.0"
+  abstract: "All admissible heights and ranks have simple negative zeros for a single long column and nonnegative short-column weights. The two-long-column proof covers all ranks through height 33 and from height 2 × 10^19, or rank at least 256 times the larger height, with a further 64-times range from height 2904."
   notes: "Chengyi Fang initiated and directed the project and is the contact for corrections. AI systems developed and checked the mathematical arguments, wrote and ran the verification code, and prepared the manuscript. The sponsor has not independently verified the proofs."

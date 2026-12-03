@@ -1,0 +1,217 @@
+% Main article and its electronic proof supplement. Compile twice with pdflatex.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[left=.96in,right=.96in,top=.86in,bottom=.86in]{geometry}
+\usepackage{xcolor,booktabs,array}
+\usepackage[colorlinks=true,linkcolor=blue!40!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\hypersetup{pdftitle={The even ramp factor in the Sidon window--table problem},pdfauthor={Chengyi Fang}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\one}{\mathbf1}
+\newcommand{\pf}[1]{\S\ref{pf-#1}}
+\newcommand{\Nneg}{\mathcal N}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks
+\title{The even ramp factor in the Sidon window--table problem}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+The autocorrelation of the one-sided linear ramp is the limiting profile in the sharp window--table bound of Akwei and Williams. We study the radius and table cost required to approach it with a single real even window. At support radius \(R\), allowing the square to change sign gives an error of order \(R^{-3/2}e^{-\rho R}\), where \(\rho=2.088843\ldots\) is the height of the first spectral branch point. Pointwise nonnegativity forces a strict loss in the exponent. A compact repair within \(1.966\) times the cutoff radius attains both table covers, has exact energy, and gives complete cost of order \(R^{-1/2}e^{-\rho R/1.966}\). Under subexponential growth of one real Laplace transform the optimal exponent is \(\rho/2\). If the combined autocorrelation error \(\varepsilon\) and its positive exterior first moment \(T\) are prescribed, the least complete excess has order \(\varepsilon^2+T\). Fixed smooth interior directions admit an exact spectral cost. The negative mass of the canonical factor is the limiting sharp separation constant, and the one-sided loss from this value at \(L^1\) autocorrelation error \(e\) has sharp order \(e^{2/3}\), even for complete compact witnesses. A finite certificate gives the product gap \(3/12500\) for nonnegative symmetric single windows.
+\end{abstract}
+
+\section{The WT problem and the ramp}
+Write \(\widetilde w(x)=w(-x)\) for real windows. In the window--table method of Carter, O'Bryant and Tao \cite{cot}, a finite law consists of pairs \(w_i,t_i\) of bounded real functions with probabilities \(p_i\). Each \(w_i\) has integral one and support in \([0,v]\). The parameter \(\sigma\) satisfies \(\sigma\ge2v\); each \(t_i\) is supported in \([-v,\sigma]\) and is one on \((0,\sigma-v)\). The inequalities are
+\[
+ \sum_i p_i(w_i*\widetilde w_i)\ge0 \ \text{on }\R,\qquad
+ \sum_i p_i(w_i*t_i)\ge1\ \text{on }[0,\sigma].
+\]
+The actual costs are \(\beta=\sum_i p_i\|w_i\|_2^2\) and \(\alpha=\sum_i p_i\|t_i\|_2^2-\sigma\). Randomizing the table conditionally on its window leaves the cover unchanged on replacing it by its conditional mean and can only lower \(\alpha\). The estimates below use the actual costs on upper bounds; increasing an allowed budget preserves all lower bounds.
+
+Akwei and Williams proved that the infimum of \(\alpha\beta\) is \(8/9\), including the separate restrictions to a deterministic law or to atomwise symmetric lists \cite{aw}. They use Akwei's deterministic one-sided ramp discretizations and centered box ensembles to realize the two restricted infima \cite{akwei-limit,akwei-box}. They derived a two-ended renewal identity, stability of the mean autocorrelation, and a logarithmic obstruction for the normalized declared width. Their verification supplement also gives a strict gap for a nonnegative single symmetric window and a finite width-seven witness. An approximation theorem for an individual joint WT law gives the same infimum when a \emph{single signed symmetric pair} must reproduce the input law's autocorrelation and symmetrized cover \cite{even}. In what follows, witnesses approach a specified extremal profile, and we measure their cost at a specified radius or autocorrelation error.
+
+The autocorrelation of \(w(t)=2(1-t)\one_{[0,1]}(t)\) is
+\[
+ A(t)=\bigl(4/3-2|t|+(2/3)|t|^3\bigr)\one_{|t|\le1}.
+\]
+We use \(\widehat f(\xi)=\int e^{-it\xi}f(t)\,dt\), and put \(g=|\widehat w|=\sqrt{\widehat A}\), \(W=g^\vee\). A dilation sets the energy of each single-window witness to \(4/3\) while preserving the product. We take the mass-one real window \(V\) to be even about zero. Let \(B=V*V\), \(\Delta=\alpha\beta-8/9\), and set
+\[
+ e_1=\|B-A\|_1,\quad e_\infty=\|B-A\|_\infty,\quad
+ \varepsilon=e_1+e_\infty,\quad T=\int_1^\infty tB(t)\,dt\quad(B\ge0).
+\]
+A \emph{complete} witness uses a bounded compact normalized window, an everywhere nonnegative \(B\), and a finite table meeting both end covers and the plateau condition. We keep three lengths distinct: \(a\) is a cutoff of \(W\), \(R\) bounds the actual support of \(V\) in \([-R,R]\), and \(H=v/2\) is the declared window half-width available to position both table shoulders. In particular \(B\) is supported in \([-2R,2R]\). A bound exponential in \(R\) is stated in \(H\) only when the construction also bounds \(H\).
+
+\section{Spectral recovery, and the obstruction at a fixed radius}
+The bilateral Laplace transform of the ramp is \(2(z-1+e^{-z})/z^2\). Write \(-\rho+iy\) for its first zero with positive imaginary part. The simple conjugate branch points of \(g\) above the real Fourier axis have height \(\rho=2.088843\ldots\) and opposite real coordinates \(y=7.461489\ldots\). The parity obstruction for an exactly compact even square root, including the rescaled one-dimensional spherical correlation, was identified by Ehm, Gneiting and Richards \cite{egr}. Akwei suggested combining the coincident ramp and renewal zeros with WT stability \cite{exchange}. The estimates below use the physical-space tail of the square root and the sign restrictions on its autocorrelation.
+
+\begin{theorem}\label{th:profile}
+The real even function \(W\) is in \(L^1\cap L^2\), has mass one and squared energy \(4/3\). As \(x\to+\infty\),
+\[
+ W(x)=e^{-\rho x}x^{-3/2}\bigl(2\Re(c e^{iyx})+O(x^{-1})\bigr),\quad c\ne0.
+\]
+For every real even integrable \(V\) of mass one and \(\|V\|_2^2=4/3\) with small \(e_1\), \(\|V-W\|_2\ll e_1^{1/4}\). For bounded even mass-one windows of radius \(R\), with the square allowed to change sign, the least \(\varepsilon\) is \(\asymp\delta_R\), where \(\delta_R=R^{-3/2}e^{-\rho R}\). The same order is valid if energy \(4/3\) is imposed.
+\end{theorem}
+\begin{proof}
+On the real line \(g(\xi)\asymp(1+|\xi|)^{-1}>0\). For \(|\xi|\le c_0e_1^{-1/2}\), the real function \(\widehat V\) has positive sign by continuity from zero and \(|\widehat V^2-g^2|\le e_1\). Hence \(|\widehat V-g|\ll e_1(1+|\xi|)\). The square integral of this bound is \(O(\sqrt{e_1})\). The target tail contributes \(O(\sqrt{e_1})\); equality of total energies and integration of \(|\widehat V^2-g^2|\) on the central interval give the same bound on the tail of \(\widehat V^2\). Plancherel proves recovery. In particular every normalized near-optimal single even WT window converges to \(W\), by Akwei--Williams' \(e_1\le24\sqrt\Delta+31\Delta\).
+
+To obtain the displayed tail one shifts the Fourier contour above the nearest pair of simple zeros after subtracting \(2/\sqrt{z^2+c_0^2}\) with \(c_0>\rho\) above the new contour. Each square-root jump has a nonzero leading coefficient times the square root of its height above the zero. Laplace integration gives the power \(x^{-3/2}\); the remainder contour and subtracted function decay faster. Filtering \(W\) by a fixed compact smooth kernel nonzero at these zeros retains this tail. Filtering \(V\) by the same kernel controls \(V-W\) uniformly to \(O(e_1)\), using the phase bound on the central frequencies and rapid decrease outside. One oscillation beyond the filtered support therefore forces \(e_1\gg\delta_R\). Conversely truncation, mass normalization and bounded clipping give \(\varepsilon\ll\delta_R\) by Young's inequality. Starting at \(R-1\) allows the \(1+O(\delta_{R-1})\) energy dilation. The frequency-tail estimate without a uniform energy assumption and the exact clipping estimates are proved in \pf{wt-ramp-tail} and \pf{ramp-root}.
+\end{proof}
+
+\begin{theorem}\label{th:strict}
+For every sufficiently large real \(a\), the normalized cutoff \(b_a=W\one_{[-a,a]}/\int_{-a}^aW\) has an autocorrelation dip at a lag \(a+O(1)\) of depth at least \(c\delta_a\), persisting on an interval of fixed positive length. There are \(d_1,d_2,e_0>0\) such that for sufficiently large actual radius \(R\) every real even mass-one window with \(B\ge0\) has \(e_1\ge e^{-(\rho-d_1)R}\). Already \(\int_{-1}^1|B-A|\le e_0\) forces \(T\ge e^{-(\rho-d_2)R}\). Every normalized complete witness then satisfies \(\Delta\gg e^{-(\rho-d_2)R}\).
+\end{theorem}
+\begin{proof}
+At \(a+s\), the leading cutoff square is the real part of \(e^{iy(a+s)}\) times an explicit incomplete Laplace integral. For \(s\) large and bounded this integral is \(2c\,s^{-1/2}+O(s^{-3/2})\); choosing \(s\) in a fixed full oscillation gives the dip, with uniform errors (\pf{ramp-root}). This local argument bounds the \(L^2\) size of any repair below by \(c\delta_a\). A strict exponential loss requires all lags. After a fixed positive smoothing, sample the nonnegative square at two interlaced sequences of macroscopic lags outside the support of the window. The two first-branch contributions have alternating phase, giving estimates for two real components of an endpoint Laplace transform. Polynomial interpolation on a contiguous block forces its low moments to be small, contradicting nonzero canonical mass still recovered inside the core. The bounds for both phases, the degree, and the interpolation remainder are in \pf{strict-loss}. To retain only interior control, first take the two moving simple zeros of the transform of \(B\one_{[-1,1]}\) and use a compact convolution-power filter on an expanding frequency interval (\pf{band-limited-moment}, \pf{strict-exterior-loss}). Finally \(K([0,t-1])\ge t\) for \(t>1\), so the nonnegative exterior contribution to the renewal identity below gives \(\Delta\ge4T/3\).
+\end{proof}
+The signed analogue has absolute exterior moment \(\int_1^{2R}t|B(t)|\,dt\) of optimal order \(R^{-1/2}e^{-\rho R}\) when the interior error is \(O(R^{-2})\) (\pf{adaptive-band-moment}). Thus positivity changes the possible exponential rate even when only the exterior is charged.
+
+\section{Complete repairs and the role of tilted tails}
+\begin{theorem}\label{th:repair}
+For every sufficiently large \(a\), a complete deterministic symmetric witness has a window \(V_a\) with
+\[
+ \begin{gathered}
+ \|V_a-b_a\|_1+\|V_a-b_a\|_2=O(\delta_a),\qquad
+ R\le(983/500)a+o(1),\qquad H=O(a),\\
+ \varepsilon\asymp\delta_a,\qquad
+ T\asymp\inf_{\rm tables}\Delta\asymp\Delta_{\rm constructed}\asymp a\delta_a .
+ \end{gathered}
+\]
+For each sufficiently large prescribed \(R\) this gives \(\varepsilon\asymp R^{-3/2}e^{-500\rho R/983}\) and complete cost \(\asymp R^{-1/2}e^{-500\rho R/983}\).
+\end{theorem}
+\begin{proof}
+Two positive slowly varying peaks at \(\pm a\) dominate the sign-changing convolution of the removed tail near its first oscillations. A signed collection of small exterior pulses approximates the oscillatory branch contribution farther out. A positive truncated Gaussian supplies the remaining square at lags beyond the cancellation interval. The inequalities for these three regions join with positive margins. A bounded approximation, mass normalization and simultaneous energy dilation preserve those margins. All estimates on the two peaks and the joins appear in \pf{positive-core-repair}. The half-plane Green interpolation criterion, including the real pulse coefficients, their support and their tilted budget, is proved in \pf{half-plane-cut-radii}. For \(983/500\), the explicitly specified affine node density on \([1.113,1.270]\) satisfies each inequality with an outward rational margin (\pf{green-radius-1966}). The positive peaks retain exterior mass of order \(\delta_a\) at distance comparable to \(a\). Consequently the moment and its lower cost have order \(a\delta_a\). Section~\ref{sec:cost} supplies the matching finite table. Decreasing the core by a fixed constant absorbs the final \(o(1)\) for an assigned support radius.
+\end{proof}
+
+\begin{theorem}\label{th:tilt}
+Let \(m_V(s)=\int e^{st}V(t)\,dt\). In the subclass \(\log(1+m_V(\rho))=o(R)\), the optimal exponential rate in actual radius is \(\rho/2\) for \(e_1\) with \(B\ge0\), for \(T\) with \(B\ge0\) and vanishing interior error, and for complete normalized table cost. An explicit sequence attains these exponents with \(R=2a+O(1)\) and \(O(\delta_a)\) repair. An \(O(\delta_a)\) repair in \(L^2\) at \(R\le B_0a\), \(1<B_0<2\) fixed, with nonnegative square, must have exponentially large tilted exterior variation.
+\end{theorem}
+\begin{proof}
+For compact even \(V\), \(|\widehat V(x+is)|^2=|\widehat B(x+is)|\le m_V(s)^2\); continuity from zero gives \(m_V(s)>0\). Cauchy--Schwarz and Plancherel give, for a compact filter \(\phi\) of radius \(h\),
+\[
+ \int e^{st}|(V*\phi)(t)|\,dt
+       \le \sqrt{2(R+h)}\,m_V(s)\|e^{st}\phi\|_2 .
+\]
+The bound remains subexponential for the moving heights \(s\to\rho\) and filter supports \(h=o(R)\) used to study \(T\). The macroscopic sign argument in \pf{subexponential-tilt-exponent} now applies to the smoothed factor; \pf{single-laplace-exponent} checks both choices of filter. Without exponential growth in the tilt, a rate strictly above \(\rho/2\) would require signed exterior moments to reproduce a nonzero interior value beyond the allowed interval. The doubled construction in \pf{optimal-cutoff-repair} has bounded tilted variation and attains all three rates. Its finite table has \(H=5R/2+O(1)\). For the last statement use the same obstruction at scale \(a\); Cauchy--Schwarz bounds the tilted change inside the core by \(O(a^{-3/2})\). Thus the exponential variation must lie beyond the core (\pf{doubling-tail-rigidity}, \pf{subexponential-tilt-exponent}).
+\end{proof}
+Theorems~\ref{th:strict}--\ref{th:tilt} place the unrestricted optimal exponential costs between \(500\rho/983\) and \(\rho-d_2\); the values of \(d_1,d_2\) need not agree. The one-slit Green and Gaussian sufficient condition has its own strict lower radius ratio of \(1.95\) (\pf{arcsine-radius-barrier}). Faster decay in the unrestricted class forces exponentially large signed weighted tails and many separated intervals carrying positive net mass (\pf{cost-forced-net-tails}, \pf{logarithmic-exterior-packets}).
+
+\section{Which errors enter the complete cost?}\label{sec:cost}
+Let \(U=\one_{[0,1)}\,dt\) and \(K=\sum_{j\ge0}U^{*j}\). Then \(K=\delta_0+k(t)\,dt\) on the positive half-line, with \(1\le k(t)\le\mathrm e\) and \(k(t)=2+O(2^{-t})\). The ramp renewal identity yields \(K*A/2=1\) on the positive half-line. The first-window correlation calculation is due to Akwei; Chen also derived the associated boundary-correlation formula and half-line potential \cite{akwei-limit,chen,aw}. With \(\psi\) the window translated into its declared interval, the ideal one-sided shoulder is \(\Omega=K*\psi/2\). Write \(P\) for an actual symmetric table's rising shoulder and \(F(s)=\int\psi(y)P(s+y)\,dy-1\) for its surplus. Completing the square at both edges in the Akwei--Williams identity gives
+\[
+ \frac34\Delta=2\|P-\Omega\|_2^2+2\int_{[0,\infty)}F\,dK+D_B,\qquad
+ D_B=\int_1^\infty B(t)K([0,t-1])\,dt .
+\]
+The two distinct residuals and surpluses enter separately for a general table. In either case \(\Delta\ge4T/3\).
+\begin{theorem}\label{th:cost}
+Uniformly for small \(\eta>0\) and every finite \(\tau>0\), the least complete normalized excess over all windows with \(\varepsilon=\eta\), \(T=\tau\) is
+\[
+ \Theta(\eta^2+\tau).
+\]
+The smallest support radius and the smallest possible declaration, up to absolute factors, have order \(\log(1/\eta)+\log^+(1/\tau)+\tau/\eta\). The two targets can be attained exactly and simultaneously. For any specified normalized even window of radius \(R\ge1\), \(\|V\|_1\le M\), \(B\ge0\), \(\varepsilon\le1/2\), a deterministic symmetric table costs at most \(C_M(\varepsilon+T+2^{-q})\) with declaration \(H=3R+q+1\), \(q\ge1\).
+\end{theorem}
+\begin{proof}
+Akwei--Williams stability controls \(e_1\). Testing the negative defect against the positive cover and comparing \(B(x+h)-2B(x)+B(x-h)\) with the central second difference bounds the positive defect as well. Explicitly \(e_\infty\le8(55\mathrm e/2+1/\sqrt2)\sqrt\Delta\) for \(\Delta\le1\) (\pf{uniform-cost-stability}). This and the exterior term give the lower cost. A compact perturbation supported inside the ramp carries the quadratic part. Small translated copies of a smooth window prescribe the exterior mass and its displacement, with a separate energy dilation. Varying the two amplitudes continuously gives the exact two target numbers; the separate placements and intermediate-value argument are in \pf{prescribed-tail-cost} and \pf{prescribed-tail-radius}. The signed radius lower bound controls \(\log(1/\eta)\), and the exterior obstruction controls \(\log^+(1/\tau)\). Compact support gives \(T\le2R e_1\), supplying the third term.
+
+For the specified-window upper bound, the ideal cover defect is \(K*(B-A)/2\). Its negative part has a decreasing integrable majorant of mass \(O(\varepsilon+T)\). Truncate the ideal shoulder to its constant plateau and fill each remaining deficit by convolving the window with an appropriate nonnegative majorant. Its effect on the cover is a convolution against \(B\), which is everywhere nonnegative. The two reflected placements then meet the plateau and the cover at both ends. The support estimate and the cost of the two corrections, including the pairing with the atom of \(K\), are given in \pf{moment-cost}.
+\end{proof}
+
+\section{A prescribed interior shape and a prescribed finite window}
+For a nonnegative even target \(B\) with \(B-A\in C_c^\infty(-1,1)\), \(\int B=1\), \(B(0)=4/3\) and \(\widehat B>0\), let \(\mathcal C(B)\) be the limiting infimum of complete excess under \(L^1\) convergence of autocorrelations to \(B\). Write \(r_B=\widehat B/\widehat A\), \(\ell=(\log r_B)^\vee\), \(\ell_+=\ell\one_{(0,\infty)}\), \(\mu=K*\exp_*(-\ell_+)\), and
+\[
+ \mathcal S(B)=\frac4{3\pi}\int_\R\frac{r_B(\xi)-1-\log r_B(\xi)}{\xi^2}\,d\xi,\quad
+ \|v\|_B^2=\frac1{2\pi}\int\widehat B(\xi)|\widehat v(\xi)|^2\,d\xi .
+\]
+Here \(\exp_*\) is the exponential in the unital convolution algebra. The subscript \(+\) selects the causal part of the real even logarithm.
+\begin{theorem}\label{th:projection}
+With a unique minimizing measure,
+\[
+ \mathcal C(B)=\mathcal S(B)-\frac23
+   \min_{\substack{\nu\ge0,\ \operatorname{supp}\nu\subset[0,\infty)\\\nu-\mu\in H^{-1}(\R)}}
+                      \|\nu-\mu\|_B^2 .
+\]
+For each fixed real even \(E\in C_c^\infty(-1,1)\) with \(\int E=E(0)=0\), this correction vanishes for \(B=A+\eta E\) and all sufficiently small \(|\eta|\). The exact second-order cost is
+\[
+ Q(E)=\frac{2}{3\pi}\int_\R\frac{|\widehat E(\xi)|^2}{\xi^2\widehat A(\xi)^2}\,d\xi .
+\]
+In fact every complete normalized family with \((V_\eta*V_\eta-A)/\eta\to E\) in \(L^1\) has \(\liminf\Delta_\eta/\eta^2\ge Q(E)\), and complete deterministic symmetric tables with \(R,H=O_E(\log(1/|\eta|))\) attain this coefficient.
+\end{theorem}
+\begin{proof}
+The norm \(\|\cdot\|_B\) is equivalent to \(H^{-1}\), since \(\widehat B\asymp(1+\xi^2)^{-1}\). The feasible differences are a closed nonempty convex set. Its minimum \(v_*\) satisfies \(G=B*v_*\ge0\) on the positive half-line and \(G=0\) almost everywhere for \(\mu+v_*\), by respectively adding and removing positive measures in the projection inequality. Thus \(\int G\,d\mu=-\|v_*\|_B^2\). The exact-cover causal shoulder costs \(\mathcal S(B)\); this follows by factoring \(r_B\) into its causal and anticausal convolution exponentials (\pf{exact-interior-cost}). Perturb the exact shoulder by \((\sqrt{\widehat B})^\vee*v_*/2\). Its cover increases by \(G/2\). Combining the square change with the preceding identity gives the subtraction \(2\|v_*\|_B^2/3\). The reverse inequality follows by testing the square completion against compact positive approximations to the minimizing measure. These tests and finite recovery of both shoulders are proved in \pf{positive-measure-projection-cost}. For a fixed smooth direction, \(\mu\) has positive density for small \(|\eta|\) by the convolution-algebra perturbation bound; the projection fixes it. Expanding the spectral integral gives \(Q(E)\). The stronger \(L^1\)-directional lower bound and the logarithmic finite recovery are in \pf{directional-quadratic-cost}. Directions varying with \(\eta\) can have \(\mathcal C(B)/\mathcal S(B)\to0\) (\pf{vanishing-entropy-ratio}).
+\end{proof}
+
+Fixed-window table optimization also allows real spectral zeros. If the input is a finite compact law \(p_i,w_i\) with nonnegative aggregate autocorrelation \(B=\sum p_iw_i*\widetilde w_i\), set
+\[
+ \operatorname{Cap}_B(I)=
+ \left(\min_{\nu\text{ a probability on }I}\iint B(x-y)\,d\nu(x)d\nu(y)\right)^{-1}.
+\]
+Then
+\[
+ \operatorname{Cap}_B([0,L])=L+\alpha_{\rm tab}+O_{w,p}(L^{-1})
+\]
+with \(\alpha_{\rm tab}\) the infimum of actual table surplus for that law. In particular the optimal unrestricted surplus depends only on \(B\), even when different physical branches use different tables. The energy minimizer gives the free-interval cover by first variation; averaging its interior excess supplies a cut that can be replaced by the required plateau at cost \(O(L^{-1})\). Both directions, including the compact-branch recovery, are proved in \pf{interval-capacity-and-window-laws}. For a fixed even window the exact dual and its finite-horizon approximation are in \pf{every-window-table-dual}--\pf{table-horizon-rate}; for the normalized box of length \(3/4\) the deficit in the finite-horizon product bound is \(1/(8M)+O(M^{-2})\).
+
+A compact nonincreasing probability density \(u\), with its left support endpoint at zero, has \(\alpha_{\rm tab}=2m\), \(m=\int_0^\infty t u(t)\,dt\). Its renewal law is the distribution of the endpoint in \(u(t)=u(0+)\Pr(X>t)\); its ideal two covers are exactly one. Approximation also permits jumps and lattice renewal measures (\pf{monotone-window-cost}). The infimum product \(2m\|u\|_2^2\) equals \(8/9\) exactly for the linear ramps up to the stated symmetries. Exact finite attainment of the table surplus within this law class has a different criterion: the specified decreasing factor \(u\) must be uniform on an interval (\pf{monotone-target-window-laws}). A rare reflected ramp gives a finite-horizon example with exact aggregate target \(A\). For reflection probability \(0\le p\le1/2\) and both windows fixed in the same centered unit interval, the optimal full cost with shoulders allowed radius \(R\) has order \(e^{-2\rho R}/(p+e^{-\rho R})\) (\pf{rare-reflected-ramp-rates}).
+
+\section{Negative mass and finite trigonometric tests}
+Put \(\Nneg(V)=\int V_-\). At zero excess the sharp limiting lower bound on \(\Nneg(V)\) is \(\Nneg(W)\). It is strictly positive; an exact rational trigonometric test in \pf{ramp-root} gives \(\Nneg(W)>0.014974529\). This lower estimate concerns the limiting profile itself. The finite-budget statement below applies to every admissible input window.
+\begin{theorem}\label{th:negative}
+For real even integrable mass-one windows, small \(e_1\) implies
+\[
+ \Nneg(V)\ge\Nneg(W)-Ce_1^{2/3}.
+\]
+The exponent is sharp among complete compact witnesses: for every sufficiently small \(e>0\) one can attain \(e_1\asymp e\) with \(e_1\le e\), \(\Nneg(W)-\Nneg(V)\asymp e^{2/3}\), \(e_\infty\asymp e^{2/3}\) and optimal complete cost \(\asymp e\). The construction allows radius to depend on \(e\).
+\end{theorem}
+\begin{proof}
+Near zero \(W(t)=-(2/\pi)\log|t|+O(1)>0\). At both unit translates \(W(\pm1)<-1/(64\pi)\), by directed quadrature with explicit tail and mesh errors (\pf{canonical-value-one}). Split off the three singular pieces inside these constant-sign neighborhoods. The remainder has integrable second derivative. Convolving the negative-set indicator with a fixed nonnegative band-limited approximate identity \(K_M\) therefore costs \(O(M^{-2})\) in its pairing with \(W\). Meanwhile, on the positive square-root branch at frequencies \(|\xi|\le M\), local inversion with the convolution algebra gives \(\|K_M*(V-W)\|_1\ll M e_1\) when \(M^2e_1\) is small. Taking \(M=e_1^{-1/3}\) proves the bound. Periodization over a length of order \(\log(1/e_1)\) supplies a single bounded nonnegative trigonometric polynomial of degree \(O(e_1^{-1/3}\log(1/e_1))\); its coefficients can be approximated rationally. The smoothing and multiplier proofs are in \pf{sharp-negative-mass-modulus}.
+
+For sharpness take a simple tail zero \(a>2\), obtained by differentiating the first-cut expansion. Add to \(A\) a pair of positive smooth exterior bumps of height \(\tau\lambda^2\) and width \(\lambda\), on the negative side of \(W\) next to \(a,-a\). Subtract a smooth even interior compensator of the same mass, supported away from zero. The target \(B\) retains its exact mass and value at zero and is nonnegative with positive spectrum. Its canonical factor changes by \(|D|(B-A)/4+o_{L^1}(\lambda^2)\). For a nonzero test bump \(\phi\ge0\) supported in the negative half-line \(J\) of the rescaled crossing,
+\[
+ \int_J |D|\phi=\frac1\pi\int_J\frac{\phi(s)}{|s|}\,ds>0 .
+\]
+This follows by integrating the fractional derivative on the complementary half-line and using its zero total mass. The directional derivative of the rescaled negative mass is strictly negative. Thus fixed small \(\tau>0\) gives a gain of order \(\lambda^2\) at \(e_1\asymp\lambda^3\). Its exterior contribution \(D_B\asymp\lambda^3\) supplies the cost lower bound, and positive causal shoulders plus compact recovery give the upper bound. Section~\ref{pf-sharp-negative-mass-examples} proves the differentiated tail formula, the uniform multiplier remainder, the zero-frequency cancellation, the sign after shifting the crossing, and the finite energy-normalized realization. Choosing \(\lambda\) proportional to \(e^{1/3}\) proves the assertion for every budget.
+\end{proof}
+
+\begin{theorem}\label{th:finite}
+Every single nonnegative symmetric WT window with any admissible complete table has \(\alpha\beta>8/9+3/12500\). A normalized signed symmetric single window with \(\Delta\le3/12500\) has
+\[
+ \Nneg(V)\ge523336697/(5\cdot10^{11})>1/1000.
+\]
+\end{theorem}
+\begin{proof}
+Use the squared modulus of a finite integer spectral factor, normalized by its squared coefficient \(\ell^1\) norm. The resulting polynomial is pointwise between zero and one. At its odd sampled frequencies the real square-root branch is fixed by a positive lower bound, so a chord bounds it from below; at the even frequencies a tangent bounds it from above. Their sum must be compared with the common renewal error rather than estimated in six independent worst cases. The unit-interval reflection equation and its adjoint bound the joint test in terms of the cover slack. The exact identities \(\int(B-A)=0\) and \(B(0)=A(0)\) remove both the constant component and the endpoint atom. The squared residual and the cover budget then give \(|\int q(B-A)|\le L\sqrt{2\Delta}\) for the combined test with \(L=47/100\). Its rational intercept is at most \(-453754299/40000000000\); including the permitted slopes gives \(\int\phi V\le-523336697/(5\cdot10^{11})\). Because \(0\le\phi\le1\), this is a lower bound on \(\Nneg(V)\). The polynomial, interval split and rational Gram bounds are given in \pf{reflected-fourier}, the phase and centered slopes in \pf{centered-ramp-fourier}, and the two-constraint constants in \pf{two-constraint-fourier}. This improves the original \(3/20000000\) certificate by a factor of \(1600\).
+\end{proof}
+
+\section{Scope and provenance}
+The sharp unrestricted exponential rate as a function of the physical support radius is open for both the positive autocorrelation error and the complete cost. Theorems~\ref{th:strict} and \ref{th:repair} establish a strict loss and an explicit achievable rate. Under the single real Laplace condition Theorem~\ref{th:tilt} fixes the rate. Theorem~\ref{th:cost} optimizes over windows at prescribed \((\varepsilon,T)\); for a particular fixed target, shape enters through Theorem~\ref{th:projection}. Theorem~\ref{th:negative} gives the sharp exponent in the \(L^1\) autocorrelation error. The optimal finite-budget separation as a function of product excess alone does not follow from this result.
+
+Carter, O'Bryant and Tao introduced the WT constraints, their use in Sidon diameter bounds, and the two conjectured inequalities \cite{cot}. Akwei and Williams settled these and established the extremal renewal framework \cite{aw}. Akwei's work on the first-window autocorrelation weight and his public suggestion connecting the common simple zero to WT stability precede the present work. The present results address the canonical even factor, positive compact repairs, their cost, and negative mass. Akwei independently implemented a FLINT checker from the specification of the earlier finite single-pair certificate \cite{even,exchange}. It certifies a cover minimum of \(1\) on \(40049\) knots and least sufficient integer \(12595\) for that pair. The \(L=6\) certificate of Akwei and the \(L=12\) certificate of Varlamov \cite{akwei6,varlamov} give stronger finite-cardinality results in the comparison in the correspondence. No new finite-cardinality record is asserted here.
+
+The \href{https://github.com/F1Justin/MathLab/blob/5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8/research/phase-eight/wt/verify_negative_mass.py}{rational Fourier verifier} encloses the original integral strictly between \(-0.014974531\) and \(-0.014974529\). The integer spectral factor and the directed Gram computation in \pf{reflected-fourier} give a joint squared-norm bound of \(212788701753/10^{12}\). The two equality constraints in \pf{two-constraint-fourier} use the same intervals. In \pf{canonical-value-one} a separate directed binary64 calculation gives the cosine integral upper endpoint \texttt{-0x1.57b385944ed07p-6} and the sign at both unit translates. The \href{https://github.com/F1Justin/MathLab/tree/5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8/research/phase-ten/verification}{verification register} contains the programs' saved outputs. Each proof specifies the corresponding error inequalities.
+
+Chengyi Fang directed the research. AI systems produced the analytic arguments and the new certificate programs under his direction. Independent AI-assisted reviews and saved machine outputs accompany the research material. Fang has not independently verified the proofs. Akwei's external FLINT verification concerns the earlier finite certificate.
+
+\begin{thebibliography}{10}
+\bibitem{cot} D. Carter, K. O'Bryant and T. Tao, \emph{On the diameter and distribution of Sidon sets}, 2026. \href{https://arxiv.org/abs/2610.36207v1}{arXiv:2610.36207v1}.
+\bibitem{aw} J. Akwei and A. Williams, \emph{The sharp WT-triple bound: stability and witness width}, v05, 17 November 2026, main paper and verification supplement. \href{https://doi.org/10.5281/zenodo.24326518}{doi:10.5281/zenodo.24326518}.
+\bibitem{akwei-limit} J. Akwei, \emph{The limit of vector-valued smoothing for Sidon sets is \(2\sqrt2/3\)}, 2026. \href{https://github.com/johnakwei/Science/blob/15609b5ab23a9b5abb4e37684ce5071c7fadb6e5/The_limit_of_vector-valued_smoothing_for_Sidon_sets.pdf}{Author's pinned manuscript}.
+\bibitem{akwei-box} J. Akwei, \emph{A data science analysis of Erd\H{o}s Problem 30}, V6, Appendix D, 2026. \href{https://github.com/johnakwei/Science/blob/52efac91b75322a03c5cc779a15220f56d5fa01a/A_Data_Science_Analysis_of_Erdos_Problem_30_V6.pdf}{Author's pinned manuscript}.
+\bibitem{chen} H. Chen, \emph{An explicit second-order bound for Sidon sets and the limit of the fixed-kernel energy method}, v3, 2026. \href{https://doi.org/10.5281/zenodo.23273526}{doi:10.5281/zenodo.23273526}.
+\bibitem{egr} W. Ehm, T. Gneiting and D. Richards, \emph{Convolution roots of radial positive definite functions with compact support}, Trans. Amer. Math. Soc. \textbf{356} (2004), 4655--4685, Theorem 2.1 and \S3.5. \href{https://doi.org/10.1090/S0002-9947-04-03502-0}{doi:10.1090/S0002-9947-04-03502-0}.
+\bibitem{even} C. Fang, \emph{Deterministic symmetric approximation of Sidon window--table witnesses}, 2026. \href{https://doi.org/10.5281/zenodo.24644408}{doi:10.5281/zenodo.24644408}.
+\bibitem{exchange} J. Akwei and C. Fang, public correspondence concerning the width-seven WT witness, the independent checker and the ramp zero, 29--30 November 2026. \href{https://github.com/FromAriel/mathis-sidon-frontier/issues/1}{FromAriel/mathis-sidon-frontier, issue 1}.
+\bibitem{akwei6} J. Akwei, exact symmetric certificate, \(L=6,\ m=1024\), 2026. \href{https://doi.org/10.5281/zenodo.24138215}{doi:10.5281/zenodo.24138215}.
+\bibitem{varlamov} A. Varlamov, \emph{An independent certificate for \(C_{5a}\le0.9428095\) in the Hou--Zhao framework}, 2026. \href{https://github.com/ArseniyVarlamov/sidon-c5a-certificate}{Author's certificate and exact checker}.
+\end{thebibliography}
+\clearpage
+\appendix
+\part*{Electronic proof supplement}
+The sections below give the complete estimates and finite constructions used in the article. Numbered displays in each proof subsection use that subsection's local numbering. Earlier constructions with larger radii are included when their estimates enter a later proof. The statements of the article give the final ranges.
+\begingroup\setcounter{tocdepth}{2}\tableofcontents\endgroup
+\input{canonical-ramp-proofs}
+\end{document}

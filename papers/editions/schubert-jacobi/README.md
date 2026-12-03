@@ -1,9 +1,7 @@
-# Jacobi-node signs for Schubert matroid Z-polynomials with a decorated column
+# Weighted Schubert matroid Z-polynomials with one or two long columns
 
-[Manuscript](schubert.pdf) · [LaTeX source](schubert-jacobi-source.zip) · [Reproduction archive](schubert-jacobi-reproduction.zip) · [Checksums](SHA256SUMS)
+All admissible heights and ranks have simple negative zeros for a single long column and nonnegative short-column weights. The two-long-column proof covers all ranks through height 33 and from height 2 × 10^19, or rank at least 256 times the larger height, with a further 64-times range from height 2904.
 
-The proof uses Alexandersson’s publicly described Motzkin–rook identity. Rational checks cover finite ranks. The generalized nested and consecutive-rank interlacing questions remain open.
+[Manuscript](schubert.pdf) · [LaTeX source](schubert-jacobi-source.zip) · [Proofs and saved checks](schubert-jacobi-reproduction.zip) · [Local checksums](SHA256SUMS) · [Complete release](https://github.com/F1Justin/MathLab/releases/tag/schubert-jacobi-v2.0.0)
 
-With Python and SymPy 1.14, run `python3 verify_signs.py` and `python3 verify-schubert-prefix.py`. The first checks 13,950 group-node signs in ranks 3 to 35. The second verifies 529 endpoint and positive-expansion cases in ranks 6 to 50. The manuscript proves the stated all-rank results.
-
-[Alexandersson’s Motzkin–rook formula](https://www.symmetricfunctions.com/schubertMatroidZ.htm) · [Open problems](https://www.symmetricfunctions.com/realRootedOpenProblems.htm) · [Citation metadata](CITATION.cff)
+The manuscript uses Alexandersson’s Motzkin–rook formula. The evidence register lists the remaining intermediate-height gap and separates whole-board results from node and asymptotic results. [Evidence register](../../../research/phase-ten/verification/closeout-schubert.md) · [First edition](https://github.com/F1Justin/MathLab/releases/tag/schubert-jacobi-v1.0.0)

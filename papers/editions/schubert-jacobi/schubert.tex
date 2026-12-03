@@ -4,29 +4,32 @@
 \usepackage[margin=1.12in]{geometry}
 \usepackage{amsmath,amssymb,amsthm,booktabs}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={Jacobi-node signs for Schubert matroid Z-polynomials with a decorated column},pdfauthor={Chengyi Fang}}
+\hypersetup{pdftitle={Weighted Schubert matroid Z-polynomials with one or two long columns},pdfauthor={Chengyi Fang}}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{corollary}[theorem]{Corollary}
 \newcommand{\sgn}{\operatorname{sgn}}
 \newcommand{\Uc}{\mathcal U}
-\title{Jacobi-node signs for Schubert matroid \(Z\)-polynomials\\ with a decorated column}
+\title{Weighted Schubert matroid \(Z\)-polynomials\\ with one or two long columns}
 \author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
-\date{30 November 2026}
+\date{3 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We prove that the Schubert matroid \(Z\)-polynomial of a rank-\(n\)
-board with column heights \(1^p,2^q,n-1\) has \(n\) simple negative
-zeros. The result admits arbitrary nonnegative column weights.
-The proof groups non-nesting rook placements by their columns and
-evaluates the resulting Motzkin sums at positive zeros of the
-normalized Jacobi polynomial \(P_n^{(1,1)}\).
-It also treats decorated columns truncated at \(2,3,n-2\).
-For an undecorated column we prove the Jacobi-node sign at every
-height by a nonnegative Chebyshev expansion of a normalized prefix
-of the Jacobi convolution.
+For all \(1\le H<n\), the rank-\(n\) Schubert board with column
+heights \(1^p,2^q,H\) has a weighted \(Z\)-polynomial with \(n\)
+simple negative zeros. Each column has an independent nonnegative
+weight, and the last weight may decrease with the row. For two
+long columns of heights \(H\le K<n\), the conclusion holds if
+\(K\le33\), if \(n\ge256K\), if \(K\ge2904\) and \(n\ge64K\),
+or if \(K\ge2\cdot10^{19}\). In particular it holds for all such
+boards in ranks \(n\ge1.28\cdot10^{21}\). We prove signs of grouped
+Motzkin sums at the actual Jacobi nodes. A positive Chebyshev
+expansion, a reversed three-term recurrence and uniform
+Jacobi--Bessel integral bounds cover complementary parts of the
+spectrum. The finite enclosures and their precise domains form
+part of the proofs.
 \end{abstract}
 
 \section{Boards and the sign theorem}
@@ -40,9 +43,11 @@ account of the Motzkin--rook formula, Alexandersson reports
 real-rootedness for Schubert matroids through rank \(27\) and records
 the independent results of Raj and ProgramComputer for connected
 ribbon lattice path matroids \cite{ale,open}. We use the Motzkin--rook
-formula as the combinatorial input. Our argument gives an all-rank
-family with at most three distinct column heights, unbounded width,
-and up to three simultaneously occupied columns.
+formula as the combinatorial input. Column multiplicities and
+weights in the results below may vary independently of the rank.
+An ordinary height-one or height-two column can be absorbed into
+the corresponding short family. When a profile is decomposed by
+row cutoffs, the selected column keeps its original position.
 
 In rank \(n\) a partition \(\lambda\) with \(n\) positive parts gives
 a Ferrers board with rows \(\lambda_{j+1}-1\), \(1\le j<n\).
@@ -75,16 +80,12 @@ generating function gives
 \]
 
 \begin{theorem}\label{th:boards}
-Let \(n\ge4\), \(p,q\ge0\), and \(2\le H\le n-1\).
+Let \(n\ge2\), \(p,q\ge0\), and \(1\le H<n\); assume all columns
+are admissible in rank \(n\).
 Give the board \(1^p,2^q,H\) arbitrary nonnegative column weights.
-If
-\[
- H\in\{2,3,n-2,n-1\},
-\]
-then \(Z\) has \(n\) simple negative zeros.
-The same conclusion holds for every single-column board of height
-\(1\le H<n\).
-Whenever at least one weight is positive, \(F\) satisfies
+The last column may instead have nonnegative row weights
+\(w_1\ge\cdots\ge w_H\). Then \(Z\) has \(n\) simple negative zeros.
+Whenever at least one admissible cell has positive weight, \(F\) satisfies
 \[
  \sgn F(r)=-\sgn A_n'(r)\qquad (0<r<1,\ A_n(r)=0).
  \tag{1}\label{eq:sign}
@@ -92,6 +93,24 @@ Whenever at least one weight is positive, \(F\) satisfies
 In particular, if \(0<r_1<\cdots<r_k<r_{k+1}=1\) are the positive
 nodes followed by the endpoint, \(F\) has exactly one zero in each
 \((r_i,r_{i+1})\), \(1\le i\le k\).
+\end{theorem}
+
+\begin{theorem}\label{th:double}
+Let \(1\le H\le K<n\). Give every column of an admissible board
+\(1^p,2^q,H,K\) an independent finite nonnegative weight. Then
+\(Z\) has \(n\) simple negative zeros whenever any one of the
+following conditions holds:
+\[
+\begin{array}{ll}
+ \text{\rm(i)}\ K\le33,&\text{\rm(ii)}\ n\ge256K,\\
+ \text{\rm(iii)}\ K\ge2904,\ n\ge64K,
+                     &\text{\rm(iv)}\ K\ge2\cdot10^{19}.
+\end{array}
+\]
+The same conclusion holds if both heights lie in
+\(\{n-3,n-2,n-1\}\). In each case the nonzero boards satisfy
+\eqref{eq:sign}. In particular all two-long-column boards are
+covered when \(n\ge128\cdot10^{19}\).
 \end{theorem}
 
 To see why the sign suffices, \(A_n\) has \(n\) simple zeros in
@@ -577,27 +596,431 @@ In rank four at the smaller positive node the \(j=2\) term of
 The prefix bound is therefore stronger than an argument that
 could use positive summands.
 
-\section{Open truncations}
+\section{The decorated column at every height}\label{sec:all}
 
-The remaining decorated heights are governed by the separate
-partial sums in \eqref{eq:truncated}. The prefix theorem treats the
-first entry. For the others, already forbidding a return at time one
-or two introduces shifted convolutions through \eqref{eq:cut}.
-A bound on each ordered admissible group would establish the
-same outward node signs at the unknown heights. In particular,
-the asymptotic range with nodes approaching \(1\), with both \(H\)
-and \(n-1-H\) growing, calls for a uniform estimate of those
-shifted sums. The interval tests here leave the general nested
-case and Alexandersson's consecutive-rank interlacing question open.
+Number positive nodes from the right, so that \(i=1\) is the
+largest. Write \(r=\cos\theta\), \(u=\sin\theta\) throughout this
+section. We use the following three estimates from the accompanying
+proof collection. Their hypotheses, numerical margins and exact
+source locations are given here to specify the uses of interval
+arithmetic. Directory names in parentheses are relative to
+\path{research/}; \textup{IX} means \path{phase-nine/schubert/},
+and \textup{X} means \path{phase-ten/schubert/}.
+
+\begin{lemma}[Finite ranks and short prefixes]\label{lem:finite}
+Each present quotient in \eqref{eq:truncated} is positive if
+\(n\le256\), if \(H\le128\), or if \(n\ge8H\).
+\end{lemma}
+\begin{proof}
+For the finite ranks take \(S=2^{100}\) and use \(d_j=uA'_j/j\)
+with \(d_0=0\). The exact step on \((A_j,d_j)\) is
+\[
+ \begin{pmatrix}r&-u\\u&r\end{pmatrix}
+ \begin{pmatrix}1&0\\0&j/(j+3)\end{pmatrix}.
+\]
+Rounding \(u\) downward and then rounding the contraction and the
+two output coordinates costs less than \(4/S\) in norm at each
+step; contractivity bounds the accumulated error by \(4j/S\).
+Rational endpoints of disjoint brackets of half-width \(2^{-48}\)
+give opposite strict signs, and their number is \(\lfloor n/2\rfloor\).
+The derivative bound \(|A'_j|\le j/u\) extends each centre enclosure
+to the whole bracket. On each admitted group, with \(e\) the
+combined bracket and input error defined in \textup{IX},
+\path{finite-certificate.md}, the error in \(rA_{n-1}Q\) is less
+than \(100He\). Comparison with the sign of \(rA_{n-1}\) proves
+the claim at 16,382 nodes and 11,021,060 prefix signs. The small
+heights missing from this count use \eqref{eq:table}.
+
+Heights \(2,3\) were treated above. For \(4\le H\le17\), the
+fixed-height certificate proves positivity of 588 coefficient
+polynomials in \(r^2\) and checks the initial ranks
+(\path{phase-eight/schubert/fixed-height-theorem.md}). At \(H=18\),
+\(n=21\), the second and fourth extended quotients in
+\eqref{eq:truncated} are negative at \(r^2=197/200\); all positive
+Jacobi nodes have smaller squares. Thus the full real interval
+already imposes an extraneous condition at this height.
+For \(18\le H\le128\), \(n\ge257\), the reversed recurrence clears a
+positive denominator. The rank polynomial in its binomial basis is
+controlled by the signs of its forward differences. Bernstein
+subdivision in \(r^2\) gives the remaining inequalities
+(\textup{IX}, \path{last-tenth.md} and
+\path{height-range-result.json}). In the last range \(H\ge129\),
+\(n\ge8H\), comparison with the free reverse sequence
+\(\sin(j\theta)/u\) costs at most \(0.42H\) in the central
+interval, against a margin greater than \(0.48H\).
+The forward masks on the rest of the interval have summable
+envelopes; the endpoint uses the corresponding scaled phase.
+The full estimates in the three angular ranges are in
+\textup{IX}, \path{short-prefix.md}.
+\end{proof}
+
+\begin{lemma}[Finite spectral bands]\label{lem:bands}
+Suppose \(n\ge257\), \(H\ge129\), \(H>n/8\). Every present
+quotient is positive if \(r\le19/20\), if \(nu\ge50\), or if
+\(i=1\).
+\end{lemma}
+\begin{proof}
+Set \(b_m=\sqrt{(m+1)(m+2)(2m+3)}\). In the orthonormal
+normalization \(b_mA_m\), write
+\(V_j=(b_{n-1}/b_{n-j})(U_{j-1}+E_j)\). Telescoping the
+perturbed rotation on \(0\le r\le1/2\) gives
+\[
+ |E_j|\le2.4j/n^2,\qquad
+ |\partial_r E_j|\le(2.8j^2+8j)/n^2
+ \qquad(j\le n/2+2).
+\]
+The derivative controls the removable division by \(r\) using
+parity. For \(H\le n/2\) use the forward sum; otherwise subtract
+the last \(n-1-H\) rows from the exact full sum. The unweighted
+grouped corrections lie in \([-7,10]\) forward and \([-5,13]\)
+backward. Abel summation with the increasing amplitude
+\(b_{n-1}/b_{n-j}\), followed by the displayed error bounds, leaves
+the positive drift on each half. For \(1/2\le r\le19/20\), split at
+\(4/5\). Before the recurrence error, the losses in the two
+single-mask groups are at most \(27,37\); those in the combined
+group are at most \(73,107\). The corresponding drifts exceed
+\(79,104\) and \(143,267\). For \(r\ge19/20\) the same estimate
+retains \(nu\) as the scale and closes at \(nu\ge50\).
+The forward and reflected remainder inequalities, including the
+central division, are \textup{IX}, \path{central-all-ranks.md} and
+\path{outer-finite-band.md}.
+
+At the largest node the preceding Jacobi values at parameters
+\((1,1)\) and \((2,2)\) are positive. The adjacent ratios obey
+\(t_{k+1}=r+[k/(k+2\lambda)](r-1/t_k)\), hence decrease while
+positive. The grouped subtracted contributions are log-concave
+after multiplication by the reversed Jacobi values. Extending the
+row index to \(n\) makes the last value equal the group's drift.
+The indices at or above that drift form a terminal interval.
+The minimum prefix value therefore occurs at an endpoint. The
+initial and full prefixes above give the required signs, including
+the first present row in a previously absent group. For the
+log-concavity cross term of the combined mask, see \textup{IX},
+\path{extreme-node.md}.
+\end{proof}
+
+\begin{lemma}[Continuous outer certificate]\label{lem:edge}
+Under the hypotheses of Lemma~\ref{lem:bands}, the three
+decorated signs hold for \(2\le i\le16\) in the remaining band.
+\end{lemma}
+\begin{proof}
+Let \(M=n+3/2\), \(c_i=j_{1,i}\). Sturm comparison with the Bessel
+equation gives \(c_i\le M\theta\le c_i/\sqrt{1-M^{-2}}\)
+(\textup{IX}, \path{sturm-transfer.md}). For \(s=1,2\), give
+\(v=\cos\alpha\) the probability law proportional to
+\(\sin^{2s}\alpha\,d\alpha\). Put
+\[
+ P=\operatorname{sinc}\bigl(\theta(1+v)/2\bigr)
+   \operatorname{sinc}\bigl(\theta(1-v)/2\bigr),\qquad
+ B_s(x,\theta)=\mathbb E[P^{s-1/2}\cos(xv)] .
+\]
+The Dirichlet--Mehler integral \cite{dlmf} gives the normalized
+\((s,s)\) Jacobi value of degree \(m\) as
+\((\theta/u)^{2s}B_s((m+s+1/2)\theta,\theta)\).
+On \(|\theta|\le2\) the analytic weight is bounded by \(8\).
+Its order-eight truncation has error at most
+\(8(|\theta|/2)^{10}/(1-(|\theta|/2)^2)\) in the real band.
+Expansion in the frequency around a quarter-integer has the
+additional error \(|x-x_0|^9/9!\). The coefficients are finite
+combinations of integer-order Bessel values.
+
+Represent a prefix as the integral of its step function in
+\(j/n\), adding the explicit boundary correction for each mask.
+The enclosure uses \(1/n\in[0,1/257]\) as one interval for each
+index. On each of 256 equal height panels integration gives an
+affine lower bound, so the two endpoints certify its entire
+interior. The cuts at rows two and three use their own initial
+terms. For \(2\le i\le16\) the least normalized lower bound is
+greater than \(7967/100000\) (index \(7\)). The formulas, error
+debits and verifier are \textup{IX}, \path{outer-continuum-certificate.md}
+and \path{check_outer_continuum.py}; the 96-bit interval receipts
+are \path{outer-all.log} and \path{outer-pilot.log} in
+\path{phase-nine/verification/}.
+\end{proof}
+
+\begin{proof}[Completion of Theorem~\ref{th:boards}]
+The empty-mask quotient is the positive prefix proved above.
+Lemmas~\ref{lem:finite} and~\ref{lem:bands} leave \(r>19/20\),
+\(nu<50\), and \(i\ge2\). Since \(\theta\le u/r\),
+\(M\theta<53\). Sturm comparison with the free sine equation
+gives \(c_i>i\pi\); thus \(i\le16\) and Lemma~\ref{lem:edge}
+applies. This proves every present sign in \eqref{eq:groups}.
+For a nonincreasing profile put \(w_{H+1}=0\) and express it as
+\(\sum_{h=1}^H(w_h-w_{h+1}){\boldsymbol 1}_{[1,h]}\).
+Each placement uses the last column at most once, so its
+contribution is the same nonnegative combination of the proven
+prefixes. A short or long column of positive effective weight
+already contributes a strictly signed single-column term.
+Equation~\eqref{eq:sign} and the degree count finish the proof.
+\end{proof}
+
+\section{Two ordered long columns}\label{sec:double}
+
+For \(S=\varnothing,\{1\},\{2\},\{1,2\}\) write \(s=\max S\),
+with \(s=0\) for the empty set. Fix the two chosen long columns.
+Inclusion--exclusion at their two occupied rows gives the exact
+mixed coefficient
+\begin{align}
+ M_{S,H,K}=\sum_{\substack{s<j\le H\\ j<k\le K}}
+ \bigl(F_{n,S}-F_{j,S}A_{n-j}-F_{k,S}A_{n-k}
+                   +F_{j,S}A_{k-j}A_{n-k}\bigr). \label{eq:twocut}
+\end{align}
+The two simultaneous returns split the excursion into pieces of
+length \(j,k-j,n-k\), which accounts for the last product.
+The physical groups have coefficients \(1,P,Q,U\) multiplying,
+respectively, \(M_{\varnothing},M_{\{1\}},M_{\{1\}}+M_{\{2\}},
+M_{\{1,2\}}\), all with the common product of the two long-column
+weights. In the third group only \(S=\{1\}\) admits \(j=2\).
+Each \(M_{S,K,K}=M_{S,K-1,K}\), since \(j=K\) admits no \(k\).
+Divide each group's negative by \(R=rA_{n-1}(r)\).
+
+\begin{proof}[Proof of Theorem~\ref{th:double}]
+The terms with at most one long column have the required sign by
+Theorem~\ref{th:boards}. We verify the strict mixed sign whenever
+the corresponding row domain is nonempty.
+
+\emph{Bounded \(K\).}
+For \(K\le25\) the exact rank-polynomial and rational node tests
+are recorded in \textup{X}, \path{double-large-height.md}.
+For \(26\le K\le33\), clear the positive denominator in the
+reversed recurrence. On \(n\ge4K\), expand at \(4K\) in
+\(\binom{n-4K}{h}\) and certify the remaining coefficient
+polynomials in \(r^2\) by Bernstein subdivision. On
+\(K<n<4K\) evaluate \eqref{eq:twocut} by finite convolution on
+the dyadic brackets of Lemma~\ref{lem:finite}. With input error
+\(e<1/100\), each of the two single products costs \(<11e\) and
+the triple costs \(<14e\); \(100e\) per potential pair covers the
+drift and both masks even at the exceptional initial row. At
+\(K=33\) this tests 498,232 signed groups on 4,018 genuine
+nodes below the rank floor \(132\). The proof and the three
+finite-batch receipts for \(26,\ 27\!:\!30,\ 31\!:\!33\) are
+indexed in \textup{X}, \path{bounded-height-convolutions.md}.
+
+\emph{Small \(K/n\).}
+It suffices to take \(K\ge34\), \(H\ge3\). Denote the free
+two-cut quotient obtained by \(V_i=U_{i-1}\), \(\alpha=2\)
+by \(Q^*\), where \(\alpha=(2n+1)/(n-1)\) is the finite-rank
+coefficient denoted \(a\) in \eqref{eq:truncated}. At \(n\ge256K\)
+and \(1/2\le r\le63/64\) the reverse rotation gives
+\[
+ |uV_i-\sin(i\theta)|<0.00592\,i/k\qquad(1\le i\le k\le K).
+\]
+Keeping the multiplicity of \(i+\ell\) on the triangular domain
+\(i+\ell\le K\) in \eqref{eq:twocut} bounds the absolute losses
+per \(K\) on the following closed angular intervals:
+\[
+\begin{array}{c|ccc}
+ 64r &[32,48]&[48,60]&[60,63]\\\hline
+ \text{certified free lower bound on tested groups}&.332&.383&.509\\
+ \text{empty loss (upper bound)}&.045&.129&.478\\
+ \text{decorated loss (upper bound)}&.153&.201&.376
+\end{array}
+\]
+The untested strips \(Hu\le17/20\) and \(ku\ge128\) have positive
+increments by direct estimates. On the first strip the least
+raw decorated margin before division by \(r\) exceeds \(0.017\);
+the finite perturbation costs less than
+\(0.00592(17/20+0.93)+10^{-5}\).
+On the second strip the four empty losses are bounded by
+\(0.0023Hu,0.011,0.026,0.01\) in the respective subranges,
+and the decorated loss is below \(0.087H\).
+For \(r\le1/2\) the orthonormal recurrence instead gives
+\[
+ |Q-Q^*| <
+ \begin{cases}
+ (118\sqrt H+112)K/n,&\text{empty},\\
+ (69H+378)K/n,&\text{decorated}.
+ \end{cases}
+\]
+The central certificate compares these bounds with each tested free
+group and with explicit lower bounds on the untested tails.
+For \(r\ge63/64\) the outer transfer already applies for
+\(n\ge64K\). For the three calculations and their precise domain
+partitions see \textup{X}, \path{short-proportion-256.md},
+\path{finite-central-cutoff.md}, \path{free-all-to-finite.md}, and
+\path{outer-true-proportion.md}.
+
+For \(n\ge64K,\ K\ge2904\), initialize at
+\(k_0=\lfloor n/256\rfloor\), using the preceding case.
+At every new \(k>k_0\) in the intermediate interval,
+\(k\ge\lfloor K/4\rfloor+1\ge727\) and \(u\ge\sqrt{127}/64\).
+Since \(127\cdot727^2=67\,123\,183>8192^2\), one has \(ku>128\).
+The reverse bound is now \(0.025\,i/k\); the large-\(ku\)
+increment estimates with this constant cover all \(H<k\).
+Close the diagonal by \(M_{S,k,k}=M_{S,k-1,k}\).
+The central and outer estimates at \(64K\) complete the spectrum;
+the two central lower envelopes attain their worst allowed lower
+comparison at or above this starting size. Full details of the
+comparison, including the integer improvement from \(3072\) to
+\(2904\), are in \path{phase-ten/verification/short-proportion-256-review.md}.
+
+\emph{Unrestricted rank above a second height.}
+If \(Ku\ge10^6\), the true high-frequency increments and central
+estimates apply (\textup{X}, \path{finite-upper-frequency.md} and
+\path{finite-central-cutoff.md}). At \(K\ge2\cdot10^{19}\) the
+other case gives \(\theta<10^{-13}\). A short angle with
+\(Y=K\theta\le1/3\) is covered by \textup{X},
+\path{angular-two-cut.md}. Otherwise put \(X=H\theta\),
+\(c=j_{1,i}\), \(g(t)=2J_1(t)/t\), \(q(t)=-g(c-t)/g'(c)\).
+The relevant integrals over \(0<s<X,\ s<t<Y\) have integrands
+\begin{align*}
+ e_0(s,t)&=g(s)q(s)+[g(t)-g(s)g(t-s)]q(t),\\
+ e_1(s,t)&=1+g'(s)q(s)+[g'(t)-g'(s)g(t-s)]q(t).
+\end{align*}
+Write \(E_j\) for the corresponding integrals. The fifty
+interval-certified Bessel triangles cover \(c<160\).
+For \(c\ge160\) one has throughout the triangle
+\(E_0\ge\min(X^2,1)Y/3000,\ E_1\ge0.0025XY\).
+For the first fifty, with mesh \(h=1/32\) at the first node and
+\(1/8\) elsewhere, the recorded integer slacks imply
+\(E_j>10^{-6}Y\) at \(X\ge h\). At \(X\le h\) the same first
+cell gives \(E_0\ge0.85hX^2/6\), \(E_1\ge0.85hX/2\);
+the first-row estimate covers the small-\(X\) endpoint.
+The global finite-rank error is less than \(7\cdot10^6\theta Y\);
+for \(X\le1/8\) its respective bounds are
+\(2.1\cdot10^6\theta XY\) and
+\((2.1\cdot10^6X+2600)\theta Y\). Comparison at the cut points
+\(X=10^{-5},1/256,h,1/8\), including the discrete first-row
+test, proves the two finite inequalities with strictly positive
+slack. The full first-row argument and the normalized transfer
+from \(e_1\) to each of the three marked groups appear in
+\textup{X}, \path{weighted-edge-transfer.md} and
+\path{normalized-edge-slack.md}; the large-node triangle is proved
+in \path{fifty-interior-nodes.md}.
+
+\emph{Upper terminal heights.}
+For \(H,K\in\{n-3,n-2,n-1\}\), subtract the finitely many
+forbidden boundary pairs from the full triangle. The Jacobi
+recurrence expresses each quotient as a rational function of
+\(n\) and \(d=n(n+3)(1-r^2)\). At \(n\ge20\), the largest node
+has \(13<d<15\) and all others satisfy \(30<d<n(n+3)\).
+The interval follows from the first four inverse moments of the
+positive Jacobi nodes. Substituting
+\(d=(l+ht)/(1+t)\) on each component and clearing
+denominators gives positive coefficient certificates in \(n-20,t\).
+The lower ranks use exact reduction modulo \(A_n\). All 36
+quotients, the inverse moment formulas and the 3,111 finite signs
+are given in \textup{IX}, \path{two-flag-theorem.md}.
+
+The root count now follows from \eqref{eq:sign}; the separate
+one-column term guarantees strictness whenever some weight is
+positive. Finally \(n\ge128\cdot10^{19}\) implies either
+\(K\ge2\cdot10^{19}\), or \(K\ge2904\) and \(n\ge64K\), or
+\(K<2904\) and \(n\ge256K\).
+\end{proof}
+
+\section{More columns and the choice of interlacer}
+
+An independent all-rank result concerns arbitrary cell weights
+\(w_e\), possibly varying within each column. If the total activity
+\(\sum_e w_e/(1+w_e)\le1/3\), the ordinary critical points of
+\(A_n\) strictly interlace \(F\). To see this, normalize the
+product weights of admissible placements to a probability law and
+write \(D\) for the number of occupied rows. Deleting any subset
+of specified rooks gives
+\(\mathbb E\binom Dh\le T^h/h!\) for \(T=\sum_e w_e/(1+w_e)\).
+At a Jacobi critical point the single-cut ratio is strictly less
+than one. For \(h\ge2\) selected cuts the product of the \(h+1\)
+Jacobi gap factors, divided by \(|A_n|\), is bounded above by
+\((4\sqrt2/3)(h+1)^{3/2}\), using the Jacobi energy at the
+largest gap. Inclusion--exclusion therefore gives
+\[
+ \frac{\mathbb E F_{n,S}}{A_n}
+ \ge 1-T-\frac{4\sqrt2}{3}
+             \sum_{h\ge2}(h+1)^{3/2}\frac{T^h}{h!}>0 .
+\]
+The subtracted terms total less than \(0.985\) at \(T=1/3\);
+see \textup{X}, \path{one-third-cell-activity.md}, for the
+finite rational bound and the energy estimates. The two endpoint
+values and parity complete the count. A fixed terminal deficit
+gives a different extension: for each fixed \(d\ge0\) there
+exists \(n_0(d)\) such that \(1^p,2^q,(n-1-d)^k\) has simple
+negative zeros for every \(n\ge n_0(d)\), every \(p,q,k\) and
+all independent column weights. The uniform proof over selection
+counts is \textup{X}, \path{equal-terminal-all-counts.md}.
+
+There are also all-rank results for separated heights. For each
+fixed \(m\ge3\) there is a \(C_m\) such that
+\(3\le h_1\le h_2\), \(h_{i+1}\ge C_m h_i\) for \(2\le i<m\),
+and \(n>h_m\) suffice for every \(1^p,2^q,h_1,\ldots,h_m\)
+with arbitrary independent nonnegative weights. The proof
+propagates a quantitative lower bound on each present coefficient.
+Its scale for a choice of \(d\) long columns with heights
+\(k_1\le\cdots\le k_d\) is
+\(\min(k_1^2,u^{-2})\prod_{j=2}^d k_j\) for empty and
+\(\prod_{j=1}^d k_j\) for marked groups.
+Appending a much higher column of height \(L\) multiplies the
+old signed sum by \(L\) to leading order. Abel summation over the
+last occupied row bounds the discarded old interval by the old
+scale times \(O_d(k_d)\). The remaining cut terms are controlled
+uniformly in the central, oscillatory and Bessel regimes
+(\textup{X}, \path{many-linear-separations.md}).
+
+Two obstructions explain why individual signs alone cannot settle
+the unrestricted two-column case. For the empty group the pair
+\((1,n-1)\) contributes \(2-(2+3/(n-1))r^2\) at every positive
+Jacobi node. It is negative whenever \(1-r^2<3/(2n+1)\).
+Even the increments with respect to either height can be negative
+on actual nodes (\textup{X}, \path{two-height-increments.md}).
+The relevant ultraspherical linearization probabilities
+\(p_j(t)\) for a product of degrees \(j,k-j\) have strict upper
+tails \(T_j(q)=\sum_{t>q}p_j(t)\). For each \(s\ge2\) all minors
+of orders through \(s\) of these tails are nonnegative at every
+total degree if and only if \(\lambda\) is a positive integer
+or \(\lambda>s-2\). Thus the Schubert value \(\lambda=3/2\)
+has order exactly three. The companion
+\textup{X}, \path{raised-covariance-classification.md}, proves
+sufficiency by divided differences of the tail-to-mass ratio
+and necessity by an adjacent Toeplitz minor in the diagonal
+limit. These statements concern the kernel and sampled summands;
+the board polynomial uses their full grouped sums.
+
+Ordinary Jacobi critical points can cease to interlace a polynomial
+whose roots stay simple. On a two-column board without short
+columns let \(W\) be the weight at height \(H\), and \(b_*\) the
+first weight at height \(K\) where that strict critical-point
+interlacing fails. If \(K\to\infty,\ H/K\to0,\ K/n\to0\) and
+\(WH^3/K^2\to\infty\), then
+\[
+ \frac{8K^2b_*}{(10H+14)/3}\longrightarrow
+ C_*=\min_{I(s)>0,\ s>0}\frac{s^2}{I(s)},\qquad
+ I(s)=\int_0^s g'(v)\cos v\,dv .
+\]
+Here \(38.5391294<C_*<38.5391297\), and all first-failing
+nodes satisfy \(K\theta\to s_*\), where
+\(3.7140425<s_*<3.7140438\). The upper and lower frequency
+cutoffs, joint limit and unique minimizer are proved in
+\textup{X}, \path{joint-critical-height-scale.md} and
+\path{critical-height-minimum.md}. Theorem~\ref{th:double}
+still counts all \(n\) roots for each choice of the weights
+eventually along every such sequence.
+
+For arbitrary independent column weights, the four uniform
+two-column ranges in Theorem~\ref{th:double} leave a bounded
+region \(34\le K<2\cdot10^{19},\ K<n\) with \(n<256K\) when
+\(K<2904\) and \(n<64K\) when \(K\ge2904\). Additional terminal
+configurations and node-specific estimates cover parts of that
+region. At the fourth positive node from the right the
+finite-prefix and Hermite certificates cover all permitted heights
+through rank \(133\) and from rank \(11\,200\); these node-specific
+results require the other nodes for a board-level conclusion.
+The unrestricted two-column theorem, the general nested-matroid
+conjecture and Alexandersson's interlacing question for successive
+rows remain open.
 
 \paragraph{Provenance.}
 Chengyi Fang initiated and directed the work. AI systems developed
 the proofs, wrote the programs and prepared the manuscript under his
 direction. He has not independently verified the proofs. The
-\href{https://github.com/F1Justin/MathLab/releases/tag/schubert-jacobi-v1.0.0}{reproduction archive}
-gives exact rational replays of the group signs and Chebyshev
-identities in finite ranks. The all-rank conclusions use the symbolic
-arguments above.
+\href{https://github.com/F1Justin/MathLab/releases/tag/schubert-jacobi-v1.0.0}{first-edition archive}
+contains the original boundary and Chebyshev computations.
+The present proof collection is indexed by
+\path{research/phase-ten/verification/closeout-schubert.md}.
+It identifies the underlying proof files, the original run
+receipts, the separate argument reviews, and the remaining
+computational obligations. Long interval estimates in this paper
+refer to the named companion proofs. The all-rank results combine
+these estimates with the mathematical reductions above.
 
 \begin{thebibliography}{9}\raggedright
 \bibitem{ale}
@@ -608,14 +1031,18 @@ of Schubert matroids}, 2026, unpublished notes. Public account:
 \bibitem{open}
 P. Alexandersson, \emph{Real-rooted polynomials: open problems},
 \href{https://www.symmetricfunctions.com/realRootedOpenProblems.htm}
-{Symmetric Functions Catalog}, accessed 30 November 2026.
+{Symmetric Functions Catalog}, accessed 3 December 2026.
+\bibitem{dlmf}
+NIST Digital Library of Mathematical Functions,
+\href{https://dlmf.nist.gov/18.10.E1}{Section 18.10(i), Eq.~18.10.1},
+ultraspherical integral representations.
 \bibitem{eb}
 J. N. Eberhardt, \emph{Condensed configurations and valuative
 matroid invariants}, \href{https://arxiv.org/abs/2609.20903}{arXiv:2609.20903}, 2026.
 \bibitem{pxy}
 N. Proudfoot, Y. Xu and B. Young, \emph{The \(Z\)-polynomial of a
 matroid}, Electron. J. Combin. \textbf{25} (2018), Paper 1.26.
-\href{https://arxiv.org/abs/1706.05575}{arXiv:1706.05575}.
+\href{https://doi.org/10.37236/7105}{doi:10.37236/7105}.
 \bibitem{xz}
 M. H. Y. Xie and P. B. Zhang, \emph{Real-rootedness of the
 \(Z\)-polynomials of sparse paving matroids and strict interlacing

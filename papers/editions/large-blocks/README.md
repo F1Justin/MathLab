@@ -1,7 +1,7 @@
 # The real-rootedness threshold for set partitions counted by large blocks
 
-[Version 4 manuscript](large-blocks.pdf) · [LaTeX source](large-blocks-source.zip) · [Reproduction archive](large-blocks-reproduction.zip) · [Checksums](SHA256SUMS)
+All-row real-rootedness holds exactly at cutoffs one through eight. The first failure at cutoff nine is row 18420. This edition connects the labelled-partition definition to a Lean kernel proof for that row and adds the three all-row sampled Turán transfers at cutoff four. The earlier analytic and interval proofs give minimality, the full root count and interlacing.
 
-The 35-page revision gives the `1–8` all-row classification, strict directed interlacing for every gap from 1 through the threshold at thresholds 4–8, and the first threshold-nine failure at row 18,420. [One-page test at −41/85](counterexample.pdf) · [Python standard-library checker](check_laguerre_dyadic.py)
+[Manuscript](large-blocks.pdf) · [LaTeX source](large-blocks-source.zip) · [Proofs and saved checks](large-blocks-reproduction.zip) · [Local checksums](SHA256SUMS) · [Complete release](https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v5.0.0)
 
-The archive includes the 63 prefix jobs and the original-row signs and pair disks. These establish minimality and the full root count. The two Lean nonreal-root theorems check single rows, with an earlier rational test point for row 18,420. To rebuild the PDF run `pdflatex large-blocks.tex` twice. Original text is CC BY 4.0 and original software is MIT-licensed. [Citation metadata](CITATION.cff) · [Version 3, Zenodo](https://doi.org/10.5281/zenodo.24644189)
+The release includes both the eligible-label paper and its proof supplement. The source-only Lean replay is distributed separately. [Lean release](https://github.com/F1Justin/MathLab/releases/tag/row18420-kernel-v1.0.0) · [Earlier prefix and pair certificates](https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v4.0.0)
