@@ -771,6 +771,154 @@
           "bytes": 10753
         }
       ]
+    },
+    {
+      "slug": "runner-core",
+      "http": 200,
+      "record": 24991478,
+      "doi": "10.5281/zenodo.24991478",
+      "conceptdoi": "10.5281/zenodo.24991477",
+      "title": "Eight extensions of a nearly synchronous runner core",
+      "version": "1.0.0",
+      "files": [
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24991478/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "af4a086e849c980318c424d21f0ce70c3789fc393e42ecf84744aff2c003c922",
+          "expected_sha256": "af4a086e849c980318c424d21f0ce70c3789fc393e42ecf84744aff2c003c922",
+          "matches": true,
+          "bytes": 503
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24991478/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "0a5efee6976f2e5256052714274e1e6ec8ad537ce0f2c4f6dca7cf6a456f334c",
+          "expected_sha256": "0a5efee6976f2e5256052714274e1e6ec8ad537ce0f2c4f6dca7cf6a456f334c",
+          "matches": true,
+          "bytes": 194
+        },
+        {
+          "name": "runner-core-reproduction.zip",
+          "url": "https://zenodo.org/records/24991478/files/runner-core-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "daa553901ac02b27772c242db19851e8dbbf3653f8397c43076982a66df8c9de",
+          "expected_sha256": "daa553901ac02b27772c242db19851e8dbbf3653f8397c43076982a66df8c9de",
+          "matches": true,
+          "bytes": 1247
+        },
+        {
+          "name": "runner-core-source.zip",
+          "url": "https://zenodo.org/records/24991478/files/runner-core-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "7c559518f3c9caa0451700663e17e2457dda49dda4ac299dd86e42fff85acc81",
+          "expected_sha256": "7c559518f3c9caa0451700663e17e2457dda49dda4ac299dd86e42fff85acc81",
+          "matches": true,
+          "bytes": 5281
+        },
+        {
+          "name": "runner-core.pdf",
+          "url": "https://zenodo.org/records/24991478/files/runner-core.pdf?download=1",
+          "http": 200,
+          "download_sha256": "da3c866751bf8f5c3abe227a7a4471954331135752d8d5ba5052f89937f1af52",
+          "expected_sha256": "da3c866751bf8f5c3abe227a7a4471954331135752d8d5ba5052f89937f1af52",
+          "matches": true,
+          "bytes": 232106
+        },
+        {
+          "name": "runner-core.tex",
+          "url": "https://zenodo.org/records/24991478/files/runner-core.tex?download=1",
+          "http": 200,
+          "download_sha256": "b0be07be08fc313b255f19c3c15e71a0b9fed7e2976017502130e6c7d840733a",
+          "expected_sha256": "b0be07be08fc313b255f19c3c15e71a0b9fed7e2976017502130e6c7d840733a",
+          "matches": true,
+          "bytes": 11760
+        },
+        {
+          "name": "verify.py",
+          "url": "https://zenodo.org/records/24991478/files/verify.py?download=1",
+          "http": 200,
+          "download_sha256": "0a23336836cea3a3da1c856a95aa103f0798ec60226294a67e5dfe0bf4b198a2",
+          "expected_sha256": "0a23336836cea3a3da1c856a95aa103f0798ec60226294a67e5dfe0bf4b198a2",
+          "matches": true,
+          "bytes": 1427
+        }
+      ]
+    },
+    {
+      "slug": "eulerian",
+      "http": 200,
+      "record": 24991480,
+      "doi": "10.5281/zenodo.24991480",
+      "conceptdoi": "10.5281/zenodo.24991479",
+      "title": "Zeros of the ordinary Eulerian matrix square",
+      "version": "1.0.0",
+      "files": [
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24991480/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "02c9d448f7cd3a0e3b5dd8fd166e4bc36927001c8b8dad94eaad9b78febeabe7",
+          "expected_sha256": "02c9d448f7cd3a0e3b5dd8fd166e4bc36927001c8b8dad94eaad9b78febeabe7",
+          "matches": true,
+          "bytes": 553
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24991480/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "d8a420592c21cca9fecb18c8d64b8a9207ccd2c563247e1aef03d244d2e5cd0a",
+          "expected_sha256": "d8a420592c21cca9fecb18c8d64b8a9207ccd2c563247e1aef03d244d2e5cd0a",
+          "matches": true,
+          "bytes": 307
+        },
+        {
+          "name": "eulerian-matrix-square-reproduction.zip",
+          "url": "https://zenodo.org/records/24991480/files/eulerian-matrix-square-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "8cb06e8868445e8eb05bd3b3c9ac1a0eaee2e878fed38d822fd62d92bca89945",
+          "expected_sha256": "8cb06e8868445e8eb05bd3b3c9ac1a0eaee2e878fed38d822fd62d92bca89945",
+          "matches": true,
+          "bytes": 486113
+        },
+        {
+          "name": "eulerian-matrix-square-source.zip",
+          "url": "https://zenodo.org/records/24991480/files/eulerian-matrix-square-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "13cd9f4200280732839a3dcd1ca1cd7c08045abb567df69953727aa5542d9138",
+          "expected_sha256": "13cd9f4200280732839a3dcd1ca1cd7c08045abb567df69953727aa5542d9138",
+          "matches": true,
+          "bytes": 9151
+        },
+        {
+          "name": "eulerian-matrix-square.pdf",
+          "url": "https://zenodo.org/records/24991480/files/eulerian-matrix-square.pdf?download=1",
+          "http": 200,
+          "download_sha256": "7677d231cc34a4f9da72d40672ea64b4abb176708c7f526e1568620448623d45",
+          "expected_sha256": "7677d231cc34a4f9da72d40672ea64b4abb176708c7f526e1568620448623d45",
+          "matches": true,
+          "bytes": 284785
+        },
+        {
+          "name": "eulerian-matrix-square.tex",
+          "url": "https://zenodo.org/records/24991480/files/eulerian-matrix-square.tex?download=1",
+          "http": 200,
+          "download_sha256": "8ff55fca531732f96981b0b839511a20aafdb830fc9dcad596891c40331cb586",
+          "expected_sha256": "8ff55fca531732f96981b0b839511a20aafdb830fc9dcad596891c40331cb586",
+          "matches": true,
+          "bytes": 21529
+        },
+        {
+          "name": "verify_small.py",
+          "url": "https://zenodo.org/records/24991480/files/verify_small.py?download=1",
+          "http": 200,
+          "download_sha256": "a00e0c9531c23f36928c875a8cda8cb1c11d75e8fc9ea7ef8e37cafb14304d97",
+          "expected_sha256": "a00e0c9531c23f36928c875a8cda8cb1c11d75e8fc9ea7ef8e37cafb14304d97",
+          "matches": true,
+          "bytes": 3316
+        }
+      ]
     }
   ],
   "github": [
@@ -1386,6 +1534,148 @@
           "bytes": 42657
         }
       ]
+    },
+    {
+      "tag": "runner-near-synchronous-core-v1.0.0",
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/runner-near-synchronous-core-v1.0.0",
+      "http": 200,
+      "draft": false,
+      "files": [
+        {
+          "name": "citation.bib",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/runner-near-synchronous-core-v1.0.0/citation.bib",
+          "http": 200,
+          "download_sha256": "0a5efee6976f2e5256052714274e1e6ec8ad537ce0f2c4f6dca7cf6a456f334c",
+          "expected_sha256": "0a5efee6976f2e5256052714274e1e6ec8ad537ce0f2c4f6dca7cf6a456f334c",
+          "matches": true,
+          "bytes": 194
+        },
+        {
+          "name": "runner-core-reproduction.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/runner-near-synchronous-core-v1.0.0/runner-core-reproduction.zip",
+          "http": 200,
+          "download_sha256": "daa553901ac02b27772c242db19851e8dbbf3653f8397c43076982a66df8c9de",
+          "expected_sha256": "daa553901ac02b27772c242db19851e8dbbf3653f8397c43076982a66df8c9de",
+          "matches": true,
+          "bytes": 1247
+        },
+        {
+          "name": "runner-core-source.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/runner-near-synchronous-core-v1.0.0/runner-core-source.zip",
+          "http": 200,
+          "download_sha256": "7c559518f3c9caa0451700663e17e2457dda49dda4ac299dd86e42fff85acc81",
+          "expected_sha256": "7c559518f3c9caa0451700663e17e2457dda49dda4ac299dd86e42fff85acc81",
+          "matches": true,
+          "bytes": 5281
+        },
+        {
+          "name": "runner-core.pdf",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/runner-near-synchronous-core-v1.0.0/runner-core.pdf",
+          "http": 200,
+          "download_sha256": "da3c866751bf8f5c3abe227a7a4471954331135752d8d5ba5052f89937f1af52",
+          "expected_sha256": "da3c866751bf8f5c3abe227a7a4471954331135752d8d5ba5052f89937f1af52",
+          "matches": true,
+          "bytes": 232106
+        },
+        {
+          "name": "runner-core.tex",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/runner-near-synchronous-core-v1.0.0/runner-core.tex",
+          "http": 200,
+          "download_sha256": "b0be07be08fc313b255f19c3c15e71a0b9fed7e2976017502130e6c7d840733a",
+          "expected_sha256": "b0be07be08fc313b255f19c3c15e71a0b9fed7e2976017502130e6c7d840733a",
+          "matches": true,
+          "bytes": 11760
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/runner-near-synchronous-core-v1.0.0/SHA256SUMS",
+          "http": 200,
+          "download_sha256": "af4a086e849c980318c424d21f0ce70c3789fc393e42ecf84744aff2c003c922",
+          "expected_sha256": "af4a086e849c980318c424d21f0ce70c3789fc393e42ecf84744aff2c003c922",
+          "matches": true,
+          "bytes": 503
+        },
+        {
+          "name": "verify.py",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/runner-near-synchronous-core-v1.0.0/verify.py",
+          "http": 200,
+          "download_sha256": "0a23336836cea3a3da1c856a95aa103f0798ec60226294a67e5dfe0bf4b198a2",
+          "expected_sha256": "0a23336836cea3a3da1c856a95aa103f0798ec60226294a67e5dfe0bf4b198a2",
+          "matches": true,
+          "bytes": 1427
+        }
+      ]
+    },
+    {
+      "tag": "eulerian-matrix-square-v1.0.0",
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/eulerian-matrix-square-v1.0.0",
+      "http": 200,
+      "draft": false,
+      "files": [
+        {
+          "name": "citation.bib",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/eulerian-matrix-square-v1.0.0/citation.bib",
+          "http": 200,
+          "download_sha256": "d8a420592c21cca9fecb18c8d64b8a9207ccd2c563247e1aef03d244d2e5cd0a",
+          "expected_sha256": "d8a420592c21cca9fecb18c8d64b8a9207ccd2c563247e1aef03d244d2e5cd0a",
+          "matches": true,
+          "bytes": 307
+        },
+        {
+          "name": "eulerian-matrix-square-reproduction.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/eulerian-matrix-square-v1.0.0/eulerian-matrix-square-reproduction.zip",
+          "http": 200,
+          "download_sha256": "8cb06e8868445e8eb05bd3b3c9ac1a0eaee2e878fed38d822fd62d92bca89945",
+          "expected_sha256": "8cb06e8868445e8eb05bd3b3c9ac1a0eaee2e878fed38d822fd62d92bca89945",
+          "matches": true,
+          "bytes": 486113
+        },
+        {
+          "name": "eulerian-matrix-square-source.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/eulerian-matrix-square-v1.0.0/eulerian-matrix-square-source.zip",
+          "http": 200,
+          "download_sha256": "13cd9f4200280732839a3dcd1ca1cd7c08045abb567df69953727aa5542d9138",
+          "expected_sha256": "13cd9f4200280732839a3dcd1ca1cd7c08045abb567df69953727aa5542d9138",
+          "matches": true,
+          "bytes": 9151
+        },
+        {
+          "name": "eulerian-matrix-square.pdf",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/eulerian-matrix-square-v1.0.0/eulerian-matrix-square.pdf",
+          "http": 200,
+          "download_sha256": "7677d231cc34a4f9da72d40672ea64b4abb176708c7f526e1568620448623d45",
+          "expected_sha256": "7677d231cc34a4f9da72d40672ea64b4abb176708c7f526e1568620448623d45",
+          "matches": true,
+          "bytes": 284785
+        },
+        {
+          "name": "eulerian-matrix-square.tex",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/eulerian-matrix-square-v1.0.0/eulerian-matrix-square.tex",
+          "http": 200,
+          "download_sha256": "8ff55fca531732f96981b0b839511a20aafdb830fc9dcad596891c40331cb586",
+          "expected_sha256": "8ff55fca531732f96981b0b839511a20aafdb830fc9dcad596891c40331cb586",
+          "matches": true,
+          "bytes": 21529
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/eulerian-matrix-square-v1.0.0/SHA256SUMS",
+          "http": 200,
+          "download_sha256": "02c9d448f7cd3a0e3b5dd8fd166e4bc36927001c8b8dad94eaad9b78febeabe7",
+          "expected_sha256": "02c9d448f7cd3a0e3b5dd8fd166e4bc36927001c8b8dad94eaad9b78febeabe7",
+          "matches": true,
+          "bytes": 553
+        },
+        {
+          "name": "verify_small.py",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/eulerian-matrix-square-v1.0.0/verify_small.py",
+          "http": 200,
+          "download_sha256": "a00e0c9531c23f36928c875a8cda8cb1c11d75e8fc9ea7ef8e37cafb14304d97",
+          "expected_sha256": "a00e0c9531c23f36928c875a8cda8cb1c11d75e8fc9ea7ef8e37cafb14304d97",
+          "matches": true,
+          "bytes": 3316
+        }
+      ]
     }
   ],
   "hexagon": [
@@ -1564,5 +1854,6 @@
         "source_http": 404
       }
     ]
-  }
+  },
+  "technical_report_check_at": "2026-12-09T02:44:51.475030+00:00"
 }

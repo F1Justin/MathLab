@@ -1,5 +1,7 @@
 # Eight extensions of a nearly synchronous runner core
 
+[Zenodo DOI](https://doi.org/10.5281/zenodo.24991478) · [GitHub Release](https://github.com/F1Justin/MathLab/releases/tag/runner-near-synchronous-core-v1.0.0)
+
 [Technical manuscript](runner-core.pdf) · [LaTeX](runner-core.tex) · [Source audit](../runner-core-F1.md) · [Checksums](SHA256SUMS)
 
 CPython 3.14.7 without third-party libraries verifies the rational

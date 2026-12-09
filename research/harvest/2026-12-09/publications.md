@@ -1,6 +1,6 @@
 # 第二次成果收割发行记录
 
-八个本轮 GitHub Release 的 61 个附件与十二个 Zenodo 版本的 71 个附件均已匿名完整下载并核对 SHA-256。12 月 9 日 10:21（台北），五份 Hexagon 新稿的公开页、服务器编译 PDF 和源码包均已匿名下载。源码包内的六个 LaTeX 文件与本地发行版逐字节相同。
+十个本轮 GitHub Release 的 75 个附件与十四个 Zenodo 版本的 85 个附件均已匿名完整下载并核对 SHA-256。12 月 9 日 10:21（台北），五份 Hexagon 新稿的公开页、服务器编译 PDF 和源码包均已匿名下载。源码包内的六个 LaTeX 文件与本地发行版逐字节相同。
 
 | 成果 | GitHub | Zenodo DOI | Hexagon |
 |---|---|---|---|
@@ -16,6 +16,8 @@
 | 连续速度跑者相位邻域 | [v1.1.0](https://github.com/F1Justin/MathLab/releases/tag/v1.1.0) | [10.5281/zenodo.24990681](https://doi.org/10.5281/zenodo.24990681) | [2611.01186v1](https://hexagonmath.org/2611.01186v1) 既有公开稿 |
 | 孤独跑者兼容替换 | [v1.1.0](https://github.com/F1Justin/MathLab/releases/tag/v1.1.0) | [10.5281/zenodo.24990686](https://doi.org/10.5281/zenodo.24990686) | [2611.01188v1](https://hexagonmath.org/2611.01188v1) 既有公开稿 |
 | 固定 57 人扩展 | [v1.1.0](https://github.com/F1Justin/MathLab/releases/tag/v1.1.0) | [10.5281/zenodo.24990692](https://doi.org/10.5281/zenodo.24990692) | [2611.01189v1](https://hexagonmath.org/2611.01189v1) 既有公开稿 |
+| 近同步跑者核心的八人扩展 | [v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/runner-near-synchronous-core-v1.0.0) | [10.5281/zenodo.24991478](https://doi.org/10.5281/zenodo.24991478) | 技术报告 |
+| Eulerian 矩阵平方零点 | [v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/eulerian-matrix-square-v1.0.0) | [10.5281/zenodo.24991480](https://doi.org/10.5281/zenodo.24991480) | 技术报告 |
 
 奇数覆盖 v2.0.1 延续 Zenodo 10.5281/zenodo.24644419 作品族。旧 v1 和原 GitHub v2.0.0 保持可追溯。Singleton v1.0.1 专门修正 Korec 的归属。WT 指定轮廓宽度与规范偶根属于不同数学问题，保留各自引用。
 
