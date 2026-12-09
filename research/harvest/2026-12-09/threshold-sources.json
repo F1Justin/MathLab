@@ -1,0 +1,1043 @@
+[
+  {
+    "source": "research/priority-frontier/partitions/all_power_thresholds.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/all_power_thresholds.md",
+      "first_commit": "fca8bd16cb5d43c0ea2556c0516981579ec9af4e",
+      "first_git_author_time": "2026-11-29T00:39:45+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "1de4fbdfa6bd7514b3d3288810f066a0b6b3407bc5d0b2b79a75556f2707968e"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/all_power_thresholds.md",
+      "sha256": "1de4fbdfa6bd7514b3d3288810f066a0b6b3407bc5d0b2b79a75556f2707968e",
+      "mtime_utc": "2026-11-28T16:39:36.215934+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "All rows at every fixed positive power of the block threshold"
+  },
+  {
+    "source": "research/priority-frontier/partitions/all_rows_four.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/all_rows_four.md",
+      "first_commit": "2513424b9bf71fbe292de953e1b52b064052fda5",
+      "first_git_author_time": "2026-11-28T23:25:24+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "e727d2a913ae9152da9188be471f197b80264d4219506adc5145a00d9a78affb"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/all_rows_four.md",
+      "sha256": "e727d2a913ae9152da9188be471f197b80264d4219506adc5145a00d9a78affb",
+      "mtime_utc": "2026-11-28T15:30:02.820228+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Real-rootedness of every threshold-four partition polynomial"
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_20000_root.py",
+    "git": {
+      "path": "research/priority-frontier/partitions/check_20000_root.py",
+      "first_commit": "004aef7bf789636802bcac926bb97b0690fcca50",
+      "first_git_author_time": "2026-11-29T01:19:40+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "037b4210c79aeaa6200962694dc00b3221f5e0ae702671d699b632c5ca12ad10"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_20000_root.py",
+      "sha256": "037b4210c79aeaa6200962694dc00b3221f5e0ae702671d699b632c5ca12ad10",
+      "mtime_utc": "2026-11-28T17:17:38.813301+00:00",
+      "relationship": "exact copy"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_800000_alias.py",
+    "git": {
+      "path": "research/priority-frontier/partitions/check_800000_alias.py",
+      "first_commit": "e7de53a62703fa0445d898db7a412bfce76c7c96",
+      "first_git_author_time": "2026-11-29T00:58:46+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "317d23507b5dae719c942551b69996f553866655fcfa33b59368c4b6473f2589"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_800000_alias.py",
+      "sha256": "317d23507b5dae719c942551b69996f553866655fcfa33b59368c4b6473f2589",
+      "mtime_utc": "2026-11-28T16:56:54.939689+00:00",
+      "relationship": "exact copy"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_all_rows_four.py",
+    "git": {
+      "path": "research/priority-frontier/partitions/check_all_rows_four.py",
+      "first_commit": "2513424b9bf71fbe292de953e1b52b064052fda5",
+      "first_git_author_time": "2026-11-28T23:25:24+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "681dd602e40e33399ed5dbc0cf2476e647921c70d712ada0ddf2fee6d87129fe"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_all_rows_four.py",
+      "sha256": "681dd602e40e33399ed5dbc0cf2476e647921c70d712ada0ddf2fee6d87129fe",
+      "mtime_utc": "2026-11-28T15:17:15.384072+00:00",
+      "relationship": "exact copy"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_effective_bulk.py",
+    "git": {
+      "path": "research/priority-frontier/partitions/check_effective_bulk.py",
+      "first_commit": "a7dd3699cbbafd5f84a7328d3f76c7f222a643ba",
+      "first_git_author_time": "2026-11-28T23:22:21+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "cbec1758d7332cf3cf59c67e03b5ba9e9469ac1acdb0949ee5478c3b43fe4f64"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_effective_bulk.py",
+      "sha256": "cbec1758d7332cf3cf59c67e03b5ba9e9469ac1acdb0949ee5478c3b43fe4f64",
+      "mtime_utc": "2026-11-28T15:25:03.256331+00:00",
+      "relationship": "exact copy"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_failure_threshold_base.py",
+    "git": {
+      "path": "research/priority-frontier/partitions/check_failure_threshold_base.py",
+      "first_commit": "30ce1b90f38eccce07d36b1b571a2c9943495bc2",
+      "first_git_author_time": "2026-11-29T01:36:34+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "f860c5671b3c2a4142a3ba887a4230385924bee8e121ae74cf4faecfa7cc281f"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_failure_threshold_base.py",
+      "sha256": "f860c5671b3c2a4142a3ba887a4230385924bee8e121ae74cf4faecfa7cc281f",
+      "mtime_utc": "2026-11-28T17:32:07.598877+00:00",
+      "relationship": "exact copy"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_failure_threshold_continuum.py",
+    "git": {
+      "path": "research/priority-frontier/partitions/check_failure_threshold_continuum.py",
+      "first_commit": "30ce1b90f38eccce07d36b1b571a2c9943495bc2",
+      "first_git_author_time": "2026-11-29T01:36:34+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "323ec8e4474344ef786a5e68a0070db0b8c83fda6fedf3bbc1c9cf399b9f8afe"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_failure_threshold_continuum.py",
+      "sha256": "323ec8e4474344ef786a5e68a0070db0b8c83fda6fedf3bbc1c9cf399b9f8afe",
+      "mtime_utc": "2026-11-28T17:31:34.378156+00:00",
+      "relationship": "exact copy"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_finite_alias_large.py",
+    "git": {
+      "path": "research/priority-frontier/partitions/check_finite_alias_large.py",
+      "first_commit": "f6c5297508f1a84b2c9c8647d4eaffce9cac6ed7",
+      "first_git_author_time": "2026-11-29T01:02:32+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "f15c81fd45106ddffef27bc0eb3f98a5bad6ea5d74103e90babcc08377186665"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_finite_alias_large.py",
+      "sha256": "f15c81fd45106ddffef27bc0eb3f98a5bad6ea5d74103e90babcc08377186665",
+      "mtime_utc": "2026-11-28T16:58:45.136810+00:00",
+      "relationship": "exact copy"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_first_negative_root.py",
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_first_negative_root.py",
+      "sha256": "3b927be34440735dbc33dd07cb40e1be0ebbf3b6e52083bf232d2a2d2d28ba30",
+      "mtime_utc": "2026-11-28T14:22:46.213754+00:00",
+      "relationship": "workspace only"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_first_saddle_dominance.py",
+    "git": {
+      "path": "research/priority-frontier/partitions/check_first_saddle_dominance.py",
+      "first_commit": "04092bc51192edbaed42658bb700602230ca1190",
+      "first_git_author_time": "2026-11-29T01:57:40+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "3b071cba3ad1028c44bec7ad27f12c4a3cbb69e74f829d39afcef5a9d829d319"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_first_saddle_dominance.py",
+      "sha256": "3b071cba3ad1028c44bec7ad27f12c4a3cbb69e74f829d39afcef5a9d829d319",
+      "mtime_utc": "2026-11-28T17:50:42.591561+00:00",
+      "relationship": "exact copy"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_first_saddle_radius.py",
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_first_saddle_radius.py",
+      "sha256": "6fb662e516dd339d56462d77cff7b4027c4e5226ea21bcab10c85161444859be",
+      "mtime_utc": "2026-11-28T17:56:40.264526+00:00",
+      "relationship": "workspace only"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_first_saddle_wronskian.py",
+    "git": {
+      "path": "research/priority-frontier/partitions/check_first_saddle_wronskian.py",
+      "first_commit": "04092bc51192edbaed42658bb700602230ca1190",
+      "first_git_author_time": "2026-11-29T01:57:40+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "c98a470037951bdf447d3e765092887522ed80984c9d28655ae0d302f25640a2"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_first_saddle_wronskian.py",
+      "sha256": "c98a470037951bdf447d3e765092887522ed80984c9d28655ae0d302f25640a2",
+      "mtime_utc": "2026-11-28T17:44:30.809510+00:00",
+      "relationship": "exact copy"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_interlacing_four.py",
+    "git": {
+      "path": "research/priority-frontier/partitions/check_interlacing_four.py",
+      "first_commit": "3a75b72dfa81be3feeb75938542bd35a0c49eef7",
+      "first_git_author_time": "2026-11-28T23:30:12+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "30e288e1992ead17ac4bc0593251e79ac4eaef2cba198fa905a3dae298f52c21"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_interlacing_four.py",
+      "sha256": "30e288e1992ead17ac4bc0593251e79ac4eaef2cba198fa905a3dae298f52c21",
+      "mtime_utc": "2026-11-28T15:23:34.351925+00:00",
+      "relationship": "exact copy"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_medium_threshold_saddles.py",
+    "git": {
+      "path": "research/priority-frontier/partitions/check_medium_threshold_saddles.py",
+      "first_commit": "dd2db39466cfe170b99616c3823da7cf242a96a4",
+      "first_git_author_time": "2026-11-28T23:25:35+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "d350bd2912212ef9e0cd5cac30af01fb61b614367ed829890c90a67066a7652d"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_medium_threshold_saddles.py",
+      "sha256": "d350bd2912212ef9e0cd5cac30af01fb61b614367ed829890c90a67066a7652d",
+      "mtime_utc": "2026-11-28T15:21:39.981009+00:00",
+      "relationship": "exact copy"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_small_threshold_rows.py",
+    "git": {
+      "path": "research/priority-frontier/partitions/check_small_threshold_rows.py",
+      "first_commit": "04092bc51192edbaed42658bb700602230ca1190",
+      "first_git_author_time": "2026-11-29T01:57:40+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "5653c9dce8bdc729d1cec929b59aff2f1385892e69431174bd3031a79edf4a06"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_small_threshold_rows.py",
+      "sha256": "5653c9dce8bdc729d1cec929b59aff2f1385892e69431174bd3031a79edf4a06",
+      "mtime_utc": "2026-11-28T17:57:08.631580+00:00",
+      "relationship": "exact copy"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/check_small_threshold_saddles.py",
+    "git": {
+      "path": "research/priority-frontier/partitions/check_small_threshold_saddles.py",
+      "first_commit": "b9e6491a0437964b04f39e023678ce51ef12b79f",
+      "first_git_author_time": "2026-11-28T23:25:30+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "21d6d6191833cfac8e1658fae55386b3602bf96614f1d0b8d89467470f4c3dc6"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/check_small_threshold_saddles.py",
+      "sha256": "21d6d6191833cfac8e1658fae55386b3602bf96614f1d0b8d89467470f4c3dc6",
+      "mtime_utc": "2026-11-28T14:54:04.498994+00:00",
+      "relationship": "exact copy"
+    }
+  },
+  {
+    "source": "research/priority-frontier/partitions/coefficient_row_shifts.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/coefficient_row_shifts.md",
+      "first_commit": "3c4eb9675a7f2571d2f444e245c4bc0f260e6c91",
+      "first_git_author_time": "2026-11-29T01:19:55+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "1b8d89a9b489b47380d55fd8a16917cf5452c669b9958599aedfa67b74d7f977"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/coefficient_row_shifts.md",
+      "sha256": "1b8d89a9b489b47380d55fd8a16917cf5452c669b9958599aedfa67b74d7f977",
+      "mtime_utc": "2026-11-28T16:45:22.549411+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Strict interlacing of the outer ranks by two coefficient insertions"
+  },
+  {
+    "source": "research/priority-frontier/partitions/critical_alias_counterexample.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/critical_alias_counterexample.md",
+      "first_commit": "06eff871a5b4ca060be84d96c1c5722b9e0b7745",
+      "first_git_author_time": "2026-11-29T00:56:25+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "72f97c65f0c24208c88c23accc473915b31ef46b0e81ade0d34c5fd7d37e418d"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/critical_alias_counterexample.md",
+      "sha256": "72f97c65f0c24208c88c23accc473915b31ef46b0e81ade0d34c5fd7d37e418d",
+      "mtime_utc": "2026-11-28T16:53:01.307123+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Nonreal roots at a fixed positive multiple of the log-to-the-three-halves scale"
+  },
+  {
+    "source": "research/priority-frontier/partitions/critical_endpoint_outer.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/critical_endpoint_outer.md",
+      "first_commit": "523a31f8d9d6fa2066dcad491e3c4931cd065076",
+      "first_git_author_time": "2026-11-29T01:08:14+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "d2b65c892fb08e030a4e6608e55a6882026ee5d4ede1f25babab83a44d1e5069"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/critical_endpoint_outer.md",
+      "sha256": "d2b65c892fb08e030a4e6608e55a6882026ee5d4ede1f25babab83a44d1e5069",
+      "mtime_utc": "2026-11-28T17:04:49.573766+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "The outer circles at the exact upper critical threshold"
+  },
+  {
+    "source": "research/priority-frontier/partitions/critical_lambert_inner.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/critical_lambert_inner.md",
+      "first_commit": "776a0b1445a08bb8646ace981be8fc30322ce34a",
+      "first_git_author_time": "2026-11-29T01:02:41+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "2b0d3deeb50768d36929b17d1d341f2d3882e1341d0cafeca64fcf7e11b3f710"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/critical_lambert_inner.md",
+      "sha256": "2b0d3deeb50768d36929b17d1d341f2d3882e1341d0cafeca64fcf7e11b3f710",
+      "mtime_utc": "2026-11-28T17:00:24.232004+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "The inner roots at and above the critical constant \\(1/2\\)"
+  },
+  {
+    "source": "research/priority-frontier/partitions/critical_second_order_upper.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/critical_second_order_upper.md",
+      "first_commit": "1ebb9dc232af278c6471f3d887888900fdacf179",
+      "first_git_author_time": "2026-11-29T01:21:42+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "32ce29a9173f4b741353350dd1c327d76c4af0ff9bf114c6ebb2f94cc9f416f4"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/critical_second_order_upper.md",
+      "sha256": "32ce29a9173f4b741353350dd1c327d76c4af0ff9bf114c6ebb2f94cc9f416f4",
+      "mtime_utc": "2026-11-28T17:06:56.740638+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "A second-order upper bound on the largest failing block threshold"
+  },
+  {
+    "source": "research/priority-frontier/partitions/critical_variational_counterexample.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/critical_variational_counterexample.md",
+      "first_commit": "14c41642d418b2abced045652b457a9a8865c6b2",
+      "first_git_author_time": "2026-11-29T00:58:51+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "f298ed102bacc8178e071fb201d5b6993b920d0ff07f3d20b396a16751bc558b"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/critical_variational_counterexample.md",
+      "sha256": "f298ed102bacc8178e071fb201d5b6993b920d0ff07f3d20b396a16751bc558b",
+      "mtime_utc": "2026-11-28T17:00:51.822279+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Failure at every critical constant below one half"
+  },
+  {
+    "source": "research/priority-frontier/partitions/crossover_winding.md",
+    "workspace": {
+      "path": "research/priority-frontier/partitions/crossover_winding.md",
+      "sha256": "f596ae823b7f88fe7547f2af9e5dd4b8a09f35066e0ee088d28e0c798ebf3c30",
+      "mtime_utc": "2026-11-28T16:38:22.458091+00:00",
+      "relationship": "workspace only"
+    },
+    "title": "Counting the transition ranks in the original partition generating function"
+  },
+  {
+    "source": "research/priority-frontier/partitions/cube_root_threshold.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/cube_root_threshold.md",
+      "first_commit": "dcee02e83407bbccfd322936d920e39d505bdc4b",
+      "first_git_author_time": "2026-11-29T00:18:56+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "d50bce0235f94f6c59ab5dd0618dc9fd9003e71d244f4d0230ae741b3a735854"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/cube_root_threshold.md",
+      "sha256": "d50bce0235f94f6c59ab5dd0618dc9fd9003e71d244f4d0230ae741b3a735854",
+      "mtime_utc": "2026-11-28T16:17:34.630874+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Real roots at a polylogarithmic distance from the cube-root scale"
+  },
+  {
+    "source": "research/priority-frontier/partitions/discrete_saddle_circles.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/discrete_saddle_circles.md",
+      "first_commit": "8eb32692efe232e8ffdb15be8ea5d04c14b7ac7c",
+      "first_git_author_time": "2026-11-29T00:39:11+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "a21f2685560c88699d731c81dbec5517f31533a1efac311dac61d1ede2cf01f1"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/discrete_saddle_circles.md",
+      "sha256": "a21f2685560c88699d731c81dbec5517f31533a1efac311dac61d1ede2cf01f1",
+      "mtime_utc": "2026-11-28T16:36:34.254220+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "A circle with prescribed zero count from a locally quadratic logarithm"
+  },
+  {
+    "source": "research/priority-frontier/partitions/effective_bulk.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/effective_bulk.md",
+      "first_commit": "a7dd3699cbbafd5f84a7328d3f76c7f222a643ba",
+      "first_git_author_time": "2026-11-28T23:22:21+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "1cad0433222ba3c1140fa13191b3f882849e456f5eb887c2fe27e5a9cc668a0e"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/effective_bulk.md",
+      "sha256": "c2513722c9bd2cf4da3bd64724c0ff3d2a5aad42bf5e62ef5a85deb64872d247",
+      "mtime_utc": "2026-11-28T15:30:02.820560+00:00",
+      "relationship": "workspace variant"
+    },
+    "title": "A two-thirds real-root bound in every threshold-four row"
+  },
+  {
+    "source": "research/priority-frontier/partitions/every_threshold_from_nine.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/every_threshold_from_nine.md",
+      "first_commit": "30ce1b90f38eccce07d36b1b571a2c9943495bc2",
+      "first_git_author_time": "2026-11-29T01:36:34+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "9928266e835ca67f3d89612c405addac250643c136ad3724b4d71e9fe5a26248"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/every_threshold_from_nine.md",
+      "sha256": "9928266e835ca67f3d89612c405addac250643c136ad3724b4d71e9fe5a26248",
+      "mtime_utc": "2026-11-28T17:34:02.385359+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Every block threshold from nine onward has a failing row"
+  },
+  {
+    "source": "research/priority-frontier/partitions/exact_first_saddle.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/exact_first_saddle.md",
+      "first_commit": "04092bc51192edbaed42658bb700602230ca1190",
+      "first_git_author_time": "2026-11-29T01:57:40+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "43f6350df9f658ebe748b54674e36ac54d4b54a213c8c5e7304b02532900a121"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/exact_first_saddle.md",
+      "sha256": "372c73be746c4e4c28f1c93ae0543b59651b59a26b91eee660d2f67466c04660",
+      "mtime_utc": "2026-11-28T17:57:49.505918+00:00",
+      "relationship": "workspace variant"
+    },
+    "title": "A monotone first saddle at every finite row for thresholds five through eight"
+  },
+  {
+    "source": "research/priority-frontier/partitions/fifth_power_threshold.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/fifth_power_threshold.md",
+      "first_commit": "4a16819f64ccbb724912fb5216a703bfe57600da",
+      "first_git_author_time": "2026-11-29T00:38:48+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "710e7cb67e34471c518e09bdda2794a67123a87a15e52932fa2ca7f1fab97e8d"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/fifth_power_threshold.md",
+      "sha256": "710e7cb67e34471c518e09bdda2794a67123a87a15e52932fa2ca7f1fab97e8d",
+      "mtime_utc": "2026-11-28T16:29:56.268557+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Real roots at the fifth-power block threshold"
+  },
+  {
+    "source": "research/priority-frontier/partitions/finite_20000_root.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/finite_20000_root.md",
+      "first_commit": "004aef7bf789636802bcac926bb97b0690fcca50",
+      "first_git_author_time": "2026-11-29T01:19:40+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "4397e4229ca357baadc18537e2d6e47166eb7b960f3f080374b1d94782875018"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/finite_20000_root.md",
+      "sha256": "4397e4229ca357baadc18537e2d6e47166eb7b960f3f080374b1d94782875018",
+      "mtime_utc": "2026-11-28T17:18:07.483627+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "A nonreal zero for 20,000 elements and threshold 9"
+  },
+  {
+    "source": "research/priority-frontier/partitions/finite_alias_certificate.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/finite_alias_certificate.md",
+      "first_commit": "f6c5297508f1a84b2c9c8647d4eaffce9cac6ed7",
+      "first_git_author_time": "2026-11-29T01:02:32+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "75f167a997fb87a122032a1a3a0755713b5bb30b762c4516e4cd93917712b41a"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/finite_alias_certificate.md",
+      "sha256": "75f167a997fb87a122032a1a3a0755713b5bb30b762c4516e4cd93917712b41a",
+      "mtime_utc": "2026-11-28T16:58:45.160521+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "A finite counterexample with \\(n=10^{100}\\) and \\(j=340\\)"
+  },
+  {
+    "source": "research/priority-frontier/partitions/finite_alias_counterexample.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/finite_alias_counterexample.md",
+      "first_commit": "e7de53a62703fa0445d898db7a412bfce76c7c96",
+      "first_git_author_time": "2026-11-29T00:58:46+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "f9c16c0a21803f06a54e4424e71a00dace9bd309c71d37781a7cc2716aed05e4"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/finite_alias_counterexample.md",
+      "sha256": "f9c16c0a21803f06a54e4424e71a00dace9bd309c71d37781a7cc2716aed05e4",
+      "mtime_utc": "2026-11-28T16:58:29.842133+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "A finite counterexample with 800,000 elements and threshold 17"
+  },
+  {
+    "source": "research/priority-frontier/partitions/first_failing_row.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/first_failing_row.md",
+      "first_commit": "ae89a64f1281b3e2392f79b1f0304b470d556445",
+      "first_git_author_time": "2026-11-29T01:08:05+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "bc9796f00050d2a7dd1a51ab6828f5622ce6fa1fc50bb91b454987554d48a2f9"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/first_failing_row.md",
+      "sha256": "bc9796f00050d2a7dd1a51ab6828f5622ce6fa1fc50bb91b454987554d48a2f9",
+      "mtime_utc": "2026-11-28T17:06:54.891060+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "The first failure for a fixed large block threshold"
+  },
+  {
+    "source": "research/priority-frontier/partitions/first_negative_root.md",
+    "workspace": {
+      "path": "research/priority-frontier/partitions/first_negative_root.md",
+      "sha256": "3fead52105eba51bf768ef56418a8495310a7a7a53b7deb75cb771aad06f377e",
+      "mtime_utc": "2026-11-28T14:23:40.387378+00:00",
+      "relationship": "workspace only"
+    },
+    "title": "An effective upper bound for the first negative real root of the four-block-threshold rows"
+  },
+  {
+    "source": "research/priority-frontier/partitions/fixed_threshold_edge.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/fixed_threshold_edge.md",
+      "first_commit": "0089580db7cd372ede2edd201bd7222088d030c8",
+      "first_git_author_time": "2026-11-28T23:14:34+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "e32699770cf8303101aed4e0219e3b4c0a10f64c3021bcada0bfb14e6d3e240c"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/fixed_threshold_edge.md",
+      "sha256": "e32699770cf8303101aed4e0219e3b4c0a10f64c3021bcada0bfb14e6d3e240c",
+      "mtime_utc": "2026-11-28T13:28:07.623866+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Outer interlacing for every fixed threshold"
+  },
+  {
+    "source": "research/priority-frontier/partitions/fixed_threshold_inner.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/fixed_threshold_inner.md",
+      "first_commit": "f83595bcb976a2d3b5ee6d9aa206c3330fdbb6ba",
+      "first_git_author_time": "2026-11-28T23:15:53+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "d7f53751aff341948b680e0a961ffa8fc5faa1d42b609a85a5bee963458b9a9f"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/fixed_threshold_inner.md",
+      "sha256": "5a30b60692e8fa1020fe9bb261d2153388e4153477f7644513d2402edc550c42",
+      "mtime_utc": "2026-11-28T14:41:51.712988+00:00",
+      "relationship": "workspace variant"
+    },
+    "title": "The innermost zeros at every fixed block threshold"
+  },
+  {
+    "source": "research/priority-frontier/partitions/fixed_threshold_rows.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/fixed_threshold_rows.md",
+      "first_commit": "03b48d4561fdf480e8048f12ae2c62efe2f8a6ad",
+      "first_git_author_time": "2026-11-28T23:25:41+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "9646b79976982289a4932c006f7209aed3a7b7b10bbaf2c23b89afe8c858b4a1"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/fixed_threshold_rows.md",
+      "sha256": "9646b79976982289a4932c006f7209aed3a7b7b10bbaf2c23b89afe8c858b4a1",
+      "mtime_utc": "2026-11-28T15:23:11.494299+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Eventual strict interlacing at every fixed block threshold at least four"
+  },
+  {
+    "source": "research/priority-frontier/partitions/general_alias_angles.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/general_alias_angles.md",
+      "first_commit": "aecd92e5c2c3ece1cc599436aa18efee840b5e62",
+      "first_git_author_time": "2026-11-29T01:07:55+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "a7eefc61aa24a044c386f0901da80696fb11380517fe3996f6678b489619ec78"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/general_alias_angles.md",
+      "sha256": "a7eefc61aa24a044c386f0901da80696fb11380517fe3996f6678b489619ec78",
+      "mtime_utc": "2026-11-28T16:53:35.054544+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "An angular test at general logarithmic thresholds"
+  },
+  {
+    "source": "research/priority-frontier/partitions/growing_bulk_interlacing.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/growing_bulk_interlacing.md",
+      "first_commit": "5cc87a497df4620fc559c8395b093a73c633135b",
+      "first_git_author_time": "2026-11-29T00:26:12+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "a9e568f66f3399763d6d5cb3e919f05d5d1f35f35fa361ccbc54497c32a7c1fe"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/growing_bulk_interlacing.md",
+      "sha256": "a9e568f66f3399763d6d5cb3e919f05d5d1f35f35fa361ccbc54497c32a7c1fe",
+      "mtime_utc": "2026-11-28T16:23:24.748498+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "A density-one interlacing window below the cube-root threshold"
+  },
+  {
+    "source": "research/priority-frontier/partitions/growing_inner_airy.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/growing_inner_airy.md",
+      "first_commit": "0c2de97fc38832afedb84b67584982eb021da339",
+      "first_git_author_time": "2026-11-29T00:39:06+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "3bd3acc7756c74708c9e793d71810df7539884cc6176b9171010f8c323356c7c"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/growing_inner_airy.md",
+      "sha256": "3bd3acc7756c74708c9e793d71810df7539884cc6176b9171010f8c323356c7c",
+      "mtime_utc": "2026-11-28T16:30:14.540493+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "The first real roots and their row shifts at a growing block threshold"
+  },
+  {
+    "source": "research/priority-frontier/partitions/growing_outer_ranks.md",
+    "workspace": {
+      "path": "research/priority-frontier/partitions/growing_outer_ranks.md",
+      "sha256": "5ab4ed6304e1997442bd00080593a09c601231fe03b07cec9c20d48146f65b7f",
+      "mtime_utc": "2026-11-28T14:35:16.157180+00:00",
+      "relationship": "workspace only"
+    },
+    "title": "Effective interlacing for a growing segment of outer roots at threshold four"
+  },
+  {
+    "source": "research/priority-frontier/partitions/growing_threshold.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/growing_threshold.md",
+      "first_commit": "fde1a8b119d818a0911701ea73d5041b901b539c",
+      "first_git_author_time": "2026-11-29T00:17:23+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "ae993948794ee6b3e5b8db16529a10fc4ce344c48b6eba585cfdd2852f16af34"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/growing_threshold.md",
+      "sha256": "9a7c1bae63f22a810c4f6a3a575292785ea7977622acbf90b3c3ee47c84aacb2",
+      "mtime_utc": "2026-11-28T16:17:08.423486+00:00",
+      "relationship": "workspace variant"
+    },
+    "title": "Real zeros and entire interlacing windows at growing block thresholds"
+  },
+  {
+    "source": "research/priority-frontier/partitions/half_integer_spacing.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/half_integer_spacing.md",
+      "first_commit": "5ce08a0a82b8c10e0d19baf96c23df854c562e65",
+      "first_git_author_time": "2026-11-29T00:58:55+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "919fb5d60edd6c91f1352887d0a40e8695e09b6896043bf959c55af259145473"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/half_integer_spacing.md",
+      "sha256": "919fb5d60edd6c91f1352887d0a40e8695e09b6896043bf959c55af259145473",
+      "mtime_utc": "2026-11-28T16:57:46.493493+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Splitting the two saddle points at a half-integer block slope"
+  },
+  {
+    "source": "research/priority-frontier/partitions/interlacing_four.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/interlacing_four.md",
+      "first_commit": "3a75b72dfa81be3feeb75938542bd35a0c49eef7",
+      "first_git_author_time": "2026-11-28T23:30:12+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "efbfc7d5b9db5801743826870e64bd0aaa52e70b1086afb663d599131b0d56e0"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/interlacing_four.md",
+      "sha256": "6cad355d9f181a4eb65ae81ecdeab03289572962cdbe2a414a3f4c86ade5948c",
+      "mtime_utc": "2026-11-28T15:30:02.820411+00:00",
+      "relationship": "workspace variant"
+    },
+    "title": "Strict directed interlacing of every threshold-four row at lags one through four"
+  },
+  {
+    "source": "research/priority-frontier/partitions/lambert_inner_circles.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/lambert_inner_circles.md",
+      "first_commit": "7bb010c851c8023d86acb811fa74f599ff311a39",
+      "first_git_author_time": "2026-11-29T00:48:37+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "d11728d9eddca34766c9fab7999ff9b66b47b0757e15318998ff9db360cca2dd"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/lambert_inner_circles.md",
+      "sha256": "d11728d9eddca34766c9fab7999ff9b66b47b0757e15318998ff9db360cca2dd",
+      "mtime_utc": "2026-11-28T16:46:05.228382+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "All inner roots at bounded multiples of the Lambert transition scale"
+  },
+  {
+    "source": "research/priority-frontier/partitions/largest_failing_threshold.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/largest_failing_threshold.md",
+      "first_commit": "b4edb02c9081f7f99a2a48697c3dfd8b5479d0eb",
+      "first_git_author_time": "2026-11-29T01:02:47+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "fcdca0c06364f22215ba8a8fcbdf3326f7cfd95a488c56ec01a6202a6452f4af"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/largest_failing_threshold.md",
+      "sha256": "fcdca0c06364f22215ba8a8fcbdf3326f7cfd95a488c56ec01a6202a6452f4af",
+      "mtime_utc": "2026-11-28T17:01:13.014313+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "The largest failing block threshold is asymptotic to one half times the three-halves power of the logarithm"
+  },
+  {
+    "source": "research/priority-frontier/partitions/late_failing_rows.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/late_failing_rows.md",
+      "first_commit": "185679a9725cfd8dae00883030cae6c8a4de9b9f",
+      "first_git_author_time": "2026-11-29T01:19:50+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "cd0a83d5489519ed80420ec4da0927f863106d7a38a5737c196c0b37c59e4d88"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/late_failing_rows.md",
+      "sha256": "cd0a83d5489519ed80420ec4da0927f863106d7a38a5737c196c0b37c59e4d88",
+      "mtime_utc": "2026-11-28T17:07:15.655598+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Late failing rows for each large block threshold"
+  },
+  {
+    "source": "research/priority-frontier/partitions/linear_outer_ranks.md",
+    "workspace": {
+      "path": "research/priority-frontier/partitions/linear_outer_ranks.md",
+      "sha256": "ef7b48ad30abca0827725bab67bbbd8caa18805bbfd52eb6bd0abca66ba27e43",
+      "mtime_utc": "2026-11-28T14:39:28.926156+00:00",
+      "relationship": "workspace only"
+    },
+    "title": "An effective positive proportion of strictly interlacing outer roots"
+  },
+  {
+    "source": "research/priority-frontier/partitions/logarithmic_alias_counterexample.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/logarithmic_alias_counterexample.md",
+      "first_commit": "757fe5879efd0390d02ff6edaf61fe920c4967e2",
+      "first_git_author_time": "2026-11-29T00:51:55+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "6a503cf19248530b90943e67488728923a142152471ccc7b863fa833a2087906"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/logarithmic_alias_counterexample.md",
+      "sha256": "6a503cf19248530b90943e67488728923a142152471ccc7b863fa833a2087906",
+      "mtime_utc": "2026-11-28T16:53:35.054678+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Nonreal roots in the set-partition polynomial at logarithmic block thresholds"
+  },
+  {
+    "source": "research/priority-frontier/partitions/logarithmic_full_rows.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/logarithmic_full_rows.md",
+      "first_commit": "357e837b6bc4d77f326c19c17660682ed2dd4406",
+      "first_git_author_time": "2026-11-29T00:48:43+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "6658a9533ee5917004bd5687db84df6bb5d976d0c48a34787f4fcea93c809bfc"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/logarithmic_full_rows.md",
+      "sha256": "6658a9533ee5917004bd5687db84df6bb5d976d0c48a34787f4fcea93c809bfc",
+      "mtime_utc": "2026-11-28T16:48:03.748007+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Real zeros for all block thresholds above a power of the logarithm"
+  },
+  {
+    "source": "research/priority-frontier/partitions/logarithmic_outer_circles.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/logarithmic_outer_circles.md",
+      "first_commit": "b8e3daee47fc8fab08f79c3ed90195ca70cf9652",
+      "first_git_author_time": "2026-11-29T00:48:29+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "d8f1d1c712e34393793f50520c1c41f163104143c07e923fd88423b5e3d18aad"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/logarithmic_outer_circles.md",
+      "sha256": "d8f1d1c712e34393793f50520c1c41f163104143c07e923fd88423b5e3d18aad",
+      "mtime_utc": "2026-11-28T16:42:31.642239+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Outer rank counts when the block threshold exceeds a power of the logarithm"
+  },
+  {
+    "source": "research/priority-frontier/partitions/logarithmic_window_interlacing.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/logarithmic_window_interlacing.md",
+      "first_commit": "6d9b586f38fb5fd82d17625da364fec206ce09b0",
+      "first_git_author_time": "2026-11-29T01:20:00+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "ef9fa6c762e2f2671d8652cfd8ae168a831269730dc6611a6929ece262c18435"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/logarithmic_window_interlacing.md",
+      "sha256": "ef9fa6c762e2f2671d8652cfd8ae168a831269730dc6611a6929ece262c18435",
+      "mtime_utc": "2026-11-28T17:07:48.508012+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Strict interlacing at every gap in a growing window above the logarithmic scale"
+  },
+  {
+    "source": "research/priority-frontier/partitions/medium_threshold_saddles.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/medium_threshold_saddles.md",
+      "first_commit": "dd2db39466cfe170b99616c3823da7cf242a96a4",
+      "first_git_author_time": "2026-11-28T23:25:35+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "61773bdcaeda3dfca20504bf8fe6d009387cea02ef41640ce35fafa62e7bf42d"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/medium_threshold_saddles.md",
+      "sha256": "61773bdcaeda3dfca20504bf8fe6d009387cea02ef41640ce35fafa62e7bf42d",
+      "mtime_utc": "2026-11-28T15:23:08.662098+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Angular minima at intermediate block thresholds"
+  },
+  {
+    "source": "research/priority-frontier/partitions/nonreal_zero_spacing.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/nonreal_zero_spacing.md",
+      "first_commit": "8d505d2bd960d05b29e46dbab8eda3d593b176a7",
+      "first_git_author_time": "2026-11-29T00:54:26+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "518cc73c3b723d8cc5715c84f97f66f39773598f123488b9bf14e6d3e40d4b5f"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/nonreal_zero_spacing.md",
+      "sha256": "518cc73c3b723d8cc5715c84f97f66f39773598f123488b9bf14e6d3e40d4b5f",
+      "mtime_utc": "2026-11-28T16:53:06.770840+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Simple nonreal zeros at logarithmic block thresholds"
+  },
+  {
+    "source": "research/priority-frontier/partitions/poisson_explicit.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/poisson_explicit.md",
+      "first_commit": "8057c25430a3f9c76ae8aa4e584a3efcdad96969",
+      "first_git_author_time": "2026-11-28T23:22:28+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "cabc80edfcc28bb837a9214a07a09771435c8eac23819dbbc9b108ee0f472cc1"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/poisson_explicit.md",
+      "sha256": "cabc80edfcc28bb837a9214a07a09771435c8eac23819dbbc9b108ee0f472cc1",
+      "mtime_utc": "2026-11-28T15:18:23.432597+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "An explicit mean threshold for the dominant conjugate pair"
+  },
+  {
+    "source": "research/priority-frontier/partitions/poisson_saddle.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/poisson_saddle.md",
+      "first_commit": "8057c25430a3f9c76ae8aa4e584a3efcdad96969",
+      "first_git_author_time": "2026-11-28T23:22:28+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "1165e6e2ebbce6fa57c8e683145c9765af543a3a1a2deb0065567feb323915e6"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/poisson_saddle.md",
+      "sha256": "1165e6e2ebbce6fa57c8e683145c9765af543a3a1a2deb0065567feb323915e6",
+      "mtime_utc": "2026-11-28T14:49:12.960819+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "A unique dominant pair for exponential tails of all sufficiently high orders"
+  },
+  {
+    "source": "research/priority-frontier/partitions/quarter_power_threshold.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/quarter_power_threshold.md",
+      "first_commit": "428a5efde536f92a5f239f9d79831463fd916e8b",
+      "first_git_author_time": "2026-11-29T00:38:42+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "04dc8aca8bce7b11868714a5b15e1c19d1fa0e3d2cc21e030ae3c0a1d03e31a9"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/quarter_power_threshold.md",
+      "sha256": "04dc8aca8bce7b11868714a5b15e1c19d1fa0e3d2cc21e030ae3c0a1d03e31a9",
+      "mtime_utc": "2026-11-28T16:24:47.876482+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Real roots above the quarter-power block threshold"
+  },
+  {
+    "source": "research/priority-frontier/partitions/radau_coefficient_circles.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/radau_coefficient_circles.md",
+      "first_commit": "50108cbdf39a7a34160968295ce4d5953dbc31ab",
+      "first_git_author_time": "2026-11-29T00:38:53+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "75180329f9dcb8fa4879c1815809d0ac3f80e9ae14b8efbf18162d615be42b7d"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/radau_coefficient_circles.md",
+      "sha256": "75180329f9dcb8fa4879c1815809d0ac3f80e9ae14b8efbf18162d615be42b7d",
+      "mtime_utc": "2026-11-28T16:32:25.616205+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Positive quadrature for arbitrarily high coefficient jets of the partition rows"
+  },
+  {
+    "source": "research/priority-frontier/partitions/sharp_outer_circles.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/sharp_outer_circles.md",
+      "first_commit": "1d3fadb4aa4cf7f188f0a1c7bd5b20963b899d5d",
+      "first_git_author_time": "2026-11-29T01:02:37+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "f91817dbf6e6ca1bed74bffb703227d64be90aa831094167cf402be9a65f2c44"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/sharp_outer_circles.md",
+      "sha256": "f91817dbf6e6ca1bed74bffb703227d64be90aa831094167cf402be9a65f2c44",
+      "mtime_utc": "2026-11-28T16:58:40.945244+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "The outer coefficient circles above the sharp critical constant"
+  },
+  {
+    "source": "research/priority-frontier/partitions/sixth_power_threshold.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/sixth_power_threshold.md",
+      "first_commit": "f869d1fe475c8bca078949083e9db455c6410c92",
+      "first_git_author_time": "2026-11-29T00:38:59+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "638f9b7b0f2424790fb96188b6025a203d67775461ccb3a0a10fb1093b41c2d0"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/sixth_power_threshold.md",
+      "sha256": "638f9b7b0f2424790fb96188b6025a203d67775461ccb3a0a10fb1093b41c2d0",
+      "mtime_utc": "2026-11-28T16:32:52.806202+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Real zeros above a sixth-power block threshold"
+  },
+  {
+    "source": "research/priority-frontier/partitions/small_threshold_saddles.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/small_threshold_saddles.md",
+      "first_commit": "b9e6491a0437964b04f39e023678ce51ef12b79f",
+      "first_git_author_time": "2026-11-28T23:25:30+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "05b47c145acb2d1e42ef08a4c90e319fa2e42903084e31b881bd63c97dd7c97b"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/small_threshold_saddles.md",
+      "sha256": "58c839c62203758c7a50a50a9740cc86545593f15097fe165d9e0df0da3a695e",
+      "mtime_utc": "2026-11-28T14:55:56.596775+00:00",
+      "relationship": "workspace variant"
+    },
+    "title": "The global angular minimum at thresholds five through eight"
+  },
+  {
+    "source": "research/priority-frontier/partitions/sublogarithmic_alias.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/sublogarithmic_alias.md",
+      "first_commit": "194a6369d703d8fadcea90702b620fddade3154c",
+      "first_git_author_time": "2026-11-29T01:08:00+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "7df90c89cc1d2f4680546aeac4c8f3fe1563e0431e921db2d5fc38e430c1bee9"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/sublogarithmic_alias.md",
+      "sha256": "7df90c89cc1d2f4680546aeac4c8f3fe1563e0431e921db2d5fc38e430c1bee9",
+      "mtime_utc": "2026-11-28T17:03:50.082392+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Nonreal partition roots below the typical Bell block-size threshold"
+  },
+  {
+    "source": "research/priority-frontier/partitions/uniform_outer_curvature.md",
+    "git": {
+      "path": "research/priority-frontier/partitions/uniform_outer_curvature.md",
+      "first_commit": "730c49b69619eb54de3fa2090427f6234424a595",
+      "first_git_author_time": "2026-11-29T00:26:06+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "328a6da0ad12cf3a5eea72052e361c3be64e10520ab5796badd696aa3a6c5c10"
+    },
+    "workspace": {
+      "path": "research/priority-frontier/partitions/uniform_outer_curvature.md",
+      "sha256": "328a6da0ad12cf3a5eea72052e361c3be64e10520ab5796badd696aa3a6c5c10",
+      "mtime_utc": "2026-11-28T16:20:41.562855+00:00",
+      "relationship": "exact copy"
+    },
+    "title": "Outer real roots at every row length for a growing block threshold"
+  },
+  {
+    "source": "papers/partitions/nonreal-big-blocks.tex",
+    "git": {
+      "path": "papers/partitions/nonreal-big-blocks.tex",
+      "first_commit": "2f7675bc907cedb1d893b96127ddaa3e727987de",
+      "first_git_author_time": "2026-11-29T01:07:10+08:00",
+      "snapshot_commit": "8dc9ab6bf92a07a874858adc82044f387273d0fa",
+      "sha256": "076f0c57938244e76f9ad069d6b4e28e227b1f0f09f5a44ecf6c5b3815338d5f"
+    }
+  }
+]

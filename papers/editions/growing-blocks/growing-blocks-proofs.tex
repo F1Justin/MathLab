@@ -1,0 +1,530 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=black,urlcolor=blue!45!black]{hyperref}
+\newcommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\passthrough}[1]{#1}
+\title{Proof supplement for growing block thresholds}
+\author{Chengyi Fang}
+\date{9 December 2026}
+\hypersetup{pdftitle={Proof supplement for growing block thresholds},pdfauthor={Chengyi Fang}}
+\setlength{\emergencystretch}{2em}
+\allowdisplaybreaks[2]
+\begin{document}
+\maketitle
+\noindent
+For \emph{Real and nonreal zeros of large-block set-partition polynomials at growing thresholds}.
+The argument for the upper envelope uses the fold estimates, the inner and outer absolute counts, and the critical endpoint correction, in order.
+The last sections give the two coefficient insertions for strict interlacing and the original late-failure construction.
+The sources listed under each section fix the original priority records.
+The main paper contains the common coefficient interpolation, reference-circle comparison, and two-frequency argument.
+The work is AI-assisted and was re-derived in a separate model context.
+Independent human verification of these proofs has not been recorded.
+The original text is licensed under CC BY 4.0.
+\tableofcontents
+
+\section{The first real roots and their row shifts at a growing block threshold}\label{proof-growing-inner-airy}
+
+Source first recorded 2026-11-29. \href{https://github.com/F1Justin/MathLab/commit/0c2de97fc38832afedb84b67584982eb021da339}{Original revision}. Let \(P_{n,j}\) enumerate set partitions by the number of blocks of size at least \(j\). Suppose \((\log n)^{3/2}=o(j)\) and \(j=o(\sqrt n)\). Denote the positive magnitudes of the negative \textbf{real} roots by \(x_{n,1}<x_{n,2}<\cdots\), using the same threshold \(j\) throughout the window \(n,\ldots,n+j\). At each fixed index the roots below are simple. There exists an exact positive double saddle \((r_c,x_c)\) such that, for every fixed \(i\), \[
+ x_{n,i}-x_{n+l,i}=(1+o(1))\,\frac{l}{D B(r_c)}
+       \qquad(1\le l\le j),                                         \tag{1}
+\] uniformly in \(l\), where \(D=z\,d/dz\) and \(B(z)=\sum_{a\ge j}z^a/a!\). The first finitely many real roots of the two rows strictly alternate in the directed order. This includes the region below every prescribed positive power of \(n\). Complex roots away from the real axis are outside the ranking in this statement. The \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/growing_bulk_interlacing.md}{bulk theorem} treats the long central interval by a different pair of saddles.
+
+Put \(A=e^z-1-B\). Let \(r>0\) solve \(DA(r)=n\), and set \[
+ d=\frac{D^2A(r)}{j^2},\qquad f(v)=
+ \frac{A(r e^{v/j})-A(r)-nv/j}{d},\qquad b(v)=\frac{B(r e^{v/j})}{B(r)} .
+\] We have \(r\sim\log n,\ d\sim n(1+r)/j^2\to\infty\). Indeed \(DA\) is increasing and the omitted exponential tail and every fixed number of its angular derivatives are \(o(n^{-M})\) on \(|z|\le 2\log n\) for every fixed \(M\). This follows from Stirling's lower bound and \(j/\log n\to\infty\). In particular \(r=W(n)+o(1)\). On every fixed complex disk in \(v\), with all fixed-order derivatives, \[
+                     f(v)\longrightarrow v^2/2,\qquad b(v)\longrightarrow e^v.
+\] For the first convergence \(f(0)=f'(0)=0,\ f''(0)=1\), and \(f'''(v)=O(r/j)\). For the second use \(B=z^jH(z)/j!\) with \(D^a(H-1)=O_a(r/j)\) for \(a\ge0,\ |z|\le 2r\).
+
+Write \(E_\lambda=f-\lambda b,\ x=d\lambda/B(r)\). The real saddle level is \(\lambda(u)=f'(u)/b'(u)\) for \(0\le u\le2\), approaching \(u e^{-u}\) with all fixed derivatives. Thus \(\lambda\) increases strictly from zero to its unique nearby maximum at \(u_c=1+o(1)\); here and below only the branch up to \(u_c\) is used. Indeed outside a fixed neighborhood of 1 its derivative has the signs of \(1-u\), and inside that neighborhood its second derivative is strictly negative. Put \[
+ \lambda_c=\lambda(u_c),\quad r_c=r e^{u_c/j},\quad x_c=d\lambda_c/B(r),
+ \quad b_1=b'(u_c),\quad \kappa=-E_{\lambda_c}'''(u_c),\quad q=(d\kappa/2)^{1/3}.
+\] Thus \(\lambda_c\to1/e,\ b_1\to e,\ \kappa\to1\), and \(E'_{\lambda_c}(u_c)=E''_{\lambda_c}(u_c)=0\). Equivalently \(DA(r_c)-x_cDB(r_c)=n\) and \(D^2 A(r_c)-x_cD^2 B(r_c)=0\).
+
+\subsection{Positivity before the turning point}\label{positivity-before-the-turning-point}
+
+For the old row integrate at \(z=r e^{(u+iy)/j}\), \(|y|\le\pi j\). Up to a positive factor its value is the integral of \(\exp(d E_\lambda(u+iy))\). For row \(n+l\) the additional factor, up to a positive constant, is \(e^{-i(l/j)y}\). First let \(\lambda=\lambda(u),\ 0\le u<u_c\), and put \(w=u_c-u\). Then \(E_\lambda''(u)=b'(u)\lambda'(u)\asymp w\), uniformly, by the derivative convergence and the negative second derivative of \(\lambda\) near \(u_c\).
+
+On \(|y|\le c_0\) for a sufficiently small absolute \(c_0>0\), the loss in \(\Re E_\lambda\) from \(y=0\) is at least \(c w y^2\), and near \(u_c\) it is at least \(c(w y^2+y^4)\). To see this use the real even Taylor expansion for the loss through degree four with remainder \(O(y^6)\); near \(u_c\), \(E_\lambda''''(u)\) tends to \(-1\) as \(u\to1\), whereas away from it the second derivative is bounded below. For \(c_0\le |y|\le4\) there is a fixed positive loss: uniformly its limiting lower bound is \(y^2/2-(1-\cos y)>0\). Here \(\lambda(u)b(u)=u+o(1)\). For \(4\le |y|\le c_1j/r\), the loss in \(\Re A\) is at least \(0.4d y^2\), by its fourth-order angular Taylor bound \(O(nr^3(y/j)^4)\) on choosing \(c_1\) small. At the shifted radius \(D^2 A(r e^{u/j})/(dj^2)\to1\), uniformly. The loss can be offset in \(-xB\) by at most \(2xB(r e^{u/j})\le(2+o(1))d\). On the remaining arc the loss in \(\Re A\) is \(\gg n/r^2\gg d\), using \(\Re e^{z}\le e^{|z|\cos(y/j)}\) and \(r^3=o(j^2)\).
+
+Relative to the positive central Gaussian integral the absolute error is at most \[
+                   O\big((d w^3)^{-1/2}+(dw)^{-1/2}\big)+o(1)     \tag{2}
+\] whenever \(w\ge T d^{-1/3}\), uniformly in \(0\le l\le j\). Indeed both the exact central exponential divided by its positive saddle value and its quadratic approximation have moduli \(\le e^{-cdw y^2}\). Since the remainder after their log quadratic is \(O(d|y|^3)\), the inequality \(|e^a-e^b|\le|a-b|\max(e^{\Re a},e^{\Re b})\) gives the first error by integration. Replacing \(e^{-i(l/j)y}\) by one costs at most \(|y|\), giving the second. Outer arcs have total contribution \(O(j e^{-c d})\) relative to the unnormalized peak, negligible since \(d/\log n\to\infty\). Thus every row is strictly positive on the entire real interval of \(x\) corresponding to \(0\le u\le u_c-Td^{-1/3}\), for an absolute fixed sufficiently large \(T\). Near \(u_c\) we have \(\lambda_c-\lambda(u)\asymp w^2\).
+
+\subsection{Airy limit and the row difference}\label{airy-limit-and-the-row-difference}
+
+Use the analytic parameter \(\xi\) defined by \[
+           \lambda=\lambda_c+\frac{q\,\xi}{d b_1},\qquad
+           x=x_c+\frac{q\,\xi}{B(r)b_1}.
+\] Write \(H_l(\xi)\) for \(P_{n+l,j}(-x)/(n+l)!\), multiplied by the common factor \(jq\, r^n\exp[-A(r)-d E_\lambda(u_c)]\) and the further positive factor \(r_c^l\). In the coefficient integral choose \(u=u_c-1/q\), put \(z_0=-1+it\), \(t=qy\), and \(v=u_c+z_0/q\). Then \[
+ H_l(\xi)=\frac1{2\pi}\int_{-\pi jq}^{\pi jq}
+       \exp\{d[E_\lambda(v)-E_\lambda(u_c)]\}
+       \exp[-(l/j) z_0/q]\,dt .
+\] On compact complex \(\xi\)-sets, for bounded \(t\) the first exponent is \[
+       -z_0^3/3-\xi z_0+O\big(q^{-1}(|z_0|^4+|z_0|^2)\big),
+\] by the exact stationarity and fold-curvature cancellation at \(u_c\).
+
+For domination, \(E_{\lambda_c}''(u_c-1/q)=\kappa/q+O(q^{-2})\), its fourth derivative there is strictly negative, and \(d|E_{\lambda_c}(u)-E_{\lambda_c}(u_c)|=O(1)\). The preceding real-part bounds therefore give a bound \(C\exp[-c t^2+C_\xi |t|]\) on \(|y|\le c_0\); the \(\xi\)-term here is controlled by \(b(u+iy)-b(u_c)=O(1/q+|y|)\). On all remaining arcs the loss is \(\gg d\), since the compact-arc limit and larger-angle bounds used above still hold for \(u=u_c-1/q,\lambda=\lambda_c\). The complex perturbation costs only \(O_\xi(q)\), using \(|b(u+iy)|\le b(u)\). The length \(O(jq)\) and all fixed polynomial factors are absorbed since \(d/\log n\to\infty\). All bounds are uniform in \(0\le l\le j\). On the central line \(|\exp[-(l/j) z_0/q]|\le e^{1/q}\).
+
+The Airy integral on \(\Re z_0=-1\) now gives locally uniform analytic convergence \[
+ H_l(\xi)\longrightarrow F(\xi):=\mathrm{Ai}(-\xi),\qquad
+ \frac{jq}{l}\,[H_l(\xi)-H_0(\xi)]\longrightarrow F'(\xi)
+                         \quad(1\le l\le j).                        \tag{3}
+\] For the second limit the extra multiplier tends to \(-z_0\) and is bounded by \(e^{1/q}|z_0|\) along the entire vertical line, from the integral remainder for the complex exponential. This is also the multiplier obtained by differentiating the limiting integral in \(\xi\). Compact convergence implies \(H_l'\to F'\) locally uniformly.
+
+Let \(0<a_1<a_2<\cdots\) denote the positive zeros of \(\mathrm{Ai}(-\xi)\); they are simple, and there are no real zeros to their left. On any compact segment extending strictly past \(a_i\), (3) and small conjugation-invariant disks isolate one simple real zero of every \(H_l\) near each of its first \(i\) limiting zeros, with no other real zeros in that segment. Its left endpoint can be taken at a sufficiently large negative constant depending on \(T\): by \(\lambda_c-\lambda(u)\asymp w^2\) this overlaps the zero-free region in (2). Hence these are the first real roots of each row from the origin. In particular \[
+            x_{n,i}=x_c+\frac{q}{B(r)b_1}(a_i+o(1)).
+\]
+
+At the old rescaled zero \(\xi_{0,i}\), (3) yields \(H_l(\xi_{0,i})=(l/(jq))(F'(a_i)+o(1))\). The mean-value theorem between the old and new rescaled zeros and \(H_l'(\xi)=F'(a_i)+o(1)\) there give \(\xi_{0,i}-\xi_{l,i}=(1+o(1))l/(jq)\). Both errors are uniform in the full row window. Multiplying by \(q/[B(r)b_1]\) and using \(jB(r)b_1=DB(r_c)\) proves (1). Neighboring Airy gaps have strictly positive limiting \(\xi\)-length, while \(l/(jq)\to0\), so \(x_{n+l,i}<x_{n,i}<x_{n+l,i+1}\) for every fixed \(i\) and large \(n\).
+
+\subsection{Uniformity over a growing initial run of roots}\label{uniformity-over-a-growing-initial-run-of-roots}
+
+In fact (1) and the strict ordering hold uniformly for \textbf{all \(1\le i\le I_n\)} for any sequence \(I_n=o(d^{2/11})\). This strengthens the fixed-index statement even when the new row shift is a single element.
+
+For real \(\xi\ge0\) put \(X=1+\xi,\ a=X^{-1}\), and now integrate along \(u=u_c-a/q\), equivalently \(z_0=-a+it\). For \(X^{11/4}=o(q)\), in particular \(X^2=o(q)\). Thus \[
+ E_\lambda''(u)=(\kappa+o(1))a/q,\qquad E_\lambda''''(u)=-1+o(1),
+\] because \(\lambda-\lambda_c=O(X/q^2)=o(a/q)\). At the center of integration \(d(E_\lambda(u)-E_\lambda(u_c))=O(a^3+Xa)=O(1)\). Therefore on \(|t|\le c_0q\) both the true normalized exponential and \(\exp(-z_0^3/3-\xi z_0)\) have modulus at most \(C e^{-c a t^2}\). Their exponent difference is bounded by \(C(|z_0|^4+X|z_0|^2)/q\), from fourth-order Taylor control on this fixed \(v\)-disk. On the remaining arcs the earlier loss \(\gg d\) absorbs the perturbation \(O(q X)=o(d)\). The discarded tails of the model on the whole infinite line also decay faster than any fixed power of \(q^{-1}\), since \(a q^2\gg q\).
+
+Comparing the integrands by the exponential difference bound used in (2) gives, uniformly including all \(l\), \[
+ \begin{split}
+ H_l(\xi)&=F(\xi)+O(X^{5/2}/q),\\
+ H_l'(\xi)&=F'(\xi)+O(X^3/q),\\
+ (jq/l)(H_l(\xi)-H_0(\xi))&=F'(\xi)+O(X^3/q)\qquad(l\ge1).
+ \end{split}                                                       \tag{4}
+\] Indeed \(\int |z_0|^m e^{-ca t^2}\,dt\ll_m X^{(m+1)/2}\). The additional exponential in \(H_l\) has modulus \(\le e^{a/q}\) and differs from one by \(O(|z_0|/q)\). For the derivative, hold the contour fixed at the point in question; its multiplier is \(-q(b(v)-b(u_c))/b_1=-z_0+O(|z_0|^2/q)\) on the central arc. The scaled difference in the last line has the same approximation by the integral Taylor formula for the exponential. The first error in (4) therefore uses moments through order four, the other two through order five. Outside this arc all extra factors grow at most polynomially in \(n\), absorbed by \(d/\log n\to\infty\).
+
+At consecutive positive extrema of \(F(\xi)=\mathrm{Ai}(-\xi)\), meaning extrema at positive arguments \(\xi\), \(|F|\asymp X^{-1/4}\). Where \(|F|=o(X^{-1/4})\) between these nodes, \(F'\) has their intervening crossing direction and \(|F'|\asymp X^{1/4}\). More precisely the distance to that cell's Airy zero \(a_i\) is \(o(X^{-1/2})\), and \(F'(\xi)/F'(a_i)=1+o(1)\) there for growing \(i\). These facts follow directly from the sine and cosine asymptotics with phase \(2\xi^{3/2}/3+\pi/4\), and \(a_i\asymp i^{2/3}\). \href{https://dlmf.nist.gov/9.7\#E9}{Airy expansions} · \href{https://dlmf.nist.gov/9.9\#iv}{Airy zero locations}
+
+For the indicated ranks \(X^{11/4}/q=o(1)\) out to the next extremum, uniformly. Thus (4) gives the extremum signs for every \(H_l\), and at any of its zeros in each Airy cell it gives the same strict derivative sign. There is exactly one simple real root per cell, adjoining the first bounded cells already handled. At the old root the last line of (4) divided by \(F'(a_i)\) tends uniformly to one; throughout the segment between the old and new roots the same is true of \(H_l'/F'(a_i)\). Applying the same mean-value argument proves (1) uniformly through these growing ranks. Their neighboring Airy gaps have size \(\asymp X^{-1/2}\gg 1/q\), so the full sequence of adjacent-row inequalities also persists.
+
+\section{All inner roots at bounded multiples of the Lambert transition scale}\label{proof-lambert-inner-circles}
+
+Source first recorded 2026-11-29. \href{https://github.com/F1Justin/MathLab/commit/7bb010c851c8023d86acb811fa74f599ff311a39}{Original revision}. Write \(P_{n,j}(t)\) for the ordinary set-partition polynomial marking blocks of size at least \(j\). Suppose \((\log n)^{3/2}=o(j)\) and \(j=o(\sqrt n)\). Put \(d_0=n(1+W(n))/j^2\). For every fixed \(C>0\), all the first \(\lfloor C d_0\rfloor\) roots, ordered by absolute value, are simple and strictly negative for sufficiently large \(n\). The same assertion holds in the shifted coordinate \(x=t-1\). More precisely, for either coordinate and any sequence of integers \(k/d_0\to c\in(0,\infty)\), there is a circle enclosing exactly \(k\) roots, each simple, real and negative. This also supplies the intermediate counts for every \(k=o(d_0)\), by taking circles between the successive enclosed real roots.
+
+The complex circle count and the alternating real signs below use the same endpoint. The problem is \href{https://mathoverflow.net/questions/462360/set-partitions-with-big-blocks-real-rooted-polynomials}{Alexandersson's set-partition conjecture}.
+
+\subsection{Rotation of the marking variable}\label{rotation-of-the-marking-variable}
+
+Use \(\sigma=0,1\), \(B(z)=\sum_{a\ge j}z^a/a!\), \(A(z)=\sum_{a=1}^{j-1}z^a/a!+\sigma B(z)\), so \(P_{n,j}(\sigma+x)/n!=[z^n]\exp(A(z)+xB(z))\). Write \(D=z\,d/dz\), take \(DA(r)=n\), and set \[
+ d=D^2 A(r)/j^2\sim d_0,\quad
+ f(v)=\{A(r e^{v/j})-A(r)-nv/j\}/d,\quad b(v)=B(r e^{v/j})/B(r).
+\] Both choices give \(r=W(n)+o(1)\). On fixed complex disks \(f(v)\to v^2/2,\ b(v)\to e^v\), with all fixed derivatives by the \hyperref[proof-growing-inner-airy]{growing-threshold Airy estimates}. Adding \(B\) to \(A\) preserves these estimates and the remote-arc losses: \(B\) and its fixed angular derivatives are \(o(n^{-M})\) for every fixed \(M\) on \(|z|\le2\log n\).
+
+Take \(|x|=d\lambda/B(r)\) for \(\lambda\) in any fixed compact subinterval of \((1/e,\infty)\). At argument \(\omega\in[0,\pi]\) let \(E_\omega=f+\lambda e^{i\omega}b\). Up to the positive factor \(e^{A(r)}r^{-n}/(2\pi j)\) the coefficient is the integral of \(e^{dE_\omega(v)}\,dv/i\) over the vertical from imaginary part \(-\pi j\) to \(\pi j\). Its real part may be chosen freely by periodicity.
+
+The limiting exponent has primary critical point \(v_*=-W_0(\lambda e^{i\omega})=u-iy\), taking the upper-bank value at \(\omega=\pi\). For \(0<\omega<\pi\), \(0<y<\omega\): continuation from the positive real inverse gives \(\arg W_0=\omega-y\in(0,\pi)\), since \(W_0\) initially enters the upper half-plane and cannot meet the real axis there. At \(\pi\), \[
+ u=y\cot y,\qquad \lambda=y e^{-y\cot y}/\sin y,\qquad 0<y<\pi .       \tag{1}
+\] The branch stays simple through both endpoints since \(\lambda>1/e\). \href{https://dlmf.nist.gov/4.13}{Lambert \(W\) branches}
+
+At real part \(u\) the limiting height up to a constant is \(-t^2/2+\lambda e^u\cos(\omega+t)\), \(t=\Im v\). Folding into \([-\pi,\pi]\) only increases the height. Reflecting positive \(t\) to \(-t\) gains \(2\lambda e^u\sin\omega\sin t\). On the negative half set \(s=-t\): the height derivative is \(-s+\lambda e^u\sin(\omega-s)\), negative for \(\omega<s\le\pi\). For \(0<s<\omega\) the ratio \(\sin(\omega-s)/s\) decreases strictly. Indeed with \(h=\omega-s\), \(\sin h+s\cos h>0\), since for \(\cos h<0\) its lower bound \(\sin h+(\pi-h)\cos h\) is positive. Thus the sole global maximizer for \(0<\omega<\pi\) is \(t=-y\) with strictly negative curvature. At zero it is \(t=0\), with strict curvature. At \(\pi\) both \(t=\pm y\) from (1) maximize with curvature \(-(1-y\cot y)<0\); here \(\lambda e^u=y/\sin y>1\). These statements give uniform height gaps off the peaks on compact parameter intervals.
+
+The exact primary saddle \(v_1\) is \(o(1)\) from \(v_*\) by analytic inversion and continues a fixed distance past \(\pi\). Near \(\pi\) the secondary branch is \(v_2(\omega)=\overline{v_1(2\pi-\omega)}\). Put \[
+           Z_a(\omega)=d E_\omega(v_a)-\tfrac12\log E_\omega''(v_a).
+\] Use the principal curvature logarithm, since the negative vertical curvature gives \(\Re E_\omega''(v_1)>0\), and likewise on the secondary branch near \(\pi\). After removing a common positive factor one has uniformly \[
+ P_{n,j}(\sigma+x)=e^{Z_1(\omega)}(1+o(1))+
+  {\bf1}_{\{\omega\ge\pi-\delta\}}e^{Z_2(\omega)}(1+o(1))
+                         +o(|e^{Z_1(\omega)}|).                     \tag{2}
+\] Here \(\delta>0\) is sufficiently small and fixed depending on the compact interval. Away from \(\pi\) integrate over the vertical through \(v_1\). Near \(\pi\) use this vertical on the lower half and the vertical through \(v_2\) on the upper half, joined horizontally at height zero. Their real parts differ by \(O(\delta)+o(1)\); thus the connector has a positive uniform loss from both saddle heights by the gap at \(\pi\). At the remote ends join horizontally at height \(\pi j\) by periodicity. The compact-arc height gaps persist by convergence, as does the nonzero quadratic loss in each saddle neighborhood. There the third derivative is bounded and the \(d^{-1/2}\)-scale Gaussian integral gives the relative approximation for that peak.
+
+For the remote arcs all real parts used are bounded. If \(Y\le|t|\le c j/r\), the loss from \(A\) relative to the point of the same real coordinate at height zero is \(\ge0.4dt^2\) for a fixed small \(c>0\), by the angular fourth derivative \(O(n(1+r)^3)\) and \(D^2A(re^{u/j})\sim j^2d\). The marked exponent and the stationary height relative to this baseline in the full action cost \(O(d)\). Choose \(Y\) sufficiently large. For \(c j/r\le |t|\le\pi j\) the Bell modulus loss is \(\gg n/r^2\gg d\), including at the remote connector. Thus the remote contribution relative to the primary Gaussian is \(O(j\sqrt d\,e^{-c'd})=o(1)\), since \(d/\log n\to\infty\).
+
+At the endpoint \(d^{-1}\Im Z_1(\pi)\to\chi(y)=y(1-y\cot y)\), by (1) and the limiting stationary action \(v_*^2/2-v_*\). Both \(\lambda(y)\) and \(\chi(y)\) increase strictly to infinity from \(1/e\) and zero respectively: \(y\cot y\) decreases from 1, and \(y/\sin y\) increases. For \(k/d\to c>0\), take a compact interval of \(\lambda\)'s bracketing \(c\pi\) in \(\chi\) and tune \(\lambda\) by continuity so that \[
+                         \Im Z_1(\pi)=k\pi                         \tag{3}
+\] as real numbers. Also \(Z_1(0)\) is real. Stationarity gives \(\partial_\omega E_\omega(v_1)=i\lambda e^{i\omega}b(v_1)\), whose real part at \(\pi\) tends to \(-y<0\). Curvature logarithms have bounded derivatives. Consequently the ratio \(e^{Z_2-Z_1}\) has modulus at most \(\exp[-c_1d(\pi-\omega)]\) near \(\pi\). For \(0\le\pi-\omega\le T/d\) with fixed \(T\), its unwrapped phase is \(-2k\pi+O(d(\pi-\omega)^2)\), because reflection and conjugation cancel its first imaginary derivative at \(\pi\), and the second derivatives are \(O(d)\). Elsewhere the ratio is at most \(1/4\) by choosing \(T\) large. Equation (2) now places the polynomial divided by the primary exponential and the positive factor in the open right half-plane throughout the semicircle, positive real at both ends. Its argument change before division is \(k\pi\) by (3), giving exactly \(k\) enclosed roots by conjugation.
+
+\subsection{Exhaustion by real zeros inside the circle}\label{exhaustion-by-real-zeros-inside-the-circle}
+
+For \(x=-d\lambda/B(r)\) take \(E=f-\lambda b\). Parametrize the lower saddle by \(v=u_n(y)-iy,\ 0\le y\le y_1<\pi\), with \(y_1\) beyond the compact interval above. Indeed \(X=f'/b'\to v e^{-v}\), and \(-\Im X(u-iy)/y\to e^{-u}(\cos y-u\sin y/y)\) with derivatives. Its \(u\)-derivative at \(u=y\cot y\) is strictly negative. Analytic inversion gives even real analytic \(u_n(y)\to y\cot y\), \(\lambda_n(y)=X(u_n(y)-iy)\to\lambda(y)\), with derivatives. Thus \(u_c=u_n(0)\) is the exact fold and \(\lambda_c=X(u_c)\). The function \(\lambda_n\) increases strictly, also near zero since \(\lambda''(0)>0\) and the functions are even. At the chosen endpoint this gives the very same saddle and curvature logarithm as (3).
+
+On compact subintervals of \(0<y\le y_1\) the negative-axis form of (2) gives a sign test \(\cos G+o(1)\) with positive normalization and \(G=d\Im E(u_n(y)-iy)-\arg E''(u_n(y)-iy)/2\). Near zero the two peaks merge. We extend this sign test up to \(dy^3\) large by the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/fixed_threshold_rows.md}{fixed-threshold contour deformation}, here in the \(v\) coordinate. Put \(\kappa=-E'''(u_c,\lambda_c)\to1\). At the conjugate upper saddle \(v_+=u_n(y)+iy\), \[
+ E''(v_+)=-i\kappa y+O(y^2),\quad E'''(v_+)=-\kappa+O(y),\quad
+ \lambda_n(y)=\lambda_c-\tfrac12 X''(u_c)y^2+O(y^4).
+\] These bounds follow by evenness, double stationarity, and \(b'(u_c)X''(u_c)=-\kappa\). All Taylor remainders on a small fixed neighborhood are uniform. Replace \(0\le t\le\epsilon\) on the upper vertical by \(v=u_n(y)+\delta_0(y-t)+it\) with \(\delta_0=1/2\); reflect below and join horizontally to the original vertical at \(\epsilon\). For \(h=t-y\ge-y\) the real action difference from \(v_+\) is \[
+ \kappa h^2[-\delta_0 y-(3\delta_0-\delta_0^3)h/6+
+               O(y^2+y|h|+h^2)]\le-c_2 h^2(y+|h|).
+\] On the horizontal connector the derivative in the real direction is positive: as \(y\to0,\ n\to\infty\) it tends to \((\epsilon^2-(\Re v-1)^2)/2+O(\epsilon^3)\) with \(|\Re v-1|\le(1/2+o(1))\epsilon\). Its highest endpoint on the original vertical has strict limiting loss since \(1-\cos\epsilon<\epsilon^2/2\). All other arcs have a fixed compact or remote loss as above. In units \(h\sqrt{dy}\) the Gaussian approximation has error \(O((dy^3)^{-1/2})\) relative to one peak: the exponent remainder is \(O(d|h|^3)\) and both moduli decay as \(\exp(-c_3dy h^2)\). The missing Gaussian tail beyond \(h=-y\) costs \(O(e^{-c_4dy^3})\). The tilted oriented Gaussian retains the principal square root since \((1+i\delta_0)\sqrt{E''(v_+)/|E''(v_+)|}\) has positive real part. Adding the conjugate lower peak yields the same cosine test with error \(O((dy^3)^{-1/2})+o(1)\). Near zero \(\Re E''(v_+)>0\) for large \(n\): it is even, vanishes at zero, and its quadratic coefficient tends to that of \(1-y\cot y\). The curvature argument agrees with its value in the compact region.
+
+Fix a sufficiently large integer \(I\) and choose \(y_{\rm cut}\) by \(d\kappa y_{\rm cut}^3=3\pi(I+1/4)\). Expansion at the fold gives \(\Im E(u_n(y)-iy)=\kappa y^3/3+O(y^4)\) and \(\arg E''\to\pi/2\). Thus \(G(y_{\rm cut})=I\pi+o(1)\). The \hyperref[proof-growing-inner-airy]{Airy coordinate} \(\xi=d b'(u_c)(\lambda-\lambda_c)/(d\kappa/2)^{1/3}\) at this cut tends to \([3\pi(I+1/4)/2]^{2/3}\), strictly between the \(I\)-th and \((I+1)\)-th zeros of \(\mathrm{Ai}(-\xi)\) for large \(I\). The Airy convergence therefore gives \(I\) distinct simple real roots below the cut, for both choices of \(A\), since its proof uses exactly the bounds on \(f,b,A\) established above. \href{https://dlmf.nist.gov/9.9.iv}{Indexed Airy zeros}
+
+The unwrapped \(G\) is continuous from this cut to the tuned endpoint, where \(G=k\pi\). Choose \(I\) large enough that the merging-saddle cosine error is below \(1/4\). Starting with the cut of sign \((-1)^I\), successive first hits of \((I+1)\pi,\ldots,k\pi\) give \(k-I\) further distinct negative real roots strictly inside the circle. The exact circle count was \(k\) with multiplicity. This proves simplicity and exhausts every enclosed root. For all ranks at most \(C d_0\), use a single circle with \(k/d_0\to C+1\).
+
+\subsection{\texorpdfstring{Strict interlacing with every one of the next \(j\) rows}{Strict interlacing with every one of the next j rows}}\label{strict-interlacing-with-every-one-of-the-next-j-rows}
+
+Let \(x_{n,i}>0\) denote the magnitudes of the identified roots in either coordinate. Under the same assumptions, for every fixed \(C>0\), eventually \[
+             x_{n+l,i}<x_{n,i}<x_{n+l,i+1}
+       \qquad (1\le i\le C d_0,\quad 1\le l\le j).                 \tag{4}
+\] We keep \(n,r,d,\lambda\) fixed in the integral for each row \(n+l\); the additional multiplier is \(e^{-a v}\), \(a=l/j\), up to the positive factor \(r^{-l}\). On the negative axis the primary lower-saddle phase of that row is \(G_a=G+a y\). The previous circle count and its exhaustion also apply directly with this multiplier: in (2) replace \(Z_i\) by \(Z_i-a v_i\), whose endpoint phases are again conjugate, whose leading derivative divided by \(d\) is unchanged, and which has uniformly bounded additive variation and derivatives in the two compact simple-saddle neighborhoods. The multiplier is bounded over all contours since their real coordinates are bounded and \(0\le a\le1\). In the merging range its local variation is \(O(|h|)\) and hence costs \(O((dy)^{-1/2})\) relative to one peak. At the fixed Airy cut \(a y=o(1)\), and the Airy convergence for all \(l\le j\) holds with the same coordinate, as in the cited Airy proof. Thus, uniformly over \(a=l/j\), one can tune an endpoint \(G_a=k'\pi\) with \(k'/d\to C+2\) and exhaust its exact count by sign changes in its individual phase cells.
+
+For clarity these cells are indexed in increasing root magnitude. Above the Airy cut \(G\) increases strictly. Indeed \(\partial_y\Im E=-\lambda_n'(y)\Im b(u_n(y)-iy)\) by stationarity. Near zero both factors \(\lambda_n'(y)\) and \(-\Im b(u_n(y)-iy)\) are bounded below by a positive constant times \(y\), uniformly by the differentiated limits. On compact subintervals away from zero both are bounded below positively by (1). The angular derivative of \(\arg E''\) is \(O(1/y)\) near zero, and bounded away from the fold on compact sets in the sense of an upper bound for its absolute value. Hence \(G'\ge c d y^2-O(1/y)>0\) on the merging interval after increasing \(I\), and \(G'>0\) on the compact interval as well. The phases \(G_a\) also increase. The preceding degree count places exactly one simple root of each row in each cell from one integer multiple of \(\pi\) to the next through its tuned endpoint, with the \(I\)-th cut allowing an \(o(1)\) endpoint error. The cells occur in increasing magnitude because \(\lambda_n\) increases. Taking endpoint index \((C+2+o(1))d\) ensures that the first \(C d_0+O(1)\) cells of all rows lie below all the chosen endpoints: \(G_a-G\) is bounded by \(\pi\).
+
+At any zero of the original row use the centered multiplier \[
+       M(v)=\frac{\exp[-a(v-u_n(y))]-\cos(ay)}{\sin(ay)}.
+\] Inserting \(M\) has the sign of the later row there. It equals \(i\) at the lower saddle, and \(-i\) at the upper. As \(\sin(ay)\ge c_{y_1}ay\), its variation on a fixed neighborhood of either peak is \(O(|h|/y)\), even for \(l=1\). On the remote contours its global bound \(O(j/y)\) is absorbed by \(\exp(-c d)\), since \(y\gg d^{-1/3}\) and \(d/\log n\to\infty\). On compact separated arcs near the fold the analogous bound is \(O(1/y)\). Thus the normalized integral with \(M\) inserted is \[
+       -\sin G+O((dy^3)^{-1/2})+o(1)
+\] on the merging interval and \(-\sin G+o(1)\) on the compact interval. The calculation uses the same denominator (twice the positive magnitude of one peak) as the ordinary cosine test. At the \(i\)-th old root in a fully developed cell \(G\) lies within \(\pi/6\) of \((i-1/2)\pi\), by the uniform cosine error. The later row therefore has strict sign \((-1)^i\) there. Moreover \((i-1)\pi<G_a<(i+1)\pi\), since \(0\le ay<\pi\). The later row can have passed only \(i-1,i\), or \(i+1\) of its simple roots. Its sign at the origin is positive, so parity forces exactly \(i\). This proves (4) on these cells. For the first \(I+2\) fixed ranks the directed inequalities already follow from the \hyperref[proof-growing-inner-airy]{Airy row-shift estimate}, applicable also after translation by one. Their overlap covers the cell straddling the cut.
+
+\section{Outer rank counts when the block threshold exceeds a power of the logarithm}\label{proof-logarithmic-outer-circles}
+
+Source first recorded 2026-11-29. \href{https://github.com/F1Justin/MathLab/commit/b8e3daee47fc8fab08f79c3ed90195ca70cf9652}{Original revision}. For the unrestricted large-block partition polynomials, let \(N\to\infty\), \(j/(\log N)^{3/2}\to\infty\), \(D=\lfloor N/j\rfloor\), and \(1\le k<D\). If \[
+                       k j^2/(N\log N)\longrightarrow\infty ,
+\] there is a zero-free circle in the shifted variable \(x=t-1\) containing exactly \(k\) roots of \(P_{N,j}(1+x)\). In particular, for any family of indices above a cutoff \(K=K(N)\) with \(Kj^2/(N\log N)\to\infty\), all consecutive counts from \(K\) to \(D-1\) are available uniformly. They isolate \(D-K\) simple negative roots of the original polynomial. The \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/all_power_thresholds.md}{fixed-positive-power theorem} covers every rank in its own range.
+
+The large-threshold and high-curvature theorems already give the circles when \(j>2\sqrt{N\log N}\) or \(m=N-jk\le j^2/(20\log j)\), respectively. Otherwise put \(w=1+\log(2+m)\) and retain \(r_0,\sigma_0^2,\nu\) from the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/fifth_power_threshold.md}{full-saddle interpolation}. Uniformly, \(r_0\le w\), \(cm\le\sigma_0^2\le Cmw\) and \(d=(j+\nu(r_0))^2/\sigma_0^2\asymp j^2/\sigma_0^2\). The rank assumption gives \(kd\to\infty\); also \((D-k)d\gg j/w\to\infty\).
+
+Only a disk of radius \(T=300(1+1/d)\) in the coefficient index is needed. On this disk, \[
+        w j T/\sigma_0^2\longrightarrow0,\qquad jT/m=o(1).
+\] Indeed \(jT/\sigma_0^2\ll j/m+1/j\) and \(jT/m\ll j/m+w/j\); the logarithmic factors times \(j/m\) tend uniformly to zero since \(m>j^2/(20\log j)\). For the complex shift the inverse contraction can use its natural disk \(|\log(r/r_0)|<c/w\): the value at zero is \(O(jT/\sigma_0^2)=o(1/w)\) and its Lipschitz constant is \(O(c+T r_0/(j\sigma_0^2))<1/2\). This yields \(|\log(r(s)/r_0)|\ll jT/\sigma_0^2\) and \(\sigma^2(s)/\sigma_0^2=1+o(1)\).
+
+Use only the \textbf{central angular arc} \(|\theta|\le c_1/w\) of the coefficient interpolation at the complex saddle \(r(s)\), with a fixed small \(c_1>0\). Denote the result by \(C_{\mathrm{loc}}(s)\). Its Gaussian integral applies with the local \(w\) throughout: on \(|\theta|\le w/\sqrt m\) the cubic remainder is \(O(w^5/\sqrt m)=o(1)\), and up to \(c_1/w\) the negative real quadratic part dominates the complex cubic remainder. The bound on the third angular derivative is \(O(w\sigma_0^2)\) as in the full-saddle proof, also when \(r_0\to0\). Hence the holomorphic central interpolation has \[
+ U_0(s):=\log C_{\mathrm{loc}}(s)-\Lambda(s)
+          =-\tfrac12\log(2\pi\sigma_0^2)+o(1)
+\] on that disk. Subtracting this constant before Cauchy's inequality gives \(\sup_{|s|\le T/2}|U_0''(s)|=o(T^{-2})=o(d)\).
+
+For every supported integer offset \(|h|\le T\), the saddle \(r(h)\) is positive. The omitted angular arc of the \emph{real} coefficient integral is exponentially small. Explicitly the loss is at least \(c m\theta^2/(1+r(h)\theta^2)\) up to absolute constants, by the Bell modulus and the first two masses of the \(H\) tilt in the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/uniform_outer_curvature.md}{outer-curvature proof}. Since \(m-jh\sim m\) and \(r(h)\le 2w\), throughout \(|\theta|\ge c_1/w\) this is at least \(c' m/w^2\). Relative to the Gaussian central integral the discarded term is \(O(\sqrt{mw}\exp(-c'm/w^2))\), which is bounded by \(\exp(-c''m/w^2)\). No complex-parameter estimate on the discarded arc is required.
+
+The exact identity \(\Lambda''=-(j+\nu)^2/\sigma^2\) now yields \(\Lambda''=-d(1+o(1))\) on the smaller disk. The coefficient factorial contributes \(O(1/k)=o(d)\) there because \(T/k\to0\) (if \(d\to\infty\) and \(k\) stays bounded, see below). The \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/discrete_saddle_circles.md}{two-frequency lemma} applies when \(d\to0\); for \(d\to d_*\in(0,\infty)\) the centred Gaussian Fourier series gives the count as in the all-power theorem. If \(d\to\infty\), only the two real adjacent offsets are needed. The \(\log\Gamma\) term contributes \textbf{nonnegative} discrete curvature to \(\log(a_k^2/(a_{k-1}a_{k+1}))\), including \(k=1\). The full-saddle estimate supplies curvature \((1+o(1))d\) from \(C\), so the single-centre-term bound gives the circle even if \(k\) stays bounded. This proves the assertion by subsequences.
+
+Here is why the approximate interpolation suffices in those three applications. For \(d\to0\), \(d m/w^2\gg j^2/w^3\to\infty\). On every required central integer the logarithmic error is consequently \(O(e^{-B/d})\) for every fixed \(B\), including after normalization at the centre. For the cut \(|h|\le30/d+1\) used in the two-frequency proof and \(|b|\le1/4\), the sum of the positive central weights is \(O(d^{-1}\exp[(b^2/2+o(1))/d])\) by completing the square with the relative curvature bound. Replacing the exact coefficients there therefore costs \(o(e^{\Re E_\theta})\) uniformly on the circle. At the two cutoffs the outward ratios of the true coefficients retain the geometric bound with any fixed factor of slack, and their log-concavity bounds the true tails. For \(d\to d_*>0\) or \(d\to\infty\), the real coefficient logarithm errors at fixed offsets are \(o(1)\), sufficient for the Gaussian limit or the adjacent curvature inequality, respectively.
+
+For the last conclusion, count successive annuli from \(K\) and include the degree at infinity. Each contains one simple root by conjugation and the positive coefficients of the original polynomial place it on the negative real axis. This statement counts the exhibited negative roots without imposing an order in the original coordinate on any remaining complex roots.
+
+\section{Real zeros for all block thresholds above a power of the logarithm}\label{proof-logarithmic-full-rows}
+
+Source first recorded 2026-11-29. \href{https://github.com/F1Justin/MathLab/commit/357e837b6bc4d77f326c19c17660682ed2dd4406}{Original revision}. For a set partition of \([n]\), mark each block of cardinality at least \(j\) by one factor of \(t\), and let \(P_{n,j}(t)\) be the sum of these weights. There are absolute constants \(A>0\) and \(N\) such that whenever \[
+              n\ge N,\qquad A(\log n)^{3/2}\le j\le n,
+\] all \(\lfloor n/j\rfloor\) zeros of \(P_{n,j}\) are simple and strictly negative. Both constants are existential. Here \(\log\) denotes the natural logarithm.
+
+\textbf{Proof.} If the assertion fails, for every positive integer \(h\) take a failing pair with \(n\ge h\) and \(j\ge h(\log n)^{3/2}\). Along these pairs \(j/(\log n)^{3/2}\to\infty\). By the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/all_power_thresholds.md}{positive-power theorem} with exponent \(1/3\), eventually \(j<n^{1/3}\) on this sequence. In particular \(j=o(\sqrt n)\). Set \(D=\lfloor n/j\rfloor\) and \(d_0=n(1+W(n))/j^2\), where \(W(n)e^{W(n)}=n\). Then \(d_0\to\infty\), and \(d_0\sim n\log n/j^2\).
+
+In the translated coordinate \(x=t-1\), order the \(D\) roots by complex modulus, counting multiplicity and breaking ties arbitrarily. If a row fails, choose an index \(k\) of a multiple or nonreal root. This choice exhausts the ways to fail because the constant coefficient of \(P_{n,j}\) is positive and all its coefficients are nonnegative. Pass to a subsequence on which \(k/d_0\) is bounded or tends to infinity.
+
+In the bounded case choose a fixed \(C\) larger than that bound. The \hyperref[proof-lambert-inner-circles]{inner Lambert saddle theorem}, in its \(\sigma=1\) form, gives at least the first \(\lfloor C d_0\rfloor\) roots simple and real, with their complex-modulus ranks counted exactly. This contradicts the choice of \(k\).
+
+In the unbounded case, \((k-1)j^2/(n\log n)\to\infty\) also. The \hyperref[proof-logarithmic-outer-circles]{outer coefficient-circle theorem} supplies a zero-free circle enclosing exactly \(k-1\) roots and another enclosing exactly \(k\). For \(k=D\) use any circle beyond the entire zero set for the latter count. Both circles are centered at \(x=0\). The annulus between them contains the root of rank \(k\), with total multiplicity one. As the polynomial has real coefficients, a nonreal root would bring its conjugate into the same annulus. This exhausts the cases and proves the theorem. \(\square\)
+
+The \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/fixed_threshold_rows.md}{fixed-threshold result} covers each fixed \(j\ge4\) with an onset depending on \(j\). The two results leave the possibility of failures with unbounded \(j<A(\log n)^{3/2}\). The underlying question and the previously established cases are described in \href{https://www.symmetricfunctions.com/realRootedOpenProblems.htm}{Alexandersson's problem catalog}.
+
+\section{\texorpdfstring{The inner roots at and above the critical constant \(1/2\)}{The inner roots at and above the critical constant 1/2}}\label{proof-critical-lambert-inner}
+
+Source first recorded 2026-11-29. \href{https://github.com/F1Justin/MathLab/commit/776a0b1445a08bb8646ace981be8fc30322ce34a}{Original revision}. Suppose \(n\to\infty,\ r=W(n)\), and \(j/r^{3/2}\to b\) for a finite \(b\ge1/2\). Set \(Q=n/r^2\) and \(d=n(1+r)/j^2\sim Q/b^2\). For every fixed \(C>0\), the first \(\lfloor C d\rfloor\) roots of the ordinary large-block partition polynomial \(P_{n,j}(1+x)\), ordered by increasing modulus in \(x\), are simple and strictly negative. More precisely, for any integers \(k/d\to c\in(0,\infty)\), there is a zero-free circle with exactly \(k\) roots inside and all its enclosed roots are simple and negative. The same statements hold in the original variable \(t\). The directed strict interlacing of these initial ranks with all rows \(n+l,\ 1\le l\le j\), also holds.
+
+The upper bound on competing periods below includes cut phases and coincident saddles. Thus only the central period requires a Gaussian or Airy asymptotic. This is sufficient for the absolute counts. The \hyperref[proof-lambert-inner-circles]{Lambert circle and fold proof} gives those local estimates; the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/critical_variational_counterexample.md}{critical variational analysis} identifies the competing limiting heights.
+
+\subsection{A uniform upper bound on secondary periods}\label{a-uniform-upper-bound-on-secondary-periods}
+
+Take \(B(z)=\sum_{a\ge j}z^a/a!\). For \(P_{n,j}(1+x)\) the exponential generating function has exponent \(e^z-1+xB(z)\). Use \(x B(r)=d\,a e^{i\omega}\) with \(0\le a\le A\) and arbitrary real \(\omega\), where \(A\) is any fixed finite bound. The coefficient integral on \(z=r e^{i\theta}\) has angular action \(S=e^z-1+x B(z)-in\theta\). For each integer \(h\) put \(\theta_h=2\pi h/r\) and use the local vertical coordinate \(v=ij(\theta-\theta_h)\). Along a subsequence take \(j/r\bmod1\to\alpha\) on the circle \(\mathbb R/\mathbb Z\). For fixed \(h\), uniformly on compact sets of \(v,a,\omega\), \[
+ \frac{S-(e^r-1)-iT_{n,h}}{Q}
+    =-2\pi^2h^2+b^{-2}
+           \{v^2/2+a e^{i(\omega+2\pi\alpha h)+v}\}+o(1),          \tag{1}
+\] with real \(T_{n,h}=\Im(e^{r e^{i\theta_h}}-in\theta_h)\). Indeed the residual linear Bell derivative at \(\theta_h\) is \(O_h(n/r)\), which after division by \(jQ\) tends to zero. Its negative angular second derivative divided by \(nr\) tends to 1. Also \(B(z)=z^jH(z)/j!\) with \(H(z)=1+O(r/j)\) in these neighborhoods. This proves (1) with derivatives on smaller disks. For the original variable \(t\) in place of \(x\), one subtracts \(B(z)\) from \(S\); it is \(o(n^{-M})\) for each fixed \(M\) on \(|z|\le2r\).
+
+For \(a\ge0\) and \(-\pi\le\psi\le\pi\), put \(W=W_0(ae^{i\psi})\), with the corresponding bank at a negative-axis cut, and \(\Phi_a(\psi)=\Re(W+W^2/2)\). Extend this height periodically and evenly. On the vertical through \(\Re(-W)\), the real part of \(v^2/2+a e^{i\psi+v}\) is bounded above by \(\Phi_a(\psi)\), including at \(a=1/e\) and \(|\psi|=\pi\). For \(0<|\psi|<\pi\) the folding and monotonicity proof is in the \hyperref[proof-lambert-inner-circles]{inner-circle analysis}: on the negative half for \(\psi>0\), the derivative of the height is \(-s+a e^{-\Re W}\sin(\psi-s)\), and \(\sin(\psi-s)/s\) decreases strictly for \(0<s<\psi\). For \(\psi=0\) the maximum is at zero height in the vertical coordinate, i.e.~\(\Im v=0\). At \(\psi=\pm\pi,\ a>1/e\), the two conjugate maxima have equal height. For \(a\le1/e\) on that cut the saddle is real \(u=-W_0(-a)\in[0,1]\), where \(a e^u=u\). The height difference along this vertical from its value at \(u\) is \(-s^2/2+u(1-\cos s)\le0\). At \(a=0\) the same upper bound is immediate. These absolute bounds do not require nondegenerate curvature.
+
+For \(a>0,\ 0<\psi<\pi\) the stationary action gives \(\partial_\psi\Phi_a=-\Im W_0(ae^{i\psi})\in(-\psi,0)\). Hence \(\Phi_a(0)-\Phi_a(\pi)<\pi^2/2\). The real heights are continuous in \((a,\psi)\), including through \(a=1/e\) and across the cut, since the two banks are conjugate. It follows that \[
+  M_A=\max_{0\le a\le A}\{\Phi_a(0)-\Phi_a(\pi)\}<\pi^2/2 .
+\] Consequently, for every \(h\ne0\), every real \(\omega\), and every \(0\le a\le A\), \[
+ -2\pi^2h^2+b^{-2}\Phi_a(\omega+2\pi\alpha h)
+       \le b^{-2}\Phi_a(\omega)-\Delta,\qquad
+               \Delta=2\pi^2-M_A/b^2>0.                           \tag{2}
+\] Strictness at \(b=1/2\) uses that \(A\) is fixed.
+
+Here is the contour consequence. Outside \(|r\theta|\le K\) the Bell radial loss from the real baseline is at least \((K^2/2+o(1))Q\), and the mark costs at most \(dA\). Take \(K\) a sufficiently large fixed odd multiple of \(\pi\). In the remaining region outside \(|r\theta-2\pi h|\le L/\sqrt r\), the unmarked loss is at least \((2L^2/\pi^2-o(1))Q\) by the cosine bound and \(r\sin\theta=r\theta+O_K(r^{-2})\). Choose \(L\) large enough after \(A,b,K\). Inside each of the finitely many \(h\ne0\) cells move the contour to \(\Re v=-\Re W_0(a e^{i(\omega+2\pi\alpha h)})\), joining horizontally at its ends \(|\Im v|=Lj/r^{3/2}\). All real shifts remain bounded uniformly, including on both banks and at the fold. For sufficiently large \(L\) the connector heights lie strictly below the right side of (2), by the negative vertical quadratic in (1), including over every real coordinate traversed. Formula (1) and the vertical-height bound prove that the resulting entire secondary contribution is at most \[
+   \exp\{(e^r-1)+Q[b^{-2}\Phi_a(\omega)-\Delta/2]\}                \tag{3}
+\] for large \(n\), after reducing the margin if necessary to absorb contour lengths. All convergences are uniform along the chosen subsequence, and every subsequence of \(j/r\bmod1\) admits such a convergent subsequence. Thus the suppression holds without an arithmetic hypothesis. Formula (3) also holds with an extra polynomial-in-\(n\) factor in the integrand on the deformed contours, with a smaller fixed margin.
+
+\subsection{The central period, including the fold and all absolute ranks}\label{the-central-period-including-the-fold-and-all-absolute-ranks}
+
+In the central cell the exact coordinate \(v=j\log(z/r)\) gives the same functions \(f,b(v)\) as in \hyperref[proof-lambert-inner-circles]{the Lambert inner proof}, with \(A(z)=e^z-1\) in its notation. They and all fixed derivatives converge on fixed disks to \(v^2/2,e^v\). The central-cell endpoints are \(\Im v=\pm L j/r^{3/2}\). Enlarge the fixed \(L\) to contain all bounded contours in that proof, including the primary saddle(s), their neighborhoods, and their joining segments. At its two remote ends every horizontal connector has a uniform strict loss by the quadratic bound used above. Thus the sole change in that proof is to replace its estimate for the arcs outside the central cell by (3). Every primary stationary height has limiting value \(b^{-2}\Phi_a(\omega)\) in units of \(Q\); the exact saddle height differs by \(o(Q)\). Gaussian prefactors, Airy prefactors at the coalescing saddle, and all powers of \(n\) used to center row-difference insertions are absorbed by the margin.
+
+In detail, for \(k/d\to c>0\) choose a compact \(a\)-interval in \((1/e,\infty)\) so \(y(1-y\cot y)\) at its endpoints strictly brackets \(c\pi\), with \(a=y e^{-y\cot y}/\sin y\). Tune \(a\) by continuity to make the exact primary saddle phase on the negative axis \(k\pi\). The central one- and two-saddle Gaussian estimates on the semicircle, including both banks when \(\omega=\pi\), are those of the cited proof. With (3) they give zero-free winding \(k\), hence the exact count in the circle.
+
+On the negative axis the true saddle curve down to the fold, its tilted contour with \(O((d y^3)^{-1/2})\) error, and the cut \(d\kappa y^3=3\pi(I+1/4)\) likewise use only compact central contours. The local Airy comparison at this cut uses complex values of the rescaled variable on fixed disks. They perturb \(a e^{i\omega}\) from its real-fold value by \(O(d^{-2/3})\), costing \(o(Q)\) in every excluded region: on the original circle \(|B(z)|\le B(r)\), and on each displaced segment its ratio to \(B(r)\) is bounded since \(\Re v\) is bounded. Thus the Airy convergence survives with the same margin, giving \(I\) distinct real roots below the cut. The subsequent exact phase reaches \(k\pi\), yielding \(k-I\) more real sign changes before reaching that circle. These \(k\) distinct real roots exhaust the complex count and are simple. One fixed \(c>C\) gives every intermediate count below \(Cd\), including \(k=o(d)\).
+
+For the original rather than the shifted coordinate one can apply the same argument to \(A(z)=e^z-1-B(z)\) with its own exact positive radius \(r'\) given by \(DA(r')=n\): \(r'=r+o(n^{-M})\) for each fixed \(M\), by the marked-tail bound and the mean value theorem. Formulae (1)--(3) are unchanged. Finally, the row insertion \(e^{-(l/j)v}\) in the central cell and the centered tests divided by \(\sin(ly/j)\) in the merging range are those of the \hyperref[proof-lambert-inner-circles]{inner interlacing proof}. In cell \(h\) the row multiplier acquires the constant phase \(e^{-il\theta_h}\) of modulus one. Its modulus on shifted cells is therefore bounded, and centered tests grow at most polynomially in \(n\). The same sign and counting argument gives \(x_{n+l,i}<x_{n,i}<x_{n+l,i+1}\) for \(1\le i\le Cd\), \(1\le l\le j\), in either coordinate.
+
+\section{The outer coefficient circles above the sharp critical constant}\label{proof-sharp-outer-circles}
+
+Source first recorded 2026-11-29. \href{https://github.com/F1Justin/MathLab/commit/1d3fadb4aa4cf7f188f0a1c7bd5b20963b899d5d}{Original revision}. Let \(R=W(n)\), and fix \(b>1/2\). For \(bR^{3/2}\le j\le n\) and \(1\le k<\lfloor n/j\rfloor\), if \[
+                 k j^2/(n\log n)\longrightarrow\infty ,
+\] the shifted polynomial \(P_{n,j}(1+x)\) has a zero-free circle about \(x=0\) containing exactly \(k\) roots counted with multiplicity for all sufficiently late members of the sequence. In particular consecutive indices in this range isolate their intervening simple negative roots. This replaces the growth condition \(j/R^{3/2}\to\infty\) in the \hyperref[proof-logarithmic-outer-circles]{previous outer theorem} by the constant condition \(b>1/2\).
+
+The \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/all_power_thresholds.md}{all-power theorem} already supplies every possible circle when \(j\ge n^{1/3}\); the simple negative roots in the original variable remain simple negative roots after the translation. The \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/uniform_outer_curvature.md}{outer curvature bound} gives the desired count whenever \(m=n-jk\le j^2/(20\log j)\). Hence assume \(j<n^{1/3}\) and \(m>j^2/(20\log j)\). Write \[
+ C(m,k)=[z^m]\exp(e^z-1)H(z)^k,\qquad
+ H(z)=\sum_{p\ge0} j!z^p/(j+p)!,\quad \mathcal D=z\,d/dz .
+\] Let \(s>0\) be the unique solution \(se^s+k\nu(s)=m\), with \(\nu=\mathcal D\log H,\ V=\mathcal D\nu\). Thus \(s\le W(m)\le R\). Put \[
+ \sigma^2=s(1+s)e^s+kV(s),\qquad d=(j+\nu(s))^2/\sigma^2 .
+\] Since \(s/j\to0\), at these positive real saddles \(\nu(s),V(s)=\xi(1+O(\xi))\) with \(\xi=s/(j+1)\), also if \(s\to0\). In particular \(c m\le\sigma^2\le C(1+s)m\), \(dk\to\infty\), and \(d(\lfloor n/j\rfloor-k)\gg j/(1+s)\to\infty\).
+
+\subsection{The first unmarked angular period gives the sharp constant}\label{the-first-unmarked-angular-period-gives-the-sharp-constant}
+
+Use the central angular arc \(|\theta|\le \varepsilon/(1+s)\), for a fixed sufficiently small \(\varepsilon>0\). For the relative error at real integer offsets we shall prove the following estimate for its complement. Suppose the real saddle radius at the indicated offset is \(s_1\), the corresponding number of \(H\)-factors is \(K\ge0\), and \(s_1/s=1+o(1)\) with \(\sigma_1^2/\sigma^2=1+o(1)\). Denote the loss in real log modulus of the tilted integrand relative to \(\theta=0\) by \(\mathcal L(\theta)\). If \(s\to\infty\), uniformly on the complement one has \[
+               \mathcal L(\theta)\ge
+                      (2\pi^2-o(1))\,\sigma_1^2/s_1^3.             \tag{1}
+\] If \(s\) stays bounded, the uniform bound is \(\mathcal L(\theta)\gg\sigma_1^2\), with constants depending on its upper bound.
+
+For (1) put \(S=s_1\). When \(S\to\infty\) split the real complement at \(|\theta|=(2\pi-S^{-1/4})/S\). Between the central arc and this point, \(S|\sin\theta|=S|\theta|+O(S^{-2})\) lies between \(\varepsilon/2\) and \(2\pi-\tfrac12 S^{-1/4}\). Thus \(1-\cos(S\sin\theta)\gg S^{-1/2}\). The Bell contribution to the loss is \[
+ e^S\{1-\exp[-S(1-\cos\theta)]\cos(S\sin\theta)\}.
+\] It is \(\gg e^S/\sqrt S\) on this first portion, since the multiplying exponential is \(1+O(1/S)\). On the second portion, the radial part alone provides at least \((2\pi^2-o(1))e^S/S\), by monotonicity of \(1-\cos\theta\) on \([0,\pi]\). The full complement therefore has Bell loss at least \((2\pi^2-o(1))\,S(1+S)e^S/S^3\).
+
+The positive tilt of one \(H\)-factor at \(S\) has probabilities \(p_0=1/H(S)\), \(p_1=\xi_1/H(S)\), with \(\xi_1=S/(j+1)\). Its log-modulus loss is at least \(p_0p_1(1-\cos\theta)\), by expanding the squared modulus and using \(-\log u\ge(1-u^2)/2\). Since \(p_0p_1=(1+o(1))V(S)\), on the entire complement the total \(H\) loss is \(\gg_\varepsilon K V(S)/S^2\), larger than \(2\pi^2 K V(S)/S^3\) for sufficiently large \(S\). Adding the two contributions proves (1). If \(S\) stays bounded, the cutoff on \(|\theta|\) is bounded away from zero. The radial Bell loss is then \(\gg S(1+S)e^S\), including as \(S\downarrow0\), and the same two probabilities give \(H\) loss \(\gg K V(S)\). This proves the stated bounded-radius case.
+
+\subsection{Applying the local interpolation with the sharp error}\label{applying-the-local-interpolation-with-the-sharp-error}
+
+Only the real coefficient integrals at integer offsets require (1). For the analytic interpolation take a disk of radius \(T=300(1+1/d)\) in the coefficient index, and for every complex parameter use the same central angular arc \(|\theta|\le\varepsilon/(1+s)\). The \hyperref[proof-logarithmic-outer-circles]{central-arc construction} and its curvature estimates apply on this disk. We detail why their preliminary hypotheses remain valid here. With \(w=1+\log(2+m)\) we have \[
+   w jT/\sigma^2\ll wj/m+w/j=o(1),\qquad jT/m\ll j/m+w/j=o(1).
+\] Indeed \(w/j\le(1+\log(2+n))/j\to0\), and \(w/m\) decreases in \(m\) so the lower bound on \(m\) gives \(wj/m=O((1+\log j)^2/j)\). The complex saddle inverse consequently obeys \(|\log(s(h)/s)|\ll jT/\sigma^2=o(1/w)\) throughout the disk, and \(\sigma^2(h)/\sigma^2=1+o(1)\). In particular (1) applies at all supported integer offsets in this disk with \(s_1=s(h)\), \(K=k+h\), when \(d\to0\) or to a positive finite limit, because \(T=o(k)\) and \(T=o(\lfloor n/j\rfloor-k)\). When \(d\to\infty\), only the supported real offsets \(-1,0,1\) are needed, with no interpolation of their factorials at negative indices.
+
+The central construction permits the wider angular cut used here: throughout \(|\theta|\le\varepsilon/(1+s)\) the third derivative of the log integrand is \(O((1+s)\sigma^2)\), also for the complex saddle perturbations above. For the Bell term this follows by its first three derivatives and \(|\log(s(h)/s)|=o(1/w)\); for \((k+h)\log H\) each of these angular derivatives is \(O((k+|h|)s/j)\). The extra term \(|h|s/j\) is \(o(\sigma^2)\), even if \(k\) stays bounded, by \(T=O(1+\sigma^2/j^2)\). Hence the negative real quadratic controls the cubic remainder on this arc. On the narrower central neighborhood the usual Gaussian evaluation is uniform since \((1+s)^5/\sqrt m=o(1)\), using \(s\le\log(2+m)\) and \(m\to\infty\). The local log-normalization after subtraction of \(-\log(2\pi\sigma^2)/2\) is \(o(1)\) on the complex disk. Cauchy's bound on the disk of half this radius gives second derivative \(o(T^{-2})=o(d)\). The saddle exponent has second derivative \(-(j+\nu(s(h)))^2/\sigma^2(h)=-d(1+o(1))\). For \(d\to0\) or finite positive \(d\), the coefficient factorial contributes \(O(1/k)=o(d)\). This supplies the locally quadratic analytic interpolation of the logarithms of the shifted coefficients, up to the omission of the complementary real angular integral.
+
+Suppose \(d\to0\). If \(s\to\infty\), (1) and \(s(h)\le R\) at every supported integral offset yield \[
+        d\,\inf_{\text{complement}}\mathcal L(\theta)
+                   \ \ge\ (2\pi^2-o(1))j^2/R^3
+                   \ \ge\ 2\pi^2 b^2-o(1).
+\] For \(j^2/R^3\) unbounded, the first inequality is read relatively, and implies an arbitrarily large constant lower bound. If \(s\) is bounded, the product is instead \(\gg j^2\to\infty\). The Gaussian normalizing factor contributing to the relative error costs \(O(\log(2+\sigma^2))=o(\inf\mathcal L)\). In the unbounded-radius case use \(\sigma^2\ge s(1+s)e^s\), which gives \(\log(2+\sigma^2)=o(\sigma^2/s^3)\) uniformly; in the bounded-radius case \(\sigma^2\gg m\to\infty\). Since \(2\pi^2b^2>\pi^2/2\), the relative discrepancy at each integer offset, including after normalization at the central index, is \[
+                  O\big(\exp[-(\pi^2/2+\gamma_b)/d]\big)           \tag{2}
+\] for a fixed \(\gamma_b>0\), uniformly by passing to subsequences in \(s\).
+
+In the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/discrete_saddle_circles.md}{two-frequency circle argument}, the sum of the absolute central weights on the real tilt \(\beta\) is at most \(O(d^{-1})\exp[(\beta^2/2+o(1))/d]\) by local curvature and completing the square. The modulus of the primary complex exponential in the semicircle has log at least \((\beta^2/2-\pi^2/2+o(1))/d\). Thus (2) suffices even at the negative real endpoint. The true two cutoff ratios preserve the geometric tail bounds of the circle proof, by real log-concavity and (2) at adjacent offsets. This gives the count \(k\).
+
+For \(d\) tending to a positive finite limit or to infinity, (1) and its bounded-radius version still give an \(o(1)\) logarithmic error at the needed real offsets. The former case uses Gaussian Fourier convergence exactly as in the \hyperref[proof-logarithmic-outer-circles]{outer-circle proof}. In the latter the curvature of \(\log C\) at neighboring integral offsets is \((1+o(1))d\), and the factorial adds nonnegative discrete curvature even if \(k\) is bounded. Domination by the central monomial again gives count \(k\). The three cases exhaust all sequences.
+
+\section{The outer circles at the exact upper critical threshold}\label{proof-critical-endpoint-outer}
+
+Source first recorded 2026-11-29. \href{https://github.com/F1Justin/MathLab/commit/523a31f8d9d6fa2066dcad491e3c4931cd065076}{Original revision}. Write \(R=W(n)\), let \(j\ge R^{3/2}/2\), and consider the shifted set-partition polynomial \(P_{n,j}(1+x)\). Every sequence of interior indices \(k\) with \(k j^2/(n\log n)\to\infty\) has an eventual zero-free circle enclosing exactly \(k\) roots. Together with the \hyperref[proof-critical-lambert-inner]{inner theorem at \(b=1/2\)} and the \hyperref[proof-sharp-outer-circles]{strictly supercritical outer bounds}, this implies that for all sufficiently large \(n\), \textbf{every} integer \(j\ge W(n)^{3/2}/2\) gives a polynomial with only simple negative zeros.
+
+Use the notation \(s,\nu,\sigma^2,d,m\) and constructions of the \hyperref[proof-sharp-outer-circles]{strict outer proof}. Its arguments already cover \(m\le j^2/(20\log j)\), and all cases in which \(d\) tends to a positive finite limit or to infinity. For \(d\to0\) they also apply whenever along a subsequence \(\liminf j^2/s^3>1/4\) or \(s\) is bounded: the crucial sufficient condition there is precisely \(2\pi^2 j^2/s^3>\pi^2/2\) with a fixed positive margin. Since \(s\le R\), it remains by subsequences to consider \[
+  s/R\to1,\quad j/R^{3/2}\to1/2,\quad d\to0,\quad
+  k d\to\infty,\qquad
+  \rho=(k d)^{-1},\quad \Delta=\rho+(R-s)/R .
+\] In this regime \(d\le O(R^3)/(s^2 e^s)\) is exponentially small in \(R\). We have \(\Delta\to0\), \(R\Delta\to\infty\). For the latter claim, any subsequence with bounded \(R\Delta\) would have \(R-s\) bounded, so \(\sigma^2\ge s(1+s)e^s\gg nR\), while \(k\le n/j\) gives \(kd\ll j/R=O(\sqrt R)\). Then \(R\rho\gg\sqrt R\), a contradiction.
+
+\subsection{Second-order error in the real saddle height}\label{second-order-error-in-the-real-saddle-height}
+
+Use a fixed narrow central angular arc \(|\theta|\le c/(1+s)\), as in the strict outer proof. On its real complement, for supported integral offsets \(|h|\le100/d\), put \(S=s(h)\) for the shifted positive saddle radius and \(\sigma_h^2\) for the shifted variance. The following refinement of the first-period inequality holds uniformly: \[
+          L_h\ \ge\ 2\pi^2(1-O(1/R))\,\sigma_h^2/S^3,             \tag{1}
+\] where \(L_h\) is the smallest real log-modulus loss from the positive saddle on the complement. Indeed \(S/R\to1,\ S-s=o(1)\) there. Beyond \(|\theta|=(2\pi+1)/S\) the Bell radial loss by itself is at least \(((2\pi+1)^2/2-O(1/S))e^S/S\). In the remaining portion set \(t=S|\theta|\). It ranges from at least \(c/2\) to \(2\pi+1\). The Bell loss divided by \(e^S\) is \[
+ 1-e^{-S(1-\cos\theta)}
+       +e^{-S(1-\cos\theta)}(1-\cos(S\sin\theta))
+ \ \ge\ t^2/(2S)-O(S^{-2})+c_1\,\mathrm{dist}(t,2\pi\mathbb Z)^2 .
+\] This follows from \(S\sin|\theta|=t+O(S^{-2})\), by reducing \(c_1>0\) and absorbing the additive \(O(S^{-2})\). For \(c/2\le t\le\pi\) the last term has a fixed positive lower bound. For \(\pi\le t\le2\pi+1\), completing the square in \(t-2\pi\) bounds the right side below by \(2\pi^2/S-O(S^{-2})\). The \(H\)-factor contribution \(\gg(k+h)V(S)/S^2\) from its first two probabilities is as in the strict outer proof. Using \(S(1+S)e^S/S^3=(1+1/S)e^S/S\) yields (1).
+
+Set \(K=d+\psi'(k+1)\), where \(\psi'\) is the trigamma function. Then \(K/d=1+(1+O(1/k))\rho\). On real \(|u|=|Kh|\le100\), the real inverse saddle and its derivative give \[
+  \left|\log\frac{\sigma_h^2/S^3}{\sigma^2/s^3}\right|
+                         \ll |u|/\sqrt R .                         \tag{2}
+\] Indeed \(\partial_h\log S=-(j+\nu(S))/\sigma_h^2=O(d/j)\), and \(\partial_h\log\sigma_h^2=O(Rd/j+V(S)/\sigma_h^2)=O(d/\sqrt R)\), using the third angular cumulant \(O(R\sigma_h^2)\) and the uniform comparability of the displaced variances. As \(K\sigma^2/s^3=(j+\nu)^2s^{-3}(1+\psi'(k+1)/d)\), this quantity is bounded above and is at least \(\tfrac14(1+c_2\Delta)\): use \(j^2\ge R^3/4\) and \((R/s)^3\ge1+3(R-s)/R\). The Gaussian normalizing factor needed to convert (1) to a relative coefficient error costs \(O(\log\sigma_h)=O(R)\) in the exponent, with \(KR\) exponentially small. Consequently for the central-arc coefficient interpolation \(\widetilde a_{k+h}\) and the true coefficients \(a_{k+h}\), \[
+ K\log |a_{k+h}/\widetilde a_{k+h}-1|
+  \ \le\ -\pi^2/2-c_3\Delta+
+                    O(R^{-1}+|u|/\sqrt R),\qquad |u|\le 40.        \tag{3}
+\] The same estimate holds for normalized coefficient ratios at \(k\), by combining (3) at \(h\) and 0 and absorbing \(K\log 3\).
+
+\subsection{Cancellation of the real part of the cubic error}\label{cancellation-of-the-real-part-of-the-cubic-error}
+
+Let \(f\) be the real-on-real central logarithmic interpolation of these coefficients, including \(-\log\Gamma(k+h+1)\) as in the strict outer proof, and put \(F(h)=f(h)-f(0)-f'(0)h\). On a fixed scaled complex disk (for instance \(|z|\le120\)), \[
+  K F(z/K)=-z^2/2+c_4 z^3+
+                  O((R^{-1}+\rho^2)|z|^2),\qquad
+           c_4\in\mathbb R,\quad |c_4|\ll R^{-1/2}+\rho^2.         \tag{4}
+\] The same expansion without the factor \(|z|^2\) holds for its derivative error on a slightly smaller fixed disk, by Cauchy's bound. To verify the accuracy in (4), distinguish the leading coefficient saddle exponent \(\Lambda\) and its central Gaussian log factor \(U\). Their complex constructions extend, independently of the factorial, to \(|h|\le c_5\sqrt R/d\) for fixed sufficiently small \(c_5>0\). Here the inverse saddle contraction has \(|\log(s(h)/s)|\ll j|h|/\sigma^2=O(c_5/R)\); consequently the complex relative variation of the variance is \(O(c_5)+o(1)\) and Gaussian domination on the central angular arc persists. More explicitly the inverse on \(|\log(S/s)|\le c_6/R\) has normalized derivative variation \(O(c_6)+o(1)\) from the bound \(O(R\sigma^2)\) on the next cumulant; take \(c_6\) small, then \(c_5\) sufficiently smaller. The term \(h\) in the variance from differentiating \(h\log H\) is \(O(|h|s/j)=o(\sigma^2)\) on that disk. There is no support restriction on this complex interpolation of \(C\) without its factorial. Uniformly the angular Gaussian evaluation on the central arc is \((2\pi\sigma^2(h))^{-1/2}(1+o(1))\), by the same cubic and real-part bounds as in the strict outer proof; choosing the continuous logarithm gives \(|U|=O(R)\).
+
+On that large disk \(|\Lambda''|=|(j+\nu(s(h)))^2/\sigma^2(h)|=O(d)\). Hence \(\Lambda''(0)=-d\), \(\Lambda'''(0)=O(d^2/\sqrt R)\) and the fourth derivative on the small disk is \(O(d^3/R)\). Also \(U''=O(d^2)\) there by Cauchy. The factorial logarithm is analytic on \(|h|\le 130/K=o(k)\); its negative quadratic derivative at 0 is \(-\psi'(k+1)\), its cubic derivative is \(O(k^{-2})\), and its fourth derivative on this disk is \(O(k^{-3})\), by the convergent polygamma sums. These estimates give (4); in particular the scaled quartic error from the factorial is \(O(\rho^3)\). All cubic coefficients are real.
+
+Apply the two-frequency construction of the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/discrete_saddle_circles.md}{discrete circle proof} to the interpolation with effective curvature \(K\). Its complex logarithmic curvature divided by \(K\) tends uniformly to \(-1\) on the required disk, by the same estimates. Let \(\beta\) be the real tilt chosen by \(\Im E_\pi=0\), \(|\beta|\le1/4\), with \(E_\omega\) the stationary action in that proof. From (4), solving the critical equation and substituting back gives uniformly for \(|\omega|\le2\pi,\ |\beta|\le1/4\), \[
+ K E_\omega=(\beta+i\omega)^2/2+c_4(\beta+i\omega)^3
+                                     +O(R^{-1}+\rho^2).
+\] Indeed the scaled saddle differs from \(\beta+i\omega\) by \(O(|c_4|+R^{-1}+\rho^2)\); its displacement only affects the quadratic stationary value to second order. Thus \(\beta=O(|c_4|+R^{-1}+\rho^2)\), and the real part of the displayed cubic is \(O(R^{-1}+\rho^2)\) at this tilt. In particular \[
+                 K\Re E_\omega\ge-\pi^2/2-O(R^{-1}+\rho^2),
+                              \qquad 0\le\omega\le\pi .            \tag{5}
+\]
+
+Finally compare the actual central terms to their interpolated values on the real cutoff \(|h|\le30/K+1\). By (4) their interpolated positive real weights have scaled log \(K(F(h)+\beta h)\le-u^2/4+|\beta|\,|u|\), with \(u=Kh\), eventually throughout this bounded scaled interval. Multiply by (3). Completing the square in \(-u^2/4+(|\beta|+O(R^{-1/2}))|u|\) leaves at most \(O(R^{-1}+\rho^2)\). The number of offsets costs \(O(K\log(1/K))=o(R^{-1})\) in scaled logarithm. Since \(R^{-1}+\rho^2=o(\Delta)\), the whole error has scaled log at most \(-\pi^2/2-c_7\Delta\). This is smaller than (5) by a factor tending to zero, since \(\Delta/K\to\infty\). The actual cutoff ratios preserve the two geometric tail bounds, by (3) at the neighboring integers and true log-concavity. Thus the strictly positive-real-part comparison in the two-frequency proof holds for the actual polynomial, giving exactly \(k\) enclosed roots. This proves the outer assertion.
+
+To deduce the claimed full real-rootedness, a potentially failing sequence with \(j/R^{3/2}\) tending to infinity is covered by the \hyperref[proof-logarithmic-full-rows]{logarithmic full-row theorem}. For a bounded ratio pass to a subsequence on which it tends to \(b\ge1/2\). Every root of modulus rank bounded relative to \(n(1+R)/j^2\) is simple negative by the critical inner theorem. For unbounded relative rank apply the outer assertion to its two successive counts, using the total degree at the last rank. The isolated annulus contains one zero counted with multiplicity, which must be real by conjugation and strictly negative in the original variable by positivity. This exhausts the possibilities.
+
+\section{A second-order upper bound on the largest failing block threshold}\label{proof-critical-second-order-upper}
+
+Source first recorded 2026-11-29. \href{https://github.com/F1Justin/MathLab/commit/1ebb9dc232af278c6471f3d887888900fdacf179}{Original revision}. Let \(R=W(n)\). For each fixed \(\gamma<3/8\) and all sufficiently large \(n\), every integer threshold \[
+                 j\ge \tfrac12 R^{3/2}-\gamma\sqrt R\log R
+\] gives a set-partition polynomial \(P_{n,j}\) with only simple negative roots. In particular the largest failing threshold \(J_n\), whenever it exists, satisfies \[
+        \liminf_{n\to\infty}
+        \frac{\tfrac12R^{3/2}-J_n}{\sqrt R\log R}\ \ge\ 3/8 .
+\] This is a one-sided second-order estimate; the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/critical_variational_counterexample.md}{critical counterexample theorem} locates failures on the leading \(R^{3/2}\) scale.
+
+The \hyperref[proof-critical-endpoint-outer]{endpoint proof} already treats \(j\ge R^{3/2}/2\), so it suffices to take \(0<\gamma<3/8\). All sequences newly admitted have \(j/R^{3/2}\to1/2\). The \hyperref[proof-critical-lambert-inner]{critical inner theorem} was proved for every sequence with this limiting ratio, including convergence from below. In the outer-circle argument, the only remaining regime has \(s/R\to1,\ d\to0,\ kd\to\infty\), with \(s\) the real coefficient saddle and \(d=(j+\nu(s))^2/\sigma^2\). All interpolation, period-loss and phase estimates of the endpoint proof in this regime use only \(j/R^{3/2}\to1/2\). The one use of the exact lower bound \(j^2\ge R^3/4\) is the margin in its (3). We establish that margin below.
+
+Put \(t=R-s\ge0,\ \rho=(kd)^{-1},\ L=\log R,\ K=d+\psi'(k+1)\). We claim that for a constant \(c_\gamma>0\) \[
+       4K\sigma^2/s^3\ge 1+c_\gamma(\rho+t/R+L/R).                \tag{1}
+\] The assumptions give \(t=o(R)\), \(\rho=o(1)\), \(k\to\infty\), \(\nu(s)>0\) and \(\psi'(k+1)/d=(1+o(1))\rho\). Using \((R/s)^3\ge1+3t/R\) and \(4j^2/R^3\ge1-4\gamma L/R\) yields \[
+  4K\sigma^2/s^3
+  \ \ge\ 1+(1-o(1))\rho+(3-o(1))t/R-4\gamma L/R.                 \tag{2}
+\] In addition \[
+       \rho=\frac{\sigma^2}{k(j+\nu(s))^2}
+            \ \ge\ c\,e^{-t}/\sqrt R.
+\] Indeed \(\sigma^2\ge s(1+s)e^s\gg R n e^{-t}\), \(k\le n/j\), and \(j\asymp R^{3/2}\). If \(t\le L/2-2\log L\), this gives \(\rho\gg L^2/R\), absorbing the negative term in (2) with a relative margin. Otherwise \(t\ge(1/2-o(1))L\); then \(3t-4\gamma L\gg_\gamma t+L\) since \(4\gamma<3/2\), and the \(\rho\) term is available in full. This proves (1).
+
+Replace \(\Delta\) in the endpoint proof by \(\rho+t/R+L/R\). Its error \(O(R^{-1}+\rho^2)=o(\Delta)\) and \(\Delta/K\to\infty\). Equation (1) now gives the strict exponential separation required in (3)--(5) there and supplies every required outer circle. Joining the inner and outer counts as in the endpoint proof proves the assertion.
+
+\section{Strict interlacing of the outer ranks by two coefficient insertions}\label{proof-coefficient-row-shifts}
+
+Source first recorded 2026-11-29. \href{https://github.com/F1Justin/MathLab/commit/3c4eb9675a7f2571d2f444e245c4bc0f260e6c91}{Original revision}. Fix \(\alpha,\eta>0\), and suppose \(n^\alpha\le j\le n^{1/2-\eta}\) as \(n\to\infty\). Index the negative roots of \(P_{n,j}\) by increasing positive magnitude \(x_{n,i}\); their simplicity follows from the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/all_power_thresholds.md}{all-power theorem}. Then, uniformly along any sequence of ranks satisfying \[
+               \frac{i j^2}{n\log n}\longrightarrow\infty ,
+\] one has \[
+                x_{n+l,i}<x_{n,i}<x_{n+l,i+1}
+                \qquad(1\le l\le j) .                              \tag{1}
+\] The right inequality is required when index \(i+1\) exists. This covers the largest roots as well as the bulk; the left-out scale is \(O(n\log n/j^2)\) at the innermost end. The same proof gives (1) under the more local condition \(kd\to\infty\) below when the outermost elementary case does not apply. Constants may depend on \(\alpha,\eta\).
+
+Work in the shifted variable of the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/growing_threshold.md}{factorial-moment coordinates}. Write \(a_{n,i}=C(n-ji,i)/(i!(j!)^i)\), \(C(M,K)=[z^M]\exp(e^z-1)H(z)^K\), \(H=\sum_{h\ge0}j!z^h/(j+h)!\). Denote a root magnitude in this variable by \(r_{n,i}=1+x_{n,i}\). We prove the two bracketing directions using ranks \(n+1\) and \(n+j\). All the estimates remain valid after displacing the sample size by at most \(j\) and either coefficient index by at most one, when that root exists. Monotonicity across the intervening individual rows then gives (1).
+
+\subsection{The strongly separated end, including the highest degree}\label{the-strongly-separated-end-including-the-highest-degree}
+
+Let \(L=\log n\), and \(m_a=j^2/(C_0 L^2)\), with an absolute sufficiently large \(C_0\). The coefficient ratios \(R_{n,i}=a_{n,i-1}/a_{n,i}\) satisfy \[
+ \frac{R_{n+1,i}}{R_{n,i}}\le 1-c\,\frac{j}{(n-ij+j)L},\qquad
+ \frac{R_{n+j,i+1}}{R_{n,i}}\ge 1+1/i .                           \tag{2}
+\] For the second bound put \(I(M,K)=C(M,K+1)/C(M,K)\). It increases weakly with \(M\) because \(I\) is the positive sum of \(C(M-h,K)/C(M,K)\) with weights \([z^h]H\), and \(C(\cdot,K)\) is log-concave. It decreases weakly with \(K\) because \(I(M,K+1)\) is a positive weighted average of \(I(M-h,K)\). With \(m'=n-ij\), the ratio on the right in (2) is exactly \((1+1/i) I(m'+j,i-1)/I(m',i)\).
+
+For the first bound \(J(M,K)=C(M+1,K)/C(M,K)\) decreases in \(M\) and increases in \(K\), the latter by the monotonicity of \(I\) in \(M\). Therefore the left ratio in (2) is \(J(m'+j,i-1)/J(m',i)\le J(m'+j,i-1)/J(m'+\lfloor j/2\rfloor,i-1)\). At \(M\ge j/3\) and real positive saddle radius \(r\) with \(re^r+K D\log H(r)=M\), put \(\sigma^2=(1+r)r e^r+K D^2\log H(r)\). The estimate \[
+        J(M,K)=r^{-1}(1+O(L/\sigma^2))
+\] follows by inserting \(e^{-i\theta}/r\) in the saddle integral, as detailed below. Here \(cM\le\sigma^2\le C LM\). Integrating \(\partial_M\log r=1/\sigma^2\) between the two positive arguments yields a log gap \(\gg j/[(m'+j)L]\); the two errors are \(O(L/(m'+j))\), negligible since \(j/L^2\to\infty\). This proves (2), including \(m'=0\).
+
+If \(m'=n-ij\le 2m_a\), the ratios of consecutive \(R\)'s adjacent to this location in each of the three rows are at least \(n^{30}\), wherever they exist. Indeed the negative second derivative of the saddle exponent along one coefficient step is \((j+\nu)^2/\sigma^2\), where \(\nu=D\log H\). Its integral against the triangular kernel \(1-|t|\) on \([-1,1]\) is \(\gg j^2/[(m'+4j)L]\), also for the neighboring indices with residual \(m'+O(j)\). Replacing the three saddle exponents by log coefficients costs at most \(4L\) by the entropy bound in the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/uniform_outer_curvature.md}{uniform outer proof}, including at residual zero. Choose \(C_0\) sufficiently large and use \(m_a/j\to\infty\). At the two radii \(R_{n,i}(1\pm 8n^{-30})\) the terms \(i-1,i\) determine the alternating signs, since every outer term is initially \(O(n^{-30})\) of the nearer term and then decreases geometrically. On these two complete circles the larger of the two terms likewise dominates the sum of the others, so the bracket isolates the absolute index \(i\); this also covers a truncated end. The identical brackets hold in the other two rows at the respective indices. Both gaps in (2) dominate \(O(n^{-30})\). This proves the two bracketing directions throughout this end.
+
+\subsection{Interpolating the two changes of row}\label{interpolating-the-two-changes-of-row}
+
+For the remaining indices use \(k=i-1,\ m=n-kj\ge m_a\) and the full coefficient saddle at \(M=m,\ K=k\), of real radius \(r_0\). Write \(\nu_0=D\log H(r_0)\), \(\sigma_0^2=(1+r_0)r_0e^{r_0}+kD^2\log H(r_0)\), and \[
+     d=(j+\nu_0)^2/\sigma_0^2,\qquad
+     \lambda=d/(j+\nu_0),\qquad \tau=\lambda\nu_0+1/(k+1).
+\] Here \(kd\to\infty\) follows from the stated rank hypothesis since \(\sigma_0^2\ll n L\), and \((\lfloor n/j\rfloor-k)d\gg j/L\). Both \(\lambda,\tau\) are bounded below by a fixed negative power of \(n\).
+
+We record a slightly wider localization than in the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/discrete_saddle_circles.md}{two-frequency circle lemma}. Use a half-integer truncation length \[
+        T=30/d+C_1\sqrt{L/d}+3+O(1)
+\] with an absolute large \(C_1\), increasing it by a bounded amount if needed. When \(d\to0\) the Fourier rectangle also has height \(2\pi/d\). On \(|s|\le 4(T+2\pi/d)\) the full saddle interpolation gives \[
+ f(s)=\log C_*(s)-\log\Gamma(k+1+s)-(k+s)\log(j!),\qquad
+               f''(s)=-d(1+o(1)).
+\] Here \(f(h)=\log a_{n,k+h}\) at all supported integral arguments on the disk. To check the ranges, \(d=O(L^2)\), \(dT=O(1+L^2)\). If \(k\le n/(2j)\), then \(m\ge n/2\) and \(d\ll j^2/n\ll n^{-2\eta}\), so \(T=O(1/d)=o(k)\). Otherwise \(k\asymp n/j\), \(k d\gg j/L\), so again \(T=o(k)\). Also \(T=o(m/j)\). The inverse-saddle disk and the relative angular approximation from the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/fifth_power_threshold.md}{full-saddle proof} apply with \(\widetilde R=\max(1,m/j^2)L^4\): \(j\widetilde R/m=O(L^6/j)=o(L^{-3})\), and \((T+1/d)/\widetilde R=o(1)\). The saddle curvature on the smaller disk differs from its real value by relative \(O(Ld T/j)=o(1)\) from the inverse equation, and the logarithm of the Gaussian prefactor and analytic relative error is \(O(L)\) on \(\widetilde R\), hence has second derivative \(O(L/\widetilde R^2)=o(d)\) on the small disk. The gamma second derivative costs \(O(1/k)=o(d)\). These are the estimates of the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/all_power_thresholds.md}{all-power crossover}, with the slightly larger \(T\) and the harmless extra logarithm in the lower bound on \(m\).
+
+There are real-on-real analytic insertions \(A(s),B(s)\) on this disk with the integer values \[
+ A(h)= r_0\frac{a_{n+1,k+h}}{a_{n,k+h}},\qquad
+ B(h)=\frac{(k+1)j!}{H(r_0)}\frac{a_{n+j,k+1+h}}{a_{n,k+h}} .
+\] Uniformly on the disk they obey \[
+ A(s)=1+\lambda s+o(\lambda(1+|s|)),\qquad
+ B(s)=1-\tau s+o(\tau(1+|s|)).                                  \tag{3}
+\] To see this, use the complex saddle \(r(s)\) for \(C_*(s)\), and write \(\langle\cdot\rangle_s\) for its normalized angular integral. In the two ratios the required insertions are exactly \[
+ \frac{r_0}{r(s)}\langle e^{-i\theta}\rangle_s,\qquad
+ \frac{k+1}{k+1+s}\,
+             \frac{\langle H(r(s)e^{i\theta})\rangle_s}{H(r_0)} .
+\] The integrals normalized by their values at \(\theta=0\) equal \(1+O(L/\sigma_0^2)\) and \(1+O(\nu_0 L/\sigma_0^2)\), respectively. Here is the cancellation giving the extra power. On \(|\theta|\le c/L\) the kernel, with its center value divided out, has log \(-\sigma^2(s)\theta^2/2+O(L\sigma_0^2|\theta|^3)\), with both real parts bounded above by \(-c'\sigma_0^2\theta^2\). The normalized multiplier minus one equals \(c_s\theta+O(b_s\theta^2)\), with \(|c_s|\ll b_s\), taking \(b_s=1\) or \(b_s=\nu_0\). The first term integrates to zero against the complex Gaussian. The difference from that Gaussian costs \(O(b_s L\sigma_0^2)\) times its normalized fourth absolute moment, that is \(O(b_s L/\sigma_0^2)\). The quadratic Taylor term costs \(O(b_s/\sigma_0^2)\). All other arcs have exponentially small relative integral by the full-saddle proof; for the latter multiplier the bound \(O(\nu_0)\) on its difference from one holds even there. This argument also works on the real saddle for \(M\ge j/3\) in (2), since the outer-arc loss \(\gg M/L^2\) dominates all powers and the Gaussian integral has positive size.
+
+Now \(\partial_s\log r(s)=-(j+\nu(r(s)))/\sigma^2(s)=-\lambda(1+o(1))\). Its integrated change is \(O(\lambda T)=o(1)\). Also \(\nu(r(s))=\nu_0(1+o(1))\), including when \(r_0\) is small, by the linear term of its defining series. Integrating \(D\log H=\nu\) and expanding \((k+1)/(k+1+s)\) proves (3); the two angular errors divided by \(\lambda\) and by \(\tau\), respectively, are \(O(L/j)\).
+
+\subsection{Weighted signs at the old zero}\label{weighted-signs-at-the-old-zero}
+
+Normalize the base Laurent sum by centering at \(k\), removing \(f'(0)\) from its linear term, and evaluating on a circle with additional positive radius factor \(e^b\). Thus at angle \(\theta\) the terms in this sum are \(\exp(F(h)+(b+i\theta)h)\), \(F(s)=f(s)-f(0)-s f'(0)\). The new rows use insertions \(A\) and \(B\), with positive scaling factors; restoring the omitted power gives index \(k\) for \(A\) and \(k+1\) for \(B\). For \(B\) an actual extra term at the far left belongs to its own tail. We compare the two insertions separately, writing \(W=A\) or \(B\), and \(\omega=\lambda\) or \(-\tau\) for the corresponding slope in (3).
+
+First suppose \(d\to0\). In the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/discrete_saddle_circles.md}{two-frequency lemma} use the new \(T\) for each vertical cutoff. Both supports extend past both cutoffs. There are two nearby tilts \(b_0,b_1=o(1)\), characterized by \(\Im E_\pi(b_0)=0,\ \Im E_\pi(b_1)=\pi\), with \(b_1-b_0=(1+o(1))d\). Indeed \(\partial_b\Im E_\pi=\Im z_\pi=(\pi+o(1))/d\) there, and the proof gives \(b_0=o(1)\). The same positive-real-part argument as in that lemma gives respective counts \(k,k+1\); at the latter endpoint the leading phase increases by \(\pi\). Let \(b\) be the tilt of that unique old root in this gap. The two conjugate contributions imply \(\Im E_\pi(b)=\pi/2+o(1)\). On the full endpoint circles the insertion \(W=1+o(1)\) on the saddles and their Gaussian widths, uniformly for both frequencies and all angles, by (3), since \(|\omega|/d\le 1/(j+\nu_0)+\nu_0/(j+\nu_0)+1/((k+1)d)=o(1)\). Thus the counts at \(b_0,b_1\) remain \(k,k+1\) for \(A\), and become \(k+1,k+2\) for \(B\).
+
+At the old zero one may subtract the real scalar \(\Re W(z_\pi)\) from the insertion without changing its sum. At the upper-frequency saddle its value becomes \(i(1+o(1))\pi\omega/d\) by (3). Its normalized Gaussian integral has the same value with additive error \(o(|\omega|/d)\). Indeed on a disk of fixed radius times \(1/d\) about that saddle (3) gives \(|W-1|\ll|\omega|/d\); Cauchy's estimate bounds its derivative there by \(O(|\omega|)\). The integration width \(O(1/\sqrt d)\) and Gaussian domination give the assertion. The lower-frequency contribution is conjugate. Hence the sign of the weighted centered sum is the sign of \(-\omega\), since \(\sin(\Im E_\pi)\to1\).
+
+For completeness the errors off the main saddle are small even in relation to the insertion. On the rectangle the centered insertion is bounded by \(C|\omega|(1/d+|z|)\) by (3). The horizontal kernel-expansion errors in the two-frequency lemma acquire at most \(O(|\omega|/d)\) after Gaussian integration: in \(\Re z\) their controlling Gaussian has width \(O(1/\sqrt d)\), center \(O(1/d)\), and \(|\Im z|\le2\pi/d\). Enlarging the \(o(1)\) in the strictly losing exponents absorbs polynomial factors in \(1/d\). The vertical sides and omitted coefficient tails in \textbf{both} polynomial rows contribute \(O(e^{-100/d} n^{-10})\) in units of the central term, by the choice of \(T\); for the tails use \(F(h)=-d h^2(1+o(1))/2\) there, the bounded real tilt, and the log-concavity of each row after inspecting its two cutoff terms. Their ratios for the new rows have the extra multiplier \(W(h)/W(h\mp1)=1+o(1)\) there by (3), since \(|\omega|T=o(1)\). For the shifted horizontal line outside the saddle's fixed \(1/d\)-neighborhood use the same linear bound on the insertion times its real Gaussian tail. These estimates also justify the uncentered endpoint counts above. Since \(|\omega|\) is bounded below by a negative power of \(n\), \(C_1\) and the exponent 10 may be enlarged if needed; in fact \(\lambda\gg 1/n^2,\ \tau\ge1/(n+1)\).
+
+If \(d\to d_*\in(0,\infty)\), the base weights tend for each fixed \(h\) to \(e^{-d_*h^2/2+bh}\). Their bilateral Laurent limit at \(b=0\) is positive on the unit circle by Poisson summation. At \(b=d_*\) it is a positive constant times \(e^{i\theta}\) times the same positive function. The two counts are \(k,k+1\), or \(k+1,k+2\) with the extra index for \(B\). The negative-axis limiting sum has its unique simple zero on this interval at \(b=d_*/2\), with negative derivative there, by the Jacobi triple product \[
+ \sum_{h\in\mathbb Z}q^{h^2}z^h
+   =\prod_{m\ge1}(1-q^{2m})(1+q^{2m-1}z)(1+q^{2m-1}/z),
+       \qquad q=e^{-d_*/2},\quad z=-e^b .
+\] The old tilt thus tends to \(d_*/2\). At its zero, subtract 1 and divide the insertion by \(\omega\) in (3); the resulting sum converges to this strictly negative derivative. The same tail bounds as above justify convergence: on \(|h|\le T\) the divided insertion is \(O(1+|h|)\) against a Gaussian majorant, and beyond \(T\) each unnormalized row tail is \(O(n^{-10})\).
+
+If \(d\to\infty\), instead scale the radius by \(R_{n,k+1}=a_{n,k}/a_{n,k+1}\), so that the positive-radius terms \(h=0,1\) coincide. On the endpoint circles of radii \(0.9R_{n,k+1},1.1R_{n,k+1}\) the two active terms determine counts \(k,k+1\) by monomial dominance, shifted up by one for \(B\). Indeed their neighbors are \(O(e^{-c d})\) of them by the curvature bound, also with the insertions by (3), and log-concavity bounds all subsequent ratios. The old radius divided by \(R_{n,k+1}\) tends to one by the same isolation. The insertion divided difference \((W(h)-W(0))/\omega\) tends to 1 at \(h=1\); its \(h=0\) term vanishes. Multiplication by the alternating sign gives limit \(-1\). On \(1<|h|\le T\) and at \(h=-1\) the divided differences are \(O(1+|h|)\) and the terms decay geometrically with ratio \(O(e^{-c d})\); beyond the cutoffs the true row tails are \(O(n^{-10})\). For this last bound the base log weight is at most \(-c d |h|(|h|-1)\) within the cutoff, by the real curvature estimate, and \(T\ge C_1\sqrt{L/d}+2\).
+
+In each of the three regimes the weighted sum at the old root has sign \(-\operatorname{sgn}\omega\) before restoring its index. The centered sum for \(A\) is positive at the lower endpoint and negative at the upper; its root \(k+1=i\) precedes the old one. For \(B\) the centered sum has the same endpoint signs but is positive at the old root, so its root \(k+2=i+1\) follows the old one. The endpoint counts guarantee uniqueness and identify these absolute indices. This proves the two desired inequalities for \(n+1\) and \(n+j\) along every subsequence, and completes (1).
+
+\section{Strict interlacing at every gap in a growing window above the logarithmic scale}\label{proof-logarithmic-window-interlacing}
+
+Source first recorded 2026-11-29. \href{https://github.com/F1Justin/MathLab/commit/6d9b586f38fb5fd82d17625da364fec206ce09b0}{Original revision}. Suppose \(L=\log n,\ j/L^{3/2}\to\infty,\ j=o(\sqrt n)\). Let \(x_{n,i}\) be the positive magnitudes of the negative roots of \(P_{n,j}\) in increasing order, keeping \(j\) fixed in the window of rows from \(n\) to \(n+j\). For all sufficiently large \(n\), \[
+       x_{n+l,i}<x_{n,i}<x_{n+l,i+1},\qquad 1\le l\le j ,
+\] with each inequality required whenever both its indices exist. More generally all pairs of rows in this window obey the same directed order. The \hyperref[proof-logarithmic-full-rows]{full-row theorem} supplies simple negative roots throughout this range.
+
+For \(i=O(nL/j^2)\), the assertion is the \hyperref[proof-lambert-inner-circles]{inner Lambert interlacing theorem}. We extend the \hyperref[proof-coefficient-row-shifts]{outer coefficient-insertion proof} to all sequences \(ij^2/(nL)\to\infty\) in the stated logarithmic range; its outer conclusion in fact holds for \(j=O(\sqrt n)\). Together the two alternatives cover every rank by subsequences. The intermediate row comparisons hold with the same \(j\) after displacing the row by at most \(j=o(n)\), so the result applies to all pairs.
+
+Use the notation \(C(m,k),H,\nu,\sigma^2\) and \(d=(j+\nu)^2/\sigma^2\) of the coefficient-insertion proof. In the region of strongly separated roots take the new residual cutoff \[
+                 m_a=\frac{j^2}{C_0 L(1+\log j)}
+\] with fixed sufficiently large \(C_0\). Then \(m_a/j\to\infty\), since \(j/(L(1+\log j))\to\infty\). For residual \(m'=n-ij\le2m_a\), the Bell saddle on each of the three neighboring steps is at most \(O(1+\log j)\). The triangular integral of the curvature is therefore \(\gg j^2/[(m'+4j)(1+\log j)]\), which exceeds \(40L\) if \(C_0\) is sufficiently large. The entropy comparison costs only \(4L\), so the independent brackets of relative width \(8n^{-30}\) hold exactly as before, including at the last index. In the row-ratio comparison using \(J(M,K)=C(M+1,K)/C(M,K)\), use \(w=1+\log(2+m'+j)\ll1+\log j\) in place of \(L\). At \(M\in[m'+\lfloor j/2\rfloor,m'+j]\), Gaussian insertion gives relative error \(O(w/\sigma^2)\), and displacement of the radius costs \(\gg j/[(m'+j)w]\). The latter dominates since \(j/w^2\to\infty\). For this real-saddle estimate the unmarked complementary-arc loss \(\gg M/w^2\) absorbs any fixed power of \(M\), by \(M\ge j/3\to\infty\) and \(w=O(1+\log M)\). The other row ratio is unchanged and exceeds \(1+1/i\). Both true ratio gaps exceed the root-bracket errors.
+
+On the remaining indices \(k=i-1,\ m=n-jk\ge m_a\), put \(w=1+\log(2+m)\). Take the extended half-integer cutoff \(T=30/d+C_1\sqrt{L/d}+O(1)\) with the final bounded term at least 3. In addition to \(kd\to\infty\) one has \[
+ \begin{split}
+  &T=o(k),\qquad jT/m=o(1),\qquad wj T/\sigma^2=o(1),\\
+  &m/w^2\gg L+1/d\quad\text{with ratio tending to infinity}.     \end{split}\tag{1}
+\] For the last line use \(1/d\ll mw/j^2\) and \(j^2/w^3\to\infty\). At \(m=m_a,\ m_a/[(1+\log(2+m_a))^2 L]\gg j^2/[L^2(1+\log j)^3]\to\infty\), and \(m/(1+\log(2+m))^2\) eventually increases. Similarly \[
+ \frac{w jT}{\sigma^2}\ll w/j+wj/m+w\sqrt{L/m}=o(1),\qquad
+ \frac{jT}{m}\ll w/j+j/m+\sqrt{w L/m}=o(1).
+\] For \(wj/m\) the extreme is at \(m_a\) and is \(O(L(1+\log j)^2/j)=o(1)\). To verify \(T=o(k)\), if \(m\ge n/2\) then \(k\nu=O(nL/j^2)=o(n)\), the Bell mean is of order \(n\), and \(\sigma^2\asymp nL\). Thus \(dL=O(j^2/n)=O(1)\), so \(T=O(1/d)=o(k)\). If \(m<n/2\), then \(k\asymp n/j\), \(kd\gg j/L\to\infty\), and \(\sqrt{L/d}/k\ll L/\sqrt n\). This proves (1).
+
+Use the \hyperref[proof-logarithmic-outer-circles]{central angular interpolation} on a fixed sufficiently large multiple of the disk \(T+2\pi/d\). Its complex saddle contractions, uniform Gaussian estimates, and Cauchy curvature bounds require \(wjT/\sigma^2=o(1)\) and \(jT/m=o(1)\), just proved. In particular after subtracting its real central normalizing constant the logarithmic Gaussian prefactor is uniformly \(o(1)\) on the larger disk. Its second derivative on the smaller disk is \(o(T^{-2})=o(d)\). The curvature from the factorial is \(O(1/k)=o(d)\), and relative variation of the main saddle curvature is \(o(1)\). Use only the central arc throughout the complex construction. The absolute errors when replacing true coefficients at supported integer offsets by this interpolation, \textbf{relative to each corresponding true coefficient}, are \(\exp[-\Omega(m/w^2)]\). The same bound applies to both row insertions, which are normalized integrals with additional multipliers \(e^{-i\theta}\) or \(H(s(h)e^{i\theta})/H(s(h))\). On the positive real saddle these multipliers are bounded in modulus by one, and the central integrals with multipliers have nonvanishing normalized main terms. The angular loss from the Bell and \(H\) factors together is \(\gg m/w^2\) outside the central arc uniformly, as in the cited construction.
+
+The local moment cancellation in the \hyperref[proof-coefficient-row-shifts]{two-insertion proof} uses the angular third cumulant \(O(w\sigma^2)\) on the central arc. Hence the analytic ratios \(A(h),B(h)\) still satisfy its (3), with the normalized angular errors divided by the respective slopes \(O(w/j)=o(1)\). At exact integer offsets they now match their true row ratios with relative error \(\exp[-\Omega(m/w^2)]\). Both slopes are at least \(c n^{-2}\). By (1), for every fixed \(B_0,C>0\) these interpolation and insertion errors are \(o(n^{-C}\exp[-B_0/d])\), uniformly. Consequently they remain negligible after subtraction of the real central multiplier, division by either row-insertion slope, and the full complex exponential loss \(\exp[-(\pi^2/2+o(1))/d]\). More explicitly, when \(d\to0\), the sum of the positive base weights up to the cutoff is \(O((1+d^{-1})\exp[(\beta^2/2+o(1))/d])\) at its real tilt \(\beta=o(1)\). Interior real-curvature bounds give this estimate by completion of the square and Gaussian summation, independently of the size of \(T\). For \(d\to d_*>0\) this sum is bounded at the tilts in use. For \(d\to\infty\) it is bounded at the two-active-coefficient radius. Thus the same negligible comparison holds in every curvature regime.
+
+At the genuine tails \(T\) the quadratic loss is \(\gg1/d+C_1^2 L\), and the adjacent true-coefficient ratios retain the geometric bounds, using the integer errors above and log-concavity. The half-integer contour uses only the holomorphic central interpolation, so the weighted saddle and the two-frequency estimates in the two-insertion proof apply with the same endpoint ranks. Its three limits \(d\to0,\ d\to d_*\in(0,\infty),\ d\to\infty\) give respectively the sine, the derivative of the bilateral Gaussian sum, and the pair of adjacent terms with their directed signs. Therefore the same proof places rank \(i\) in the \(n+1\) row before the old root and rank \(i+1\) in the \(n+j\) row after it. Chaining the first inequality supplies each intermediate lag, with the endpoint brackets already covering the last rank.
+
+\section{Late failing rows for each large block threshold}\label{proof-late-failing-rows}
+
+Source first recorded 2026-11-29. \href{https://github.com/F1Justin/MathLab/commit/185679a9725cfd8dae00883030cae6c8a4de9b9f}{Original revision}. Let \(n_{\rm last}(j)\) be the largest \(n\) such that the ordinary set-partition polynomial counting blocks of size at least \(j\) has a nonreal root. For every sufficiently large \(j\) such rows exist and their set is finite by the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/fixed_threshold_rows.md}{fixed-threshold eventual theorem}. Then \[
+ \liminf_{j\to\infty}
+ \left(\frac{\log n_{\rm last}(j)}j-\log j-\log\log j\right)
+                      \ \ge\ 1-\log(4\pi^2).                        \tag{1}
+\] We construct a failing row for each \(j\) by using the small-block saddle from the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/sublogarithmic_alias.md}{sublogarithmic counterexample}. Its marked term now loses a power of \(j\) on the first two off-center periods. Increasing the marking radius recovers those periods while the stationary-point displacement stays controlled.
+
+\subsection{Choosing the row and radius}\label{choosing-the-row-and-radius}
+
+Fix \(0<\beta<1/(4\pi^2)\), put \(p=j-1,\ \ell=\lfloor\beta j\log j\rfloor,\ \rho_0=p(\ell+51/100)\). Let \(A(z)=\sum_{h=1}^p z^h/h!\), \(B(z)=e^z-1-A(z)\), choose \(n\) to be a nearest integer to \(\rho_0 A'(\rho_0)\), and let \(\rho A'(\rho)=n\) exactly. The logarithmic derivative of \(zA'(z)\) in \(\log z\) is at least one by positivity of its coefficients, so \(\log(\rho/\rho_0)=O(1/n)\).
+
+Let \(\mu=A(\rho)\) and give \(X\in[1,p]\cap\mathbb Z\) weights \(\rho^h/h!\). Normalize to a probability distribution and let \(m=\mathbb EX=n/\mu,\ V=\operatorname{Var}X\). Write \(\kappa=\rho/m,\ t=\rho/m^2,\ Q=\mu V/m^2,\ \epsilon=\sqrt{Q/\mu}\). The deficit \(p-X\) has outward successive probability ratios \((p-h)/\rho\le q=p/\rho\to0\), with first ratio exactly \(q\). Thus \(p-m=q+O(q^2)\), \(V=q+O(q^2)\), and \(\mathbb E[|X-m|^3 e^{|X-m|}]=O(q)\), by a geometric sum. In particular \[
+ m=p+O(1/\kappa),\quad \kappa=\ell+51/100+O(1/j),\quad
+ t=\beta\log j+o(1),\quad
+ \epsilon\asymp 1/(j\sqrt\kappa).
+\] For \(t\), use \((\ell+51/100)/(j-1)=\beta\log j+O((1+\log j)/j)\). The tilted series \(zA'(z)\) at \(\rho\) equals its top term times \(1+O(q)\), hence Stirling gives \[
+ \frac{\log n}{j}
+   =1+\log(\rho/p)+O(\log j/j)
+   =\log j+\log\log j+1+\log\beta+o(1).                            \tag{2}
+\] In particular \(\log(\mu m)=o(Q)\) and \(Q\to\infty\).
+
+Choose \(K=40e^{2\pi^2t}\). Then \[
+        K\kappa\epsilon=O(K\sqrt\kappa/j)=o(1),                  \tag{3}
+\] since its square is \(O_\beta(j^{4\pi^2\beta-1}\log j)\). Take \(x=KQ/B(\rho)>0\). At \(x e^{i\omega}\) the exponential formula, in the coordinate \(z=\rho e^{w/m}\), gives a common positive multiple of the integral of \(\exp S(w)\,dw/i\) on \(w=i[-\pi m,\pi m]\), with \[
+ S(w)=A(\rho e^{w/m})-\mu-\mu w+
+                KQ e^{i\omega} B(\rho e^{w/m})/B(\rho).
+\]
+
+\subsection{The unmarked and marked periods}\label{the-unmarked-and-marked-periods}
+
+Uniformly on bounded complex \(w\)-disks, the centered third moment gives \[
+ A(\rho e^{w/m})=\mu e^w+Q\,w^2e^w/2+O(Q/m),                    \tag{4}
+\] also with derivatives on smaller disks. The tail \(B\) has a different period. For any real \(|y|\le\pi m\), \[
+ \frac{B(\rho e^{iy/m})}{B(\rho)}
+     =\exp\{\rho(e^{iy/m}-1)\}+O(e^{-\rho/2}),                     \tag{5}
+\] since \(A(\rho)+1\le e^{\rho/2}/4\) eventually by (2), and \(|A(\rho e^{iy/m})|\le\mu\). Its \(y\)-derivative has modulus at most \(2\kappa\): use positivity of the coefficients to bound the modulus of the derivative by \(\rho e^\rho/(m B(\rho))\).
+
+Set \(w_h=2\pi i h\). For each bounded integer \(h\), \[
+ \rho(e^{w_h/m}-1)=2\pi i h\kappa-2\pi^2 h^2 t+
+                         O_h(t/m) .
+\] At \(h=\pm1\), the normalized mark \(K B(\rho e^{w_h/m})/B(\rho)\) therefore tends to \(40 e^{2\pi i h(51/100)}\); at \(|h|\ge2\) fixed it tends to zero, while at \(h=0\) it equals \(K\). With \(\omega_1=\pi/2,\ \omega_2=3\pi/4\), the corresponding nominal real heights \(\Re S(w_h)/Q\) have the following limits. The zero mode has height 0 at the first angle and tends to \(-\infty\) at the second. The \(|h|=1\) modes give \[
+             -2\pi^2+40\cos(\omega+2\pi h(51/100)).
+\] Both are negative at \(\omega_1\). At \(\omega_2\) the \(h=1\) height exceeds 8 and is strictly higher than the \(h=-1\) height, as in the \href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/partitions/logarithmic_alias_counterexample.md}{two-angle comparison}. For each fixed \(|h|\ge2\) the height tends to \(-2\pi^2h^2\).
+
+These heights control the full integral from above. On \(|y|\ge20\), \(|y|\le\pi m\), (5) bounds the marked contribution divided by \(Q\) by \[
+  K\{\exp[-\rho(1-\cos(20/m))]+O(e^{-\rho/2})\}=o(1),
+\] since \(\rho(1-\cos(20/m))=(200+o(1))t\). The two top masses of \(X\) have product \((1+o(1))V\), so the characteristic-function loss argument of the sublogarithmic proof costs at least \((200+o(1))Q\) on this region. On \(|y|\le20\), let \(y_h=2\pi h\) be the nearest such point and \(s=y-y_h\). The leading real term from (4) costs at least \(c_1\mu s^2\) for \(|s|\le\pi\). The subleading term differs from its center value by \(O(Q|s|+Q/m)\), and the marked variation costs at most \(2KQ\kappa |s|\) by (5) and its stated derivative bound. Hence uniformly in each cell, \[
+ \frac{\Re S(iy)-\Re S(w_h)}{Q}
+     \le -c_1(s/\epsilon)^2+O((1+K\kappa)\epsilon |s|/\epsilon)+O(1/m).
+                                                                    \tag{6}
+\] By (3) its right side has supremum \(o(1)\), and is at most \(-c_2 T^2\) when \(|s|\ge T\epsilon\) for any sufficiently large fixed \(T\). This proves the upper bound at the first angle and isolates the \(h=1\) window at the second.
+
+\subsection{The surviving local integral}\label{the-surviving-local-integral}
+
+On \(w=w_1+\epsilon z,\ |z|\le 2T\) complex, the unmarked action difference from its center divided by \(Q\) tends uniformly to \(z^2/2\). Indeed the leading term in (4) contributes \((e^{\epsilon z}-1-\epsilon z)/\epsilon^2\), and its bounded subleading derivative contributes \(O(\epsilon)\). For the mark the difference costs \(O_T(K\kappa\epsilon)=o(1)\) in these units. To check this bound on complex disks, differentiate the positive large-block series and bound the derivative modulus at \(w_1+\epsilon z\) by \[
+ \frac{\rho e^{2T\epsilon/m}\exp(\rho e^{2T\epsilon/m})}{m B(\rho)}
+           =O_T(\kappa),
+\] since \(\kappa\epsilon\to0\). The normalized action difference thus converges to \(z^2/2\), with derivatives on smaller disks. It has an exact stationary point \(z_*=o(1)\) by analytic inversion. Move the local vertical segment from \(\Re z=0\) to \(\Re z_*\), joining it horizontally at heights \(\pm T\). Both connectors have a strict loss of order \(T^2Q\). On the new line the real curvature is uniformly negative and the third derivative of the normalized action is bounded. Gaussian integration yields the local modulus \[
+   \epsilon Q^{-1/2}\exp\{\Re S(w_1)+o(Q)\}
+\] up to bounded positive factors. Its logarithmic prefactor is \(o(Q)\) by (2). The other cells and the rest of the winning cell lose a fixed multiple of \(Q\) by (6). The second-angle log modulus therefore exceeds the first by at least \(7Q\) for all sufficiently large \(j\). A polynomial having all its zeros real and negative has decreasing angular modulus on every centered circle in the upper half-plane; the positive coefficients of \(P_{n,j}\) force any real root to be negative. Thus \(n\) is a failing row. Equation (2), followed by \(\beta\uparrow1/(4\pi^2)\), proves (1).
+
+\end{document}

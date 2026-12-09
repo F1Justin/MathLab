@@ -1,0 +1,3 @@
+Pointwise mixed moments, order exclusions and the 68-point constraint verified.
+PASS: second mixed-moment ingredients and q=73,79,83 bounds
+PASS: q=73 integer point types, first and second moments, occupancy budgets

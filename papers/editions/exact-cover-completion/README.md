@@ -7,3 +7,5 @@ The one-prime lift and its minimum obstruction are the main results. The base tw
 Run `python3 verify_completion.py` and `python3 verify-exact-cover-obstruction.py`. With Lean 4.35.0, run `lean CompletionCertificate.lean` to check the finite obstruction. The two-layer lifting and compression are justified in the paper.
 
 [Korec’s account of the pqr classification](https://www.dml.cz/manakin/handle/10338.dmlcz/106311) · [Lam–Leung on vanishing sums](https://arxiv.org/abs/math/9511209) · [Citation metadata](CITATION.cff)
+
+Version 1.0.1 records Korec's Theorem 1(iii) as the source of the base classification and Theorem 2(2.5) as the source of the two-block minimum. The one-prime lift and the staircase results keep their earlier proof.

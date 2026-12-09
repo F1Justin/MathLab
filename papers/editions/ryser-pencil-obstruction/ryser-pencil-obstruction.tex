@@ -1,0 +1,336 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,booktabs}
+\usepackage[a4paper,hmargin=26mm,vmargin=22mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\ind}{\mathbf 1}
+\title{Finite-order pencil obstructions for a balanced Ryser construction}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{9 December 2026}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We give necessary finite-order conditions for the affine
+split-and-merge template of a construction of balanced counterexamples
+to Ryser's covering conjecture. The order is at least \(64\), at
+least \(73\) for odd prime powers, and at least \(89\) for prime
+orders when an affine point lies on six or more deleted lines.
+Two mixed incidence inequalities constrain the remaining prime orders
+\(73,79,83\). At \(73\) an explicit integer point-type distribution
+satisfies the aggregate moments, identifying a limit of these counts.
+\end{abstract}
+
+\section{The two deletion families}
+
+The deterministic reduction in \cite[Proposition 2.1]{openai}
+uses the affine plane over \(\mathbb F_q\), where \(q\ge4\) is a
+prime power. It splits two lines per direction and merges a pair
+of different lines in the same direction. If the input meets the
+hypotheses of that proposition, the resulting balanced hypergraph has
+rank \(q+1\) and covering number \(q+1\). The existence theorem in
+\cite{openai} gives inputs at all sufficiently large prime orders.
+The companion construction \cite{companion} uses different hypotheses.
+The finite bounds below concern the specified deterministic input.
+
+Let \(S\) be the two split lines per direction, let \(C\) be the family
+with one designated constituent \(M_g^1\) of the merged pair in each
+direction \(g\), and put \(D=S\cup C\). Let \(R\) consist of points
+on no line of \(S\) and \(R_0\) of points on no line of \(D\). We use
+the following features of the input in \cite{openai}.
+
+\begin{enumerate}
+\item Each split line has four designated points on no other split
+      line.
+\item For a common \(0<u<q\), each line outside \(D\) contains
+      at least \(u\) points of \(R_0\) and each line of \(C\) contains
+      at least \(u\) points of \(R\).
+\item Any set of at most \(q\) lines outside \(D\) covering \(R_0\)
+      has at least \(q-u/4\) lines in a single projective pencil.
+\end{enumerate}
+
+Here \(u=\rho q\) in \cite{openai}. At each point \(x\), write
+\(a(x)\) and \(c(x)\) for its multiplicities in \(S\) and \(C\). Write
+\(r=\max_x(a(x)+c(x))\), \(Q=q+1\), \(h=\lceil u\rceil\),
+\(Z=|R_0|\), and \(T=|R\setminus R_0|\).
+
+\begin{theorem}\label{thm:orders}
+Under conditions 1--3, \(q\ge64\) and \(q\ge73\) when \(q\) is odd.
+For prime \(q\) and \(r\ge6\), \(q\ge89\). At \(q=73\), one has
+\(r=5,\ u=16\), and at least \(68\) points have \(a=0,\ c=5\).
+\end{theorem}
+
+\section{Incidence and occupancy}
+
+Choose \(d\) lines per direction in an affine plane of order \(q\),
+where \(1\le d<q\). For the multiplicity \(t(x)\) and counts
+\(n_i(t)=\#\{x:t(x)=i\}\), counting incidences and ordered
+intersections gives
+\[
+ \sum_x t(x)=dqQ,\qquad
+ \sum_x t(x)(t(x)-1)=d^2qQ,\qquad
+ \sum_x t(x)(t(x)-d-1)=0.
+\]
+The last identity implies \(\max t\ge d+1\). If \(\max t=d+1\),
+the only possible positive multiplicity is \(d+1\). An unchosen
+line meets \(dq\) chosen lines counted with multiplicity, so
+\(d+1\mid dq\) and \(d+1\mid q\). Thus \(\max t\ge d+2\) if
+\(d+1\nmid q\). Also \((t-d-1)(t-d-2)\) is nonnegative at every
+integer. Its sum gives
+\[
+ (d+1)(d+2)n_0(t)+d(d+1)n_1(t)\le(d+2)q(q-d).
+\]
+With \(d=2,\ t=a\) and \(n_i=n_i(a)\), condition 1 gives
+\(n_1\ge8Q\). Consequently
+\begin{equation}\label{eq:split}
+ Z+T=|R|\le U,\qquad U=\frac{q^2-14q-12}{3}.
+\end{equation}
+
+At a point \(x\) with \(a(x)+c(x)>0\), every point of \(R_0\)
+lies on one of the \(Q-a(x)-c(x)\) nondeleted lines of the pencil
+at \(x\). This is a cover by at most \(q\) lines, and condition 3
+forces its total size to be at least \(q-u/4\). Applying this at a
+point of multiplicity \(r\) gives \(u\ge4(r-1)\). Use the previous
+count with \(d=3,\ t=a+c\) to get \(r\ge4\), and \(r\ge5\) when
+\(4\nmid q\).
+
+In one parallel class the \(q-3\) nondeleted lines partition \(R_0\),
+so \(Z\ge h(q-3)\). The \(Q\) constituent lines of \(C\) meet \(R\)
+in at least \(hQ\) incidences, all in \(R\setminus R_0\) with
+\(c\le r\). In particular,
+\begin{equation}\label{eq:occupied}
+ Z\ge h(q-3),\qquad T\ge \frac{hQ}{r},\qquad
+ U\ge u(q-3)+\frac{uQ}{1+u/4}.
+\end{equation}
+The last right side is increasing in \(u\). For \(u\ge12,16,20\),
+respectively, the last inequality implies
+\[
+ q^2-59q+87\ge0,\qquad
+ 5q^2-358q+612\ge0,\qquad q^2-84q+158\ge0 .
+\]
+Their respective larger roots lie strictly between \(57\) and \(58\),
+\(69\) and \(70\), and \(82\) and \(83\), and all smaller roots are
+below \(4\). Thus \(q\ge58\) in general, \(q\ge70\) when \(4\nmid q\),
+and \(q\ge83\) when \(r\ge6\). An even prime power at least \(58\)
+is at least \(64\).
+
+At any point of deleted multiplicity \(s=a+c>0\), the pencil
+partitions \(R_0\) into \(Q-s\) nondeleted lines. If
+\(m_\ell=|\ell\cap R_0|\), then
+\begin{equation}\label{eq:pencil}
+ \sum_{\ell\ni x,\ \ell\notin D}(m_\ell-h)=Z-h(Q-s).
+\end{equation}
+In particular, \(s\le2\) at some point with \(s>0\) implies
+\(Z\ge h(q-1)\).
+
+\section{Mixed moments and the first orders}
+
+Write \(P_{ij}=\#\{x:a(x)=i,\ c(x)=j\}\) and
+\(I_i=\sum_{x:a(x)=i}c(x)\).
+The mixed incidence count \(\sum_x a(x)c(x)=2qQ\) follows
+by counting intersections of a split and a constituent line in
+different directions.
+
+\begin{lemma}\label{lem:low}
+If \(r=5\) or \(6\), then
+\[
+ 4P_{10}+2P_{11}+P_{20}
+ \ \ge\ 3hQ+\frac{12-r}{2}n_1+\frac{6-r}{2}n_2-qQ .
+\]
+In particular, there is a point on a split line with deleted
+multiplicity at most two if \(3h+28>q\) when \(r=5\), or
+\(3h+24>q\) when \(r=6\).
+\end{lemma}
+\begin{proof}
+The mixed moment and \(\sum_x c(x)=qQ\) give
+\[
+ qQ=3I_0+2I_1+I_2-\sum_{i\ge4}(i-3)I_i .
+\]
+For \(i\ge4\), \(c\le r-i\le (r-4)i/4\) at \(a=i\).
+By the identity \(\sum_x a(x)(a(x)-3)=0\),
+the last sum is at most \((r-4)(n_1+n_2)/2\).
+Use \(I_0\ge hQ,\ 2I_1\ge4n_1-4P_{10}-2P_{11}\),
+and \(I_2\ge n_2-P_{20}\). The lower bound \(n_1\ge8Q\)
+now gives the claimed sufficient criteria.
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:orders}]
+If \(r\ge6\), then \(q\ge83\) by \eqref{eq:occupied}. At \(q=83\)
+one has \(U=1905\). The case \(r\ge7\) implies
+\(Z\ge24(83-3)=1920\). For \(r=6\) there is a low positive pencil
+by Lemma~\ref{lem:low}, so \(Z+T\ge20(82)+20(84)/6=1920\).
+Both contradict \eqref{eq:split}. Thus the prime order in this
+branch is at least \(89\).
+
+For odd prime powers \(q\ge70\), the only candidate less than \(73\)
+is \(71\). It must have \(r=5\). The lemma gives a low pencil, and
+\eqref{eq:pencil} then gives \(Z+T\ge16(70)+16(72)/5>1345=U\).
+At \(q=73\), we also have \(r=5\), and
+\(h\ge17\) would give \(Z+T\ge17(70)+17(74)/5>U\).
+Thus \(h=u=16\). The low pencil at \(73\) gives \(Z\ge1152\),
+leaving \(T\le\lfloor U\rfloor-1152=279\). At \(a=0,c>0\),
+one has \(c\le4+\ind_{\{c=5\}}\), so
+\(P_{05}\ge I_0-4T\ge16(74)-4(279)=68\).
+\end{proof}
+
+\section{A second moment inequality}
+
+For \(r=5\), put \(\delta=U-Z-T\ge0\).
+\begin{lemma}\label{lem:upper}
+For \(r=5\) the exact split defect and an upper bound on \(Z\) are
+\[
+ 6\delta=3(n_1-8Q)+n_2+n_5,\qquad
+ 60Z+40\delta\le52U-16hQ-8q+3qQ.
+\]
+\end{lemma}
+\begin{proof}
+The first identity comes from evaluating \((a-3)(a-4)\)
+for \(a=0,\ldots,5\). For \(a=0,c>0\),
+\(c(c-1)\ge8c-20\) by the integer inequality
+\((c-4)(c-5)\ge0\). At \(a>0\) one has
+\[
+ c(c-1)\ge\tfrac23(4-a)(c-1)-\tfrac23\ind_{\{a=5\}}.
+\]
+For \(1\le a\le4\) the coefficient \(\tfrac23(4-a)\) lies
+in \([0,2]\), and the inequality follows in the cases \(c=0,1\)
+and \(c\ge2\). If \(a=5\), \(c=0\) and equality holds.
+Summing, using \(\sum_x c(x)(c(x)-1)=qQ\), we obtain
+\[
+ qQ\ge8I_0-20T+\tfrac83(q+|R|-I_0)-\tfrac23n_5.
+\]
+Here the mixed moment was used to evaluate
+\(\sum_{a>0}(4-a)(c-1)=4(q+|R|-I_0)\).
+Substitute \(I_0\ge hQ\), \(n_5\le6\delta\) and
+\(|R|=U-\delta\) to conclude.
+\end{proof}
+
+\begin{theorem}\label{thm:small}
+Under conditions 1--3, the prime orders \(73,79,83\) satisfy
+the following restrictions.
+\begin{enumerate}
+\item At \(q=73\), \(1152\le Z\le1185\) and
+\(4P_{10}+2P_{11}+P_{20}\ge222\).
+If there is a point of deleted multiplicity one, \(P_{05}\ge132\)
+and at least \(56\) of its nondeleted lines meet \(R_0\) in exactly
+\(16\) points. If there is no such point, at least \(111\) points
+on split lines have deleted multiplicity two, and each of their
+pencils has at least \(39\) nondeleted lines meeting \(R_0\) in
+exactly \(16\) points.
+\item At \(q=79\), \(16\le u\le17\).
+\item At \(q=83\), \(16\le u\le19\). If \(h=19\), then
+\(1558\le Z\le1562\), \(\delta\le37/5\),
+and \(P_{05}\ge208\). At least \(84\) points on split lines have
+deleted multiplicity two, and each of their pencils has at least
+\(78\) nondeleted lines meeting \(R_0\) in exactly \(19\) points.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+Theorem~\ref{thm:orders} forces \(r=5\) in all three cases.
+At \(73\), \(h=16\). Lemma~\ref{lem:upper} gives \(Z\le1185\),
+and Lemma~\ref{lem:low} gives the bound \(222\).
+At a point of multiplicity one the pencil bound is \(Z\ge1168\).
+Then \(P_{05}\ge16(74)-4(1431-1168)=132\).
+The total surplus in \eqref{eq:pencil} is at most \(17\), so at
+least \(73-17=56\) of the nondeleted lines have occupancy \(16\).
+If multiplicity one never occurs, \(P_{10}=0\).
+The lower bound \(222\) then requires at least \(111\)
+split points counted in \(P_{11}+P_{20}\). In each pencil
+there are \(72\) nondeleted lines and surplus at most
+\(1185-16(72)=33\), proving the bound \(39\).
+
+At \(79\), if \(h\ge18\) then Lemma~\ref{lem:low} supplies a
+low pencil giving \(Z\ge18(78)=1404\).
+Lemma~\ref{lem:upper} gives \(Z<1402\), a contradiction.
+At \(83\), \(h\ge20\) would give
+\(Z+T\ge20(80)+20(84)/5>U=1905\).
+If \(h=19\), Lemmas~\ref{lem:low} and~\ref{lem:upper} give
+\(Z\ge19(82)=1558\) and \(60Z+40\delta\le93776\).
+This gives the stated upper bounds and rules out a pencil of
+multiplicity one, which would require \(Z\ge19(83)\).
+With \(P_{10}=0\) the lower bound in Lemma~\ref{lem:low} is
+\(168\), so \(P_{11}+P_{20}\ge84\).
+Each such pencil has \(82\) nondeleted lines with total surplus
+at most \(1562-1558=4\). Finally,
+\(P_{05}\ge19(84)-4(1905-1558)=208\).
+\end{proof}
+
+The defect identity in Lemma~\ref{lem:upper} gives
+\(3(n_1-8Q)+n_2+n_5\le44\) at \(q=83,\ h=19\).
+At \(q=73\), if \(B\) denotes the maximum multiplicity in the
+union of both constituent families, then \(B\ge5\) because
+\(P_{05}\ge68\). The additional assumption \(u>2(1+B)\)
+of \cite[Proposition 2.1]{openai}, with \(u=16\),
+restricts this maximum to \(B=5\) or \(6\).
+
+\section{An integer point-type table at order 73}
+
+The aggregate moment constraints have an integer solution at
+\(q=73\), even when the other constituent in each merged pair is
+counted. Write \(b\) for its point multiplicity.
+In the table the last column gives the initial number of points labeled
+\(b=2\) in each cell, with all other points initially labeled \(b=0\).
+\[
+ \begin{array}{@{}crr@{}}
+ \toprule
+ (a,c)&P_{ac}&\#(b=2)\text{ initially}\\
+ \midrule
+ (0,0)&1156&611\\
+ (0,4)&176&140\\
+ (0,5)&96&0\\
+ (1,1)&194&194\\
+ (1,2)&398&102\\
+ (2,1)&22&11\\
+ (3,0)&213&60\\
+ (3,1)&2480&1204\\
+ (3,2)&287&224\\
+ (4,0)&155&75\\
+ (4,1)&152&80\\
+ \bottomrule
+ \end{array}
+\]
+In cell \((3,1)\), replace \(200\) disjoint groups with
+\(b\)-labels \((0,2,2,2)\) by groups with labels \((1,1,1,3)\).
+Each replacement preserves the first and second factorial moments
+of \(b\), and its mixed moments with \(a\) and \(c\).
+
+The table has \(q^2=5329\) points. In units of \(qQ=5402\) its
+first moments of \((a,c,b)\) are \((2,1,1)\), its second factorial
+moments are \((4,1,1)\), and its mixed moments of \((ac,ab,cb)\)
+are \((2,2,1)\). The \(8Q\) points of multiplicity \(a=1\) all
+have \(b+c\ge2\). Every point has \(a+c\le5\) and \(b+c\le6\),
+which is compatible with \(u=16>2(1+6)\).
+The occupancy sums are \(\sum_{a=0}c=1184\) and
+\(\sum_{a=c=0}b=1222\), both at least \(16Q\).
+Every positive \(a+c\) is at least two, so the scalar pencil
+bound \(Z\ge16(Q-a-c)\) holds with \(Z=1156\).
+An actual plane realization would require simultaneous
+line profiles, valid split tuples and full cover concentration.
+The table certifies feasibility of the recorded aggregate
+conditions only.
+
+\paragraph{Provenance and reproduction.}
+The \href{https://github.com/F1Justin/MathLab/blob/0bb42c87cec09f355def3d17648d9e587baf16a5/research/phase-three/ryser.md}{29 November 2026 MathLab note}
+contains the first order obstruction and first mixed moment.
+An archived AI review from the same date also gives the second
+inequality and point-type table, recovered here after rederivation.
+The accompanying programs use exact rational arithmetic for the
+finite endpoint checks and independently sum the point types.
+The original hypergraph construction is due to \cite{openai,companion}.
+Chengyi Fang initiated, funded and directed this project and is
+the contact for corrections. AI systems developed and checked the
+arguments in separate contexts and prepared the manuscript.
+The project sponsor has not independently checked the proofs.
+
+\begin{thebibliography}{9}
+\small\raggedright
+\bibitem{openai} OpenAI,
+Balanced counterexamples to Ryser's conjecture at prime orders
+(2026), \href{https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026/paper.pdf}{fixed manuscript},
+Proposition 2.1 and Appendix A.
+\bibitem{companion} OpenAI,
+A counterexample to Ryser's covering conjecture (2026),
+\href{https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/162.md}{article and formalization scope}.
+\end{thebibliography}
+\end{document}

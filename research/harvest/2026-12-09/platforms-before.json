@@ -1,0 +1,3614 @@
+{
+  "checked_at": "2026-12-09T09:18:37+08:00",
+  "method": "Anonymous HTTPS GET, file manifest verification and selected byte-level checks",
+  "github_query": {
+    "http": 200,
+    "url": "https://api.github.com/repos/F1Justin/MathLab/releases?per_page=100",
+    "type": "application/json; charset=utf-8",
+    "length": null
+  },
+  "github_releases": {
+    "wt-width-v2.0.0": {
+      "id": 467645409,
+      "tag_name": "wt-width-v2.0.0",
+      "name": "The even ramp factor in the Sidon window–table problem",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/wt-width-v2.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-12-03T11:30:05Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/wt-width-v2.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/wt-width-v2.0.0",
+      "assets": {
+        "canonical-ramp-reproduction.zip": {
+          "id": 826891245,
+          "size": 13587319,
+          "state": "uploaded",
+          "digest": "sha256:930a5b6f7e7b4fdb5419b897d1c30e9abff527e663588a8343324fa20bfbfeae",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/wt-width-v2.0.0/canonical-ramp-reproduction.zip"
+        },
+        "canonical-ramp-source.zip": {
+          "id": 826891267,
+          "size": 200622,
+          "state": "uploaded",
+          "digest": "sha256:332265ade663f1a1dd1230a10533351e91c3b1dffa5792d8b077411d6320dbd6",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/wt-width-v2.0.0/canonical-ramp-source.zip"
+        },
+        "canonical-ramp.pdf": {
+          "id": 826891242,
+          "size": 1334440,
+          "state": "uploaded",
+          "digest": "sha256:8c55c5860f1a54a71128111d023e08274cb2181af9143727dc588ae201640535",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/wt-width-v2.0.0/canonical-ramp.pdf"
+        },
+        "citation.bib": {
+          "id": 826891241,
+          "size": 256,
+          "state": "uploaded",
+          "digest": "sha256:db96be51780d31f8a8d6a041c1cbf2b21de521dfde9ba03f0c7f2f8fdd6e949c",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/wt-width-v2.0.0/citation.bib"
+        },
+        "SHA256SUMS": {
+          "id": 826891240,
+          "size": 354,
+          "state": "uploaded",
+          "digest": "sha256:033941c71fd50ebb3a1839c56f60b1a58829d70d69508317592c55078a457e5f",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/wt-width-v2.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "schubert-jacobi-v2.0.0": {
+      "id": 467646333,
+      "tag_name": "schubert-jacobi-v2.0.0",
+      "name": "Weighted Schubert matroid Z-polynomials with one or two long columns",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/schubert-jacobi-v2.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-12-03T11:30:45Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/schubert-jacobi-v2.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/schubert-jacobi-v2.0.0",
+      "assets": {
+        "citation.bib": {
+          "id": 826894309,
+          "size": 276,
+          "state": "uploaded",
+          "digest": "sha256:75b32fcc99d3dfced28d3864603f7b51a822520b5de32587f11ccafed2e56d77",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/schubert-jacobi-v2.0.0/citation.bib"
+        },
+        "schubert-jacobi-reproduction.zip": {
+          "id": 826894351,
+          "size": 13587319,
+          "state": "uploaded",
+          "digest": "sha256:930a5b6f7e7b4fdb5419b897d1c30e9abff527e663588a8343324fa20bfbfeae",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/schubert-jacobi-v2.0.0/schubert-jacobi-reproduction.zip"
+        },
+        "schubert-jacobi-source.zip": {
+          "id": 826894310,
+          "size": 19372,
+          "state": "uploaded",
+          "digest": "sha256:d10d99df92d948a45aef49ed1968595d3625c19bb550537b4b38b4e9c1478ca1",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/schubert-jacobi-v2.0.0/schubert-jacobi-source.zip"
+        },
+        "schubert.pdf": {
+          "id": 826894348,
+          "size": 378599,
+          "state": "uploaded",
+          "digest": "sha256:207bad27975fa2c7831e5f32fcb47a5e691677ba61c0b7a120e77f7997645c1f",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/schubert-jacobi-v2.0.0/schubert.pdf"
+        },
+        "SHA256SUMS": {
+          "id": 826894345,
+          "size": 350,
+          "state": "uploaded",
+          "digest": "sha256:4e4dec0c0d5097d302963c329c9f9fe76badc7b0b31ab873e2a5d4af2d623b6a",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/schubert-jacobi-v2.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "row18420-kernel-v1.0.0": {
+      "id": 467607225,
+      "tag_name": "row18420-kernel-v1.0.0",
+      "name": "Threshold nine, row 18,420 — complete Lean kernel certificate",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/row18420-kernel-v1.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-12-03T10:56:57Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/row18420-kernel-v1.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/row18420-kernel-v1.0.0",
+      "assets": {
+        "citation.bib": {
+          "id": 826774751,
+          "size": 360,
+          "state": "uploaded",
+          "digest": "sha256:dd029940bfc8fed2675163b8eb9964b3dec4f11676d7c880b312eda33ed431db",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/row18420-kernel-v1.0.0/citation.bib"
+        },
+        "row18420-kernel.zip": {
+          "id": 826774775,
+          "size": 35055190,
+          "state": "uploaded",
+          "digest": "sha256:f7d59443b8f8d4f7b05eece5ef0d74a8a53e746a108f081cca13677f900b5c55",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/row18420-kernel-v1.0.0/row18420-kernel.zip"
+        },
+        "SHA256SUMS": {
+          "id": 826774774,
+          "size": 86,
+          "state": "uploaded",
+          "digest": "sha256:a889ec2923538c2b4ff2b92f7fef2b336a310dd4c945d9b288b95847d1d547ea",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/row18420-kernel-v1.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "large-blocks-v5.0.0": {
+      "id": 467648054,
+      "tag_name": "large-blocks-v5.0.0",
+      "name": "The real-rootedness threshold for set partitions counted by large blocks",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v5.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-12-03T11:32:44Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/large-blocks-v5.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/large-blocks-v5.0.0",
+      "assets": {
+        "citation.bib": {
+          "id": 826900366,
+          "size": 274,
+          "state": "uploaded",
+          "digest": "sha256:2535840ed0977abad3b174a0d70caad76d82e4fc166cc7be56708686b26f7d04",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v5.0.0/citation.bib"
+        },
+        "eligible-triple-turan-proofs.pdf": {
+          "id": 826900346,
+          "size": 772739,
+          "state": "uploaded",
+          "digest": "sha256:22b2372724b853a779251b1d99480c071a7fcd854580bf70410c26c0c843f322",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v5.0.0/eligible-triple-turan-proofs.pdf"
+        },
+        "eligible-triple-turan.pdf": {
+          "id": 826900363,
+          "size": 311170,
+          "state": "uploaded",
+          "digest": "sha256:9d08fa9b18f5957a3a3b6cf7d67b18e886f0b3a19d6a3dd1e33e9767e74560d3",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v5.0.0/eligible-triple-turan.pdf"
+        },
+        "large-blocks-proof-sources.zip": {
+          "id": 826900343,
+          "size": 114827,
+          "state": "uploaded",
+          "digest": "sha256:546578af2b36915e5badd7cb191f5a5736de6a548f58fdb9035ad342f4338890",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v5.0.0/large-blocks-proof-sources.zip"
+        },
+        "large-blocks-reproduction.zip": {
+          "id": 826900713,
+          "size": 13587319,
+          "state": "uploaded",
+          "digest": "sha256:930a5b6f7e7b4fdb5419b897d1c30e9abff527e663588a8343324fa20bfbfeae",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v5.0.0/large-blocks-reproduction.zip"
+        },
+        "large-blocks-source.zip": {
+          "id": 826900736,
+          "size": 56309,
+          "state": "uploaded",
+          "digest": "sha256:724da1ecc370e2a30894fc70e88ccacef312b7182c82db83e722d4d9d7ebe89c",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v5.0.0/large-blocks-source.zip"
+        },
+        "large-blocks.pdf": {
+          "id": 826900836,
+          "size": 573484,
+          "state": "uploaded",
+          "digest": "sha256:e95cedc95a9f5164c342d39b372da1c56d485991c4787458ac9814d5550aaa3c",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v5.0.0/large-blocks.pdf"
+        },
+        "SHA256SUMS": {
+          "id": 826900362,
+          "size": 636,
+          "state": "uploaded",
+          "digest": "sha256:72a0a87102975b813ed2d437ec44e746a6b224b938d281b4a1a0c52b9a000677",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v5.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "gamma-large-blocks-v1.0.0": {
+      "id": 467647100,
+      "tag_name": "gamma-large-blocks-v1.0.0",
+      "name": "Real and nonreal zeros of Gamma-weighted set partitions",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/gamma-large-blocks-v1.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-12-03T11:31:39Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/gamma-large-blocks-v1.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/gamma-large-blocks-v1.0.0",
+      "assets": {
+        "citation.bib": {
+          "id": 826896630,
+          "size": 268,
+          "state": "uploaded",
+          "digest": "sha256:3347e4fcda6cd4a431d0409a23d569a8b5ab563cccf93ebe789962fad1cd061b",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/gamma-large-blocks-v1.0.0/citation.bib"
+        },
+        "gamma-large-blocks-proof-sources.zip": {
+          "id": 826896654,
+          "size": 126033,
+          "state": "uploaded",
+          "digest": "sha256:31b91c0369dced04d9337b3bca14ebf8814f27825e4129d092979d28a7e2ead5",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/gamma-large-blocks-v1.0.0/gamma-large-blocks-proof-sources.zip"
+        },
+        "gamma-large-blocks-proofs.pdf": {
+          "id": 826896626,
+          "size": 875540,
+          "state": "uploaded",
+          "digest": "sha256:a7b40316c4f9ea59077b1783bde4c64105f9836ae057166c581a5c1bdc02bc84",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/gamma-large-blocks-v1.0.0/gamma-large-blocks-proofs.pdf"
+        },
+        "gamma-large-blocks-reproduction.zip": {
+          "id": 826896633,
+          "size": 13587319,
+          "state": "uploaded",
+          "digest": "sha256:930a5b6f7e7b4fdb5419b897d1c30e9abff527e663588a8343324fa20bfbfeae",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/gamma-large-blocks-v1.0.0/gamma-large-blocks-reproduction.zip"
+        },
+        "gamma-large-blocks-source.zip": {
+          "id": 826896836,
+          "size": 8976,
+          "state": "uploaded",
+          "digest": "sha256:1c9bbc7f0836e91d4e732bb0741b74bbdfbd0ab4434b774dea69b63610dc4228",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/gamma-large-blocks-v1.0.0/gamma-large-blocks-source.zip"
+        },
+        "gamma-large-blocks.pdf": {
+          "id": 826896897,
+          "size": 309700,
+          "state": "uploaded",
+          "digest": "sha256:88d62adda4af3f5fd14815171e04cfb75b733f28f81153caff8f44b88ecfb5a5",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/gamma-large-blocks-v1.0.0/gamma-large-blocks.pdf"
+        },
+        "SHA256SUMS": {
+          "id": 826896628,
+          "size": 565,
+          "state": "uploaded",
+          "digest": "sha256:47ed728f5c68dc363d0912cf7570bdcc9fa5a651c80e1ead9ab435fed93921e2",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/gamma-large-blocks-v1.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "wt-width-v1.0.0": {
+      "id": 463564209,
+      "tag_name": "wt-width-v1.0.0",
+      "name": "Support width in symmetric Wiener–Turán approximation v1.0.0",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/wt-width-v1.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-30T15:28:47Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/wt-width-v1.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/wt-width-v1.0.0",
+      "assets": {
+        "CITATION.cff": {
+          "id": 813265853,
+          "size": 1579,
+          "state": "uploaded",
+          "digest": "sha256:c16de0499bac3f83fedf4a2d6902ac4e2beb4baf3ce19af61681ce3e6f92eeb5",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/wt-width-v1.0.0/CITATION.cff"
+        },
+        "SHA256SUMS": {
+          "id": 813265856,
+          "size": 336,
+          "state": "uploaded",
+          "digest": "sha256:14ed79be939708068820c88c9060f78e7f49f5816a8452ba0516cf92894263d4",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/wt-width-v1.0.0/SHA256SUMS"
+        },
+        "wt-width-reproduction.zip": {
+          "id": 813265888,
+          "size": 108375,
+          "state": "uploaded",
+          "digest": "sha256:9d4a529abe9ddb135d975dd0d2e1d01ddd7e3841e92912972d6adaa987b4d136",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/wt-width-v1.0.0/wt-width-reproduction.zip"
+        },
+        "wt-width-source.zip": {
+          "id": 813265866,
+          "size": 19038,
+          "state": "uploaded",
+          "digest": "sha256:ec9914e1fcb9d17636403e6e3fe57a57bdbade0393413a5639037f4662e3f40a",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/wt-width-v1.0.0/wt-width-source.zip"
+        },
+        "wt-width.pdf": {
+          "id": 813265850,
+          "size": 400320,
+          "state": "uploaded",
+          "digest": "sha256:e86d60622b2338bab81953b8a2a33d74b35c0ddc21238b8704e5dd431fd667d3",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/wt-width-v1.0.0/wt-width.pdf"
+        }
+      }
+    },
+    "schubert-jacobi-v1.0.0": {
+      "id": 463564205,
+      "tag_name": "schubert-jacobi-v1.0.0",
+      "name": "Jacobi-node signs for Schubert matroid Z-polynomials with a decorated column v1.0.0",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/schubert-jacobi-v1.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-30T15:28:46Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/schubert-jacobi-v1.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/schubert-jacobi-v1.0.0",
+      "assets": {
+        "CITATION.cff": {
+          "id": 813265842,
+          "size": 1512,
+          "state": "uploaded",
+          "digest": "sha256:2b6b0cb5a88f10161c46c5f1a5ab0a93478b3a4e352f6f0fc1f37a6ad62f6888",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/schubert-jacobi-v1.0.0/CITATION.cff"
+        },
+        "schubert-jacobi-reproduction.zip": {
+          "id": 813265848,
+          "size": 4866,
+          "state": "uploaded",
+          "digest": "sha256:18d64a82eea5a23b2cac9895ed7b56e527e44558e9b8d109ccaf9254f72ecdf7",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/schubert-jacobi-v1.0.0/schubert-jacobi-reproduction.zip"
+        },
+        "schubert-jacobi-source.zip": {
+          "id": 813265882,
+          "size": 10660,
+          "state": "uploaded",
+          "digest": "sha256:12ee1a23acd071d25452a156625d02ad328f09141346da01367d82bb0a475b3f",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/schubert-jacobi-v1.0.0/schubert-jacobi-source.zip"
+        },
+        "schubert.pdf": {
+          "id": 813265840,
+          "size": 309092,
+          "state": "uploaded",
+          "digest": "sha256:aaf1d5e14f4517102e1985e6f84a79f0968b305108d340ac4e5b47bcf8197090",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/schubert-jacobi-v1.0.0/schubert.pdf"
+        },
+        "SHA256SUMS": {
+          "id": 813265841,
+          "size": 350,
+          "state": "uploaded",
+          "digest": "sha256:f83a0a9d1a6a2761405acc0f3ca495bf772831bfe325937281cd307a069ab978",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/schubert-jacobi-v1.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "large-blocks-v4.0.0": {
+      "id": 463547945,
+      "tag_name": "large-blocks-v4.0.0",
+      "name": "The real-rootedness threshold for set partitions counted by large blocks v4.0.0",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v4.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-30T15:16:10Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/large-blocks-v4.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/large-blocks-v4.0.0",
+      "assets": {
+        "check_laguerre_dyadic.py": {
+          "id": 813214965,
+          "size": 4247,
+          "state": "uploaded",
+          "digest": "sha256:1139610fcc6ffb4ed633fae79097b4fa3c3450b3da96107162c64103f7d5e3bc",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v4.0.0/check_laguerre_dyadic.py"
+        },
+        "CITATION.cff": {
+          "id": 813215004,
+          "size": 1808,
+          "state": "uploaded",
+          "digest": "sha256:97404db29da19af82f13343c2605f1f285448a635e777d8a2d88acc5b08fac23",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v4.0.0/CITATION.cff"
+        },
+        "counterexample.pdf": {
+          "id": 813214946,
+          "size": 192626,
+          "state": "uploaded",
+          "digest": "sha256:86a4b8f035d0dd042888233b49ef473307c8be1a531804eeb03cda61ea0b22f7",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v4.0.0/counterexample.pdf"
+        },
+        "large-blocks-reproduction.zip": {
+          "id": 813214964,
+          "size": 6272748,
+          "state": "uploaded",
+          "digest": "sha256:05879bddd31055a091d192a64c13577cc1701988ba3336bca41bb9ebbdc98689",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v4.0.0/large-blocks-reproduction.zip"
+        },
+        "large-blocks-source.zip": {
+          "id": 813214971,
+          "size": 53142,
+          "state": "uploaded",
+          "digest": "sha256:a93f8dc0a6b77b23e76c48e6ecf6874c1e3f8e96002ee9e7bd1477e16b2e8894",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v4.0.0/large-blocks-source.zip"
+        },
+        "large-blocks.pdf": {
+          "id": 813214947,
+          "size": 568938,
+          "state": "uploaded",
+          "digest": "sha256:2a288d34ef86d9f71fd1f87588ccbe89335a782adb0991c3a153959283523814",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v4.0.0/large-blocks.pdf"
+        },
+        "SHA256SUMS": {
+          "id": 813215017,
+          "size": 524,
+          "state": "uploaded",
+          "digest": "sha256:d70c8878e2ea2800c65f93678162f101f51808158240ca5c6dcc2ff6fb9e0389",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v4.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "exact-cover-completion-v1.0.0": {
+      "id": 463564316,
+      "tag_name": "exact-cover-completion-v1.0.0",
+      "name": "Singleton completion after adjoining one prime v1.0.0",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/exact-cover-completion-v1.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-30T15:28:51Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/exact-cover-completion-v1.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/exact-cover-completion-v1.0.0",
+      "assets": {
+        "CITATION.cff": {
+          "id": 813266159,
+          "size": 1477,
+          "state": "uploaded",
+          "digest": "sha256:6e50e687e942ad77aca83f3a69677f4bd69831756b17aea36195e89c211bfd1f",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/exact-cover-completion-v1.0.0/CITATION.cff"
+        },
+        "exact-cover-completion-reproduction.zip": {
+          "id": 813266167,
+          "size": 8236,
+          "state": "uploaded",
+          "digest": "sha256:d2dc5b191d13e31503017eb7912e81d58cfc7aa27a6dfe27a5cd020dbff6b1b4",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/exact-cover-completion-v1.0.0/exact-cover-completion-reproduction.zip"
+        },
+        "exact-cover-completion-source.zip": {
+          "id": 813266174,
+          "size": 6321,
+          "state": "uploaded",
+          "digest": "sha256:29b6ce68c9219bcb3fdddc417879d1bb692a3e2d250a9925ce09e73904c617f3",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/exact-cover-completion-v1.0.0/exact-cover-completion-source.zip"
+        },
+        "exact-cover-completion.pdf": {
+          "id": 813266157,
+          "size": 243463,
+          "state": "uploaded",
+          "digest": "sha256:b9712e8873b4c5b26041d9c8bb58422b04be68594c65e2e7c1db69eec19a0c53",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/exact-cover-completion-v1.0.0/exact-cover-completion.pdf"
+        },
+        "SHA256SUMS": {
+          "id": 813266176,
+          "size": 378,
+          "state": "uploaded",
+          "digest": "sha256:e2a72a3c88a89b916373cb7ca7716353628626c16df31c23a9cc322c57b4a7fa",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/exact-cover-completion-v1.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "divisor-coverings-v2.0.0": {
+      "id": 463564214,
+      "tag_name": "divisor-coverings-v2.0.0",
+      "name": "Exact covering deficits and exclusive residue classes for divisor families v2.0.0",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/divisor-coverings-v2.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-30T15:28:47Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/divisor-coverings-v2.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/divisor-coverings-v2.0.0",
+      "assets": {
+        "CITATION.cff": {
+          "id": 813265891,
+          "size": 1589,
+          "state": "uploaded",
+          "digest": "sha256:58cdda9bfd7f0ac63d5b7b5f0f90bdbb3a843d3876231746074a782e639f6aa6",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v2.0.0/CITATION.cff"
+        },
+        "odd-coverings-reproduction.zip": {
+          "id": 813265858,
+          "size": 16407,
+          "state": "uploaded",
+          "digest": "sha256:d50d39c18e0f2f087958d785ec065b2164fd7639cc2689995cf3443eb51e84e4",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v2.0.0/odd-coverings-reproduction.zip"
+        },
+        "odd-coverings-source.zip": {
+          "id": 813265862,
+          "size": 16513,
+          "state": "uploaded",
+          "digest": "sha256:b970aae6058c9f379486747719066fbd7b53199dd32b126b127269a99fcfc819",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v2.0.0/odd-coverings-source.zip"
+        },
+        "SHA256SUMS": {
+          "id": 813265865,
+          "size": 351,
+          "state": "uploaded",
+          "digest": "sha256:3dcd02bc0834d31f8dae435be6dbf1f87d31b45ab4b4f2cbc0bae5f18d6eaa94",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v2.0.0/SHA256SUMS"
+        },
+        "ternary-tower.pdf": {
+          "id": 813265870,
+          "size": 330010,
+          "state": "uploaded",
+          "digest": "sha256:dfc34468204d623beedd56f9dc97181f48274dd7760ebf654aa3ca8d398c72d9",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v2.0.0/ternary-tower.pdf"
+        }
+      }
+    },
+    "sidon-even-windows-v1.0.0": {
+      "id": 462108736,
+      "tag_name": "sidon-even-windows-v1.0.0",
+      "name": "Deterministic symmetric approximation of Sidon window–table witnesses",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/sidon-even-windows-v1.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-29T05:59:54Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/sidon-even-windows-v1.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/sidon-even-windows-v1.0.0",
+      "assets": {
+        "CITATION.cff": {
+          "id": 807293952,
+          "size": 2088,
+          "state": "uploaded",
+          "digest": "sha256:97e3092610b5ef9905dadcdf264316a086a3d1694fdafea583f0c78664560b4d",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/sidon-even-windows-v1.0.0/CITATION.cff"
+        },
+        "even-windows-reproduction.zip": {
+          "id": 807293951,
+          "size": 1797108,
+          "state": "uploaded",
+          "digest": "sha256:50e2e670bdb4cda923290ff47d14dacccb47b986dcf7afdf32bbf2acf3b6502a",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/sidon-even-windows-v1.0.0/even-windows-reproduction.zip"
+        },
+        "even-windows-source.zip": {
+          "id": 807293950,
+          "size": 14749,
+          "state": "uploaded",
+          "digest": "sha256:5a04ef26e522dcc7232b5a0729ed2cd2b96a5db7eacfcb096b8816e5b54767d1",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/sidon-even-windows-v1.0.0/even-windows-source.zip"
+        },
+        "SHA256SUMS": {
+          "id": 807293949,
+          "size": 354,
+          "state": "uploaded",
+          "digest": "sha256:a0a98cbc3182d344556a01ca5c098db2a6ee38a4e042067623409a872ccd055c",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/sidon-even-windows-v1.0.0/SHA256SUMS"
+        },
+        "single-even-window.pdf": {
+          "id": 807293953,
+          "size": 357645,
+          "state": "uploaded",
+          "digest": "sha256:d89c02f911f0f6b0cac7a38b99f0fbcb985c047ae69f60e12dc9a4d60d60c68b",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/sidon-even-windows-v1.0.0/single-even-window.pdf"
+        }
+      }
+    },
+    "quartic-intervals-v1.0.0": {
+      "id": 462144405,
+      "tag_name": "quartic-intervals-v1.0.0",
+      "name": "A second-order Sidon interval for fourth powers",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/quartic-intervals-v1.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-29T07:20:03Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/quartic-intervals-v1.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/quartic-intervals-v1.0.0",
+      "assets": {
+        "CITATION.cff": {
+          "id": 807479693,
+          "size": 1463,
+          "state": "uploaded",
+          "digest": "sha256:1d36e6383ebe690df7520092815e13ed60a04498a9ca0f7dd28ec88e8d827536",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/quartic-intervals-v1.0.0/CITATION.cff"
+        },
+        "quartic-intervals-reproduction.zip": {
+          "id": 807479706,
+          "size": 303914,
+          "state": "uploaded",
+          "digest": "sha256:e0d13635ad945250b65adf45851f23c6159878e3a6cb7441cf845d5f365f1ae5",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/quartic-intervals-v1.0.0/quartic-intervals-reproduction.zip"
+        },
+        "quartic-intervals-source.zip": {
+          "id": 807479690,
+          "size": 4547,
+          "state": "uploaded",
+          "digest": "sha256:6fbed17e5dadb6806c3e04345802694420bebdd8e563336522af1145345b6d1c",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/quartic-intervals-v1.0.0/quartic-intervals-source.zip"
+        },
+        "quartic-intervals.pdf": {
+          "id": 807479692,
+          "size": 280236,
+          "state": "uploaded",
+          "digest": "sha256:8e0d301f515f6e2d0d22eb27b14dc400df8cda5cd83ee7d14989749413b5fdec",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/quartic-intervals-v1.0.0/quartic-intervals.pdf"
+        },
+        "SHA256SUMS": {
+          "id": 807479694,
+          "size": 363,
+          "state": "uploaded",
+          "digest": "sha256:30713b0d838fc546b41003a5ed44f14303031c9eddb8114ea14b60ad4255d059",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/quartic-intervals-v1.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "large-blocks-v3.0.0": {
+      "id": 462108707,
+      "tag_name": "large-blocks-v3.0.0",
+      "name": "The real-rootedness threshold for set partitions counted by large blocks",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v3.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-29T05:59:52Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/large-blocks-v3.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/large-blocks-v3.0.0",
+      "assets": {
+        "CITATION.cff": {
+          "id": 807293829,
+          "size": 1941,
+          "state": "uploaded",
+          "digest": "sha256:1cb94ef752f6838f5a2bfc830b5742d67fccfcc90971bb5c36b75a7f90979ab8",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v3.0.0/CITATION.cff"
+        },
+        "large-blocks-reproduction.zip": {
+          "id": 807293832,
+          "size": 6868210,
+          "state": "uploaded",
+          "digest": "sha256:4b80893777d4668f658d1b6f22340d7815756d82be178c14e8eb239dd5c6ad48",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v3.0.0/large-blocks-reproduction.zip"
+        },
+        "large-blocks-source.zip": {
+          "id": 807293814,
+          "size": 40536,
+          "state": "uploaded",
+          "digest": "sha256:60b0b490fa35c0dd04dc4874ac97e10beee0bf62f5c1976b3ce3644ec34d6f94",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v3.0.0/large-blocks-source.zip"
+        },
+        "large-blocks.pdf": {
+          "id": 807293803,
+          "size": 481029,
+          "state": "uploaded",
+          "digest": "sha256:d10d390c067f261770ed19d3a3fdfcaba133861a467ade9c61a2c7da350ca8ad",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v3.0.0/large-blocks.pdf"
+        },
+        "SHA256SUMS": {
+          "id": 807293834,
+          "size": 348,
+          "state": "uploaded",
+          "digest": "sha256:781eb51f65d56f8e3c5730bc49be1e95928bd29c89a5ec17613edd16306a8e76",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/large-blocks-v3.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "heptagon-directions-v1.0.0": {
+      "id": 462144464,
+      "tag_name": "heptagon-directions-v1.0.0",
+      "name": "Unit directions and additive colourings of a reflected heptagon module",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/heptagon-directions-v1.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-29T07:20:09Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/heptagon-directions-v1.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/heptagon-directions-v1.0.0",
+      "assets": {
+        "CITATION.cff": {
+          "id": 807479991,
+          "size": 1650,
+          "state": "uploaded",
+          "digest": "sha256:b696ed9df2b00d6d3eee6121a1ffce179ccb873819415dbfc8442af97fe59592",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/heptagon-directions-v1.0.0/CITATION.cff"
+        },
+        "heptagon-directions-reproduction.zip": {
+          "id": 807480000,
+          "size": 272157,
+          "state": "uploaded",
+          "digest": "sha256:60e0fcd6bb717fbb7d3a976deb383322575ba02657dbda9f7d498e1fe58548b2",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/heptagon-directions-v1.0.0/heptagon-directions-reproduction.zip"
+        },
+        "heptagon-directions-source.zip": {
+          "id": 807479990,
+          "size": 4562,
+          "state": "uploaded",
+          "digest": "sha256:a3016fb60d81e1b8f544c3098dd085f1a1d29431671fae59f936aa49a62a169b",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/heptagon-directions-v1.0.0/heptagon-directions-source.zip"
+        },
+        "heptagon-directions.pdf": {
+          "id": 807479998,
+          "size": 262110,
+          "state": "uploaded",
+          "digest": "sha256:7653f05877b97b62e82dc29dc74c551a96bf706b14b0dcd7959757e51af56ad4",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/heptagon-directions-v1.0.0/heptagon-directions.pdf"
+        },
+        "SHA256SUMS": {
+          "id": 807479999,
+          "size": 369,
+          "state": "uploaded",
+          "digest": "sha256:3a4f394587d07cf97424232e54e6756808f7b304b81a2b649d567ea0e4b2dc8b",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/heptagon-directions-v1.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "five-row-cylinders-v1.0.0": {
+      "id": 462144289,
+      "tag_name": "five-row-cylinders-v1.0.0",
+      "name": "Integer {2}-domination on five-row cylinders",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/five-row-cylinders-v1.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-29T07:19:50Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/five-row-cylinders-v1.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/five-row-cylinders-v1.0.0",
+      "assets": {
+        "CITATION.cff": {
+          "id": 807479081,
+          "size": 1489,
+          "state": "uploaded",
+          "digest": "sha256:fbcd467879f8a0327d845991fc5b48265cd929635a1defc0c1def57dfa383a93",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/five-row-cylinders-v1.0.0/CITATION.cff"
+        },
+        "five-row-cylinders-reproduction.zip": {
+          "id": 807479068,
+          "size": 339779,
+          "state": "uploaded",
+          "digest": "sha256:08cfcdca06e8fcc10b7a9499c9f458be4544d17684a92e2f83654558fdacd643",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/five-row-cylinders-v1.0.0/five-row-cylinders-reproduction.zip"
+        },
+        "five-row-cylinders-source.zip": {
+          "id": 807479067,
+          "size": 3856,
+          "state": "uploaded",
+          "digest": "sha256:6f1147ba307bc59229aa6a30d9e1884907dec9ac5bc2dfed36f4e0a6b710fc05",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/five-row-cylinders-v1.0.0/five-row-cylinders-source.zip"
+        },
+        "five-row-cylinders.pdf": {
+          "id": 807479077,
+          "size": 334171,
+          "state": "uploaded",
+          "digest": "sha256:a7df3624cc369d4a1ade27a96c4a7c940472ae7058f5f4d6b833af173506e63f",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/five-row-cylinders-v1.0.0/five-row-cylinders.pdf"
+        },
+        "SHA256SUMS": {
+          "id": 807479066,
+          "size": 366,
+          "state": "uploaded",
+          "digest": "sha256:ef64760e270fce1347dff25e38f2f54c6199e8a549f818d1110060a92eb26d5f",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/five-row-cylinders-v1.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "divisor-coverings-v1.0.0": {
+      "id": 462108763,
+      "tag_name": "divisor-coverings-v1.0.0",
+      "name": "Exact covering deficits and exclusive residue classes for divisor families",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/divisor-coverings-v1.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-29T05:59:56Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/divisor-coverings-v1.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/divisor-coverings-v1.0.0",
+      "assets": {
+        "CITATION.cff": {
+          "id": 807294060,
+          "size": 1882,
+          "state": "uploaded",
+          "digest": "sha256:a073a598822c5b3bf97e706513680104a08a87090144e0043d4f32a491a89814",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v1.0.0/CITATION.cff"
+        },
+        "odd-coverings-reproduction.zip": {
+          "id": 807294066,
+          "size": 284342,
+          "state": "uploaded",
+          "digest": "sha256:6ff6899289519377354b588098e3c7b18713e9f138680ec110132812dc2460d1",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v1.0.0/odd-coverings-reproduction.zip"
+        },
+        "odd-coverings-source.zip": {
+          "id": 807294061,
+          "size": 6924,
+          "state": "uploaded",
+          "digest": "sha256:6023b1262627f5e5c188dfe6374a11bbc7a43fe70c78f1213de79aea8504d8b1",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v1.0.0/odd-coverings-source.zip"
+        },
+        "SHA256SUMS": {
+          "id": 807294069,
+          "size": 351,
+          "state": "uploaded",
+          "digest": "sha256:407cd681832b758c4e6e70090ad6354d949c7bfc37a61af127959586f627c307",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v1.0.0/SHA256SUMS"
+        },
+        "ternary-tower.pdf": {
+          "id": 807294067,
+          "size": 274198,
+          "state": "uploaded",
+          "digest": "sha256:6c8380261d29e77649f2d809e1c77351658350459c495e0717ad6741a47bc24c",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v1.0.0/ternary-tower.pdf"
+        }
+      }
+    },
+    "delannoy-products-v1.0.0": {
+      "id": 462144248,
+      "tag_name": "delannoy-products-v1.0.0",
+      "name": "A sharp real-rootedness threshold for products of weighted Delannoy triangles",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/delannoy-products-v1.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-29T07:19:44Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/delannoy-products-v1.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/delannoy-products-v1.0.0",
+      "assets": {
+        "CITATION.cff": {
+          "id": 807478883,
+          "size": 1493,
+          "state": "uploaded",
+          "digest": "sha256:7dbd8f00981dc6f93854511aebd0d52dcf238450a08f564791328a070dab5caa",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/delannoy-products-v1.0.0/CITATION.cff"
+        },
+        "delannoy-products-reproduction.zip": {
+          "id": 807478887,
+          "size": 273610,
+          "state": "uploaded",
+          "digest": "sha256:290c0c8420c089ec3bf5e5cbb6a26ff2af951660e741e15bd148f8137cc5f9f4",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/delannoy-products-v1.0.0/delannoy-products-reproduction.zip"
+        },
+        "delannoy-products-source.zip": {
+          "id": 807478881,
+          "size": 4947,
+          "state": "uploaded",
+          "digest": "sha256:85c996a10c612d27e7b04e9f1d75e368d9152c53228d730ba95de5283cf0de10",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/delannoy-products-v1.0.0/delannoy-products-source.zip"
+        },
+        "delannoy-products.pdf": {
+          "id": 807478882,
+          "size": 266555,
+          "state": "uploaded",
+          "digest": "sha256:b80b284387235c4c49adb5f5bfe505d5e4096acaec774a361524dd495e5a836d",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/delannoy-products-v1.0.0/delannoy-products.pdf"
+        },
+        "SHA256SUMS": {
+          "id": 807478879,
+          "size": 363,
+          "state": "uploaded",
+          "digest": "sha256:aa2f77cbecc617613ae5a5a6a12263205fe6786504651b712b64583cae56c66a",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/delannoy-products-v1.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "convolution-radius-v1.0.0": {
+      "id": 462144341,
+      "tag_name": "convolution-radius-v1.0.0",
+      "name": "Approximation by compact even convolution squares on the line",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/convolution-radius-v1.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-29T07:19:56Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/convolution-radius-v1.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/convolution-radius-v1.0.0",
+      "assets": {
+        "CITATION.cff": {
+          "id": 807479383,
+          "size": 1572,
+          "state": "uploaded",
+          "digest": "sha256:cfbc2cadc16603ebf67c1f7108927c63bb7491633713d0ed7b9969dd92939cc4",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/convolution-radius-v1.0.0/CITATION.cff"
+        },
+        "convolution-radius-reproduction.zip": {
+          "id": 807479381,
+          "size": 358266,
+          "state": "uploaded",
+          "digest": "sha256:82fa1f8f4978326061276931570f454ed538d863f412046230dcc0d1bd629c40",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/convolution-radius-v1.0.0/convolution-radius-reproduction.zip"
+        },
+        "convolution-radius-source.zip": {
+          "id": 807479382,
+          "size": 10821,
+          "state": "uploaded",
+          "digest": "sha256:0533cee2f026128d414844f4732b110638ae9cf5363869d72cec728a10e3daef",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/convolution-radius-v1.0.0/convolution-radius-source.zip"
+        },
+        "convolution-radius.pdf": {
+          "id": 807479366,
+          "size": 330574,
+          "state": "uploaded",
+          "digest": "sha256:0bbed4b4e7391ddc2e88065b67ea0bcbc32112ddc4a19da72fdd8ef77555c8eb",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/convolution-radius-v1.0.0/convolution-radius.pdf"
+        },
+        "SHA256SUMS": {
+          "id": 807479362,
+          "size": 366,
+          "state": "uploaded",
+          "digest": "sha256:e4c68905899255adbc13d91520f4005dedbb35f8c94ab9fe9db45ad612039189",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/convolution-radius-v1.0.0/SHA256SUMS"
+        }
+      }
+    },
+    "v1.1.0": {
+      "id": 460507858,
+      "tag_name": "v1.1.0",
+      "name": "MathLab v1.1.0 — Phase-one mathematical results",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/v1.1.0",
+      "target_commitish": "f7ff2397fbb3cb34fea1ec1ae6822c8fd26a31fc",
+      "published_at": "2026-11-27T11:19:42Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/v1.1.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/v1.1.0",
+      "assets": {}
+    },
+    "v1.0.0": {
+      "id": 459469175,
+      "tag_name": "v1.0.0",
+      "name": "MathLab v1.0.0 — set-partition zeros and shifted lonely runners",
+      "html_url": "https://github.com/F1Justin/MathLab/releases/tag/v1.0.0",
+      "target_commitish": "main",
+      "published_at": "2026-11-26T13:43:40Z",
+      "draft": false,
+      "prerelease": false,
+      "zipball_url": "https://api.github.com/repos/F1Justin/MathLab/zipball/v1.0.0",
+      "tarball_url": "https://api.github.com/repos/F1Justin/MathLab/tarball/v1.0.0",
+      "assets": {
+        "compatible-replacements.pdf": {
+          "id": 796084037,
+          "size": 302563,
+          "state": "uploaded",
+          "digest": "sha256:50ce312ab157d380078940f5b7e52147c4c1529533f7cda8e88f88c33b2974a7",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/v1.0.0/compatible-replacements.pdf"
+        },
+        "frozen-extension.pdf": {
+          "id": 796084002,
+          "size": 275663,
+          "state": "uploaded",
+          "digest": "sha256:1a253f3ae2e3759594ebfc2f49e2bd1327a34e24c725a75d898c241962eaa616",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/v1.0.0/frozen-extension.pdf"
+        },
+        "partitions.pdf": {
+          "id": 796084041,
+          "size": 390541,
+          "state": "uploaded",
+          "digest": "sha256:91e8d9a819f25af6e2ec803068884692baf24595d94989d17d0e030d35e324dc",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/v1.0.0/partitions.pdf"
+        },
+        "phases.pdf": {
+          "id": 796084038,
+          "size": 255442,
+          "state": "uploaded",
+          "digest": "sha256:38cebb6881065c4ca21b367fd1008a9bff4d77bedfe8ed56a6f5a26a8517eb42",
+          "browser_download_url": "https://github.com/F1Justin/MathLab/releases/download/v1.0.0/phases.pdf"
+        }
+      }
+    }
+  },
+  "zenodo_orcid_query": {
+    "http": 200,
+    "url": "https://zenodo.org/api/records?q=creators.orcid%3A0009-0006-1237-7763&size=25&all_versions=true",
+    "type": "application/json",
+    "length": "95930"
+  },
+  "zenodo_orcid_total": 13,
+  "zenodo_mathlab_records": {
+    "24645978": {
+      "id": 24645978,
+      "doi": "10.5281/zenodo.24645978",
+      "conceptdoi": "10.5281/zenodo.24645977",
+      "version": "1.0.0",
+      "title": "Integer {2}-domination on five-row cylinders",
+      "status": "published",
+      "access_right": "open",
+      "url": "https://zenodo.org/records/24645978",
+      "files": {
+        "five-row-cylinders-reproduction.zip": {
+          "size": 339779,
+          "checksum": "md5:beba242ae9c18a9f146f97b1b9d1312c",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645978/files/five-row-cylinders-reproduction.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "08cfcdca06e8fcc10b7a9499c9f458be4544d17684a92e2f83654558fdacd643",
+          "manifest_sha256_matches_github": true
+        },
+        "CITATION.cff": {
+          "size": 1489,
+          "checksum": "md5:0ee9cd38475d3a3bd8d42f15008e999e",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645978/files/CITATION.cff/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "fbcd467879f8a0327d845991fc5b48265cd929635a1defc0c1def57dfa383a93",
+          "manifest_sha256_matches_github": true
+        },
+        "five-row-cylinders.pdf": {
+          "size": 334171,
+          "checksum": "md5:4993179b619332fc326d8349c7802bce",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645978/files/five-row-cylinders.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "a7df3624cc369d4a1ade27a96c4a7c940472ae7058f5f4d6b833af173506e63f",
+          "manifest_sha256_matches_github": true
+        },
+        "SHA256SUMS": {
+          "size": 366,
+          "checksum": "md5:f9300d3d065a86c650ac7a10f5e35113",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645978/files/SHA256SUMS/content"
+          },
+          "github_bytes_match": true
+        },
+        "five-row-cylinders-source.zip": {
+          "size": 3856,
+          "checksum": "md5:30c60296de9372d5db88b54d604353bc",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645978/files/five-row-cylinders-source.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "6f1147ba307bc59229aa6a30d9e1884907dec9ac5bc2dfed36f4e0a6b710fc05",
+          "manifest_sha256_matches_github": true
+        }
+      },
+      "related_identifiers": [
+        {
+          "identifier": "https://arxiv.org/abs/2502.00134",
+          "relation": "references",
+          "resource_type": "publication-preprint",
+          "scheme": "url"
+        },
+        {
+          "identifier": "10.1007/s11227-022-04574-5",
+          "relation": "references",
+          "resource_type": "publication-article",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "https://github.com/F1Justin/MathLab/tree/f58632b417af91d723fcc2a96dfc30d713a9e7b8/papers/editions/five-row-cylinders",
+          "relation": "isSupplementedBy",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ],
+      "github_tag": "five-row-cylinders-v1.0.0",
+      "manifest_download": {
+        "http": 200,
+        "url": "https://zenodo.org/api/records/24645978/files/SHA256SUMS/content",
+        "type": "application/octet-stream",
+        "length": "366"
+      },
+      "manifest_zenodo_md5_matches": true,
+      "manifest_sha256_matches_github": true
+    },
+    "24644189": {
+      "id": 24644189,
+      "doi": "10.5281/zenodo.24644189",
+      "conceptdoi": "10.5281/zenodo.24644188",
+      "version": "3.0.0",
+      "title": "The real-rootedness threshold for set partitions counted by large blocks",
+      "status": "published",
+      "access_right": "open",
+      "url": "https://zenodo.org/records/24644189",
+      "files": {
+        "CITATION.cff": {
+          "size": 1941,
+          "checksum": "md5:c45c6a020ffc1ffb40bb0e51da8d5a84",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644189/files/CITATION.cff/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "1cb94ef752f6838f5a2bfc830b5742d67fccfcc90971bb5c36b75a7f90979ab8",
+          "manifest_sha256_matches_github": true
+        },
+        "large-blocks-source.zip": {
+          "size": 40536,
+          "checksum": "md5:6096bafd42df3ca3b209adbbf23a725d",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644189/files/large-blocks-source.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "60b0b490fa35c0dd04dc4874ac97e10beee0bf62f5c1976b3ce3644ec34d6f94",
+          "manifest_sha256_matches_github": true
+        },
+        "large-blocks-reproduction.zip": {
+          "size": 6868210,
+          "checksum": "md5:7c5f36f70f0fac186dd7dc3771ef40d2",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644189/files/large-blocks-reproduction.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "4b80893777d4668f658d1b6f22340d7815756d82be178c14e8eb239dd5c6ad48",
+          "manifest_sha256_matches_github": true
+        },
+        "SHA256SUMS": {
+          "size": 348,
+          "checksum": "md5:17da97503be5d6d238b134bc69c1a885",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644189/files/SHA256SUMS/content"
+          },
+          "github_bytes_match": true
+        },
+        "large-blocks.pdf": {
+          "size": 481029,
+          "checksum": "md5:af24a332f8ba50c7eef945e00727d638",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644189/files/large-blocks.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "d10d390c067f261770ed19d3a3fdfcaba133861a467ade9c61a2c7da350ca8ad",
+          "manifest_sha256_matches_github": true
+        }
+      },
+      "related_identifiers": [
+        {
+          "identifier": "https://hexagonmath.org/abs/2611.01129v2",
+          "relation": "isNewVersionOf",
+          "resource_type": "publication-preprint",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://github.com/F1Justin/MathLab/tree/58dbff7ba3472659f5f2219bfdba138a192a0ac1/research/phase-three",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://github.com/F1Justin/MathLab/tree/e1ce6849e8f8c5677f5c186b9317a97ef27af0c9/papers/editions/large-blocks",
+          "relation": "isSupplementedBy",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ],
+      "github_tag": "large-blocks-v3.0.0",
+      "manifest_download": {
+        "http": 200,
+        "url": "https://zenodo.org/api/records/24644189/files/SHA256SUMS/content",
+        "type": "application/octet-stream",
+        "length": "348"
+      },
+      "manifest_zenodo_md5_matches": true,
+      "manifest_sha256_matches_github": true
+    },
+    "24780977": {
+      "id": 24780977,
+      "doi": "10.5281/zenodo.24780977",
+      "conceptdoi": "10.5281/zenodo.24644188",
+      "version": "5.0.0",
+      "title": "The real-rootedness threshold for set partitions counted by large blocks",
+      "status": "published",
+      "access_right": "open",
+      "url": "https://zenodo.org/records/24780977",
+      "files": {
+        "large-blocks-proof-sources.zip": {
+          "size": 114827,
+          "checksum": "md5:d7fd9d7818aeace031ac28924e6f79e2",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780977/files/large-blocks-proof-sources.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "546578af2b36915e5badd7cb191f5a5736de6a548f58fdb9035ad342f4338890",
+          "manifest_sha256_matches_github": true
+        },
+        "large-blocks-reproduction.zip": {
+          "size": 13587319,
+          "checksum": "md5:8408002edcda8eb645144d09b678c056",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780977/files/large-blocks-reproduction.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "930a5b6f7e7b4fdb5419b897d1c30e9abff527e663588a8343324fa20bfbfeae",
+          "manifest_sha256_matches_github": true
+        },
+        "SHA256SUMS": {
+          "size": 636,
+          "checksum": "md5:e35cacb28eef1226661921528957bda0",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780977/files/SHA256SUMS/content"
+          },
+          "github_bytes_match": true
+        },
+        "citation.bib": {
+          "size": 274,
+          "checksum": "md5:0db372a20356c8173a5caa5c0fda4aae",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780977/files/citation.bib/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "2535840ed0977abad3b174a0d70caad76d82e4fc166cc7be56708686b26f7d04",
+          "manifest_sha256_matches_github": true
+        },
+        "eligible-triple-turan-proofs.pdf": {
+          "size": 772739,
+          "checksum": "md5:7963a8ffb4f6e859794a277e95aef653",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780977/files/eligible-triple-turan-proofs.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "22b2372724b853a779251b1d99480c071a7fcd854580bf70410c26c0c843f322",
+          "manifest_sha256_matches_github": true
+        },
+        "eligible-triple-turan.pdf": {
+          "size": 311170,
+          "checksum": "md5:1c8240c49ab5a88177eaba2e834c9f91",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780977/files/eligible-triple-turan.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "9d08fa9b18f5957a3a3b6cf7d67b18e886f0b3a19d6a3dd1e33e9767e74560d3",
+          "manifest_sha256_matches_github": true
+        },
+        "large-blocks.pdf": {
+          "size": 573484,
+          "checksum": "md5:bc097178927e02e5d343760633ee0e2d",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780977/files/large-blocks.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "e95cedc95a9f5164c342d39b372da1c56d485991c4787458ac9814d5550aaa3c",
+          "manifest_sha256_matches_github": true
+        },
+        "large-blocks-source.zip": {
+          "size": 56309,
+          "checksum": "md5:8347440a746f5fd72d47506db493a9fa",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780977/files/large-blocks-source.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "724da1ecc370e2a30894fc70e88ccacef312b7182c82db83e722d4d9d7ebe89c",
+          "manifest_sha256_matches_github": true
+        }
+      },
+      "related_identifiers": [
+        {
+          "identifier": "https://hexagonmath.org/abs/2611.01129v3",
+          "relation": "isNewVersionOf",
+          "resource_type": "publication-preprint",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://github.com/F1Justin/MathLab/tree/5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8/research/phase-ten",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://github.com/F1Justin/MathLab/tree/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/editions/large-blocks",
+          "relation": "isSupplementedBy",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ],
+      "github_tag": "large-blocks-v5.0.0",
+      "manifest_download": {
+        "http": 200,
+        "url": "https://zenodo.org/api/records/24780977/files/SHA256SUMS/content",
+        "type": "application/octet-stream",
+        "length": "636"
+      },
+      "manifest_zenodo_md5_matches": true,
+      "manifest_sha256_matches_github": true
+    },
+    "24644408": {
+      "id": 24644408,
+      "doi": "10.5281/zenodo.24644408",
+      "conceptdoi": "10.5281/zenodo.24644407",
+      "version": "1.0.0",
+      "title": "Deterministic symmetric approximation of Sidon window–table witnesses",
+      "status": "published",
+      "access_right": "open",
+      "url": "https://zenodo.org/records/24644408",
+      "files": {
+        "even-windows-reproduction.zip": {
+          "size": 1797108,
+          "checksum": "md5:3cf5cd1817a3adf348b608e74e9c9a09",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644408/files/even-windows-reproduction.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "50e2e670bdb4cda923290ff47d14dacccb47b986dcf7afdf32bbf2acf3b6502a",
+          "manifest_sha256_matches_github": true
+        },
+        "single-even-window.pdf": {
+          "size": 357645,
+          "checksum": "md5:ffcca8b00a2b1e9ebf588fe82a14dfc0",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644408/files/single-even-window.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "d89c02f911f0f6b0cac7a38b99f0fbcb985c047ae69f60e12dc9a4d60d60c68b",
+          "manifest_sha256_matches_github": true
+        },
+        "CITATION.cff": {
+          "size": 2088,
+          "checksum": "md5:8b0474f44d8ba5ed668c312cde833b31",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644408/files/CITATION.cff/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "97e3092610b5ef9905dadcdf264316a086a3d1694fdafea583f0c78664560b4d",
+          "manifest_sha256_matches_github": true
+        },
+        "even-windows-source.zip": {
+          "size": 14749,
+          "checksum": "md5:fd2ca1d61da8a2e7fd07e18fef8380d4",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644408/files/even-windows-source.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "5a04ef26e522dcc7232b5a0729ed2cd2b96a5db7eacfcb096b8816e5b54767d1",
+          "manifest_sha256_matches_github": true
+        },
+        "SHA256SUMS": {
+          "size": 354,
+          "checksum": "md5:3fa0af0eb3ad24b67b2135c5c838bedd",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644408/files/SHA256SUMS/content"
+          },
+          "github_bytes_match": true
+        }
+      },
+      "related_identifiers": [
+        {
+          "identifier": "10.5281/zenodo.24326518",
+          "relation": "references",
+          "resource_type": "publication-preprint",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "https://arxiv.org/abs/2610.36207v1",
+          "relation": "references",
+          "resource_type": "publication-preprint",
+          "scheme": "url"
+        },
+        {
+          "identifier": "10.5281/zenodo.23600836",
+          "relation": "references",
+          "resource_type": "publication-preprint",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "https://github.com/F1Justin/MathLab/tree/93f0031bd3355f93ce36b28e807262a549fffa07/papers/editions/even-windows",
+          "relation": "isSupplementedBy",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ],
+      "github_tag": "sidon-even-windows-v1.0.0",
+      "manifest_download": {
+        "http": 200,
+        "url": "https://zenodo.org/api/records/24644408/files/SHA256SUMS/content",
+        "type": "application/octet-stream",
+        "length": "354"
+      },
+      "manifest_zenodo_md5_matches": true,
+      "manifest_sha256_matches_github": true
+    },
+    "24645982": {
+      "id": 24645982,
+      "doi": "10.5281/zenodo.24645982",
+      "conceptdoi": "10.5281/zenodo.24645981",
+      "version": "1.0.0",
+      "title": "A second-order Sidon interval for fourth powers",
+      "status": "published",
+      "access_right": "open",
+      "url": "https://zenodo.org/records/24645982",
+      "files": {
+        "SHA256SUMS": {
+          "size": 363,
+          "checksum": "md5:cff3d31a4b18df8d9c8076d8a6252780",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645982/files/SHA256SUMS/content"
+          },
+          "github_bytes_match": true
+        },
+        "quartic-intervals.pdf": {
+          "size": 280236,
+          "checksum": "md5:12206c72524c63b79975a46ef91aa4d7",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645982/files/quartic-intervals.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "8e0d301f515f6e2d0d22eb27b14dc400df8cda5cd83ee7d14989749413b5fdec",
+          "manifest_sha256_matches_github": true
+        },
+        "quartic-intervals-source.zip": {
+          "size": 4547,
+          "checksum": "md5:a892408003f90005e7e35be8f94a0ac6",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645982/files/quartic-intervals-source.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "6fbed17e5dadb6806c3e04345802694420bebdd8e563336522af1145345b6d1c",
+          "manifest_sha256_matches_github": true
+        },
+        "quartic-intervals-reproduction.zip": {
+          "size": 303914,
+          "checksum": "md5:d3bb70e7f31e70c724d9d56ffa1c1036",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645982/files/quartic-intervals-reproduction.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "e0d13635ad945250b65adf45851f23c6159878e3a6cb7441cf845d5f365f1ae5",
+          "manifest_sha256_matches_github": true
+        },
+        "CITATION.cff": {
+          "size": 1463,
+          "checksum": "md5:6b1cc7882a3e9e64b283a99fe8d289ab",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645982/files/CITATION.cff/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "1d36e6383ebe690df7520092815e13ed60a04498a9ca0f7dd28ec88e8d827536",
+          "manifest_sha256_matches_github": true
+        }
+      },
+      "related_identifiers": [
+        {
+          "identifier": "10.1007/s10476-026-00184-y",
+          "relation": "references",
+          "resource_type": "publication-article",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "10.5486/PMD.2013.5748",
+          "relation": "references",
+          "resource_type": "publication-article",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "10.1007/BF01388432",
+          "relation": "references",
+          "resource_type": "publication-article",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "https://github.com/F1Justin/MathLab/tree/0cc2c6af0ec5b9824ace7e1cfa0446716e3f0dde/papers/editions/quartic-intervals",
+          "relation": "isSupplementedBy",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ],
+      "github_tag": "quartic-intervals-v1.0.0",
+      "manifest_download": {
+        "http": 200,
+        "url": "https://zenodo.org/api/records/24645982/files/SHA256SUMS/content",
+        "type": "application/octet-stream",
+        "length": "363"
+      },
+      "manifest_zenodo_md5_matches": true,
+      "manifest_sha256_matches_github": true
+    },
+    "24645976": {
+      "id": 24645976,
+      "doi": "10.5281/zenodo.24645976",
+      "conceptdoi": "10.5281/zenodo.24645975",
+      "version": "1.0.0",
+      "title": "A sharp real-rootedness threshold for products of weighted Delannoy triangles",
+      "status": "published",
+      "access_right": "open",
+      "url": "https://zenodo.org/records/24645976",
+      "files": {
+        "CITATION.cff": {
+          "size": 1493,
+          "checksum": "md5:edcd8fc4c51b07502b9ba89a748afd1f",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645976/files/CITATION.cff/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "7dbd8f00981dc6f93854511aebd0d52dcf238450a08f564791328a070dab5caa",
+          "manifest_sha256_matches_github": true
+        },
+        "delannoy-products.pdf": {
+          "size": 266555,
+          "checksum": "md5:6dd45735bc421f14f99f52887a37929c",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645976/files/delannoy-products.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "b80b284387235c4c49adb5f5bfe505d5e4096acaec774a361524dd495e5a836d",
+          "manifest_sha256_matches_github": true
+        },
+        "delannoy-products-reproduction.zip": {
+          "size": 273610,
+          "checksum": "md5:b8b836b702b318fadb51b36079e18d8e",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645976/files/delannoy-products-reproduction.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "290c0c8420c089ec3bf5e5cbb6a26ff2af951660e741e15bd148f8137cc5f9f4",
+          "manifest_sha256_matches_github": true
+        },
+        "delannoy-products-source.zip": {
+          "size": 4947,
+          "checksum": "md5:dbe52b26c43423af8bd0f5eb267d7411",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645976/files/delannoy-products-source.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "85c996a10c612d27e7b04e9f1d75e368d9152c53228d730ba95de5283cf0de10",
+          "manifest_sha256_matches_github": true
+        },
+        "SHA256SUMS": {
+          "size": 363,
+          "checksum": "md5:a49739fae07869d94d4f56af39db2db6",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645976/files/SHA256SUMS/content"
+          },
+          "github_bytes_match": true
+        }
+      },
+      "related_identifiers": [
+        {
+          "identifier": "https://arxiv.org/abs/2607.01572",
+          "relation": "references",
+          "resource_type": "publication-preprint",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://github.com/the-omega-institute/trureturing/issues/15051",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://arxiv.org/abs/2611.27395",
+          "relation": "references",
+          "resource_type": "publication-preprint",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://github.com/F1Justin/MathLab/tree/fed2c2c593ac36a5b452716b88b91d94ac3c5429/papers/editions/delannoy-products",
+          "relation": "isSupplementedBy",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ],
+      "github_tag": "delannoy-products-v1.0.0",
+      "manifest_download": {
+        "http": 200,
+        "url": "https://zenodo.org/api/records/24645976/files/SHA256SUMS/content",
+        "type": "application/octet-stream",
+        "length": "363"
+      },
+      "manifest_zenodo_md5_matches": true,
+      "manifest_sha256_matches_github": true
+    },
+    "24645980": {
+      "id": 24645980,
+      "doi": "10.5281/zenodo.24645980",
+      "conceptdoi": "10.5281/zenodo.24645979",
+      "version": "1.0.0",
+      "title": "Approximation by compact even convolution squares on the line",
+      "status": "published",
+      "access_right": "open",
+      "url": "https://zenodo.org/records/24645980",
+      "files": {
+        "convolution-radius-source.zip": {
+          "size": 10821,
+          "checksum": "md5:829356986f012cfdb27c0279e946b12d",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645980/files/convolution-radius-source.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "0533cee2f026128d414844f4732b110638ae9cf5363869d72cec728a10e3daef",
+          "manifest_sha256_matches_github": true
+        },
+        "SHA256SUMS": {
+          "size": 366,
+          "checksum": "md5:7fdcb3b57b8cd2f24e8a583a1df9f3d3",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645980/files/SHA256SUMS/content"
+          },
+          "github_bytes_match": true
+        },
+        "convolution-radius.pdf": {
+          "size": 330574,
+          "checksum": "md5:a63840b4c5ee4dbc84e56f79ceb9434c",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645980/files/convolution-radius.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "0bbed4b4e7391ddc2e88065b67ea0bcbc32112ddc4a19da72fdd8ef77555c8eb",
+          "manifest_sha256_matches_github": true
+        },
+        "convolution-radius-reproduction.zip": {
+          "size": 358266,
+          "checksum": "md5:de1b6ab9f359386570770a834da12cab",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645980/files/convolution-radius-reproduction.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "82fa1f8f4978326061276931570f454ed538d863f412046230dcc0d1bd629c40",
+          "manifest_sha256_matches_github": true
+        },
+        "CITATION.cff": {
+          "size": 1572,
+          "checksum": "md5:4ecba61958c8b586ec96ecbd56bdc099",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645980/files/CITATION.cff/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "cfbc2cadc16603ebf67c1f7108927c63bb7491633713d0ed7b9969dd92939cc4",
+          "manifest_sha256_matches_github": true
+        }
+      },
+      "related_identifiers": [
+        {
+          "identifier": "10.1090/S0002-9947-04-03502-0",
+          "relation": "references",
+          "resource_type": "publication-article",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "10.5802/aif.1138",
+          "relation": "references",
+          "resource_type": "publication-article",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "10.5281/zenodo.24326518",
+          "relation": "references",
+          "resource_type": "publication-preprint",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "10.5281/zenodo.24644408",
+          "relation": "references",
+          "resource_type": "publication-preprint",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "https://github.com/F1Justin/MathLab/tree/de9c453797cd71bedf7a9bc1ff598efe75aeb613/papers/editions/convolution-radius",
+          "relation": "isSupplementedBy",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ],
+      "github_tag": "convolution-radius-v1.0.0",
+      "manifest_download": {
+        "http": 200,
+        "url": "https://zenodo.org/api/records/24645980/files/SHA256SUMS/content",
+        "type": "application/octet-stream",
+        "length": "366"
+      },
+      "manifest_zenodo_md5_matches": true,
+      "manifest_sha256_matches_github": true
+    },
+    "24780805": {
+      "id": 24780805,
+      "doi": "10.5281/zenodo.24780805",
+      "conceptdoi": "10.5281/zenodo.24780804",
+      "version": "2.0.0",
+      "title": "Weighted Schubert matroid Z-polynomials with one or two long columns",
+      "status": "published",
+      "access_right": "open",
+      "url": "https://zenodo.org/records/24780805",
+      "files": {
+        "schubert.pdf": {
+          "size": 378599,
+          "checksum": "md5:093680f7c1a7671e02d76e3441879422",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780805/files/schubert.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "207bad27975fa2c7831e5f32fcb47a5e691677ba61c0b7a120e77f7997645c1f",
+          "manifest_sha256_matches_github": true
+        },
+        "citation.bib": {
+          "size": 276,
+          "checksum": "md5:999eba1d66784ceddc60f0a0d1993c44",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780805/files/citation.bib/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "75b32fcc99d3dfced28d3864603f7b51a822520b5de32587f11ccafed2e56d77",
+          "manifest_sha256_matches_github": true
+        },
+        "schubert-jacobi-reproduction.zip": {
+          "size": 13587319,
+          "checksum": "md5:8408002edcda8eb645144d09b678c056",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780805/files/schubert-jacobi-reproduction.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "930a5b6f7e7b4fdb5419b897d1c30e9abff527e663588a8343324fa20bfbfeae",
+          "manifest_sha256_matches_github": true
+        },
+        "schubert-jacobi-source.zip": {
+          "size": 19372,
+          "checksum": "md5:21dccec22e16c064beaff286b1dc24df",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780805/files/schubert-jacobi-source.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "d10d99df92d948a45aef49ed1968595d3625c19bb550537b4b38b4e9c1478ca1",
+          "manifest_sha256_matches_github": true
+        },
+        "SHA256SUMS": {
+          "size": 350,
+          "checksum": "md5:020975305042cde55da15513e3025d97",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780805/files/SHA256SUMS/content"
+          },
+          "github_bytes_match": true
+        }
+      },
+      "related_identifiers": [],
+      "github_tag": "schubert-jacobi-v2.0.0",
+      "manifest_download": {
+        "http": 200,
+        "url": "https://zenodo.org/api/records/24780805/files/SHA256SUMS/content",
+        "type": "application/octet-stream",
+        "length": "350"
+      },
+      "manifest_zenodo_md5_matches": true,
+      "manifest_sha256_matches_github": true
+    },
+    "24780945": {
+      "id": 24780945,
+      "doi": "10.5281/zenodo.24780945",
+      "conceptdoi": "10.5281/zenodo.24780944",
+      "version": "1.0.0",
+      "title": "Real and nonreal zeros of Gamma-weighted set partitions",
+      "status": "published",
+      "access_right": "open",
+      "url": "https://zenodo.org/records/24780945",
+      "files": {
+        "gamma-large-blocks-proofs.pdf": {
+          "size": 875540,
+          "checksum": "md5:2c51311f7c8627dc48edc6335f835989",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780945/files/gamma-large-blocks-proofs.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "a7b40316c4f9ea59077b1783bde4c64105f9836ae057166c581a5c1bdc02bc84",
+          "manifest_sha256_matches_github": true
+        },
+        "gamma-large-blocks-proof-sources.zip": {
+          "size": 126033,
+          "checksum": "md5:082a7ad35650a443ed2e46274a74e591",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780945/files/gamma-large-blocks-proof-sources.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "31b91c0369dced04d9337b3bca14ebf8814f27825e4129d092979d28a7e2ead5",
+          "manifest_sha256_matches_github": true
+        },
+        "citation.bib": {
+          "size": 268,
+          "checksum": "md5:c83b7a62d330706dd970ff3710c7cb08",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780945/files/citation.bib/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "3347e4fcda6cd4a431d0409a23d569a8b5ab563cccf93ebe789962fad1cd061b",
+          "manifest_sha256_matches_github": true
+        },
+        "gamma-large-blocks-source.zip": {
+          "size": 8976,
+          "checksum": "md5:22a3885f2412b278382cabeb343d79d7",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780945/files/gamma-large-blocks-source.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "1c9bbc7f0836e91d4e732bb0741b74bbdfbd0ab4434b774dea69b63610dc4228",
+          "manifest_sha256_matches_github": true
+        },
+        "gamma-large-blocks.pdf": {
+          "size": 309700,
+          "checksum": "md5:a5d001b908992c89433cd34c48fb6ea8",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780945/files/gamma-large-blocks.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "88d62adda4af3f5fd14815171e04cfb75b733f28f81153caff8f44b88ecfb5a5",
+          "manifest_sha256_matches_github": true
+        },
+        "SHA256SUMS": {
+          "size": 565,
+          "checksum": "md5:ff03953e9cb01e904465549eabd93f69",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780945/files/SHA256SUMS/content"
+          },
+          "github_bytes_match": true
+        },
+        "gamma-large-blocks-reproduction.zip": {
+          "size": 13587319,
+          "checksum": "md5:8408002edcda8eb645144d09b678c056",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780945/files/gamma-large-blocks-reproduction.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "930a5b6f7e7b4fdb5419b897d1c30e9abff527e663588a8343324fa20bfbfeae",
+          "manifest_sha256_matches_github": true
+        }
+      },
+      "related_identifiers": [],
+      "github_tag": "gamma-large-blocks-v1.0.0",
+      "manifest_download": {
+        "http": 200,
+        "url": "https://zenodo.org/api/records/24780945/files/SHA256SUMS/content",
+        "type": "application/octet-stream",
+        "length": "565"
+      },
+      "manifest_zenodo_md5_matches": true,
+      "manifest_sha256_matches_github": true
+    },
+    "24644420": {
+      "id": 24644420,
+      "doi": "10.5281/zenodo.24644420",
+      "conceptdoi": "10.5281/zenodo.24644419",
+      "version": "1.0.0",
+      "title": "Exact covering deficits and exclusive residue classes for divisor families",
+      "status": "published",
+      "access_right": "open",
+      "url": "https://zenodo.org/records/24644420",
+      "files": {
+        "SHA256SUMS": {
+          "size": 351,
+          "checksum": "md5:7ec199638433b078b75db37972dc1d0a",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644420/files/SHA256SUMS/content"
+          },
+          "github_bytes_match": true
+        },
+        "odd-coverings-source.zip": {
+          "size": 6924,
+          "checksum": "md5:e0b8fc67b321bd574fca1a7cbc79b629",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644420/files/odd-coverings-source.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "6023b1262627f5e5c188dfe6374a11bbc7a43fe70c78f1213de79aea8504d8b1",
+          "manifest_sha256_matches_github": true
+        },
+        "ternary-tower.pdf": {
+          "size": 274198,
+          "checksum": "md5:88439ac2e3b93055eb3d8e3638a1ecac",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644420/files/ternary-tower.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "6c8380261d29e77649f2d809e1c77351658350459c495e0717ad6741a47bc24c",
+          "manifest_sha256_matches_github": true
+        },
+        "odd-coverings-reproduction.zip": {
+          "size": 284342,
+          "checksum": "md5:4b6eba2f9e16c2e3311286086e5ebfc2",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644420/files/odd-coverings-reproduction.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "6ff6899289519377354b588098e3c7b18713e9f138680ec110132812dc2460d1",
+          "manifest_sha256_matches_github": true
+        },
+        "CITATION.cff": {
+          "size": 1882,
+          "checksum": "md5:62fd118fecb010220038a67854e03fcf",
+          "links": {
+            "self": "https://zenodo.org/api/records/24644420/files/CITATION.cff/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "a073a598822c5b3bf97e706513680104a08a87090144e0043d4f32a491a89814",
+          "manifest_sha256_matches_github": true
+        }
+      },
+      "related_identifiers": [
+        {
+          "identifier": "10.1090/mcom/4209",
+          "relation": "references",
+          "resource_type": "publication-article",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "10.1007/BF02579368",
+          "relation": "references",
+          "resource_type": "publication-article",
+          "scheme": "doi"
+        },
+        {
+          "identifier": "https://michaelschroeder.ai/research/Erdos278/companion",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://github.com/F1Justin/MathLab/tree/04c081563de5b7b9334acf5b7ea7d0f503672a02/papers/editions/odd-coverings",
+          "relation": "isSupplementedBy",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ],
+      "github_tag": "divisor-coverings-v1.0.0",
+      "manifest_download": {
+        "http": 200,
+        "url": "https://zenodo.org/api/records/24644420/files/SHA256SUMS/content",
+        "type": "application/octet-stream",
+        "length": "351"
+      },
+      "manifest_zenodo_md5_matches": true,
+      "manifest_sha256_matches_github": true
+    },
+    "24645984": {
+      "id": 24645984,
+      "doi": "10.5281/zenodo.24645984",
+      "conceptdoi": "10.5281/zenodo.24645983",
+      "version": "1.0.0",
+      "title": "Unit directions and additive colourings of a reflected heptagon module",
+      "status": "published",
+      "access_right": "open",
+      "url": "https://zenodo.org/records/24645984",
+      "files": {
+        "SHA256SUMS": {
+          "size": 369,
+          "checksum": "md5:9d6cc3d729f28426369b8fcaf5d3c4bf",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645984/files/SHA256SUMS/content"
+          },
+          "github_bytes_match": true
+        },
+        "heptagon-directions.pdf": {
+          "size": 262110,
+          "checksum": "md5:c1d8c9eabc4a80252b71cc7ee181de7f",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645984/files/heptagon-directions.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "7653f05877b97b62e82dc29dc74c551a96bf706b14b0dcd7959757e51af56ad4",
+          "manifest_sha256_matches_github": true
+        },
+        "heptagon-directions-reproduction.zip": {
+          "size": 272157,
+          "checksum": "md5:102b4e35096c6911dd77238d206e8377",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645984/files/heptagon-directions-reproduction.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "60e0fcd6bb717fbb7d3a976deb383322575ba02657dbda9f7d498e1fe58548b2",
+          "manifest_sha256_matches_github": true
+        },
+        "CITATION.cff": {
+          "size": 1650,
+          "checksum": "md5:b2e4872c3c502ee9a01c5ad98c4d9588",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645984/files/CITATION.cff/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "b696ed9df2b00d6d3eee6121a1ffce179ccb873819415dbfc8442af97fe59592",
+          "manifest_sha256_matches_github": true
+        },
+        "heptagon-directions-source.zip": {
+          "size": 4562,
+          "checksum": "md5:f6901f3734cee0fa1c5f0d1fe11b4b79",
+          "links": {
+            "self": "https://zenodo.org/api/records/24645984/files/heptagon-directions-source.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "a3016fb60d81e1b8f544c3098dd085f1a1d29431671fae59f936aa49a62a169b",
+          "manifest_sha256_matches_github": true
+        }
+      },
+      "related_identifiers": [
+        {
+          "identifier": "https://arxiv.org/abs/2608.04542v1",
+          "relation": "references",
+          "resource_type": "publication-preprint",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://arxiv.org/abs/2611.28518v1",
+          "relation": "references",
+          "resource_type": "publication-preprint",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://arxiv.org/abs/math/0511147",
+          "relation": "references",
+          "resource_type": "publication-preprint",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://github.com/bprzybocki/G449/tree/125bfda97ed1d336f84694de04dedcfb349c5164",
+          "relation": "references",
+          "resource_type": "other",
+          "scheme": "url"
+        },
+        {
+          "identifier": "https://github.com/F1Justin/MathLab/tree/373c9bd6e6d8fbd24e6ce5d48d0124f643ebe951/papers/editions/heptagon-directions",
+          "relation": "isSupplementedBy",
+          "resource_type": "other",
+          "scheme": "url"
+        }
+      ],
+      "github_tag": "heptagon-directions-v1.0.0",
+      "manifest_download": {
+        "http": 200,
+        "url": "https://zenodo.org/api/records/24645984/files/SHA256SUMS/content",
+        "type": "application/octet-stream",
+        "length": "369"
+      },
+      "manifest_zenodo_md5_matches": true,
+      "manifest_sha256_matches_github": true
+    },
+    "24780685": {
+      "id": 24780685,
+      "doi": "10.5281/zenodo.24780685",
+      "conceptdoi": "10.5281/zenodo.24780684",
+      "version": "2.0.0",
+      "title": "The even ramp factor in the Sidon window–table problem",
+      "status": "published",
+      "access_right": "open",
+      "url": "https://zenodo.org/records/24780685",
+      "files": {
+        "canonical-ramp-reproduction.zip": {
+          "size": 13587319,
+          "checksum": "md5:8408002edcda8eb645144d09b678c056",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780685/files/canonical-ramp-reproduction.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "930a5b6f7e7b4fdb5419b897d1c30e9abff527e663588a8343324fa20bfbfeae",
+          "manifest_sha256_matches_github": true
+        },
+        "canonical-ramp.pdf": {
+          "size": 1334440,
+          "checksum": "md5:f30d940f1f8a485d910c18e128060e81",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780685/files/canonical-ramp.pdf/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "8c55c5860f1a54a71128111d023e08274cb2181af9143727dc588ae201640535",
+          "manifest_sha256_matches_github": true
+        },
+        "citation.bib": {
+          "size": 256,
+          "checksum": "md5:d819730912851b2286bc79b3ffc477bc",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780685/files/citation.bib/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "db96be51780d31f8a8d6a041c1cbf2b21de521dfde9ba03f0c7f2f8fdd6e949c",
+          "manifest_sha256_matches_github": true
+        },
+        "canonical-ramp-source.zip": {
+          "size": 200622,
+          "checksum": "md5:6683c20fffd6fe9a228677f40d58d990",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780685/files/canonical-ramp-source.zip/content"
+          },
+          "github_bytes_match": true,
+          "manifest_sha256": "332265ade663f1a1dd1230a10533351e91c3b1dffa5792d8b077411d6320dbd6",
+          "manifest_sha256_matches_github": true
+        },
+        "SHA256SUMS": {
+          "size": 354,
+          "checksum": "md5:e63028ab6722a367fa26f6212eb9d64c",
+          "links": {
+            "self": "https://zenodo.org/api/records/24780685/files/SHA256SUMS/content"
+          },
+          "github_bytes_match": true
+        }
+      },
+      "related_identifiers": [
+        {
+          "identifier": "10.5281/zenodo.24644408",
+          "relation": "cites",
+          "resource_type": "publication-preprint",
+          "scheme": "doi"
+        }
+      ],
+      "github_tag": "wt-width-v2.0.0",
+      "manifest_download": {
+        "http": 200,
+        "url": "https://zenodo.org/api/records/24780685/files/SHA256SUMS/content",
+        "type": "application/octet-stream",
+        "length": "354"
+      },
+      "manifest_zenodo_md5_matches": true,
+      "manifest_sha256_matches_github": true
+    }
+  },
+  "hexagon_author_query": {
+    "http": 200,
+    "url": "https://hexagonmath.org/api/v1/works?q=Chengyi+Fang&limit=100",
+    "type": "application/json",
+    "length": null
+  },
+  "hexagon_author_total": 14,
+  "hexagon_versions": [
+    {
+      "identifier": "2611.01129",
+      "title": "The real-rootedness threshold for set partitions counted by large blocks",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-11-26 13:57:03",
+      "pageCount": 17,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01129v1",
+        "pdf": "https://hexagonmath.org/pdf/2611.01129v1",
+        "source": "https://hexagonmath.org/src/2611.01129v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01129v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01129v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01129v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01129v1",
+      "files": [
+        {
+          "filename": "2611.01129v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 390426,
+          "sha256": "6518f36bb98f17374856b40d009921bb2ba35d057385b78586e86a63dc1cac51",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01129v1"
+          }
+        },
+        {
+          "filename": "partitions.tex",
+          "kind": "source",
+          "sizeBytes": 64139,
+          "sha256": "55a63e3c59c84d0580924afeb3b8f29bf37d65afc06e9e29e9a56adf954138c7",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01129v1"
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01129v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01129v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2611.01129",
+      "title": "The real-rootedness threshold for set partitions counted by large blocks",
+      "status": "published",
+      "versionNumber": 2,
+      "versionCreatedAt": "2026-11-27 11:20:29",
+      "pageCount": 18,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01129v2",
+        "pdf": "https://hexagonmath.org/pdf/2611.01129v2",
+        "source": "https://hexagonmath.org/src/2611.01129v2",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01129v2/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01129v2"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01129v2",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01129v2",
+      "files": [
+        {
+          "filename": "2611.01129v2.pdf",
+          "kind": "paper",
+          "sizeBytes": 403630,
+          "sha256": "cc3a4440532761c9fd5a80a4a26731f7b0cb9d3b37987c16471712a5dfaeeeaf",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01129v2"
+          }
+        },
+        {
+          "filename": "partitions.tex",
+          "kind": "source",
+          "sizeBytes": 72398,
+          "sha256": "a1ce0b9e336af2eea33ad20f858776586fb96112137727274a358897495d1258",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01129v2"
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01129v2",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01129v2",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2611.01129",
+      "title": "The real-rootedness threshold for set partitions counted by large blocks",
+      "status": "published",
+      "versionNumber": 3,
+      "versionCreatedAt": "2026-11-29 06:08:52",
+      "pageCount": 23,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01129v3",
+        "pdf": "https://hexagonmath.org/pdf/2611.01129v3",
+        "source": "https://hexagonmath.org/src/2611.01129v3",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01129v3/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01129v3"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01129v3",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01129v3",
+      "files": [
+        {
+          "filename": "2611.01129v3.pdf",
+          "kind": "paper",
+          "sizeBytes": 480656,
+          "sha256": "1672424c7edc5b1ff827d64d990436b1831b87ca793351d45ae4ae692c4b6edb",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01129v3"
+          }
+        },
+        {
+          "filename": "large-blocks.tex",
+          "kind": "source",
+          "sizeBytes": 15021,
+          "sha256": "3f9ae4053accd3372e7fc2f241a2fc1752cc3012b8d27d19af53f1353d43859d",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01129v3"
+          }
+        },
+        {
+          "filename": "large-blocks-source.zip",
+          "kind": "source-archive",
+          "sizeBytes": 40536,
+          "sha256": "60b0b490fa35c0dd04dc4874ac97e10beee0bf62f5c1976b3ce3644ec34d6f94",
+          "sourceRole": "archive-evidence",
+          "links": {
+            "download": null
+          }
+        },
+        {
+          "filename": "failure.tex",
+          "kind": "source-asset",
+          "sizeBytes": 6783,
+          "sha256": "b2e395a01dc00c811c6bb1289f7c477c80d270a3cfed42fbf060df6cb57378fb",
+          "sourceRole": "compilation-input",
+          "links": {
+            "download": "https://hexagonmath.org/api/files/5c292bc7-f387-4270-80c4-2cb911f54a50"
+          }
+        },
+        {
+          "filename": "positive-details.tex",
+          "kind": "source-asset",
+          "sizeBytes": 39706,
+          "sha256": "2790d882ca39dc8f966374157e43059994e016b9e58ae1b5066ae3943e1a9681",
+          "sourceRole": "compilation-input",
+          "links": {
+            "download": "https://hexagonmath.org/api/files/049fa7fc-03d5-4dc4-8b26-656b654f9474"
+          }
+        },
+        {
+          "filename": "positive.tex",
+          "kind": "source-asset",
+          "sizeBytes": 13802,
+          "sha256": "23efbb8413f80ea55513db401d9f3ebe74b7c2aae725c4501e37a707d31f1925",
+          "sourceRole": "compilation-input",
+          "links": {
+            "download": "https://hexagonmath.org/api/files/4caa7ae5-544d-42a3-832b-883f9c2a5e1a"
+          }
+        },
+        {
+          "filename": "small-thresholds.tex",
+          "kind": "source-asset",
+          "sizeBytes": 15869,
+          "sha256": "50c44b86741a2d30e25e8d14a9f1d68a0b24274f513a559fec4976a1fd1c8107",
+          "sourceRole": "compilation-input",
+          "links": {
+            "download": "https://hexagonmath.org/api/files/0275ca07-e80b-45f7-8e5c-f9e7c62b7786"
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01129v3",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01129v3",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2611.01129",
+      "title": "The real-rootedness threshold for set partitions counted by large blocks",
+      "status": "published",
+      "versionNumber": 4,
+      "versionCreatedAt": "2026-12-03 11:31:48",
+      "pageCount": 36,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01129v4",
+        "pdf": "https://hexagonmath.org/pdf/2611.01129v4",
+        "source": "https://hexagonmath.org/src/2611.01129v4",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01129v4/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01129v4"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01129v4",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01129v4",
+      "files": [
+        {
+          "filename": "2611.01129v4.pdf",
+          "kind": "paper",
+          "sizeBytes": 572541,
+          "sha256": "5dbe407806b2c8f5fd0477c7346651122aff014ab6d9cb42567f47059e4be4f6",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01129v4"
+          }
+        },
+        {
+          "filename": "large-blocks.tex",
+          "kind": "source",
+          "sizeBytes": 136903,
+          "sha256": "986b1818b05a298e14e2bb231a4655ab6e81c834176f4c337d7ad8167b581a4b",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01129v4"
+          }
+        },
+        {
+          "filename": "large-blocks-source.zip",
+          "kind": "source-archive",
+          "sizeBytes": 56309,
+          "sha256": "724da1ecc370e2a30894fc70e88ccacef312b7182c82db83e722d4d9d7ebe89c",
+          "sourceRole": "archive-evidence",
+          "links": {
+            "download": null
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01129v4",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01129v4",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2611.01186",
+      "title": "A sharp phase neighbourhood for consecutive lonely runners",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-11-27 11:18:14",
+      "pageCount": 3,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01186v1",
+        "pdf": "https://hexagonmath.org/pdf/2611.01186v1",
+        "source": "https://hexagonmath.org/src/2611.01186v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01186v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01186v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01186v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01186v1",
+      "files": [
+        {
+          "filename": "2611.01186v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 256984,
+          "sha256": "49a37ca71595923aa772f640b0ca6fb8f3688493967e26cebf6e3859a14e8cdd",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01186v1"
+          }
+        },
+        {
+          "filename": "phases.tex",
+          "kind": "source",
+          "sizeBytes": 10420,
+          "sha256": "bfdaae715daec47039c6ed29db6bbcdcf7b6a0b704d9c3d820b08210ea83469c",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01186v1"
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01186v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01186v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2611.01188",
+      "title": "Compatible local replacements for shifted lonely runners",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-11-27 11:21:37",
+      "pageCount": 9,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01188v1",
+        "pdf": "https://hexagonmath.org/pdf/2611.01188v1",
+        "source": "https://hexagonmath.org/src/2611.01188v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01188v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01188v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01188v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01188v1",
+      "files": [
+        {
+          "filename": "2611.01188v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 330516,
+          "sha256": "91d2903cab917e08754cc5c6f3ee591010360597b5dfefeead5eee2831afa83f",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01188v1"
+          }
+        },
+        {
+          "filename": "compatible-replacements.tex",
+          "kind": "source",
+          "sizeBytes": 26845,
+          "sha256": "0e317b12faf5b9984cb79e8ff3064bd930be300e4da80eb0ebbef77ffbd116bf",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01188v1"
+          }
+        },
+        {
+          "filename": "source.zip",
+          "kind": "source-archive",
+          "sizeBytes": 12353,
+          "sha256": "8d003d604d203ec9aa047defc961bf97671c799a4fba068b6219514fa52547fb",
+          "sourceRole": "archive-evidence",
+          "links": {
+            "download": null
+          }
+        },
+        {
+          "filename": "recipes.tex",
+          "kind": "source-asset",
+          "sizeBytes": 8515,
+          "sha256": "34baa7543a78927afd566499323762591b8369e68ecdc1719bc63712fe03880a",
+          "sourceRole": "compilation-input",
+          "links": {
+            "download": "https://hexagonmath.org/api/files/eefce44e-680b-4141-a351-77cad4ddf285"
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01188v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01188v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2611.01189",
+      "title": "One-runner extension and phase stability of a 57-runner shifted configuration",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-11-27 11:22:15",
+      "pageCount": 7,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01189v1",
+        "pdf": "https://hexagonmath.org/pdf/2611.01189v1",
+        "source": "https://hexagonmath.org/src/2611.01189v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01189v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01189v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01189v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01189v1",
+      "files": [
+        {
+          "filename": "2611.01189v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 277076,
+          "sha256": "54b0655ef681a26558740c0d0291952bd595b6b6cd8a267117eb558da213a3b0",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01189v1"
+          }
+        },
+        {
+          "filename": "frozen-extension.tex",
+          "kind": "source",
+          "sizeBytes": 26138,
+          "sha256": "cb10a341012b310b6e3c45e3c5fef04c1125a3cd58d219b300fda4c86412e5bf",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01189v1"
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01189v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01189v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2611.01336",
+      "title": "Deterministic symmetric approximation of Sidon window–table witnesses",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-11-29 06:10:23",
+      "pageCount": 8,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01336v1",
+        "pdf": "https://hexagonmath.org/pdf/2611.01336v1",
+        "source": "https://hexagonmath.org/src/2611.01336v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01336v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01336v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01336v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01336v1",
+      "files": [
+        {
+          "filename": "2611.01336v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 357825,
+          "sha256": "27c46a5834448f865ffb41c4ce1af4f57a2bf96fcadb8778a8220d792f1bc9ea",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01336v1"
+          }
+        },
+        {
+          "filename": "single-even-window.tex",
+          "kind": "source",
+          "sizeBytes": 20807,
+          "sha256": "b1fabf945d2847df8edae9282a3d07aa49d3b9a1f544ab70088fe02740a59660",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01336v1"
+          }
+        },
+        {
+          "filename": "even-windows-source.zip",
+          "kind": "source-archive",
+          "sizeBytes": 14749,
+          "sha256": "5a04ef26e522dcc7232b5a0729ed2cd2b96a5db7eacfcb096b8816e5b54767d1",
+          "sourceRole": "archive-evidence",
+          "links": {
+            "download": null
+          }
+        },
+        {
+          "filename": "lattice-proof.tex",
+          "kind": "source-asset",
+          "sizeBytes": 9960,
+          "sha256": "858965bc6955ca5daa0118af77939c137ebab7bac16e3ac09a7b55053118f196",
+          "sourceRole": "compilation-input",
+          "links": {
+            "download": "https://hexagonmath.org/api/files/12db3778-ca96-4b74-9db6-04289b7ec60a"
+          }
+        },
+        {
+          "filename": "lower-test.tex",
+          "kind": "source-asset",
+          "sizeBytes": 2295,
+          "sha256": "e1a77ebfcb3468acfeb76dd1da39e94d86e0ef0bb0fd1ffdd7da5527b2397274",
+          "sourceRole": "compilation-input",
+          "links": {
+            "download": "https://hexagonmath.org/api/files/2e906dc5-6872-43c2-abe1-c0c7d49593bd"
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01336v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01336v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2611.01337",
+      "title": "Exact covering deficits and exclusive residue classes for divisor families",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-11-29 06:10:24",
+      "pageCount": 4,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01337v1",
+        "pdf": "https://hexagonmath.org/pdf/2611.01337v1",
+        "source": "https://hexagonmath.org/src/2611.01337v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01337v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01337v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01337v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01337v1",
+      "files": [
+        {
+          "filename": "2611.01337v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 274354,
+          "sha256": "93ea33cdb6fdafb5e20edb421ec9baba5dec72f5e464556cee6de01a4162f1af",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01337v1"
+          }
+        },
+        {
+          "filename": "ternary-tower.tex",
+          "kind": "source",
+          "sizeBytes": 15809,
+          "sha256": "2d1b75e8d1e7df85c3d48f8f41cb0383cf96fbb6b9014ade4e8526dff98fed5a",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01337v1"
+          }
+        },
+        {
+          "filename": "odd-coverings-source.zip",
+          "kind": "source-archive",
+          "sizeBytes": 6924,
+          "sha256": "6023b1262627f5e5c188dfe6374a11bbc7a43fe70c78f1213de79aea8504d8b1",
+          "sourceRole": "archive-evidence",
+          "links": {
+            "download": null
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01337v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01337v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "request": {
+        "http": 404,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01337v2"
+      },
+      "requested_identifier": "2611.01337v2"
+    },
+    {
+      "identifier": "2611.01343",
+      "title": "A sharp real-rootedness threshold for products of weighted Delannoy triangles",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-11-29 07:32:13",
+      "pageCount": 3,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01343v1",
+        "pdf": "https://hexagonmath.org/pdf/2611.01343v1",
+        "source": "https://hexagonmath.org/src/2611.01343v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01343v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01343v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01343v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01343v1",
+      "files": [
+        {
+          "filename": "2611.01343v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 267035,
+          "sha256": "5a3fea461674ca3dc753f92efb7f2af6f172b1f3a24fd240d361c5344f695fe9",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01343v1"
+          }
+        },
+        {
+          "filename": "delannoy-products.tex",
+          "kind": "source",
+          "sizeBytes": 10637,
+          "sha256": "ffba9eac9452847d737beae63b0d80e38991cfcd3c758c6e3c7130dfc00e9de9",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01343v1"
+          }
+        },
+        {
+          "filename": "delannoy-products-source.zip",
+          "kind": "source-archive",
+          "sizeBytes": 4947,
+          "sha256": "85c996a10c612d27e7b04e9f1d75e368d9152c53228d730ba95de5283cf0de10",
+          "sourceRole": "archive-evidence",
+          "links": {
+            "download": null
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01343v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01343v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2611.01344",
+      "title": "Integer {2}-domination on five-row cylinders",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-11-29 07:32:14",
+      "pageCount": 2,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01344v1",
+        "pdf": "https://hexagonmath.org/pdf/2611.01344v1",
+        "source": "https://hexagonmath.org/src/2611.01344v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01344v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01344v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01344v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01344v1",
+      "files": [
+        {
+          "filename": "2611.01344v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 334626,
+          "sha256": "c5cf6da6772a91607fa13ce07fb7b357a9466975bb191d10e9f34718e90424a9",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01344v1"
+          }
+        },
+        {
+          "filename": "five-row-cylinders.tex",
+          "kind": "source",
+          "sizeBytes": 8129,
+          "sha256": "3836b2244d6e278390794f8c35a77a729c651776ce4439db4fd83f4c63a5a7b1",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01344v1"
+          }
+        },
+        {
+          "filename": "five-row-cylinders-source.zip",
+          "kind": "source-archive",
+          "sizeBytes": 3856,
+          "sha256": "6f1147ba307bc59229aa6a30d9e1884907dec9ac5bc2dfed36f4e0a6b710fc05",
+          "sourceRole": "archive-evidence",
+          "links": {
+            "download": null
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01344v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01344v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2611.01436",
+      "title": "Approximation by compact even convolution squares on the line",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-11-30 06:16:20",
+      "pageCount": 7,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01436v1",
+        "pdf": "https://hexagonmath.org/pdf/2611.01436v1",
+        "source": "https://hexagonmath.org/src/2611.01436v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01436v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01436v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01436v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01436v1",
+      "files": [
+        {
+          "filename": "2611.01436v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 330728,
+          "sha256": "df2e5e573baee2c58d7afe016be13e6b78dd03593d0c50617652327ff4484a3c",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01436v1"
+          }
+        },
+        {
+          "filename": "convolution-radius.tex",
+          "kind": "source",
+          "sizeBytes": 26694,
+          "sha256": "d8983e5a7c9207e9ce612fcab57ae07bc3016baa6967457df1a3c6c307f9475b",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01436v1"
+          }
+        },
+        {
+          "filename": "convolution-radius-source.zip",
+          "kind": "source-archive",
+          "sizeBytes": 10821,
+          "sha256": "0533cee2f026128d414844f4732b110638ae9cf5363869d72cec728a10e3daef",
+          "sourceRole": "archive-evidence",
+          "links": {
+            "download": null
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01436v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01436v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2611.01437",
+      "title": "A second-order Sidon interval for fourth powers",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-11-30 06:16:32",
+      "pageCount": 3,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01437v1",
+        "pdf": "https://hexagonmath.org/pdf/2611.01437v1",
+        "source": "https://hexagonmath.org/src/2611.01437v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01437v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01437v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01437v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01437v1",
+      "files": [
+        {
+          "filename": "2611.01437v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 280739,
+          "sha256": "8864130d2a8c2138ce6dcf9dc2c0f802f29a92950f5f89413b91ae947cf3c743",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01437v1"
+          }
+        },
+        {
+          "filename": "quartic-intervals.tex",
+          "kind": "source",
+          "sizeBytes": 9351,
+          "sha256": "de741723483dd707af1136ca437b302b0c77843670e564da88551457c9ed5a38",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01437v1"
+          }
+        },
+        {
+          "filename": "quartic-intervals-source.zip",
+          "kind": "source-archive",
+          "sizeBytes": 4547,
+          "sha256": "6fbed17e5dadb6806c3e04345802694420bebdd8e563336522af1145345b6d1c",
+          "sourceRole": "archive-evidence",
+          "links": {
+            "download": null
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01437v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01437v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2611.01438",
+      "title": "Unit directions and additive colourings of a reflected heptagon module",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-11-30 06:16:44",
+      "pageCount": 3,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2611.01438v1",
+        "pdf": "https://hexagonmath.org/pdf/2611.01438v1",
+        "source": "https://hexagonmath.org/src/2611.01438v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2611.01438v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2611.01438v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2611.01438v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2611.01438v1",
+      "files": [
+        {
+          "filename": "2611.01438v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 262612,
+          "sha256": "75a151a18c8dbf33507f1e76cf8efbc05c3313f69c5a4b86260f361476a4f56e",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2611.01438v1"
+          }
+        },
+        {
+          "filename": "heptagon-directions.tex",
+          "kind": "source",
+          "sizeBytes": 10072,
+          "sha256": "cfa4847454f7c59536eb471efb70bea29bc5a12ad9c4b64d8984bb80e1069d7f",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2611.01438v1"
+          }
+        },
+        {
+          "filename": "heptagon-directions-source.zip",
+          "kind": "source-archive",
+          "sizeBytes": 4562,
+          "sha256": "a3016fb60d81e1b8f544c3098dd085f1a1d29431671fae59f936aa49a62a169b",
+          "sourceRole": "archive-evidence",
+          "links": {
+            "download": null
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2611.01438v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2611.01438v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2612.00305",
+      "title": "Weighted Schubert matroid Z-polynomials with one or two long columns",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-12-03 11:31:14",
+      "pageCount": 14,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2612.00305v1",
+        "pdf": "https://hexagonmath.org/pdf/2612.00305v1",
+        "source": "https://hexagonmath.org/src/2612.00305v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2612.00305v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2612.00305v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2612.00305v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2612.00305v1",
+      "files": [
+        {
+          "filename": "2612.00305v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 378537,
+          "sha256": "57ca88a3b8ba510f1fc6c049ca496715233a62ee99bde00c2bdabccd5b2df47d",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2612.00305v1"
+          }
+        },
+        {
+          "filename": "schubert.tex",
+          "kind": "source",
+          "sizeBytes": 45959,
+          "sha256": "3bdd08f265830b7cabe89bae439209ad73ad83581bfba9ca91c18334d8dbc949",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2612.00305v1"
+          }
+        },
+        {
+          "filename": "schubert-jacobi-source.zip",
+          "kind": "source-archive",
+          "sizeBytes": 19372,
+          "sha256": "d10d99df92d948a45aef49ed1968595d3625c19bb550537b4b38b4e9c1478ca1",
+          "sourceRole": "archive-evidence",
+          "links": {
+            "download": null
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2612.00305v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2612.00305v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2612.00306",
+      "title": "Real and nonreal zeros of Gamma-weighted set partitions",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-12-03 11:35:43",
+      "pageCount": 6,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2612.00306v1",
+        "pdf": "https://hexagonmath.org/pdf/2612.00306v1",
+        "source": "https://hexagonmath.org/src/2612.00306v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2612.00306v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2612.00306v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2612.00306v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2612.00306v1",
+      "files": [
+        {
+          "filename": "2612.00306v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 309916,
+          "sha256": "0c5ec22a1cf5a0978a0bcee123b54a723ba8c2f19feed67aa1c7371a134b8932",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2612.00306v1"
+          }
+        },
+        {
+          "filename": "gamma-large-blocks.tex",
+          "kind": "source",
+          "sizeBytes": 20709,
+          "sha256": "0d2350ebd2711ef8f57535c391f0e0a481f0258ab6560c1e33985e6d487bd77b",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2612.00306v1"
+          }
+        },
+        {
+          "filename": "gamma-large-blocks-source.zip",
+          "kind": "source-archive",
+          "sizeBytes": 8976,
+          "sha256": "1c9bbc7f0836e91d4e732bb0741b74bbdfbd0ab4434b774dea69b63610dc4228",
+          "sourceRole": "archive-evidence",
+          "links": {
+            "download": null
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2612.00306v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2612.00306v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    },
+    {
+      "identifier": "2612.00307",
+      "title": "The even ramp factor in the Sidon window–table problem",
+      "status": "published",
+      "versionNumber": 1,
+      "versionCreatedAt": "2026-12-03 11:37:51",
+      "pageCount": 151,
+      "doi": null,
+      "license": "CC BY 4.0",
+      "authorshipMode": "no-human-author-claimed",
+      "humanUnderstanding": "none",
+      "links": {
+        "record": "https://hexagonmath.org/abs/2612.00307v1",
+        "pdf": "https://hexagonmath.org/pdf/2612.00307v1",
+        "source": "https://hexagonmath.org/src/2612.00307v1",
+        "source_tree": "https://hexagonmath.org/api/v1/works/2612.00307v1/source",
+        "ancillary": null,
+        "arxiv_compatible": "https://hexagonmath.org/api/query?id_list=2612.00307v1"
+      },
+      "request": {
+        "http": 200,
+        "url": "https://hexagonmath.org/api/v1/works/2612.00307v1",
+        "type": "application/json",
+        "length": null
+      },
+      "requested_identifier": "2612.00307v1",
+      "files": [
+        {
+          "filename": "2612.00307v1.pdf",
+          "kind": "paper",
+          "sizeBytes": 1328783,
+          "sha256": "4d8d535848bdeca2a27394ea342498917f9b3e7c1bb5aec35d5706f8be2af933",
+          "sourceRole": null,
+          "links": {
+            "download": "https://hexagonmath.org/api/files/compiled%3A2612.00307v1"
+          }
+        },
+        {
+          "filename": "canonical-ramp.tex",
+          "kind": "source",
+          "sizeBytes": 34059,
+          "sha256": "b9eadcff481d66326ccb12ef9470842826ebfa52ca4dd780144b75174786cece",
+          "sourceRole": "entry-point",
+          "links": {
+            "download": "https://hexagonmath.org/src/2612.00307v1"
+          }
+        },
+        {
+          "filename": "canonical-ramp-source.zip",
+          "kind": "source-archive",
+          "sizeBytes": 200622,
+          "sha256": "332265ade663f1a1dd1230a10533351e91c3b1dffa5792d8b077411d6320dbd6",
+          "sourceRole": "archive-evidence",
+          "links": {
+            "download": null
+          }
+        },
+        {
+          "filename": "canonical-ramp-proofs.tex",
+          "kind": "source-asset",
+          "sizeBytes": 549317,
+          "sha256": "e3923e9d683eb662df691546ba7098480e330b5aa3efa965d2fbf5cc51c887b7",
+          "sourceRole": "compilation-input",
+          "links": {
+            "download": "https://hexagonmath.org/api/files/4ddfc8ad-55cc-455c-b5b9-86c51ba17547"
+          }
+        }
+      ],
+      "pdf_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/pdf/2612.00307v1",
+        "type": "application/pdf",
+        "length": null,
+        "file_header_valid": true
+      },
+      "source_download": {
+        "http": 200,
+        "url": "https://hexagonmath.org/src/2612.00307v1",
+        "type": "application/zip",
+        "length": null,
+        "file_header_valid": true
+      }
+    }
+  ],
+  "priority_title_queries": {
+    "exact-cover-completion-v1.0.0": {
+      "title": "Singleton completion after adjoining one prime",
+      "hexagon": {
+        "request": {
+          "http": 200,
+          "url": "https://hexagonmath.org/api/v1/works?q=Singleton+completion+after+adjoining+one+prime&limit=50",
+          "type": "application/json",
+          "length": null
+        },
+        "total_matches": 0,
+        "matching_titles": []
+      },
+      "zenodo": {
+        "request": {
+          "http": 200,
+          "url": "https://zenodo.org/api/records?q=title%3A%22Singleton+completion+after+adjoining+one+prime%22&size=25&all_versions=true",
+          "type": "application/json",
+          "length": "501"
+        },
+        "total_matches": 0,
+        "matching_titles": []
+      },
+      "hexagon_short_query": {
+        "request": {
+          "http": 200,
+          "url": "https://hexagonmath.org/api/v1/works?q=Singleton+completion&limit=50",
+          "type": "application/json",
+          "length": null
+        },
+        "total_matches": 0,
+        "matching_titles": []
+      }
+    },
+    "divisor-coverings-v2.0.0": {
+      "title": "Exact covering deficits and exclusive residue classes for divisor families",
+      "hexagon": {
+        "request": {
+          "http": 400,
+          "url": "https://hexagonmath.org/api/v1/works?q=Exact+covering+deficits+and+exclusive+residue+classes+for+divisor+families&limit=50"
+        },
+        "total_matches": null,
+        "matching_titles": []
+      },
+      "zenodo": {
+        "request": {
+          "http": 200,
+          "url": "https://zenodo.org/api/records?q=title%3A%22Exact+covering+deficits+and+exclusive+residue+classes+for+divisor+families%22&size=25&all_versions=true",
+          "type": "application/json",
+          "length": "9189"
+        },
+        "total_matches": 1,
+        "matching_titles": [
+          {
+            "id": 24644420,
+            "title": "Exact covering deficits and exclusive residue classes for divisor families",
+            "version": "1.0.0"
+          }
+        ]
+      },
+      "hexagon_short_query": {
+        "request": {
+          "http": 200,
+          "url": "https://hexagonmath.org/api/v1/works?q=Exact+covering+deficits&limit=50",
+          "type": "application/json",
+          "length": null
+        },
+        "total_matches": 1,
+        "matching_titles": [
+          {
+            "identifier": "2611.01337",
+            "title": "Exact covering deficits and exclusive residue classes for divisor families",
+            "versionNumber": 1,
+            "sponsorName": "Chengyi Fang"
+          }
+        ]
+      }
+    },
+    "wt-width-v1.0.0": {
+      "title": "Support width in symmetric Wiener–Turán approximation",
+      "hexagon": {
+        "request": {
+          "http": 400,
+          "url": "https://hexagonmath.org/api/v1/works?q=Support+width+in+symmetric+Wiener%E2%80%93Tur%C3%A1n+approximation&limit=50"
+        },
+        "total_matches": null,
+        "matching_titles": []
+      },
+      "zenodo": {
+        "request": {
+          "http": 200,
+          "url": "https://zenodo.org/api/records?q=title%3A%22Support+width+in+symmetric+Wiener-Turan+approximation%22&size=25&all_versions=true",
+          "type": "application/json",
+          "length": "508"
+        },
+        "total_matches": 0,
+        "matching_titles": []
+      },
+      "hexagon_short_query": {
+        "request": {
+          "http": 200,
+          "url": "https://hexagonmath.org/api/v1/works?q=Support+width+in+symmetric&limit=50",
+          "type": "application/json",
+          "length": null
+        },
+        "total_matches": 0,
+        "matching_titles": []
+      }
+    },
+    "eligible-triple-turan": {
+      "title": "Sampled Turán inequalities for large blocks with eligible labels",
+      "hexagon": {
+        "request": {
+          "http": 400,
+          "url": "https://hexagonmath.org/api/v1/works?q=Sampled+Tur%C3%A1n+inequalities+for+large+blocks+with+eligible+labels&limit=50"
+        },
+        "total_matches": null,
+        "matching_titles": []
+      },
+      "zenodo": {
+        "request": {
+          "http": 200,
+          "url": "https://zenodo.org/api/records?q=title%3A%22Sampled+Turan+inequalities+for+large+blocks+with+eligible+labels%22&size=25&all_versions=true",
+          "type": "application/json",
+          "length": "519"
+        },
+        "total_matches": 0,
+        "matching_titles": []
+      },
+      "hexagon_short_query": {
+        "request": {
+          "http": 200,
+          "url": "https://hexagonmath.org/api/v1/works?q=large+blocks+with+eligible+labels&limit=50",
+          "type": "application/json",
+          "length": null
+        },
+        "total_matches": 0,
+        "matching_titles": []
+      }
+    }
+  },
+  "priority_old_edition_downloads": {
+    "singleton_pdf": {
+      "http": 200,
+      "size": 243463,
+      "sha256": "b9712e8873b4c5b26041d9c8bb58422b04be68594c65e2e7c1db69eec19a0c53"
+    },
+    "odd_coverings_v2_pdf": {
+      "http": 200,
+      "size": 330010,
+      "sha256": "dfc34468204d623beedd56f9dc97181f48274dd7760ebf654aa3ca8d398c72d9"
+    },
+    "wt_width_pdf": {
+      "http": 200,
+      "size": 400320,
+      "sha256": "e86d60622b2338bab81953b8a2a33d74b35c0ddc21238b8704e5dd431fd667d3"
+    }
+  },
+  "priority_sampled_turan_files": [
+    {
+      "name": "eligible-triple-turan.pdf",
+      "zenodo": {
+        "http": 200,
+        "bytes": 311170,
+        "sha256": "9d08fa9b18f5957a3a3b6cf7d67b18e886f0b3a19d6a3dd1e33e9767e74560d3",
+        "md5": "1c8240c49ab5a88177eaba2e834c9f91"
+      },
+      "github": {
+        "http": 200,
+        "bytes": 311170,
+        "sha256": "9d08fa9b18f5957a3a3b6cf7d67b18e886f0b3a19d6a3dd1e33e9767e74560d3",
+        "md5": "1c8240c49ab5a88177eaba2e834c9f91"
+      },
+      "cross_platform_same_bytes": true
+    },
+    {
+      "name": "eligible-triple-turan-proofs.pdf",
+      "zenodo": {
+        "http": 200,
+        "bytes": 772739,
+        "sha256": "22b2372724b853a779251b1d99480c071a7fcd854580bf70410c26c0c843f322",
+        "md5": "7963a8ffb4f6e859794a277e95aef653"
+      },
+      "github": {
+        "http": 200,
+        "bytes": 772739,
+        "sha256": "22b2372724b853a779251b1d99480c071a7fcd854580bf70410c26c0c843f322",
+        "md5": "7963a8ffb4f6e859794a277e95aef653"
+      },
+      "cross_platform_same_bytes": true
+    },
+    {
+      "name": "large-blocks-proof-sources.zip",
+      "zenodo": {
+        "http": 200,
+        "bytes": 114827,
+        "sha256": "546578af2b36915e5badd7cb191f5a5736de6a548f58fdb9035ad342f4338890",
+        "md5": "d7fd9d7818aeace031ac28924e6f79e2"
+      },
+      "github": {
+        "http": 200,
+        "bytes": 114827,
+        "sha256": "546578af2b36915e5badd7cb191f5a5736de6a548f58fdb9035ad342f4338890",
+        "md5": "d7fd9d7818aeace031ac28924e6f79e2"
+      },
+      "cross_platform_same_bytes": true
+    }
+  ]
+}

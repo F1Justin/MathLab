@@ -1,0 +1,16 @@
+# Ryser 分裂合并构造审计
+
+| 成果 | 陈述及适用范围 | 最早证据与状态 |
+|---|---|---|
+| RYSER-INCIDENCE-MOMENTS | 每个平行类各选 \(d\) 条线，仿射点重数 \(t\) 满足 \(\sum t=dq(q+1)\)，\(\sum t(t-1)=d^2q(q+1)\)。若 \(\max t=d+1\)，则 \(d+1\mid q\)。同时 \((d+1)(d+2)n_0+d(d+1)n_1\le(d+2)q(q-d)\)。 | 2026-11-29 11:22 台北前已写入原始笔记。仿射计数古典，有限阶组合使用归属于下列新结果。[源证明](https://github.com/F1Justin/MathLab/blob/0bb42c87cec09f355def3d17648d9e587baf16a5/research/phase-three/ryser.md#L7-L29) |
+| RYSER-BALANCED-ORDER | 原构造确定性命题 2.1 的输入要求 \(q\ge64\)。奇素数幂要求 \(q\ge73\)。若某有限仿射点的被删线重数至少 6，素数阶 \(q\ge89\)。 | 2026-11-29 11:17 台北的原始 API 答复已给 73、89 界，11:22 的提交也记录偶阶界。证明重推和精确有限端点检查通过。[源提交](https://github.com/F1Justin/MathLab/commit/0bb42c87cec09f355def3d17648d9e587baf16a5) |
+| RYSER-MIXED-LOW-PENCIL | 若最大被删重数 \(r\in\{5,6\}\)，记 \(h=\lceil\rho q\rceil,\ Q=q+1,\ P_{ij}=\#\{a=i,c=j\},\ n_i=\#\{a=i\}\)，则 \(4P_{10}+2P_{11}+P_{20}\ge3hQ+(12-r)n_1/2+(6-r)n_2/2-qQ\)。 | 2026-11-29 11:17 台北，原始答复 35–54 行。已见 [Git 原件](https://github.com/F1Justin/MathLab/blob/0bb42c87cec09f355def3d17648d9e587baf16a5/research/phase-three/ryser.md#L49-L64)。解析证明与逐点有限不等式独立复核。 |
+| RYSER-SECOND-MIXED-MOMENT | 在 \(r=5\) 时，设 \(U=(q^2-14q-12)/3,\ Z=|R_0|,\ T=|R\setminus R_0|\)，\(\delta=U-Z-T\)，则 \(6\delta=3(n_1-8Q)+n_2+n_5\)，且 \(60Z+40\delta\le52U-16hQ-8q+3qQ\)。 | 2026-11-29 11:17 台北，存于 package1/api_runs/phase3_ryser_pencils_001/answer.md:61–78。公开笔记省略了该不等式。本轮已从逐点不等式和混合矩重新推导。新技术稿引理 3。 |
+| RYSER-PRIME-73-STRUCTURE | 在 \(q=73\) 时，\(r=5,\ u=h=16,\ 1152\le Z\le1185,\ P_{05}\ge68\)。若有重数一的被删铅笔，则 \(P_{05}\ge132\)，该铅笔至少 56 条未删线各含 16 个核心点。否则至少 111 个分裂线上的点有重数二，其每支铅笔至少有 39 条此类未删线。若两族合并母线的最大重数是 \(B\) 且 \(u>2(1+B)\)，则 \(B\in\{5,6\}\)。 | 2026-11-29 11:17 台北，原始答复 82–90 行，先前 Git 稿仅列 \(u=16\) 与 68 点。新技术稿定理 1、4 及随后推论。 |
+| RYSER-PRIME-79-OCCUPANCY | 在 \(q=79\) 时，\(16\le\rho q\le17\)。 | 2026-11-29 11:17 台北，原始答复 91 行。新技术稿定理 4，利用 \(Z\ge1404\) 和 \(Z<1402\) 的矛盾排除 \(h\ge18\)。 |
+| RYSER-PRIME-83-STRUCTURE | 在 \(q=83\) 时，\(16\le\rho q\le19\)。若 \(h=19\)，则 \(1558\le Z\le1562,\ \delta\le37/5,\ P_{05}\ge208\)，至少 84 个分裂线点各有 78 条未删线恰含 19 核心点，且 \(3(n_1-8Q)+n_2+n_5\le44\)。 | 2026-11-29 11:17 台北，原始答复 92–96 行。新技术稿定理 4。精确分数复核。 |
+| RYSER-73-INTEGER-MOMENT-TABLE | \(q=73\) 存在 5329 个整数点型记录，按 \(q(q+1)\) 归一的 \((a,c,b)\) 一阶矩为 \((2,1,1)\)，二阶阶乘矩为 \((4,1,1)\)，两两乘积矩为 \((2,2,1)\)。此外满足记载的重数、指定点数与标量占用界。 | 2026-11-29 11:17 台北，原始答复 100–123 行。新技术稿第 5 节和 check_moments.py 复核。证书对象是整数点型的聚合统计。实现为实际仿射直线仍需共同线形、合法元组和完整覆盖集中证据。 |
+
+原始 API 输出的本地目录为 package1/api_runs/phase3_ryser_pencils_001/。读取了 answer.md。首次完整提交为 0bb42c87cec09f355def3d17648d9e587baf16a5，58dbff7ba3472659f5f2219bfdba138a192a0ac1 对笔记仅作公式定界统一。源工作先证明充分大素数阶的存在性。其确定性命题适用于满足规定几何条件的素数幂阶。伴随论文是另一构造。2026-12-09 复核官方固定稿与其文本转写相应命题、公开形式化范围及同期关联工作，没有找到给这一输入模板相同显式下界或同一矩表的更早条目。 [固定原稿](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026/paper.pdf) · [命题 2.1 转写](https://wcook04.github.io/plectis-atlas/papers/Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders-September-27-2026.html) · [官方形式化范围](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/docs/162.md)
+
+技术稿有完整证明。以 CPython 3.14.0 重跑原始判定器和新精确矩表判定器，核对所有相应有限参数。TeX Live 2026 两次编译，4 页逐页检查，两份 ZIP 与 SHA-256 通过。无新付费 API 支出。该技术稿适合以独立结果说明或公开短稿发行，内容独立于源论文构造并完整引用原作者。

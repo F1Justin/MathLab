@@ -7,3 +7,5 @@ Version 2 retains the all-height result for two outer primes and the divisor-clo
 Run `python3 prefix_minimum.py`, `python3 cover_cycles.py`, `python3 verify-odd-covers.py`, `python3 verify-odd-height-four.py` and `python3 verify_deficits.py` from the archive root. The height-four script uses NumPy. The smaller height-four CRT example checks attainment at primes below the range of the global lower bound. The Lean file and toolchain concern the version 1 cycle argument.
 
 [Hexagon version 1](https://hexagonmath.org/abs/2611.01337v1) · [Zenodo version 1](https://doi.org/10.5281/zenodo.24644420) · [Citation metadata](CITATION.cff)
+
+Version 2.0.1 corrects a section heading and identifies the v2 additions in the title material. The v2.0.0 results and reproduction archive are unchanged.

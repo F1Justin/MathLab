@@ -36,9 +36,14 @@ to real-rootedness in general \cite{eb}. The nested matroid
 conjecture is open \cite{problems}. Alexandersson's Motzkin--rook
 formula \cite{ale} describes the Schubert matroid of a partition
 \(\lambda_1\ge\cdots\ge\lambda_n\ge1\) using the Ferrers board of row
-lengths \(\lambda_{i+1}-1\), \(1\le i<n\). Earlier all-zero results
-apply to boards with specified column heights \cite{longcolumns}.
-Here we allow arbitrary Ferrers shapes.
+lengths \(\lambda_{i+1}-1\), \(1\le i<n\). Alexandersson also
+reports strict log-concavity of the \(Z\) and \(\Gamma\) coefficients
+and real-rootedness through rank 27 \cite{ale}. All-zero results for
+uniform matroids are due to Xie and Zhang \cite{xz}. Mogensen's
+contemporaneous notes cover one-column boards, boards with at most
+14 nonempty rows, and certain two-block cases \cite{mogensen}.
+Our earlier all-zero results concern specified long-column families
+\cite{longcolumns}. The present results allow arbitrary Ferrers shapes.
 
 For \(J\subseteq[n-1]\), let \(m_k(J)\) count the length-\(n\) Motzkin
 excursions with \(k\) up-steps that have positive height at every time
@@ -50,7 +55,7 @@ these required-time sets put
  F_n(x)=\E_\mu\sum_k m_k(J)x^{n-2k}\bigl((x^2-1)/4\bigr)^k.
 \]
 Then \(Z_\mu(t)=(1-t)^nF_n((1+t)/(1-t))\).
-For an ordinary Schubert matroid, choose a rook placement uniformly,
+For an ordinary Schubert matroid, choose a non-nesting rook placement uniformly,
 and use its occupied row times as \(J\). This gives its \(Z\)-polynomial
 up to a positive scalar. Nonnegative placement weights with positive
 total weight also induce such a distribution. The polynomial \(F_n\)
@@ -505,6 +510,12 @@ of a matroid. \emph{Electron. J. Combin.} 25 (2018), P1.26.
 \bibitem{eb} J. N. Eberhardt. Condensed configurations and valuative
 matroid invariants. 2026.
 \href{https://arxiv.org/abs/2609.20903}{arXiv:2609.20903}.
+\bibitem{xz} M. H. Y. Xie and P. B. Zhang. Real-rootedness of the
+\(Z\)-polynomials of sparse paving matroids and strict interlacing for
+uniform matroids. 2026. \href{https://arxiv.org/abs/2609.07636}{arXiv:2609.07636}.
+\bibitem{mogensen} I. Mogensen. Real-rooted \(Z\)-polynomials of nested
+matroids. Research notes, 2026.
+\href{https://github.com/ianmogensen/math-notes/blob/326e2f8b6eb936049e56b2a71036e62c09f0b972/results/nested-matroid-z/README.md}{Version of 1 December 2026}.
 \bibitem{longcolumns} C. Fang. \emph{Weighted Schubert matroid
 \(Z\)-polynomials with one or two long columns}. 2026.
 \href{https://doi.org/10.5281/zenodo.24780805}{doi:10.5281/zenodo.24780805}.
