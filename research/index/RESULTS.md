@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 262 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 267 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -586,9 +586,9 @@ Taskbeccd1cdb048569c46f2ba9f 正式登记无条件比较。包括所有自然数
 
 At threshold nine the least \(n\) with a nonreal root is \(18420\). In this row there are \(2044\) simple negative roots and one simple conjugate pair. At \(x=-41/85\), writing \(P=P_{18420,9}\), one has \[ P(x)P''(x)>0,\qquad 10^6P'(x)^2<437561P(x)P''(x). \]
 
-已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+独立 Lean 内核通过另一有理点 -60293/125000 证明 row 18420 不全分裂。首败极小性、非实根数和 -41/85 的强定量不等式各有独立的数值证书及书面证明。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L91) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L91) · [Zenodo](https://doi.org/10.5281/zenodo.24780977) · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md) · [同文首见](https://github.com/F1Justin/MathLab/blob/6ad39c404d3ea58a2d5ce6e4038bc7d5cddb9784/papers/editions/large-blocks/large-blocks.tex#L88) · 2026-11-30T23:15:58+08:00
 
 ### ML-LARGE-BLOCKS-PAPER-NEGATIVE-ALL
 
@@ -596,7 +596,7 @@ For every \(j\ge9\) there exists \(n\) such that \(P_{n,j}\) has a nonreal zero.
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L211) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L211) · [Zenodo](https://doi.org/10.5281/zenodo.24780977) · [同文首见](https://github.com/F1Justin/MathLab/blob/6ad39c404d3ea58a2d5ce6e4038bc7d5cddb9784/papers/editions/large-blocks/large-blocks.tex#L206) · 2026-11-30T23:15:58+08:00
 
 ### ML-LARGE-BLOCKS-PAPER-POS-MAIN
 
@@ -604,7 +604,7 @@ For \(j=4\) and every \(n\ge0\), all \(m\) zeros of \(P_{n,4}\) are simple and n
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L390) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L390) · [Zenodo](https://doi.org/10.5281/zenodo.24780977) · [同文首见](https://github.com/F1Justin/MathLab/blob/6ad39c404d3ea58a2d5ce6e4038bc7d5cddb9784/papers/editions/large-blocks/large-blocks.tex#L385) · 2026-11-30T23:15:58+08:00
 
 ### ML-LARGE-BLOCKS-PAPER-ALL-CLASSIFICATION
 
@@ -612,7 +612,7 @@ Every row \(P_{n,j}\) has only real zeros if and only if \(1\le j\le8\). For \(j
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L661) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L661) · [Zenodo](https://doi.org/10.5281/zenodo.24780977) · [同文首见](https://github.com/F1Justin/MathLab/blob/6ad39c404d3ea58a2d5ce6e4038bc7d5cddb9784/papers/editions/large-blocks/large-blocks.tex#L656) · 2026-11-30T23:15:58+08:00
 
 ### ML-LARGE-BLOCKS-PAPER-ALL-ALLGAPS
 
@@ -620,7 +620,7 @@ For \(j=5,6,7,8\), \(n\ge0\), and \(1\le l\le j\), the rows satisfy \(P_{n,j}\pr
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L796) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L796) · [Zenodo](https://doi.org/10.5281/zenodo.24780977) · [同文首见](https://github.com/F1Justin/MathLab/blob/6ad39c404d3ea58a2d5ce6e4038bc7d5cddb9784/papers/editions/large-blocks/large-blocks.tex#L791) · 2026-11-30T23:15:58+08:00
 
 ## WT 规范偶根
 
@@ -630,7 +630,7 @@ The real even function \(W\) is in \(L^1\cap L^2\), has mass one and squared ene
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L53) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L53) · [Zenodo](https://doi.org/10.5281/zenodo.24780685) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/wt-derandomization/canonical-ramp.tex#L53) · 2026-12-03T19:27:52+08:00
 
 ### ML-CANONICAL-RAMP-PAPER-TH-STRICT
 
@@ -638,7 +638,7 @@ For every sufficiently large real \(a\), the normalized cutoff \(b_a=W\one_{[-a,
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L66) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L66) · [Zenodo](https://doi.org/10.5281/zenodo.24780685) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/wt-derandomization/canonical-ramp.tex#L66) · 2026-12-03T19:27:52+08:00
 
 ### ML-CANONICAL-RAMP-PAPER-TH-REPAIR
 
@@ -646,7 +646,7 @@ For every sufficiently large \(a\), a complete deterministic symmetric witness h
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L75) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L75) · [Zenodo](https://doi.org/10.5281/zenodo.24780685) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/wt-derandomization/canonical-ramp.tex#L75) · 2026-12-03T19:27:52+08:00
 
 ### ML-CANONICAL-RAMP-PAPER-TH-TILT
 
@@ -654,7 +654,7 @@ Let \(m_V(s)=\int e^{st}V(t)\,dt\). In the subclass \(\log(1+m_V(\rho))=o(R)\), 
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L91) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L91) · [Zenodo](https://doi.org/10.5281/zenodo.24780685) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/wt-derandomization/canonical-ramp.tex#L91) · 2026-12-03T19:27:52+08:00
 
 ### ML-CANONICAL-RAMP-PAPER-TH-COST
 
@@ -662,7 +662,7 @@ Uniformly for small \(\eta>0\) and every finite \(\tau>0\), the least complete n
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L111) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L111) · [Zenodo](https://doi.org/10.5281/zenodo.24780685) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/wt-derandomization/canonical-ramp.tex#L111) · 2026-12-03T19:27:52+08:00
 
 ### ML-CANONICAL-RAMP-PAPER-TH-PROJECTION
 
@@ -670,7 +670,7 @@ With a unique minimizing measure, \[ \mathcal C(B)=\mathcal S(B)-\frac23 \min_{\
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L131) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L131) · [Zenodo](https://doi.org/10.5281/zenodo.24780685) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/wt-derandomization/canonical-ramp.tex#L131) · 2026-12-03T19:27:52+08:00
 
 ### ML-CANONICAL-RAMP-PAPER-TH-NEGATIVE
 
@@ -678,7 +678,7 @@ For real even integrable mass-one windows, small \(e_1\) implies \[ \Nneg(V)\ge\
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L163) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L163) · [Zenodo](https://doi.org/10.5281/zenodo.24780685) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/wt-derandomization/canonical-ramp.tex#L163) · 2026-12-03T19:27:52+08:00
 
 ### ML-CANONICAL-RAMP-PAPER-TH-FINITE
 
@@ -686,7 +686,7 @@ Every single nonnegative symmetric WT window with any admissible complete table 
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L180) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L180) · [Zenodo](https://doi.org/10.5281/zenodo.24780685) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/wt-derandomization/canonical-ramp.tex#L180) · 2026-12-03T19:27:52+08:00
 
 ## Gamma 加权集合划分
 
@@ -696,7 +696,7 @@ For every fixed \(j\ge2\) there is \(\kappa_j>0\) such that for every \(0<\kappa
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L94) · [Zenodo](https://doi.org/10.5281/zenodo.24780945)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L94) · [Zenodo](https://doi.org/10.5281/zenodo.24780945) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/partitions/gamma-large-blocks.tex#L94) · 2026-12-03T19:27:52+08:00
 
 ### ML-GAMMA-LARGE-BLOCKS-PAPER-G-FINITE
 
@@ -704,7 +704,7 @@ At \(n=18420,j=9\), the pair obtained by continuity from the nonreal ordinary pa
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L161) · [Zenodo](https://doi.org/10.5281/zenodo.24780945)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L161) · [Zenodo](https://doi.org/10.5281/zenodo.24780945) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/partitions/gamma-large-blocks.tex#L161) · 2026-12-03T19:27:52+08:00
 
 ### ML-GAMMA-LARGE-BLOCKS-PAPER-3
 
@@ -712,7 +712,7 @@ The set \(\HH_{18421,9}\) contains \((0,2^{-4032}]\) and \([2^{3252},\infty)\) a
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L227) · [Zenodo](https://doi.org/10.5281/zenodo.24780945)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L227) · [Zenodo](https://doi.org/10.5281/zenodo.24780945) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/partitions/gamma-large-blocks.tex#L227) · 2026-12-03T19:27:52+08:00
 
 ### ML-GAMMA-LARGE-BLOCKS-PAPER-G-RARE
 
@@ -720,7 +720,7 @@ Fix \(j\ge6\) and put \(m=j-1,\ X(\eta)=\kappa\), \(\varphi=2\pi/m,\ b=1-\cos\va
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L277) · [Zenodo](https://doi.org/10.5281/zenodo.24780945)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L277) · [Zenodo](https://doi.org/10.5281/zenodo.24780945) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/partitions/gamma-large-blocks.tex#L277) · 2026-12-03T19:27:52+08:00
 
 ### ML-GAMMA-LARGE-BLOCKS-PAPER-5
 
@@ -728,7 +728,7 @@ For every \(j\ge6\), every sufficiently large \(n\) has disconnected \(\HH_{n,j}
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L320) · [Zenodo](https://doi.org/10.5281/zenodo.24780945)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L320) · [Zenodo](https://doi.org/10.5281/zenodo.24780945) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/partitions/gamma-large-blocks.tex#L320) · 2026-12-03T19:27:52+08:00
 
 ## 采样 Turán 不等式
 
@@ -738,7 +738,7 @@ For \(p=7,8,9\) and every integer \(n\ge p\), \(F_d\) has only simple negative r
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/eligible-triple-turan.tex#L90) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/eligible-triple-turan.tex#L90) · [Zenodo](https://doi.org/10.5281/zenodo.24780977) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/partitions/eligible-triple-turan.tex#L90) · 2026-12-03T19:27:52+08:00
 
 ### ML-SAMPLED-TURAN-PAPER-T-DENSITY
 
@@ -746,7 +746,7 @@ Fix \(j\ge4\). There exist \(c_j>0,\ N_j\) such that \(n\ge N_j,\ r\le e\le c_j 
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/eligible-triple-turan.tex#L230) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/eligible-triple-turan.tex#L230) · [Zenodo](https://doi.org/10.5281/zenodo.24780977) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/partitions/eligible-triple-turan.tex#L230) · 2026-12-03T19:27:52+08:00
 
 ## 五行圆柱
 
@@ -756,7 +756,7 @@ For \(n\ge3\), \[ \gamma(n)=\lceil23n/10\rceil+ \ind_{\{n\bmod20\in\mathcal R\}}
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/five-row-cylinders/five-row-cylinders.tex#L30) · [Zenodo](https://doi.org/10.5281/zenodo.24645978)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/five-row-cylinders/five-row-cylinders.tex#L30) · [Zenodo](https://doi.org/10.5281/zenodo.24645978) · [同文首见](https://github.com/F1Justin/MathLab/blob/f58632b417af91d723fcc2a96dfc30d713a9e7b8/papers/editions/five-row-cylinders/five-row-cylinders.tex#L30) · 2026-11-29T13:43:32+08:00
 
 ### ML-FIVE-ROW-CYLINDERS-PAPER-2
 
@@ -764,7 +764,7 @@ For \(n\ge3\), \[ \gamma(n)=\lceil23n/10\rceil+ \ind_{\{n\bmod20\in\mathcal R\}}
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/five-row-cylinders/five-row-cylinders.tex#L60) · [Zenodo](https://doi.org/10.5281/zenodo.24645978)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/five-row-cylinders/five-row-cylinders.tex#L60) · [Zenodo](https://doi.org/10.5281/zenodo.24645978) · [同文首见](https://github.com/F1Justin/MathLab/blob/f58632b417af91d723fcc2a96dfc30d713a9e7b8/papers/editions/five-row-cylinders/five-row-cylinders.tex#L60) · 2026-11-29T13:43:32+08:00
 
 ## 双权 Delannoy 三角阵
 
@@ -774,7 +774,7 @@ For $d\ge 1/3$ and $c>0$, each $G_n$ has $n$ distinct negative zeros. For every 
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/delannoy-products/delannoy-products.tex#L27) · [Zenodo](https://doi.org/10.5281/zenodo.24645976)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/delannoy-products/delannoy-products.tex#L27) · [Zenodo](https://doi.org/10.5281/zenodo.24645976) · [同文首见](https://github.com/F1Justin/MathLab/blob/fed2c2c593ac36a5b452716b88b91d94ac3c5429/papers/editions/delannoy-products/delannoy-products.tex#L27) · 2026-11-29T13:43:32+08:00
 
 ### ML-DELANNOY-PRODUCTS-PAPER-2
 
@@ -782,7 +782,7 @@ The rows of $D_1^2$ in the Delannoy clause of Mao and Wang's Conjecture 4.1 \cit
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/delannoy-products/delannoy-products.tex#L30) · [Zenodo](https://doi.org/10.5281/zenodo.24645976)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/delannoy-products/delannoy-products.tex#L30) · [Zenodo](https://doi.org/10.5281/zenodo.24645976) · [同文首见](https://github.com/F1Justin/MathLab/blob/fed2c2c593ac36a5b452716b88b91d94ac3c5429/papers/editions/delannoy-products/delannoy-products.tex#L30) · 2026-11-29T13:43:32+08:00
 
 ## 紧支撑卷积平方
 
@@ -792,7 +792,7 @@ For \(v>0\) and \(\beta>1/v\), there are \(c_v,C_{v,\beta}>0\) such that for all
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/convolution-radius/convolution-radius.tex#L30) · [Zenodo](https://doi.org/10.5281/zenodo.24645980)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/convolution-radius/convolution-radius.tex#L30) · [Zenodo](https://doi.org/10.5281/zenodo.24645980) · [同文首见](https://github.com/F1Justin/MathLab/blob/de9c453797cd71bedf7a9bc1ff598efe75aeb613/papers/editions/convolution-radius/convolution-radius.tex#L30) · 2026-11-29T13:43:32+08:00
 
 ### ML-CONVOLUTION-RADIUS-PAPER-TH-JOINT
 
@@ -800,7 +800,7 @@ For each fixed input and all sufficiently large \(R\), there is a smooth determi
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/convolution-radius/convolution-radius.tex#L138) · [Zenodo](https://doi.org/10.5281/zenodo.24645980)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/convolution-radius/convolution-radius.tex#L138) · [Zenodo](https://doi.org/10.5281/zenodo.24645980) · [同文首见](https://github.com/F1Justin/MathLab/blob/de9c453797cd71bedf7a9bc1ff598efe75aeb613/papers/editions/convolution-radius/convolution-radius.tex#L138) · 2026-11-29T13:43:32+08:00
 
 ## 七边形单位方向分类
 
@@ -810,7 +810,7 @@ The unit vectors of \(M_h\) are precisely \(\coprod_{k=-h}^h\delta^k U\). The ad
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/heptagon-directions/heptagon-directions.tex#L27) · [Zenodo](https://doi.org/10.5281/zenodo.24645984)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/heptagon-directions/heptagon-directions.tex#L27) · [Zenodo](https://doi.org/10.5281/zenodo.24645984) · [同文首见](https://github.com/F1Justin/MathLab/blob/373c9bd6e6d8fbd24e6ce5d48d0124f643ebe951/papers/editions/heptagon-directions/heptagon-directions.tex#L27) · 2026-11-29T14:59:32+08:00
 
 ### ML-HEPTAGON-DIRECTIONS-PAPER-COL
 
@@ -818,7 +818,7 @@ The unit-distance graph on \(M_1\) has least additive colour-group order six, an
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/heptagon-directions/heptagon-directions.tex#L44) · [Zenodo](https://doi.org/10.5281/zenodo.24645984)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/heptagon-directions/heptagon-directions.tex#L44) · [Zenodo](https://doi.org/10.5281/zenodo.24645984) · [同文首见](https://github.com/F1Justin/MathLab/blob/373c9bd6e6d8fbd24e6ce5d48d0124f643ebe951/papers/editions/heptagon-directions/heptagon-directions.tex#L44) · 2026-11-29T14:59:32+08:00
 
 ## 四次幂 Sidon 区间
 
@@ -828,7 +828,7 @@ There exists an absolute \(c_1>0\) such that every collision with sufficiently l
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/quartic-intervals/quartic-intervals.tex#L19) · [Zenodo](https://doi.org/10.5281/zenodo.24645982)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/quartic-intervals/quartic-intervals.tex#L19) · [Zenodo](https://doi.org/10.5281/zenodo.24645982) · [同文首见](https://github.com/F1Justin/MathLab/blob/0cc2c6af0ec5b9824ace7e1cfa0446716e3f0dde/papers/editions/quartic-intervals/quartic-intervals.tex#L19) · 2026-11-29T13:43:32+08:00
 
 ### ML-QUARTIC-INTERVALS-PAPER-INT
 
@@ -836,7 +836,7 @@ There exists an absolute \(c_1>0\) such that every collision with sufficiently l
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/quartic-intervals/quartic-intervals.tex#L44) · [Zenodo](https://doi.org/10.5281/zenodo.24645982)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/quartic-intervals/quartic-intervals.tex#L44) · [Zenodo](https://doi.org/10.5281/zenodo.24645982) · [同文首见](https://github.com/F1Justin/MathLab/blob/0cc2c6af0ec5b9824ace7e1cfa0446716e3f0dde/papers/editions/quartic-intervals/quartic-intervals.tex#L44) · 2026-11-29T13:43:32+08:00
 
 ## 单长列和双长列 Schubert
 
@@ -846,7 +846,7 @@ Let \(n\ge2\), \(p,q\ge0\), and \(1\le H<n\); assume all columns are admissible 
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L82) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L82) · [Zenodo](https://doi.org/10.5281/zenodo.24780805) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/editions/schubert-jacobi/schubert.tex#L82) · 2026-12-03T19:27:52+08:00
 
 ### ML-SCHUBERT-JACOBI-PAPER-TH-DOUBLE
 
@@ -854,7 +854,7 @@ Let \(1\le H\le K<n\). Give every column of an admissible board \(1^p,2^q,H,K\) 
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L98) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L98) · [Zenodo](https://doi.org/10.5281/zenodo.24780805) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/editions/schubert-jacobi/schubert.tex#L98) · 2026-12-03T19:27:52+08:00
 
 ### ML-SCHUBERT-JACOBI-PAPER-LE-EDGE
 
@@ -862,7 +862,7 @@ At every positive node as above, \(z>\eta=27/[2(n(n+3)+10)]\).
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L218) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L218) · [Zenodo](https://doi.org/10.5281/zenodo.24780805) · [同文首见](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/papers/editions/schubert-jacobi/schubert.tex#L199) · 2026-11-30T23:28:14+08:00
 
 ### ML-SCHUBERT-JACOBI-PAPER-TH-PREFIX
 
@@ -870,7 +870,7 @@ Let \(r>0\) be a zero of \(A_n\), \(n\ge2\), and define \[ S_h(r)=\sum_{j=1}^h\f
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L404) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L404) · [Zenodo](https://doi.org/10.5281/zenodo.24780805) · [同文首见](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/papers/editions/schubert-jacobi/schubert.tex#L385) · 2026-11-30T23:28:14+08:00
 
 ### ML-SCHUBERT-JACOBI-PAPER-COR-ROWWEIGHTS
 
@@ -878,7 +878,7 @@ If \(w_1\ge\cdots\ge w_{n-1}\ge0\) and \(w_1>0\), then \(A_n+\sum_{j=1}^{n-1}w_j
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L585) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L585) · [Zenodo](https://doi.org/10.5281/zenodo.24780805) · [同文首见](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/papers/editions/schubert-jacobi/schubert.tex#L566) · 2026-11-30T23:28:14+08:00
 
 ### ML-SCHUBERT-JACOBI-PAPER-LEM-FINITE
 
@@ -886,7 +886,7 @@ If \(w_1\ge\cdots\ge w_{n-1}\ge0\) and \(w_1>0\), then \(A_n+\sum_{j=1}^{n-1}w_j
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L610) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L610) · [Zenodo](https://doi.org/10.5281/zenodo.24780805) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/editions/schubert-jacobi/schubert.tex#L610) · 2026-12-03T19:27:52+08:00
 
 ### ML-SCHUBERT-JACOBI-PAPER-LEM-BANDS
 
@@ -894,7 +894,7 @@ If \(w_1\ge\cdots\ge w_{n-1}\ge0\) and \(w_1>0\), then \(A_n+\sum_{j=1}^{n-1}w_j
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L657) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L657) · [Zenodo](https://doi.org/10.5281/zenodo.24780805) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/editions/schubert-jacobi/schubert.tex#L657) · 2026-12-03T19:27:52+08:00
 
 ### ML-SCHUBERT-JACOBI-PAPER-LEM-EDGE
 
@@ -902,7 +902,7 @@ If \(w_1\ge\cdots\ge w_{n-1}\ge0\) and \(w_1>0\), then \(A_n+\sum_{j=1}^{n-1}w_j
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L702) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L702) · [Zenodo](https://doi.org/10.5281/zenodo.24780805) · [同文首见](https://github.com/F1Justin/MathLab/blob/2eb35f3859e24f8f89d0f150066dd8766409fc65/papers/editions/schubert-jacobi/schubert.tex#L702) · 2026-12-03T19:27:52+08:00
 
 ## WT 指定轮廓宽度
 
@@ -912,7 +912,7 @@ Suppose \(S=G^2\) in the Laurent ring, with \(G(1)=1\), and reduce \(R=Q/G\). Le
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/wt-width/wt-width.tex#L66) · [Zenodo](https://doi.org/10.5281/zenodo.24990677)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/wt-width/wt-width.tex#L66) · [Zenodo](https://doi.org/10.5281/zenodo.24990677) · [同文首见](https://github.com/F1Justin/MathLab/blob/3ae9cd9bfd47ce8938f9a89a5a5d5937e72619c5/papers/editions/wt-width/wt-width.tex#L66) · 2026-11-30T23:01:35+08:00
 
 ### ML-WT-WIDTH-PAPER-TH-TWOCELL
 
@@ -920,7 +920,7 @@ There are absolute constants \(c,C,\delta>0\), with \(\delta<\log2\), such that 
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/wt-width/wt-width.tex#L188) · [Zenodo](https://doi.org/10.5281/zenodo.24990677)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/wt-width/wt-width.tex#L188) · [Zenodo](https://doi.org/10.5281/zenodo.24990677) · [同文首见](https://github.com/F1Justin/MathLab/blob/3ae9cd9bfd47ce8938f9a89a5a5d5937e72619c5/papers/editions/wt-width/wt-width.tex#L188) · 2026-11-30T23:01:35+08:00
 
 ### ML-WT-WIDTH-PAPER-TH-PELL
 
@@ -928,7 +928,7 @@ Every bounded real even window of mass one and support in \([-w/2,w/2]\) satisfi
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/wt-width/wt-width.tex#L351) · [Zenodo](https://doi.org/10.5281/zenodo.24990677)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/wt-width/wt-width.tex#L351) · [Zenodo](https://doi.org/10.5281/zenodo.24990677) · [同文首见](https://github.com/F1Justin/MathLab/blob/3ae9cd9bfd47ce8938f9a89a5a5d5937e72619c5/papers/editions/wt-width/wt-width.tex#L351) · 2026-11-30T23:01:35+08:00
 
 ### ML-WT-WIDTH-PAPER-TH-NEAROPTIMAL
 
@@ -936,7 +936,7 @@ Let \(z_0=-\rho+iy\), with \(\rho>0\) and \(y\in(37307/5000,9327/1250)\), be the
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/wt-width/wt-width.tex#L432) · [Zenodo](https://doi.org/10.5281/zenodo.24990677)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/wt-width/wt-width.tex#L432) · [Zenodo](https://doi.org/10.5281/zenodo.24990677) · [同文首见](https://github.com/F1Justin/MathLab/blob/3ae9cd9bfd47ce8938f9a89a5a5d5937e72619c5/papers/editions/wt-width/wt-width.tex#L432) · 2026-11-30T23:01:35+08:00
 
 ## 奇数覆盖系统
 
@@ -946,7 +946,7 @@ Let \(a\ge1\), let \(q,r\ge5\) be distinct primes, and put \(n=3^a,\ M=(n-1)/2,\
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/odd-coverings/ternary-tower.tex#L39) · [Zenodo](https://doi.org/10.5281/zenodo.24990628)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/odd-coverings/ternary-tower.tex#L39) · [Zenodo](https://doi.org/10.5281/zenodo.24990628) · [同文首见](https://github.com/F1Justin/MathLab/blob/04c081563de5b7b9334acf5b7ea7d0f503672a02/papers/editions/odd-coverings/ternary-tower.tex#L34) · 2026-11-29T13:18:59+08:00
 
 ### ML-ODD-COVERINGS-PAPER-2
 
@@ -954,7 +954,7 @@ If \(p\ge1\), then \(\delta=(p-1)(AB-1)+Bu+Av+s\). If \(p=0\), then \(\delta\ge 
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/odd-coverings/ternary-tower.tex#L63) · [Zenodo](https://doi.org/10.5281/zenodo.24990628)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/odd-coverings/ternary-tower.tex#L63) · [Zenodo](https://doi.org/10.5281/zenodo.24990628) · [同文首见](https://github.com/F1Justin/MathLab/blob/04c081563de5b7b9334acf5b7ea7d0f503672a02/papers/editions/odd-coverings/ternary-tower.tex#L58) · 2026-11-29T13:18:59+08:00
 
 ### ML-ODD-COVERINGS-PAPER-EX
 
@@ -962,7 +962,7 @@ An exclusive assignment exists exactly when \(p\ge b_p\) at every vertex and \(h
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/odd-coverings/ternary-tower.tex#L105) · [Zenodo](https://doi.org/10.5281/zenodo.24990628) · [原答复溯源](../harvest/2026-12-09/model-response-audit.md)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/odd-coverings/ternary-tower.tex#L105) · [Zenodo](https://doi.org/10.5281/zenodo.24990628) · [原答复溯源](../harvest/2026-12-09/model-response-audit.md) · [同文首见](https://github.com/F1Justin/MathLab/blob/04c081563de5b7b9334acf5b7ea7d0f503672a02/papers/editions/odd-coverings/ternary-tower.tex#L100) · 2026-11-29T13:18:59+08:00
 
 ## 确定性对称单窗
 
@@ -970,25 +970,25 @@ An exclusive assignment exists exactly when \(p\ge b_p\) at every vertex and \(h
 
 For each input law there are \(D_j\to\infty\) and deterministic even WT pairs \((V_j,T_j)\) of covering length \(2D_j\), with rational breakpoints and heights on finite uniform rational grids (constant on open cells, rational at the boundaries), such that \begin{gather*} \|V_j*V_j-A\|_1+\|V_j*V_j-A\|_\infty\longrightarrow0,\qquad \|V_j*T_j-C_{D_j}^+\|_1+\|V_j*T_j-C_{D_j}^+\|_\infty\longrightarrow0,\\ \|V_j\|_2^2\longrightarrow B,\qquad \|T_j\|_2^2-2D_j\longrightarrow H . \end{gather*} At every stage \(V_j*V_j\ge0\) on \(\R\) and \(V_j*T_j\ge1\) on \([-D_j,D_j]\).
 
-已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+主稿的有理网格与表卷积 L¹ 收敛取书面证明。Lean 的光滑后继定理给表卷积一致收敛、自相关双范数及实际成本。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/even-windows/single-even-window.tex#L49) · [Zenodo](https://doi.org/10.5281/zenodo.24644408)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/even-windows/single-even-window.tex#L49) · [Zenodo](https://doi.org/10.5281/zenodo.24644408) · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md) · [同文首见](https://github.com/F1Justin/MathLab/blob/93f0031bd3355f93ce36b28e807262a549fffa07/papers/editions/even-windows/single-even-window.tex#L49) · 2026-11-29T13:18:51+08:00
 
 ### ML-EVEN-WINDOWS-PAPER-SMOOTH
 
 In Theorem~\ref{wtgrid:thm} one may replace the rational-grid condition by \(V_j,T_j\in C_c^\infty(\R)\). The same four limits and pointwise feasibility conditions hold for these even functions.
 
-已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+MathLab.WT.Witness.matched_profile_sequence 覆盖光滑对、自相关 L¹ 及一致收敛、表卷积一致收敛、两类实际成本和点态可行性。表卷积 L¹ 收敛取书面证明。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/even-windows/single-even-window.tex#L64) · [Zenodo](https://doi.org/10.5281/zenodo.24644408)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/even-windows/single-even-window.tex#L64) · [Zenodo](https://doi.org/10.5281/zenodo.24644408) · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md) · [同文首见](https://github.com/F1Justin/MathLab/blob/93f0031bd3355f93ce36b28e807262a549fffa07/papers/editions/even-windows/single-even-window.tex#L64) · 2026-11-29T13:18:51+08:00
 
 ### ML-EVEN-WINDOWS-PAPER-INFIMA
 
 Let \(\mathcal E\) be the set of actual cost pairs \((H,B)\) of all feasible laws, allowing all admissible geometries. Let \(\mathcal E_g\) and \(\mathcal E_s\) be the corresponding sets for single even rational-grid and single even smooth compactly supported pairs. Then in \(\mathbb R^2\), \[ \overline{\mathcal E_g}=\overline{\mathcal E_s}=\overline{\mathcal E}. \] The unrestricted, deterministic, symmetric and deterministic symmetric infima of \(2\sqrt{\alpha\beta}\) all equal \(4\sqrt2/3\). The single-pair rational-grid and smooth subclasses each have the same infimum.
 
-已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+Lean 核验光滑对的成本闭包、光滑下确界与四类下确界的相等。网格闭包依书面证明，尖锐值依 Akwei–Williams。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/even-windows/single-even-window.tex#L71) · [Zenodo](https://doi.org/10.5281/zenodo.24644408)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/even-windows/single-even-window.tex#L71) · [Zenodo](https://doi.org/10.5281/zenodo.24644408) · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md) · [同文首见](https://github.com/F1Justin/MathLab/blob/93f0031bd3355f93ce36b28e807262a549fffa07/papers/editions/even-windows/single-even-window.tex#L71) · 2026-11-29T13:18:51+08:00
 
 ### ML-EVEN-WINDOWS-PAPER-COSTWIDTH
 
@@ -996,7 +996,7 @@ Take the window with heights \(2/3,1/3\) on the two successive unit cells of \([
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/even-windows/single-even-window.tex#L89) · [Zenodo](https://doi.org/10.5281/zenodo.24644408)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/even-windows/single-even-window.tex#L89) · [Zenodo](https://doi.org/10.5281/zenodo.24644408) · [同文首见](https://github.com/F1Justin/MathLab/blob/93f0031bd3355f93ce36b28e807262a549fffa07/papers/editions/even-windows/single-even-window.tex#L89) · 2026-11-29T13:18:51+08:00
 
 ## 连续速度跑者相位邻域
 
@@ -1004,17 +1004,17 @@ Take the window with heights \(2/3,1/3\) on the two successive unit cells of \([
 
 Let $p\ge7$ be prime. Take $Q=(p-1)/2$ if $p\equiv3\pmod4$ and $Q=(p-3)/2$ otherwise. Set $r_0=1/(2Q(p+1))$. On $\max_j|u_j|\le r_0$ one has $F(u)=1/p+M(u)$. Every larger centred cube contains a point where $F(u)>1/p+M(u)$.
 
-已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+MathLab.PhaseNeighbourhood.sharp_phase_neighbourhood 验收精确公式、闭立方体和半宽锐性，Lean 与 NanoDa 两个内核均接受。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/phases/phases.tex#L49) · [Zenodo](https://doi.org/10.5281/zenodo.24990681) · [原答复溯源](../harvest/2026-12-09/model-response-audit.md)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/phases/phases.tex#L49) · [Zenodo](https://doi.org/10.5281/zenodo.24990681) · [原答复溯源](../harvest/2026-12-09/model-response-audit.md) · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md) · [同文首见](https://github.com/F1Justin/MathLab/blob/8c3c5cf75840fe262464baa5437f9921dd17255e/papers/phases/phases.tex#L49) · 2026-11-27T19:10:14+08:00
 
 ### ML-PHASES-PAPER-TUBE
 
 Let $p\ge7$ be prime. If the order of $2$ in $G$ is odd, then \[ R(u)\le \frac{2(p+1)}{3p-1}\,\frac1p \quad\Longrightarrow\quad F(u)\ge1/p . \]
 
-已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+MathLab.PhaseNeighbourhood.odd_order_phase_neighbourhood 验收闭相位管及加倍奇阶条件，Lean 与 NanoDa 两个内核均接受。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/phases/phases.tex#L115) · [Zenodo](https://doi.org/10.5281/zenodo.24990681) · [原答复溯源](../harvest/2026-12-09/model-response-audit.md)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/phases/phases.tex#L115) · [Zenodo](https://doi.org/10.5281/zenodo.24990681) · [原答复溯源](../harvest/2026-12-09/model-response-audit.md) · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md) · [同文首见](https://github.com/F1Justin/MathLab/blob/c9e755fa5f8152eaa89e2195d6c2b0b66b35034a/papers/phases/phases.tex#L104) · 2026-11-26T21:36:11+08:00
 
 ## 固定 57 人的最优扩展
 
@@ -1024,7 +1024,7 @@ Among configurations obtained from \(B\) by adding one runner with a distinct po
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/frozen-extension.tex#L80) · [Zenodo](https://doi.org/10.5281/zenodo.24990692)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/frozen-extension.tex#L80) · [Zenodo](https://doi.org/10.5281/zenodo.24990692) · [同文首见](https://github.com/F1Justin/MathLab/blob/ef98c0707e3a9e1b6b66f905aadd24ea6e38cadc/papers/runners/frozen-extension.tex#L80) · 2026-11-26T21:39:44+08:00
 
 ### ML-FROZEN-EXTENSION-PAPER-COR-STABILITY
 
@@ -1032,7 +1032,7 @@ Keep the 57 speeds of \(B\) and move each of its phases by at most \(\epsilon\) 
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/frozen-extension.tex#L170) · [Zenodo](https://doi.org/10.5281/zenodo.24990692)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/frozen-extension.tex#L170) · [Zenodo](https://doi.org/10.5281/zenodo.24990692) · [同文首见](https://github.com/F1Justin/MathLab/blob/ef98c0707e3a9e1b6b66f905aadd24ea6e38cadc/papers/runners/frozen-extension.tex#L170) · 2026-11-26T21:39:44+08:00
 
 ### ML-FROZEN-EXTENSION-PAPER-THM-WEIGHTS
 
@@ -1040,7 +1040,7 @@ If all runners of \(B\) are retained, appending any seven runners of positive in
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/frozen-extension.tex#L190) · [Zenodo](https://doi.org/10.5281/zenodo.24990692)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/frozen-extension.tex#L190) · [Zenodo](https://doi.org/10.5281/zenodo.24990692) · [同文首见](https://github.com/F1Justin/MathLab/blob/ef98c0707e3a9e1b6b66f905aadd24ea6e38cadc/papers/runners/frozen-extension.tex#L190) · 2026-11-26T21:39:44+08:00
 
 ## 孤独跑者兼容替换
 
@@ -1048,17 +1048,17 @@ If all runners of \(B\) are retained, appending any seven runners of positive in
 
 [Primitive-residue test] For the rule to cover every time for which a speed it affects was responsible in the even seed, for every \(N\) and admissible odd scale, it is necessary and sufficient that the intervals \[ \left[\frac qv(-1-h_v),\,\frac qv(1-h_v)\right], \qquad v\in P,\quad vk/q+a_v\in\Z , \tag{1} \] cover \([-1,1]\) for every \(q\in Q\) and \(0\le k<q\) with \(\gcd(k,q/2)=1\).
 
-已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+Lean 对指定表给出从原始行覆盖到实际圈覆盖的转移。论文的一般充要判据使用书面证明，速度 46 的极小轨数是单独终点。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/compatible-replacements.tex#L86) · [Zenodo](https://doi.org/10.5281/zenodo.24990686)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/compatible-replacements.tex#L86) · [Zenodo](https://doi.org/10.5281/zenodo.24990686) · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md) · [同文首见](https://github.com/F1Justin/MathLab/blob/ef98c0707e3a9e1b6b66f905aadd24ea6e38cadc/papers/runners/compatible-replacements.tex#L82) · 2026-11-26T21:39:44+08:00
 
 ### ML-COMPATIBLE-REPLACEMENTS-PAPER-THM-MAIN
 
 For every \(n\ge1\), \[ E_n\ge \max\left\{\fl{n/125},\ \fl{\frac{36071n-11671970}{4337929}}\right\}. \tag{3} \] Moreover, \[ \liminf_{n\to\infty}\frac{E_n}{n} \ \ge\ \frac{577511}{69406489}. \tag{4} \]
 
-已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+两项内核终点核验 476 人精确覆盖和指定计数环节。一般配方的全范围与 liminf 使用原论文证明和精确复现程序。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/compatible-replacements.tex#L264) · [Zenodo](https://doi.org/10.5281/zenodo.24990686)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/compatible-replacements.tex#L264) · [Zenodo](https://doi.org/10.5281/zenodo.24990686) · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md) · [同文首见](https://github.com/F1Justin/MathLab/blob/8c3c5cf75840fe262464baa5437f9921dd17255e/papers/runners/compatible-replacements.tex#L264) · 2026-11-27T19:10:14+08:00
 
 ### ML-COMPATIBLE-REPLACEMENTS-PAPER-PROP-NP
 
@@ -1066,7 +1066,7 @@ The existence of such a rule of gain at least \(r\) is decidable. With \(L\) in 
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/compatible-replacements.tex#L365) · [Zenodo](https://doi.org/10.5281/zenodo.24990686)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/compatible-replacements.tex#L365) · [Zenodo](https://doi.org/10.5281/zenodo.24990686) · [同文首见](https://github.com/F1Justin/MathLab/blob/ef98c0707e3a9e1b6b66f905aadd24ea6e38cadc/papers/runners/compatible-replacements.tex#L358) · 2026-11-26T21:39:44+08:00
 
 ## 新增素数后精确覆盖补全
 
@@ -2168,3 +2168,45 @@ Kanako 枚举 59 行、每个倾角断点及开段，复现全体 14 种型及�
 Kanako 重放首个正节省例 \(r=2,t=1\)，八条轨覆盖九行。
 
 [原答复溯源及复现](../harvest/2026-12-09/runner-methods.md) · 2026-11-26T21:40:09+08:00
+
+## 既刊形式化定理与证书
+
+### ML-WT-UNIVERSAL-RATIONAL-LOWER
+
+每个有限联合 window–table 证人满足 \(\alpha\beta\ge495709/562500\)，因而 \(2\sqrt{\alpha\beta}\ge\sqrt{495709}/375\)。
+
+Lean 4.35.0 核验两项通用不等式。公理为 propext、Classical.choice、Quot.sound。
+
+[固定原文](https://github.com/F1Justin/MathLab/blob/31e82e90a05051a992420ec436251c9ec92b54c9/formal-wt/MathLab/WT/LowerBound.lean#L127) · 2026-11-28T23:33:26+08:00 · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md)
+
+### ML-WT-A3-SIGNED-EVEN-WITNESS
+
+有一个确定性有符号偶窗与偶表的 WT 对，声明窗宽 \(6269/20\)，覆盖长 \(1056\)，其 \(\alpha,\beta\) 分别严格小于 Carter–O’Bryant–Tao v1 附录 A.3 的 \(\alpha_0,\beta_0\)，且 \(2\sqrt{\alpha\beta}<188606746/10^8\)。
+
+Lean 4.35.0 核验真实线上覆盖、预算的分别严格比较和目标值界。
+
+[固定原文](https://github.com/F1Justin/MathLab/blob/31e82e90a05051a992420ec436251c9ec92b54c9/formal-wt/MathLab/WT/Certificate.lean#L39) · 2026-11-28T23:33:26+08:00 · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md)
+
+### ML-RUNNER-PRIMITIVE-46-MINIMUM
+
+对每个偶 \(2\le q\le46\)、\(0\le k<q\) 且 \(\gcd(k,q/2)=1\)，及每个实 \(x\) 满足 \(|qx|\le1\)，要求某轨使 \(vk/q+a\in\mathbb Z,\ |vx+h|\le1\)。收费轨速度为互异的正整数，偶速至多 46，奇速任意，\(a,h\) 任意实数。更大偶速仅以 \(a=h=0\) 免费辅助。所有这些行的最少收费轨数是 23。
+
+MathLab.Mass46.sharp_minimum 的 50 个代表容量核验及无穷速度尾在原内核回执中。
+
+[固定原文](https://github.com/F1Justin/MathLab/blob/8c3c5cf75840fe262464baa5437f9921dd17255e/snapshot/research/runner/local_mass_46.md#L3) · 2026-11-27T19:10:14+08:00 · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md)
+
+### ML-RUNNER-PACKING-476
+
+有 476 个互异正整数速度及分母为 1924 的有理相位，使每个实时间至少有一轨距整数不超过 \(1/481\)。因此 \(E_{476}\ge4\)。
+
+原 Lean 内核回执核验 476 条具体合成轨道。现代源码另显式写出 1924 的公共分母。
+
+[固定原文](https://github.com/F1Justin/MathLab/blob/8c3c5cf75840fe262464baa5437f9921dd17255e/papers/runners/compatible-replacements.tex#L210) · 2026-11-27T19:10:14+08:00 · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md)
+
+### ML-PART-NINE-ROW18420-EXACT-LAGUERRE
+
+令 \(P(t)=\sum_{\pi}t^{\#\{B\in\pi:|B|\ge9\}}\)，\(\pi\) 遍历 \([18420]\) 的无序块集合划分。在 \(x=-60293/125000\)，有 \(P'(x)^2<P(x)P''(x)\)，故 \(P\) 在实数上不全分裂。
+
+两条原定理分别给出严格不等式及不全分裂。原末端独立运行核对分数和组合系数形式。
+
+[固定原文](https://github.com/F1Justin/MathLab/blob/a0d370934f8e4dcbe7cf8bf36b767ae2c0d73d9c/research/phase-ten/verification/row18420-review.md#L3) · 2026-12-02T00:32:11+08:00 · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md)

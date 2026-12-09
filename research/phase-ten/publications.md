@@ -2,14 +2,14 @@
 
 成果冻结在 [5b9fb09](https://github.com/F1Justin/MathLab/commit/5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8)，论文与四个版本标签固定在 [2eb35f3](https://github.com/F1Justin/MathLab/commit/2eb35f3859e24f8f89d0f150066dd8766409fc65)。Git 保留第九、十期的 23 个原研究提交。第八期 37 项、第九期 160 项、第十期 602 项，共 799 个研究文件已逐一编录。[成果总表](成果总表.md) · [冻结文件的完整哈希](verification/frozen-source-sha256.txt)
 
-| 论文与附录 | 公开 GitHub 发行 | 公开 Zenodo DOI | Hexagon 投稿编号 |
+| 论文与附录 | 公开 GitHub 发行 | 公开 Zenodo DOI | 公开 Hexagon 版本 |
 |---|---|---|---|
-| 普通集合划分实根分类，36 页；含采样 Turán 主稿 5 页、证明 64 页 | [large-blocks v5](https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v5.0.0) | [10.5281/zenodo.24780977](https://doi.org/10.5281/zenodo.24780977) | 2611.01129v4，更新既有论文 |
-| 一根或两根长列的加权 Schubert 拟阵，14 页 | [schubert-jacobi v2](https://github.com/F1Justin/MathLab/releases/tag/schubert-jacobi-v2.0.0) | [10.5281/zenodo.24780805](https://doi.org/10.5281/zenodo.24780805) | 2612.00305v1 |
-| Gamma 加权集合划分，6 页；证明 79 页 | [gamma-large-blocks v1](https://github.com/F1Justin/MathLab/releases/tag/gamma-large-blocks-v1.0.0) | [10.5281/zenodo.24780945](https://doi.org/10.5281/zenodo.24780945) | 2612.00306v1 |
-| Sidon 窗口与表问题的规范偶根，含证明共 151 页 | [wt-width v2](https://github.com/F1Justin/MathLab/releases/tag/wt-width-v2.0.0) | [10.5281/zenodo.24780685](https://doi.org/10.5281/zenodo.24780685) | 2612.00307v1 |
+| 普通集合划分实根分类，36 页；含采样 Turán 主稿 5 页、证明 64 页 | [large-blocks v5](https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v5.0.0) | [10.5281/zenodo.24780977](https://doi.org/10.5281/zenodo.24780977) | [2611.01129v4](https://hexagonmath.org/2611.01129v4) |
+| 一根或两根长列的加权 Schubert 拟阵，14 页 | [schubert-jacobi v2](https://github.com/F1Justin/MathLab/releases/tag/schubert-jacobi-v2.0.0) | [10.5281/zenodo.24780805](https://doi.org/10.5281/zenodo.24780805) | [2612.00305v1](https://hexagonmath.org/2612.00305v1) |
+| Gamma 加权集合划分，6 页；证明 79 页 | [gamma-large-blocks v1](https://github.com/F1Justin/MathLab/releases/tag/gamma-large-blocks-v1.0.0) | [10.5281/zenodo.24780945](https://doi.org/10.5281/zenodo.24780945) | [2612.00306v1](https://hexagonmath.org/2612.00306v1) |
+| Sidon 窗口与表问题的规范偶根，含证明共 151 页 | [wt-width v2](https://github.com/F1Justin/MathLab/releases/tag/wt-width-v2.0.0) | [10.5281/zenodo.24780685](https://doi.org/10.5281/zenodo.24780685) | [2612.00307v1](https://hexagonmath.org/2612.00307v1) |
 
-四份 Hexagon 主稿的源文件均已上传。平台完成 PDF 编译并将四份稿件列为 **Ready for moderator review**。11:39 UTC 匿名访问时，四个新版本页面均返回 404，普通划分旧 v3 返回 200；阅读全文可使用上表公开 DOI 或 GitHub。[四份受理状态与匿名 HTTP 核对](verification/hexagon-submissions.json)普通划分的旧 Hexagon v3 给出第 18517 行反例；最小性、整行计数和 $j=4,\ldots,8$ 的全阶交错已见较后的 GitHub v4，现随 v4 的 Hexagon 修订提交。WT 此稿沿既有 GitHub 宽度论文展开；此前的确定性对称逼近论文在 Hexagon 和 Zenodo 仍为独立作品。[普通划分既有 v3](https://hexagonmath.org/2611.01129v3) · [普通划分 GitHub v4](https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v4.0.0) · [既有 WT 确定性逼近](https://doi.org/10.5281/zenodo.24644408)
+12 月 9 日已匿名核对上表四个 Hexagon 公开版本及其 PDF 和源码入口。12 月 3 日的快照保留当时的受理和审查状态。普通划分的旧 Hexagon v3 给出第 18517 行反例，后续分类版给出首败极小性、整行计数和 \(j=4,\ldots,8\) 的全阶交错。确定性对称逼近与规范偶根各有自己的发行记录。[12 月 9 日公开核对](../harvest/2026-12-09/platform-baseline.md) · [12 月 3 日受理回执](verification/hexagon-submissions.json) · [普通划分 v3](https://hexagonmath.org/2611.01129v3) · [既刊 WT 对称逼近](https://doi.org/10.5281/zenodo.24644408)
 
 四个 GitHub 论文发行共 25 个附件，匿名发行记录返回的文件长度、SHA-256 与本地冻结包逐项一致；四份主稿 PDF 也分别通过匿名完整下载的 SHA-256 比较。Zenodo 的四个公开条目保存同一组文件。源码、数学复现包、BibTeX 和哈希随稿发布。Gamma 证明附录随后修正四个复现日志的路径与三个等价的排版命令；同一发行页附有固定版本的勘校 PDF。[GitHub 附件明细](verification/github-publications.json) · [Zenodo 核验](verification/zenodo-publications.json) · [Gamma 附录勘校](https://github.com/F1Justin/MathLab/blob/43f9f25822f1a68260e633d7c429134d1f6c2ab4/papers/partitions/gamma-large-blocks-proofs.pdf)
 

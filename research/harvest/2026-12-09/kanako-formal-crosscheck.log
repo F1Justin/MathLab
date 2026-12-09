@@ -1,0 +1,26 @@
+Host: Kanako
+Date: 2026-12-09 Asia/Taipei
+Exit status: 0
+Runner check: python3 -B snapshot/research/runner/local_mass_46.py
+Kernel-source input check, after unpacking: python3 -B verify.py --check-inputs
+25d693a7018623c1b22b111b607ff9fceab2edddcbe7968e44b4d3bed3466f62  snapshot/research/runner/local_mass_46.py
+8b4e791425e06b1558c79350bc6c24f9968ec5eb21626c67a581c8a3edb7b70e  snapshot/research/runner/local_mass_46.json
+f7d59443b8f8d4f7b05eece5ef0d74a8a53e746a108f081cca13677f900b5c55  certificates/partitions/row18420-kernel/row18420-kernel.zip
+kanako_before {"available": 16972640256, "swap_free": 204800, "memory_stall_10s": 0.0, "disk_free": 3115979739136}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{
+  "L": 46,
+  "probes": 578,
+  "weight": "45/2",
+  "tail_from": 2689,
+  "tail_capacity": "1",
+  "penalties": {
+    "6": "1/4",
+    "18": "3/16",
+    "315": "5/96"
+  },
+  "lower_bound": "2113/96",
+  "minimum_tracks": 23
+}
+Verified 872 local Lean sources and the pinned project inputs.
+peak_bytes 79478784

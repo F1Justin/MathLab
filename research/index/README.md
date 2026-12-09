@@ -4,6 +4,8 @@
 
 Each reviewed result has a stable ID, exact statement, original source, proof or certificate scope, publication status, priority context and disposition. A date on a Git source identifies its earliest located file or pinned appearance. A date on an archived model answer identifies the recorded output. Both can lag the first derivation.
 
+Where `first_statement` is recorded, it points to the earliest located verbatim theorem in the published path, ignoring line breaks and the LaTeX label. The check re-reads that statement at its pinned line. Alternative formulations and older drafts remain in the separate provenance fields. Entries with `formal_evidence` link the specific Lean declarations to source and replay files, including members inside release archives. The catalogue check verifies those file pointers. The declaration's quantified scope comes from the mathematical review. [Formal evidence audit](../harvest/2026-12-09/formal-scope.md)
+
 The statement catalogue records extracted statements and their locations, including identical text in multiple sources and sources recoverable from history. Candidates include proof lemmas, speculative statements and variant formulations. A theorem's proof status is established in the reviewed register and its linked records.
 
 ## At every research freeze

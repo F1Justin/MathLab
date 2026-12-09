@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+from zipfile import ZipFile
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -151,6 +152,19 @@ def locations(rows, current_only):
     }
 
 
+def tex_statement(statement):
+    return " ".join(re.sub(r"\\label\{[^}]+\}", "", statement).split())
+
+
+def check_file(path, member=None):
+    file = ROOT / path
+    if not file.is_file():
+        raise ValueError(f"Missing evidence file: {path}")
+    if member:
+        with ZipFile(file) as pack:
+            pack.getinfo(member)
+
+
 def check_reviewed(rows):
     required = ("id", "statement", "source", "proof", "publication", "priority", "decision")
     names = set()
@@ -165,6 +179,9 @@ def check_reviewed(rows):
         if normalized in exact_statements:
             raise ValueError(f"Merge identical reviewed statements: {row['id']} and {exact_statements[normalized]}")
         exact_statements[normalized] = row["id"]
+        for evidence in row.get("verification", {}).get("formal_evidence", []):
+            check_file(evidence["source"], evidence.get("member"))
+            check_file(evidence["receipt"], evidence.get("receipt_member"))
         source = row["source"]
         if not isinstance(source, dict):
             continue
@@ -182,6 +199,14 @@ def check_reviewed(rows):
                 git("cat-file", "-e", f"{rev}:{relative_path}")
             elif not (ROOT / relative_path).exists():
                 raise ValueError(f"Missing reviewed source {relative_path}")
+        if first := source.get("first_statement"):
+            contents = git("show", f"{first['commit']}:{source['repo_file']}")
+            for offset, _, statement in chunks(".tex", contents):
+                if contents.count("\n", 0, offset) + 1 == first["line"]:
+                    if tex_statement(statement) == tex_statement(row["statement"]):
+                        break
+            else:
+                raise ValueError(f"Changed first TeX statement for {row['id']}: {first}")
 
 
 def main():
