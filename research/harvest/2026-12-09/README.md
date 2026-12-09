@@ -10,7 +10,7 @@
 | 开放固定宽度网格 | 第二期两对完整状态向量给出全宽度公式。三行需求三和五行需求二的九个精确例外由逐坐标周期和归纳得到。完整原跑回执与本轮逐坐标核验各有记录。[图证书审计](graph-audit.md) |
 | 最小重叠 | 从 9ac8366 和 phase5_overlap_benchmark 恢复单平台二分障碍、三分构造和多平台压力条件。三个有理例重跑所有正负滞后。[独立审查](overlap-independent-review.md) |
 | Ryser | 从 phase3_ryser_pencils_001 原答复找回 Git 笔记遗漏的第二混合矩、73/79/83 阶限制及 73 阶点型表。点型满足汇总矩，几何可实现性仍开放。[逐定理审计](ryser-audit.md) |
-| Eulerian 矩阵平方 | 找回本地正对数相位网格、混合项过渡环域和两个既有端点界。合并三段给出 \(\log n\ge1200\) 的有效全行结论。旧证书覆盖 \(n\le1040\)，本轮独立检验重跑到 33。[英文技术报告](eulerian/eulerian-matrix-square.pdf) · [证明与复现](eulerian/eulerian-audit.md) |
+| Eulerian 矩阵平方 | 找回本地正对数相位网格、混合项过渡环域和两个既有端点界。合并三段给出 \(\log n\ge1200\) 的有效全行结论。旧证书覆盖 \(n\le1040\)，本轮独立检验重跑到 33。[英文技术报告](../../../papers/editions/eulerian-matrix-square/eulerian-matrix-square.pdf) · [证明与复现](eulerian/eulerian-audit.md) |
 | 孤独跑者 | 50 人近同步核心与八人自由扩展的精确最优有两份原始证明，另有有限扩展决策。三页英文稿合并独立证明与有限决策。一般 58 人仍开放。[技术稿与复现](runner-core/) · [来源与核验](runner-core-F1.md) |
 | 单位距离图 | 恢复反射七边形模的 \(19m/7-1/2\) 提升阈值、三角格纤维和染色充分条件。方向分类已有独立论文，普通色数仍为五或六。[技术报告](unit-distance-technical-report.md) |
 | Goldbach | 核对三份历史提交及上游任务。条件拆分和无条件 \(n/500000\) 比较已获上游 Lean 验收，父任务和纯素数下界仍开放。[精确状态](goldbach-derivatives-audit.md) |

@@ -2,7 +2,7 @@
 
 [Zenodo DOI](https://doi.org/10.5281/zenodo.24991478) · [GitHub Release](https://github.com/F1Justin/MathLab/releases/tag/runner-near-synchronous-core-v1.0.0)
 
-[Technical manuscript](runner-core.pdf) · [LaTeX](runner-core.tex) · [Source audit](../runner-core-F1.md) · [Checksums](SHA256SUMS)
+[Technical manuscript](../../../../papers/editions/runner-core/runner-core.pdf) · [LaTeX](runner-core.tex) · [Source audit](../runner-core-F1.md) · [Checksums](SHA256SUMS)
 
 CPython 3.14.7 without third-party libraries verifies the rational
 inequalities and composite-grid counts with python3 -I verify.py.

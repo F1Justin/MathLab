@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 224 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 234 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -1858,3 +1858,85 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
 
 [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 457a94233 · 2026-11-29T12:45:29+08:00
+
+## 早期通讯推导的补录
+
+### ML-PART-SHIFTED-HANKEL
+
+阈值四，令 \(P=P_{n,4},Q=P_{n+1,4}\)，\(\big(Q(x)/P(x)-Q(0)/P(0)\big)/x-a=\sum_{k\ge0}(-1)^k M_kx^{-k-1}\)，\(a\) 为左式常数。每个 \(n\ge8\) 有 \(M_1>0,M_2>0,M_1M_3-M_2^2>0\)。\(n<8\) 时行列式为零。
+
+最高五项写为秩的多项式。四种余类各三列 Newton 差分初始化向上归纳。
+
+[原始材料定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-26T22:39:53+08:00
+
+### ML-PART-TWO-POSITIVE-RESIDUES
+
+在阈值四且 \(n\ge8\)，若 \(P_{n,4}\) 有简单负根，则至少两个不同根 \(r\) 的 \(P_{n+1,4}(r)/(rP'_{n,4}(r))>0\)。
+
+若正残数至多一个，取非零一次多项式使其平方在唯一候选根处为零，违反移位二阶 Hankel 正定性。
+
+[原始材料定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-26T22:39:53+08:00
+
+### ML-PART-TP2-HANKEL-COUNTEREXAMPLE
+
+\(P=(1+2x)(1+3x),Q=(1+4x)(1+5x)\) 满足 \(Q'\preceq_{\rm lr}P\preceq_{\rm lr}Q\)，且商的每个矩 \(M_k=3(1/2)^k-(2/3)(1/3)^k>0\)，仍有 \(M_1M_3-M_2^2=-1/108\)。
+
+直接比较系数比和两项部分分式。
+
+[原始材料定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-26T22:39:53+08:00
+
+### ML-PART-FIXED-OFFSET-INDEPENDENCE
+
+对每个固定 \(j\ge2\)、两两不同的整数 \(u_i\) 及固定 \(H\ge0\)，充分大 \(n\) 时所有 \(t^hP_{n+u_i,j}(t)\)（\(0\le h\le H\)）在 \(\mathbb R\) 上线性独立。
+
+最高项的行参数多项式将无限多次数的依赖化为符号关系。令 \(t=1\)，以固定偏移的 Bell 数渐近阶排除关系。
+
+[原始材料定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-30T18:16:08+08:00
+
+### ML-PART-MINIMUM-DIFFERENTIAL-MEMORY
+
+对固定 \(j\ge2\)，在微分阶有界、各有理乘子的分子分母次数有界且允许随 \(n\) 任意选择的线性更新中，用 \(P_n,P_{n-1},\ldots\) 生成 \(P_{n+1}\) 最少需要连续 \(j\) 条旧行。
+
+标准插入给上界。展开每个 Euler 微分算子的唯一最低位移项并用固定偏移线性独立。
+
+[原始材料定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-30T18:16:08+08:00
+
+### ML-PART-NEGATIVE-VERTICAL-SLICE
+
+每个 \(j\ge3,\ r=j-1,\ n=jr\)，令 \(H(u,v)\) 分别标记大小至少 \(j\) 的块及大小恰为 \(r\) 的块。取 \(R=1+n^n(2j^2)^j\)，\(H(-R^j,v)\) 有非实根。
+
+归一后首面仅两种铺满方式，极限二项式有简单非实根。显式 Rouché 界保留圆盘中的根。
+
+[原始材料定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-30T18:16:08+08:00
+
+### ML-PART-GENERAL-SAMPLED-NEWTON
+
+当 \(r=j-1,\ n\ge p\ge2r\)，设 \(U=M_{n,p},L=M_{n-r,p-r},D=M_{n-2r,p-2r}\)，\(a=\binom{p-1}{r-1},b=\binom{p-r-1}{r-1}\)。若 \(D,L\) 有简单负根并严格交错，撤销一标签后的两行 \(U+a(1-t)L,\ L+b(1-t)D\) 严格交错，当且仅当后一行每个根 \(z\) 处 \(U(z)D(z)/L(z)^2<a/b\)。
+
+资源式部分分数给低一行的所有简单负根，于实锚点代入后化作精确符号。
+
+[原始材料定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-30T18:16:08+08:00
+
+### ML-RUNNER-LEFTMOST-PIVOT
+
+给定有限速度目录及跑者预算，在局部对齐的有理中心区间覆盖模型中，精确判定可逐次选最小未覆盖左端 \(f\)。选取服务行 \(r\) 的速度 \(v\) 后，可固定 \(a=-vr\bmod1,h=-1-vf\)。搜索有成功叶等价于存在预算内覆盖。
+
+有限覆盖中找到覆盖 \(f\) 右邻域的跑者，平移到左端 \(f\) 只损失此前已覆盖点。
+
+[原始材料定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-26T19:27:14+08:00
+
+### ML-RUNNER-GCD-CATALOGUE-COMPRESSION
+
+在上述局部对齐模型，设 \(M\) 为中心分母的最小公倍数，预算为 \(B\) 且速度互异。每个 \(\gcd(v,M)\) 等值类只保留最小的 \(B\) 个可用速度仍保持判定等价。
+
+各类已选速度由较小互异者配对换掉，保留服务关联且区间不会缩短。
+
+[原始材料定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-26T19:27:14+08:00
+
+### ML-QUARTIC-ENDPOINT-LOCAL-GLOBAL-SLICE
+
+四次幂整数商的端点切片 \(a=1,J=12\)，任意有限组素数的局部平方条件及正实条件可以同时满足，却没有正整数碰撞。
+
+全局由 \(s\ge395\) 的连续两平方夹逼及小奇数的精确枚举。局部用奇素数的非奇异根、\(s=39\) 附近的二进平方与中国剩余定理。
+
+[原始材料定位](../harvest/2026-12-09/historical-supplements.md) · 第二期衍生工作区证明
