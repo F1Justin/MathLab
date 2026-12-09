@@ -1,0 +1,40 @@
+Host: Kanako
+Date: 2026-12-09 Asia/Taipei
+Exit status: 0
+Gamma checker: python3 -B research/phase-eight/ordered/check_gamma_bridge.py
+WT checker: python3 -B research/phase-eight/wt/verify_negative_mass.py
+9f885ccc7d9b046a3e3678d55406c24d6bed3d463b3d4cd5f0270c54867dfaaf  research/phase-eight/ordered/check_gamma_bridge.py
+ced6a703b37719fc95d79231c095815c4279a83d9dfb5d56e01420fc69ce665f  research/phase-eight/wt/verify_negative_mass.py
+kanako_before {"available": 18272964608, "swap_free": 40960, "memory_stall_10s": 0.0, "disk_free": 3115872137216}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{
+  "threshold": 9,
+  "row": 18420,
+  "t_numerator": -60293,
+  "t_denominator": 125000,
+  "alpha_lower_bound": 20000000,
+  "alpha_range": "all real alpha >= alpha_lower_bound",
+  "taylor_order": 16,
+  "parameter_bins": 256,
+  "fourier_nodes": 131072,
+  "visited_nodes": 4152,
+  "dyadic_precision_bits": 144,
+  "uniform_ratio_bound_millionths": 707170,
+  "normalized_tail_bounds": [
+    "673342487655097429162078568366167/22300745198530623141535718272648361505980416",
+    "5516021658870558098195640015789935243/22300745198530623141535718272648361505980416",
+    "45187249429467611940377182901734883806564/22300745198530623141535718272648361505980416"
+  ],
+  "all_parameter_boxes_passed": true,
+  "elapsed_seconds": 3.83
+}
+Fourier test: -0.014974531 < integral(phi W) < -0.014974529
+Certified: integral(W_-) > 14974529/1000000000
+If ||V*V-A||1 <= 3/500: integral(V_-) > 2834/1000000
+AW stability: Delta <= 1/20000000 implies ||V*V-A||1 < 3/500
+Certified nonnegative single-even WT gap: alpha beta > 8/9 + 1/20000000
+Short test eta<=93/10000: integral(V_-) > 116/1000000
+Improved certified WT gap: alpha beta > 8/9 + 3/20000000
+Arithmetic: exact rational Taylor remainders and integer square roots
+ALL CHECKS PASSED
+peak_bytes 36663296

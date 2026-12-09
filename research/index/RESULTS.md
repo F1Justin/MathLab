@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 267 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 271 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -2210,3 +2210,37 @@ MathLab.Mass46.sharp_minimum 的 50 个代表容量核验及无穷速度尾在�
 两条原定理分别给出严格不等式及不全分裂。原末端独立运行核对分数和组合系数形式。
 
 [固定原文](https://github.com/F1Justin/MathLab/blob/a0d370934f8e4dcbe7cf8bf36b767ae2c0d73d9c/research/phase-ten/verification/row18420-review.md#L3) · 2026-12-02T00:32:11+08:00 · [Lean 声明及适用范围](../harvest/2026-12-09/formal-scope.md)
+
+## 第八期证明与有限见证
+
+### ML-PART-ORDERED-TOTAL-ACTIVITY-NONSTABILITY
+
+对有序的标号集合划分用 \(u\) 标记总块数、\(t\) 标记至少 \(j\) 元的块。\(H_{3,2}(u,t)=6u^3+6u^2t+ut\)，在 \((u,t)=(-1/6+i/12,1/3+i/4)\) 精确为零，两变量虚部均正。\(H_{3,2}(1,t)=6+7t\)。
+
+本轮独立枚举标号有序块，并用有理高斯数检验两变量的零点。
+
+[第八期原文](https://github.com/F1Justin/MathLab/blob/5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8/research/phase-eight/ordered/refinement-obstruction.md#L10) · 2026-12-01 · [后续版本与复现](../harvest/2026-12-09/late-partition-archive-audit.md)
+
+### ML-GAMMA-18420-LAGUERRE-HALFLINE
+
+设 \(B_j(z,t)=\sum_{r=1}^{j-1}z^r/r!+t\sum_{r\ge j}z^r/r!\)，\(R_{n,j}^{(\alpha)}(t)=n![z^n](1-B_j(z,t)/\alpha)^{-\alpha}\)。对每个实 \(\alpha\ge20{,}000{,}000\)，\(R=R_{18420,9}^{(\alpha)}\) 在 \(t=-60293/125000\) 有 \(R,R''<0\) 及 \(R'^2/(RR'')<707170/10^6<1\)，故有非实根。
+
+Kanako 复算 131072 结点及覆盖全参数的 256 个闭区间，复得比值上界 707170/10^6。
+
+[第八期原文](https://github.com/F1Justin/MathLab/blob/5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8/research/phase-eight/ordered/gamma-bridge.md#L7) · 2026-12-01 · [后续版本与复现](../harvest/2026-12-09/late-partition-archive-audit.md)
+
+### ML-WT-RAMP-EXPLICIT-CANONICAL-NEGATIVE-MASS
+
+设 \(w(x)=2(1-x)\mathbf1_{[0,1]}(x)\)，\(A=w*\widetilde w\)，\(W=(\sqrt{\widehat A})^\vee\) 取实轴正谱支。则 \(-0.014974531<\int_{\mathbb R}\sin^{36}(5x/3)W(x)\,dx<-0.014974529\)，从而 \(\int W_->14974529/10^9\)。
+
+Kanako 复算测试积分上下界与负质量严格下界。
+
+[第八期原文](https://github.com/F1Justin/MathLab/blob/5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8/research/phase-eight/wt/ramp-root.md#L238) · 2026-12-01 · [后续版本与复现](../harvest/2026-12-09/wt-archive-audit.md)
+
+### ML-WT-RAMP-EXPLICIT-PROFILE-NEGATIVE-MASS
+
+沿用线性 ramp 自相关 \(A\)，任意实偶可积、质量一的 \(V\) 满足两个显式界。若 \(\|V*V-A\|_1\le3/500\)，则 \(\int V_->2834/10^6\)；若 \(\|V*V-A\|_1\le93/10000\)，则 \(\int V_->116/10^6\)。
+
+Kanako 重算两个误差域的严格负质量界及原有稳定性换算。
+
+[第八期原文](https://github.com/F1Justin/MathLab/blob/5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8/research/phase-eight/wt/ramp-root.md#L266) · 2026-12-01 · [后续版本与复现](../harvest/2026-12-09/wt-archive-audit.md)
