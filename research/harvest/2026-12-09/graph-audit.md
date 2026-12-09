@@ -1,0 +1,36 @@
+# 固定宽度整数支配与 Vizing 成果审计
+
+审查日期 2026-12-09（台北）。下列已证明条目从原始材料复核。日期采用最早可核实的本地原件或 Git 来源。论文和复现包的 DOI、平台编号以发布回执为准。
+
+| 成果 | 精确范围 | 原始来源 | 证明与论文归属 |
+|---|---|---|---|
+| GRID-THREE-DEMAND-THREE | 对每个整数 \(n\ge1\)，\(\gamma_{\{3\}}(P_3\square P_n)=\lfloor(11n+8)/5\rfloor\)。 | 2026-11-28 20:28，第二期原始向量和归档 JSON。[Git 证书说明](https://github.com/F1Justin/MathLab/blob/f03411ed2bd14150cc284fffe4b2cbdcc88d2f42/package2/phase2_work/graph/grid_certificate_notes.md#L13-L17) | 完整整数递推与数学归纳。全向量 \(V_{24}=V_{19}+11\)，共 4096 坐标。开放条带稿定理 1。 |
+| GRID-FIVE-DEMAND-TWO | 对每个整数 \(n\ge1\)，\(\gamma_{\{2\}}(P_5\square P_n)=\lfloor(23n+26)/10\rfloor-\mathbf1_{\{n\in\{2,3,5,6,8,9,12,15,18\}\}}\)。 | 2026-11-28 20:28，第二期原始向量和归档 JSON。[Git 证书说明](https://github.com/F1Justin/MathLab/blob/f03411ed2bd14150cc284fffe4b2cbdcc88d2f42/package2/phase2_work/graph/grid_certificate_notes.md#L19-L25) | 完整整数递推与数学归纳。全向量 \(V_{40}=V_{30}+23\)，共 59049 坐标。开放条带稿定理 1。 |
+| GRID-FULL-STATE-INDUCTION | 任意固定 \(m,k\ge1\)，对完整边界代价向量，若 \(N,p\ge1\) 且 \(V_{N+p}=V_N+d\) 逐坐标成立，则全部 \(n\ge N\) 有 \(\gamma_{\{k\}}(P_m\square P_{n+p})=\gamma_{\{k\}}(P_m\square P_n)+d\)。 | 2026-11-28 档案写明递推和平移原理。[源证明](https://github.com/F1Justin/MathLab/blob/f03411ed2bd14150cc284fffe4b2cbdcc88d2f42/package2/phase2_work/graph/grid_certificate_notes.md#L27-L47) | 开放条带稿引理 2。MathDB 先行采用相同论证结构。 |
+| GRID-THREE-PERIODIC-WITNESS | \(P_3\square C_5\) 存在行向量为 \(11101,00111,11101\) 的整数 \(\{3\}\)-支配函数，权重 11。可重复得到长度为 5 的正整数倍的圆柱构造。 | 2026-11-28 20:34。[原始周期见证](https://github.com/F1Justin/MathLab/blob/f03411ed2bd14150cc284fffe4b2cbdcc88d2f42/package2/phase2_work/graph/results/periodic_witnesses.json) | 逐点闭邻域整数验证。给出上界见证。开放端的最优值由上面的完整递推承担。 |
+| GRID-FIVE-PERIODIC-WITNESS | \(P_5\square C_{20}\) 存在权重 46 的整数 \(\{2\}\)-支配标签，循环重复给出所有正整数倍 20 的构造。 | 2026-11-28 20:34。[原始周期见证](https://github.com/F1Justin/MathLab/blob/f03411ed2bd14150cc284fffe4b2cbdcc88d2f42/package2/phase2_work/graph/results/periodic_witnesses.json) | 见证为十列块与其垂直反射的交替。圆柱全宽度最优和刚性已另行公开。 [已发行论文](https://hexagonmath.org/2611.01344v1) |
+| VIZING-TRIPLE-SEED | 全体五点三子集的分裂关联图满足 \((\gamma,\rho,\rho^{\{2\}})=(3,1,3)\)。 | 2026-11-29 11:41。[原始证明](https://github.com/F1Justin/MathLab/blob/9b0477471e203ca7fcc041c45db1032e6a021ef9/research/phase-three/vizing.md#L11-L18) | Vizing 稿引理 2。Bonamy–Csikós–Gujgiczer–Yuditsky 定理 1.13 的 \(S_3\) 已给出同一图及 \(\gamma=3,\rho=1\)。本证明同时算出整数二包装数。 |
+| VIZING-PLANE-SEED | 任意奇素数幂 \(q\)，\(\mathrm{PG}(2,q)\) 点线分裂关联图的 \((\gamma,\rho,\rho^{\{2\}})=(q+1,1,q+1)\)。\(q=3\) 时图有 26 个顶点并且直径为 2。 | 2026-11-29 11:41。[原始证明](https://github.com/F1Justin/MathLab/blob/9b0477471e203ca7fcc041c45db1032e6a021ef9/research/phase-three/vizing.md#L11-L18) | Vizing 稿引理 2。经典奇阶弧界经有限几何和整数计数重证。\(q=3\) 直接枚举复核。 |
+| VIZING-RATIONAL-PROFILE | 每个有理 \(p\in(0,1/3]\) 都由三元组和射影平面组成的连通分裂图实现 \(\rho/\gamma=p,\ \rho^{\{2\}}/(2\gamma)=1/2\)。 | 2026-11-29 11:41。[原始构造](https://github.com/F1Justin/MathLab/blob/9b0477471e203ca7fcc041c45db1032e6a021ef9/research/phase-three/vizing.md#L20-L24) | Vizing 稿定理 3。拷贝数 \(da-b,b-3a\) 同时非负且总数正，覆盖端点 \(p=1/3\)。 |
+| VIZING-PRODUCT-BLOCK-COUNT | 对任意由上述系统组成的两图 \(G,H\)，\(\gamma(G\square H)\ge\sum_{i,j}v_i v_j/\max(\Delta_i,\Delta_j)\ge(65/36)\gamma(G)\gamma(H)\)。 | 2026-11-29 11:41。[原始计数](https://github.com/F1Justin/MathLab/blob/9b0477471e203ca7fcc041c45db1032e6a021ef9/research/phase-three/vizing.md#L26-L35) | Vizing 稿定理 3。单个产品顶点只负责一个系统对。 |
+| VIZING-PLANE-SQUARE | 对奇素数幂 \(q\) 的单一射影平面分裂图，\(v=q^2+q+1\) 时 \(v^2/(q+1)\le\gamma(G\square G)\le v(q+3)\)，故随 \(q\to\infty\) 渐近于 \(q^3\)。 | 2026-11-29 11:41。[原始上界构造](https://github.com/F1Justin/MathLab/blob/9b0477471e203ca7fcc041c45db1032e6a021ef9/research/phase-three/vizing.md#L35) | Vizing 稿定理 3。显式三个支配集合与块对下界。 |
+| VIZING-FRACTIONAL-MINIMUM | 对整数 \(m\ge r\ge1\)，连通分裂图可同时取 \((\gamma,\rho,\rho^{\{2\}},\gamma_f)=(3m,r,3m,3m/2)\)。取 \(p=a/b\) 时令 \(m=b,r=3a\)。 | 2026-11-29 11:41。[原始构造](https://github.com/F1Justin/MathLab/blob/9b0477471e203ca7fcc041c45db1032e6a021ef9/research/phase-three/vizing.md#L37-L49) | Vizing 稿定理 1。原点容量证上界，补对构造证达成，旧点赋权 \(1/4\) 达到弱对偶下界。 |
+| VIZING-FIXED-QUADRUPLE | 对每一组整数 \(m\ge r\ge1\) 以及每个克隆数 \(L\ge1\)，存在同一四参数组的连通分裂图，且 \(\gamma(G\square G)/\gamma(G)^2\ge5L\)。 | 2026-11-29 11:41 已有固定参数无界性。[原始克隆计数](https://github.com/F1Justin/MathLab/blob/9b0477471e203ca7fcc041c45db1032e6a021ef9/research/phase-three/vizing.md#L49) | Vizing 稿定理 1。此次明确原点最大块度 \(20L\) 和块顶点数 \(30mL\)，将原有计数直接写成 \(5L\) 的显式下界。 |
+
+## 数学审查与复现
+
+- 用零列处理左右端点，尤其检查 \(n=1\) 时虚拟左列也进入终端约束。转移中间列五位置的权重逐点对应闭邻域，附加一列和删除末列互逆。全向量平移传递到固定终端最小值。两个公式在各自的全向量锚点之后按同样周期增加，九个例外全部小于第二个锚点 30。
+- 读取 _archive/package2/phase2_work/graph/results 中历史的 verify 和 root_verify 四份回执。独立 C++ 判定器枚举 230,325 及 11,929,864 个可行三元组，从 \(V_1\) 复算有限前缀，在锚点校验每一个坐标，并另按真实四邻接边穷举宽度 \(1,2,3\) 与 \(1,2\)。历史 C++ 全量运行在 11 月 28 日。12 月 9 日在 Mac 只对原始与 Git 四个向量进行逐字节和 SHA-256 比较、全坐标差值、按谓词重算四个锚点终端最小值，以及跟两个 JSON 中各 150 条记录比对公式。分别复得 \(43,54\) 和 \(71,94\)。载入、证明和上界范围均与当前 PDF 一致。
+- 重新推导分裂关联图的闭邻域包含 \(N[B]\subseteq N[x]\)。把支配集合的块换到点，把包装的权重从点移到块。射影平面用奇阶外点铅笔奇偶障碍与 Vandermonde 构造证明弧极值。按块对所在矩形逐点计数覆盖上限，并核对给出上界的三个独立支配集合各自覆盖的矩形。
+- 分数构造任取旧点，漏掉 \(u\) 个原四元组就漏掉 \(2Lu\) 个块顶点。一个新点最多覆盖 \(2L\) 个，所以拿每个漏集一旧点替代全部新点仍不增加数量。每个旧点连接恰好 \(20L\) 个块顶点，每个新点连接 \(2L\)。克隆连通性和所有约束在同一数据定义下重证。
+- 本轮从 Git 原件运行标准库程序，使用 CPython 3.14.0。15 顶点与 26 顶点种子的 \((\gamma,\rho,\rho^{\{2\}})\) 分别为 \((3,1,3)\) 与 \((4,1,4)\)。另外三例核对一系统一组、两系统一组与两系统两组的块相交关系和选定二包装。解析证明承担全参数断言。两稿均已用 TeX Live 2026 编译并逐页检查。网格的有限检查及 Vizing 一般证明均无本轮 Lean 或外部人类同行评审声明。
+
+## 优先权核查
+
+- Lee 与 Liu 的 arXiv v1 给出高度一、二的需求二结果，高度三的上界，及高度四猜想。其结尾明确提出普遍需求 \(k\) 的方向。李佳穎论文数据库的摘要与该范围相同，全文访问需要额外访问验证。MathDB 两条线程先有三行、四行需求二的全向量证书。trureturing 的对应声明已有公开 Lean 证据，三行条目将 \(k\ge3\) 列为额外范围。可查询的卷本、近年相关条目以及公式系数的检索中未发现更早的两个目标公式。 [Lee–Liu](https://arxiv.org/html/2502.00134v1) · [台湾学位论文目录](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22113SCU00479001%22.&searchmode=basic) · [MathDB 三行](https://mathdb.com/p/366906/the-integer-2-domination-formula-for-three-row-grids) · [MathDB 四行](https://mathdb.com/p/366907/the-integer-2-domination-formula-for-four-row-grids) · [三行 Lean 说明](https://www.trureturing.org/research/lee-liu-2025-integer-two-domination-three-row/) · [四行 Lean 说明](https://www.trureturing.org/research/lee-liu-2025-integer-two-domination-four-row/)
+- 已公开的五行圆柱稿的定理 1 给 \(P_5\square C_n\) 上的闭邻域整数最优值、最小密度周期与稳定性。定理 2 给开放最优标签中异常内窗数。稿件没有陈述 \(P_5\square P_n\) 的最优权重闭式与九个例外。两稿共享闭邻域对象和渐近速率 \(23/10\)，有限边界与研究量不同。例如宽度 5 开放最优为 13，圆柱为 12。 [圆柱公开稿](https://hexagonmath.org/2611.01344v1)
+- Aliabadi–Krop 的 arXiv v3 提出并计算因子参数域的对角线，命题 6.1 与注 6.3 给出直接语境。它证明的是以因子统计量为变量的最优化结论。其定理 1.1 和 1.4 还用到最大包装之外残余集合的支配数。该额外变量未被本构造固定。 [Aliabadi–Krop §6](https://arxiv.org/html/2607.01109v3#S6)
+- Bonamy、Csikós、Gujgiczer 与 Yuditsky 的 \(S_k\) 已给出分裂图上无界支配包装比，且 \(S_3\) 正是全五点三元组图。Aharoni–Szabó 已证弦图对任意因子满足 Vizing 的完整不等式。Han 的同期工作研究标号证书、分数团划分与最小支配集内包装。可访问的联系与引用检索未找到在同一 Aliabadi–Krop 有理线同时实现最小分数支配与固定四参数平方比无界的先行定理。 [Bonamy 等 §8.2](https://arxiv.org/html/2503.05562v1#S8.SS2) · [Aharoni–Szabó](https://doi.org/10.1016/j.disc.2008.02.025) · [Han](https://aixiv.online/abs/2611.03001)
+- 第二期 graph 归档还含四次幂短区间审查。该文件核对一阶常数 \(c_0=(2048/85)^{1/10}\) 和饱和条件。后来的公开论文已包含同一一阶常数，其主要结果为二阶下界与对数增强，故沿已公开版本归档。graph_research_memo 中的另外六个图论候选记录先行知识与预算判断，未陈述新定理。 [四次幂公开稿](https://doi.org/10.5281/zenodo.24645982) · [四次幂先行工作](https://arxiv.org/abs/2602.08807v2)
+
+两个英文稿各自具备自含证明、开源复现材料和明确贡献披露，可独立发行。记录当前平台状态与投稿动作时应使用发行回执。

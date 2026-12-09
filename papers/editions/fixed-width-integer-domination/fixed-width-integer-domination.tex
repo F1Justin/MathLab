@@ -1,0 +1,206 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype,booktabs}
+\usepackage[a4paper,margin=26mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\dom}[1]{\gamma_{\{#1\}}}
+\newcommand{\Zcol}{\mathbf{0}}
+\newcommand{\ind}{\mathbf{1}}
+
+\title{Exact integer domination on three- and five-row strips}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{9 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We determine the minimum weight of an integer \(\{3\}\)-dominating function on
+\(P_3\square P_n\) and of an integer \(\{2\}\)-dominating function on
+\(P_5\square P_n\), for every positive integer \(n\). The values are
+\(\lfloor(11n+8)/5\rfloor\) and \(\lfloor(23n+26)/10\rfloor\), respectively,
+with nine widths at which the second formula decreases by one. The proofs
+combine finite integer computations with induction on the complete vector
+of boundary costs. Two saved state vectors per case and a direct enumeration
+program make the finite steps reproducible.
+\end{abstract}
+
+\section{Open-strip formulas}
+
+Write \(P_n\) for the path on \(n\) vertices and \(N[v]\) for the
+closed neighbourhood of \(v\). For an integer \(k\ge 1\), an
+integer \(\{k\}\)-dominating function on a graph \(G\) is a function
+\(f:V(G)\to\{0,\ldots,k\}\) with \(\sum_{u\in N[v]}f(u)\ge k\) at every
+vertex \(v\). Its weight is \(\sum_{v\in V(G)}f(v)\), and \(\dom{k}(G)\)
+is the minimum weight. Allowing arbitrary nonnegative integer labels
+gives the same minimum, since a label greater than \(k\) can be
+decreased to \(k\) without violating any constraint. This is the integer
+domination parameter studied in \cite{bhk}. The usual set-valued
+\(k\)-domination problem imposes a condition on neighbours of vertices
+outside the set. Here the constraint uses the closed neighbourhood of
+every vertex.
+
+\begin{theorem}\label{thm:formulas}
+For every positive integer \(n\),
+\[
+\begin{aligned}
+\dom{3}(P_3\square P_n)&=\left\lfloor\frac{11n+8}{5}\right\rfloor,\\
+\dom{2}(P_5\square P_n)&=\left\lfloor\frac{23n+26}{10}\right\rfloor
+                         -\ind_{\{n\in E\}},\\
+E&=\{2,3,5,6,8,9,12,15,18\}.
+\end{aligned}
+\]
+\end{theorem}
+
+Lee and Liu obtained the integer \(\{2\}\)-domination numbers for
+one- and two-row grids, an upper bound for three rows, and a column
+algorithm \cite{ll}. They proposed extending the computation to
+arbitrary positive demands. For the three- and four-row cases at
+demand two, MathDB contributors posted finite-state induction
+certificates \cite{mathdbthree,mathdbfour}, and the trureturing project
+records Lean proofs of the Lee--Liu conjectures
+\cite{tru3,tru4}. We use the full-state induction method for the
+different parameter pairs in Theorem~\ref{thm:formulas}.
+
+The five-row formula concerns two open ends. The companion
+cylinder paper gives the optimum on \(P_5\square C_n\), classifies its
+minimum-density labelings, and bounds the number of exceptional
+windows in an optimal open labeling \cite{cyl}. The optimum on the
+open strip depends on the end constraints. At \(n=5\) the open optimum
+is \(13\) and the cylinder optimum is \(12\).
+The proof here computes the optimum at every open width.
+
+\section{The boundary recurrence}
+
+For height \(m\) and demand \(k\), let \(\mathcal C=\{0,\ldots,k\}^m\)
+be the column space and \(w(b)=\sum_{i=1}^m b_i\).
+With \(b_0=b_{m+1}=0\), define
+\[
+Q(a,b,c)\quad\Longleftrightarrow\quad
+a_i+b_{i-1}+b_i+b_{i+1}+c_i\ge k
+\quad(1\le i\le m).
+\]
+For a labeling with columns \(x_1,\ldots,x_n\), put
+\(x_0=x_{n+1}=\Zcol\). The condition for the whole grid is
+\(Q(x_{j-1},x_j,x_{j+1})\) for every \(1\le j\le n\).
+The same padding convention applies when the strip has one column.
+
+A prefix of \(j\) columns is admissible when its first \(j-1\)
+columns satisfy their constraints. Let \(V_j(a,b)\) be the
+minimum weight of such a prefix ending in the pair \((a,b)\), or
+\(+\infty\) if there is no such prefix. At \(j=1\), the first member
+of the pair is the left padding. Thus
+\begin{align}
+V_1(a,b)&=
+ \begin{cases} w(b) & a=\Zcol,\\+\infty & a\ne\Zcol,\end{cases}
+ \label{eq:initial}\\
+V_{j+1}(b,c)&=w(c)+\min_{a:Q(a,b,c)}V_j(a,b),\label{eq:transfer}\\
+\dom{k}(P_m\square P_j)&=\min_{a,b:Q(a,b,\Zcol)}V_j(a,b).
+\label{eq:terminal}
+\end{align}
+Appending \(c\) requires that \(b\) satisfy the predicate. Deleting the
+last column of an admissible prefix recovers precisely one shorter
+prefix and its boundary pair, proving \eqref{eq:transfer}. The terminal
+test supplies the only outstanding column constraint, proving
+\eqref{eq:terminal}.
+
+\begin{lemma}\label{lem:period}
+Suppose the entire vectors satisfy \(V_{N+p}=V_N+d\) for integers
+\(N,p\ge1\), with \(+\infty+d=+\infty\). Then
+\[
+  \dom{k}(P_m\square P_{j+p})=\dom{k}(P_m\square P_j)+d
+  \qquad(j\ge N).
+\]
+\end{lemma}
+\begin{proof}
+The operator in \eqref{eq:transfer} commutes with adding the same
+constant to every entry. Induction gives \(V_{j+p}=V_j+d\) for all
+\(j\ge N\). The fixed terminal minimum commutes with the same addition.
+\end{proof}
+
+\section{Finite certificates and induction}
+
+The certificate records the initial and final vectors for one period.
+The verifier enumerates columns in lexicographic order, with a column
+encoded in base \(k+1\) and its top entry most significant. The index
+of a state is the index of \(a\) times \(|\mathcal C|\) plus
+the index of \(b\). The vectors and the finite checks are as follows.
+\[
+\begin{array}{@{}ccrrcl@{}}
+\toprule
+m& k & |\mathcal C|^2 & \#\{(a,b,c):Q(a,b,c)\}
+  &\text{vector identity}&\text{checked widths}\\
+\midrule
+3&3&  4096&   230\,325 & V_{24}=V_{19}+11&1,\ldots,24\\
+5&2&59\,049&11\,929\,864&V_{40}=V_{30}+23&1,\ldots,40\\
+\bottomrule
+\end{array}
+\]
+
+The accompanying C++17 verifier constructs all predecessor lists
+by enumerating triples and testing the \(m\) integer inequalities.
+It starts at \eqref{eq:initial}, evaluates \eqref{eq:transfer} and
+\eqref{eq:terminal}, and checks the claimed closed form at every
+width in the last column of the table. At both recorded widths it
+compares the computed vector to the supplied data. Every coordinate
+is finite at these widths and the verifier tests each coordinate
+difference against the stated increment. The largest possible finite
+weight through width \(40\) in these instances is \(400\). The sentinel
+\(10^9\) is therefore separated from every finite value, and the
+program propagates the sentinel separately.
+
+The direct verifier checks its boundary conventions against
+enumeration of vertex labelings. At height three it exhausts widths
+\(1,2,3\) and obtains \(3,6,8\). At height five it exhausts widths
+\(1,2\) and obtains \(4,6\). This part computes neighbourhood sums
+from the edges of the grid.
+
+\begin{proof}[Proof of Theorem~\ref{thm:formulas}]
+The finite checks establish the proposed expressions on the
+stated initial ranges. The expression at height three increases by
+\(11\) when \(n\) increases by \(5\). At height five all exceptional
+widths are less than \(30\), and the expression increases by \(23\)
+when \(n\ge30\) increases by \(10\). Apply Lemma~\ref{lem:period}
+at \(N=19\) and \(N=30\), respectively. Every later width reduces
+by the relevant period to an already checked width.
+\end{proof}
+
+\paragraph{Data and attribution.}
+The \href{https://github.com/F1Justin/MathLab/tree/f03411ed2bd14150cc284fffe4b2cbdcc88d2f42/package2/phase2_work/graph}{28 November 2026 research snapshot}
+contains the discovery calculation and the direct enumeration verifier.
+The reproduction materials contain that verifier, four exact vectors,
+and historical computation outputs. Chengyi Fang initiated, funded and
+directed the project and is the contact for corrections. AI systems
+developed the proof and software, reviewed them in separate contexts,
+and prepared the manuscript. The project sponsor has not independently
+checked the proof. The finite results are checked by integer programs.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{bhk} B. Bre\v{s}ar, M. A. Henning, and S. Klav\v{z}ar,
+  On integer domination in graphs and Vizing-like problems,
+  \textit{Taiwanese J. Math.} \textbf{10} (2006), 1317--1328.
+  \href{https://doi.org/10.11650/twjm/1500557305}{doi:10.11650/twjm/1500557305}.
+\bibitem{ll} J.-Y. Lee and C.-A. Liu,
+  The integer \(\{2\}\)-domination number of grids (2025),
+  \href{https://arxiv.org/abs/2502.00134}{arXiv:2502.00134}.
+\bibitem{mathdbthree} MathDB contributors,
+  \href{https://mathdb.com/p/366906/the-integer-2-domination-formula-for-three-row-grids}{The integer 2-domination formula for three-row grids},
+  solution thread.
+\bibitem{mathdbfour} MathDB contributors,
+  \href{https://mathdb.com/p/366907/the-integer-2-domination-formula-for-four-row-grids}{The integer 2-domination formula for four-row grids},
+  solution thread.
+\bibitem{tru3} The Omega Institute,
+  \href{https://www.trureturing.org/research/lee-liu-2025-integer-two-domination-three-row/}{Lean proof for the Lee--Liu three-row conjecture},
+  trureturing proof dossier.
+\bibitem{tru4} The Omega Institute,
+  \href{https://www.trureturing.org/research/lee-liu-2025-integer-two-domination-four-row/}{Lean proof for the Lee--Liu four-row conjecture},
+  trureturing proof dossier.
+\bibitem{cyl} C. Fang,
+  Integer \(\{2\}\)-domination on five-row cylinders (2026),
+  \href{https://hexagonmath.org/2611.01344v1}{Hexagon 2611.01344v1},
+  \href{https://doi.org/10.5281/zenodo.24645978}{doi:10.5281/zenodo.24645978}.
+\end{thebibliography}
+\end{document}

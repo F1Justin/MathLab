@@ -1,0 +1,298 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=1.04in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Mean-preserving subdivisions in the minimum-overlap problem},pdfauthor={Chengyi Fang}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\title{Mean-preserving subdivisions\\ in the minimum-overlap problem}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{9 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study when a balanced step profile can lower its maximum
+overlap by subdividing cells while preserving their means.
+At isolated maximizing lags, the presence of a free pair at every
+maximizer is necessary and sufficient for arbitrarily small
+improvement. The same criterion holds with one maximizing
+plateau. There, bisection is possible exactly when a specific
+first-variation row is nonzero. Trisection and every finer equal
+subdivision are possible in both cases. For several plateaus,
+nonnegative linear dependencies among those rows impose pointwise
+autocorrelation inequalities. Under a rank condition these suffice
+for a second-order correction of a prescribed first-order direction.
+\end{abstract}
+
+\section{Overlap and refinement}
+
+The continuous version of Erdős's minimum-overlap problem minimizes
+the largest cross-correlation of a mass-one function on an interval
+of length two with its bounded complement \cite{haugland,white}.
+Step profiles occur in computational constructions \cite{ledger,samar}.
+We fix a profile and preserve its mean on every coarse cell.
+This is a local refinement problem. The examples below illustrate
+the structure at active shifts.
+
+Use \(n\) unit cells \(i+[0,1)\), \(0\le i<n\), with heights
+\(0\le f_i\le1\) and \(\sum_i f_i=n/2\). On these cells set
+\(g_i=1-f_i\), and extend both functions by zero. Write
+\(C_f(t)=\int f(x)g(x-t)\,dx\) and \(M=\max_t C_f(t)\).
+The value in length-two coordinates is \(2M/n\).
+Define
+\[
+ I=\{i:0<f_i<1\},\quad S=\{k\in\mathbb Z:C_f(k)=M\},\quad
+ E=\{k:k,k+1\in S\}.
+\]
+The overlap is affine between integer knots: the length of each
+pairwise intersection is piecewise linear with integer breaks.
+On an equal \(m\)-subdivision the same assertion holds at the
+knots in \(m^{-1}\mathbb Z\).
+
+Let \(h\) be a bounded mean-zero perturbation on each cell.
+Feasibility forces \(h_i=0\) for \(i\notin I\). Set
+\(H_i(s)=\int_0^s h(i+u)\,du\), \(0\le s\le1\).
+On the free indices define the rows
+\[
+ U_{ki}=g_{i-k-1}-g_{i-k},\quad V_{ki}=f_{i+k+1}-f_{i+k},
+ \qquad D_k=U_k+V_k,\quad W_k=U_k-V_k.
+\]
+Writing \(R_h(t)=\int h(x)h(x-t)\,dx\), one has the exact identity
+\begin{equation}
+ C_{f+h}(k+s)-C_f(k+s)
+   = U_k H(s)+V_k H(1-s)-R_h(k+s).
+ \label{eq:variation}
+\end{equation}
+Indeed the two linear integrals split in each cell at \(s\)
+and \(1-s\) respectively. Both primitives vanish at either endpoint,
+so strict improvement forces \(R_h(k)>0\) at each \(k\in S\).
+This requires \(S\subset I-I\), even for measurable refinements.
+
+\begin{theorem}\label{th:main}
+If \(E=\varnothing\) or \(|E|=1\), a strict mean-preserving refinement
+exists exactly when \(S\subset I-I\). In the sufficient case:
+\begin{itemize}
+\item If \(E=\varnothing\), every equal subdivision factor \(m\ge2\) works.
+\item If \(E=\{k\}\) and \(D_k\ne0\), every equal factor \(m\ge2\) works.
+\item If \(E=\{k\}\) and \(D_k=0\), exactly the equal factors \(m\ge3\)
+work, so the first dyadic factor is four.
+\end{itemize}
+Each existence result holds at arbitrarily small \(L^\infty\) distance.
+\end{theorem}
+
+\section{Pointwise conditions and a second-order correction}
+
+Call \(\lambda=(\lambda_k)_{k\in E}\ne0\) a stress if
+\(\lambda_k\ge0\) and \(\sum_k\lambda_kD_k=0\).
+The following proposition holds with any number of active edges.
+
+\begin{proposition}\label{prop:steer}
+Every strict refinement satisfies
+\begin{equation}
+ \sum_{k\in E}\lambda_k
+       \bigl[R_h(k+s)+R_h(k+1-s)\bigr]>0
+       \qquad(0\le s\le1)
+ \label{eq:stress}
+\end{equation}
+for every stress, with \(h\) the change in height.
+Conversely, fix an equal \(m\)-subdivision and a mean-zero
+step direction \(h\) supported on \(I\), with zero first variation at
+the interior fine knots of the active plateaus and \(R_h>0\) on \(S\).
+Suppose the rows \(W_k,\ k\in E\), are linearly independent.
+If \eqref{eq:stress} holds at \(s=j/m\), \(1\le j<m\), then
+there is a step direction \(w\) on the same grid such that
+\(f+\delta h+\delta^2w\) strictly improves for all sufficiently
+small \(\delta>0\).
+\end{proposition}
+
+\begin{proof}
+For necessity, add \eqref{eq:variation} at the two reflected
+fine offsets and sum with weights \(\lambda_k\), so the entire
+linear variation cancels. Each tested coarse score is \(M\).
+
+For sufficiency fix a pair \(s,1-s\) and let \(r,r'\) be the
+vectors of autocorrelations appearing in \eqref{eq:stress}.
+The strict inequality \(Dc<(r+r')/2\) is solvable by the
+separation theorem: otherwise the affine space
+\((r+r')/2-\operatorname{im}D\) can be separated from the open
+positive orthant by a nonzero \(\lambda\ge0\) with \(\lambda D=0\).
+Solve \(We=(r-r')/2\) by full row rank. Take the primitive of \(w\)
+to have values \(c+e,c-e\) at the reflected offsets, taking \(e=0\)
+when they coincide. The linear terms there are \(Dc+We,Dc-We\),
+strictly below \(r,r'\). Interpolate each primitive linearly on
+the grid with endpoint values zero and differentiate.
+
+The coefficient of \(\delta^2\) in the overlap change is strictly
+negative at every old maximizing fine knot, including the aligned
+knots by \(R_h>0\) on \(S\). Feasibility and all remaining
+fine-knot inequalities follow for small \(\delta\) by the free-cell
+slack and the finite grid. The maximum off the support is zero.
+Linear interpolation handles every translation.
+\end{proof}
+
+If \(S\subset I-I\) and \(D_k b<0\) for one vector \(b\) and
+every active edge, a sufficiently fine dyadic subdivision
+improves. To see this, use the waveform \(p\) equal to \(1,-1\)
+on the two half-cells. Its primitive \(P(s)=\min(s,1-s)\) is
+symmetric. Add a common waveform \(Aq\) to all the \(b_i p\),
+where \(q\) alternates \(1,-1\) on dyadic subcells of the middle
+half, has mean zero on each middle quarter, and vanishes outside.
+It is orthogonal to \(p\), with squared norm \(1/2\).
+Fix \(A\) large enough to make all aligned autocorrelations
+positive, using one free pair at each active lag. The primitive
+of \(q\) is supported in the middle half, with supremum as small as
+the dyadic mesh. Choose this mesh so that its linear variation
+is smaller than the strictly negative \((D_kb)P(s)\) there.
+Now scale down the height changes. This also proves the
+first-variation criterion for the open plateaus: necessity of
+\(D_k b<0\) for such a common strict descent direction follows
+by integration in \(s\), taking \(b=\int_0^1 H(s)\,ds\).
+
+\section{Proof of the sharp subdivision criterion}
+
+For \(m\ge2\), on the fine cells indexed by \(0\le r<m\) use
+\(p_r=m-1-2r\). Its primitive is symmetric and positive on
+the open cell, with partial sums \(j(m-j)\).
+If \(D_k\ne0\), choose \(a_i>0\) with \(D_k a\ne0\)
+and flip the overall sign to make \(D_k a<0\).
+The direction \(h_i=a_i p\) gives strict first-order descent
+at each interior plateau knot. Since all \(a_i\) have the same
+sign, its autocorrelation is positive on \(S\). With only
+isolated maxima the latter argument alone suffices. Scale the
+direction down for feasibility and to preserve slack elsewhere.
+
+Now assume \(D_k=0\) and \(S\subset I-I\).
+An edge cannot touch lag zero. On \(I\), \(D_{0i}=g_{i-1}+f_{i+1}-1\)
+and \(D_{-1,i}=1-g_{i+1}-f_{i-1}\). If either vanishes identically,
+the left neighbor of every free cell is free exactly when the
+right neighbor is free. A free pair at distance one would
+propagate left indefinitely. Also \(W_k\ne0\): otherwise \(U_k=V_k=0\).
+A free pair \(i-j=k\) gives \(g_{j-1}=g_j\) from \(U_{ki}=0\)
+and then \(f_{i-1}=f_i\) from \(V_{k,j-1}=0\). This again
+propagates the free pair past the boundary.
+
+A bisection necessarily has changes \((a_i,-a_i)\) in each
+cell. The first variation at \(k+1/2\) vanishes because \(D_k=0\),
+and
+\(R_h(k+1/2)=-[R_h(k)+R_h(k+1)]/2\).
+Both aligned terms must be positive. Hence the midpoint score
+increases, ruling out bisection at any amplitude.
+
+For \(m\ge3\), put \(q_r=\mathbf1_{r=0}+\mathbf1_{r=m-1}-2/m\).
+The mean-zero waveforms \(p,q\) have opposite parity under
+reversal and are orthogonal. Choose a free pair of distinct
+indices at signed difference \(k\), and choose a nonzero vector
+\(b\) on this pair with \(W_k b=0\). Name a member with
+\(b_v\ne0\) by \(v\) and the other by \(u\). Set
+\[
+ h_i=a_i p+b_i q,\qquad
+ a_u=T,\quad a_i=c/T\ (i\ne u),\quad
+ c\|p\|^2>|b_u b_v|\|q\|^2,\quad c>0.
+\]
+All pairwise aligned inner products are positive on the free
+cells. Since the primitives of \(p,q\) are symmetric and
+antisymmetric respectively, the linear variation on the
+plateau vanishes.
+
+The shifted cross term from \(p\) against \(q\) at difference
+\(k\) is \(z_j/m\) for
+\[
+ z_j=\sum_{r=j}^{m-1}p_r q_{r-j}
+     =p_j+(2/m)j(m-j),\qquad 1\le j<m.
+\]
+Reversing the roles of \(p,q\) negates it.
+The sum with its reflected offset has
+\(z_j+z_{m-j}=-2+(4/m)j(m-j)>0\).
+In the autocorrelation pair in \eqref{eq:stress}, the only
+term of order \(T\) is the product of the \(p\) amplitude at
+\(u\) and the \(q\) amplitude at \(v\). There is no self-product
+at lag \(k\) or \(k+1\), and \(|k|\ne|k+1|\).
+The other products are bounded. The leading term is
+\(\pm T b_v(z_j+z_{m-j})/m\), with orientation sign independent
+of \(j\). Choose the sign of \(b\) and then a finite \(T\)
+to make all these pairs positive. Proposition~\ref{prop:steer}
+applies because \(W_k\ne0\). This proves Theorem~\ref{th:main}.
+
+The construction also covers \(E=\{k,-k-1\}\) for \(k\ge1\)
+when both \(D\) rows vanish and \(S\subset I-I\).
+Let \(e_j\) be the coordinate row at \(j\) restricted to \(I\).
+Zero extension gives \(U_{-k-1}=V_k+e_{n-1-k}\) and
+\(V_{-k-1}=U_k+e_k\). The two zero rows force
+\(e_k=e_{n-1-k}=0\). The linear variation at the second plateau
+is the reflection of the first, and the autocorrelation is even.
+The same construction works for both edges.
+
+\section{Obstructions and rational examples}
+
+In the presence of a stress, no perturbation \(h_i=a_i p\)
+using a common waveform gives strict improvement. The integrated
+linear variation on the stressed collection of plateaus is zero.
+The integral of \(R_h\) over each unit plateau is zero as well:
+the contribution from pairs at difference \(k\) is proportional
+to \(\int p(s)\int_0^s p(u)\,du\,ds=0\), and pairs at \(k+1\)
+give its negative. Thus the weighted plateau average remains \(M\).
+
+There is a pointwise obstruction allowing distinct waveforms.
+Fix an even number \(\ell\) and in each cell extend an arbitrary
+waveform on its first \(1/\ell\) block by alternating signs.
+At \(s=1/\ell\) a block translation negates a factor, giving
+\[
+ R_h(k+s)=-(1-s)R_h(k)-sR_h(k+1),\qquad
+ R_h(k+1-s)=-sR_h(k)-(1-s)R_h(k+1).
+\]
+Strict descent at the aligned knots would contradict
+\eqref{eq:stress}. This includes cell-dependent phases of a shared
+integer-frequency sinusoid. The stress test and the sufficient
+correction leave open an unconditional analogue of
+Theorem~\ref{th:main} for several consecutive plateaus.
+
+For \(f=(0,2,2,3,2,0)/3\), the active lags are \(-2,-1,1,2,3\).
+A bisection improving at the aligned knots requires the three
+free-cell amplitudes to have the same sign. The row \(D_{-2}\)
+has all positive entries there, and \(D_2\) has nonpositive
+entries with some strict. Either sign increases a plateau midpoint.
+On thirds add \((2,-2,0),(1,-2,1),(0,-2,2)\) divided by 21
+on the three free cells. The normalized peak falls from
+\(1617/3969\) to \(1616/3969\).
+
+For \(f=(0,0,1,0,2,1,1,0,2,1,2,2)/2\), the only active edge
+is \(3\) and \(D_3=0\). On free cells \(2,5,6,9\), add
+\((-4,4,0),(-2,0,2),(1,0,-1),(-4,4,0)\) divided by 16.
+The normalized peak falls from \(672/1152\) to \(671/1152\).
+A second trisection of this profile uses the direction and
+second-order correction in Proposition~\ref{prop:steer}.
+With the same free-cell order use amplitudes
+\((1/3,3,1/3,1/3)\) for \(p=(1,0,-1)\) and add
+\(q=(1,-2,1)\) on cell 2. The second-order term is \(5q\)
+on cell 5 only. At \(\delta=1/100\) the normalized peak is
+\(18899999/32400000\) with sole fine maximizing lag 10;
+omitting the correction gives \(945043/1620000>7/12\).
+All stated peaks are checked by exact rational convolution
+at every signed fine lag.
+
+\section*{Sources and contributions}
+
+Haugland and White provide the continuous problem and its
+optimization context. The cited Tao ledger and Samar data concern
+numeric bounds. Earlier MathLab notes developed the free-pair and
+plateau criteria; an OpenAI model produced the single-edge
+construction and steering argument. Chengyi Fang directed the
+research project and its publication scope. Codex checked the
+derivations, prepared the paper and reproduced the rational examples.
+The attached programs use standard-library rational arithmetic.
+
+\begin{thebibliography}{9}
+\bibitem{haugland} J. K. Haugland. The minimum overlap problem
+revisited. 2016. \url{https://arxiv.org/abs/1609.08000}.
+\bibitem{white} E. P. White. Erdős' minimum overlap problem.
+\url{https://arxiv.org/abs/2201.05704}.
+\bibitem{ledger} T. Tao and contributors.
+Erdős minimum overlap constant, \emph{Optimization Constants}.
+\url{https://teorth.github.io/optimizationproblems/constants/1b.html}.
+\bibitem{samar} J. Samar. Exact rational construction for the
+minimum-overlap constant, proof data and checker.
+\href{https://github.com/teorth/optimizationproblems/pull/429}{Optimization Problems PR 429}.
+\end{thebibliography}
+\end{document}

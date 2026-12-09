@@ -1,0 +1,521 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=1.1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Zeros of Schubert matroid Z-polynomials for arbitrary Ferrers shapes},pdfauthor={Chengyi Fang}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Cat}{\mathrm{Cat}}
+\DeclareMathOperator{\arctanh}{arctanh}
+\title{Zeros of Schubert matroid \(Z\)-polynomials\\ for arbitrary Ferrers shapes}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{9 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Uniformly over positive rank-\(n\) Schubert shapes, the \(Z\)-polynomial
+has \(n-O(n/\log n)\) simple negative zeros. Their angles
+\(2\arctan\sqrt{-t}\) are uniformly distributed on \((0,\pi)\) with the
+same counting error. An absolute annulus about the unit circle contains
+only simple negative zeros at every rank, with asymptotic angular spacing
+\(\pi/n\) near \(-1\). The total conformal distance of all zeros from the
+negative axis is bounded uniformly. For all sufficiently large ranks the
+zeros of least and greatest modulus are unique, simple and negative.
+First returns of restricted Motzkin paths give the bulk and annulus
+results. Noncrossing matching counts give the extremes and a Bessel limit
+for boards with \(o(n)\) nonempty rows.
+\end{abstract}
+
+\section{The path model and results}
+
+Proudfoot, Xu and Young introduced the matroid \(Z\)-polynomial in
+\cite{pxy}. The extended binary Golay matroid gives a counterexample
+to real-rootedness in general \cite{eb}. The nested matroid
+conjecture is open \cite{problems}. Alexandersson's Motzkin--rook
+formula \cite{ale} describes the Schubert matroid of a partition
+\(\lambda_1\ge\cdots\ge\lambda_n\ge1\) using the Ferrers board of row
+lengths \(\lambda_{i+1}-1\), \(1\le i<n\). Earlier all-zero results
+apply to boards with specified column heights \cite{longcolumns}.
+Here we allow arbitrary Ferrers shapes.
+
+For \(J\subseteq[n-1]\), let \(m_k(J)\) count the length-\(n\) Motzkin
+excursions with \(k\) up-steps that have positive height at every time
+in \(J\). Such a path starts and ends at zero, stays nonnegative, and
+takes steps \(0,\pm1\). For a probability distribution \(\mu\) on
+these required-time sets put
+\[
+ Z_\mu(t)=\E_\mu\sum_k m_k(J)t^k(1+t)^{n-2k},\qquad
+ F_n(x)=\E_\mu\sum_k m_k(J)x^{n-2k}\bigl((x^2-1)/4\bigr)^k.
+\]
+Then \(Z_\mu(t)=(1-t)^nF_n((1+t)/(1-t))\).
+For an ordinary Schubert matroid, choose a rook placement uniformly,
+and use its occupied row times as \(J\). This gives its \(Z\)-polynomial
+up to a positive scalar. Nonnegative placement weights with positive
+total weight also induce such a distribution. The polynomial \(F_n\)
+has degree and parity \(n\). If \(\mu(\varnothing)>0\), \(Z_\mu\) is
+reciprocal of degree \(n\) and positive for \(t\ge0\).
+
+\begin{theorem}[Bulk]\label{th:bulk}
+Uniformly in \(n\ge2,\mu\) and \(0\le a<b\le\pi\), the number of
+simple negative roots of \(Z_\mu\) with
+\(a<2\arctan\sqrt{-t}<b\) is \(n(b-a)/\pi+O(n/\log n)\).
+\end{theorem}
+
+\begin{theorem}[Annulus]\label{th:annulus}
+There is an absolute \(a_0>1\) such that, for all \(n\ge1\) and all
+\(\mu\), every root with \(a_0^{-1}\le |t|\le a_0\) is simple and
+negative. In a fixed angular interval about \(\pi/2\), consecutive
+roots have gaps \((\pi+o(1))/n\). In a smaller fixed interval every
+point is within \((\pi/2+o(1))/n\) of a root. Both errors are uniform.
+For each fixed integer \(\ell\), a zero satisfies
+\[
+ t=-1-\frac{(2\ell+\mathbf{1}_{\{n\ \mathrm{even}\}})\pi+o(1)}{n}.
+\]
+These are all limit positions in the coordinate \(n(t+1)\) on bounded
+sets along each parity. For odd \(n\), the central zero equals \(-1\).
+\end{theorem}
+
+\begin{theorem}[Conformal concentration]\label{th:concentration}
+For \(n\ge2\) suppose \(\mu(\varnothing)>0\).
+Given a zero \(t_j\), set \(x_j=(1+t_j)/(1-t_j)\) and take the
+upper half-plane solution \(z_j\) of \(x_j=(z_j+z_j^{-1})/2\).
+Put \(g_j=|\log|z_j||\) and \(\phi_j=\arg z_j\). For an absolute \(H\)
+and every interval \(I\subseteq[0,\pi]\),
+\[
+ \sum_j g_j\le H,\qquad
+ \left|\#\{j:\phi_j\in I\}-n|I|/\pi\right|\le (8/\pi)\sqrt{2Hn}.
+\]
+Both bounds also hold with
+\(L_n=\log(4n\,4^{n-1}/\binom{2n-2}{n-1})<\log(8n^{3/2})\)
+in place of \(H\). Every compact positive real interval and every
+closed unit-circle arc avoiding \(-1\) has a uniform zero-free
+neighborhood.
+\end{theorem}
+
+For \(L\ge0\) and \(0<d<\pi\), the number of roots with
+\(e^{-L}\le |t|\le e^L\) at angular distance at least \(d\) from
+the negative axis is at most
+\(\min(H,L_n)/\arctanh(\sin(d/2)/\cosh(L/2))\).
+The empirical measures of all complex \(x_j\) converge to the
+arcsine law on \([-1,1]\). Indeed at most \(H/\epsilon\) values
+have \(g_j>\epsilon\), and the others differ from \(\cos\phi_j\)
+by at most \(e^\epsilon-1\).
+
+\begin{theorem}[Extremes]\label{th:extremes}
+For some absolute \(N\), in every ordinary Schubert board of rank
+\(n\ge N\) the roots of least and greatest modulus are unique,
+simple, negative and reciprocal. With arbitrary nonnegative placement
+weights and empty weight one, if \(h=o(n)\) rows are nonempty,
+the same simplicity, signs and strict modulus ordering hold for any
+fixed number of roots at both extremes. Their scaled locations
+obey the Bessel law \eqref{eq:bessel}. If \(\gamma_1/n^2\to\infty\),
+the least-modulus root is \(-(1+o(1))/\gamma_1\), and all other
+roots lie outside \(|t|\le c/n^2\) for an absolute \(c>0\).
+Here \(\gamma_1\) is the coefficient of \(u\) in the unnormalized
+\(\Gamma(u)\) defined by \(Z(t)=(1+t)^n\Gamma(t/(1+t)^2)\).
+\end{theorem}
+
+\section{Uniform estimates for first returns}
+
+Write \(x=(z+z^{-1})/2\), \(s=z^2\), and \(p_n(s)=z^nF_n(x)\).
+The same transform applies to the unaveraged polynomials \(p_{n,J}\).
+They are real with reversal degree \(n\). In the \(s\)-coordinate,
+a horizontal step has weight \(d=(1+s)/2\) and an up/down pair
+has weight \(e^2=(s-1)^2/16\). For the weight \(a_b(s)\) of a first
+return of length \(b\), the unrestricted excursion recurrence
+\(A=1+dvA+e^2v^2A^2\) gives
+\begin{equation}
+ f_s(v)=\sum_{b\ge1}a_b(s)v^b
+       =\frac{1+dv-\sqrt{(1-v)(1-sv)}}{2}.
+ \label{eq:symbol}
+\end{equation}
+The root is one at zero. The unrestricted length-\(m\) polynomial
+equals the \(m\)th moment of \(d+eY\), where \(Y\) has semicircle
+law on \([-2,2]\) of variance one. Its even moments \(\Cat_k\)
+count the noncrossing pairings of the \(2k\) nonhorizontal steps.
+Thus \(a_1=d\) and \(a_b=e^2\E(1-U+Us)^{b-2}\) for \(b\ge2\),
+with \(U=(Y+2)/4\) of beta law \((3/2,3/2)\).
+For \(|s|\le1\) and \(\delta=|1-s|>0\), the bound
+\(|1-U+Us|^2\le1-U(1-U)\delta^2\) gives
+\begin{equation}
+ |a_b(s)|\ll (1+\delta^{-1})(1+b)^{-3/2}.
+ \label{eq:first}
+\end{equation}
+On each half of the beta interval, the integral is bounded
+by \(C(1+(b-2)\delta^2)^{-3/2}\) using the density at its nearer
+endpoint. The factor \(e^2\) has modulus \(\delta^2/16\).
+
+Let \(S\) be the unilateral shift, \(X=(2I+S+S^*)/4\), and
+\(T_s=I-(1-s)X\) on \(\ell^2(\mathbb N_0)\). This step operator
+satisfies \(I-T_s^*T_s\ge\delta^2 X(1-X)\).
+The spectral measure of \(X\) at \(e_0\) is beta \((3/2,3/2)\),
+by the Catalan moments or the sine transform. Since
+\(\E[1/(U(1-U))]=8\), spectral Cauchy--Schwarz gives
+\(\langle X(1-X)h,h\rangle\ge1/8\) when \(h_0=1\).
+For the projection \(P\) off \(e_0\), solve
+\(b=PT_s(e_0+vb)\) with \(|v|<1\) and \(Pb=b\), using a
+Neumann series. Its first-return interpretation gives
+\(T_s(e_0+vb)=(f_s(v)/v)e_0+b\). Comparing squared norms yields
+\[
+ 1-|f_s(v)/v|^2\ge \|e_0+vb\|^2-\|T_s(e_0+vb)\|^2\ge\delta^2/8 .
+\]
+Continuity extends the bound to \(|v|=1\).
+
+On \(\ell^2(\mathbb Z)\) define \(K_s(i,j)=a_{j-i}(s)\) for \(i<j\)
+and zero otherwise. Its norm equals \(\sup_{|v|=1}|f_s(v)|\).
+Write \(Q=\operatorname{diag}(q_i)\), with \(q_i=0\) at required
+positive times and \(1\) at allowed return times, extended outside
+the range arbitrarily with \(0\le q_i\le1\).
+The inverse of \(I-K_sQ\) has norm \(O(1+\delta^{-2})\).
+The quantitative Jaffard theorem \cite[Theorem 1.2]{gk} with
+decay exponent \(3/2\) gives
+\begin{equation}
+ |(I-K_sQ)^{-1}(i,j)|\le C(1+\delta^{-1})^B(1+|j-i|)^{-3/2}
+ \label{eq:inverse}
+\end{equation}
+for absolute \(C,B\), because the input decay constant in
+\eqref{eq:first} and the inverse norm have polynomial control.
+The \((i,j)\) entry sums the first-return sequences from \(i\) to
+\(j\), with the factor \(q\) at every arrival. This follows
+from the Neumann series, which is finite at any fixed entry by
+triangularity.
+
+\section{The angular count}
+
+Put \(m=\lfloor n/2\rfloor\). The first-return segment crossing
+\(m\) has endpoints \(i\le m<n-j\). Write \(G_i,H_j\) for the
+return entries from \(0\) to \(i\) and from \(0\) to \(j\) in
+the reversed mask, respectively. The mask checks the arrivals
+at the ends of the crossing segment through \(G_i,H_j\).
+Thus
+\begin{equation}
+ p_n(s)=\E_\mu\sum_{i=0}^m\sum_{j=0}^{n-m-1}G_i(s)H_j(s)a_{n-i-j}(s).
+ \label{eq:middle}
+\end{equation}
+Let \(\Phi_{n,R}=\E_\mu[(\sum_{i\le R}G_i)(\sum_{j\le R}H_j)]\),
+truncating within the ranges of \eqref{eq:middle}, and let \(\Phi_n\)
+be the untruncated amplitude. In \(n^{3/2}p_n\), the truncation
+error is \(O((1+\delta^{-1})^{O(1)}(R^{-1/2}+n^{-1}))\).
+Indeed for \(l=n-i-j\ge n/4\), sum the endpoint tails against
+\(a_l=O((1+\delta^{-1})n^{-3/2})\). For \(l<n/4\), both endpoints
+have index at least \(n/4-O(1)\), and at most \(l+1\) pairs cross
+the midpoint for each \(l\). Their sum costs
+\(O((1+\delta^{-1})^{O(1)}n^{-3}\sum_{l\le n/4}(1+l)^{-1/2})\)
+before normalization. Also \(\Phi_{n,R}\) approximates \(\Phi_n\)
+with error \(O((1+\delta^{-1})^{O(1)}R^{-1/2})\).
+
+Let \(c_j=[v^j](1-v)^{1/2}\) and \(c(s)=\sqrt{1-s}/(4\sqrt\pi)\).
+For \(l\ge2\), \eqref{eq:symbol} gives
+\(a_l(s)=-\frac12\sum_{j=0}^l c_jc_{l-j}s^j\). Splitting at \(l/2\)
+and using the binomial coefficient asymptotic gives, uniformly
+on \(|s|=1\),
+\begin{equation}
+ l^{3/2}a_l(s)=c(s)+s^l\overline{c(s)}+O(l^{-1/2}).
+ \label{eq:twoterm}
+\end{equation}
+In the first half \(l^{3/2}c_{l-j}=-1/(2\sqrt\pi)+O((j+1)/l)\).
+Summation against \(|c_j|\ll(1+j)^{-3/2}\) and extension of the
+truncated series each cost \(O(l^{-1/2})\). The reversed half
+gives the conjugate term. Applying \eqref{eq:twoterm} to the
+truncated \eqref{eq:middle}, with \(R=\lfloor n^{1/3}\rfloor\)
+and \(B_n=c\Phi_{n,R}\), yields
+\begin{equation}
+ n^{3/2}p_n(s)=B_n(s)+s^n\overline{B_n(s)}
+    +O((1+\delta^{-1})^{O(1)}(R^{-1/2}+n^{-1/2}+R/n)).
+ \label{eq:bulk}
+\end{equation}
+Here the reversed term uses the identity
+\(s^{-i-j}G_iH_j=\overline{G_iH_j}\) on the circle.
+
+The polynomial \(\Phi_{n,R}\) has degree \(\le2R\) and its value
+at zero is at least one, since \(a_b(0)\ge0\) and both sums start
+with one. Equation \eqref{eq:inverse} bounds \(\log^+|\Phi_{n,R}|\)
+by an integrable function independent of \(n,R,\mu\), of the form
+\(C+C'\log(1+\delta^{-1})\). Jensen's formula also bounds the
+circle mean of \(\log^-|\Phi_{n,R}|\). For \(s=e^{2i\phi}\), discard
+\(\delta<1/\log n\) and \(|\Phi_{n,R}(s)|\le n^{-1/16}\), whose
+combined angular measure is \(O(1/\log n)\). In the retained
+set the error in \eqref{eq:bulk} is \(o(|B_n|)\).
+There are \(O(R+1)\) retained components in any interval, by the
+degree of the trigonometric equation for \(|\Phi_{n,R}|^2=n^{-1/8}\).
+That equation cannot be identically satisfied by the value at zero
+and the maximum principle. Across the retained components the
+variation of \(\arg B_n\) sums to \(O(R+1)\). Each linear factor
+of \(\Phi_{n,R}\) traces a translated circle of argument variation
+at most \(2\pi\) away from zeros, and \(c\) has bounded variation
+of argument on the open arc.
+
+Multiply \eqref{eq:bulk} by \(e^{-in\phi}\). The resulting
+leading term \(2|B_n|\cos(n\phi-\arg B_n)\) gives alternating
+strict signs of \(F_n(\cos\phi)\) at successive phase levels in
+\(\pi\mathbb Z\). On each component, the net phase increase is at
+least \(n\) times its length minus the argument variation. The
+number of distinct sign changes in \((a,b)\) is therefore at
+least \(n(b-a)/\pi-O(n/\log n)\). Over the whole interval at most
+\(O(n/\log n)\) degrees remain after these odd-multiplicity roots
+are counted once each. This bounds the number of nonsimple roots.
+The lower counts in the complementary intervals give the upper
+bound, proving Theorem~\ref{th:bulk}.
+
+\section{A common annulus}
+
+For \(-1\le s\le0\), the variable \(1-U+Us\) is symmetric about
+the nonnegative center \((1+s)/2\). Its integer moments are
+nonnegative by expansion at that center. All \(a_b(s)\) are
+nonnegative, hence \(\Phi_n(s)\ge1\).
+On each compact part of the closed disk away from \(1\), the
+truncation estimate makes \(\Phi_n\) uniformly equicontinuous.
+For fixed \(R\) its approximants are convex combinations of
+finitely many polynomials given by the endpoint masks.
+There is thus a closed relative neighborhood \(U_1\) of \([-1,0]\),
+inside a larger compact neighborhood away from \(1\), on which
+every \(\Phi_n\) has real part at least \(1/2\). Every sequence
+has a subsequence with a uniform limit \(\Phi\) there and with
+convergent finite joint endpoint mask distributions.
+
+For \(l=n-L\), with \(L\) fixed, use the splitting of the
+coefficient convolution from \eqref{eq:twoterm}. If \(s_n\to s_0\)
+in \(U_1\), \(|s_n|\le1\), \(|s_n|^n\to0\), then
+\(n^{3/2}a_{n-L}(s_n)\to c(s_0)\).
+If \(\sigma_n\to s_0\) on the circle and \(\sigma_n^n\to\eta\), then
+\[
+ n^{3/2}a_{n-L}(\sigma_ne^{v/n})\longrightarrow
+          c(s_0)+\eta e^v s_0^{-L}\overline{c(s_0)}
+\]
+locally uniformly in \(v\in\mathbb C\).
+The bounded-index terms tend to \(c(s_0)\); the terms at bounded
+distance from the far endpoint vanish in the first case and
+give the second term in the second case. After normalization
+the tail with both indices greater than \(R\) costs \(O(R^{-1/2})\),
+uniform on compacts of \(v\) since \(|\sigma_ne^{v/n}|^j\le e^{|v|}\).
+
+The return estimate and midpoint truncation on these neighborhoods
+then give the corresponding limits for \(n^{3/2}p_n\):
+\begin{equation}
+                  B,\qquad B+\eta e^v\overline B,\qquad
+                  B=c(s_0)\Phi(s_0)\ne0 .
+ \label{eq:limit}
+\end{equation}
+For the second limit at modulus \(>1\), reverse all polynomials
+in each product of \eqref{eq:middle}. This brings the argument
+inside the closed disk and multiplies the tail bound by at most
+\(e^{|v|}\). The factor \(s_0^{-i-j}\) gives the conjugation of
+the endpoint product in the limiting term.
+
+Suppose there are roots \(s_n\in U_1\) that are nonunit or
+nonsimple at arbitrarily large ranks. The first limit excludes
+a subsequence with \(|s_n|^n\to0\). On a remaining subsequence
+write \(s_n=\sigma_n e^{v_n/n}\), \(v_n=n\log|s_n|\) bounded and
+real. The second limit gives \(v_n\to0\) after extraction and
+\(\eta=-B/\overline B\). The limiting function \(B(1-e^v)\)
+has a unique simple root in \(|v|<1\). Rouché gives one root
+there counting multiplicity. Since \(p_n\) is real and
+reciprocal the local roots are invariant under \(v\mapsto-\bar v\).
+The unique root \(v_n\) is therefore purely imaginary, and as it
+is real it equals zero. This proves the uniform large-rank claim.
+
+Take \(z=(1-\sqrt t)/(1+\sqrt t)\) with \(\Re\sqrt t\ge0\).
+On the unit circle \(s=z^2\in[-1,0]\), and a fixed closed annulus
+maps into \(U_1\) by compactness, allowing either branch at
+negative \(t\). A root of unit \(s\)-modulus in this set has
+negative \(t\), with multiplicity preserved by the local map.
+The point \(t=1\) has positive path sum. At every fixed rank
+\(p_n>0\) for \(-1<s\le0\) because the single first-return
+piece contributes \(a_n(s)>0\) and all other terms are
+nonnegative. At \(s=-1\), paths contributing the constant term in
+\(x\) at even rank or the linear term at odd rank have the
+same sign, and include a wholly positive excursion. At rank
+one use \(F_1=x\). Thus the unit circle at each rank has at
+most the simple zero at \(t=-1\). Compactness of the fixed-rank
+probability simplex and Rouché around this simple zero exclude
+bad roots arbitrarily close to the unit circle. Shrink the
+annulus once for the finitely many remaining ranks.
+
+For the local statements, take centers
+\(\sigma_n=e^{2i\phi_n}\) in a fixed smaller arc about \(-1\).
+On the extracted subsequence \eqref{eq:limit} has simple
+imaginary zeros spaced by \(2\pi i\), one within \(\pi\) of zero.
+Rouché gives one finite root near each, and symmetry makes it
+purely imaginary in \(v\). If the center is already a root, the
+limit is \(B(1-e^v)\); the disks at \(0,2\pi i\) and uniform
+convergence on the intervening segment exclude additional
+roots between them. Dividing these imaginary distances by \(2n\)
+gives the angle gaps and covering distances. A subsequence of
+any proposed failures would have these limits, so the errors
+are uniform. At the central point \(\sigma_n=-1\), \(B>0\) and
+\(\eta=(-1)^n\). Its limit lattice in \(v\), with
+\(d(-\tan^2(\phi/2))/d\phi=-2\) at \(\phi=\pi/2\), proves
+the final claim of Theorem~\ref{th:annulus}.
+
+\section{Conformal concentration}
+
+On \(x=\cos\phi\), \(F_n\) is a matrix element of products of
+the contraction \(xI+i\sin\phi(S+S^*)/2\) and projections off
+zero height. In particular \(|F_n|\le1\) on \([-1,1]\).
+The paths strictly positive at all interior times contribute
+\((x^2-1)P_{n-2}^{(1,1)}(x)/(4(n-1))\), where \(P_j^{(1,1)}\)
+is the Jacobi polynomial. The unrestricted length-\(j\) path
+weight is \(P_j^{(1,1)}(x)/(j+1)\), by the excursion recurrence
+and the Gegenbauer generating function. All path leading
+coefficients are positive. Taking the leading coefficient
+of \(F_n\) and dividing by \(2^n\) gives
+\[
+ p_n(0)\ge \frac{\binom{2n-2}{n-1}}{4n\,4^{n-1}}.
+\]
+Thus \(p_n(z^2)/p_n(0)\) is monic with constant one and its unit
+circle modulus is at most \(e^{L_n}\). The central binomial
+bound \(\binom{2m}{m}\ge4^m/(2\sqrt m)\) gives the simpler estimate
+on \(L_n\). Also \(p_{n,J}\) is the \((0,n)\) entry in
+\eqref{eq:inverse}. Dividing that estimate by \(p_n(0)\) bounds
+the positive log by an integrable function of \(z\) on the unit
+circle, with absolute integral bound \(H\).
+
+The two solutions over each \(x_j\) are reciprocal. Since
+\(t_j\ne0\) and \(t_j\notin\mathbb R_{>0}\), exactly one is in
+the upper half-plane. Jensen's formula bounds \(\sum_j g_j\)
+by the circle mean of the positive log modulus.
+Soundararajan's discrepancy inequality \cite[Theorem 2]{sound}
+applied to the upper arc gives the angular bound.
+The number estimate follows from
+\(g_j=\arctanh(2\Re\sqrt{t_j}/(1+|t_j|))\).
+
+For the zero-free neighborhoods, on any compact \(K\subset(-1,1)\)
+in the real \(s\)-coordinate all return factors are positive and
+\(p_n(s)\ge a_n(s)\). For \(m=n-2\) the unrestricted polynomial
+in this coordinate is
+\[
+ \binom{m+2}{2}^{-1}\sum_{j=0}^m b_jb_{m-j}s^j,\qquad
+ b_j=(3/2)_j/j! .
+\]
+This follows from the Gegenbauer generating function. The numerator
+divided by \(b_m\) tends to \((1-s)^{-3/2}\) uniformly on smaller
+disks, since \(b_{m-j}/b_m\le1\) and tends to one for fixed \(j\).
+As \(b_m\asymp\sqrt{1+m}\), this bounds \(n^{3/2}p_n(s)\)
+below by a positive constant on \(K\), including the finitely
+many first ranks by positivity. Equation \eqref{eq:inverse}
+bounds its modulus uniformly in a complex neighborhood of \(K\).
+A smaller neighborhood is zero-free by Cauchy's derivative estimate.
+The sets asserted in the theorem map into such real compact
+intervals under \(s=((1-\sqrt t)/(1+\sqrt t))^2\).
+The map is locally continuous on each set, choosing the square
+root of positive real part.
+
+\section{The extreme roots}
+
+In the unnormalized \(\Gamma\), match each up-step with its
+down-step. The coefficient \(\gamma_k\) now counts noncrossing
+matchings of \(k\) arcs on \([n]\), weighted by the placements
+whose occupied rows they cover. An arc \((a,b)\) covers
+\(a\le i<b\). Write \(w_J\) for the weight of placements with
+row set \(J\), with \(w_\varnothing=1\).
+Replacing any nonempty matching by the arc between its extreme
+endpoints covers all its previously covered rows. Therefore
+\[
+ \gamma_1=\binom n2+\sum_{J\ne\varnothing}w_J(\min J)(n-\max J),
+ \qquad \gamma_k\le\gamma_1\Cat_k\binom{n-2}{2k-2}.
+\]
+The bound gives \(\Gamma(v/\gamma_1)\to1+v\) locally uniformly
+if \(\gamma_1/n^2\to\infty\). On \(|u|=1/(16n^2)\) the terms
+of degree at least two after division by \(\gamma_1|u|\) cost at
+most \(4(\cosh(1/2)-1)<0.52\), using \(\Cat_k\le4^k\).
+The constant term costs at most \(0.4\) when \(\gamma_1\ge40n^2\).
+Rouché gives exactly one root in this disk. Conjugation and
+nonnegative coefficients make it simple and negative. The
+near-zero solution of \(t/(1+t)^2=u\) is \(t=u+O(u^2)\) and the
+other solution is reciprocal. A disk \(|t|\le c/n^2\) maps into
+the isolating disk for an absolute \(c>0\).
+
+For \(J\ne\varnothing\) put \(r_J=\min J\). The count
+\(\gamma_k(J)\) of matchings covering \(J\) lies between
+\(r_J\Cat_k\binom{n-h}{2k-1}\) and \(r_J\Cat_k\binom{n-1}{2k-1}\).
+For the lower bound use one endpoint at most \(r_J\) and all
+other endpoints greater than \(h\). For the upper bound the
+leftmost endpoint must be at most \(r_J\). For the empty mask
+the count is \(\Cat_k\binom n{2k}\).
+Set \(W=\sum_{J\ne\varnothing}w_Jr_J\) and
+\(A(v)=\sum_{k\ge0}v^k/(k!(k+1)!)\). If \(h=o(n)\) and
+\(W/n\to\lambda\in[0,\infty]\), then locally uniformly,
+\begin{equation}
+ \frac{Z(v/n^2)}{1+W/n}\longrightarrow
+ \begin{cases}
+ (A(v)+2\lambda vA'(v))/(1+\lambda), &\lambda<\infty,\\
+ 2vA'(v), &\lambda=\infty .
+ \end{cases}\label{eq:bessel}
+\end{equation}
+The two binomial bounds agree at first order in each fixed
+coefficient. For \(\Gamma(v/n^2)/(1+W/n)\) the coefficient
+majorant in positive degree is \(\Cat_k/(2k)!+\Cat_k/(2k-1)!\).
+The \(Z\) substitution changes the scaled variable by
+\(O(n^{-2})\) on compacts and multiplies by \((1+v/n^2)^n\to1\).
+
+The Bessel product \cite[\S10.21]{dlmf} gives
+\(A(-x)=J_1(2\sqrt x)/\sqrt x\) and
+\(A(v)=\prod_{\ell\ge1}(1+v/a_\ell)\) with
+\(0<a_1<a_2<\cdots\) and \(\sum 1/a_\ell<\infty\).
+For \(0<\lambda<\infty\),
+\(1+2\lambda vA'/A=1+2\lambda\sum v/(v+a_\ell)\)
+has positive imaginary part in the upper half-plane and positive
+derivative on each real gap. Its pole limits give one simple
+zero in every gap and one between \(-a_1\) and zero. The previous
+zeros of \(A\) no longer vanish in \(A+2\lambda vA'\).
+The series \(A'/A=\sum(v+a_\ell)^{-1}\) likewise has one
+simple zero in each gap, negative imaginary part in the upper
+half-plane, and no zero to the right of \(-a_1\). The last limit in
+\eqref{eq:bessel} also has a simple zero at zero.
+For \(\lambda=0\) use the Bessel product directly.
+
+Rouché on disks about any fixed initial list of such limit
+zeros and on a circle separating the list from all other
+zeros gives precisely one finite root in each disk and none
+else within the circle. Reality of coefficients makes them
+real; positivity on \([0,\infty)\) makes them negative. They
+have distinct moduli and the opposite extreme follows by
+reciprocity. Compactness of \([0,\infty]\) removes the
+subsequence restriction. Finally, for an ordinary board
+with \(h\ge\epsilon n\), the first column supplies all one-rook
+placements at ranks \(1,\ldots,h\), giving
+\(\gamma_1\ge\sum_{i=1}^h i(n-i)\gg_\epsilon n^3\).
+Any sequence of counterexamples to the ordinary-board claim
+has a subsequence in this case or in the shallow case, proving
+Theorem~\ref{th:extremes}.
+
+\section*{Provenance and verification}
+
+The results originate in MathLab notes of November 2026
+developed with OpenAI models and Codex. Chengyi Fang directed
+the project and selected the research scope and publication program.
+Codex reconstructed and audited the proofs, wrote this manuscript
+and prepared the verification material. The standard-library
+program checks the path and return identities on small masks
+with exact arithmetic. The general conclusions follow from
+the proofs. The internal mathematical audit used AI assistance.
+
+\begin{thebibliography}{9}
+\bibitem{ale} P. Alexandersson. \emph{\(Z\)-polynomials of Schubert
+matroids}. The Symmetric Functions Catalog.
+\url{https://www.symmetricfunctions.com/schubertMatroidZ.htm}.
+\bibitem{problems} P. Alexandersson. \emph{Real-rooted polynomials:
+open problems}, nested matroid conjecture.
+\url{https://www.symmetricfunctions.com/realRootedOpenProblems.htm}.
+\bibitem{pxy} N. Proudfoot, Y. Xu and B. Young. The \(Z\)-polynomial
+of a matroid. \emph{Electron. J. Combin.} 25 (2018), P1.26.
+\href{https://arxiv.org/abs/1706.05575}{arXiv:1706.05575}.
+\bibitem{eb} J. N. Eberhardt. Condensed configurations and valuative
+matroid invariants. 2026.
+\href{https://arxiv.org/abs/2609.20903}{arXiv:2609.20903}.
+\bibitem{longcolumns} C. Fang. \emph{Weighted Schubert matroid
+\(Z\)-polynomials with one or two long columns}. 2026.
+\href{https://doi.org/10.5281/zenodo.24780805}{doi:10.5281/zenodo.24780805}.
+\bibitem{gk} K. Gr\"ochenig and A. Klotz. Norm-controlled inversion
+in smooth Banach algebras, II. \emph{Math. Nachr.} 287 (2014), 917--937.
+\href{https://arxiv.org/abs/1211.2974}{arXiv:1211.2974}.
+\bibitem{sound} K. Soundararajan. Equidistribution of zeros of
+polynomials. \emph{Amer. Math. Monthly} 126 (2019), 226--236.
+\href{https://arxiv.org/abs/1802.06506}{arXiv:1802.06506}.
+\bibitem{dlmf} NIST Digital Library of Mathematical Functions.
+\S10.21, Zeros of Bessel and Hankel functions.
+\url{https://dlmf.nist.gov/10.21}.
+\end{thebibliography}
+\end{document}

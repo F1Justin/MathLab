@@ -1,0 +1,4 @@
+bruteforce width=1 assignments=243 min=4 PASS
+bruteforce width=2 assignments=59049 min=6 PASS
+ALL_PASS m=5 k=2 states=59049 transitions=11929864 V40=V30+23
+FORMULA_BASE_CASES_PASS through=40
