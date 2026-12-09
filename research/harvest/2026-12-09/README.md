@@ -12,9 +12,10 @@
 | Ryser | 从 phase3_ryser_pencils_001 原答复找回 Git 笔记遗漏的第二混合矩、73/79/83 阶限制及 73 阶点型表。点型满足汇总矩，几何可实现性仍开放。[逐定理审计](ryser-audit.md) |
 | Eulerian 矩阵平方 | 找回本地正对数相位网格、混合项过渡环域和两个既有端点界。合并三段给出 \(\log n\ge1200\) 的有效全行结论。旧证书覆盖 \(n\le1040\)，本轮独立检验重跑到 33。[英文技术报告](../../../papers/editions/eulerian-matrix-square/eulerian-matrix-square.pdf) · [证明与复现](eulerian/eulerian-audit.md) |
 | 孤独跑者 | 50 人近同步核心与八人自由扩展的精确最优有两份原始证明，另有有限扩展决策。三页英文稿合并独立证明与有限决策。一般 58 人仍开放。[技术稿与复现](runner-core/) · [来源与核验](runner-core-F1.md) |
+| 有限域 Cayley 染色 | 从第四期冷分支找回三次染色可线性化的全部有限域分类。其他域各有二维反例，且障碍次数最小。已发布原始推导、完整英文证明与小域复现。[公开报告](https://doi.org/10.5281/zenodo.24993144) · [历史审计](git-history-audit.md) |
 | 单位距离图 | 恢复反射七边形模的 \(19m/7-1/2\) 提升阈值、三角格纤维和染色充分条件。方向分类已有独立论文，普通色数仍为五或六。[技术报告](unit-distance-technical-report.md) |
 | Goldbach | 核对三份历史提交及上游任务。条件拆分和无条件 \(n/500000\) 比较已获上游 Lean 验收，父任务和纯素数下界仍开放。[精确状态](goldbach-derivatives-audit.md) |
-| 既刊版本补齐 | Singleton 基底分类及二块极小值明确归 Korec。奇数覆盖修正标题排版。WT 固定轮廓的共格极点、两格损失和 Pell 界首次补 Zenodo。[WT 旧稿审计](wt-archive-audit.md)采样 Turán 沿用同族 DOI，三篇跑者既刊稿首次补 Zenodo。[数学与归属审核](prior-editions-audit.md) · [平台核对](publications.md) |
+| 既刊版本补齐 | Singleton 基底分类及二块极小值明确归 Korec。奇数覆盖修正标题排版。WT 固定轮廓的共格极点、两格损失和 Pell 界首次补 Zenodo。采样 Turán 沿用同族 DOI，三篇跑者既刊稿首次补 Zenodo。[WT 旧稿审计](wt-archive-audit.md) · [数学与归属审核](prior-editions-audit.md) · [平台核对](publications.md) |
 
 ## 保留的技术范围
 
@@ -26,6 +27,6 @@
 
 ## 档案范围
 
-公开主仓库由首个提交 9c5345f 起建立可检索索引。核对两个现行 worktree、stash、reflog、两个冷 Git bundle、封存源包和模型回执。旧 bundle 有 12 个当前分支外的修订，包括 Delannoy 两条 Lean 声明、五行圆柱状态传播与缺陷界、划分弧损失及符号夹逼接合。原代码和逐条修订清单保存在工作区冷归档。[早期严格证书和冷提交补记](historical-supplements.md)
+公开主仓库由首个提交 9c5345f 起建立可检索索引。核对两个现行 worktree、stash、reflog、两个冷 Git bundle、封存源包和模型回执。旧 bundle 有 12 个当前分支外的修订。逐树扫描另定位 127 段 MathLab 历史版陈述，其中有旧版覆盖、同题更强版、严格有限例及未完证明。重跑两份划分根证书与第四期单位距离图的颜色证书，核实若干上游证明的原贡献者。[早期证书](historical-supplements.md) · [历史逐树审计](git-history-audit.md)
 
 完整本地 SHA-256 清单、压缩包成员清单、私有通信底稿和旧版本投稿包位于工作区的 _archive/publication/second-harvest-20261209/。公开索引同步保存已审成果和原文抽取入口。待核的抽取项包括同题不同证明、复算中间量、未完成论证和开放命题。额外付费 API 支出为零。

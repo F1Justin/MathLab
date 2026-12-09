@@ -919,6 +919,81 @@
           "bytes": 3316
         }
       ]
+    },
+    {
+      "slug": "cubic-cayley",
+      "http": 200,
+      "record": 24993144,
+      "doi": "10.5281/zenodo.24993144",
+      "conceptdoi": "10.5281/zenodo.24993143",
+      "title": "Linearization of cubic Cayley colourings over finite fields",
+      "version": "1.0.0",
+      "doi_resolved_to": "https://zenodo.org/records/24993144",
+      "files": [
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24993144/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "0f07fa139c0d1fef204e66f0fda113ef136336af86381255e37af777f1659d8b",
+          "expected_sha256": "0f07fa139c0d1fef204e66f0fda113ef136336af86381255e37af777f1659d8b",
+          "matches": true,
+          "bytes": 513
+        },
+        {
+          "name": "check_slopes.py",
+          "url": "https://zenodo.org/records/24993144/files/check_slopes.py?download=1",
+          "http": 200,
+          "download_sha256": "99677d0077597242711661f4f5d1cc6541d89ae9529891fb7d805db3ae37e54d",
+          "expected_sha256": "99677d0077597242711661f4f5d1cc6541d89ae9529891fb7d805db3ae37e54d",
+          "matches": true,
+          "bytes": 2198
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24993144/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "345bcac5f925ca36dfc8dafbe126c16db62e43696f0892c2c2286167aaf28517",
+          "expected_sha256": "345bcac5f925ca36dfc8dafbe126c16db62e43696f0892c2c2286167aaf28517",
+          "matches": true,
+          "bytes": 249
+        },
+        {
+          "name": "cubic-cayley-reproduction.zip",
+          "url": "https://zenodo.org/records/24993144/files/cubic-cayley-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "93086e32fbd5dcc70722b5c8439061726d3231c25b06125889d1e46ad15fbed8",
+          "expected_sha256": "93086e32fbd5dcc70722b5c8439061726d3231c25b06125889d1e46ad15fbed8",
+          "matches": true,
+          "bytes": 15047
+        },
+        {
+          "name": "cubic-cayley-source.zip",
+          "url": "https://zenodo.org/records/24993144/files/cubic-cayley-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "1b9ced6f11314b2f38496c8960e27dc1a3ceff283330ea8e9afdd12a312a31d8",
+          "expected_sha256": "1b9ced6f11314b2f38496c8960e27dc1a3ceff283330ea8e9afdd12a312a31d8",
+          "matches": true,
+          "bytes": 6185
+        },
+        {
+          "name": "cubic-cayley.pdf",
+          "url": "https://zenodo.org/records/24993144/files/cubic-cayley.pdf?download=1",
+          "http": 200,
+          "download_sha256": "60c346497d87f39a1b727133f6852c1ccd13a8509671ac3d0fc07852bb4b2476",
+          "expected_sha256": "60c346497d87f39a1b727133f6852c1ccd13a8509671ac3d0fc07852bb4b2476",
+          "matches": true,
+          "bytes": 256307
+        },
+        {
+          "name": "cubic-cayley.tex",
+          "url": "https://zenodo.org/records/24993144/files/cubic-cayley.tex?download=1",
+          "http": 200,
+          "download_sha256": "1a9f936f7ef2280781653dd2e408cc3b04da1207b20cad1b95bcc693075a0205",
+          "expected_sha256": "1a9f936f7ef2280781653dd2e408cc3b04da1207b20cad1b95bcc693075a0205",
+          "matches": true,
+          "bytes": 11011
+        }
+      ]
     }
   ],
   "github": [
@@ -1676,6 +1751,77 @@
           "bytes": 3316
         }
       ]
+    },
+    {
+      "tag": "cubic-cayley-colourings-v1.0.0",
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/cubic-cayley-colourings-v1.0.0",
+      "http": 200,
+      "draft": false,
+      "files": [
+        {
+          "name": "check_slopes.py",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/cubic-cayley-colourings-v1.0.0/check_slopes.py",
+          "http": 200,
+          "download_sha256": "99677d0077597242711661f4f5d1cc6541d89ae9529891fb7d805db3ae37e54d",
+          "expected_sha256": "99677d0077597242711661f4f5d1cc6541d89ae9529891fb7d805db3ae37e54d",
+          "matches": true,
+          "bytes": 2198
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/cubic-cayley-colourings-v1.0.0/citation.bib",
+          "http": 200,
+          "download_sha256": "345bcac5f925ca36dfc8dafbe126c16db62e43696f0892c2c2286167aaf28517",
+          "expected_sha256": "345bcac5f925ca36dfc8dafbe126c16db62e43696f0892c2c2286167aaf28517",
+          "matches": true,
+          "bytes": 249
+        },
+        {
+          "name": "cubic-cayley-reproduction.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/cubic-cayley-colourings-v1.0.0/cubic-cayley-reproduction.zip",
+          "http": 200,
+          "download_sha256": "93086e32fbd5dcc70722b5c8439061726d3231c25b06125889d1e46ad15fbed8",
+          "expected_sha256": "93086e32fbd5dcc70722b5c8439061726d3231c25b06125889d1e46ad15fbed8",
+          "matches": true,
+          "bytes": 15047
+        },
+        {
+          "name": "cubic-cayley-source.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/cubic-cayley-colourings-v1.0.0/cubic-cayley-source.zip",
+          "http": 200,
+          "download_sha256": "1b9ced6f11314b2f38496c8960e27dc1a3ceff283330ea8e9afdd12a312a31d8",
+          "expected_sha256": "1b9ced6f11314b2f38496c8960e27dc1a3ceff283330ea8e9afdd12a312a31d8",
+          "matches": true,
+          "bytes": 6185
+        },
+        {
+          "name": "cubic-cayley.pdf",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/cubic-cayley-colourings-v1.0.0/cubic-cayley.pdf",
+          "http": 200,
+          "download_sha256": "60c346497d87f39a1b727133f6852c1ccd13a8509671ac3d0fc07852bb4b2476",
+          "expected_sha256": "60c346497d87f39a1b727133f6852c1ccd13a8509671ac3d0fc07852bb4b2476",
+          "matches": true,
+          "bytes": 256307
+        },
+        {
+          "name": "cubic-cayley.tex",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/cubic-cayley-colourings-v1.0.0/cubic-cayley.tex",
+          "http": 200,
+          "download_sha256": "1a9f936f7ef2280781653dd2e408cc3b04da1207b20cad1b95bcc693075a0205",
+          "expected_sha256": "1a9f936f7ef2280781653dd2e408cc3b04da1207b20cad1b95bcc693075a0205",
+          "matches": true,
+          "bytes": 11011
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/cubic-cayley-colourings-v1.0.0/SHA256SUMS",
+          "http": 200,
+          "download_sha256": "0f07fa139c0d1fef204e66f0fda113ef136336af86381255e37af777f1659d8b",
+          "expected_sha256": "0f07fa139c0d1fef204e66f0fda113ef136336af86381255e37af777f1659d8b",
+          "matches": true,
+          "bytes": 513
+        }
+      ]
     }
   ],
   "hexagon": [
@@ -1855,5 +2001,6 @@
       }
     ]
   },
-  "technical_report_check_at": "2026-12-09T02:44:51.475030+00:00"
+  "technical_report_check_at": "2026-12-09T02:44:51.475030+00:00",
+  "cubic_cayley_check_at": "2026-12-09T04:40:47.181647+00:00"
 }

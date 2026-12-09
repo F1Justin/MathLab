@@ -136,8 +136,10 @@ def read_rows(p):
     return [json.loads(line) for line in p.read_text().splitlines() if line.strip()] if p.exists() else []
 
 
-def write_rows(p, rows):
-    p.write_text("".join(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for r in rows))
+def write_rows(p, rows, *, ensure_ascii=False):
+    with p.open("w", encoding="utf-8") as output:
+        for row in rows:
+            output.write(json.dumps(row, ensure_ascii=ensure_ascii, sort_keys=True) + "\n")
 
 
 def locations(rows, current_only):

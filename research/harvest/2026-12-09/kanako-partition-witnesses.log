@@ -1,0 +1,17 @@
+Host: Kanako
+Date: 2026-12-09 Asia/Taipei
+Exit status: 0
+Validated scripts and raw output follow.
+037b4210c79aeaa6200962694dc00b3221f5e0ae702671d699b632c5ca12ad10  research/priority-frontier/partitions/check_20000_root.py
+317d23507b5dae719c942551b69996f553866655fcfa33b59368c4b6473f2589  research/priority-frontier/partitions/check_800000_alias.py
+kanako_before {"available": 17661870080, "swap_free": 42233856, "memory_stall_10s": 0.0, "disk_free": 3116560797696}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+0.9.0
+n = 20000, j = 9, degree = 2222
+|F(center)| / |F'(center)| <= [5.735304195e-13 +/- 3.22e-23]
+delta sup|F''| / (2 |F'(center)|) <= [3.569530509e-7 +/- 1.77e-17]
+one simple root in each of the two conjugate disks of radius 1e-10
+30394 certified outer intervals. The normalized negative imaginary part exceeds 0.00503.
+P_(800000,17) has a nonreal conjugate root pair.
+peak_bytes 39694336

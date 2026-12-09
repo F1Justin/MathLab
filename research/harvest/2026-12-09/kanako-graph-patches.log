@@ -1,0 +1,16 @@
+Host: Kanako
+Date: 2026-12-09 Asia/Taipei
+Exit status: 0
+Graph source commit: d819a16aeeb721dec143578e53fcf340401b8755
+G449 source commit: 125bfda97ed1d336f84694de04dedcfb349c5164
+58a45c4e653ff63e0218e1dec988e0a532905969dda3fc7bf84a3c83874a3848  G449.k21
+kanako_before {"available": 18285645824, "swap_free": 5599232, "memory_stall_10s": 0.0, "disk_free": 3116269330432}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+Modulo six: 604 used classes, 2603 edges, all colour pairs verified.
+Connected planar induced graph: 1059288 vertices, 2087419 unit edges.
+5755 vertices; 52122 edges; 0 bad edges; full G449 at rotation 0
+42nd-root rotations preserving the colour classes up to any relabelling: [0]
+25445 vertices; 304129 edges; 0 bad edges; full G449 at rotation 5
+bad edges 560 distinct transformed sets 504 union 179802 max incidence 6 counting bound 84 disjoint sets obtained 8
+peak_bytes 136728576

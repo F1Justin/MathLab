@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 234 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 252 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -1940,3 +1940,149 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 全局由 \(s\ge395\) 的连续两平方夹逼及小奇数的精确枚举。局部用奇素数的非奇异根、\(s=39\) 附近的二进平方与中国剩余定理。
 
 [原始材料定位](../harvest/2026-12-09/historical-supplements.md) · 第二期衍生工作区证明
+
+## 从历史修订恢复的结果
+
+### ML-PART-WITNESS-800000-17
+
+令 \(P_{n,j}\) 按大小至少 \(j\) 的块数枚举集合划分。次数 47058 的 \(P_{800000,17}\) 至少有一对非实共轭根。
+
+上半平面的归一化对数导数虚部小于 \(-0.00503\)，与全负根的逐根和相反。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · e7de53a62 · 2026-11-29T00:58:46+08:00
+
+### ML-PART-WITNESS-20000-9
+
+次数 2222 的 \(P_{20000,9}\) 在 \(\left|t+0.51445632717-0.00113548603i\right|<10^{-10}\) 内恰有一个计重数的零点，两共轭盘中的零点均简单。
+
+131072 项有限 Fourier 求和结合 Cauchy 尾界，得到圆周上的 Rouché 不等式。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · 004aef7bf · 2026-11-29T01:19:40+08:00
+
+### ML-GAMMA-CUTOFF-SIX-STRIP
+
+对 \(1/2\le b\le1\)，固定的 24 次多项式 \(P(b)=\sum_{k=0}^7\frac{(-1)^k(11b/2)^{2k}}{(2k)!}\sum_{\ell=0}^5\binom5\ell\frac{(-1)^\ell b^{2\ell}(2-b)^{10-2\ell}}{2k+2\ell+1}\) 至少为 \(2245115009460408559/21760956850913280000>1/512\)。
+
+原始全半径归约由三段半径估计组成。此条把唯一固定多项式的正性单独登记。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · 147900d87 · [Zenodo](https://doi.org/10.5281/zenodo.24780945) · 2026-12-02T20:42:25+08:00
+
+### ML-WT-PRESCRIBED-TAIL-COST
+
+固定 \(N>2\)，充分小 \(\eta>0\) 和 \(\eta^N\le\tau\le\eta\log(1/\eta)\)。规范 ramp 目标存在质量一、能量 \(4/3\) 且自相关非负的有限偶窗，使 \(L^1\) 误差及两范数总误差皆为 \(\Theta(\eta)\)，外矩 \(\Theta(\tau)\)，最小合法表成本 \(\Theta(\eta^2+\tau)\)，上界可由声明半径 \(O_N(\log(1/\eta))\) 的对称表实现。
+
+室内扰动承载二次成本，对称平移脉冲提供指定外矩。归一化后二者由 slack identity 接合。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · eb9060d17 · 2026-12-01T22:39:43+08:00
+
+### ML-CAYLEY-CUBIC-LINEARIZATION
+
+对有限域 \(K=\mathbb F_q\)，所有有限 \(K\)-向量空间及对称非零步集的 Cayley 图，三次以内正确染色恒能推出正确 \(K\)-线性染色，当且仅当 \(q\in\{2,3,5\}\) 或 \(\operatorname{char}K>3,\ q\equiv1\pmod3\)。每个其余域有二维反例且色数恰 \(q\)，最低阻碍次数在特征二为二、奇特征为三。
+
+秩一切片分离和公共增量斜率给出充分性。Frobenius 及二次范数纤维给出必要性，奇特征二次差分可线性化。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · b1bcacae3 · [Zenodo](https://doi.org/10.5281/zenodo.24993144) · 2026-11-29T16:04:55+08:00
+
+### ML-CAYLEY-FIVE-SEPARABLE
+
+在 \(\mathbb F_5\) 上，若 \(L(x)+\sum_i h_i(\ell_i(x))\) 是正确 Cayley 染色，且 \(\ell_i\) 线性独立、各 \(h_i\) 任意，则存在正确线性染色。
+
+每个非仿射五元函数在两类非零增量的斜率集合各至少有三个成员。共同斜率可在独立坐标同时实现。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · ae9600d4c · [Zenodo](https://doi.org/10.5281/zenodo.24993144) · 2026-11-29T15:52:18+08:00
+
+### ML-CAYLEY-CUBIC-SEPARABLE-FORM
+
+\(\operatorname{char}K>3\) 且步集张成 \(V\) 时，任意三次以内正确 Cayley 染色可写为 \(L+c+\sum_i h_i\circ\ell_i\)，其中各 \(\ell_i\) 独立、各 \(h_i\) 至多三次。
+
+五元证明的秩论证使用奇特征非退化二元二次型满值。一般域范围与分类同见 b1bcaca。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · b1bcacae3 · [Zenodo](https://doi.org/10.5281/zenodo.24993144) · 2026-11-29T16:04:55+08:00
+
+### ML-QUADRATIC-FIVE-LEE-SPARSE-ZERO
+
+\(\mathbb F_5^d\) 中任意有零点的二次式，在任意固定坐标下存在至多三个非零坐标且 Lee 重量不超过四的零点。重量四在二维已可达到。
+
+结合非退化二元限制、秩一情形和三坐标 Schur 补。只在 (2,2) 为零的各向异性式给锐性。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · ae9600d4c · 2026-11-29T15:52:18+08:00
+
+### ML-HEPTAGON-BINARY-SPECTRAL-OBSTRUCTION
+
+反射七边形模 \(M\) 的商图 \(M/2M\) 为 4096 点 63 正则图，最小邻接特征值 \(-13\)。独立数至多 700，故模二商不能以五色正确着色。
+
+4096 个二元字符的精确和给谱，Hoffman 界给整数独立数。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · ae9600d4c · 2026-11-29T15:52:18+08:00
+
+### ML-HEPTAGON-CONNECTED-FINITE-CUBIC-OBSTRUCTION
+
+原构造的 1059288 点、2087419 边诱导单位距离图连通，色数恰五，且经 \(M/5M\) 坐标的每个总次数至多三的多项式都无法正确染色。
+
+用六倍中心与六步桥保持模五测试边并连通。模六上五染由 604 个类的商图证书给出，含 G449 得下界。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · f3ff0360a · 2026-11-29T16:01:16+08:00
+
+### ML-HEPTAGON-CONNECTED-INFINITE-CUBIC-OBSTRUCTION
+
+原构造对所有整数环中心 \(6x\) 附加幺步邻居、坐标桥及平移 \(6x+G_{449}\)，所得连通诱导图色数恰五，且排除全部模五坐标三次染色。
+
+整个集合对模六只取同一 604 类，有限坏子图已排除三次染色，G449 保证至少五色。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · f3ff0360a · 2026-11-29T16:01:16+08:00
+
+### ML-CAYLEY-FIVE-QUARTIC-CONSTANT-DIRECTION
+
+在 \(\mathbb F_5^3\) 上，若 \(z+h(x,y)\) 正确染色且 \(\deg h\le4\)，则存在正确染色 \(z+\ell(x,y)\)。任意沿某非零方向有非零常数差分的四次式可归入该情形。
+
+按四次齐次部分的 18 个轨道，遍历低阶系数后小域公共斜率交集始终非空。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · 12465dd46 · 2026-11-29T16:06:07+08:00
+
+### ML-HEPTAGON-ROTATION-20-FIVE
+
+从 \(G_{449}\) 的旋转闭包开始按最大邻居并列生长 20 轮，所得 5755 点、52122 边图色数恰五。本颜色证书的 42 种旋转中仅恒等旋转保持颜色类（允许全局重命名）。
+
+含 G449 给出下界，直接检查每条精确单位边的端点标签。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · d819a16ae · 2026-11-29T16:48:05+08:00
+
+### ML-HEPTAGON-GALOIS-25-INDUCED-FIVE
+
+从 \(G_{449}\) 的 Galois 和旋转闭包生长 25 轮后，原证书指定的 25445 点诱导子图有 304129 条单位边，色数恰五。
+
+颜色证书删去 638 个点，保留第五次旋转的 G449，通过余下所有精确单位边。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · d819a16ae · 2026-11-29T16:48:05+08:00
+
+### ML-HEPTAGON-GALOIS-25-BAD-EDGE-COVER
+
+上述生长的全闭包含 26083 点、323316 边。每个色数超过五的子图必须包含指定 179802 条单位边中至少 84 条。
+
+504 个对称输运颜色的坏边集每个大小 560，每条在至多六个集合中。子图必须击中每个集合。
+
+[来源与证明](../harvest/2026-12-09/git-history-audit.md) · d819a16ae · 2026-11-29T16:48:05+08:00
+
+### ML-REF-HJSW-TWO-PERIOD-UPPER
+
+任意奇素数 \(p\) 及 \(t\in\mathbb F_p\)，在 \(2p\times2p\) 窗内从 \((x+t,x^{-1})\) 的四个模提升中取点，\(x\ne0\)。没有三点共线的选取至多 \(3(p-1)\) 点。
+
+互反纤维配对的上界由上游 Lean 终点给出，归档说明另有显式整数共线证明。
+
+[原始公开记录](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/3271) · 2026-11-27T06:12:00Z
+
+### ML-REF-HJSW-TWO-PERIOD-EQUALITY
+
+在同一两周期双曲线族，对每个奇素数 \(p\)，\(t=(p-1)/2\) 的原删角规则达到 \(3(p-1)\)，故该族的最大值等于此数。
+
+经典构造。上游 Lean 的存在定理使用指定平移达到。
+
+[原始公开记录](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/3592) · 2026-11-27T07:35:54Z
+
+### ML-REF-PACKING17-POINT-PIERCING-4661
+
+边长 \(4661/1000\) 的容器内，有限有理点集用自然数赋权，若每个合法开单位正方形内的点权至少 \(q>0\)，则总权严格超过 \(17q\)。
+
+560 个开放方块的总权 136270632，精确最大深度的上界 8015919。双重计数比 17 倍多九。
+
+[原始公开记录](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/3763) · 2026-11-27T15:56:26Z
