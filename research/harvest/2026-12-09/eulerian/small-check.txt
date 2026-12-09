@@ -1,0 +1,2 @@
+Worpitzky construction, exact reciprocal double sum and Sturm count agree for rows 1 through 33.
+Signed Cauchy indices certify every strict adjacent comparison through 33.

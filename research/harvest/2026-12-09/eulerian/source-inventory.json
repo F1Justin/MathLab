@@ -1,0 +1,585 @@
+[
+  {
+    "source": "research/priority-frontier/eulerian/all_rows_radius_ten.md",
+    "git": {
+      "first_commit": "571ef742b5c52ebc061eae89bb850b4ed37a90f6",
+      "author_time": "2026-11-29T01:27:02+08:00",
+      "sha256": "298b1eade9d34d42586759235f38d683c86996116dd27ebb93320bc625f50791"
+    },
+    "local": {
+      "sha256": "298b1eade9d34d42586759235f38d683c86996116dd27ebb93320bc625f50791",
+      "mtime_utc": "2026-11-28T17:23:02.190668+00:00",
+      "identity": "same bytes"
+    },
+    "title": "Every Eulerian-square root of modulus at most ten is real"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/all_rows_unit_disk.md",
+    "git": {
+      "first_commit": "72da63a72803d610b2ed14eb50b5d419a38c4f4e",
+      "author_time": "2026-11-29T00:56:30+08:00",
+      "sha256": "30f985a591b92295b9a9c516a1f73982ed859eef812bd012b71598d10121ee5a"
+    },
+    "local": {
+      "sha256": "30f985a591b92295b9a9c516a1f73982ed859eef812bd012b71598d10121ee5a",
+      "mtime_utc": "2026-11-28T16:55:51.121521+00:00",
+      "identity": "same bytes"
+    },
+    "title": "All Eulerian-square roots in the unit disk are real at every degree"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/bulk_row_interlacing.md",
+    "git": {
+      "first_commit": "dcf1d6a702697d9a23b9adc5091d783754b35fe0",
+      "author_time": "2026-11-29T00:06:06+08:00",
+      "sha256": "815641e91c335dadd14f3d7e1063f1ffa95d22cdb39b93c0d05112ceb7713718"
+    },
+    "local": {
+      "sha256": "815641e91c335dadd14f3d7e1063f1ffa95d22cdb39b93c0d05112ceb7713718",
+      "mtime_utc": "2026-11-28T15:55:02.130160+00:00",
+      "identity": "same bytes"
+    },
+    "title": "Interlacing and relative displacements between genuine Eulerian square rows"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/check_bulk_row_interlacing.py",
+    "git": {
+      "first_commit": "dcf1d6a702697d9a23b9adc5091d783754b35fe0",
+      "author_time": "2026-11-29T00:06:06+08:00",
+      "sha256": "4f37f60a29c0b34fd5d1f5593e84fb8d4904c96f4f6637be3dfb3090e48c7418"
+    },
+    "local": {
+      "sha256": "4f37f60a29c0b34fd5d1f5593e84fb8d4904c96f4f6637be3dfb3090e48c7418",
+      "mtime_utc": "2026-11-28T15:58:33.499830+00:00",
+      "identity": "same bytes"
+    }
+  },
+  {
+    "source": "research/priority-frontier/eulerian/check_effective_inner_ranks.py",
+    "git": {
+      "first_commit": "d4e285b1e91d50e0053f5ce2e136089987b71928",
+      "author_time": "2026-11-29T00:54:31+08:00",
+      "sha256": "33f8a534aa3baadd17f070abc13d5d9a66faad0dda17064ca6a965fd2c5e043b"
+    },
+    "local": {
+      "sha256": "33f8a534aa3baadd17f070abc13d5d9a66faad0dda17064ca6a965fd2c5e043b",
+      "mtime_utc": "2026-11-28T16:46:48.166938+00:00",
+      "identity": "same bytes"
+    }
+  },
+  {
+    "source": "research/priority-frontier/eulerian/check_effective_outer_ranks.py",
+    "git": {
+      "first_commit": "f1dd3e204158b5d134ad33cac440ca94b8102185",
+      "author_time": "2026-11-29T00:26:17+08:00",
+      "sha256": "bc7a228c9b4cde94ad7bb2df950f9423d5f0de562db07ddfaa005c0adad5b7ae"
+    },
+    "local": {
+      "sha256": "bc7a228c9b4cde94ad7bb2df950f9423d5f0de562db07ddfaa005c0adad5b7ae",
+      "mtime_utc": "2026-11-28T16:17:48.165938+00:00",
+      "identity": "same bytes"
+    }
+  },
+  {
+    "source": "research/priority-frontier/eulerian/check_factorial_symbol.py",
+    "git": {
+      "first_commit": "6610e747a43de20e176d00f45fbb29aa5e1e8216",
+      "author_time": "2026-11-28T23:22:42+08:00",
+      "sha256": "68909662f1ee8b7894f9ac3b06235a3c84911b66e2f295f4ea862ff9c3d037d0"
+    },
+    "local": {
+      "sha256": "68909662f1ee8b7894f9ac3b06235a3c84911b66e2f295f4ea862ff9c3d037d0",
+      "mtime_utc": "2026-11-28T14:40:03.983747+00:00",
+      "identity": "same bytes"
+    }
+  },
+  {
+    "source": "research/priority-frontier/eulerian/check_graeffe_rows.py",
+    "git": {
+      "first_commit": "bd9267e5abcefbccdd4c1989f48e1274c6c2e985",
+      "author_time": "2026-11-29T01:57:20+08:00",
+      "sha256": "bed983805b10c510de4d4f08786234444e5eaed1f7c2856de16a2d2842edc8ba"
+    },
+    "local": {
+      "sha256": "bed983805b10c510de4d4f08786234444e5eaed1f7c2856de16a2d2842edc8ba",
+      "mtime_utc": "2026-11-28T17:45:22.543608+00:00",
+      "identity": "same bytes"
+    }
+  },
+  {
+    "source": "research/priority-frontier/eulerian/check_paired_edge.py",
+    "git": {
+      "first_commit": "86f2e373355f185fc904a46e2490177c477fd35c",
+      "author_time": "2026-11-28T23:22:37+08:00",
+      "sha256": "5950c9788a25e4acf8c0957b053f15835bef0e423e402154d99aea5b683244c2"
+    },
+    "local": {
+      "sha256": "5950c9788a25e4acf8c0957b053f15835bef0e423e402154d99aea5b683244c2",
+      "mtime_utc": "2026-11-28T13:29:32.933326+00:00",
+      "identity": "same bytes"
+    }
+  },
+  {
+    "source": "research/priority-frontier/eulerian/check_positive_disk_geometry.py",
+    "git": {
+      "first_commit": "571ef742b5c52ebc061eae89bb850b4ed37a90f6",
+      "author_time": "2026-11-29T01:27:02+08:00",
+      "sha256": "20193915ef249efbb57fdf68cb64b03db257515d4915a6a1a3971855fee4165c"
+    },
+    "local": {
+      "sha256": "20193915ef249efbb57fdf68cb64b03db257515d4915a6a1a3971855fee4165c",
+      "mtime_utc": "2026-11-28T17:21:45.151279+00:00",
+      "identity": "same bytes"
+    }
+  },
+  {
+    "source": "research/priority-frontier/eulerian/check_reciprocal_obstruction.py",
+    "git": {
+      "first_commit": "ea76b470104748839a4e10a8c8bd5bf2df6bbb69",
+      "author_time": "2026-11-28T23:22:46+08:00",
+      "sha256": "82310a9e77733a3dc76e6a1108b64a5c3fd855506db96434a1b2e0674700106d"
+    },
+    "local": {
+      "sha256": "82310a9e77733a3dc76e6a1108b64a5c3fd855506db96434a1b2e0674700106d",
+      "mtime_utc": "2026-11-28T15:58:14.690153+00:00",
+      "identity": "same bytes"
+    }
+  },
+  {
+    "source": "research/priority-frontier/eulerian/cube_root_transition.md",
+    "git": {
+      "first_commit": "3e7d7d3b2296c215d87b892782ccc7895ba9e528",
+      "author_time": "2026-11-28T23:23:06+08:00",
+      "sha256": "068d3988ed3e4eabdcd7548fd27de768a7b29042571516a517ec47cbcc67069a"
+    },
+    "local": {
+      "sha256": "068d3988ed3e4eabdcd7548fd27de768a7b29042571516a517ec47cbcc67069a",
+      "mtime_utc": "2026-11-28T14:20:30.385517+00:00",
+      "identity": "same bytes"
+    },
+    "title": "Eventual real-rootedness of the ordinary Eulerian square"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/density_one.md",
+    "git": {
+      "first_commit": "cde3ec827964f60f49157ecf60be4e1c033108d5",
+      "author_time": "2026-11-28T23:22:32+08:00",
+      "sha256": "f7e56ce22c5687f0d1d1ba4a222825064a855da4109a5d2cf2aaf7c3a6532f2a"
+    },
+    "local": {
+      "sha256": "f7e56ce22c5687f0d1d1ba4a222825064a855da4109a5d2cf2aaf7c3a6532f2a",
+      "mtime_utc": "2026-11-28T13:29:14.565082+00:00",
+      "identity": "same bytes"
+    },
+    "title": "A density-one theorem for zeros of the ordinary Eulerian matrix square"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/effective_growing_disk.md",
+    "git": {
+      "first_commit": "ac5bab1cca56eae88855037fdf06e2c2e35b5304",
+      "author_time": "2026-11-29T01:27:12+08:00",
+      "sha256": "bd0c814f9ebf6456932619a9c83372041825334a510d06cff5af2ad463cad2d1"
+    },
+    "local": {
+      "sha256": "bd0c814f9ebf6456932619a9c83372041825334a510d06cff5af2ad463cad2d1",
+      "mtime_utc": "2026-11-28T17:25:10.288622+00:00",
+      "identity": "same bytes"
+    },
+    "title": "An effective growing disk and a density bound for genuine Eulerian-square roots"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/effective_inner_ranks.md",
+    "git": {
+      "first_commit": "d4e285b1e91d50e0053f5ce2e136089987b71928",
+      "author_time": "2026-11-29T00:54:31+08:00",
+      "sha256": "9a776429f6092c2b2e9b194c014f8d4c4395139cdcebca65b8c3b1a8cc4fa1d9"
+    },
+    "local": {
+      "sha256": "9a776429f6092c2b2e9b194c014f8d4c4395139cdcebca65b8c3b1a8cc4fa1d9",
+      "mtime_utc": "2026-11-28T16:26:24.140524+00:00",
+      "identity": "same bytes"
+    },
+    "title": "Effective interlacing of the smallest nonzero Eulerian-square roots"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/effective_outer_ranks.md",
+    "git": {
+      "first_commit": "f1dd3e204158b5d134ad33cac440ca94b8102185",
+      "author_time": "2026-11-29T00:26:17+08:00",
+      "sha256": "e1d15b42c85459e241997a139f0ae250be1645f2470278b3e7db4efcb9338dd1"
+    },
+    "local": {
+      "sha256": "e1d15b42c85459e241997a139f0ae250be1645f2470278b3e7db4efcb9338dd1",
+      "mtime_utc": "2026-11-28T16:19:06.203828+00:00",
+      "identity": "same bytes"
+    },
+    "title": "Effective interlacing thresholds for genuine outer ranks"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/effective_quarter_bulk.md",
+    "git": {
+      "first_commit": "341fa3af7ee101e4fdf2469fe5a7108df0633cd1",
+      "author_time": "2026-11-29T00:54:35+08:00",
+      "sha256": "56372fe7263b1266c0cbcf8d44373e7968db087576cff77fcc51faa4afa3af7f"
+    },
+    "local": {
+      "sha256": "83b0e1a08eeffebe5f068491a243ac06f0fed854785d122f62ecd3be9557de0f",
+      "mtime_utc": "2026-11-28T16:55:51.121349+00:00",
+      "identity": "local version"
+    },
+    "title": "A quarter of the ordinary-square roots in one fixed interval at every degree"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/effective_real_phase_counts.md",
+    "git": {
+      "first_commit": "0bebb5d18eb960121b55ad3dc71515dbca1f4827",
+      "author_time": "2026-11-29T01:51:02+08:00",
+      "sha256": "4699ce3cc253d59ca8185e14c47188316a1224f52dd26b5a4d34457ffee1c1ee"
+    },
+    "local": {
+      "sha256": "dd6c7471880be2bb3486c4ed0f52dd1af94348db58db061fe79cb75694162406",
+      "mtime_utc": "2026-11-28T17:55:34.008059+00:00",
+      "identity": "local version"
+    },
+    "title": "A square-root bound for the number of unresolved Eulerian-square roots"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/effective_square_root_exterior.md",
+    "git": {
+      "first_commit": "70ba8cb659d0ca5ec6ca156a1b45eda44ba40755",
+      "author_time": "2026-11-29T01:21:37+08:00",
+      "sha256": "e0fc9b89a61b911fc000dc89d5f276d54921ecc366a3068ac247b27ca5622769"
+    },
+    "local": {
+      "sha256": "e0fc9b89a61b911fc000dc89d5f276d54921ecc366a3068ac247b27ca5622769",
+      "mtime_utc": "2026-11-28T17:15:26.056951+00:00",
+      "identity": "same bytes"
+    },
+    "title": "An exterior disk bound with no starting degree for the Eulerian square"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/eventual_row_interlacing.md",
+    "git": {
+      "first_commit": "cc0f1de3589fc78e12d24f9df5e62a14aeaa99e8",
+      "author_time": "2026-11-29T00:10:52+08:00",
+      "sha256": "1d8b1410a249aeb4302ed72d7b93a94545318e4e3f2f105d3e3ff6ad17e03822"
+    },
+    "local": {
+      "sha256": "1d8b1410a249aeb4302ed72d7b93a94545318e4e3f2f105d3e3ff6ad17e03822",
+      "mtime_utc": "2026-11-28T16:08:40.564934+00:00",
+      "identity": "same bytes"
+    },
+    "title": "Eventual strict interlacing of consecutive ordinary Eulerian square rows"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/explicit_eventual_cutoff.md",
+    "git": {
+      "first_commit": "379c9c66c9516e2212d805080f5510a3ba0b04b5",
+      "author_time": "2026-11-29T01:51:07+08:00",
+      "sha256": "1b0f84d59b0e496cd549fd8a79fecb1aa48ab6b515172cb51f23e81782ad26c5"
+    },
+    "local": {
+      "sha256": "1b0f84d59b0e496cd549fd8a79fecb1aa48ab6b515172cb51f23e81782ad26c5",
+      "mtime_utc": "2026-11-28T17:42:44.001048+00:00",
+      "identity": "same bytes"
+    },
+    "title": "A numerical upper cutoff for the ordinary Eulerian-square conjecture"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/exterior.md",
+    "git": {
+      "first_commit": "1d31b3da149f81b2d55fafab0033fc952497c3a0",
+      "author_time": "2026-11-28T23:22:56+08:00",
+      "sha256": "b756a8f3845e5500d16ff716122f49e73540c262b9fa18972ba89ee7b843d90c"
+    },
+    "local": {
+      "sha256": "b756a8f3845e5500d16ff716122f49e73540c262b9fa18972ba89ee7b843d90c",
+      "mtime_utc": "2026-11-28T13:46:11.782168+00:00",
+      "identity": "same bytes"
+    },
+    "title": "The exterior zeros of the ordinary Eulerian square"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/factorial_symbol.md",
+    "git": {
+      "first_commit": "6610e747a43de20e176d00f45fbb29aa5e1e8216",
+      "author_time": "2026-11-28T23:22:42+08:00",
+      "sha256": "ef2b50541a42baa2e363adfaa454a4de779bfd29f70b368ec6612df46ef99abe"
+    },
+    "local": {
+      "sha256": "ef2b50541a42baa2e363adfaa454a4de779bfd29f70b368ec6612df46ef99abe",
+      "mtime_utc": "2026-11-28T14:50:59.779027+00:00",
+      "identity": "same bytes"
+    },
+    "title": "Rising-factorial Eulerian rows and local spacing in the ordinary square"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/finite_graeffe_interlacing.md",
+    "git": {
+      "first_commit": "bd9267e5abcefbccdd4c1989f48e1274c6c2e985",
+      "author_time": "2026-11-29T01:57:20+08:00",
+      "sha256": "64d5308598a331a6b8f612510f61e3bbc6b9435be9c7561e09dc0287e4322cb2"
+    },
+    "local": {
+      "sha256": "64d5308598a331a6b8f612510f61e3bbc6b9435be9c7561e09dc0287e4322cb2",
+      "mtime_utc": "2026-11-28T17:57:08.631844+00:00",
+      "identity": "same bytes"
+    },
+    "title": "Joint finite root certificates for Eulerian-square rows by Graeffe iteration"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/left_disk.md",
+    "git": {
+      "first_commit": "8ffbc07d5d3265d422d041ebaaeba1cdce1c4726",
+      "author_time": "2026-11-28T23:22:51+08:00",
+      "sha256": "c4a95ed0e1489053bbfb2718a7690a901bf6d7bdb3458509c7720e2c79982726"
+    },
+    "local": {
+      "sha256": "c4a95ed0e1489053bbfb2718a7690a901bf6d7bdb3458509c7720e2c79982726",
+      "mtime_utc": "2026-11-28T13:40:10.430026+00:00",
+      "identity": "same bytes"
+    },
+    "title": "Every zero in a fixed disk is eventually real"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/left_row_interlacing.md",
+    "git": {
+      "first_commit": "a06764df994cf7f879be16bb7cbc7d574026b6a3",
+      "author_time": "2026-11-29T00:06:11+08:00",
+      "sha256": "e82fa145750feb2aa47c94cfed1b6ca1bef35ec6bd5c9bb9c2dccef97f01ad05"
+    },
+    "local": {
+      "sha256": "e82fa145750feb2aa47c94cfed1b6ca1bef35ec6bd5c9bb9c2dccef97f01ad05",
+      "mtime_utc": "2026-11-28T16:01:37.874089+00:00",
+      "identity": "same bytes"
+    },
+    "title": "Every sufficiently large Eulerian square row interlaces its successor up to any fixed modulus"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/long_insertion_obstruction.md",
+    "git": {
+      "first_commit": "0e5146933eaaf81a4336dc8f68f057dd167dc1f9",
+      "author_time": "2026-11-29T00:06:01+08:00",
+      "sha256": "180f8c19a4664a64a17bfc8a507ccc150b58298eee651022ef2f803cfb8434f3"
+    },
+    "local": {
+      "sha256": "180f8c19a4664a64a17bfc8a507ccc150b58298eee651022ef2f803cfb8434f3",
+      "mtime_utc": "2026-11-28T15:58:22.248559+00:00",
+      "identity": "same bytes"
+    },
+    "title": "A real-rooted input can follow all but a sublinear number of Eulerian rows before its transform loses log-concavity"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/matched_edge_obstruction.md",
+    "git": {
+      "first_commit": "449ca50553b239f87086a8b26c029e377155753f",
+      "author_time": "2026-11-29T00:05:56+08:00",
+      "sha256": "406122d701896974fc106df6bc7fd0fef0fbf95db6bf8d4924ba402eed29d779"
+    },
+    "local": {
+      "sha256": "406122d701896974fc106df6bc7fd0fef0fbf95db6bf8d4924ba402eed29d779",
+      "mtime_utc": "2026-11-28T15:40:22.858731+00:00",
+      "identity": "same bytes"
+    },
+    "title": "Reciprocal counterexamples matching arbitrarily many true Eulerian coefficients"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/paired_edge.md",
+    "git": {
+      "first_commit": "86f2e373355f185fc904a46e2490177c477fd35c",
+      "author_time": "2026-11-28T23:22:37+08:00",
+      "sha256": "33fa8441f7f0f8ceddfc1f8dedb7bc61d1ad2aa112a11685b3be344f1ab61a4c"
+    },
+    "local": {
+      "sha256": "33fa8441f7f0f8ceddfc1f8dedb7bc61d1ad2aa112a11685b3be344f1ab61a4c",
+      "mtime_utc": "2026-11-28T13:33:46.027395+00:00",
+      "identity": "same bytes"
+    },
+    "title": "Paired extreme roots of the ordinary Eulerian square"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/positive_middle.md",
+    "git": {
+      "first_commit": "6bc8fff2aca5a71fe82cc7f82a861411a0599920",
+      "author_time": "2026-11-28T23:23:00+08:00",
+      "sha256": "e7af341c537fe860a8f6e9cfe3bae63a351b0876de78fd344cc03188e79ad99c"
+    },
+    "local": {
+      "sha256": "e7af341c537fe860a8f6e9cfe3bae63a351b0876de78fd344cc03188e79ad99c",
+      "mtime_utc": "2026-11-28T14:17:33.580390+00:00",
+      "identity": "same bytes"
+    },
+    "title": "The positive logarithmic transition by factorial-row variance"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/real_phase_theta_wronskian.md",
+    "local": {
+      "sha256": "3f22601c2ec179ac912c9fd68b9c98ab893482be8aa924987b8f076575741faa",
+      "mtime_utc": "2026-11-28T18:01:39.357409+00:00",
+      "identity": "local only"
+    },
+    "title": "Integer phase tests throughout the square-root transition"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/reciprocal_obstruction.md",
+    "git": {
+      "first_commit": "ea76b470104748839a4e10a8c8bd5bf2df6bbb69",
+      "author_time": "2026-11-28T23:22:46+08:00",
+      "sha256": "9dc2fa8780706b7db2eb4fe4525e8bf57edd311a014957b14216678000cb9827"
+    },
+    "local": {
+      "sha256": "9dc2fa8780706b7db2eb4fe4525e8bf57edd311a014957b14216678000cb9827",
+      "mtime_utc": "2026-11-28T14:59:15.807105+00:00",
+      "identity": "same bytes"
+    },
+    "title": "A reciprocal counterexample and the first two roots in every row"
+  },
+  {
+    "source": "research/priority-frontier/eulerian/right_row_interlacing.md",
+    "git": {
+      "first_commit": "0ed98910f802a9cd4f417a6ba4cbe06cd05b2d34",
+      "author_time": "2026-11-29T00:07:39+08:00",
+      "sha256": "d435ceb056763ff2b0e5d35206a3224140c923f48a21b7818fb060e9a44273d1"
+    },
+    "local": {
+      "sha256": "d435ceb056763ff2b0e5d35206a3224140c923f48a21b7818fb060e9a44273d1",
+      "mtime_utc": "2026-11-28T16:06:10.194709+00:00",
+      "identity": "same bytes"
+    },
+    "title": "Strict cross-row interlacing through the positive square-root scale"
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_0001/answer.md",
+    "local": {
+      "sha256": "ffe636a44b774c170b69b99322c48b27b2691d12e99cdc457eb318b57f5f8b90",
+      "mtime_utc": "2026-11-30T10:17:11.533394+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_0001/response.json",
+    "local": {
+      "sha256": "614dfbefdcd8368679ca70e51928db10152c7c4eccc757aeb4cf37564ccafd59",
+      "mtime_utc": "2026-11-30T10:17:11.532576+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_0001/request.json",
+    "local": {
+      "sha256": "46d99eb4b94ca328ad353a439881c6591807e71998c213000d5e8be443fc2f79",
+      "mtime_utc": "2026-11-30T10:02:02.202075+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_0001/handoff.json",
+    "local": {
+      "sha256": "93eba2c5612f1f626f7d6b7a59cfa9dc11a1e779d40cf40f8f646e5470d61b3c",
+      "mtime_utc": "2026-11-30T10:17:12.132382+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_0001/accounting.json",
+    "local": {
+      "sha256": "828d38859874c4e943f55c9cffa023017df209db5b97cf385c6754a67de0668b",
+      "mtime_utc": "2026-11-30T10:17:11.533572+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_0001/input_count.json",
+    "local": {
+      "sha256": "8cad6f28f123c471b8fd1be71d0c2260114f052b0fb0999958386516aff21e47",
+      "mtime_utc": "2026-11-30T10:02:02.202434+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_321d3f70f790b7/answer.md",
+    "local": {
+      "sha256": "04e380c6227550444a7f3db5c1d942bdba9a8c790599feb8248ab51e574ff810",
+      "mtime_utc": "2026-11-30T11:13:01.982785+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_321d3f70f790b7/response.json",
+    "local": {
+      "sha256": "1c90c31093ca7a84530e185965941472dc2ceed45744e160f78fd7d452fbb638",
+      "mtime_utc": "2026-11-30T11:13:01.981273+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_321d3f70f790b7/request.json",
+    "local": {
+      "sha256": "29975e5655d12166705a7490c769554e4723659a1e979f04e8ada86fc93102b6",
+      "mtime_utc": "2026-11-30T11:02:03.113562+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_321d3f70f790b7/handoff.json",
+    "local": {
+      "sha256": "920459f90b3a9bbcffe096aaa8a097ca4bcb967179bca1484f12b7bbf7099550",
+      "mtime_utc": "2026-11-30T11:13:02.507805+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_321d3f70f790b7/accounting.json",
+    "local": {
+      "sha256": "c5035fe5342fa996fb630f41d8c3aab099d67afdc5531276ba3af08fd9886491",
+      "mtime_utc": "2026-11-30T11:13:01.983108+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_321d3f70f790b7/input_count.json",
+    "local": {
+      "sha256": "6c89051ec6c933d7a409a5ab7f69c9d8f458330e8a1fa316ddbc41c9f7780b14",
+      "mtime_utc": "2026-11-30T11:02:03.114249+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_fdfee69d450b9e/answer.md",
+    "local": {
+      "sha256": "3917f2dcadb290a654f487d938fa40616ffb0f9d960d476c306408fa9ed0ff2e",
+      "mtime_utc": "2026-11-30T11:00:50.693938+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_fdfee69d450b9e/response.json",
+    "local": {
+      "sha256": "bd8ba8ffc7acb15f72ba5fce35eea2eac7a2ddd00373ee7aefb736fb886aa77a",
+      "mtime_utc": "2026-11-30T11:00:50.692205+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_fdfee69d450b9e/request.json",
+    "local": {
+      "sha256": "7dc59e96f69398c7605946f730a49b06e875abaaaf808a8d20b346daf91ceb8d",
+      "mtime_utc": "2026-11-30T10:46:37.272427+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_fdfee69d450b9e/handoff.json",
+    "local": {
+      "sha256": "e416f016741fa68aec4f0c9583e09b0992e8c004cbfb8cea8bed2acb604564c8",
+      "mtime_utc": "2026-11-30T11:00:51.146315+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_fdfee69d450b9e/accounting.json",
+    "local": {
+      "sha256": "5b8d4b6e23cdecd7a863610cd32ea8eda22e53c58220ef90c0efbd5b891e4fce",
+      "mtime_utc": "2026-11-30T11:00:50.694381+00:00"
+    }
+  },
+  {
+    "source": "package1/api_runs/phase5_eulerian_fdfee69d450b9e/input_count.json",
+    "local": {
+      "sha256": "af88051fc2cce7775fa7d7cc138c4db6954e2a77ab77fb0efeef23f3aa563779",
+      "mtime_utc": "2026-11-30T10:46:37.292056+00:00"
+    }
+  },
+  {
+    "source": "research/phase-six/notes/eulerian-square.md",
+    "sha256": "026d90c4c1a7cbff8c121e0d8bc744bf9566134548bc286c59a82145b0b4cce2"
+  },
+  {
+    "source": "publication/main/research/phase-six/notes/eulerian-square.md",
+    "sha256": "906e256e3e8f9903a35451fec3299624444582201e07648ade5d671a98d4a3fb"
+  }
+]

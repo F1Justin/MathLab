@@ -1,0 +1,180 @@
+\documentclass[11pt]{article}
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newcommand{\E}{\mathrm E}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\Ima}{\operatorname{Im}}
+\newcommand{\src}[2]{\href{https://github.com/F1Justin/MathLab/blob/8dc9ab6/research/priority-frontier/eulerian/#1.md}{#2}}
+\title{Zeros of the ordinary Eulerian matrix square}
+\author{Chengyi Fang \\ \small MathLab technical report}
+\date{9 December 2026}
+\hypersetup{pdftitle={Zeros of the ordinary Eulerian matrix square},pdfauthor={Chengyi Fang}}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the ordinary square of the shifted Eulerian triangle, the existing disk and exterior estimates join the relative two-index transition estimate at \(\log n\ge1200\). This gives simple real zeros for every row above that explicit threshold. Exact certificates cover degrees through \(1040\). We collect the proof of the joined cutoff, the eventual directed interlacing theorem, and the integer-phase isolation grid. We give proofs of the factorial-weighted row factorization and the log-Cauchy limit for all fixed ordinary matrix powers.
+\end{abstract}
+
+\section{The effective cutoff}
+
+Let \(\E(n,k)\) count permutations of \(n\) letters with \(k\) descents. Set \(A(n,j)=\E(n,j-1)\), with \(A(0,0)=1\) and zero outside the usual support. Write
+\[
+    A_j(x)=\sum_{k=1}^j A(j,k)x^k,\qquad
+    H_n(x)=\sum_{j=1}^n \E(n,j-1)A_j(x),\quad n\ge1 .
+\]
+Thus \(H_n\) is row \(n\) of the ordinary triangular matrix product \(A^2\). It is monic of degree \(n\), and its linear coefficient is \(n!\), so zero is a simple root. All its coefficients of positive degree are positive. Mao and Wang asked for real-rootedness of every row and reported a check of the first 30 rows \cite{mao}. The TruReturing records certify individual rows 31--33 \cite{omega}. The Wang--Yang question addressed by Davis concerns determinants of submatrices of the reindexed matrix \([A(n+k,k)]_{n,k\ge1}\) \cite{davis}.
+
+\begin{theorem}\label{cutoff}
+For every integer \(n\) with \(\log n\ge1200\), the polynomial \(H_n\) has \(n\) simple real roots. Besides zero, every root is strictly negative.
+\end{theorem}
+
+The proof uses three regions, with natural logarithms. The proof sources fix the uniformity and hypotheses of each estimate.
+
+\begin{enumerate}
+\item The \src{effective_real_phase_counts}{square-root disk proof} applies for every \(n\ge10^8\) and gives simple real zeros in \(|x|\le \exp(\sqrt n/50-1)\).
+\item Sections 1.1--1.3 of the archived phase-five annular proof apply for \(\log n\ge1200\) and give simple negative zeros for \(\sqrt n/51\le\log|x|\le100\sqrt n\). A separate derivation of its relative remainder estimate accompanies this report.
+\item The \src{effective_square_root_exterior}{exterior theorem} applies for every positive degree and gives simple negative zeros for \(\log|x|\ge100\sqrt n\).
+\end{enumerate}
+For \(\log n\ge1200\), we have \(n\ge10^8\) and \(\sqrt n\ge2550\), so \(\sqrt n/50-1\ge\sqrt n/51\). Every nonzero zero lies in the union of the three proved regions. Positivity of the nonzero coefficients excludes any positive zero and the coefficient of \(x\) accounts for zero. The \src{explicit_eventual_cutoff}{earlier explicit estimate} used \(\log n\ge2{,}000{,}000\) for the transition comparison. The archived attempt to replace the endpoint estimates at the lower cutoff ended during a collision analysis. The endpoint estimates already available have starting degrees below the improved annular threshold.
+
+At every degree \(n\ge1\), all roots in \(|x|\le1\), and in fact in
+\[
+ |x|\le \max\{10,e^{-1}n^{1/10000}\},
+\]
+are simple and real by the \src{all_rows_unit_disk}{unit-disk}, \src{all_rows_radius_ten}{radius-ten} and \src{effective_growing_disk}{growing-disk} arguments. For \(n\ge10^8\) the square-root disk proof counts at least \(n-500\sqrt n\) simple negative zeros below \(\exp(\sqrt n/50)\). The exterior theorem counts at least \(\max(0,\lfloor\sqrt n/100\rfloor-5)\) simple negative zeros beyond its boundary with that boundary included. Thus the effective endpoint statements still constrain the roots in the degree interval where whole-row certification is open.
+
+\subsection{The relative estimate and its use}
+
+For \(R_n(w)=w^nH_n(1/w)\), Eulerian symmetry gives
+\begin{equation}\label{double}
+ R_n(w)=\sum_{\substack{A,B\ge1\\ A+B\le n+1}}\E(n,A-1)\E(n-A+1,B-1)w^{A+B-2}.
+\end{equation}
+Here \(A,B\) inside the sum are integer indices. In the original double sum set \(A=n-j+1\), \(B=j-k+1\). The Worpitzky identity gives \(0\le(d+1)^m-\E(m,d)\le(m+1)d^m\). Indeed, after subtracting the term of index \(d\), compare each remaining binomial weight in the expansion of \((d+1)^m\) to its counterpart in \(d^m\); the ratio is at most \(m+1\). The case \(d=0\) holds directly.
+
+For \(T=\log|x|\) in the annulus, set \(s=n/T\) and let \((P,Q)\) maximize \(W(A,B)=A^nB^{n-A+1}e^{-T(A+B-2)}\) on the integer triangle. Backward steps of the individual coordinate ratios give \(P,Q\le s+1\), and the feasible forward steps give \(P+1\ge n/(T+\log Q)\), \(Q+1\ge(n-P+1)/T\). Since \(\sqrt n/100\le s\le51\sqrt n\) at \(\log n\ge1200\), this implies \(0.99s<P,Q<1.01s\) and \(\min(P,Q)>e^{590}\). Put \(w=-e^{-T+y}\) and \(F(y)=R_n(w)/(W(P,Q)(-e^y)^{P+Q-2})\). The scalar alternating sums \(U(y),V(y)\) are each
+\[
+       \sum_{k\ge1-p}(-1)^k(1+k/p)^m e^{(-L+y)k}
+\]
+with triples \((p,m,L)=(P,n,T+\log Q)\), \((Q,n-P+1,T)\), respectively. Centering the powers leaves the mixed factor \((1+j/Q)^{-i}\) at offsets \(i,j\). The separately reviewed estimate is
+\[
+ |F-UV+Q^{-1}U'V'|\le(e^{70}+1)Q^{-2} S_U(\Ima y)S_V(\Ima y),
+                      \qquad|\Rea y|\le2\cdot10^{-6},
+\]
+where the scalar envelope \(S_d(b)\) equals \(\sqrt{2\pi/d}\exp[-\operatorname{dist}(b,\pi+2\pi\mathbb Z)^2/(2d)]\) for \(d=m/p^2\le1\), and equals 1 otherwise. To achieve this scale the expansion of the mixed term is retained through degree 255. The separated terms are derivatives of alternating scalar sums. The omitted Taylor tail and the remote weight are much smaller than \(Q^{-2}S_U S_V\); a first-order absolute remainder fails at the required scale.
+
+The scalar-to-theta estimates place a proposed root on \(\Rea y=0\) near a simple real scalar zero. If only one scalar zero is nearby, a conjugation-invariant circle gives count one. Otherwise the product comparison gives count two. On the real segment through the latter circle, multiply by the product of the two derivative signs. The endpoint values are positive. At the midpoint of the scalar zeros the signed product is nonpositive, and the term \(-Q^{-1}U'V'\) is strictly negative and dominates the relative remainder. Two distinct real crossings exhaust the complex count and prove simplicity.
+
+\subsection{Finite checks and the remaining degree interval}
+
+The \src{finite_graeffe_interlacing}{Graeffe verification} covers real-rootedness and strict adjacent interlacing after division by the common factor \(x\) through degree \(1040\). The Phase Six record reports a replay with Python-FLINT 0.9.0. For \(P(z)=E(z^2)+zO(z^2)\), the map \(E(-z)^2+zO(-z)^2=P(\sqrt{-z})P(-\sqrt{-z})\) replaces each root \(z_0\) by \(-z_0^2\). After enough iterations the positive coefficients \(c_i\) in the finite check satisfy \(c_i^2>2^{24}c_{i-1}c_{i+1}\). At negative arguments of magnitude \(r_i(1\pm7/2^{24})\), \(r_i=c_{i-1}/c_i\), the two central terms dominate the geometric tails and have opposite signs. The resulting disjoint intervals give as many different root moduli as the degree. A nonreal conjugate pair or a repeated real root would give a repeated modulus. Dividing logarithms of the brackets by \(2^a\) after \(a\) iterations certifies the interlacing. In degrees \(1,\ldots,33\), the independent Worpitzky--Sturm replay verifies simple negative nonzero roots, \eqref{double}, and strict adjacent interlacing. The interval \(1041\le n<\lceil e^{1200}\rceil\) remains outside the full-row certification.
+
+\section{Factorial weighting and the pole representation}
+
+\begin{theorem}\label{factorial}
+For \(a>0\) the polynomial \(S_{n,a}(z)=\sum_{j=1}^n(a)_j\E(n,j-1)z^j\) has a simple zero at zero and \(n-1\) simple negative roots. The same holds with multipliers \((j-1)!\). For \(n\ge2\), the reciprocal inverse-binomial row \(\sum_{k=0}^{n-1}\E(n,k)z^k/\binom{n-1}{k}\) has negative roots. All are simple except for a double root at \(-1\) when \(n\) is odd. When \(n\) is even, \(-1\) is a simple root.
+\end{theorem}
+
+\begin{proof}
+Let \(\vartheta=z\,d/dz\). The Eulerian recurrence gives
+\[
+         T_{n,a}=\vartheta+z(\vartheta+a)(n+1-\vartheta),
+           \qquad S_{n+1,a}=T_{n,a}S_{n,a}.
+\]
+Its degree-\(n\) algebraic symbol divided by \(z(z+w)^{n-1}\) is
+\[
+ n+(n+a)z+a(n+1)w+n(n-1)zw/(z+w).
+\]
+For \(\Ima z,\Ima w>0\) the last harmonic expression lies in the upper half-plane. The symbol is stable even at \(a=0\). The finite-degree symbol theorem of Borcea and Br\"and\'en \cite{bb} gives real-root preservation. For \(a=0\), use the coefficientwise limit \(S_{n,a}/a\).
+
+If the input polynomial has only simple real roots, sufficiently small real perturbations by every degree-\(\le n\) polynomial preserve real-rootedness. A multiple root of the image must therefore be a common zero of the operator's range. Otherwise the local equation obtained by dividing by the nonzero perturbation has at most one real solution near an odd-order zero, or no real solution for one sign near an even-order zero, whereas the complex count equals its order. For \(a>0\), \(T_{n,a}1=a(n+1)z\) excludes all nonzero common zeros. For \(a=0,\ n\ge2\), the images \(z(1+nz)\), \(2z^2(1+(n-1)z)\) of \(z,z^2\) have no common nonzero zero. The initial limiting rows are \(z,z+z^2\); their linear coefficients and the recurrence prove simplicity at zero and complete the induction.
+
+For the inverse-binomial claim multiply by \((n-1)!\), obtaining \(B_n(z)=\sum_k k!(n-1-k)!\E(n,k)z^k\). The recurrence gives
+\[
+        B_{n+1}=(1+z)(\vartheta+1)(n-\vartheta)B_n,\qquad B_1=1.
+\]
+The two commuting operators are differentiation of \(zB_n\) and its degree-\((n-1)\) reciprocal conjugate. By Rolle's theorem each takes negative roots of multiplicity at most two to simple negative roots. The intermediate polynomial is reciprocal of degree \(n-1\), since \((k+1)(n-k)\) is invariant under \(k\mapsto n-1-k\). The multiplicity at \(-1\) of a reciprocal polynomial has the same parity as its degree. Multiplication by \(1+z\) therefore gives the asserted multiplicities.
+\end{proof}
+
+The same symbol proof in the \src{factorial_symbol}{factorial-row note} treats the two-sided weights \((p)_k(q)_{n-1-k}\) for \(p,q\ge1\), with simple roots except for the stated \(p=q=1\) boundary. The square kernel is \(G_n(z)=zS_{n,1}(z)=n!\prod_{\ell=1}^{n+1}(z+\lambda_\ell)\), with \(\lambda_\ell\ge0\) and exactly two zero shifts. Put \(z_\ell(t)=-(1+e^t)/(t+(2\ell+1)\pi\ii)\) for real \(t\). Differentiating the partial fractions of \((1-e^s)^{-1}\) \(j\) times and multiplying by \((1-e^s)^{j+1}\) yields
+\[
+              A_j(-e^t)=j!\sum_{\ell\in\mathbb Z}z_\ell(t)^{j+1},
+              \qquad H_n(-e^t)=\sum_{\ell\in\mathbb Z}G_n(z_\ell(t)).
+\]
+The leading two poles are conjugate.
+
+
+\section{The log-Cauchy law for all fixed powers}
+
+\begin{theorem}\label{density}
+For each fixed integer \(p\ge2\), let \(N_{n,p}(a,b)\) count the distinct negative roots of row \(n\) of \(A^p\) with \(\log|x|\in(a,b)\). For every bounded open interval,
+\[
+ N_{n,p}(a,b)/n\longrightarrow\int_a^b\frac{dt}{\pi^2+t^2}.
+\]
+Counting multiplicities gives the same limit. The deficit after counting each distinct negative root once is \(O_p(n(\log\log n/\log n)^{1/3})\).
+\end{theorem}
+
+\begin{proof}
+Set \(m=\lceil(p+2)n\log\log n/\log n\rceil\), \(J=n-m\), \(c_j=(A^{p-1})_{n,j}j!\), and \(P(z)=\sum_{j\ge J}c_jz^{j-J}\), \(S=P(1)\). The discarded sum is at most \(n^{p-1}(n!)^{p-1}(n-m)!\). Choose \(h=\lfloor n/(3\log n)\rfloor\) and one path with indices \(n,n-h,\ldots,n-(p-1)h\), all retained. Eulerian symmetry and the preceding Worpitzky bound give a factor at least \((h+1)^{n-ah}/2\) on each step from \(n-ah\), since \((n+1)e^{-(n-ah)/(h+1)}=o(1)\). Stirling's bounds give
+\[
+ \log S\ge pn\log n-(p-1)n\log\log n-O_p(n),\qquad
+ \log\sum_{j<J}c_j\le pn\log n-m\log n+O_p(n).
+\]
+The discarded-to-retained ratio is \(\exp(-(3+o(1))n\log\log n)\).
+
+Write \(z=z_0(t)\), \(r=|z|\), \(\theta=\arg z=\pi/2+\arctan(t/\pi)\). Work on \(|t|\le B=\varepsilon(n/m)^{1/3}\), with fixed small \(\varepsilon>0\). Other moduli outside the conjugate pair are at most \(r\exp(-c/B^2)\) and their squared ratios sum to \(O(B^2)\) by the pole denominators. Also \(c'/B\le r\le C e^B\). After division by \(Sr^{J+1}\), the terms on other poles for \(j\ge J\) cost at most \(O(B^2)\exp(O(Bm)-c(J-1)/B^2)\). The discarded degrees cost at most their normalized sum times \(O(B^2)\exp(n\log(CB))\). Thus the row at \(-e^t\) is \(2\Rea[z^{J+1}P(z)]\) plus error at most \(Sr^{J+1}\exp(-c_0n/B^2)\), by choosing \(\varepsilon\) small.
+
+Factor \(P(z)/S=\prod_{\lambda}(z-\lambda)/(1-\lambda)\). For each root with \(|\lambda|\le 2+2\max r\), take the angle \(\theta_\lambda\) of a nearest point on the closed arc. The inequality \(|z(\theta)-z(\psi)|\ge c''|\theta-\psi|/B\) follows from the polar-coordinate squared distance and the lower bound on \(r\). The triangle inequality then gives
+\[
+ \frac{|P(z)|}{S}\ge\exp(-C_0Bm)
+        \prod_{\lambda:\,|\lambda|\le2+2\max r}
+                      \frac{|\theta-\theta_\lambda|}{\pi}.
+\]
+The far roots each cost only a fixed factor. Delete the set on which the product is below \(\exp(-c_0n/(2B^2))\). It has \(O(m+1)\) components by squaring the product, and angular length \(O(mB^2/n)\) since each \(-\log(|\theta-\theta_\lambda|/\pi)\) has bounded integral on \([0,\pi]\). On the remainder the leading amplitude dominates the error.
+
+A straight line meets \(z(t)\) at most four times: after multiplication by \(t^2+\pi^2\) its equation is a quadratic plus an affine polynomial times \(e^t\), and Rolle's theorem applies to the third derivative. Counting intersections with rays thus bounds the variation of each \(\arg(z-\lambda)\) over the retained intervals by \(8\pi\), and that of \(\arg P(z)\) by \(O(m)\). On each retained interval sample successive integer multiples of \(\pi\) of the phase \((J+1)\theta+\arg P(z)\), using first hits. The alternating signs count at least the phase increment divided by \(\pi\) less two for endpoints. The total deficit is \(O(n/B+mB^2+m)=O(n^{2/3}m^{1/3})\), since the full angular span misses at most \(O(1/B)\). On a fixed interval the same lower bound gives \(n(\theta(b)-\theta(a))/\pi-o(n)\). Apply it to the complementary intervals, then use the degree bound and let the ends tend to infinity to obtain the upper limit. The density is \(\theta'(t)/\pi\). The degree bound handles the assertion with multiplicities.
+\end{proof}
+
+For the square, the \src{factorial_symbol}{compact spacing proof} uses the phase \(\Phi_n(t)=\sum_\ell\arg(z_0(t)+\lambda_\ell)\), increasing from zero to \((n+1)\pi\). On each fixed compact interval, the degree deficit under radial tilt is \(\sum_\ell\lambda_\ell/(r+\lambda_\ell)=O(n\log\log n/\log n)\) by factorial concentration. Differentiation of the factors gives \(\Phi_n'(t)=(n+1)\pi/(t^2+\pi^2)+O(n\log\log n/\log n)\). The leading pole product has modulus at least \(\exp(-O(n\log\log n/\log n))G_n(r)\), and all other poles outside the leading pair contribute exponentially small relative errors, including their first derivatives. The normalized real value is \(\cos\Phi_n(t)\) with exponentially small \(C^1\) error. Every half-integer phase gives a unique simple zero at distance \(O(e^{-cn}/n)\) from its phase point. Consecutive bulk log-gaps are \((\pi^2+t^2)(1+O(\log\log n/\log n))/n\). The log-Cauchy law for a single Eulerian row is classical \cite{melotti}.
+
+\section{The two ends, adjacent rows and a single phase grid}
+
+For each fixed \(L\ge1\) let \(\rho=L/(L+1)\), \(s_L=\rho^{L-1}\). The two reciprocal roots of increasing modulus ranks \(2L-1,2L\) have limits
+\[
+ -\rho^n(z_\pm+o(1)),\qquad
+ 1-(s_L+1/L)z_\pm+(s_L/(L+1))z_\pm^2=0,\qquad 0<z_-<z_+ .
+\]
+In \eqref{double}, at the scaling \(|w|\asymp\rho^n\) the two leading indices are \(L,L+1\) in both coordinates. The mixed powers give the displayed quadratic from four terms. The \src{paired_edge}{paired-edge proof} certifies the absolute ranks by Rouch\'e. Its \src{effective_outer_ranks}{effective version} covers the first \(2L\) reciprocal ranks and their strict adjacent interlacing when \(n\ge24(L+1)^2\log(8(L+1))\). The phase-five source supplies the additional threshold \(n\ge(L+1)^2\log(10^4(L+1)^5)\). At \(L=6\) the latter is below \(1040\), so together with the finite result the largest twelve nonzero roots, or all available ranks when fewer, are simple negative at every degree. Adjacent comparisons hold among these shared ranks. On the inner side the \src{effective_inner_ranks}{effective theorem} covers the first four nonzero roots for \(n\ge5\), and the first \(K\) when \(n\ge100(K+2)^2\log(8(K+2))\), with exact absolute ranks and directed adjacent interlacing.
+
+The \src{eventual_row_interlacing}{eventual interlacing theorem} gives \(t_{n+1,k}<t_{n,k}<t_{n+1,k+1}\) for every \(1\le k\le n-1\) and all sufficiently large \(n\), where \(t_{n,k}\) are the nonzero log-moduli in increasing order. The proof uses the \src{left_row_interlacing}{left} and \src{right_row_interlacing}{right} estimates through an absolute positive square-root window, and then the \src{exterior}{two-index expansion}. For a larger old log-modulus \(T\) with \(s=n/T\to\infty\), the next-row root lies at \(T+(1+o(1))/s\), before the next old root. If the two scalar factors coalesce, the signed mixed term splits them by at least order \(s^{-1/2}\), larger than the row displacement. Bounded \(s\) uses the fixed exterior pairs and their strict multiplicative separation. The degree count fills each old gap and each extreme. The theorem gives an existential starting degree. The companion \src{bulk_row_interlacing}{bulk comparison} at a fixed row lag \(p\) gives the relative gap location \(1-\{p u(t)\}+o(1)\) for \(u(t)=1/2+\arctan(t/\pi)/\pi\) on compact intervals avoiding the resonances \(pu(t)\in\mathbb Z\).
+
+The real-axis criterion gives an additional isolation grid. Start at the counted inner circle \(T_0\in(0,0.13]\). When \(H_n(-e^T)\) has sign \((-1)^k\) at every test \(\Phi_n(T)=k\pi\) above this circle, each pair of consecutive tests gives one negative crossing. The archived real-axis count and theta-function notes give the signs at every positive log radius once \(n\) is sufficiently large. They give one grid through the last attained integer test \(k=n\). At compact positive square-root scales, the genuine quotient by the principal pole product has a positive limiting expression. In the case in which the principal product is near cancellation, the relative comparison reduces to
+\[
+ \vartheta_2(\phi,q)\cos\phi-\partial_\phi\vartheta_2(\phi,q)\sin\phi,
+                  \quad q=e^{-2\pi^2/d},\quad d=\lim T^2/n .
+\]
+The Jacobi factorization \(\vartheta_2(\phi,q)=\cos\phi\, f(\cos2\phi)\) has \(f>0\) and \(f'\ge0\) on \([-1,1]\). The expression equals \(f+4\sin^2\phi\cos^2\phi\,f'>0\). Beyond compact square-root proportions the proof uses a centered two-term comparison and the outer pairs. This grid theorem has an existential onset.
+
+\section*{Source and verification}
+
+Chengyi Fang initiated and directed MathLab. AI systems developed the arguments, code and text. This audit independently checks the stated hypotheses, reconstructs the cutoff overlap and rederives selected arguments. The finite certificate through 1040 is a previously recorded outward-rounded computation. The exact checker accompanying this report was rerun independently through 33. The analytic proof sources and local phase-grid notes are listed in the accompanying inventory. Original text is licensed under CC BY 4.0 and original code under the MIT license.
+
+\begin{thebibliography}{9}
+\bibitem{mao} J. Mao and L. Wang, \emph{The Narayana transformation}, arXiv:2607.01572, 2026, Section 4.
+\href{https://arxiv.org/html/2607.01572v1#S4}{Original conjecture}.
+\bibitem{bb} J. Borcea and P. Br\"and\'en, \emph{The Lee--Yang and P\'olya--Schur programs I. Linear operators preserving stability}, Invent.\ Math.\ \textbf{177} (2009), 541--569.
+\href{https://arxiv.org/abs/0809.0401}{arXiv:0809.0401}.
+\bibitem{melotti} P. Melotti, \emph{Distribution of the roots of Eulerian polynomials}, arXiv:2507.15908, 2025.
+\href{https://arxiv.org/abs/2507.15908}{arXiv:2507.15908}.
+\bibitem{omega} Omega Institute, \emph{Eulerian Matrix Square, Rows 31--33}, TruReturing certified release, 2026.
+\href{https://www.trureturing.org/knowledge/node/4c8d23f92b2193daa1cb796b24022eb3b71548e0ee51ea5323ac87c69dad6058/}{Proof records}.
+\bibitem{davis} C. Davis, \emph{Wang--Yang's Eulerian square conjecture}, research note, November 2026.
+\href{https://itsdavis.com/solved-conjectures/docs/research-results/wang-yang-eulerian-square/}{Matrix minor results}.
+\end{thebibliography}
+\end{document}

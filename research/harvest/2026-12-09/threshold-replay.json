@@ -1,0 +1,43 @@
+{
+  "original_reviewer_build": {
+    "date": "2026-12-09",
+    "verification": "Clean extraction and reproducible replay",
+    "source_date_epoch": 1796774400,
+    "build_environment": {
+      "python": "CPython 3.14.7",
+      "tex": "TeX Live 2026, pdfTeX 1.40.29",
+      "latexmk": "4.87"
+    },
+    "reproduction": {
+      "command": "python3 -I check_coefficients.py",
+      "n": [
+        0,
+        60
+      ],
+      "j": [
+        2,
+        61
+      ],
+      "saved_output_byte_identical": true,
+      "scope": "Ordinary and shifted coefficient identities, and factorial-normalized log-concavity. All asymptotic conclusions use written proofs."
+    },
+    "pdfs": {
+      "growing-blocks.pdf": {
+        "pages": 16,
+        "sha256": "d1b66ebcc7b8c79d552df66a7051354f3a0cffde740d865d2d9f65f460d1f61d",
+        "byte_identical_replay": true,
+        "visual_review": "All pages rendered and reviewed"
+      },
+      "growing-blocks-proofs.pdf": {
+        "pages": 26,
+        "sha256": "7ac17708dbec58b7d3883ab8057e732ac978a092dbb37df0474e0bcf7fbeb7a8",
+        "byte_identical_replay": true,
+        "visual_review": "All pages rendered and reviewed"
+      }
+    }
+  },
+  "adopted_changes": "The adopted main source adds the fixed proof-supplement release link. Editorial trailing whitespace was removed. The math and exact reproduction program are the same.",
+  "adopted_main_pdf_sha256": "77d2c035114ed95e79c06feb095d4fec757f3ff9751b71ecf46187204688bac2",
+  "adopted_main_tex_sha256": "1e481b37550c1076b452261971b6897a4f7d36e48639e3cd3ac75732ed60e713",
+  "release_validation": "See anonymous-publications.json for the adopted main, supplement and both archives downloaded from both platforms."
+}

@@ -1,0 +1,1201 @@
+# 成果总表
+
+此版逐项登记 143 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+
+## 一般 Schubert 拟阵零点
+
+### ML-SCHUBERT-REAL-BULK
+
+任意秩 \(n\ge2\) 及任意正高时间集合的概率混合的 Motzkin 多项式，在 \(a<2\arctan\sqrt{-t}<b\) 的简单负根数为 \(n(b-a)/\pi+O(n/\log n)\)，对混合与 \(0\le a<b\le\pi\) 一致。
+
+解析证明经另一个模型上下文核对，见一般 Schubert 稿 定理 1。精确小算例仅核对组合恒等式。
+
+[原文](https://github.com/F1Justin/MathLab/blob/b7fc6e22f53e2502e48c6b1b319b65ceaf4225c4/research/priority-frontier/schubert/unrestricted_bulk_density.md) · 2026-11-29T01:50:57+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990564)
+
+### ML-SCHUBERT-ANNULUS
+
+存在绝对 \(a_0>1\)，每阶 \(n\ge1\)、每个正高时间概率混合，闭环域 \(a_0^{-1}\le|t|\le a_0\) 中全为简单负根。
+
+解析证明经另一个模型上下文核对，见一般 Schubert 稿 定理 2。精确小算例仅核对组合恒等式。
+
+[原文](https://github.com/F1Justin/MathLab/blob/ae8ff7d7951ffd3a1ffd5cb705a56122818bf46f/research/priority-frontier/schubert/universal_unit_annulus.md) · 2026-11-29T01:57:35+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990564)
+
+### ML-SCHUBERT-CENTRAL-SPACING
+
+在角坐标 \(\phi=2\arctan\sqrt{-t}\) 的某个固定中心区间，连续根间距一致为 \((\pi+o(1))/n\)，更小区间到最近根的距离至多 \((\pi/2+o(1))/n\)。有界 \(n(t+1)\) 的极限格点为 \(-(2\ell+\mathbf1_{n\text{ 偶}})\pi\)。奇阶根 \(t=-1\) 精确成立。
+
+解析证明经另一个模型上下文核对，见一般 Schubert 稿 定理 2。精确小算例仅核对组合恒等式。
+
+[原文](https://github.com/F1Justin/MathLab/blob/ae8ff7d7951ffd3a1ffd5cb705a56122818bf46f/research/priority-frontier/schubert/universal_unit_annulus.md) · 2026-11-29T01:57:35+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990564)
+
+### ML-SCHUBERT-EXPLICIT-DISTANCE
+
+空掩码正权且 \(n\ge2\) 时，和 \(\sum_j|\log|z_j||\le L_n=\log(4n\,4^{n-1}/\binom{2n-2}{n-1})\)，任一上半圆角区间的差异至多 \((8/\pi)\sqrt{2nL_n}\)。\( (z_j+z_j^{-1})/2=(1+t_j)/(1-t_j)\)。
+
+解析证明经另一个模型上下文核对，见一般 Schubert 稿 定理 3。精确小算例仅核对组合恒等式。
+
+[原文](https://github.com/F1Justin/MathLab/blob/6ada04bfd91ae3dbf970d57ef293c69b8bed2793/research/priority-frontier/schubert/finite_zero_concentration.md) · 2026-11-29T01:50:51+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990564)
+
+### ML-SCHUBERT-UNIFORM-DISTANCE
+
+同一范围存在全形状、全秩绝对 \(H\)，上行两式以 \(H\) 替代 \(L_n\) 成立。对全部复根的 \(x=(1+t)/(1-t)\) 实证测度弱收敛到 \([-1,1]\) 反正弦律。
+
+解析证明经另一个模型上下文核对，见一般 Schubert 稿 定理 3。精确小算例仅核对组合恒等式。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5a66e1330c8a9c98b4934912db235eaea8281532/research/priority-frontier/schubert/bounded_complex_departure.md) · 2026-11-29T01:57:25+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990564)
+
+### ML-SCHUBERT-EXCLUSION
+
+每个 \(0<t<\infty\) 的紧区间和每个避开 \(-1\) 的单位圆闭弧，均有独立于秩与掩码混合的无根开邻域。
+
+解析证明经另一个模型上下文核对，见一般 Schubert 稿 定理 3。精确小算例仅核对组合恒等式。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5a66e1330c8a9c98b4934912db235eaea8281532/research/priority-frontier/schubert/bounded_complex_departure.md) · 2026-11-29T01:57:25+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990564)
+
+### ML-SCHUBERT-EXTREME-PAIR
+
+对全部普通 Ferrers 棋盘，存在绝对 \(N\)，在 \(n\ge N\) 时最小和最大复杂模各由唯一简单负根达到，且互为倒数。
+
+解析证明经另一个模型上下文核对，见一般 Schubert 稿 定理 4。精确小算例仅核对组合恒等式。
+
+[原文](https://github.com/F1Justin/MathLab/blob/dd754a7561738c240e54ecf5662adced1c2626d8/research/priority-frontier/schubert/uniform_extreme_zeros.md) · 2026-11-29T01:19:45+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990564)
+
+### ML-SCHUBERT-EXTREME-HIGH-GAMMA
+
+空摆放权 1 且 \(\gamma_1/n^2\to\infty\) 时，最小模根为 \(-(1+o(1))/\gamma_1\)，其余根在绝对 \(c/n^2\) 圆盘外。
+
+解析证明经另一个模型上下文核对，见一般 Schubert 稿 定理 4。精确小算例仅核对组合恒等式。
+
+[原文](https://github.com/F1Justin/MathLab/blob/dd754a7561738c240e54ecf5662adced1c2626d8/research/priority-frontier/schubert/uniform_extreme_zeros.md) · 2026-11-29T01:19:45+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990564)
+
+### ML-SCHUBERT-SHALLOW-BESSEL
+
+任意正权总和且空权 1 的浅棋盘 \(h=o(n)\)，两端任意固定根数都是模严格有序的简单负根。沿 \(W/n\to\lambda\)，\(Z(v/n^2)/(1+W/n)\) 局部一致趋向 \((A+2\lambda vA')/(1+\lambda)\)，无穷端为 \(2vA'\)，\(A=\sum_{k\ge0}v^k/(k!(k+1)!)\)。
+
+解析证明经另一个模型上下文核对，见一般 Schubert 稿 定理 4。精确小算例仅核对组合恒等式。
+
+[原文](https://github.com/F1Justin/MathLab/blob/dd754a7561738c240e54ecf5662adced1c2626d8/research/priority-frontier/schubert/uniform_extreme_zeros.md) · 2026-11-29T01:19:45+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990564)
+
+## 最小重叠的均值保持细分
+
+### ML-OVERLAP-FREE-PAIRS
+
+若任何保持原格均值的可测细分严格改善重叠峰值，所有活动整数滞后必在自由格指标差集 I−I。
+
+解析恒等式、有限维分离与等分构造经独立模型审查；三个公开小算例已用分数逐滞后复算。
+
+[原文](https://github.com/F1Justin/MathLab/blob/9ac8366f0ee42b1e2eb7f6d712c0449b544d9fd9/research/phase-four/overlap/plateau.md) · 2026-11-29T16:11:32+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
+
+### ML-OVERLAP-ISOLATED
+
+若无相邻最大滞后，S⊆I−I 当且仅当任意整数 m≥2 的等分可任意小地严格改善。
+
+解析恒等式、有限维分离与等分构造经独立模型审查；三个公开小算例已用分数逐滞后复算。
+
+[原文](https://github.com/F1Justin/MathLab/blob/9ac8366f0ee42b1e2eb7f6d712c0449b544d9fd9/research/phase-four/overlap/plateau.md) · 2026-11-29T16:11:32+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
+
+### ML-OVERLAP-ONE-EDGE-NONZERO
+
+若仅一条活动边且 S⊆I−I，D 非零时所有 m≥2 的等分可任意小严格改善。
+
+解析恒等式、有限维分离与等分构造经独立模型审查；三个公开小算例已用分数逐滞后复算。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/research/phase-six/notes/minimum-overlap.md) · 2026-11-30T23:28:14+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
+
+### ML-OVERLAP-ONE-EDGE-ZERO
+
+若仅一条活动边且 S⊆I−I，D=0 时任意幅度二分均不能严格改善；所有 m≥3 可任意小改善，最小二进等分为四。
+
+解析恒等式、有限维分离与等分构造经独立模型审查；三个公开小算例已用分数逐滞后复算。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/research/phase-six/notes/minimum-overlap.md) · 2026-11-30T23:28:14+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
+
+### ML-OVERLAP-POSITIVE-FREE-PAIR-LIFT
+
+若 S⊆I−I 且存在 b 同时满足每条活动边 D_k b<0，则有严格改善的有限二进等分；后一不等式等价于存在同一方向使每个开平台处的线性项严格下降。
+
+解析恒等式、有限维分离与等分构造经独立模型审查；三个公开小算例已用分数逐滞后复算。
+
+[原文](https://github.com/F1Justin/MathLab/blob/9ac8366f0ee42b1e2eb7f6d712c0449b544d9fd9/research/phase-four/overlap/plateau.md) · 2026-11-29T16:11:32+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
+
+### ML-OVERLAP-STRESS-NECESSARY
+
+对每个非零 λ≥0 且 λD=0，严格改善 h 必对每个 s∈[0,1] 满足 ∑λ_k(R_h(k+s)+R_h(k+1−s))>0。
+
+解析恒等式、有限维分离与等分构造经独立模型审查；三个公开小算例已用分数逐滞后复算。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/research/phase-six/notes/minimum-overlap.md) · 2026-11-30T23:28:14+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
+
+### ML-OVERLAP-STEERING-SUFFICIENCY
+
+固定 m 等分上，若一阶方向 h 在活动细结点一阶变化为零、S 上 R_h>0，且 W 满行秩，所有反射偏移满足压力不等式即足以给二阶方向 w，使 f+δh+δ²w 严格下降。
+
+解析恒等式、有限维分离与等分构造经独立模型审查；三个公开小算例已用分数逐滞后复算。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/research/phase-six/notes/minimum-overlap.md) · 2026-11-30T23:28:14+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
+
+### ML-OVERLAP-BLOCK-OBSTRUCTION
+
+若存在压力 λ，任何同一偶数格的、各自由格相互独立但逐块交替正负的波形都不能严格改善。共同整数频率的相位可各异。
+
+解析恒等式、有限维分离与等分构造经独立模型审查；三个公开小算例已用分数逐滞后复算。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/research/phase-six/notes/minimum-overlap.md) · 2026-11-30T23:28:14+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
+
+### ML-OVERLAP-REFLECTED
+
+E={k,−k−1}、k≥1，两个 D 行为零且 S⊆I−I 时任意 m≥3 可严格改善。二阶校正先在一条边解，再由反射转移。
+
+解析恒等式、有限维分离与等分构造经独立模型审查；三个公开小算例已用分数逐滞后复算。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/research/phase-six/notes/minimum-overlap.md) · 2026-11-30T23:28:14+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
+
+### ML-OVERLAP-RATIONAL-EXAMPLES
+
+六格、十二格三分与校正例的规范化峰值分别为 1616/3969、671/1152、18899999/32400000。最后一个校正例唯一细最大滞后 10；对应一阶方向自身峰值为 945043/1620000。
+
+解析恒等式、有限维分离与等分构造经独立模型审查；三个公开小算例已用分数逐滞后复算。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/research/phase-six/notes/minimum-overlap.md) · 2026-11-30T23:28:14+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
+
+## 固定宽度开放网格
+
+### ML-GRID-THREE-DEMAND-THREE
+
+对每个整数 \(n\ge1\)，\(\gamma_{\{3\}}(P_3\square P_n)=\lfloor(11n+8)/5\rfloor\)。
+
+完整整数递推与数学归纳。全向量 \(V_{24}=V_{19}+11\)，共 4096 坐标。开放条带稿定理 1。
+
+[审计原文](../harvest/2026-12-09/graph-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990613)
+
+### ML-GRID-FIVE-DEMAND-TWO
+
+对每个整数 \(n\ge1\)，\(\gamma_{\{2\}}(P_5\square P_n)=\lfloor(23n+26)/10\rfloor-\mathbf1_{\{n\in\{2,3,5,6,8,9,12,15,18\}\}}\)。
+
+完整整数递推与数学归纳。全向量 \(V_{40}=V_{30}+23\)，共 59049 坐标。开放条带稿定理 1。
+
+[审计原文](../harvest/2026-12-09/graph-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990613)
+
+### ML-GRID-FULL-STATE-INDUCTION
+
+任意固定 \(m,k\ge1\)，对完整边界代价向量，若 \(N,p\ge1\) 且 \(V_{N+p}=V_N+d\) 逐坐标成立，则全部 \(n\ge N\) 有 \(\gamma_{\{k\}}(P_m\square P_{n+p})=\gamma_{\{k\}}(P_m\square P_n)+d\)。
+
+开放条带稿引理 2。MathDB 先行采用相同论证结构。
+
+[审计原文](../harvest/2026-12-09/graph-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990613)
+
+### ML-GRID-THREE-PERIODIC-WITNESS
+
+\(P_3\square C_5\) 存在行向量为 \(11101,00111,11101\) 的整数 \(\{3\}\)-支配函数，权重 11。可重复得到长度为 5 的正整数倍的圆柱构造。
+
+逐点闭邻域整数验证。给出上界见证。开放端的最优值由上面的完整递推承担。
+
+[审计原文](../harvest/2026-12-09/graph-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990613)
+
+### ML-GRID-FIVE-PERIODIC-WITNESS
+
+\(P_5\square C_{20}\) 存在权重 46 的整数 \(\{2\}\)-支配标签，循环重复给出所有正整数倍 20 的构造。
+
+见证为十列块与其垂直反射的交替。圆柱全宽度最优和刚性已另行公开。 [已发行论文](https://hexagonmath.org/2611.01344v1)
+
+[审计原文](../harvest/2026-12-09/graph-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990613)
+
+## Vizing 极值参数
+
+### ML-VIZING-TRIPLE-SEED
+
+全体五点三子集的分裂关联图满足 \((\gamma,\rho,\rho^{\{2\}})=(3,1,3)\)。
+
+Vizing 稿引理 2。Bonamy–Csikós–Gujgiczer–Yuditsky 定理 1.13 的 \(S_3\) 已给出同一图及 \(\gamma=3,\rho=1\)。本证明同时算出整数二包装数。
+
+[审计原文](../harvest/2026-12-09/graph-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990623)
+
+### ML-VIZING-PLANE-SEED
+
+任意奇素数幂 \(q\)，\(\mathrm{PG}(2,q)\) 点线分裂关联图的 \((\gamma,\rho,\rho^{\{2\}})=(q+1,1,q+1)\)。\(q=3\) 时图有 26 个顶点并且直径为 2。
+
+Vizing 稿引理 2。经典奇阶弧界经有限几何和整数计数重证。\(q=3\) 直接枚举复核。
+
+[审计原文](../harvest/2026-12-09/graph-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990623)
+
+### ML-VIZING-RATIONAL-PROFILE
+
+每个有理 \(p\in(0,1/3]\) 都由三元组和射影平面组成的连通分裂图实现 \(\rho/\gamma=p,\ \rho^{\{2\}}/(2\gamma)=1/2\)。
+
+Vizing 稿定理 3。拷贝数 \(da-b,b-3a\) 同时非负且总数正，覆盖端点 \(p=1/3\)。
+
+[审计原文](../harvest/2026-12-09/graph-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990623)
+
+### ML-VIZING-PRODUCT-BLOCK-COUNT
+
+对任意由上述系统组成的两图 \(G,H\)，\(\gamma(G\square H)\ge\sum_{i,j}v_i v_j/\max(\Delta_i,\Delta_j)\ge(65/36)\gamma(G)\gamma(H)\)。
+
+Vizing 稿定理 3。单个产品顶点只负责一个系统对。
+
+[审计原文](../harvest/2026-12-09/graph-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990623)
+
+### ML-VIZING-PLANE-SQUARE
+
+对奇素数幂 \(q\) 的单一射影平面分裂图，\(v=q^2+q+1\) 时 \(v^2/(q+1)\le\gamma(G\square G)\le v(q+3)\)，故随 \(q\to\infty\) 渐近于 \(q^3\)。
+
+Vizing 稿定理 3。显式三个支配集合与块对下界。
+
+[审计原文](../harvest/2026-12-09/graph-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990623)
+
+### ML-VIZING-FRACTIONAL-MINIMUM
+
+对整数 \(m\ge r\ge1\)，连通分裂图可同时取 \((\gamma,\rho,\rho^{\{2\}},\gamma_f)=(3m,r,3m,3m/2)\)。取 \(p=a/b\) 时令 \(m=b,r=3a\)。
+
+Vizing 稿定理 1。原点容量证上界，补对构造证达成，旧点赋权 \(1/4\) 达到弱对偶下界。
+
+[审计原文](../harvest/2026-12-09/graph-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990623)
+
+### ML-VIZING-FIXED-QUADRUPLE
+
+对每一组整数 \(m\ge r\ge1\) 以及每个克隆数 \(L\ge1\)，存在同一四参数组的连通分裂图，且 \(\gamma(G\square G)/\gamma(G)^2\ge5L\)。
+
+Vizing 稿定理 1。此次明确原点最大块度 \(20L\) 和块顶点数 \(30mL\)，将原有计数直接写成 \(5L\) 的显式下界。
+
+[审计原文](../harvest/2026-12-09/graph-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990623)
+
+## Ryser 仿射平面构造
+
+### ML-RYSER-INCIDENCE-MOMENTS
+
+每个平行类各选 \(d\) 条线，仿射点重数 \(t\) 满足 \(\sum t=dq(q+1)\)，\(\sum t(t-1)=d^2q(q+1)\)。若 \(\max t=d+1\)，则 \(d+1\mid q\)。同时 \((d+1)(d+2)n_0+d(d+1)n_1\le(d+2)q(q-d)\)。
+
+2026-11-29 11:22 台北前已写入原始笔记。仿射计数古典，有限阶组合使用归属于下列新结果。[源证明](https://github.com/F1Justin/MathLab/blob/0bb42c87cec09f355def3d17648d9e587baf16a5/research/phase-three/ryser.md#L7-L29)
+
+[审计原文](../harvest/2026-12-09/ryser-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990669)
+
+### ML-RYSER-BALANCED-ORDER
+
+原构造确定性命题 2.1 的输入要求 \(q\ge64\)。奇素数幂要求 \(q\ge73\)。若某有限仿射点的被删线重数至少 6，素数阶 \(q\ge89\)。
+
+2026-11-29 11:17 台北的原始 API 答复已给 73、89 界，11:22 的提交也记录偶阶界。证明重推和精确有限端点检查通过。[源提交](https://github.com/F1Justin/MathLab/commit/0bb42c87cec09f355def3d17648d9e587baf16a5)
+
+[审计原文](../harvest/2026-12-09/ryser-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990669)
+
+### ML-RYSER-MIXED-LOW-PENCIL
+
+若最大被删重数 \(r\in\{5,6\}\)，记 \(h=\lceil\rho q\rceil,\ Q=q+1,\ P_{ij}=\#\{a=i,c=j\},\ n_i=\#\{a=i\}\)，则 \(4P_{10}+2P_{11}+P_{20}\ge3hQ+(12-r)n_1/2+(6-r)n_2/2-qQ\)。
+
+2026-11-29 11:17 台北，原始答复 35–54 行。已见 [Git 原件](https://github.com/F1Justin/MathLab/blob/0bb42c87cec09f355def3d17648d9e587baf16a5/research/phase-three/ryser.md#L49-L64)。解析证明与逐点有限不等式独立复核。
+
+[审计原文](../harvest/2026-12-09/ryser-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990669)
+
+### ML-RYSER-SECOND-MIXED-MOMENT
+
+在 \(r=5\) 时，设 \(U=(q^2-14q-12)/3,\ Z=|R_0|,\ T=|R\setminus R_0|\)，\(\delta=U-Z-T\)，则 \(6\delta=3(n_1-8Q)+n_2+n_5\)，且 \(60Z+40\delta\le52U-16hQ-8q+3qQ\)。
+
+2026-11-29 11:17 台北，存于 package1/api_runs/phase3_ryser_pencils_001/answer.md:61–78。公开笔记省略了该不等式。本轮已从逐点不等式和混合矩重新推导。新技术稿引理 3。
+
+[审计原文](../harvest/2026-12-09/ryser-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990669)
+
+### ML-RYSER-PRIME-73-STRUCTURE
+
+在 \(q=73\) 时，\(r=5,\ u=h=16,\ 1152\le Z\le1185,\ P_{05}\ge68\)。若有重数一的被删铅笔，则 \(P_{05}\ge132\)，该铅笔至少 56 条未删线各含 16 个核心点。否则至少 111 个分裂线上的点有重数二，其每支铅笔至少有 39 条此类未删线。若两族合并母线的最大重数是 \(B\) 且 \(u>2(1+B)\)，则 \(B\in\{5,6\}\)。
+
+2026-11-29 11:17 台北，原始答复 82–90 行，先前 Git 稿仅列 \(u=16\) 与 68 点。新技术稿定理 1、4 及随后推论。
+
+[审计原文](../harvest/2026-12-09/ryser-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990669)
+
+### ML-RYSER-PRIME-79-OCCUPANCY
+
+在 \(q=79\) 时，\(16\le\rho q\le17\)。
+
+2026-11-29 11:17 台北，原始答复 91 行。新技术稿定理 4，利用 \(Z\ge1404\) 和 \(Z<1402\) 的矛盾排除 \(h\ge18\)。
+
+[审计原文](../harvest/2026-12-09/ryser-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990669)
+
+### ML-RYSER-PRIME-83-STRUCTURE
+
+在 \(q=83\) 时，\(16\le\rho q\le19\)。若 \(h=19\)，则 \(1558\le Z\le1562,\ \delta\le37/5,\ P_{05}\ge208\)，至少 84 个分裂线点各有 78 条未删线恰含 19 核心点，且 \(3(n_1-8Q)+n_2+n_5\le44\)。
+
+2026-11-29 11:17 台北，原始答复 92–96 行。新技术稿定理 4。精确分数复核。
+
+[审计原文](../harvest/2026-12-09/ryser-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990669)
+
+### ML-RYSER-73-INTEGER-MOMENT-TABLE
+
+\(q=73\) 存在 5329 个整数点型记录，按 \(q(q+1)\) 归一的 \((a,c,b)\) 一阶矩为 \((2,1,1)\)，二阶阶乘矩为 \((4,1,1)\)，两两乘积矩为 \((2,2,1)\)。此外满足记载的重数、指定点数与标量占用界。
+
+2026-11-29 11:17 台北，原始答复 100–123 行。新技术稿第 5 节和 check_moments.py 复核。证书对象是整数点型的聚合统计。实现为实际仿射直线仍需共同线形、合法元组和完整覆盖集中证据。
+
+[审计原文](../harvest/2026-12-09/ryser-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990669)
+
+## 增长阈值集合划分
+
+### ML-PART-GROW-POWER
+
+对每个固定 \(\alpha>0\)，存在 \(N_\alpha\)，对所有 \(n\ge N_\alpha\) 同时覆盖 \(n^\alpha\le j\le n\)，每行恰有 \(\lfloor n/j\rfloor\) 个简单负根。
+
+审查通过，增长阈值主稿定理 1。阈值统一，起点存在性结论。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-LOG-HIGH
+
+\(j/r\to c>1,\ 2c\notin\mathbb Z\)，每个充分大行至少有常数倍 \(Q=n/r^2\) 个相异简单非实根。在 \(t=1+Qu/B_j(r)\)、\(\lambda=e^{2\pi i c}\) 下，局部线为 \(\Re((\lambda-1)u)=2\pi^2\)，相邻位移 \(2\pi i/[Q(\lambda-1)]+o(Q^{-1})\)。
+
+审查通过，主稿定理 2 第一项。原始模长反例与 [一般非共振模长法](https://github.com/F1Justin/MathLab/commit/aecd92e) 保留为替代证明。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-LOG-LOW
+
+\(j/r\to c\in(0,1),\ 2\exp(1/c-1)\notin\mathbb Z\)，每个充分大行有 \(\Omega_c(n/j^3)\) 个相异简单非实根。若 \(\rho A_j'(\rho)=n\)，未标记块大小在 \(\rho\) 下的均值与方差为 \(m,V\)，则 \(Q=A_j(\rho)V/m^2\)，\(t=Qu/B_j(\rho)\)，把上行中的 \(\lambda\) 换成 \(\exp(2\pi i\exp(1/c-1))\) 后同一位移公式成立。
+
+审查通过，主稿定理 2 第二项。对每个 \(L>0\) 和充分大整数 \(j\) 有失败行 \(n>e^{Lj}\)。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-HALF
+
+固定半整数 \(c>1,\ j/r\to c,\ \liminf\lvert j-cr-c+(c-1)^{-1}\rvert>0\)，则存在 \(\Omega_c(n/r^2)\) 个相异简单非实根。高侧缩放中局部直线 \(\Re u=-\pi^2\)，间距 \(\pi/Q+o(Q^{-1})\)。
+
+审查通过，主稿定理 3。保留对余量的严格条件。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-CRITICAL-LOW
+
+对每个 \(0<b<1/2\)，存在 \(\alpha_b\in(1/2,1)\)，任意 \(j/r^{3/2}\to b\)、\(j/r\bmod1\to\alpha_b\) 的序列有 \(\Omega_b(n/r^2)\) 个相异简单非实根。可对每个充分大 \(n\) 取 \(j=\lfloor r(\lfloor b\sqrt r\rfloor+\alpha_b)\rfloor\)。在等高弧局部全纯坐标中间距 \(2\pi i/Q+o(Q^{-1})\)。
+
+审查通过，主稿定理 5。固定 \(b=10^{-4}\) 的显式计数仅保留为较早技术材料。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-LOG-ALL
+
+存在绝对 \(A,N_0>0\)，对每个 \(n\ge N_0\) 与 \(A(\log n)^{3/2}\le j\le n\)，每个零点为简单负根。
+
+审查通过，电子证明附录，已被精确上边界覆盖。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-LAMBERT
+
+\(j/(\log n)^{3/2}\to\infty,\ j=o(\sqrt n)\) 时，任意固定 \(C>0\)，按模计数前 \(\lfloor Cn(1+r)/j^2\rfloor\) 根全为简单负根，原坐标及 \(t-1\) 坐标分别成立。保留相同 \(j\)，对 \(1\le l\le j\) 与后行严格交错。
+
+审查通过，电子证明附录。数到绝对秩，限定 \(C\) 固定。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-AIRY
+
+同上增长条件，初始固定秩及 \(i\le I_n=o(d^{2/11})\) 的每个秩，\(d=D^2A_j(r_0)/j^2,\ DA_j(r_0)=n\)，行差 \(x_{n,i}-x_{n+l,i}=(1+o(1))l/DB_j(r_c)\) 对 \(1\le l\le j\) 一致，\(r_c\) 为精确折叠鞍点半径。
+
+审查通过，电子证明附录。原笔记单独讨论实根排序。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-CRITICAL-INNER
+
+\(j/r^{3/2}\to b\in[1/2,\infty)\) 且 \(b\) 有限，任意固定 \(C>0\)，绝对秩不超过 \(Cn(1+r)/j^2\) 的根为简单负根并在每个 \(1\le l\le j\) 方向严格交错。
+
+审查通过，电子证明附录。端点 \(b=1/2\) 依赖固定标记幅度区间的严格高度差。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-CRITICAL-OUTER
+
+固定 \(b>1/2\)，\(j\ge b r^{3/2}\) 且 \(kj^2/(n\log n)\to\infty,\ 1\le k<\lfloor n/j\rfloor\)，则在 \(t-1\) 坐标有恰含 \(k\) 根的无根边界圆。\(j\ge r^{3/2}/2\) 的端点也成立。
+
+审查通过，电子证明附录。实系数截弧与复系数插值分开估计。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-ENVELOPE
+
+令 \(J(n)=\max(\{j\in[2,n]\cap\mathbb Z:P_{n,j}\text{ 有非实根}\}\cup\{0\})\)。则 \(J(n)\sim r^{3/2}/2\)。对每个 \(\gamma<3/8\) 和充分大 \(n\)，所有 \(j\ge r^{3/2}/2-\gamma\sqrt r\log r\) 的零点为简单负根，故 \(\liminf (r^{3/2}/2-J(n))/(\sqrt r\log r)\ge3/8\)。
+
+审查通过，主稿定理 6 与电子证明附录。下侧有选定阈值，未得到二阶下侧匹配。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-FIRST
+
+每个充分大整数 \(j\) 有失败行，最早的 \(n_{\rm first}(j)\) 满足 \(\log n_{\rm first}(j)\sim(2j)^{2/3}\)。
+
+审查通过，主稿推论 7。相位层可为每个整数 \(j\) 反选样本规模。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-LATE
+
+对充分大整数 \(j\)，由固定阈值最终定理可定义最后失败 \(n_{\rm last}(j)\)。则 \(\liminf_{j\to\infty}(\log n_{\rm last}(j)/j-\log j-\log\log j)\ge1-\log(4\pi^2)\)。
+
+审查通过，电子证明附录。保留单边范围，不把有限 \(c<1\) 推广到未分析的全部序列。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-INTERLACE-HIGH
+
+\(N\) 充分大且 \(3\sqrt N\log N\le j\le N\)，每对 \(N-j\le v<w\le N\) 的正次数行按 \(x_{w,i}<x_{v,i}<x_{w,i+1}\) 严格交错，右端在有对应秩时成立。
+
+审查通过，主稿定理 8。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-INTERLACE-LOW
+
+\(j/(\log n)^{3/2}\to\infty,\ j=o(\sqrt n)\)，从 \(n\) 至 \(n+j\) 的正次数行全窗严格交错，方向同上。
+
+审查通过，主稿定理 9 与电子证明附录。内区、外区和最外端均有绝对秩计数。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-BULK
+
+\(j/(\log n)^{3/2}\to\infty,\ j=o(\sqrt n)\)，在一个实区间内给出 \((1-o(1))\lfloor n/j\rfloor\) 个简单负根，其间任意滞后 \(1,\ldots,j\) 的行恰有一个简单根。
+
+复推了相角差与导数符号。独立密度一技术证明，结论由低区全窗定理覆盖。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-OUTER-UNIFORM
+
+\(j\) 充分大，对每个 \(n\ge j\)，至少 \(\min(\lfloor n/j\rfloor,\lfloor j/(20\log j)\rfloor-1)\) 个最大模根为简单负根。
+
+主稿外区引理证明。旧稿在转回 \(t\) 时用半径相差 1 的夹逼，仍持有绝对秩。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-SQUARE
+
+\(j/\sqrt n\to C\in(0,\infty)\) 时简单负根比例下极限至少 \(\min(1,C^2/\pi^2)\)。原稿另得 \(j\ge(\pi+\epsilon)\sqrt n\) 的全行结论，以及 \(j^2/(n\log n)\to\lambda>0\) 时前固定秩由变形指数的零点控制。
+
+全行结论由正幂定理覆盖。变形指数位置及证明留原有技术笔记，笔记未声称平方根附近全窗交错。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+### ML-PART-GROW-COUNT-LEMMA
+
+正且对数凹的系数，局部对数在半径 \(100/d\) 解析并以相对 \(o(1)\) 曲率近似 \(-d\)，\(d\to0,\ dk,d(D-k)\to\infty\) 时有绝对计数 \(k\) 的无根边界圆。
+
+审查通过，主稿证明。关键是用两频而非单一高斯近似在负轴附近消除竞争。
+
+[审计原文](../harvest/2026-12-09/threshold-audit.md) · [Zenodo](https://doi.org/10.5281/zenodo.24990609)
+
+## 反射七边形模和单位距离图
+
+### ML-UNIT-DISTANCE-DIRECTIONS
+
+\(|S|=126\)。每个非零 \(z\in M\) 的 House \(H(z)=\max_\sigma|\sigma z|\) 至少为 1，取 1 的非零元恰为 \(S\)。任何绕行的步数至少 \(m\)，等号仅为沿单一步走 \(m\) 次。2026-11-29 16:21 台北，提交 ac560c8。
+
+本轮独立逐步审查，证明、复现和适用范围见原表。
+
+[审计原文](../harvest/2026-12-09/unit-distance-technical-report.md)
+
+### ML-UNIT-DISTANCE-LIFT
+
+\(m\ge3\) 时边标签唯一。连通子图可按既定编码提升当且仅当每条闭步的标签和为零。以生成树积分，检查每条树外边即可。诱导字球在 \(2r+1<m\) 时保持，\(m=2r\) 与 \(m=2r+1\) 的 \(\pm rs\) 分别给顶点冲突与伪边。2026-11-29 16:21，ac560c8。
+
+本轮独立逐步审查，证明、复现和适用范围见原表。
+
+[审计原文](../harvest/2026-12-09/unit-distance-technical-report.md)
+
+### ML-UNIT-DISTANCE-FIRST-BOUND
+
+\(m\ge7\)，连通且最小度至少 5 的 \(N\) 顶点子图在 \(N<4m/\sqrt3\) 时可提升。2026-11-29 16:21，ac560c8。
+
+本轮独立逐步审查，证明、复现和适用范围见原表。
+
+[审计原文](../harvest/2026-12-09/unit-distance-technical-report.md)
+
+### ML-UNIT-DISTANCE-SECOND-BOUND
+
+\(m\ge10\)，上述子图若有绕行必满足 \(N\ge19m/7-1/2\)。最短绕行位移 \(mz\) 若 \(z\notin S,T(z)\ge12\)，必有 \(N\ge3m\)。若 \(T(z)=8\)，必有 \(N\ge5m/(4\sin(\pi/7))-1/2\)。直线最短绕行也要求 \(N\ge3m\)。2026-11-30 18:11 台北，phase5_graph_0001 原始模型输出，随后进入 5aac568。
+
+本轮独立逐步审查，证明、复现和适用范围见原表。
+
+[审计原文](../harvest/2026-12-09/unit-distance-technical-report.md)
+
+### ML-UNIT-DISTANCE-FIBRES
+
+\(m\ge5\)，对任意 \(z\in S\)，模 \(mM\) 的 \(z\mathbb Z[e^{\pi i/3}]\) 陪集各含 \(m^2\) 个顶点，诱导六步三角格环面。两不同纤维间每一非空相互作用恰是一支全平移匹配。2026-11-30 18:11，phase5_graph_0001。
+
+本轮独立逐步审查，证明、复现和适用范围见原表。
+
+[审计原文](../harvest/2026-12-09/unit-distance-technical-report.md)
+
+### ML-UNIT-DISTANCE-COLORING
+
+已用的纤维交互为 cactus 时，在 \(m\ge5\) 有 \(Q_m\) 子图到 \(C_m^2\) 的同态，故可五染，\(m\ge6\) 可四染。对 \(G\) 中有限子图，任一三角方向的交互图 4-退化即足以五染。因此六色候选必须在全部 21 个方向的交互图上各有非空 5-core。2026-11-30 18:11，phase5_graph_0001。
+
+本轮独立逐步审查，证明、复现和适用范围见原表。
+
+[审计原文](../harvest/2026-12-09/unit-distance-technical-report.md)
+
+### ML-UNIT-DISTANCE-SPINDLE
+
+\(K\) 内无 Moser spindle 的单射单位距离实现。在标量商 \(Q_m\)，\(m\ge2\)，仅 \(m=4\) 包含七个不同顶点的 Moser spindle 子图，允许额外边。根固定于零、对调两个菱形视为同一配置时，\(m=2,3,4,5\) 的配置数依次 \(0,0,126,0\)。2026-11-29 16:21，ac560c8。
+
+本轮独立逐步审查，证明、复现和适用范围见原表。
+
+[审计原文](../harvest/2026-12-09/unit-distance-technical-report.md)
+
+## Goldbach 切分与素数幂比较
+
+### ML-GOLDBACH-EARLIEST-BASE
+
+对每个自然数 \(4\cdot10^{18}<n\le10^{19}\)，有 \(J_n(S)\ge J_n(P)-n/500000\)。同一文件中另有条件推论。在原第一段 \(30\mid n,\ n<e^{e^{19/5}}\) 下，如有 \(J_n(P)\ge-899999n/500000\)，则 \(J_n(S)\ge-9n/5\)。
+
+本地原证与后来正式的无条件版本共享证明主体。该工作提交未出现为主分支中的 Taskfc46… 源文件。公开讨论 6345 陈述比较和余下前提。
+
+[审计原文](../harvest/2026-12-09/goldbach-derivatives-audit.md)
+
+### ML-GOLDBACH-CONDITIONAL-CUT
+
+Cut1e86e3ade979b3862728d0b2 接受两个假设，即完整范围的单侧损失界，以及原第一段带整除和指数封顶条件的纯素数下界。叠加给 \(J_n(S)\ge-9n/5\)。纯素数前提在此文件是参数。
+
+18:09:35 收到上游 clean-room Lean ACCEPTED。当前公开 GitHub main 有同一 Git blob aff03adfbc09bc07bd906ab1101489e809edfaa3。公开任务把此 cut 列为 live。
+
+[审计原文](../harvest/2026-12-09/goldbach-derivatives-audit.md)
+
+### ML-GOLDBACH-UNCONDITIONAL-LOSS
+
+Taskbeccd1cdb048569c46f2ba9f 正式登记无条件比较。包括所有自然数 \(4\cdot10^{18}<n\le10^{19}\)，无需 \(30\mid n\) 或额外的 \(e^{e^{19/5}}\) 假设。
+
+18:14:35 收到上游 clean-room Lean ACCEPTED。当前公开 GitHub main 有同一 Git blob 64507af80482187cdab1997db17033329bff53c7。公开任务显示 proved=true、resolved=true。
+
+[审计原文](../harvest/2026-12-09/goldbach-derivatives-audit.md)
+
+## 50 人近同步核心
+
+### ML-RUNNER-50-PLUS-8
+
+保留速度集 \([1,58]\setminus\{31,37,41,43,47,49,53,55\}\) 的 50 名跑者，存在公共时刻使其相位距离整数均不超过 \(4/9735\)。另外八个速度任取互异正整数且与核心不重，初相位任意。这一类孤独度最小值恰为 \(1/59\)。
+
+两条独立原始解析证明，精确分数复验；一般 58 人保持开放。
+
+[审计原文](../harvest/2026-12-09/runner-core-F1.md)
+
+### ML-RUNNER-FINITE-EXTENSION
+
+给定非空已定速度前缀、紧有理相位约束、\(d\in(0,1/2)\cap\mathbb Q\) 和 \(h\ge1\) 且 \(2dh<1\)，存在达到孤独度 \(<d\) 的无界正整数速度扩展是可决定的。弱覆盖用有理端点加新速度，严格间隙时可有效截断最慢新速度并递归。
+
+周期测度界与有理线性消元构成理论算法；证明状态和参数范围已核查。
+
+[审计原文](../harvest/2026-12-09/runner-core-F1.md)
+
+## 固定阈值集合划分
+
+### ML-LARGE-BLOCKS-PAPER-FINITE-FIRST
+
+At threshold nine the least \(n\) with a nonreal root is \(18420\). In this row there are \(2044\) simple negative roots and one simple conjugate pair. At \(x=-41/85\), writing \(P=P_{18420,9}\), one has \[ P(x)P''(x)>0,\qquad 10^6P'(x)^2<437561P(x)P''(x). \]
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L91) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+
+### ML-LARGE-BLOCKS-PAPER-NEGATIVE-ALL
+
+For every \(j\ge9\) there exists \(n\) such that \(P_{n,j}\) has a nonreal zero. For \(j\ge23\) one may take \[ r=100j/151,\qquad n=\lfloor r e^r+1/2\rfloor . \]
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L211) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+
+### ML-LARGE-BLOCKS-PAPER-POS-MAIN
+
+For \(j=4\) and every \(n\ge0\), all \(m\) zeros of \(P_{n,4}\) are simple and negative, and \(P_{n,4}\prec P_{n+l,4}\) for \(1\le l\le4\). For every fixed integer \(j\ge4\) there is an integer \(N(j)\) such that, for all \(n\ge N(j)\), all \(m\) zeros of \(P_{n,j}\) are simple and negative and \(P_{n,j}\prec P_{n+l,j}\) for \(1\le l\le j\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L390) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+
+### ML-LARGE-BLOCKS-PAPER-ALL-CLASSIFICATION
+
+Every row \(P_{n,j}\) has only real zeros if and only if \(1\le j\le8\). For \(j=5,6,7,8\), every row has exactly \(\lfloor n/j\rfloor\) distinct negative zeros.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L661) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+
+### ML-LARGE-BLOCKS-PAPER-ALL-ALLGAPS
+
+For \(j=5,6,7,8\), \(n\ge0\), and \(1\le l\le j\), the rows satisfy \(P_{n,j}\prec P_{n+l,j}\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/large-blocks/large-blocks.tex#L796) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+
+## WT 规范偶根
+
+### ML-CANONICAL-RAMP-PAPER-TH-PROFILE
+
+The real even function \(W\) is in \(L^1\cap L^2\), has mass one and squared energy \(4/3\). As \(x\to+\infty\), \[ W(x)=e^{-\rho x}x^{-3/2}\bigl(2\Re(c e^{iyx})+O(x^{-1})\bigr),\quad c\ne0. \] For every real even integrable \(V\) of mass one and \(\|V\|_2^2=4/3\) with small \(e_1\), \(\|V-W\|_2\ll e_1^{1/4}\). For bounded even mass-one windows of radius \(R\), with the square allowed to change sign, the least \(\varepsilon\) is \(\asymp\delta_R\), where \(\delta_R=R^{-3/2}e^{-\rho R}\). The same order is valid if energy \(4/3\) is imposed.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L53) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+
+### ML-CANONICAL-RAMP-PAPER-TH-STRICT
+
+For every sufficiently large real \(a\), the normalized cutoff \(b_a=W\one_{[-a,a]}/\int_{-a}^aW\) has an autocorrelation dip at a lag \(a+O(1)\) of depth at least \(c\delta_a\), persisting on an interval of fixed positive length. There are \(d_1,d_2,e_0>0\) such that for sufficiently large actual radius \(R\) every real even mass-one window with \(B\ge0\) has \(e_1\ge e^{-(\rho-d_1)R}\). Already \(\int_{-1}^1|B-A|\le e_0\) forces \(T\ge e^{-(\rho-d_2)R}\). Every normalized complete witness then satisfies \(\Delta\gg e^{-(\rho-d_2)R}\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L66) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+
+### ML-CANONICAL-RAMP-PAPER-TH-REPAIR
+
+For every sufficiently large \(a\), a complete deterministic symmetric witness has a window \(V_a\) with \[ \begin{gathered} \|V_a-b_a\|_1+\|V_a-b_a\|_2=O(\delta_a),\qquad R\le(983/500)a+o(1),\qquad H=O(a),\\ \varepsilon\asymp\delta_a,\qquad T\asymp\inf_{\rm tables}\Delta\asymp\Delta_{\rm constructed}\asymp a\delta_a . \end{gathered} \] For each sufficiently large prescribed \(R\) this gives \(\varepsilon\asymp R^{-3/2}e^{-500\rho R/983}\) and complete cost \(\asymp R^{-1/2}e^{-500\rho R/983}\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L75) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+
+### ML-CANONICAL-RAMP-PAPER-TH-TILT
+
+Let \(m_V(s)=\int e^{st}V(t)\,dt\). In the subclass \(\log(1+m_V(\rho))=o(R)\), the optimal exponential rate in actual radius is \(\rho/2\) for \(e_1\) with \(B\ge0\), for \(T\) with \(B\ge0\) and vanishing interior error, and for complete normalized table cost. An explicit sequence attains these exponents with \(R=2a+O(1)\) and \(O(\delta_a)\) repair. An \(O(\delta_a)\) repair in \(L^2\) at \(R\le B_0a\), \(1<B_0<2\) fixed, with nonnegative square, must have exponentially large tilted exterior variation.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L91) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+
+### ML-CANONICAL-RAMP-PAPER-TH-COST
+
+Uniformly for small \(\eta>0\) and every finite \(\tau>0\), the least complete normalized excess over all windows with \(\varepsilon=\eta\), \(T=\tau\) is \[ \Theta(\eta^2+\tau). \] The smallest support radius and the smallest possible declaration, up to absolute factors, have order \(\log(1/\eta)+\log^+(1/\tau)+\tau/\eta\). The two targets can be attained exactly and simultaneously. For any specified normalized even window of radius \(R\ge1\), \(\|V\|_1\le M\), \(B\ge0\), \(\varepsilon\le1/2\), a deterministic symmetric table costs at most \(C_M(\varepsilon+T+2^{-q})\) with declaration \(H=3R+q+1\), \(q\ge1\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L111) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+
+### ML-CANONICAL-RAMP-PAPER-TH-PROJECTION
+
+With a unique minimizing measure, \[ \mathcal C(B)=\mathcal S(B)-\frac23 \min_{\substack{\nu\ge0,\ \operatorname{supp}\nu\subset[0,\infty)\\\nu-\mu\in H^{-1}(\R)}} \|\nu-\mu\|_B^2 . \] For each fixed real even \(E\in C_c^\infty(-1,1)\) with \(\int E=E(0)=0\), this correction vanishes for \(B=A+\eta E\) and all sufficiently small \(|\eta|\). The exact second-order cost is \[ Q(E)=\frac{2}{3\pi}\int_\R\frac{|\widehat E(\xi)|^2}{\xi^2\widehat A(\xi)^2}\,d\xi . \] In fact every complete normalized family with \((V_\eta*V_\eta-A)/\eta\to E\) in \(L^1\) has \(\liminf\Delta_\eta/\eta^2\ge Q(E)\), and complete deterministic symmetric tables with \(R,H=O_E(\log(1/|\eta|))\) attain this coefficient.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L131) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+
+### ML-CANONICAL-RAMP-PAPER-TH-NEGATIVE
+
+For real even integrable mass-one windows, small \(e_1\) implies \[ \Nneg(V)\ge\Nneg(W)-Ce_1^{2/3}. \] The exponent is sharp among complete compact witnesses: for every sufficiently small \(e>0\) one can attain \(e_1\asymp e\) with \(e_1\le e\), \(\Nneg(W)-\Nneg(V)\asymp e^{2/3}\), \(e_\infty\asymp e^{2/3}\) and optimal complete cost \(\asymp e\). The construction allows radius to depend on \(e\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L163) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+
+### ML-CANONICAL-RAMP-PAPER-TH-FINITE
+
+Every single nonnegative symmetric WT window with any admissible complete table has \(\alpha\beta>8/9+3/12500\). A normalized signed symmetric single window with \(\Delta\le3/12500\) has \[ \Nneg(V)\ge523336697/(5\cdot10^{11})>1/1000. \]
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/wt-derandomization/canonical-ramp.tex#L180) · [Zenodo](https://doi.org/10.5281/zenodo.24780685)
+
+## Gamma 加权集合划分
+
+### ML-GAMMA-LARGE-BLOCKS-PAPER-G-SMALL
+
+For every fixed \(j\ge2\) there is \(\kappa_j>0\) such that for every \(0<\kappa\le\kappa_j\), every \(n\ge1\), and every \(1\le h\le j\), \(R_{n,j}^{(\kappa)}\prec R_{n+h,j}^{(\kappa)}\), with all zeros simple and negative. For every \(\delta>0\) there is also \(N_\delta\) such that \(n\ge N_\delta,\ \delta n\le j\le n\) gives simple negative roots simultaneously for every \(0<\kappa\le\infty\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L94) · [Zenodo](https://doi.org/10.5281/zenodo.24780945)
+
+### ML-GAMMA-LARGE-BLOCKS-PAPER-G-FINITE
+
+At \(n=18420,j=9\), the pair obtained by continuity from the nonreal ordinary pair becomes real as \(\kappa\) decreases through a unique local collision, with \[ \begin{aligned} 2349711.96337950700&<\kappa_*<2349711.96337956222,\\ -0.48265844242343247615&<t_*<-0.48265844242343227614 . \end{aligned} \] A disk following this pair has total multiplicity two throughout \(0\le 20000000/\kappa\le9\). Another conjugate pair persists near the collision. The entire row is nonreal-rooted for every \(\kappa>\kappa_*\). The six complete counts in Table~\ref{g:census} are exact.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L161) · [Zenodo](https://doi.org/10.5281/zenodo.24780945)
+
+### ML-GAMMA-LARGE-BLOCKS-PAPER-3
+
+The set \(\HH_{18421,9}\) contains \((0,2^{-4032}]\) and \([2^{3252},\infty)\) and avoids the closed interval \(\bigl[2000000000000/1000001,2000000000000/999999\bigr]\). The sets for rows \(14712,15105,15733,16769\) at the same cutoff are also disconnected.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L227) · [Zenodo](https://doi.org/10.5281/zenodo.24780945)
+
+### ML-GAMMA-LARGE-BLOCKS-PAPER-G-RARE
+
+Fix \(j\ge6\) and put \(m=j-1,\ X(\eta)=\kappa\), \(\varphi=2\pi/m,\ b=1-\cos\varphi\). There is a unique \(v\in(0,\pi/2)\) with \(v\cot v=b\). At each sufficiently large fixed finite shape the ordinary row limit \(p_j(\kappa)\) of the nonreal fraction exists. With \(H=(m-1)/2,\ D=(m-\tfrac12)\sin^2\varphi\), \[ p_j(\kappa)=\frac{j}{\pi}\left\{\frac{v}{\eta} +\frac{(H-b)v+ v(D-v^2/2-Hb)/(b(1-b)-v^2)}{\eta^2}\right\} +O_j(\eta^{-3}). \] Up to an \(O_j(e^{-c_j\eta})\) error this is real analytic in \(1/\eta\) near zero. At \(j=2,3,4,5\) every sufficiently large fixed finite shape instead has eventual full-window interlacing; for \(j=2\) this holds at every fixed positive finite shape.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L277) · [Zenodo](https://doi.org/10.5281/zenodo.24780945)
+
+### ML-GAMMA-LARGE-BLOCKS-PAPER-5
+
+For every \(j\ge6\), every sufficiently large \(n\) has disconnected \(\HH_{n,j}\). A fixed compact positive shape interval contains at least \(c_j n\) distinct transverse folds for every sufficiently large \(n\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/gamma-large-blocks.tex#L320) · [Zenodo](https://doi.org/10.5281/zenodo.24780945)
+
+## 采样 Turán 不等式
+
+### ML-SAMPLED-TURAN-PAPER-T-MAIN
+
+For \(p=7,8,9\) and every integer \(n\ge p\), \(F_d\) has only simple negative roots. At every one of them, \[ \frac{c}{2d}B(t)^2-A(t)C(t)>0 . \] The updated rows \(M_{n-3,p-4}\prec M_{n,p-1}\) strictly interlace. The three strengths \(d\) are \(1,4,10\), and their Tur\'an coefficients \(c/(2d)\) are respectively \(10,35/8,14/5\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/eligible-triple-turan.tex#L90) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+
+### ML-SAMPLED-TURAN-PAPER-T-DENSITY
+
+Fix \(j\ge4\). There exist \(c_j>0,\ N_j\) such that \(n\ge N_j,\ r\le e\le c_j n,\ 0<\eta\le1\) imply \(U_{n-r,e-r,\eta}\prec U_{n,e,\eta}\). Both rows have simple negative roots and each upper root moves strictly right as \(\eta\) increases.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/partitions/eligible-triple-turan.tex#L230) · [Zenodo](https://doi.org/10.5281/zenodo.24780977)
+
+## 五行圆柱
+
+### ML-FIVE-ROW-CYLINDERS-PAPER-THM
+
+For \(n\ge3\), \[ \gamma(n)=\lceil23n/10\rceil+ \ind_{\{n\bmod20\in\mathcal R\}}-\ind_{\{n\in\{6,9\}\}} . \] Every feasible cyclic labeling satisfies \(D(x)\le5(10W-23n)\). Equality with \(D(x)>0\) occurs. The labelings of weight \(23n/10\) exist precisely for \(20\mid n\) and are exactly the twenty translates of \(B\) repeated around the cylinder.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/five-row-cylinders/five-row-cylinders.tex#L30) · [Zenodo](https://doi.org/10.5281/zenodo.24645978)
+
+### ML-FIVE-ROW-CYLINDERS-PAPER-2
+
+\(M(n)\le46\), with equality exactly at \(n=48\). For \(n\ge49\), in residue order \(n\bmod 10=0,1,\ldots,9\), the values are \[ (13,4,33,17,7,36,20,10,42,23). \]
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/five-row-cylinders/five-row-cylinders.tex#L60) · [Zenodo](https://doi.org/10.5281/zenodo.24645978)
+
+## 双权 Delannoy 三角阵
+
+### ML-DELANNOY-PRODUCTS-PAPER-MAIN
+
+For $d\ge 1/3$ and $c>0$, each $G_n$ has $n$ distinct negative zeros. For every fixed $0<d<1/3$ and all sufficiently large odd $n$, there is an $\varepsilon(d,n)>0$ such that $G_n$ has a nonreal conjugate pair for $0\le c<\varepsilon(d,n)$.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/delannoy-products/delannoy-products.tex#L27) · [Zenodo](https://doi.org/10.5281/zenodo.24645976)
+
+### ML-DELANNOY-PRODUCTS-PAPER-2
+
+The rows of $D_1^2$ in the Delannoy clause of Mao and Wang's Conjecture 4.1 \cite{mw} have simple roots in $(-4-3\sqrt2,-3+2\sqrt2)$. Their least and greatest roots converge to the respective endpoints as $n\to\infty$.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/delannoy-products/delannoy-products.tex#L30) · [Zenodo](https://doi.org/10.5281/zenodo.24645976)
+
+## 紧支撑卷积平方
+
+### ML-CONVOLUTION-RADIUS-PAPER-TH-RATE
+
+For \(v>0\) and \(\beta>1/v\), there are \(c_v,C_{v,\beta}>0\) such that for all sufficiently large \(R\) \[ c_v R^{-2}\le \sup_{A\in\cP_{v,\beta}} e_R(A)\le C_{v,\beta}R^{-2}. \] The two bounds also hold for each norm separately. For every fixed \(A\) one has \(R^2e_R(A)\to0\). If \(\beta=1/v\), then \(e_R(A)=0\) for \(R>v/2\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/convolution-radius/convolution-radius.tex#L30) · [Zenodo](https://doi.org/10.5281/zenodo.24645980)
+
+### ML-CONVOLUTION-RADIUS-PAPER-TH-JOINT
+
+For each fixed input and all sufficiently large \(R\), there is a smooth deterministic WT pair \(V_R,T_R\), even in the respective centred coordinates, with \(L=50R\), declared width \(12R\), and actual window support inside \([-R,R]\). It satisfies \begin{align*} \|V_R*V_R-A\|_\infty+\|V_R*V_R-A\|_1 &=o_A(R^{-2}),\\ \|V_R*T_R-C_L^+\|_\infty &\longrightarrow0,\\ \|V_R\|_2^2-B &=o_A(R^{-2}),\qquad \|T_R\|_2^2-2L\longrightarrow H . \end{align*} The covering inequality and the nonnegativity of the autocorrelation hold pointwise.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/convolution-radius/convolution-radius.tex#L138) · [Zenodo](https://doi.org/10.5281/zenodo.24645980)
+
+## 七边形单位方向分类
+
+### ML-HEPTAGON-DIRECTIONS-PAPER-1
+
+The unit vectors of \(M_h\) are precisely \(\coprod_{k=-h}^h\delta^k U\). The additive group generated by the reflected directions is \(M_1\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/heptagon-directions/heptagon-directions.tex#L27) · [Zenodo](https://doi.org/10.5281/zenodo.24645984)
+
+### ML-HEPTAGON-DIRECTIONS-PAPER-COL
+
+The unit-distance graph on \(M_1\) has least additive colour-group order six, and admits a circular \((28,5)\)-colouring. Its ordinary chromatic number lies in \(\{5,6\}\). Starting with \(U\cup\delta U\), add the pairs \(\{\pm\delta^{-1}\xi^k\}\) indexed by \(I\subseteq\Z/21\). An additive five-colouring exists whenever \(|I|\le14\). At \(|I|=15\) exactly 21 choices obstruct all such colourings: their complements are the unions of two residue classes modulo seven. For the 98 oriented directions used by \(G_{449}\), the chromatic number of the infinite graph is five.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/heptagon-directions/heptagon-directions.tex#L44) · [Zenodo](https://doi.org/10.5281/zenodo.24645984)
+
+## 四次幂 Sidon 区间
+
+### ML-QUARTIC-INTERVALS-PAPER-MAIN
+
+There exists an absolute \(c_1>0\) such that every collision with sufficiently large \(N\) satisfies \[ H\ \ge\ c_0 N^{3/5}+c_1 N^{3/10}(\log N)^{1/3936600}. \] Consequently, for every fixed \(C\ge0\) and all sufficiently large integers \(B\), the fourth powers with arguments in the closed interval \([B,B+c_0 B^{3/5}+C B^{3/10}]\) are Sidon.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/quartic-intervals/quartic-intervals.tex#L19) · [Zenodo](https://doi.org/10.5281/zenodo.24645982)
+
+### ML-QUARTIC-INTERVALS-PAPER-INT
+
+\(k>a^2,\ D>0\), and \(J=F/D\) is an integer at least twelve.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/quartic-intervals/quartic-intervals.tex#L44) · [Zenodo](https://doi.org/10.5281/zenodo.24645982)
+
+## 单长列和双长列 Schubert
+
+### ML-SCHUBERT-JACOBI-PAPER-TH-BOARDS
+
+Let \(n\ge2\), \(p,q\ge0\), and \(1\le H<n\); assume all columns are admissible in rank \(n\). Give the board \(1^p,2^q,H\) arbitrary nonnegative column weights. The last column may instead have nonnegative row weights \(w_1\ge\cdots\ge w_H\). Then \(Z\) has \(n\) simple negative zeros. Whenever at least one admissible cell has positive weight, \(F\) satisfies \[ \sgn F(r)=-\sgn A_n'(r)\qquad (0<r<1,\ A_n(r)=0). \tag{1} \] In particular, if \(0<r_1<\cdots<r_k<r_{k+1}=1\) are the positive nodes followed by the endpoint, \(F\) has exactly one zero in each \((r_i,r_{i+1})\), \(1\le i\le k\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L82) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+
+### ML-SCHUBERT-JACOBI-PAPER-TH-DOUBLE
+
+Let \(1\le H\le K<n\). Give every column of an admissible board \(1^p,2^q,H,K\) an independent finite nonnegative weight. Then \(Z\) has \(n\) simple negative zeros whenever any one of the following conditions holds: \[ \begin{array}{ll} \text{\rm(i)}\ K\le33,&\text{\rm(ii)}\ n\ge256K,\\ \text{\rm(iii)}\ K\ge2904,\ n\ge64K, &\text{\rm(iv)}\ K\ge2\cdot10^{19}. \end{array} \] The same conclusion holds if both heights lie in \(\{n-3,n-2,n-1\}\). In each case the nonzero boards satisfy \eqref{eq:sign}. In particular all two-long-column boards are covered when \(n\ge128\cdot10^{19}\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L98) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+
+### ML-SCHUBERT-JACOBI-PAPER-LE-EDGE
+
+At every positive node as above, \(z>\eta=27/[2(n(n+3)+10)]\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L218) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+
+### ML-SCHUBERT-JACOBI-PAPER-TH-PREFIX
+
+Let \(r>0\) be a zero of \(A_n\), \(n\ge2\), and define \[ S_h(r)=\sum_{j=1}^h\frac{A_j(r)A_{n-j}(r)}{rA_{n-1}(r)}. \] Then \(S_{n-1}(r)=4n(n+1)/[(n+3)(n+4)(1-r^2)]>0\), and \[ 0<S_h(r)<S_{n-1}(r)\qquad(1\le h<n-1). \]
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L404) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+
+### ML-SCHUBERT-JACOBI-PAPER-COR-ROWWEIGHTS
+
+If \(w_1\ge\cdots\ge w_{n-1}\ge0\) and \(w_1>0\), then \(A_n+\sum_{j=1}^{n-1}w_jF_{n,\{j\}}\) satisfies \eqref{eq:sign}. It has \(n\) simple roots in \((-1,1)\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L585) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+
+### ML-SCHUBERT-JACOBI-PAPER-LEM-FINITE
+
+[Finite ranks and short prefixes] Each present quotient in \eqref{eq:truncated} is positive if \(n\le256\), if \(H\le128\), or if \(n\ge8H\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L610) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+
+### ML-SCHUBERT-JACOBI-PAPER-LEM-BANDS
+
+[Finite spectral bands] Suppose \(n\ge257\), \(H\ge129\), \(H>n/8\). Every present quotient is positive if \(r\le19/20\), if \(nu\ge50\), or if \(i=1\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L657) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+
+### ML-SCHUBERT-JACOBI-PAPER-LEM-EDGE
+
+[Continuous outer certificate] Under the hypotheses of Lemma~\ref{lem:bands}, the three decorated signs hold for \(2\le i\le16\) in the remaining band.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/schubert-jacobi/schubert.tex#L702) · [Zenodo](https://doi.org/10.5281/zenodo.24780805)
+
+## WT 指定轮廓宽度
+
+### ML-WT-WIDTH-PAPER-TH-POLES
+
+Suppose \(S=G^2\) in the Laurent ring, with \(G(1)=1\), and reduce \(R=Q/G\). Let \(\mathcal P\) be its poles in \(\C\setminus\{0\}\). If \(\mathcal P\) is empty, then \(w_*(\varepsilon)=O(1)\). Otherwise, write \[ \lambda=\min_{\zeta\in\mathcal P}2|\log|\zeta||,\qquad b=\max_{\substack{\zeta\in\mathcal P\\2|\log|\zeta||=\lambda}}\ord_{\zeta}(R), \] where \(\ord_{\zeta}(R)\) denotes pole order. Then \(\lambda>0\) and, with \(L=\log(1/\varepsilon)\), \begin{equation} w_*(\varepsilon)=\frac{2}{\lambda}\big[L+(b-1)\log L\big]+O(1). \end{equation} The upper construction preserves \(A\) and both costs exactly. If \(H>0\), the pole case gives \[ K_*(\varepsilon)= \frac{16B}{H\lambda^2}L^2+ \frac{32B(b-1)}{H\lambda^2}L\log L+O(L). \] In the no-pole case \(K_*(\varepsilon)=O(1)\) when \(H>0\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/wt-width/wt-width.tex#L66) · [Zenodo](https://doi.org/10.5281/zenodo.24990677)
+
+### ML-WT-WIDTH-PAPER-TH-TWOCELL
+
+There are absolute constants \(c,C,\delta>0\), with \(\delta<\log2\), such that for all sufficiently large \(N\) \begin{align*} e_N^{\rm rel}\asymp b_N^{\rm rel}&\asymp 2^{-N}(1+N)^{-3/2},\\ e^{-(\log 2-\delta)N}\le e_N\le b_N&\le C2^{-N/2},\\ b_{2N}&\le C(1+N)^{3/2}e_N,\\ b_N&\le C(1+N)^{3/4}\sqrt{e_N}. \end{align*} For the nonflat table \(\tau\) above, there are full outputs of width \(2N+O(1)\) with the two costs exact and joint error at most \(C(1+N)^2 2^{-N/2}\), uniformly in the allowed \(D\). The exponential loss in the second line holds for every full output with this autocorrelation target.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/wt-width/wt-width.tex#L188) · [Zenodo](https://doi.org/10.5281/zenodo.24990677)
+
+### ML-WT-WIDTH-PAPER-TH-PELL
+
+Every bounded real even window of mass one and support in \([-w/2,w/2]\) satisfies \[ \|V*V-A\|_1\ge \frac{e^{-3\pi/4}}{1024\cdot6^4\max(w,\sqrt2)^4}. \] Conversely, the infimum of \(\|V*V-A\|_1+\|V*V-A\|_\infty\) in this signed window class is \(O(w^{-4})\) for all sufficiently large \(w\), when the pointwise sign constraint is dropped. In the full problem \eqref{eq:error} we obtain \(w_*(\varepsilon)\gtrsim\varepsilon^{-1/4}\), and \(K_*(\varepsilon)\gtrsim\varepsilon^{-1/2}\) for the indicated box table.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/wt-width/wt-width.tex#L351) · [Zenodo](https://doi.org/10.5281/zenodo.24990677)
+
+### ML-WT-WIDTH-PAPER-TH-NEAROPTIMAL
+
+Let \(z_0=-\rho+iy\), with \(\rho>0\) and \(y\in(37307/5000,9327/1250)\), be the root of \(e^{-z_0}=1-z_0\) certified in \cite[\S5.1]{aw}. With \(L=\log(1/\Delta)\), uniformly over the single-even subclass as \(\Delta\downarrow0\), \[ \rho W\ge\tfrac12 L-\log L-O(1). \] In particular every such sequence of witnesses has \(\liminf_{\Delta\downarrow0}W/L\ge 1/(2\rho)\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/wt-width/wt-width.tex#L432) · [Zenodo](https://doi.org/10.5281/zenodo.24990677)
+
+## 奇数覆盖系统
+
+### ML-ODD-COVERINGS-PAPER-THM
+
+Let \(a\ge1\), let \(q,r\ge5\) be distinct primes, and put \(n=3^a,\ M=(n-1)/2,\ L=(n+1)/2\). Then \[ u(nqr)=Lqr-n(q+r)+M+D_a,\qquad D_a=\begin{cases}0&a=1,\\3&a=2,\\4\cdot 3^{a-2}&a\ge3.\end{cases} \]
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/odd-coverings/ternary-tower.tex#L39) · [Zenodo](https://doi.org/10.5281/zenodo.24990628)
+
+### ML-ODD-COVERINGS-PAPER-2
+
+If \(p\ge1\), then \(\delta=(p-1)(AB-1)+Bu+Av+s\). If \(p=0\), then \(\delta\ge mk\) for every \(0\le m\le\min(u,A)\), \(0\le k\le\min(v,B)\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/odd-coverings/ternary-tower.tex#L63) · [Zenodo](https://doi.org/10.5281/zenodo.24990628)
+
+### ML-ODD-COVERINGS-PAPER-EX
+
+An exclusive assignment exists exactly when \(p\ge b_p\) at every vertex and \(h_p=1\) wherever \(p=b_p\). For the full divisor family of \(N=\prod_{i=1}^k p_i^{a_i}\), this says \(p_i\ge k\) for every \(i\), with \(a_i=1\) at equality.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/odd-coverings/ternary-tower.tex#L105) · [Zenodo](https://doi.org/10.5281/zenodo.24990628)
+
+## 确定性对称单窗
+
+### ML-EVEN-WINDOWS-PAPER-WTGRID-THM
+
+For each input law there are \(D_j\to\infty\) and deterministic even WT pairs \((V_j,T_j)\) of covering length \(2D_j\), with rational breakpoints and heights on finite uniform rational grids (constant on open cells, rational at the boundaries), such that \begin{gather*} \|V_j*V_j-A\|_1+\|V_j*V_j-A\|_\infty\longrightarrow0,\qquad \|V_j*T_j-C_{D_j}^+\|_1+\|V_j*T_j-C_{D_j}^+\|_\infty\longrightarrow0,\\ \|V_j\|_2^2\longrightarrow B,\qquad \|T_j\|_2^2-2D_j\longrightarrow H . \end{gather*} At every stage \(V_j*V_j\ge0\) on \(\R\) and \(V_j*T_j\ge1\) on \([-D_j,D_j]\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/even-windows/single-even-window.tex#L49) · [Zenodo](https://doi.org/10.5281/zenodo.24644408)
+
+### ML-EVEN-WINDOWS-PAPER-SMOOTH
+
+In Theorem~\ref{wtgrid:thm} one may replace the rational-grid condition by \(V_j,T_j\in C_c^\infty(\R)\). The same four limits and pointwise feasibility conditions hold for these even functions.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/even-windows/single-even-window.tex#L64) · [Zenodo](https://doi.org/10.5281/zenodo.24644408)
+
+### ML-EVEN-WINDOWS-PAPER-INFIMA
+
+Let \(\mathcal E\) be the set of actual cost pairs \((H,B)\) of all feasible laws, allowing all admissible geometries. Let \(\mathcal E_g\) and \(\mathcal E_s\) be the corresponding sets for single even rational-grid and single even smooth compactly supported pairs. Then in \(\mathbb R^2\), \[ \overline{\mathcal E_g}=\overline{\mathcal E_s}=\overline{\mathcal E}. \] The unrestricted, deterministic, symmetric and deterministic symmetric infima of \(2\sqrt{\alpha\beta}\) all equal \(4\sqrt2/3\). The single-pair rational-grid and smooth subclasses each have the same infimum.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/even-windows/single-even-window.tex#L71) · [Zenodo](https://doi.org/10.5281/zenodo.24644408)
+
+### ML-EVEN-WINDOWS-PAPER-COSTWIDTH
+
+Take the window with heights \(2/3,1/3\) on the two successive unit cells of \([0,2]\), and the table \(\ind_{[-2,4]}\). For a single even WT window of declared width \(v'\), let \(\varepsilon=\|V*V-A\|_\infty\) in centred coordinates and \(S=\max(2,v')\). For \(S\ge4\), \[ \varepsilon\ge \frac{5}{648eS}\,2^{-S}. \] For any sequence with \(\varepsilon_j\to0\) and \(\limsup_j\alpha_j\beta_j\le10/9\), its sufficient cardinality thresholds in \cite[Theorem~2.3, (1)]{cot} satisfy \[ \liminf_{j\to\infty} \frac{4(1+v'_j\sqrt{\beta_j/\alpha_j})^2}{\log^2(1/\varepsilon_j)} \ \ge\ \frac{10}{9(\log 2)^2}. \]
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/even-windows/single-even-window.tex#L89) · [Zenodo](https://doi.org/10.5281/zenodo.24644408)
+
+## 连续速度跑者相位邻域
+
+### ML-PHASES-PAPER-MAIN
+
+Let $p\ge7$ be prime. Take $Q=(p-1)/2$ if $p\equiv3\pmod4$ and $Q=(p-3)/2$ otherwise. Set $r_0=1/(2Q(p+1))$. On $\max_j|u_j|\le r_0$ one has $F(u)=1/p+M(u)$. Every larger centred cube contains a point where $F(u)>1/p+M(u)$.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/phases/phases.tex#L49) · [Zenodo](https://doi.org/10.5281/zenodo.24990681)
+
+### ML-PHASES-PAPER-TUBE
+
+Let $p\ge7$ be prime. If the order of $2$ in $G$ is odd, then \[ R(u)\le \frac{2(p+1)}{3p-1}\,\frac1p \quad\Longrightarrow\quad F(u)\ge1/p . \]
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/phases/phases.tex#L115) · [Zenodo](https://doi.org/10.5281/zenodo.24990681)
+
+## 固定 57 人的最优扩展
+
+### ML-FROZEN-EXTENSION-PAPER-THM-FROZEN
+
+Among configurations obtained from \(B\) by adding one runner with a distinct positive integer speed and arbitrary real phase, the least covering radius is \[ d_*=\frac{1359451}{79000000}. \] The speed is uniquely \(528344\). At that speed the full set of optimal phases modulo one is the closed interval with left endpoint \(4737613/31600000\) and length \(178783/158000000\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/frozen-extension.tex#L80) · [Zenodo](https://doi.org/10.5281/zenodo.24990692)
+
+### ML-FROZEN-EXTENSION-PAPER-COR-STABILITY
+
+Keep the 57 speeds of \(B\) and move each of its phases by at most \(\epsilon\) in circular distance. With any additional runner the covering radius is at least \(d_*-\epsilon\). At \(\epsilon=1207609/4661000000\) this is \(1/59\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/frozen-extension.tex#L170) · [Zenodo](https://doi.org/10.5281/zenodo.24990692)
+
+### ML-FROZEN-EXTENSION-PAPER-THM-WEIGHTS
+
+If all runners of \(B\) are retained, appending any seven runners of positive integer speed and arbitrary real phase cannot achieve radius at most \(1/59\). Repeated speeds among the extra runners or between the extra and retained runners are allowed. Consequently a 58-runner configuration of radius at most \(1/59\) can contain at most 50 of the original 57 speed--phase pairs.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/frozen-extension.tex#L190) · [Zenodo](https://doi.org/10.5281/zenodo.24990692)
+
+## 孤独跑者兼容替换
+
+### ML-COMPATIBLE-REPLACEMENTS-PAPER-LEM-PRIMITIVE
+
+[Primitive-residue test] For the rule to cover every time for which a speed it affects was responsible in the even seed, for every \(N\) and admissible odd scale, it is necessary and sufficient that the intervals \[ \left[\frac qv(-1-h_v),\,\frac qv(1-h_v)\right], \qquad v\in P,\quad vk/q+a_v\in\Z , \tag{1} \] cover \([-1,1]\) for every \(q\in Q\) and \(0\le k<q\) with \(\gcd(k,q/2)=1\).
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/compatible-replacements.tex#L86) · [Zenodo](https://doi.org/10.5281/zenodo.24990686)
+
+### ML-COMPATIBLE-REPLACEMENTS-PAPER-THM-MAIN
+
+For every \(n\ge1\), \[ E_n\ge \max\left\{\fl{n/125},\ \fl{\frac{36071n-11671970}{4337929}}\right\}. \tag{3} \] Moreover, \[ \liminf_{n\to\infty}\frac{E_n}{n} \ \ge\ \frac{577511}{69406489}. \tag{4} \]
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/compatible-replacements.tex#L264) · [Zenodo](https://doi.org/10.5281/zenodo.24990686)
+
+### ML-COMPATIBLE-REPLACEMENTS-PAPER-PROP-NP
+
+The existence of such a rule of gain at least \(r\) is decidable. With \(L\) in unary and \(r\) given as an integer, the decision problem belongs to NP.
+
+已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
+
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/runners/compatible-replacements.tex#L365) · [Zenodo](https://doi.org/10.5281/zenodo.24990686)
+
+## 新增素数后精确覆盖补全
+
+### ML-SINGLETON-STAIRCASE
+
+在 CRT 三轴 p<q<r 的线自由、非空均衡单点集，存在 2≤k≤p 的阶梯正规形。将三轴各分 k 个非空块 X_s,Y_i,Z_j，(s,i,j) 属于阶梯当且仅当循环顺序 s,s+1,…,k−1,0,…,s−1 中 j 先于 i；反向也成立。
+
+定理 1 的正规形。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/papers/editions/exact-cover-completion/exact-cover-completion.tex) · 2026-11-30T23:28:14+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990671)
+
+### ML-SINGLETON-KOREC-COMPLETION
+
+该均衡线自由单点集在基底周期 m=pqr 内能补全当且仅当 k=2，等价于两互补相对盒的并。
+
+定理 1 中的 Korec 1985 定理 1(iii) 重述。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/papers/editions/exact-cover-completion/exact-cover-completion.tex) · 2026-11-30T23:28:14+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990671)
+
+### ML-SINGLETON-CARDINALITY
+
+给定 2≤k≤p，最小基底单点集大小 M_k=(k−1)pq−(k(k−1)/2)(p+q−r)。当 p≥3，最小不可补全集 M_3=2pq−3p−3q+3r；p=2 无障碍。
+
+定理 2；M_2 已见 Korec 1985 定理 2(2.5)。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/papers/editions/exact-cover-completion/exact-cover-completion.tex) · 2026-11-30T23:28:14+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990671)
+
+### ML-SINGLETON-ONE-PRIME
+
+对任何新素数 ℓ∤pqr，将阶梯单点集 R 放在模 ℓ 的第零层并保持其余层无单点，恰能在周期 ℓpqr 补全当且仅当 k≤4。p≥5 时最小障碍 M_5=4pq−10p−10q+10r。
+
+定理 3；五块有限障碍有原整数与 Lean 证书。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/papers/editions/exact-cover-completion/exact-cover-completion.tex) · 2026-11-30T23:28:14+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990671)
+
+## Eulerian 矩阵平方
+
+### ML-EULERIAN-EVENTUAL-FULL-ROW-REAL-ROOTEDNESS
+
+There exists \(N\) such that for every \(n\ge N\), all \(n\) zeros are simple real and the \(n-1\) nonzero ones are negative.
+
+Recovered both the asymptotic join and a stronger explicit join below.
+
+[审计原文](../harvest/2026-12-09/eulerian/eulerian-audit.md)
+
+### ML-EULERIAN-EXPLICIT-FULL-ROW-REAL-ROOTEDNESS
+
+Prior bound \(\log n\ge2{,}000{,}000\). This audit joins the existing endpoint lemmas to the annular refinement at \(\log n\ge1200\).
+
+The disk starts at \(n\ge10^8\), the exterior applies to every row, and \(\sqrt n/50-1\ge\sqrt n/51\) once \(\sqrt n\ge2550\). Both requirements hold at the smaller cutoff.
+
+[审计原文](../harvest/2026-12-09/eulerian/eulerian-audit.md)
+
+### ML-EULERIAN-FINITE-FULL-ROW-CERTIFICATE
+
+Every row \(1\le n\le1040\) has simple strictly negative nonzero roots. The polynomials after division by \(x\) strictly interlace for every adjacent pair within the range.
+
+Read outward-rounded Arb checker and factor \(2^{24}\) sign-clustering argument. Reran an independent standard-library Worpitzky and exact integer Sturm checker for \(1\le n\le33\), including strict adjacent comparisons by signed Cauchy indices. The Phase Six record identifies the \(1040\)-row replay and dependency version.
+
+[审计原文](../harvest/2026-12-09/eulerian/eulerian-audit.md)
+
+### ML-EULERIAN-FIXED-ANNULI-AND-DISK
+
+For every fixed \(0<a<b<\infty\), every zero in \(a\le|x|\le b\) is simple and negative for all sufficiently large \(n\). The later disk result includes \(|x|\le b\) and the simple zero at zero.
+
+Analytic sign argument and complex root counts.
+
+[审计原文](../harvest/2026-12-09/eulerian/eulerian-audit.md)
+
+### ML-EULERIAN-ALL-DEGREE-DISKS
+
+For every \(n\ge1\), every zero in \(|x|\le1\), in \(|x|\le10\), and in \(|x|\le\max(1,e^{-1}n^{1/10000})\) is simple real. For \(n\ge2\) the last result gives at least \(\max(0,\lfloor n(1-21000/\log n)\rfloor)\) simple strictly negative zeros.
+
+Bounds compare conjugate and adjacent poles on full circles. The small-degree portion uses exact root isolation.
+
+[审计原文](../harvest/2026-12-09/eulerian/eulerian-audit.md)
+
+### ML-EULERIAN-ALL-DEGREE-QUARTER-BULK
+
+The real roots in \([-1,-e^{-10}]\) are simple at every degree. The open interval has at least \(\max(0,\lfloor(n+1)/4\rfloor-1)\) distinct roots. At \(n\ge128\), normalized cosine error is below \(0.0036\) and its derivative error below \(0.0053(n+1)\).
+
+Current Git tightened the finite-check wording. The workspace-only copy adds no theorem.
+
+[审计原文](../harvest/2026-12-09/eulerian/eulerian-audit.md)
+
+### ML-EULERIAN-SQUARE-ROOT-DISK-AND-COUNT
+
+For \(n\ge10^8\), all zeros in \(|x|\le\exp(\sqrt n/50-1)\) are simple real. At least \(n-500\sqrt n\) simple strictly negative zeros lie below \(\exp(\sqrt n/50)\). For every \(n\ge1\) at least \(\max(0,n-10000\sqrt n)\) zeros are simple and strictly negative.
+
+The last main section strengthens the introductory simplicity count \(n-1000\sqrt n\). It finds a larger circle at a computed phase and matches its argument-principle count to negative-axis crossings.
+
+[审计原文](../harvest/2026-12-09/eulerian/eulerian-audit.md)
+
+### ML-EULERIAN-POSITIVE-MIDDLE
+
+For each \(\epsilon>0\), along every sequence \(n\to\infty\), \(T=\log|x|\to+\infty\), \(T\le n^{1/2-\epsilon}\), the zeros are eventually simple negative. For \(T\to\infty,\ T=o(\sqrt n)\), tilt by \(r=|(e^{T+i\alpha}-1)/(T+i\alpha)|\). The deficit \(h=n-j\) has mean \(n/\log(nr)(1+o(1))\) and variance \(n/\log^2(nr)(1+o(1))\), uniformly in \(\alpha\).
+
+Analytic mode, pole suppression and two-pole count.
+
+[审计原文](../harvest/2026-12-09/eulerian/eulerian-audit.md)
+
+### ML-EULERIAN-CUBE-ROOT-REGION
+
+For every fixed \(c>0\), all sufficiently large \(n\) have only simple negative zeros in \(T\ge c n^{1/3}\). At \(T\sim\tau n^{1/3}\) the local interference equation is \(\cos(a+b+2\pi\xi)=-e^{-2\pi^2/\tau^3}\cos(a-b)\).
+
+This is an asymptotic local equation and an eventual region theorem. Its multiplier has absolute value \(<1\) for each fixed \(\tau>0\).
+
+[审计原文](../harvest/2026-12-09/eulerian/eulerian-audit.md)
+
+### ML-EULERIAN-SQUARE-ROOT-ANNULUS
+
+For \(\log n\ge1200\), all zeros with \(\sqrt n/51\le T\le100\sqrt n\) are simple negative.
+
+Audited real-coefficient two-root collision via the negative mixed derivative term. The independent mixed estimate has constant \(e^{70}+1\), with the first proof using \(e^{90}\).
+
+[审计原文](../harvest/2026-12-09/eulerian/eulerian-audit.md)
+
+### ML-EULERIAN-EXTERIOR
+
+For every fixed \(c>0\), the region \(T\ge c\sqrt n\) is eventually simple negative. At all degrees the region \(T\ge100\sqrt n\) is simple negative and contains at least \(\max(0,\lfloor\sqrt n/100\rfloor-5)\) roots.
+
+Exact reciprocal double sum, fixed ties and growing two-index modes.
+
+[审计原文](../harvest/2026-12-09/eulerian/eulerian-audit.md)
+
+### ML-EULERIAN-INTEGER-POSITIVE-LOG-PHASE-GRID
+
+For large enough \(n\), at every \(T\ge0\) with \(\Phi_n(T)=k\pi\), the sign of \(H_n(-e^T)\) is \((-1)^k\). Consecutive tests above the counted inner circle isolate one root each. The final achieved integer phase is \(n\pi\). For fixed \(0<a<b\), the real quotient \(H_n(-e^T)/G_n(-(1+e^T)/(T+i\pi))\) is bounded above and away from zero at every such test with \(a\sqrt n\le T\le b\sqrt n\) for large enough \(n\).
+
+Verified the two-case positive Wronskian and the successive regimes \(T^2/n\to\infty\). The existence of an effective bound for real-rootedness does not make the grid’s starting threshold explicit.
+
+[审计原文](../harvest/2026-12-09/eulerian/eulerian-audit.md)

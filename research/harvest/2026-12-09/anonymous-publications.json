@@ -1,0 +1,1433 @@
+{
+  "checked_at": "2026-12-09T01:54:51.916368+00:00",
+  "zenodo": [
+    {
+      "slug": "schubert-general",
+      "http": 200,
+      "record": 24990564,
+      "doi": "10.5281/zenodo.24990564",
+      "conceptdoi": "10.5281/zenodo.24990563",
+      "version": "1.0.0",
+      "title": "Zeros of Schubert matroid Z-polynomials for arbitrary Ferrers shapes",
+      "files": [
+        {
+          "name": "schubert-general-reproduction.zip",
+          "url": "https://zenodo.org/records/24990564/files/schubert-general-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "b67644c3c924a04e2f3aed44470ae83e2f5d991daf5b14dd37ce497c3f472ee9",
+          "expected_sha256": "b67644c3c924a04e2f3aed44470ae83e2f5d991daf5b14dd37ce497c3f472ee9",
+          "matches": true,
+          "bytes": 2857
+        },
+        {
+          "name": "schubert-general-source.zip",
+          "url": "https://zenodo.org/records/24990564/files/schubert-general-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "ded6a2e305e587805d80ae3e71f57004995497679ebbeb8306eabbf8e2473626",
+          "expected_sha256": "ded6a2e305e587805d80ae3e71f57004995497679ebbeb8306eabbf8e2473626",
+          "matches": true,
+          "bytes": 10992
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24990564/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "4c8e76c9e32dcc2830ebe77f6cb3f97dae51efc619cd8c62db041a33db27cd7e",
+          "expected_sha256": "4c8e76c9e32dcc2830ebe77f6cb3f97dae51efc619cd8c62db041a33db27cd7e",
+          "matches": true,
+          "bytes": 360
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24990564/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "3d74fb1aced30812065521d3e0b8689576ed4263c1e8d3e1bf0e379f6189a545",
+          "expected_sha256": "3d74fb1aced30812065521d3e0b8689576ed4263c1e8d3e1bf0e379f6189a545",
+          "matches": true,
+          "bytes": 271
+        },
+        {
+          "name": "schubert-general.pdf",
+          "url": "https://zenodo.org/records/24990564/files/schubert-general.pdf?download=1",
+          "http": 200,
+          "download_sha256": "0a646025cb3cb81a0c84742cecae10b0ffeafb764123b1abe3e930f997ec65b5",
+          "expected_sha256": "0a646025cb3cb81a0c84742cecae10b0ffeafb764123b1abe3e930f997ec65b5",
+          "matches": true,
+          "bytes": 315684
+        }
+      ]
+    },
+    {
+      "slug": "growing-blocks",
+      "http": 200,
+      "record": 24990609,
+      "doi": "10.5281/zenodo.24990609",
+      "conceptdoi": "10.5281/zenodo.24990608",
+      "version": "1.0.0",
+      "title": "Real and nonreal zeros of large-block set-partition polynomials at growing thresholds",
+      "files": [
+        {
+          "name": "growing-blocks.pdf",
+          "url": "https://zenodo.org/records/24990609/files/growing-blocks.pdf?download=1",
+          "http": 200,
+          "download_sha256": "77d2c035114ed95e79c06feb095d4fec757f3ff9751b71ecf46187204688bac2",
+          "expected_sha256": "77d2c035114ed95e79c06feb095d4fec757f3ff9751b71ecf46187204688bac2",
+          "matches": true,
+          "bytes": 403396
+        },
+        {
+          "name": "growing-blocks-source.zip",
+          "url": "https://zenodo.org/records/24990609/files/growing-blocks-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "8bf3a4693eb7b2a58662a24630da3982ce5dc643712abddc312263f7c874dc73",
+          "expected_sha256": "8bf3a4693eb7b2a58662a24630da3982ce5dc643712abddc312263f7c874dc73",
+          "matches": true,
+          "bytes": 58876
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24990609/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "c84b3d01abeae9359c53d69c42c00bc0da58fe4fa014e2b9d3f708266ce2ff5d",
+          "expected_sha256": "c84b3d01abeae9359c53d69c42c00bc0da58fe4fa014e2b9d3f708266ce2ff5d",
+          "matches": true,
+          "bytes": 779
+        },
+        {
+          "name": "growing-blocks.tex",
+          "url": "https://zenodo.org/records/24990609/files/growing-blocks.tex?download=1",
+          "http": 200,
+          "download_sha256": "1e481b37550c1076b452261971b6897a4f7d36e48639e3cd3ac75732ed60e713",
+          "expected_sha256": "1e481b37550c1076b452261971b6897a4f7d36e48639e3cd3ac75732ed60e713",
+          "matches": true,
+          "bytes": 59776
+        },
+        {
+          "name": "growing-blocks-proofs.pdf",
+          "url": "https://zenodo.org/records/24990609/files/growing-blocks-proofs.pdf?download=1",
+          "http": 200,
+          "download_sha256": "7ac17708dbec58b7d3883ab8057e732ac978a092dbb37df0474e0bcf7fbeb7a8",
+          "expected_sha256": "7ac17708dbec58b7d3883ab8057e732ac978a092dbb37df0474e0bcf7fbeb7a8",
+          "matches": true,
+          "bytes": 459708
+        },
+        {
+          "name": "citations.bib",
+          "url": "https://zenodo.org/records/24990609/files/citations.bib?download=1",
+          "http": 200,
+          "download_sha256": "6a177919ba211506cb0d93d189695b6eca498545fa3e0fdc6a6fda219d840152",
+          "expected_sha256": "6a177919ba211506cb0d93d189695b6eca498545fa3e0fdc6a6fda219d840152",
+          "matches": true,
+          "bytes": 280
+        },
+        {
+          "name": "growing-blocks-reproduction.zip",
+          "url": "https://zenodo.org/records/24990609/files/growing-blocks-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "2d5c5a1a9b559ff105f7f44ffd2e281fac91d2b8356ac5b2fbedc4a4985f57c1",
+          "expected_sha256": "2d5c5a1a9b559ff105f7f44ffd2e281fac91d2b8356ac5b2fbedc4a4985f57c1",
+          "matches": true,
+          "bytes": 2238
+        },
+        {
+          "name": "growing-blocks-proofs.tex",
+          "url": "https://zenodo.org/records/24990609/files/growing-blocks-proofs.tex?download=1",
+          "http": 200,
+          "download_sha256": "d82b8ccc20994d8971345fd84f9aa038902cad0add216bd8dee2679085e1c39c",
+          "expected_sha256": "d82b8ccc20994d8971345fd84f9aa038902cad0add216bd8dee2679085e1c39c",
+          "matches": true,
+          "bytes": 101758
+        },
+        {
+          "name": "README.md",
+          "url": "https://zenodo.org/records/24990609/files/README.md?download=1",
+          "http": 200,
+          "download_sha256": "161051346e122b15e46bfe2d1823bc43caa0b1f286e43bc31eff5656a2cd2e63",
+          "expected_sha256": "161051346e122b15e46bfe2d1823bc43caa0b1f286e43bc31eff5656a2cd2e63",
+          "matches": true,
+          "bytes": 2637
+        },
+        {
+          "name": "CHANGELOG.md",
+          "url": "https://zenodo.org/records/24990609/files/CHANGELOG.md?download=1",
+          "http": 200,
+          "download_sha256": "1ac48a84c7f401ffc0f6c75f8c6d62a1a65456f26f8ac8d27665147a43e989e2",
+          "expected_sha256": "1ac48a84c7f401ffc0f6c75f8c6d62a1a65456f26f8ac8d27665147a43e989e2",
+          "matches": true,
+          "bytes": 583
+        }
+      ]
+    },
+    {
+      "slug": "fixed-width-integer-domination",
+      "http": 200,
+      "record": 24990613,
+      "doi": "10.5281/zenodo.24990613",
+      "conceptdoi": "10.5281/zenodo.24990612",
+      "version": "1.0.0",
+      "title": "Exact integer domination on three- and five-row strips",
+      "files": [
+        {
+          "name": "fixed-width-integer-domination.tex",
+          "url": "https://zenodo.org/records/24990613/files/fixed-width-integer-domination.tex?download=1",
+          "http": 200,
+          "download_sha256": "565237cd49272f614fc183e10f2249bf2d7af8e95463118cb0a3101c1af53b2d",
+          "expected_sha256": "565237cd49272f614fc183e10f2249bf2d7af8e95463118cb0a3101c1af53b2d",
+          "matches": true,
+          "bytes": 9548
+        },
+        {
+          "name": "fixed-width-integer-domination.pdf",
+          "url": "https://zenodo.org/records/24990613/files/fixed-width-integer-domination.pdf?download=1",
+          "http": 200,
+          "download_sha256": "c608651ac61cfcba52300f427617efc42ca54568a478c23f508995b0cadba2b9",
+          "expected_sha256": "c608651ac61cfcba52300f427617efc42ca54568a478c23f508995b0cadba2b9",
+          "matches": true,
+          "bytes": 273241
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24990613/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "f15da79bb025fb518d1bc4812531f1076cd97f1724a44c454087b1a5964257af",
+          "expected_sha256": "f15da79bb025fb518d1bc4812531f1076cd97f1724a44c454087b1a5964257af",
+          "matches": true,
+          "bytes": 503
+        },
+        {
+          "name": "fixed-width-integer-domination-reproduction.zip",
+          "url": "https://zenodo.org/records/24990613/files/fixed-width-integer-domination-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "a8631fea59a364f5a520355a29cfe2e347f35bd7b16dd252ac0283ee69b9cc43",
+          "expected_sha256": "a8631fea59a364f5a520355a29cfe2e347f35bd7b16dd252ac0283ee69b9cc43",
+          "matches": true,
+          "bytes": 15566
+        },
+        {
+          "name": "fixed-width-integer-domination-source.zip",
+          "url": "https://zenodo.org/records/24990613/files/fixed-width-integer-domination-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "352e24ad097f53bcaff17d80b6ba7fbaab4ac3f6cddabc0b66d7bac6a8c62aff",
+          "expected_sha256": "352e24ad097f53bcaff17d80b6ba7fbaab4ac3f6cddabc0b66d7bac6a8c62aff",
+          "matches": true,
+          "bytes": 4315
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24990613/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "792d08a3b04c68a1b4439be0c7e377f7736fe3672c7adef46a8901be3af2cea9",
+          "expected_sha256": "792d08a3b04c68a1b4439be0c7e377f7736fe3672c7adef46a8901be3af2cea9",
+          "matches": true,
+          "bytes": 273
+        }
+      ]
+    },
+    {
+      "slug": "vizing-packing-profiles",
+      "http": 200,
+      "record": 24990623,
+      "doi": "10.5281/zenodo.24990623",
+      "conceptdoi": "10.5281/zenodo.24990622",
+      "version": "1.0.0",
+      "title": "Extremal packing profiles for Vizing's domination bound",
+      "files": [
+        {
+          "name": "vizing-packing-profiles-reproduction.zip",
+          "url": "https://zenodo.org/records/24990623/files/vizing-packing-profiles-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "65dd97e35ccdca08f891369b4c82bc655d7aba6b2512fad1ff510df87345fc9c",
+          "expected_sha256": "65dd97e35ccdca08f891369b4c82bc655d7aba6b2512fad1ff510df87345fc9c",
+          "matches": true,
+          "bytes": 3220
+        },
+        {
+          "name": "vizing-packing-profiles-source.zip",
+          "url": "https://zenodo.org/records/24990623/files/vizing-packing-profiles-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "23fc35ca5df6904fb371d358022c6d9b639067f9a9aaafa4e3355d180b7930c0",
+          "expected_sha256": "23fc35ca5df6904fb371d358022c6d9b639067f9a9aaafa4e3355d180b7930c0",
+          "matches": true,
+          "bytes": 5841
+        },
+        {
+          "name": "vizing-packing-profiles.pdf",
+          "url": "https://zenodo.org/records/24990623/files/vizing-packing-profiles.pdf?download=1",
+          "http": 200,
+          "download_sha256": "e8ba271f29a6999d6af186bb870c51ffa531ec40162a6e58378e867add8b250f",
+          "expected_sha256": "e8ba271f29a6999d6af186bb870c51ffa531ec40162a6e58378e867add8b250f",
+          "matches": true,
+          "bytes": 247296
+        },
+        {
+          "name": "vizing-packing-profiles.tex",
+          "url": "https://zenodo.org/records/24990623/files/vizing-packing-profiles.tex?download=1",
+          "http": 200,
+          "download_sha256": "15369995dfe4ffe6cd0157691ec4a371241c0f4863ee4f56f6316bf1d037c72a",
+          "expected_sha256": "15369995dfe4ffe6cd0157691ec4a371241c0f4863ee4f56f6316bf1d037c72a",
+          "matches": true,
+          "bytes": 13929
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24990623/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "e5555069424ee884e090a4e39dc04edbc8684ee495533fa6b1ea780d52ddd597",
+          "expected_sha256": "e5555069424ee884e090a4e39dc04edbc8684ee495533fa6b1ea780d52ddd597",
+          "matches": true,
+          "bytes": 475
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24990623/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "b54eb3bde5d5ac02be5cef005e830acee8ba90f723f2a595bdd7a2ac6e43a2bb",
+          "expected_sha256": "b54eb3bde5d5ac02be5cef005e830acee8ba90f723f2a595bdd7a2ac6e43a2bb",
+          "matches": true,
+          "bytes": 270
+        }
+      ]
+    },
+    {
+      "slug": "overlap-refinement",
+      "http": 200,
+      "record": 24990625,
+      "doi": "10.5281/zenodo.24990625",
+      "conceptdoi": "10.5281/zenodo.24990624",
+      "version": "1.0.0",
+      "title": "Mean-preserving subdivisions in the minimum-overlap problem",
+      "files": [
+        {
+          "name": "overlap-refinement.pdf",
+          "url": "https://zenodo.org/records/24990625/files/overlap-refinement.pdf?download=1",
+          "http": 200,
+          "download_sha256": "0b25cc59c80cdfed673b399de7d20875a6d12189d7cac5d2daabfc60f4b29717",
+          "expected_sha256": "0b25cc59c80cdfed673b399de7d20875a6d12189d7cac5d2daabfc60f4b29717",
+          "matches": true,
+          "bytes": 269464
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24990625/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "838903384cce7d21f3919c87dbcba0f3d20d8e6b5e41ffb9964d9e849edcd303",
+          "expected_sha256": "838903384cce7d21f3919c87dbcba0f3d20d8e6b5e41ffb9964d9e849edcd303",
+          "matches": true,
+          "bytes": 366
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24990625/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "c89cb04972562d559f54f2862b3a0f0bec54cbded1f0ce56eca74e43ee3e7e90",
+          "expected_sha256": "c89cb04972562d559f54f2862b3a0f0bec54cbded1f0ce56eca74e43ee3e7e90",
+          "matches": true,
+          "bytes": 264
+        },
+        {
+          "name": "overlap-refinement-reproduction.zip",
+          "url": "https://zenodo.org/records/24990625/files/overlap-refinement-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "5a16061d8196fd02f8145d29e7bfbab577e9865656e9d733beea24c04d58dacf",
+          "expected_sha256": "5a16061d8196fd02f8145d29e7bfbab577e9865656e9d733beea24c04d58dacf",
+          "matches": true,
+          "bytes": 2649
+        },
+        {
+          "name": "overlap-refinement-source.zip",
+          "url": "https://zenodo.org/records/24990625/files/overlap-refinement-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "1b9a05d32db0b7578e612f296bc36f7a27542bc7cc8c37fb6c35297ecd20ccf3",
+          "expected_sha256": "1b9a05d32db0b7578e612f296bc36f7a27542bc7cc8c37fb6c35297ecd20ccf3",
+          "matches": true,
+          "bytes": 6111
+        }
+      ]
+    },
+    {
+      "slug": "odd-coverings",
+      "http": 200,
+      "record": 24990628,
+      "doi": "10.5281/zenodo.24990628",
+      "conceptdoi": "10.5281/zenodo.24644419",
+      "version": "2.0.1",
+      "title": "Exact covering deficits and exclusive residue classes for divisor families",
+      "files": [
+        {
+          "name": "odd-coverings-source.zip",
+          "url": "https://zenodo.org/records/24990628/files/odd-coverings-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "feaff03b474d91fb602eca9081026471198506e347c393016798cb0897639bfd",
+          "expected_sha256": "feaff03b474d91fb602eca9081026471198506e347c393016798cb0897639bfd",
+          "matches": true,
+          "bytes": 16506
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24990628/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "a7f3a808178c8bba076eeac41c96d6fb93a37960e87cad48587b463aea621bc5",
+          "expected_sha256": "a7f3a808178c8bba076eeac41c96d6fb93a37960e87cad48587b463aea621bc5",
+          "matches": true,
+          "bytes": 289
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24990628/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "ea9303a1b8dcbd120b7ea50b07603a631df85399ededbb38431a9243bc69513b",
+          "expected_sha256": "ea9303a1b8dcbd120b7ea50b07603a631df85399ededbb38431a9243bc69513b",
+          "matches": true,
+          "bytes": 430
+        },
+        {
+          "name": "ternary-tower.pdf",
+          "url": "https://zenodo.org/records/24990628/files/ternary-tower.pdf?download=1",
+          "http": 200,
+          "download_sha256": "2f5d3bd2a244bbfd2dfac015ee8a31522929ffd8c02fc9a3995f940f68fb94d1",
+          "expected_sha256": "2f5d3bd2a244bbfd2dfac015ee8a31522929ffd8c02fc9a3995f940f68fb94d1",
+          "matches": true,
+          "bytes": 330055
+        },
+        {
+          "name": "odd-coverings-reproduction.zip",
+          "url": "https://zenodo.org/records/24990628/files/odd-coverings-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "d50d39c18e0f2f087958d785ec065b2164fd7639cc2689995cf3443eb51e84e4",
+          "expected_sha256": "d50d39c18e0f2f087958d785ec065b2164fd7639cc2689995cf3443eb51e84e4",
+          "matches": true,
+          "bytes": 16407
+        },
+        {
+          "name": "CITATION.cff",
+          "url": "https://zenodo.org/records/24990628/files/CITATION.cff?download=1",
+          "http": 200,
+          "download_sha256": "d18a2a98ae61d4a9d92c188fdc1b4ad89ebc4f8b29899c6ba577e268d5a36dc7",
+          "expected_sha256": "d18a2a98ae61d4a9d92c188fdc1b4ad89ebc4f8b29899c6ba577e268d5a36dc7",
+          "matches": true,
+          "bytes": 1589
+        }
+      ]
+    },
+    {
+      "slug": "ryser-pencil-obstruction",
+      "http": 200,
+      "record": 24990669,
+      "doi": "10.5281/zenodo.24990669",
+      "conceptdoi": "10.5281/zenodo.24990668",
+      "version": "1.0.0",
+      "title": "Finite-order pencil obstructions for a balanced Ryser construction",
+      "files": [
+        {
+          "name": "ryser-pencil-obstruction-reproduction.zip",
+          "url": "https://zenodo.org/records/24990669/files/ryser-pencil-obstruction-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "5aea17d04157b6440e438f72af0ff237294f549c35aa78bcaf5588a0b02be175",
+          "expected_sha256": "5aea17d04157b6440e438f72af0ff237294f549c35aa78bcaf5588a0b02be175",
+          "matches": true,
+          "bytes": 3728
+        },
+        {
+          "name": "ryser-pencil-obstruction.pdf",
+          "url": "https://zenodo.org/records/24990669/files/ryser-pencil-obstruction.pdf?download=1",
+          "http": 200,
+          "download_sha256": "bd7921ef843bbb36a4080b33a077d0dfa699c732383d2cf844aef4c917530a1a",
+          "expected_sha256": "bd7921ef843bbb36a4080b33a077d0dfa699c732383d2cf844aef4c917530a1a",
+          "matches": true,
+          "bytes": 241116
+        },
+        {
+          "name": "ryser-pencil-obstruction.tex",
+          "url": "https://zenodo.org/records/24990669/files/ryser-pencil-obstruction.tex?download=1",
+          "http": 200,
+          "download_sha256": "50ac855c2b1408818705e0d474f3dcb3792a4a1e13c54f804dcae533b0695858",
+          "expected_sha256": "50ac855c2b1408818705e0d474f3dcb3792a4a1e13c54f804dcae533b0695858",
+          "matches": true,
+          "bytes": 14043
+        },
+        {
+          "name": "ryser-pencil-obstruction-source.zip",
+          "url": "https://zenodo.org/records/24990669/files/ryser-pencil-obstruction-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "e724eee7813253ee17b93872a606cd6f35b571d4e414c3dbbf422a7004afd509",
+          "expected_sha256": "e724eee7813253ee17b93872a606cd6f35b571d4e414c3dbbf422a7004afd509",
+          "matches": true,
+          "bytes": 5993
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24990669/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "b519a1151f16c9a9abf0ac4a94bd0f047b2a02ccb02d4f5fb907fbe82c15b1c0",
+          "expected_sha256": "b519a1151f16c9a9abf0ac4a94bd0f047b2a02ccb02d4f5fb907fbe82c15b1c0",
+          "matches": true,
+          "bytes": 288
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24990669/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "5b2d3a240d113b514356a6e78e758291548d8bdc9521f452bba6c3f260fd49cd",
+          "expected_sha256": "5b2d3a240d113b514356a6e78e758291548d8bdc9521f452bba6c3f260fd49cd",
+          "matches": true,
+          "bytes": 479
+        }
+      ]
+    },
+    {
+      "slug": "exact-cover-completion",
+      "http": 200,
+      "record": 24990671,
+      "doi": "10.5281/zenodo.24990671",
+      "conceptdoi": "10.5281/zenodo.24990670",
+      "version": "1.0.1",
+      "title": "Singleton completion after adjoining one prime",
+      "files": [
+        {
+          "name": "CITATION.cff",
+          "url": "https://zenodo.org/records/24990671/files/CITATION.cff?download=1",
+          "http": 200,
+          "download_sha256": "3d5b795ab88579368b4bf39a119ba2683187499775a22b0dd66c7b457f9c9eda",
+          "expected_sha256": "3d5b795ab88579368b4bf39a119ba2683187499775a22b0dd66c7b457f9c9eda",
+          "matches": true,
+          "bytes": 1503
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24990671/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "751efd4d6a68cf132a3605068c18a8aef01de9650ba22b7dff689cb2539cdeea",
+          "expected_sha256": "751efd4d6a68cf132a3605068c18a8aef01de9650ba22b7dff689cb2539cdeea",
+          "matches": true,
+          "bytes": 311
+        },
+        {
+          "name": "exact-cover-completion-reproduction.zip",
+          "url": "https://zenodo.org/records/24990671/files/exact-cover-completion-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "d2dc5b191d13e31503017eb7912e81d58cfc7aa27a6dfe27a5cd020dbff6b1b4",
+          "expected_sha256": "d2dc5b191d13e31503017eb7912e81d58cfc7aa27a6dfe27a5cd020dbff6b1b4",
+          "matches": true,
+          "bytes": 8236
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24990671/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "23dfaa1a7535c6716d3b322651e3a03d6623a34e0e76c1118aadf1789f4e12e1",
+          "expected_sha256": "23dfaa1a7535c6716d3b322651e3a03d6623a34e0e76c1118aadf1789f4e12e1",
+          "matches": true,
+          "bytes": 457
+        },
+        {
+          "name": "exact-cover-completion.pdf",
+          "url": "https://zenodo.org/records/24990671/files/exact-cover-completion.pdf?download=1",
+          "http": 200,
+          "download_sha256": "306b153502150de57771c7c95e20d39511cbe9f4bba8fb470c79a06bc40736a8",
+          "expected_sha256": "306b153502150de57771c7c95e20d39511cbe9f4bba8fb470c79a06bc40736a8",
+          "matches": true,
+          "bytes": 245866
+        },
+        {
+          "name": "exact-cover-completion-source.zip",
+          "url": "https://zenodo.org/records/24990671/files/exact-cover-completion-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "c7749a0d5821aaa355d09910fd4b9a41270188d74c79fea21c236a823c73711f",
+          "expected_sha256": "c7749a0d5821aaa355d09910fd4b9a41270188d74c79fea21c236a823c73711f",
+          "matches": true,
+          "bytes": 6319
+        }
+      ]
+    },
+    {
+      "slug": "wt-width",
+      "http": 200,
+      "record": 24990677,
+      "doi": "10.5281/zenodo.24990677",
+      "conceptdoi": "10.5281/zenodo.24990676",
+      "version": "1.0.0",
+      "title": "Support width in symmetric Wiener–Turán approximation",
+      "files": [
+        {
+          "name": "CITATION.cff",
+          "url": "https://zenodo.org/records/24990677/files/CITATION.cff?download=1",
+          "http": 200,
+          "download_sha256": "c16de0499bac3f83fedf4a2d6902ac4e2beb4baf3ce19af61681ce3e6f92eeb5",
+          "expected_sha256": "c16de0499bac3f83fedf4a2d6902ac4e2beb4baf3ce19af61681ce3e6f92eeb5",
+          "matches": true,
+          "bytes": 1579
+        },
+        {
+          "name": "wt-width.pdf",
+          "url": "https://zenodo.org/records/24990677/files/wt-width.pdf?download=1",
+          "http": 200,
+          "download_sha256": "e86d60622b2338bab81953b8a2a33d74b35c0ddc21238b8704e5dd431fd667d3",
+          "expected_sha256": "e86d60622b2338bab81953b8a2a33d74b35c0ddc21238b8704e5dd431fd667d3",
+          "matches": true,
+          "bytes": 400320
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24990677/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "dd840ad80513e5fb82d0a7b3ba0cfee95d5a50b83a9d6bea8637b0c5994d0f70",
+          "expected_sha256": "dd840ad80513e5fb82d0a7b3ba0cfee95d5a50b83a9d6bea8637b0c5994d0f70",
+          "matches": true,
+          "bytes": 415
+        },
+        {
+          "name": "wt-width-reproduction.zip",
+          "url": "https://zenodo.org/records/24990677/files/wt-width-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "9d4a529abe9ddb135d975dd0d2e1d01ddd7e3841e92912972d6adaa987b4d136",
+          "expected_sha256": "9d4a529abe9ddb135d975dd0d2e1d01ddd7e3841e92912972d6adaa987b4d136",
+          "matches": true,
+          "bytes": 108375
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24990677/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "a253b6c6393a2465895b030a26647412f2d72c28778bc355edb79581af5c7e63",
+          "expected_sha256": "a253b6c6393a2465895b030a26647412f2d72c28778bc355edb79581af5c7e63",
+          "matches": true,
+          "bytes": 294
+        },
+        {
+          "name": "wt-width-source.zip",
+          "url": "https://zenodo.org/records/24990677/files/wt-width-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "ec9914e1fcb9d17636403e6e3fe57a57bdbade0393413a5639037f4662e3f40a",
+          "expected_sha256": "ec9914e1fcb9d17636403e6e3fe57a57bdbade0393413a5639037f4662e3f40a",
+          "matches": true,
+          "bytes": 19038
+        }
+      ]
+    },
+    {
+      "slug": "phases",
+      "http": 200,
+      "record": 24990681,
+      "doi": "10.5281/zenodo.24990681",
+      "conceptdoi": "10.5281/zenodo.24990680",
+      "version": "1.0.0",
+      "title": "A sharp phase neighbourhood for consecutive lonely runners",
+      "files": [
+        {
+          "name": "phases-reproduction.zip",
+          "url": "https://zenodo.org/records/24990681/files/phases-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "8e55d147fa73c7ff62cbfddfd5c1bf7f234b146125a70039fda2f98b5e3f5388",
+          "expected_sha256": "8e55d147fa73c7ff62cbfddfd5c1bf7f234b146125a70039fda2f98b5e3f5388",
+          "matches": true,
+          "bytes": 37612
+        },
+        {
+          "name": "phases.pdf",
+          "url": "https://zenodo.org/records/24990681/files/phases.pdf?download=1",
+          "http": 200,
+          "download_sha256": "4af8e3ba6a5a0724150f3427b31e6cf6dd5de63865285a19d23fe883a7f4deed",
+          "expected_sha256": "4af8e3ba6a5a0724150f3427b31e6cf6dd5de63865285a19d23fe883a7f4deed",
+          "matches": true,
+          "bytes": 256460
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24990681/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "7d667e1131fb59c7a38be0d45610e5bdfe5f19ca75aa8e3d298722142436edc0",
+          "expected_sha256": "7d667e1131fb59c7a38be0d45610e5bdfe5f19ca75aa8e3d298722142436edc0",
+          "matches": true,
+          "bytes": 330
+        },
+        {
+          "name": "phases-source.zip",
+          "url": "https://zenodo.org/records/24990681/files/phases-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "da949ddc62c737a0f10acfa413519b698a7218c0cb4c9a9806b440d7a16df95d",
+          "expected_sha256": "da949ddc62c737a0f10acfa413519b698a7218c0cb4c9a9806b440d7a16df95d",
+          "matches": true,
+          "bytes": 4963
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24990681/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "f4ea0a94db1ba459c198bc05c45318a3d7ed9bd9df141298d979246796be57e9",
+          "expected_sha256": "f4ea0a94db1ba459c198bc05c45318a3d7ed9bd9df141298d979246796be57e9",
+          "matches": true,
+          "bytes": 295
+        }
+      ]
+    },
+    {
+      "slug": "compatible-replacements",
+      "http": 200,
+      "record": 24990686,
+      "doi": "10.5281/zenodo.24990686",
+      "conceptdoi": "10.5281/zenodo.24990685",
+      "version": "1.0.0",
+      "title": "Compatible local replacements for shifted lonely runners",
+      "files": [
+        {
+          "name": "compatible-replacements-reproduction.zip",
+          "url": "https://zenodo.org/records/24990686/files/compatible-replacements-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "5e9d2a3577c17a04174a215045b3eb08aea4a204434e913bb5ab782e49896a57",
+          "expected_sha256": "5e9d2a3577c17a04174a215045b3eb08aea4a204434e913bb5ab782e49896a57",
+          "matches": true,
+          "bytes": 50589
+        },
+        {
+          "name": "compatible-replacements-source.zip",
+          "url": "https://zenodo.org/records/24990686/files/compatible-replacements-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "f48dcfb54c00c2a744a123dc4044f42f09b58e54dfc0448d47674a9ad69c8e6c",
+          "expected_sha256": "f48dcfb54c00c2a744a123dc4044f42f09b58e54dfc0448d47674a9ad69c8e6c",
+          "matches": true,
+          "bytes": 12353
+        },
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24990686/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "95e949c01a94afea12ea3ca8616adf294a56281b6cdf7a6ff24a74af6a6c261c",
+          "expected_sha256": "95e949c01a94afea12ea3ca8616adf294a56281b6cdf7a6ff24a74af6a6c261c",
+          "matches": true,
+          "bytes": 292
+        },
+        {
+          "name": "compatible-replacements.pdf",
+          "url": "https://zenodo.org/records/24990686/files/compatible-replacements.pdf?download=1",
+          "http": 200,
+          "download_sha256": "48e71a989aaaddda3f666b2b0261e25680813df68518ac04f2831410df1327bb",
+          "expected_sha256": "48e71a989aaaddda3f666b2b0261e25680813df68518ac04f2831410df1327bb",
+          "matches": true,
+          "bytes": 330388
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24990686/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "b9ba21b24b438ef26c5577b26655f4fbef7ce7db3bcc4486f5c0af34f0a49992",
+          "expected_sha256": "b9ba21b24b438ef26c5577b26655f4fbef7ce7db3bcc4486f5c0af34f0a49992",
+          "matches": true,
+          "bytes": 381
+        }
+      ]
+    },
+    {
+      "slug": "frozen-extension",
+      "http": 200,
+      "record": 24990692,
+      "doi": "10.5281/zenodo.24990692",
+      "conceptdoi": "10.5281/zenodo.24990691",
+      "version": "1.0.0",
+      "title": "One-runner extension and phase stability of a 57-runner shifted configuration",
+      "files": [
+        {
+          "name": "citation.bib",
+          "url": "https://zenodo.org/records/24990692/files/citation.bib?download=1",
+          "http": 200,
+          "download_sha256": "cd96f6ae02434bda2120b54cfbd73a7ca5b4ca318b50944b01a05913b9fc98c6",
+          "expected_sha256": "cd96f6ae02434bda2120b54cfbd73a7ca5b4ca318b50944b01a05913b9fc98c6",
+          "matches": true,
+          "bytes": 312
+        },
+        {
+          "name": "frozen-extension-reproduction.zip",
+          "url": "https://zenodo.org/records/24990692/files/frozen-extension-reproduction.zip?download=1",
+          "http": 200,
+          "download_sha256": "79dcc7a571dc820ea1bf92ec487d3533d3e9e5e99614e0a19c4f77f2579fb1e6",
+          "expected_sha256": "79dcc7a571dc820ea1bf92ec487d3533d3e9e5e99614e0a19c4f77f2579fb1e6",
+          "matches": true,
+          "bytes": 178138
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://zenodo.org/records/24990692/files/SHA256SUMS?download=1",
+          "http": 200,
+          "download_sha256": "7ee029ca0631730ec1034dc27782323cc77c8a93aff740a7b2222f812eeed245",
+          "expected_sha256": "7ee029ca0631730ec1034dc27782323cc77c8a93aff740a7b2222f812eeed245",
+          "matches": true,
+          "bytes": 360
+        },
+        {
+          "name": "frozen-extension.pdf",
+          "url": "https://zenodo.org/records/24990692/files/frozen-extension.pdf?download=1",
+          "http": 200,
+          "download_sha256": "b28f60fc4753675daeda2c03a743defb7b9b26d8a8c9bbcce3e32c35ddb11e26",
+          "expected_sha256": "b28f60fc4753675daeda2c03a743defb7b9b26d8a8c9bbcce3e32c35ddb11e26",
+          "matches": true,
+          "bytes": 276856
+        },
+        {
+          "name": "frozen-extension-source.zip",
+          "url": "https://zenodo.org/records/24990692/files/frozen-extension-source.zip?download=1",
+          "http": 200,
+          "download_sha256": "5cc128214c9f594f573f92dd0b55991a0466cefee47fe444ad14abf04b0156df",
+          "expected_sha256": "5cc128214c9f594f573f92dd0b55991a0466cefee47fe444ad14abf04b0156df",
+          "matches": true,
+          "bytes": 10753
+        }
+      ]
+    }
+  ],
+  "github": [
+    {
+      "tag": "schubert-general-v1.0.0",
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/schubert-general-v1.0.0",
+      "http": 200,
+      "draft": false,
+      "files": [
+        {
+          "name": "citation.bib",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/schubert-general-v1.0.0/citation.bib",
+          "http": 200,
+          "download_sha256": "3d74fb1aced30812065521d3e0b8689576ed4263c1e8d3e1bf0e379f6189a545",
+          "expected_sha256": "3d74fb1aced30812065521d3e0b8689576ed4263c1e8d3e1bf0e379f6189a545",
+          "matches": true,
+          "bytes": 271
+        },
+        {
+          "name": "README.md",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/schubert-general-v1.0.0/README.md",
+          "http": 200,
+          "download_sha256": "aa082ac9564592ab10991c947fe0117e660769253d1d20636ff19744e8d94ab8",
+          "expected_sha256": "aa082ac9564592ab10991c947fe0117e660769253d1d20636ff19744e8d94ab8",
+          "matches": true,
+          "bytes": 1054
+        },
+        {
+          "name": "schubert-general-reproduction.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/schubert-general-v1.0.0/schubert-general-reproduction.zip",
+          "http": 200,
+          "download_sha256": "b67644c3c924a04e2f3aed44470ae83e2f5d991daf5b14dd37ce497c3f472ee9",
+          "expected_sha256": "b67644c3c924a04e2f3aed44470ae83e2f5d991daf5b14dd37ce497c3f472ee9",
+          "matches": true,
+          "bytes": 2857
+        },
+        {
+          "name": "schubert-general-source.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/schubert-general-v1.0.0/schubert-general-source.zip",
+          "http": 200,
+          "download_sha256": "ded6a2e305e587805d80ae3e71f57004995497679ebbeb8306eabbf8e2473626",
+          "expected_sha256": "ded6a2e305e587805d80ae3e71f57004995497679ebbeb8306eabbf8e2473626",
+          "matches": true,
+          "bytes": 10992
+        },
+        {
+          "name": "schubert-general.pdf",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/schubert-general-v1.0.0/schubert-general.pdf",
+          "http": 200,
+          "download_sha256": "0a646025cb3cb81a0c84742cecae10b0ffeafb764123b1abe3e930f997ec65b5",
+          "expected_sha256": "0a646025cb3cb81a0c84742cecae10b0ffeafb764123b1abe3e930f997ec65b5",
+          "matches": true,
+          "bytes": 315684
+        },
+        {
+          "name": "schubert-general.tex",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/schubert-general-v1.0.0/schubert-general.tex",
+          "http": 200,
+          "download_sha256": "6f7f031208413b0958596a66739d386b234aa837ce2802428186da206ae73b15",
+          "expected_sha256": "6f7f031208413b0958596a66739d386b234aa837ce2802428186da206ae73b15",
+          "matches": true,
+          "bytes": 26326
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/schubert-general-v1.0.0/SHA256SUMS",
+          "http": 200,
+          "download_sha256": "4c8e76c9e32dcc2830ebe77f6cb3f97dae51efc619cd8c62db041a33db27cd7e",
+          "expected_sha256": "4c8e76c9e32dcc2830ebe77f6cb3f97dae51efc619cd8c62db041a33db27cd7e",
+          "matches": true,
+          "bytes": 360
+        }
+      ]
+    },
+    {
+      "tag": "growing-blocks-v1.0.0",
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/growing-blocks-v1.0.0",
+      "http": 200,
+      "draft": false,
+      "files": [
+        {
+          "name": "CHANGELOG.md",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/growing-blocks-v1.0.0/CHANGELOG.md",
+          "http": 200,
+          "download_sha256": "1ac48a84c7f401ffc0f6c75f8c6d62a1a65456f26f8ac8d27665147a43e989e2",
+          "expected_sha256": "1ac48a84c7f401ffc0f6c75f8c6d62a1a65456f26f8ac8d27665147a43e989e2",
+          "matches": true,
+          "bytes": 583
+        },
+        {
+          "name": "citations.bib",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/growing-blocks-v1.0.0/citations.bib",
+          "http": 200,
+          "download_sha256": "6a177919ba211506cb0d93d189695b6eca498545fa3e0fdc6a6fda219d840152",
+          "expected_sha256": "6a177919ba211506cb0d93d189695b6eca498545fa3e0fdc6a6fda219d840152",
+          "matches": true,
+          "bytes": 280
+        },
+        {
+          "name": "growing-blocks-proofs.pdf",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/growing-blocks-v1.0.0/growing-blocks-proofs.pdf",
+          "http": 200,
+          "download_sha256": "7ac17708dbec58b7d3883ab8057e732ac978a092dbb37df0474e0bcf7fbeb7a8",
+          "expected_sha256": "7ac17708dbec58b7d3883ab8057e732ac978a092dbb37df0474e0bcf7fbeb7a8",
+          "matches": true,
+          "bytes": 459708
+        },
+        {
+          "name": "growing-blocks-proofs.tex",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/growing-blocks-v1.0.0/growing-blocks-proofs.tex",
+          "http": 200,
+          "download_sha256": "d82b8ccc20994d8971345fd84f9aa038902cad0add216bd8dee2679085e1c39c",
+          "expected_sha256": "d82b8ccc20994d8971345fd84f9aa038902cad0add216bd8dee2679085e1c39c",
+          "matches": true,
+          "bytes": 101758
+        },
+        {
+          "name": "growing-blocks-reproduction.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/growing-blocks-v1.0.0/growing-blocks-reproduction.zip",
+          "http": 200,
+          "download_sha256": "2d5c5a1a9b559ff105f7f44ffd2e281fac91d2b8356ac5b2fbedc4a4985f57c1",
+          "expected_sha256": "2d5c5a1a9b559ff105f7f44ffd2e281fac91d2b8356ac5b2fbedc4a4985f57c1",
+          "matches": true,
+          "bytes": 2238
+        },
+        {
+          "name": "growing-blocks-source.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/growing-blocks-v1.0.0/growing-blocks-source.zip",
+          "http": 200,
+          "download_sha256": "8bf3a4693eb7b2a58662a24630da3982ce5dc643712abddc312263f7c874dc73",
+          "expected_sha256": "8bf3a4693eb7b2a58662a24630da3982ce5dc643712abddc312263f7c874dc73",
+          "matches": true,
+          "bytes": 58876
+        },
+        {
+          "name": "growing-blocks.pdf",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/growing-blocks-v1.0.0/growing-blocks.pdf",
+          "http": 200,
+          "download_sha256": "77d2c035114ed95e79c06feb095d4fec757f3ff9751b71ecf46187204688bac2",
+          "expected_sha256": "77d2c035114ed95e79c06feb095d4fec757f3ff9751b71ecf46187204688bac2",
+          "matches": true,
+          "bytes": 403396
+        },
+        {
+          "name": "growing-blocks.tex",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/growing-blocks-v1.0.0/growing-blocks.tex",
+          "http": 200,
+          "download_sha256": "1e481b37550c1076b452261971b6897a4f7d36e48639e3cd3ac75732ed60e713",
+          "expected_sha256": "1e481b37550c1076b452261971b6897a4f7d36e48639e3cd3ac75732ed60e713",
+          "matches": true,
+          "bytes": 59776
+        },
+        {
+          "name": "README.md",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/growing-blocks-v1.0.0/README.md",
+          "http": 200,
+          "download_sha256": "161051346e122b15e46bfe2d1823bc43caa0b1f286e43bc31eff5656a2cd2e63",
+          "expected_sha256": "161051346e122b15e46bfe2d1823bc43caa0b1f286e43bc31eff5656a2cd2e63",
+          "matches": true,
+          "bytes": 2637
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/growing-blocks-v1.0.0/SHA256SUMS",
+          "http": 200,
+          "download_sha256": "c84b3d01abeae9359c53d69c42c00bc0da58fe4fa014e2b9d3f708266ce2ff5d",
+          "expected_sha256": "c84b3d01abeae9359c53d69c42c00bc0da58fe4fa014e2b9d3f708266ce2ff5d",
+          "matches": true,
+          "bytes": 779
+        }
+      ]
+    },
+    {
+      "tag": "fixed-width-integer-domination-v1.0.0",
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/fixed-width-integer-domination-v1.0.0",
+      "http": 200,
+      "draft": false,
+      "files": [
+        {
+          "name": "citation.bib",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/fixed-width-integer-domination-v1.0.0/citation.bib",
+          "http": 200,
+          "download_sha256": "792d08a3b04c68a1b4439be0c7e377f7736fe3672c7adef46a8901be3af2cea9",
+          "expected_sha256": "792d08a3b04c68a1b4439be0c7e377f7736fe3672c7adef46a8901be3af2cea9",
+          "matches": true,
+          "bytes": 273
+        },
+        {
+          "name": "fixed-width-integer-domination-reproduction.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/fixed-width-integer-domination-v1.0.0/fixed-width-integer-domination-reproduction.zip",
+          "http": 200,
+          "download_sha256": "a8631fea59a364f5a520355a29cfe2e347f35bd7b16dd252ac0283ee69b9cc43",
+          "expected_sha256": "a8631fea59a364f5a520355a29cfe2e347f35bd7b16dd252ac0283ee69b9cc43",
+          "matches": true,
+          "bytes": 15566
+        },
+        {
+          "name": "fixed-width-integer-domination-source.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/fixed-width-integer-domination-v1.0.0/fixed-width-integer-domination-source.zip",
+          "http": 200,
+          "download_sha256": "352e24ad097f53bcaff17d80b6ba7fbaab4ac3f6cddabc0b66d7bac6a8c62aff",
+          "expected_sha256": "352e24ad097f53bcaff17d80b6ba7fbaab4ac3f6cddabc0b66d7bac6a8c62aff",
+          "matches": true,
+          "bytes": 4315
+        },
+        {
+          "name": "fixed-width-integer-domination.pdf",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/fixed-width-integer-domination-v1.0.0/fixed-width-integer-domination.pdf",
+          "http": 200,
+          "download_sha256": "c608651ac61cfcba52300f427617efc42ca54568a478c23f508995b0cadba2b9",
+          "expected_sha256": "c608651ac61cfcba52300f427617efc42ca54568a478c23f508995b0cadba2b9",
+          "matches": true,
+          "bytes": 273241
+        },
+        {
+          "name": "fixed-width-integer-domination.tex",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/fixed-width-integer-domination-v1.0.0/fixed-width-integer-domination.tex",
+          "http": 200,
+          "download_sha256": "565237cd49272f614fc183e10f2249bf2d7af8e95463118cb0a3101c1af53b2d",
+          "expected_sha256": "565237cd49272f614fc183e10f2249bf2d7af8e95463118cb0a3101c1af53b2d",
+          "matches": true,
+          "bytes": 9548
+        },
+        {
+          "name": "README.md",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/fixed-width-integer-domination-v1.0.0/README.md",
+          "http": 200,
+          "download_sha256": "f1d4abb03306d2852139c83d95413a01c2635c9960a1811c24577e604eab4d63",
+          "expected_sha256": "f1d4abb03306d2852139c83d95413a01c2635c9960a1811c24577e604eab4d63",
+          "matches": true,
+          "bytes": 775
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/fixed-width-integer-domination-v1.0.0/SHA256SUMS",
+          "http": 200,
+          "download_sha256": "f15da79bb025fb518d1bc4812531f1076cd97f1724a44c454087b1a5964257af",
+          "expected_sha256": "f15da79bb025fb518d1bc4812531f1076cd97f1724a44c454087b1a5964257af",
+          "matches": true,
+          "bytes": 503
+        }
+      ]
+    },
+    {
+      "tag": "vizing-packing-profiles-v1.0.0",
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/vizing-packing-profiles-v1.0.0",
+      "http": 200,
+      "draft": false,
+      "files": [
+        {
+          "name": "citation.bib",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/vizing-packing-profiles-v1.0.0/citation.bib",
+          "http": 200,
+          "download_sha256": "b54eb3bde5d5ac02be5cef005e830acee8ba90f723f2a595bdd7a2ac6e43a2bb",
+          "expected_sha256": "b54eb3bde5d5ac02be5cef005e830acee8ba90f723f2a595bdd7a2ac6e43a2bb",
+          "matches": true,
+          "bytes": 270
+        },
+        {
+          "name": "README.md",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/vizing-packing-profiles-v1.0.0/README.md",
+          "http": 200,
+          "download_sha256": "29fee54b885f10ab854c7f29189c2af5410c74faafbc776da1588674a2c52a9e",
+          "expected_sha256": "29fee54b885f10ab854c7f29189c2af5410c74faafbc776da1588674a2c52a9e",
+          "matches": true,
+          "bytes": 737
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/vizing-packing-profiles-v1.0.0/SHA256SUMS",
+          "http": 200,
+          "download_sha256": "e5555069424ee884e090a4e39dc04edbc8684ee495533fa6b1ea780d52ddd597",
+          "expected_sha256": "e5555069424ee884e090a4e39dc04edbc8684ee495533fa6b1ea780d52ddd597",
+          "matches": true,
+          "bytes": 475
+        },
+        {
+          "name": "vizing-packing-profiles-reproduction.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/vizing-packing-profiles-v1.0.0/vizing-packing-profiles-reproduction.zip",
+          "http": 200,
+          "download_sha256": "65dd97e35ccdca08f891369b4c82bc655d7aba6b2512fad1ff510df87345fc9c",
+          "expected_sha256": "65dd97e35ccdca08f891369b4c82bc655d7aba6b2512fad1ff510df87345fc9c",
+          "matches": true,
+          "bytes": 3220
+        },
+        {
+          "name": "vizing-packing-profiles-source.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/vizing-packing-profiles-v1.0.0/vizing-packing-profiles-source.zip",
+          "http": 200,
+          "download_sha256": "23fc35ca5df6904fb371d358022c6d9b639067f9a9aaafa4e3355d180b7930c0",
+          "expected_sha256": "23fc35ca5df6904fb371d358022c6d9b639067f9a9aaafa4e3355d180b7930c0",
+          "matches": true,
+          "bytes": 5841
+        },
+        {
+          "name": "vizing-packing-profiles.pdf",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/vizing-packing-profiles-v1.0.0/vizing-packing-profiles.pdf",
+          "http": 200,
+          "download_sha256": "e8ba271f29a6999d6af186bb870c51ffa531ec40162a6e58378e867add8b250f",
+          "expected_sha256": "e8ba271f29a6999d6af186bb870c51ffa531ec40162a6e58378e867add8b250f",
+          "matches": true,
+          "bytes": 247296
+        },
+        {
+          "name": "vizing-packing-profiles.tex",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/vizing-packing-profiles-v1.0.0/vizing-packing-profiles.tex",
+          "http": 200,
+          "download_sha256": "15369995dfe4ffe6cd0157691ec4a371241c0f4863ee4f56f6316bf1d037c72a",
+          "expected_sha256": "15369995dfe4ffe6cd0157691ec4a371241c0f4863ee4f56f6316bf1d037c72a",
+          "matches": true,
+          "bytes": 13929
+        }
+      ]
+    },
+    {
+      "tag": "overlap-refinement-v1.0.0",
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/overlap-refinement-v1.0.0",
+      "http": 200,
+      "draft": false,
+      "files": [
+        {
+          "name": "citation.bib",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/overlap-refinement-v1.0.0/citation.bib",
+          "http": 200,
+          "download_sha256": "c89cb04972562d559f54f2862b3a0f0bec54cbded1f0ce56eca74e43ee3e7e90",
+          "expected_sha256": "c89cb04972562d559f54f2862b3a0f0bec54cbded1f0ce56eca74e43ee3e7e90",
+          "matches": true,
+          "bytes": 264
+        },
+        {
+          "name": "overlap-refinement-reproduction.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/overlap-refinement-v1.0.0/overlap-refinement-reproduction.zip",
+          "http": 200,
+          "download_sha256": "5a16061d8196fd02f8145d29e7bfbab577e9865656e9d733beea24c04d58dacf",
+          "expected_sha256": "5a16061d8196fd02f8145d29e7bfbab577e9865656e9d733beea24c04d58dacf",
+          "matches": true,
+          "bytes": 2649
+        },
+        {
+          "name": "overlap-refinement-source.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/overlap-refinement-v1.0.0/overlap-refinement-source.zip",
+          "http": 200,
+          "download_sha256": "1b9a05d32db0b7578e612f296bc36f7a27542bc7cc8c37fb6c35297ecd20ccf3",
+          "expected_sha256": "1b9a05d32db0b7578e612f296bc36f7a27542bc7cc8c37fb6c35297ecd20ccf3",
+          "matches": true,
+          "bytes": 6111
+        },
+        {
+          "name": "overlap-refinement.pdf",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/overlap-refinement-v1.0.0/overlap-refinement.pdf",
+          "http": 200,
+          "download_sha256": "0b25cc59c80cdfed673b399de7d20875a6d12189d7cac5d2daabfc60f4b29717",
+          "expected_sha256": "0b25cc59c80cdfed673b399de7d20875a6d12189d7cac5d2daabfc60f4b29717",
+          "matches": true,
+          "bytes": 269464
+        },
+        {
+          "name": "overlap-refinement.tex",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/overlap-refinement-v1.0.0/overlap-refinement.tex",
+          "http": 200,
+          "download_sha256": "3bda906f3cf7bb564de15d2a5959553132eb20ef313d76d61a54bd54339f5c02",
+          "expected_sha256": "3bda906f3cf7bb564de15d2a5959553132eb20ef313d76d61a54bd54339f5c02",
+          "matches": true,
+          "bytes": 13851
+        },
+        {
+          "name": "README.md",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/overlap-refinement-v1.0.0/README.md",
+          "http": 200,
+          "download_sha256": "3e061ca18b84a3495efd3904aaf920e73127116cf70dd5100489e16875d95244",
+          "expected_sha256": "3e061ca18b84a3495efd3904aaf920e73127116cf70dd5100489e16875d95244",
+          "matches": true,
+          "bytes": 926
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/overlap-refinement-v1.0.0/SHA256SUMS",
+          "http": 200,
+          "download_sha256": "838903384cce7d21f3919c87dbcba0f3d20d8e6b5e41ffb9964d9e849edcd303",
+          "expected_sha256": "838903384cce7d21f3919c87dbcba0f3d20d8e6b5e41ffb9964d9e849edcd303",
+          "matches": true,
+          "bytes": 366
+        }
+      ]
+    },
+    {
+      "tag": "ryser-pencil-obstruction-v1.0.0",
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/ryser-pencil-obstruction-v1.0.0",
+      "http": 200,
+      "draft": false,
+      "files": [
+        {
+          "name": "citation.bib",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/ryser-pencil-obstruction-v1.0.0/citation.bib",
+          "http": 200,
+          "download_sha256": "b519a1151f16c9a9abf0ac4a94bd0f047b2a02ccb02d4f5fb907fbe82c15b1c0",
+          "expected_sha256": "b519a1151f16c9a9abf0ac4a94bd0f047b2a02ccb02d4f5fb907fbe82c15b1c0",
+          "matches": true,
+          "bytes": 288
+        },
+        {
+          "name": "README.md",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/ryser-pencil-obstruction-v1.0.0/README.md",
+          "http": 200,
+          "download_sha256": "18ba6d669690a790133eada5c83bc688f8f05fb3d8caddb63b629d36449b749e",
+          "expected_sha256": "18ba6d669690a790133eada5c83bc688f8f05fb3d8caddb63b629d36449b749e",
+          "matches": true,
+          "bytes": 685
+        },
+        {
+          "name": "ryser-pencil-obstruction-reproduction.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/ryser-pencil-obstruction-v1.0.0/ryser-pencil-obstruction-reproduction.zip",
+          "http": 200,
+          "download_sha256": "5aea17d04157b6440e438f72af0ff237294f549c35aa78bcaf5588a0b02be175",
+          "expected_sha256": "5aea17d04157b6440e438f72af0ff237294f549c35aa78bcaf5588a0b02be175",
+          "matches": true,
+          "bytes": 3728
+        },
+        {
+          "name": "ryser-pencil-obstruction-source.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/ryser-pencil-obstruction-v1.0.0/ryser-pencil-obstruction-source.zip",
+          "http": 200,
+          "download_sha256": "e724eee7813253ee17b93872a606cd6f35b571d4e414c3dbbf422a7004afd509",
+          "expected_sha256": "e724eee7813253ee17b93872a606cd6f35b571d4e414c3dbbf422a7004afd509",
+          "matches": true,
+          "bytes": 5993
+        },
+        {
+          "name": "ryser-pencil-obstruction.pdf",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/ryser-pencil-obstruction-v1.0.0/ryser-pencil-obstruction.pdf",
+          "http": 200,
+          "download_sha256": "bd7921ef843bbb36a4080b33a077d0dfa699c732383d2cf844aef4c917530a1a",
+          "expected_sha256": "bd7921ef843bbb36a4080b33a077d0dfa699c732383d2cf844aef4c917530a1a",
+          "matches": true,
+          "bytes": 241116
+        },
+        {
+          "name": "ryser-pencil-obstruction.tex",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/ryser-pencil-obstruction-v1.0.0/ryser-pencil-obstruction.tex",
+          "http": 200,
+          "download_sha256": "50ac855c2b1408818705e0d474f3dcb3792a4a1e13c54f804dcae533b0695858",
+          "expected_sha256": "50ac855c2b1408818705e0d474f3dcb3792a4a1e13c54f804dcae533b0695858",
+          "matches": true,
+          "bytes": 14043
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/ryser-pencil-obstruction-v1.0.0/SHA256SUMS",
+          "http": 200,
+          "download_sha256": "5b2d3a240d113b514356a6e78e758291548d8bdc9521f452bba6c3f260fd49cd",
+          "expected_sha256": "5b2d3a240d113b514356a6e78e758291548d8bdc9521f452bba6c3f260fd49cd",
+          "matches": true,
+          "bytes": 479
+        }
+      ]
+    },
+    {
+      "tag": "exact-cover-completion-v1.0.1",
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/exact-cover-completion-v1.0.1",
+      "http": 200,
+      "draft": false,
+      "files": [
+        {
+          "name": "citation.bib",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/exact-cover-completion-v1.0.1/citation.bib",
+          "http": 200,
+          "download_sha256": "751efd4d6a68cf132a3605068c18a8aef01de9650ba22b7dff689cb2539cdeea",
+          "expected_sha256": "751efd4d6a68cf132a3605068c18a8aef01de9650ba22b7dff689cb2539cdeea",
+          "matches": true,
+          "bytes": 311
+        },
+        {
+          "name": "CITATION.cff",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/exact-cover-completion-v1.0.1/CITATION.cff",
+          "http": 200,
+          "download_sha256": "3d5b795ab88579368b4bf39a119ba2683187499775a22b0dd66c7b457f9c9eda",
+          "expected_sha256": "3d5b795ab88579368b4bf39a119ba2683187499775a22b0dd66c7b457f9c9eda",
+          "matches": true,
+          "bytes": 1503
+        },
+        {
+          "name": "exact-cover-completion-reproduction.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/exact-cover-completion-v1.0.1/exact-cover-completion-reproduction.zip",
+          "http": 200,
+          "download_sha256": "d2dc5b191d13e31503017eb7912e81d58cfc7aa27a6dfe27a5cd020dbff6b1b4",
+          "expected_sha256": "d2dc5b191d13e31503017eb7912e81d58cfc7aa27a6dfe27a5cd020dbff6b1b4",
+          "matches": true,
+          "bytes": 8236
+        },
+        {
+          "name": "exact-cover-completion-source.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/exact-cover-completion-v1.0.1/exact-cover-completion-source.zip",
+          "http": 200,
+          "download_sha256": "c7749a0d5821aaa355d09910fd4b9a41270188d74c79fea21c236a823c73711f",
+          "expected_sha256": "c7749a0d5821aaa355d09910fd4b9a41270188d74c79fea21c236a823c73711f",
+          "matches": true,
+          "bytes": 6319
+        },
+        {
+          "name": "exact-cover-completion.pdf",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/exact-cover-completion-v1.0.1/exact-cover-completion.pdf",
+          "http": 200,
+          "download_sha256": "306b153502150de57771c7c95e20d39511cbe9f4bba8fb470c79a06bc40736a8",
+          "expected_sha256": "306b153502150de57771c7c95e20d39511cbe9f4bba8fb470c79a06bc40736a8",
+          "matches": true,
+          "bytes": 245866
+        },
+        {
+          "name": "exact-cover-completion.tex",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/exact-cover-completion-v1.0.1/exact-cover-completion.tex",
+          "http": 200,
+          "download_sha256": "39593b1f1a9d68fce6fed5024ae32cf280d56fbc22ededba60ad8c4d1955863b",
+          "expected_sha256": "39593b1f1a9d68fce6fed5024ae32cf280d56fbc22ededba60ad8c4d1955863b",
+          "matches": true,
+          "bytes": 15007
+        },
+        {
+          "name": "README.md",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/exact-cover-completion-v1.0.1/README.md",
+          "http": 200,
+          "download_sha256": "519b1987c7858f9e6f26d03185dd83db84ba1a2a4aef2ecea5accacf07491bff",
+          "expected_sha256": "519b1987c7858f9e6f26d03185dd83db84ba1a2a4aef2ecea5accacf07491bff",
+          "matches": true,
+          "bytes": 1221
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/exact-cover-completion-v1.0.1/SHA256SUMS",
+          "http": 200,
+          "download_sha256": "23dfaa1a7535c6716d3b322651e3a03d6623a34e0e76c1118aadf1789f4e12e1",
+          "expected_sha256": "23dfaa1a7535c6716d3b322651e3a03d6623a34e0e76c1118aadf1789f4e12e1",
+          "matches": true,
+          "bytes": 457
+        }
+      ]
+    },
+    {
+      "tag": "divisor-coverings-v2.0.1",
+      "url": "https://github.com/F1Justin/MathLab/releases/tag/divisor-coverings-v2.0.1",
+      "http": 200,
+      "draft": false,
+      "files": [
+        {
+          "name": "citation.bib",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v2.0.1/citation.bib",
+          "http": 200,
+          "download_sha256": "a7f3a808178c8bba076eeac41c96d6fb93a37960e87cad48587b463aea621bc5",
+          "expected_sha256": "a7f3a808178c8bba076eeac41c96d6fb93a37960e87cad48587b463aea621bc5",
+          "matches": true,
+          "bytes": 289
+        },
+        {
+          "name": "CITATION.cff",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v2.0.1/CITATION.cff",
+          "http": 200,
+          "download_sha256": "d18a2a98ae61d4a9d92c188fdc1b4ad89ebc4f8b29899c6ba577e268d5a36dc7",
+          "expected_sha256": "d18a2a98ae61d4a9d92c188fdc1b4ad89ebc4f8b29899c6ba577e268d5a36dc7",
+          "matches": true,
+          "bytes": 1589
+        },
+        {
+          "name": "odd-coverings-reproduction.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v2.0.1/odd-coverings-reproduction.zip",
+          "http": 200,
+          "download_sha256": "d50d39c18e0f2f087958d785ec065b2164fd7639cc2689995cf3443eb51e84e4",
+          "expected_sha256": "d50d39c18e0f2f087958d785ec065b2164fd7639cc2689995cf3443eb51e84e4",
+          "matches": true,
+          "bytes": 16407
+        },
+        {
+          "name": "odd-coverings-source.zip",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v2.0.1/odd-coverings-source.zip",
+          "http": 200,
+          "download_sha256": "feaff03b474d91fb602eca9081026471198506e347c393016798cb0897639bfd",
+          "expected_sha256": "feaff03b474d91fb602eca9081026471198506e347c393016798cb0897639bfd",
+          "matches": true,
+          "bytes": 16506
+        },
+        {
+          "name": "README.md",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v2.0.1/README.md",
+          "http": 200,
+          "download_sha256": "fc707d4539b1123983b9dc3a905d466760db76fcf83b16212849cc3ae112f775",
+          "expected_sha256": "fc707d4539b1123983b9dc3a905d466760db76fcf83b16212849cc3ae112f775",
+          "matches": true,
+          "bytes": 1251
+        },
+        {
+          "name": "SHA256SUMS",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v2.0.1/SHA256SUMS",
+          "http": 200,
+          "download_sha256": "ea9303a1b8dcbd120b7ea50b07603a631df85399ededbb38431a9243bc69513b",
+          "expected_sha256": "ea9303a1b8dcbd120b7ea50b07603a631df85399ededbb38431a9243bc69513b",
+          "matches": true,
+          "bytes": 430
+        },
+        {
+          "name": "ternary-tower.pdf",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v2.0.1/ternary-tower.pdf",
+          "http": 200,
+          "download_sha256": "2f5d3bd2a244bbfd2dfac015ee8a31522929ffd8c02fc9a3995f940f68fb94d1",
+          "expected_sha256": "2f5d3bd2a244bbfd2dfac015ee8a31522929ffd8c02fc9a3995f940f68fb94d1",
+          "matches": true,
+          "bytes": 330055
+        },
+        {
+          "name": "ternary-tower.tex",
+          "url": "https://github.com/F1Justin/MathLab/releases/download/divisor-coverings-v2.0.1/ternary-tower.tex",
+          "http": 200,
+          "download_sha256": "2ca7181c159679f1bb0fe78084c1d80ef6fdb105bcbf312ca2285e949276215a",
+          "expected_sha256": "2ca7181c159679f1bb0fe78084c1d80ef6fdb105bcbf312ca2285e949276215a",
+          "matches": true,
+          "bytes": 42657
+        }
+      ]
+    }
+  ],
+  "hexagon": [
+    {
+      "slug": "schubert-general",
+      "identifier": "2612.00869v1",
+      "url": "https://hexagonmath.org/2612.00869v1",
+      "http": 404,
+      "pdf_http": 404,
+      "source_http": 404
+    },
+    {
+      "slug": "fixed-width-integer-domination",
+      "identifier": "2612.00870v1",
+      "url": "https://hexagonmath.org/2612.00870v1",
+      "http": 404,
+      "pdf_http": 404,
+      "source_http": 404
+    },
+    {
+      "slug": "vizing-packing-profiles",
+      "identifier": "2612.00871v1",
+      "url": "https://hexagonmath.org/2612.00871v1",
+      "http": 404,
+      "pdf_http": 404,
+      "source_http": 404
+    },
+    {
+      "slug": "overlap-refinement",
+      "identifier": "2612.00872v1",
+      "url": "https://hexagonmath.org/2612.00872v1",
+      "http": 404,
+      "pdf_http": 404,
+      "source_http": 404
+    },
+    {
+      "slug": "growing-blocks",
+      "identifier": "2612.00873v1",
+      "url": "https://hexagonmath.org/2612.00873v1",
+      "http": 404,
+      "pdf_http": 404,
+      "source_http": 404
+    }
+  ]
+}
