@@ -20,3 +20,5 @@ jobs:
           persist-credentials: false
       - name: Compare research sources with the register
         run: python3 research/index/check.py --current-only
+      - name: Compare edition links with public receipts
+        run: python3 research/index/publications.py

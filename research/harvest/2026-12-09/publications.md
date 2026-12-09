@@ -13,6 +13,7 @@
 | Singleton 补全归属勘误 | [exact-cover-completion-v1.0.1](https://github.com/F1Justin/MathLab/releases/tag/exact-cover-completion-v1.0.1) | [10.5281/zenodo.24990671](https://doi.org/10.5281/zenodo.24990671) | 私有编译通过，待名额恢复 |
 | 奇数覆盖排版勘误 | [divisor-coverings-v2.0.1](https://github.com/F1Justin/MathLab/releases/tag/divisor-coverings-v2.0.1) | [10.5281/zenodo.24990628](https://doi.org/10.5281/zenodo.24990628) | 私有编译通过，待名额恢复；[旧 v1](https://hexagonmath.org/2611.01337v1) 已公开 |
 | Wiener–Turán 指定轮廓宽度 | [v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/wt-width-v1.0.0) | [10.5281/zenodo.24990677](https://doi.org/10.5281/zenodo.24990677) | 私有编译通过，待名额恢复 |
+| 采样 Turán 不等式及证明附录 | [沿用分类 v5 附件](https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v5.0.0) | [沿用 10.5281/zenodo.24780977](https://doi.org/10.5281/zenodo.24780977) | 私有编译通过，待名额恢复。[同族分类稿 v4](https://hexagonmath.org/2611.01129v4) |
 | 连续速度跑者相位邻域 | [v1.1.0](https://github.com/F1Justin/MathLab/releases/tag/v1.1.0) | [10.5281/zenodo.24990681](https://doi.org/10.5281/zenodo.24990681) | [2611.01186v1](https://hexagonmath.org/2611.01186v1) 既有公开稿 |
 | 孤独跑者兼容替换 | [v1.1.0](https://github.com/F1Justin/MathLab/releases/tag/v1.1.0) | [10.5281/zenodo.24990686](https://doi.org/10.5281/zenodo.24990686) | [2611.01188v1](https://hexagonmath.org/2611.01188v1) 既有公开稿 |
 | 固定 57 人扩展 | [v1.1.0](https://github.com/F1Justin/MathLab/releases/tag/v1.1.0) | [10.5281/zenodo.24990692](https://doi.org/10.5281/zenodo.24990692) | [2611.01189v1](https://hexagonmath.org/2611.01189v1) 既有公开稿 |
@@ -22,10 +23,10 @@
 
 奇数覆盖 v2.0.1 延续 Zenodo 10.5281/zenodo.24644419 作品族。旧 v1 和原 GitHub v2.0.0 保持可追溯。Singleton v1.0.1 专门修正 Korec 的归属。WT 指定轮廓宽度与规范偶根属于不同数学问题，保留各自引用。
 
-采样 Turán 主稿和 64 页附录已收在普通划分的 GitHub v5 和 Zenodo 记录，附件已匿名复核。Hexagon 私有编译通过，作为同族证明论文补交，沿用已有 DOI。[GitHub](https://github.com/F1Justin/MathLab/releases/tag/large-blocks-v5.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.24780977) · [普通划分 Hexagon v4](https://hexagonmath.org/2611.01129v4)
+采样 Turán 主稿及 64 页附录作为分类论文的证明伴随稿补交，GitHub 和 Zenodo 两端可匿名下载同一组附件。[早期发行核查](platform-baseline.md)
 
 12 月 3 日的四个 Hexagon 旧提交均已公开。参见[发行前复查](platform-baseline.md)。账号当日五个名额已用完，平台显示 12 月 10 日 08:00（台北）重置。若合格审核计数提前达到下一档，名额可能提前增加。Singleton、WT、采样 Turán 和奇数覆盖四稿均已通过私有编译，保存于最终审阅页。奇数覆盖草稿依附原记录作为新版。四份私有草稿尚无新投稿编号，复验记录位于本地冷归档。
 
 有限域 Cayley 染色按作者确认的渠道保留 GitHub 与 Zenodo 两份发行。论文级技术稿、可读证明及实验范围见各自目录。[孤独跑者 50 人核心](runner-core/) · [Eulerian 矩阵平方](eulerian/) · [有限域 Cayley 染色](../../../papers/editions/cubic-cayley/) · [考古审计](README.md)
 
-[匿名 HTTP 和完整 SHA-256](anonymous-publications.json) · [GitHub 发行回执](github-receipts.jsonl) · [此前平台逐件核对](platforms-before.json)
+[匿名下载与 SHA-256](anonymous-publications.json) · [GitHub 发行回执](github-receipts.jsonl) · [此前平台逐件核对](platforms-before.json) · [公开接口复查](public-versions.log)

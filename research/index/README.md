@@ -11,13 +11,14 @@ The statement catalogue records extracted statements and their locations, includ
 ## At every research freeze
 
 1. Run the current catalogue check, the Git version scan and the saved-response inventory. Review added, changed and historical-only statements. Give each new mathematical result a stable ID when it first enters the reviewed register. Group independent proofs and exact repetitions under the same ID. Record conclusions with different quantified scopes separately.
-2. Identify complete results buried in drafts, numerical runs, model replies or abandoned branches. Pin the first locatable source and preserve the proof, including failed routes and the range of finite certificates. Record the paper section, version and platform IDs on actual issuance. Update earlier records when a stronger version appears.
+2. Identify complete results buried in drafts, numerical runs, model replies or abandoned branches. Pin the first locatable source and preserve the proof, including failed routes and the range of finite certificates. Record the paper section, version and platform IDs on actual issuance. Update earlier records when a stronger version appears. Compare the edition table with saved public receipts and refresh its platform status.
 3. Refresh the catalogue and save the freeze after these decisions. Review the manifest diff before committing. Cite the Lean theorem and build or axiom receipt for formal assertions, and provide distinct proof evidence for independent model review and external human review.
 
 ~~~sh
 python3 research/index/check.py
 python3 -B research/index/history.py /path/to/private/freeze/git-history
 python3 -B research/index/responses.py /path/to/api_runs /path/to/private/freeze/model-responses
+python3 -B research/index/publications.py research/harvest/YYYY-MM-DD --live
 python3 research/index/check.py --refresh --freeze research/harvest/YYYY-MM-DD/repo-source-freeze.jsonl
 ~~~
 
@@ -26,3 +27,5 @@ GitHub checks the current source locations against the catalogue on pushes to ma
 The Git version scan visits every locally available commit tree, including reflogs and commits outside refs. It records the first topological occurrence of each path and object in each repository. Add `--repo LABEL PATH` for each locally recovered bundle mirror or separate clone. A shallow clone contributes only its available objects. Keep the full version inventory and statement excerpts in the private freeze, since they can include deleted drafts. Review the mathematical content, alternate proofs, edition relationships and authorship before updating the public register. [Example review](../harvest/2026-12-09/git-history-audit.md)
 
 The saved-response inventory extracts visible assistant text from existing Responses API envelopes and compares it with local `answer.md` copies. It records truncated and failed calls, preserves both source locations when copies differ, and points to candidates outside code and handoff blocks. It reads local files and records SHA-256 digests in the private freeze. Review the mathematical claims against the ledger, including repeated conclusions with different wording. [Example review](../harvest/2026-12-09/model-response-audit.md)
+
+The edition check reads the four-column publication table and its anonymous receipts in the selected harvest directory. GitHub Actions runs the offline comparison against the latest saved harvest by date. The comparison checks recorded publication status and PDF identity across GitHub and Zenodo. A GitHub release without uploaded assets uses the PDF at its public tag. The optional `--live` check reads the public APIs for availability, file inventories and newer versions. File digests come from the archived downloads. A Hexagon draft stays listed as pending even when its earlier edition or companion paper is publicly available. [Edition table and receipts](../harvest/2026-12-09/publications.md)
