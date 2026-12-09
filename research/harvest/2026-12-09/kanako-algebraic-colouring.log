@@ -1,0 +1,14 @@
+Host: Kanako
+Date: 2026-12-09 Asia/Taipei
+Exit status: 0
+Graph source commit: d819a16aeeb721dec143578e53fcf340401b8755
+d8a334af02b5fa39b66b327fc8ca21d55d73415a2d8b03748e2d221d458b6908  research/phase-four/graph/quartic.py
+c4f2c25662383196e101e9964e26fd00bce4eaca3e9463ddacb8f0ce8441f372  research/phase-four/graph/verify_binary_spectrum.py
+kanako_before {"available": 18238947328, "swap_free": 102400, "memory_stall_10s": 0.0, "disk_free": 3116258582528}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+2.2.6
+All 4096 characters: [(-13, 378), (-9, 441), (-5, 756), (-1, 882), (3, 378), (7, 567), (11, 504), (15, 189), (63, 1)]
+Hoffman independence bound: 700
+Bivariate profiles: 18 quartic orbits, 1406250 reduced profiles, every profile has a common linear slope, minimum 1
+peak_bytes 57417728
