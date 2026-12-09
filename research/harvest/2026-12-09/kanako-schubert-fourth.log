@@ -1,0 +1,25 @@
+Host: Kanako
+Date: 2026-12-09 Asia/Taipei
+Command per mask: python3 research/phase-nine/run_on_kanako.py --work ../tmp -- python3 research/phase-ten/schubert/check_fourth_fourier_heights.py --mask MASK
+Masks: 0 1 2 3 (serial, no tile flags, full closed interval 0–53)
+Exit status: 0
+Python and python-flint versions followed by exact stdout:
+3.13.5 0.9.0
+d55675f53eb54984dd31f73e56e91c6a7c86df6041bcd429418f46e5a9ec640b  research/phase-ten/schubert/check_fourth_fourier_heights.py
+b68c4e61a08155ad1c1d08cdbecbba01056f58e484d69d89d5cd5fd25ea8cf03  research/phase-ten/schubert/fourth_fourier_sections.py
+kanako_before {"available": 16777121792, "swap_free": 36757504, "memory_stall_10s": 0.0, "disk_free": 3116820295680}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+physical fourth Fourier mask 0 tiles 0 53 positive leaves 116 minimum numerator and tile (3696632606, 0, 1) scale 1125899906842624
+peak_bytes 35147776
+kanako_before {"available": 18279030784, "swap_free": 36757504, "memory_stall_10s": 0.0, "disk_free": 3116820295680}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+physical fourth Fourier mask 1 tiles 0 53 positive leaves 114 minimum numerator and tile (773987656855, 0, 1) scale 1125899906842624
+peak_bytes 35368960
+kanako_before {"available": 18409627648, "swap_free": 36757504, "memory_stall_10s": 0.0, "disk_free": 3116820295680}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+physical fourth Fourier mask 2 tiles 0 53 positive leaves 140 minimum numerator and tile (246895869891, 0, 1) scale 1125899906842624
+peak_bytes 35495936
+kanako_before {"available": 18495127552, "swap_free": 36757504, "memory_stall_10s": 0.0, "disk_free": 3116820295680}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+physical fourth Fourier mask 3 tiles 0 53 positive leaves 140 minimum numerator and tile (246545076400, 0, 1) scale 1125899906842624
+peak_bytes 35500032

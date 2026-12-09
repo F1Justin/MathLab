@@ -17,4 +17,4 @@ python3 research/index/check.py
 python3 research/index/check.py --refresh --freeze research/harvest/YYYY-MM-DD/repo-source-freeze.jsonl
 ~~~
 
-The checker flags exact-text changes across Git refs. Full-text searches for alternative derivations, local archive copies and priority material accompany the automated check.
+GitHub checks the current source locations against the catalogue on pushes to main and pull requests. The full local check also compares historical refs and reports added, moved, removed and repeated statements. It checks the pinned original of each reviewed result or the SHA-256 of its frozen copy. Review the mathematical content, alternate proofs and edition relationships at each freeze.

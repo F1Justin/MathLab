@@ -1,0 +1,10 @@
+Host: kanako
+Command: python3 research/phase-nine/run_on_kanako.py --work ../tmp -- python3 research/phase-ten/ordered/check_small_ordered_quartics.py --degree 5
+Source SHA-256: 1975d63d6e5a649e9a92464d5f38af2dd00fa1affbdc9dbd9fa3c0844e43d2f0
+Transferred source archive SHA-256: 91439257b82330b1f4dad6588a8a19089520e97d74e97e471f41b03f02704264
+Date: 2026-12-09 Asia/Taipei
+Exit status: 0
+kanako_before {"available": 18479460352, "swap_free": 35500032, "memory_stall_10s": 0.0, "disk_free": 3116824928256}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"cutoff_counts": {"5": 5, "6": 6, "7": 7, "8": 8, "9": 9, "10": 10, "11": 11, "12": 12, "13": 13, "14": 14, "15": 15, "16": 16, "17": 17, "18": 18, "19": 19, "20": 20, "21": 21, "22": 22, "23": 23, "24": 24, "25": 25, "26": 26, "27": 27, "28": 28, "29": 29, "30": 30, "31": 31}, "maximum_rank": 185, "rows": 486, "simple_negative_zeros_per_row": 5}
+peak_bytes 12742656

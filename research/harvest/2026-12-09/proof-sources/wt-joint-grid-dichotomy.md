@@ -1,0 +1,119 @@
+# A finite-grid dichotomy for both WT profiles and both actual costs
+
+A finite input can have a compact nonnegative even window reproducing its autocorrelation exactly, yet every pair reproducing its covering and autocorrelation to tolerance ε requires declared width of order log(1/ε). The obstruction is a common complex zero forced on both output profiles. For grid inputs it is one of two obstructions in a complete algebraic test.
+
+## Formulation
+
+Use Carter, O’Bryant and Tao's finite WT laws. Each window has integral one. Centre the windows and tables separately and average each pair with its joint reflection. Write A for the mean autocorrelation, B=A(0) for the actual window energy, H for the mean squared table norm minus the covering length, and C_D for the resulting even covering after extending the unit plateau to the target [−D,D]. The fixed left-end profile F, measured from the left endpoint, is zero to the left of −v and one to the right of v. Thus C_D(x)=F(x+D)+F(D−x)−1 for D≥σ/2. These quantities refer to the original fixed input. Assume H>0 for the cardinality statements. [WT definitions, plateau extension and Theorem 2.3](https://arxiv.org/html/2610.36207v1#S2)
+
+For a real even output pair V,T with length 2D and declared width w, use centred coordinates. Require D≥max(w,σ/2), supp(V)⊂[−w/2,w/2], unit window mass, unit table plateau for |x|<D−w/2, table support in |x|≤D+w/2, V*V≥0 on the whole line and V*T≥1 on [−D,D]. The joint error is the maximum of
+
+- the uniform and integral norms of V*V−A,
+- the uniform and integral norms of V*T−C_D on the whole line,
+- the absolute errors in the actual costs ∥V∥₂² versus B and ∥T∥₂²−2D versus H.
+
+Let w*(ε) be the infimum of such widths at joint error at most ε. For the corresponding infimum K*(ε), minimize the sufficient cardinality threshold in Theorem 2.3 at the output's actual positive costs, namely K=4(1+w√(β/α))² with β=∥V∥₂² and α=∥T∥₂²−2D. Integer ceilings do not affect the conclusions. The same orders hold if upper constructions are required smooth. K measures when that theorem can be applied with a prescribed-profile witness. It does not bound the minimum cardinality for which the diameter inequality itself is true.
+
+**Theorem 1 (fixed grid window).** Suppose the input windows are constant on a common uniform mesh of cell length $h$, with the declared input geometry aligned to it. For every sufficiently large R there is a smooth admissible pair with actual window radius at most R, declared width 20R and D=50R, whose joint error is at most C exp(−cR). The input tables can be arbitrary bounded WT tables. Both constants and the starting radius may depend on the input and mesh.
+
+**Theorem 2 (classification when the tables are on the mesh as well).** Normalize the common cell length to one; v and σ are integers in these units, and input breaks are grid aligned in the original coordinates. Let ρ be the indicator of the centred unit cell. In centred coordinates w_i=ρ*P_i, where P_i is a finite real measure on the half-integers. We identify a finite measure ∑ a_j δ_{j/2} with the Laurent polynomial ∑ a_j y^j, evaluated at y=exp(−iz/2). Write P_i^*(y)=P_i(1/y). For the jointly reflected atoms with weights p_i, let D_i be the point-mass derivative of their left table edge, measured from the left covering endpoint and extended by zero level on the left and unit level on the right. Form
+$$
+S=\sum_i p_iP_iP_i^*,\qquad Q=\sum_i p_iP_iD_i.
+$$
+Then Â=ρ̂² S and Fourier(F′)=ρ̂ Q (the polynomial factors are evaluated at y). The following test uses real Laurent polynomials.
+
+1. If S has a Laurent square root G normalized by G(1)=1, and G divides Q, then w*(ε)=O(1), K*(ε)=O(1). Both profiles are attainable exactly by a compact even WT pair with actual table surplus at most H. Arbitrarily small simultaneous error in the two profiles and both actual costs is attainable by smooth pairs at a bounded fixed width.
+2. In every other case, w*(ε)=Θ(log(1/ε)) and K*(ε)=Θ(log²(1/ε)) as ε↓0. The lower bounds cover arbitrary bounded admissible real even output functions, on any mesh or on no mesh. The smooth output and both integral error estimates come from Theorem 1.
+
+For a physical mesh of length h, dilating the coordinates modifies the constants and leaves the orders unchanged. The normalization G(1)=1 fixes the sign. There is no assumption that G or the outputs have rational coefficients.
+
+## Exponential simultaneous upper bound
+
+In cell units define S(z)=∑p_i P_i(z)P_i(−z), temporarily writing P_i(z) for the physical Fourier transform. It is an even 2π-periodic trigonometric polynomial: the centres of any one atom's cells differ by integers. It is nonnegative on the real axis and S(0)=1. There are finitely many zeros per period in any bounded strip. Take a horizontal strip containing the real line and no nonreal zero. The real zeros have even order. Factoring them locally, or continuing the local square root along paths (every loop encloses an even number of zeros counted with multiplicity), gives a holomorphic g on this strip with g²=S and g(0)=1. Uniqueness gives reality and evenness on the real line. A 2π shift multiplies g by a constant sign, so g is 4π-periodic. At every real zero of order 2k of S, each positive-weight P_i vanishes to order at least k by the real-axis sum of absolute squares. The quotients
+$$
+k_i=p_iP_i/g.
+$$
+are holomorphic on the same strip, including the removable zeros, and are 4π-periodic. On any narrower closed strip all these functions are bounded. Shifting the Fourier coefficient contour vertically gives exponentially decaying coefficients on the half-integer lattice. The coefficients are real by conjugate symmetry. Write μ,κ_i for their discrete measures and s=ρ*μ. Then ∫s=1, s is real and even, and |s(x)|≤C exp(−c|x|). This signed analytic root crosses real zeros where the positive square root would have a cusp. [Periodic analytic Fourier estimates](https://people.maths.ox.ac.uk/trefethen/publication/PDF/2014_149.pdf)
+
+For the extended centred input tables put U_D=∑κ_i*t_{i,D}. Its supremum norm is bounded independently of D, and joint reflection makes it even. On the real axis multiplication gives
+$$
+s*s=A,\qquad s*U_D=C_D,\qquad \|U_D\|_2^2\le\sum_i p_i\|t_{i,D}\|_2^2=2D+H.
+$$
+The inequality follows pointwise in frequency from Cauchy–Schwarz and ∑|k_i|²/p_i=1, then Plancherel. These identities extend across the removable real zeros. Each input table has two bounded shoulders of fixed length. Since ∑∫κ_i=1, U_D differs from one by O(exp(−cR)) at distance at least R inside the two endpoints, and from zero by the same bound at distance at least R outside. Here and below constants can change and exponents can decrease to absorb polynomial factors.
+
+### A compact sign repair that retains exponential accuracy
+
+Put M=R/2, J=M/16. Truncate s to [−J,J] and divide by the retained integral to obtain b. Its L¹ and essential supremum distances from s are O(exp(−dM)) for some d>0. In particular b*b≥−C exp(−dM). The absolute exponential moments of b stay uniformly bounded at a sufficiently small positive exponent. Choose a fixed γ>0 so small that ∫|b(x)|(exp(γ|x|)−1)dx≤1/2 for all large M; dominated convergence using |b|≤2|s| suffices. Let u be the mass-one normalization of
+$$
+\exp[-\gamma(|x|-3M/4)_+]\mathbf1_{|x|\le M}.
+$$
+The normalizing integral Z is comparable to M. For |x|≤M−J, the argument x−y stays in the support for |y|≤J, and |u(x−y)/u(x)−1|≤exp(γ|y|)−1. Therefore b*u≥u/2. For |x|≤2J that convolution equals 1/Z exactly. For M−J<|x|≤M+J it has absolute value ≤(C/M)exp(−γM/8) since |x−y|≥M−2J. For |x|≤M+J the two flat cores in u*u overlap on length at least M/2−J, giving u*u≥c₀/M there.
+
+Choose 0<a<min(d,γ/8), set η=exp(−aM) and V₀=(1−η)b+ηu. In |x|≤2J its positive mixed term of size comparable to η/M absorbs the possible negative part of b*b. In 2J<|x|≤M−J the mixed term is nonnegative and b*b vanishes. In the outer band up to M+J the positive term η²u*u dominates Cη exp(−γM/8)/M. Beyond M+J only η²u*u remains. Thus V₀*V₀≥0 everywhere, ∫V₀=1, and ∥V₀−s∥₁≤C exp(−cR). Convolve with an even nonnegative smooth compact probability bump of radius less than one, small enough that the further L¹ change is ≤exp(−R), using translation continuity separately for each R. The resulting V is smooth, has radius ≤R, has nonnegative autocorrelation, and is uniformly bounded in L¹ and L∞. Young's inequality then gives exponential uniform and integral error for V*V−A. Evaluation at zero gives the actual window cost error.
+
+### Table, cover and surplus
+
+Set D=50R. Overwrite U_D by one on |x|<D−R and by zero on |x|>D+R, keeping its bounded values between. The resulting T₀ differs from U_D in supremum norm by O(exp(−cR)); the exterior overwrite decreases the squared norm and the interior costs O(D exp(−cR)). Thus V*T₀ differs from C_D by O(exp(−cR)) uniformly by ∥V−s∥₁ and the uniform bound on U_D. Smooth T₀ with an even positive probability bump of radius at most exp(−R). This contracts its L² norm. The same covering error estimate persists since the profiles C_D are uniformly Lipschitz: the input windows have bounded variation and the tables have bounded supremum norm. Write T₀ again for the smoothed table.
+
+Let d₀=max_{|x|≤D}(1−V*T₀(x))₊. It is O(exp(−cR)). Any deficient point is within 3R of a target endpoint, since the output cover equals one on the remaining interior. For I the union of the intervals of radius 5R about ±D, add d₀ V*1_I to T₀. The change in covering is d₀ (V*V)*1_I≥0 and equals d₀ at every deficient point by the support and mass of V*V. This enforces the full closed-interval cover. The table change is smooth, uniformly O(d₀), and supported within 6R of the endpoints. Its surplus cost, including the cross term, is O(Rd₀). The new surplus h satisfies h≤H+C exp(−cR).
+
+If h<H, place two disjoint smooth reflected bumps at ±(D+8R), disjoint from the current table. Choose their total squared norms to equal H−h and then shrink their supports by L²-preserving dilation until their total L¹ norms are ≤exp(−R). They miss the covered interval after convolution with V. Their contribution to the full covering error has both supremum and integral norms O(exp(−R)). The final surplus is max(h,H). The resulting even table fits a declared width 20R and its required plateau. The preceding uniform covering error also gives the integral covering error since the varying profiles have support in an interval of length O(R). This proves Theorem 1.
+
+## The joint zero obstruction for continuous outputs
+
+This argument works for bounded inputs beyond the grid. Write E(z)=Fourier(F′)(z) in the compactly supported distributional sense. Suppose at a nonreal z₀ of height λ=|Im z₀| either Â has odd zero order, or Â has even zero order 2k>0 and ord(E,z₀)<k. The zero function is understood to have infinite order; in fact E(0)=1. For any sequence of admissible pairs with error ε↓0,
+$$
+\liminf \frac{w}{\log(1/\varepsilon)}\ge\frac{1}{\lambda},\qquad \liminf \frac{K}{\log^2(1/\varepsilon)}\ge\frac{4B}{H\lambda^2}.
+$$
+Only the two uniform profile errors enter the width inequality.
+
+To extract a single output edge, translate the table's left end to zero and continue the plateau by one to infinity. Its resulting profile t₋ changes only on [−w/2,w/2]. In case the plateau is specified on an open interval, endpoint representatives have no distributional effect. Then F_out=V*t₋ equals the whole output cover at x−D for x≤D: all sampled table points are at most x+w/2≤2D−w/2, the start of the right shoulder, since D≥w. F_out equals one for x≥w. The analogous statements hold for F, with v in place of w. Thus for M=max(w,v), F_out−F is supported in [−M,M] and its uniform norm is ≤ε on the whole line. The derivative is a compactly supported distribution, so
+$$
+|\widehat{F_{\rm out}'}(z)-E(z)|=\left|iz\int (F_{\rm out}-F)(x)e^{-izx}\,dx\right|\le 2M|z|\,\varepsilon\,e^{M|\Im z|}.
+$$
+Also (V*V)−A is supported in [−M,M]. Both autocorrelations are nonnegative and have mass one, so their L¹ difference is at most 4vε by integrating the positive part of A−V*V on [−v,v]. Hence their transformed difference is bounded by 4vε exp(M|Im z|). Fourier transformation of compactly supported distributions gives the two exact identities
+$$
+\widehat{V*V}=\widehat V^2,\qquad \widehat{F_{\rm out}'}=\widehat V\,\widehat{t_-'}.
+$$
+
+Take a small circle about z₀ on which Â and E do not vanish, with no other zero of either inside, and |Im z|≤λ+r. If both transform errors are smaller on the circle than the respective positive boundary minima, Rouché preserves both zero counts. Odd total zero count for a square is impossible. With 2k zeros of the square, its factor has k zeros counted with multiplicities; the edge derivative must then have at least k by the second identity. This contradicts the stated strict defect. Consequently, either M grows at least as stated or a subsequence with w/log(1/ε)<1/(λ+r) by a fixed margin makes both errors vanish, an impossibility. Let r↓0. The threshold estimate follows by substitution at actual costs tending to B,H. A pure autocorrelation parity obstruction only needs the first transform comparison. [Exact compact even-root criterion of Ehm, Gneiting and Richards](https://doi.org/10.1090/S0002-9947-04-03502-0)
+
+## Why the two tests exhaust the grid cases
+
+Since each atom lies on a single coset of the integer lattice, all exponents of S in the half-cell variable y are even. Its lowest exponent is even, and zero and infinity in the Laurent variable create no further square obstruction. A Laurent square root exists exactly when every root of S in ℂ* has even order. This follows by factoring out its lowest monomial and factoring the remaining polynomial; the sign can be fixed by S(1)=1. Uniqueness at one gives real coefficients and G(1/y)=G(y). Each unit-circle root of S has even order: the real-axis sum of squares gives order twice the least order among the P_i. At such a root of order 2k each P_i, hence Q, vanishes to order at least k. Thus an odd order in S or a failure of G to divide Q is witnessed off the unit circle. Any logarithmic lift y=exp(−iz/2) of such a root is nonreal; ρ̂(z)=sin(z/2)/(z/2) has only real zeros. The two failures therefore give exactly the obstructions proved above.
+
+If G²=S and G divides Q, take the compact, real, even window V=ρ*G, of mass one, with V*V=A≥0. Form a left-end table by integrating the finite discrete measure Q/G from the left. This gives a bounded real step edge t, zero far left and one far right because Q(1)=G(1)=1. Its output edge has derivative ρ*(G*(Q/G))=F′ and the zero far-left value, hence equals F. Glue t and its reflection with a sufficiently long unit plateau to form the even whole table T. The two shoulders and their window convolutions are separated for all sufficiently large D. The result has the exact C_D with the original feasibility conditions. Moreover T=U_D almost everywhere: both are L² and give the same convolution with V=s. Its nonzero entire transform has a measure-zero real zero set, so convolution by V is injective on L². The projection estimate gives ∥T∥₂²−2D≤H.
+
+For bounded-width smooth approximation, choose one sufficiently large width and D once, with rooms for the two compact shoulders, a covering repair and remote bumps. Mollify the exact pair with arbitrarily narrow even probability bumps. The autocorrelation remains nonnegative and the profiles converge uniformly by uniform continuity of the exact profiles. The table energy contracts. Repair the cover by the same d₀ V*1_I construction, now with fixed bands containing every deficient point and all its translates by the autocorrelation support. The cost change tends to zero. Supply the remaining energy in remote bumps of arbitrarily small L¹ norm as above. All these operations fit some fixed width and fixed admissible D, chosen large enough initially. Compact common support gives integral convergence as well. This proves Theorem 2.
+
+## Grid windows with arbitrary bounded tables
+
+The same bounded/logarithmic dichotomy holds if only the windows are on the fixed mesh. Define the entire function
+$$
+ N(z)=\sum_i p_i P_i(e^{-iz/2})\,\widehat {t_{i,-}'}(z)
+$$
+for the left edges of the jointly reflected law. The finite test $G\mid Q$ is replaced by the requirement that the quotient $N(z)/G(e^{-iz/2})$ have removable singularities at **every** zero of the denominator. This condition generally involves infinitely many frequency translates. Failure at a real zero is impossible by the sum-of-squares vanishing of each $P_i$. A nonreal failure gives the same joint lower bound, because $\widehat {F'}=\widehat\rho N$ and $\widehat\rho$ has only real zeros. Absence of a Laurent square root still gives the first obstruction.
+
+Here are details of sufficiency. With $G^2=S$, write $g(z)=G(e^{-iz/2})$. The edge $t_{i,-}$ equals a Heaviside step plus a bounded compactly supported function $d_i$; hence $\widehat{t_{i,-}'}=1+iz\widehat d_i$ and $|N(z)|\le C(1+|z|)\exp(a|\Im z|)$ for fixed $C,a$. If all poles are removable, $h=N/g$ is entire and obeys a bound of the same form, with new constants. Indeed, for large positive or negative imaginary part an extreme Laurent monomial of the even polynomial $G$ dominates uniformly in the real part; $|g|\ge c$ there. On the remaining strip, periodicity bounds $|g|$ from below off fixed, disjoint disks about its finitely many zeros modulo period. On each omitted disk the maximum principle for $h$ transfers the polynomial bound on its boundary; the factor $1+|z|$ is comparable there to its value at the center. The Paley–Wiener–Schwartz theorem gives $h$ as the Fourier transform of a compactly supported distribution. [Hörmander, *Supports and singular supports of convolutions*, Theorem 2.1](https://archive.ymsc.tsinghua.edu.cn/pacm_download/117/5966-11511_2006_Article_BF02391861.pdf)
+
+The inverse transform is the derivative of the bounded left-edge projection $U_-=\sum_i\kappa_i*t_{i,-}$. On the real axis the Fourier transforms of the derivatives agree by multiplication of each compactly supported edge derivative with its exponentially decaying discrete filter in physical convolution, using the removable real values. Thus $U_-'$ has compact support, so $U_-$ is constant on the two exterior rays up to null sets. Its tails tend to zero and one by the filter representation; choose representatives with these exact values there. The compact shoulders can now be glued and smoothed exactly as in the bounded case above, retaining its projected energy bound. This gives the complete classification for grid windows and bounded WT tables. For grid tables the periodic numerator reduces to the finite polynomial $Q$ of Theorem 2.
+
+## A three-cell example and arbitrarily high-order obstructions
+
+Let p+q=1, p,q>0, p≠q. Centre the input window of width three with successive cell masses (p²,2pq,q²). Take covering length six and the input table that equals one on its full allowed support, equivalently the indicator of [−3,6] in original coordinates. This is a deterministic strong WT pair. In the unit-shift variable u=exp(−iz) its centred window symbol is W(u)=u⁻¹(p+qu)². The exact compact even root of its autocorrelation has nonnegative cell masses (pq,p²+q²,pq), with symbol G=(p+qu)(p+q/u). At u=−p/q we have W=0, W(1/u)≠0, and G=0 simply. The common flat table's left derivative is a single unit atom, with nonvanishing exponential transform. Thus the reflected cover's edge polynomial is this monomial times (W(u)+W(1/u))/2, nonzero at the root. The root height is |log(p/q)|. The exact compact autocorrelation factor and the joint logarithmic obstruction coexist for this single fixed strong input.
+
+For (p,q)=(2/3,1/3) the original cell masses are (4,4,1)/9 and the exact even masses are (2,5,2)/9. Their common squared norm is 11/27; H=9−6=3. At u=−2 the average (W(u)+W(1/u))/2 is −1/4. Hence
+$$
+\liminf\frac{K}{\log^2(1/\varepsilon)}\ge\frac{44}{81(\log 2)^2}.
+$$
+The fixed-input upper bound matches the order. For arbitrary $k\ge1$ use $2k+1$ cells and $W(u)=u^{-k}(p+qu)^{2k}$. Its exact positive even root has symbol $G^k$. The same flat-table construction gives edge order zero at a root of order k of G^k. Thus the required shared multiplicity can be arbitrarily large.
+
+The preceding [qualitative grid construction](../../../papers/wt-derandomization/single-even-window.tex) already uses a spectral projection, a positivity repair and remote energy filling. The [radius law](../../../papers/wt-derandomization/radius-law.tex) gives sharp uniform autocorrelation rates over general bounded-energy inputs. Here analytic continuation across grid zeros, exponentially accurate sign repair and the shared edge-zero condition yield a fixed-input simultaneous classification. Akwei and Williams study width versus proximity to the sharp WT objective, a different prescribed error. A targeted primary-source search located the classical even-root and WT antecedents; the search does not certify publication priority. [Akwei–Williams, v05](https://doi.org/10.5281/zenodo.24326518)
+
+## Comparison with spectral factorization and phase retrieval
+
+Fejér–Riesz factorization gives a finite factor for a nonnegative trigonometric polynomial in the form $S=P P^*$. The reciprocal pairing of roots and the even multiplicity of its unit-circle zeros are classical. Enforcing evenness after centring imposes $P=P^*$, so exact realizability by the window alone yields the Laurent-square test above. Ehm, Gneiting and Richards already establish the corresponding entire-square obstruction for compactly supported radial convolution roots in one dimension. We make no priority claim for the window-only test. [Dritschel–Rovnyak, §1](https://arxiv.org/abs/0903.3639) · [Ehm–Gneiting–Richards, Theorem 2.1](https://doi.org/10.1090/S0002-9947-04-03502-0)
+
+A shift of a centred symmetric finite sequence is a linear-phase finite impulse response filter. The half-cell coordinate permits the two possible symmetry centres. Parks and McClellan study the optimization of a prescribed linear-phase frequency response. Wu, Boyd and Vandenberghe design finite filters with specified magnitude constraints using autocorrelation variables and spectral factorization. Beinert and Plonka give the phase-retrieval description of the ambiguity in an autocorrelation by reciprocal-conjugate choices among the zeros. Beinert also treats recovery from additional interference measurements. These works provide the algebraic context for using a second signal to constrain a factor. [Parks–McClellan](https://doi.org/10.1109/TCT.1972.1083419) · [Wu–Boyd–Vandenberghe](https://web.stanford.edu/~boyd/papers/magdes.html) · [Beinert–Plonka](https://num.math.uni-goettingen.de/plonka/pdfs/Beinert_Plonka.pdf) · [Beinert, additional interference measurements](https://arxiv.org/abs/1604.04489)
+
+The shared-factor identity and ordinary polynomial division are standard convolution algebra. The WT-specific assertion uses the centered window square and the Fourier transform of the one-end cover derivative simultaneously, where the second unknown must form a unit table plateau and satisfy two pointwise feasibility constraints. Necessity applies to arbitrary continuous-coordinate approximants. Sufficiency controls the full-line $L^1$ and uniform errors of both profiles and the errors in both physical costs. Hou and Zhao analyze multiple kernels in a finite Sidon diameter estimate, Carter–O'Bryant–Tao provide the input laws and finite threshold, and Akwei–Williams analyze normalized width versus distance to the sharp WT objective. We located no matching fixed-input classification in the sources examined. [Hou–Zhao](https://arxiv.org/abs/2607.01169v3) · [Carter–O'Bryant–Tao](https://arxiv.org/abs/2610.36207v1) · [Akwei–Williams](https://doi.org/10.5281/zenodo.24326518)

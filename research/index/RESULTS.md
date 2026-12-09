@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 143 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 224 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -84,7 +84,7 @@
 
 解析恒等式、有限维分离与等分构造经独立模型审查；三个公开小算例已用分数逐滞后复算。
 
-[原文](https://github.com/F1Justin/MathLab/blob/9ac8366f0ee42b1e2eb7f6d712c0449b544d9fd9/research/phase-four/overlap/plateau.md) · 2026-11-29T16:11:32+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
+[原文](../harvest/2026-12-09/proof-sources/overlap-plateau.md) · 2026-11-29T16:11:32+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
 
 ### ML-OVERLAP-ISOLATED
 
@@ -92,7 +92,7 @@
 
 解析恒等式、有限维分离与等分构造经独立模型审查；三个公开小算例已用分数逐滞后复算。
 
-[原文](https://github.com/F1Justin/MathLab/blob/9ac8366f0ee42b1e2eb7f6d712c0449b544d9fd9/research/phase-four/overlap/plateau.md) · 2026-11-29T16:11:32+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
+[原文](../harvest/2026-12-09/proof-sources/overlap-plateau.md) · 2026-11-29T16:11:32+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
 
 ### ML-OVERLAP-ONE-EDGE-NONZERO
 
@@ -116,7 +116,7 @@
 
 解析恒等式、有限维分离与等分构造经独立模型审查；三个公开小算例已用分数逐滞后复算。
 
-[原文](https://github.com/F1Justin/MathLab/blob/9ac8366f0ee42b1e2eb7f6d712c0449b544d9fd9/research/phase-four/overlap/plateau.md) · 2026-11-29T16:11:32+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
+[原文](../harvest/2026-12-09/proof-sources/overlap-plateau.md) · 2026-11-29T16:11:32+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990625)
 
 ### ML-OVERLAP-STRESS-NECESSARY
 
@@ -1199,3 +1199,662 @@ For large enough \(n\), at every \(T\ge0\) with \(\Phi_n(T)=k\pi\), the sign of 
 Verified the two-case positive Wronskian and the successive regimes \(T^2/n\to\infty\). The existence of an effective bound for real-rootedness does not make the grid’s starting threshold explicit.
 
 [审计原文](../harvest/2026-12-09/eulerian/eulerian-audit.md)
+
+## 恢复的 Schubert 定理
+
+### ML-SCHUBERT-BOUNDED-ROOK-TALL
+
+固定 \(D\)，任意秩 \(n\) 且车数至多 \(D\)、所有列高至少 \(h_0\ge1\) 的棋盘，至多有 \(C_D(1+n/h_0)\) 个非简单负根的例外（含重数）。允许按选定列集赋非负权且同一列集的各行选择同权。特别地，列高至少 \(\delta n\) 时例外数为 \(O_{D,\delta}(1)\)。
+
+原证比较有界车数的传递项及高列惩罚。
+
+[原文](https://github.com/F1Justin/MathLab/blob/41156372c9a6b36cf5b1f85c70bd603544e45ebe/research/priority-frontier/schubert/bounded_rook_density.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:34:36+08:00
+
+### ML-SCHUBERT-CENTRAL-UNRELATED-ROWS
+
+存在绝对 \(a>1\)，任意两个连续秩的正 Schubert 形状在 \(a^{-1}\le |t|\le a\) 内的简单负根严格交替。两形状可无共同前缀。随着阶数增大，各列根数为其秩的正比例。
+
+共同相位窗口统一分离连续秩，有限小秩用闭单纯形紧性和秩奇偶性。
+
+[审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 最早找到的工作区版本，见来源交叉表
+
+### ML-SCHUBERT-CENTRAL-EXTENSION-QUOTIENT
+
+任意合法追加正部件时，\(Q_{n+1}=(Z_{n+1}-(1+t)Z_n)/t\) 与旧 \(Z_n\) 的环域根严格交替。\(Q_{n+1}\) 的简单负根在角区间 \((a_0,b_0)\) 内为 \(n(b_0-a_0)/\pi+O(n/\log n)\)，一致于追加和区间。
+
+用必须在最后旧时刻正高的 Motzkin 掩码表示 \(tQ\)，转移统一相位和根数估计。
+
+[审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 最早找到的工作区版本，见来源交叉表
+
+### ML-SCHUBERT-LARGE-GAMMA-ROOTS
+
+存在绝对 \(C\)，每阶任意正 Schubert 形状的 \(\Gamma\) 根在 \(|u|\ge C\) 时全为简单负根。固定 \(j\ge1\)，第 \(j\) 大模根在偶秩渐近于 \(-n^2/[\pi^2(2j-1)^2]\)，奇秩渐近于 \(-n^2/(4\pi^2 j^2)\)，形状上一致。
+
+中心根的奇偶相位格经 Gamma 变量变换。近 \(-1\) 的根在新变量中变成大模。
+
+[审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 最早找到的工作区版本，见来源交叉表
+
+### ML-SCHUBERT-EXTREME-ROW-MOTION
+
+对充分大 \(n\)，任意合法追加正部件使最近简单负根严格向零移动，并且它是新行唯一模不大于旧最小模的根。\(Q_{n+1}\) 在旧最近根处为正。由互反性，最大模根严格向外移动。
+
+高首 Gamma 系数区域用系数控制，矮棋盘区域比较 Bessel 极限的扰动符号。
+
+[原文](https://github.com/F1Justin/MathLab/blob/edc988fa1396bf400a5e8da12692665ff33508ae/research/priority-frontier/schubert/extreme_row_extension.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:21:32+08:00
+
+### ML-SCHUBERT-SHALLOW-EXTREME-INTERLACING
+
+对 \(h=o(n)\) 个占据行的棋盘，每个固定数目的两端根名次在连续旧新行中最终严格交错。相应 \(Q_{n+1}\) 两端根为简单负根并和旧 \(Z_n\) 交错。
+
+同一 \(n^2u\) 标度下的一阶位移及负根 Bessel 乘积比较。
+
+[原文](https://github.com/F1Justin/MathLab/blob/edc988fa1396bf400a5e8da12692665ff33508ae/research/priority-frontier/schubert/extreme_row_extension.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:21:32+08:00
+
+### ML-SCHUBERT-SINGLE-COLUMN-ROW-TRANSFER
+
+令 \(F_m=A_m+\sum_{j=1}^{n-2} w_j(A_m-A_jA_{m-j})\)，其中 \(m=n-1,n\)。任意 \(n\ge3,w_j\ge0\) 有严格交错。新末切加入任意非负权后仍成立（也含 \(n=2\)）。单位权下覆盖 \(\lambda_2\le2\) 的合法追加，且 \(Q_n\) 严格交错 \(Z_{n-1}\)。
+
+原离散切割比较以 Jacobi 共同符号传递严格行间间隔。
+
+[原文](https://github.com/F1Justin/MathLab/blob/d26b6b49da026c2fb203f2cf4199834ef8e7d382/research/priority-frontier/schubert/discrete_cut_interlacing.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T00:16:19+08:00
+
+### ML-SCHUBERT-TWO-ROW-EXTENSION
+
+在任意合法阶数，对仅前两行有单元的棋盘追加一个单位部件。空项系数为 1，三个非空行掩码可取任意独立非负系数。新旧行与相应行差具有严格行间交错。单位权下包括 \(\lambda_4\le1\)。
+
+Jacobi 的两行掩码传递。
+
+[原文](https://github.com/F1Justin/MathLab/blob/87b42ae07ebbf6b93bec8e3e01c53f81d64553ef/research/priority-frontier/schubert/two_row_extension.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-28T23:17:57+08:00
+
+### ML-SCHUBERT-FIXED-BOARD-WINDING
+
+固定带权顶部棋盘，若其边界多项式无单位圆根且有 \(q\) 个开圆盘根（含重数），充分长的单位尾给出 \(n-2q\) 个简单负根和 \(2q\) 个非实根，连续秩的实根严格交错。
+
+有限边界多项式的辐角计算和尾部近似。
+
+[原文](https://github.com/F1Justin/MathLab/blob/6040df4f950797344950becaba09d930d424fac8/research/priority-frontier/schubert/rook_jacobi.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-28T23:17:30+08:00
+
+### ML-SCHUBERT-THREE-ROW-PLACEMENT-WEIGHTS
+
+当至多三行被占据，且空车放置的权为 1 时，允许给每个非空放置任意独立非负整组权。变换行共享严格的 \(A_{n-1}\) 交错多项式，故有 \(n\) 个简单负根。
+
+逐行掩码的精确 Jacobi 节点符号。
+
+[原文](https://github.com/F1Justin/MathLab/blob/6040df4f950797344950becaba09d930d424fac8/research/priority-frontier/schubert/rook_jacobi.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-28T23:17:30+08:00
+
+### ML-SCHUBERT-HORIZONTAL-FULL-EXTENSION
+
+每个秩 \(n\ge2\)、任意正形状 \(\lambda\)，加入 \(q\ge(n-1)+384(n-1)^2\) 个单位全高列，即取 \(\lambda+(q^n)\)。旧列可带任意有限非负独立权，变换行由 \(A_{n-1}\) 严格交错，因此有 \(n\) 个简单负根。
+
+全高掩码支配遗漏掩码的几何和。
+
+[原文](https://github.com/F1Justin/MathLab/blob/4ed64eee02c4b5731055c5d30b4256ebb3a05585/research/priority-frontier/schubert/horizontal_extension.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-28T23:17:36+08:00
+
+### ML-SCHUBERT-WIDTH-LINEAR-IN-HEIGHT
+
+有绝对 \(C,N_0\)，每个 \(n\ge N_0\)、\(1\le h<n\)，含至少 \(Ch\) 个单位全高列的带权 Schubert 棋盘有 \(n\) 个简单负根，变换行由 \(A_{n-1}\) 严格交错。\(h\ge2\) 时也可仅要求倒数第二非空行宽 \(w\ge Ch\)，末行可取 \(1\le b\le w\)，前 \(w\) 列单位权，其余列独立非负权。
+
+Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书。
+
+[原文](https://github.com/F1Justin/MathLab/blob/4416c8288de4d544175798a08ccadfedb9b5cce5/research/priority-frontier/schubert/wide_ferrers_prefix.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:27:18+08:00
+
+### ML-SCHUBERT-RECTANGULAR-UNIT-WEIGHTS
+
+对每个 \(\varepsilon>0\) 有 \(N_\varepsilon\)，所有 \(n\ge N_\varepsilon\) 与单位权矩形 \(1\le h<n,\ w\ge\varepsilon h\) 有全部 \(n\) 个简单负根。沿 \(h\to\infty\) 的此类序列，最终 \(A_{n-1}\) 是严格交错多项式。
+
+按固定顶板和增长高板两个区段使用边界及卷积。
+
+[原文](https://github.com/F1Justin/MathLab/blob/d398e4a99edb5d82c8a289d82fe40a300b73b4e5/research/priority-frontier/schubert/proportional_rectangles.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:57:31+08:00
+
+### ML-SCHUBERT-ONE-THIRD-CELL-ACTIVITY
+
+每个秩、任意有限带单元权 \(w_e\ge0\) 的棋盘，若 \(\sum_e w_e/(1+w_e)\le1/3\)，普通 Jacobi 临界点严格交错变换行。所有 \(n\) 个根简单负实。
+
+占据行阶乘矩、精确节点能量与严格余量。
+
+[原文](https://github.com/F1Justin/MathLab/blob/147900d87aa95879d253a3e1337dff97a76e4d26/research/phase-ten/schubert/one-third-cell-activity.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T20:42:25+08:00
+
+### ML-SCHUBERT-ONE-TENTH-ADJACENT-ACTIVITY
+
+对保留原单元及其权的相邻秩扩展，若新板总单元活动度不超过 \(1/10\)，两条实际变换行严格交错。
+
+逐实际根位置的扰动与交错计数。
+
+[原文](https://github.com/F1Justin/MathLab/blob/147900d87aa95879d253a3e1337dff97a76e4d26/research/phase-ten/schubert/one-tenth-adjacent-activity.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T20:42:25+08:00
+
+### ML-SCHUBERT-UNRESTRICTED-LAST-CELL-ROW
+
+若旧板单元活动度不超过 \(1/12\)，追加合法末行的活动度可任取，旧新两条实际变换行严格交错。
+
+新末行单独处理，旧行小扰动保持严格序。
+
+[原文](https://github.com/F1Justin/MathLab/blob/147900d87aa95879d253a3e1337dff97a76e4d26/research/phase-ten/schubert/unrestricted-last-cell-activity.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T20:42:25+08:00
+
+### ML-SCHUBERT-DISTANCE-WEIGHTED-STRONG-FAMILY
+
+每秩允许一族两两不兼容的任意强权单元。若族外活动度 \(T\le\bar d/(12000n)\)，其中 \(\bar d\) 是权加权的端点距离，Jacobi 临界点严格交错。单强格可用 \(d/(6000n)\)，均匀强列可用 \(H/(48000n)\)。
+
+按强族一阶项与族外误差的真实节点比较。
+
+[原文](https://github.com/F1Justin/MathLab/blob/a986fcfc9cc1a35eb948e07150fb340167322c34/research/phase-ten/schubert/distance-weighted-strong-column.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T22:20:48+08:00
+
+### ML-SCHUBERT-MACROSCOPIC-FLAGS
+
+任给固定 \(m\ge1\)，存在 \(N_m,\eta_m>0\)。任意 \(n\ge N_m\)，若 \(m\) 个高列的高度都落在 \([(1-\eta_m)n,n-1]\)，任意短列数量及独立非负权下 \(Z\) 恰有 \(n\) 个简单负根。
+
+所有高列标记组的正 Bessel 系数与真实节点界。
+
+[原文](https://github.com/F1Justin/MathLab/blob/eb9060d1789b3971308350b7feae35c765a4c946/research/phase-ten/schubert/many-flags.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-01T22:39:43+08:00
+
+### ML-SCHUBERT-ONE-SHORT-MANY-NEAR-FULL
+
+任给固定 \(m\ge2\)，存在 \(\epsilon_m,\eta_m>0,N_m\)。当 \(n\ge N_m\)、第一指定列高 \(1\le H_1\le\epsilon_m n\)、其余 \(m-1\) 高度都在 \([(1-\eta_m)n,n-1]\)，任意短列数量和权的棋盘有 \(n\) 个简单负根。
+
+分离小列与近满列的复合符号。
+
+[原文](https://github.com/F1Justin/MathLab/blob/eb9060d1789b3971308350b7feae35c765a4c946/research/phase-ten/schubert/one-short-many-full.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-01T22:39:43+08:00
+
+### ML-SCHUBERT-THREE-SEPARATED-HEIGHTS
+
+每个固定 \(a\in(0,1)\) 有 \(\epsilon(a),B(a),N(a)>0\)。\(n\ge N(a)\) 且 \(H\le\epsilon(a)n,\ K\ge B(a),\ L\ge an,\ 1\le H\le K\le L<n\) 时，任意短列数量及非负独立权的三指定列棋盘有 \(n\) 个简单负根。
+
+有限临界和高频区段分别比较，覆盖三高但高度可相等。
+
+[原文](https://github.com/F1Justin/MathLab/blob/3215ad45f85b4c04329c3175be6bc2d8a7e7599f/research/phase-ten/schubert/three-separated-heights.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-01T22:39:43+08:00
+
+### ML-SCHUBERT-TOP-NINE-TERMINAL-HEIGHTS
+
+充分大 \(n\) 时，任意数量、任意混合取自 \(n-9,\ldots,n-1\) 的列及任意短列，带任意独立非负列权，有 \(n\) 个简单负根。
+
+可行嵌套终端容量的有限枚举，与大秩转移相接。
+
+[原文](https://github.com/F1Justin/MathLab/blob/6170e78496ed14933f163bcbd93762c28312ea2c/research/phase-ten/schubert/terminal-cardinality-certificate.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T15:12:21+08:00
+
+### ML-SCHUBERT-TWO-FIXED-TERMINAL-HEIGHTS
+
+对每个充分大的固定整数 \(d\)，充分大 \(n\) 允许高度 \(n-1-d,n-1\) 的任意混合与数量、任意短列和独立非负权，仍有 \(n\) 个简单负根。
+
+全基数复圆盘符号与固定亏损端点转移。
+
+[原文](https://github.com/F1Justin/MathLab/blob/7a9b6b4559d0f29f47f9e89436bc91dbb67aadd0/research/phase-ten/schubert/all-cardinality-disk.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T18:59:40+08:00
+
+### ML-SCHUBERT-ONE-TERMINAL-EXCEPTION
+
+对每个充分大的固定整数 \(d\)，存在统一 \(N_d\)。任意 \(n\ge N_d\)，允许任意数量的 \(n-1-d\) 列、一个 \(n-1-f,\ 0\le f\le d\) 的异常列，以及任意短列及权，得到 \(n\) 个简单负根。
+
+终端异常高度三角的严格转移。
+
+[原文](https://github.com/F1Justin/MathLab/blob/e6c1f0c8ab67dd7e6c004779508e94c3e748690e/research/phase-ten/schubert/arbitrary-exceptional-height.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T16:54:40+08:00
+
+### ML-SCHUBERT-CLUSTERED-TERMINAL-EXCEPTIONS
+
+给定固定 \(k\ge1\)，存在 \(\epsilon_k>0\)。先固定充分大的 \(d\)，再对充分大 \(n\)，允许高度 \(n-1-d\) 的任意列、至多 \(k\) 个在它上方 \(\epsilon_kd\) 以内的异常列、短列及独立非负权，得到 \(n\) 个简单负根。
+
+在固定异常数下的端点聚簇正性。
+
+[原文](https://github.com/F1Justin/MathLab/blob/7d11076993ba2834aaa851d858cf9e41473abd24/research/phase-ten/schubert/clustered-exceptional-heights.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T17:59:25+08:00
+
+### ML-SCHUBERT-FOURTH-NODE-ALL-RANKS
+
+每个 \(n\ge8\)、\(1\le H\le K<n\)，任意短列数与非负独立权，第四正 Jacobi 节点的每个实际双列混合组有严格外向符号。
+
+低秩整数区间、三半波、短原点与有限 Fourier 四掩码有向插值合并，核对 \(n\ge134\) 的全部物理格片。
+
+[原文](https://github.com/F1Justin/MathLab/blob/147900d87aa95879d253a3e1337dff97a76e4d26/research/phase-ten/schubert/finite-fourier-triangle.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-fourth-node.md) · 2026-12-02T19:51:14+08:00
+
+### ML-SCHUBERT-MOTZKIN-SECOND-LARGEST
+
+给定 \(n\ge2,\ 1\le p\le\lfloor n/2\rfloor\)，从含 \(p\) 个上步的长 \(n\) Motzkin 游程中均匀抽样。其正内点数 \(H\) 与均匀 \((p+1)\)-子集 \([n]\) 的第二大元同分布。
+
+Lagrange 反演提取 Motzkin 递推的正内点系数。
+
+[原文](https://github.com/F1Justin/MathLab/blob/755db431ed8faec41423c9e3eb5a50ea873308d8/research/phase-ten/schubert/full-columns-total-positivity.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T01:19:00+08:00
+
+### ML-SCHUBERT-FULL-COLUMN-TOTAL-POSITIVITY
+
+固定 \(n\ge2\)，令 \(G_{n,p,m}\) 数有 \(p\) 个上步的 Motzkin 游程及 \(m\) 个指定全高列的配对。\(1\le p\le\lfloor n/2\rfloor,\ 0\le m\le n-1\) 的矩阵所有方子式严格正。把 \(p=0\) 行加入后全非负，使用第零行的子式恰在包含第零列时严格正。
+
+第二大元分布和严格正的组合矩阵乘积。
+
+[原文](https://github.com/F1Justin/MathLab/blob/755db431ed8faec41423c9e3eb5a50ea873308d8/research/phase-ten/schubert/full-columns-total-positivity.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T01:19:00+08:00
+
+### ML-SCHUBERT-MOTZKIN-POSITIVE-RUNS
+
+固定 Motzkin 游程长度 \(n\)、上步数 \(p\ge1\) 和正内点数 \(H=h\)。正片段数 \(C\) 满足 \(C-1\sim\mathrm{Hypergeom}(n-p-1,n-h-1,p-1)\)。
+
+正游程与零隙组合数，Vandermonde 归一化。
+
+[原文](https://github.com/F1Justin/MathLab/blob/0704a564a2e25128ae70dee3d2b2a36e9a2e57d1/research/phase-ten/schubert/two-prefix-occupation.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T14:09:37+08:00
+
+### ML-SCHUBERT-GEGENBAUER-PRODUCT-MINORS
+
+对每阶 \(s\ge2\)，对每个总度数，Gegenbauer 全乘积线性化概率矩阵（含三角支撑外的零）的所有至 \(s\) 阶子式非负，当且仅当 \(\lambda\) 为正整数或 \(\lambda>s-1\)。
+
+因式分解的行列式和符号判别。
+
+[原文](https://github.com/F1Justin/MathLab/blob/c64df122de2545c8c511a83a8949eb53a0fa20d8/research/phase-ten/schubert/gegenbauer-consecutive-minors.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T17:59:25+08:00
+
+## 恢复的集合划分定理
+
+### ML-PART-ORDERED-QUINTIC-ALL
+
+每个整数 \(j\ge2,\ 5j\le n<6j\)，有序划分按大小至少 \(j\) 的块数生成的多项式有五个不同的负根。
+
+Schubr 处理 \(j\le4\)，原解析符号处理 \(j\ge32\)，准确整数 Sturm 处理其余。
+
+[原文](https://github.com/F1Justin/MathLab/blob/5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8/research/phase-ten/ordered/ordered-quintics.md) · [审计与证明定位](../../research/harvest/2026-12-09/ordered-quintics.md) · 2026-12-03T19:23:40+08:00
+
+### ML-PART-DEGREE-FIVE-SHAPE-INTERVAL
+
+存在跨秩与截止统一的 \(\epsilon>0\)，所有 \(j\ge2,\ \lfloor n/j\rfloor\le5\) 的 Gamma 行，在 \(1-\epsilon<\kappa<1+\epsilon\) 有且仅有 \(\lfloor n/j\rfloor\) 个简单负根。
+
+大秩由 \(j\ge n/6\) 的全形状定理处理。剩余有限行在形状一处简单，连续性保留各负根隔离区间。
+
+[原文](https://github.com/F1Justin/MathLab/blob/eb9060d1789b3971308350b7feae35c765a4c946/research/phase-ten/ordered/all-shapes-proportional.md) · [审计与证明定位](../../research/harvest/2026-12-09/ordered-quintics.md) · 2026-12-01T22:39:43+08:00
+
+### ML-PART-THRESHOLD-FOUR-INNER-BOUND
+
+取 \(A=z+z^2/2+z^3/6,\ P_n(t)=n![z^n]e^{A+t(e^z-1-A)}\)，令 \(r+r^2+r^3/2=n,\ q=r^{-1/3},a=r+1-q\)。每个 \(n\ge1928\) 有 \(P_n(-U_n)<0\)，其中 \(U_n=e^{-a}(A'(a)-(n+1)/a+13/(4q))/(1-e^{-a}A'(a))\)。
+
+改折等高围线的实积分由分片区间控制，接原包络与尾积分界。
+
+[审计与证明定位](../../research/harvest/2026-12-09/threshold-audit.md) · 2026-11-28 22:22 +08:00（原工作区时间）
+
+### ML-PART-GAMMA-GROWING-EXTERIOR-SHIFTS
+
+固定 \(j\)，独立参数 \((a,\kappa)\) 在正紧矩形中时，存在 \(B,N,\epsilon>0\)，每个 \(n\ge N\) 的根 \(x\le-B\) 及每个 \(0<|h|(\kappa j!/|x|)^{1/j}\le\epsilon\) 的有符号整数步长，\(P_{n+h}(x)/P_n'(x)\) 的符号为 \(-\operatorname{sgn}(h)(-1)^{\lfloor(|h|-1)/j\rfloor}\)。固定外部根名次的可用位移窗口为线性阶。
+
+有界相位段的指数截面与增长段的统一两项转移。
+
+[原文](https://github.com/F1Justin/MathLab/blob/6170e78496ed14933f163bcbd93762c28312ea2c/research/phase-ten/ordered/root-dependent-exterior-interlacing.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T15:12:21+08:00
+
+### ML-PART-ROD-INDEPENDENT-EXPONENT
+
+每个固定 \(j\ge2,A>0\)，存在 \(\xi_j(A)>0\)。对所有 \(0<a\le A,\ 0\le\xi\le\xi_j(A)\)，分母 \(1-X_\xi(z)-xz^jU_j(\xi z)\) 的行在所有阶具严格 \(j\) 窗。杆端点 \(\xi=0\) 可用任意 \(a>0\)。
+
+杆模型扰动、有限秩和一致最终行界。
+
+[原文](https://github.com/F1Justin/MathLab/blob/e6c1f0c8ab67dd7e6c004779508e94c3e748690e/research/phase-ten/ordered/rod-exponent-strip.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T17:13:20+08:00
+
+### ML-PART-GAMMA-QUADRATIC-ALGEBRAIC-BOUNDARY
+
+在阈值二，每个有界形状区间 \((0,K]\) 内，全阶实根形状集和全阶严格两步交错形状集各自只有有限多个边界点，且均为代数数。后一形状集包含 1 的一个开邻域。
+
+一致最终行界把边界限制在有限判别式及结式；形状一单独检查。
+
+[原文](https://github.com/F1Justin/MathLab/blob/7d11076993ba2834aaa851d858cf9e41473abd24/research/phase-ten/ordered/quadratic-shape-boundaries.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T17:59:25+08:00
+
+### ML-PART-GAMMA-QUADRATIC-BULK
+
+阈值二的 Gamma 二次归一化中，任取正参数紧矩形，行经验分布与极限 \(2\theta(t)/\pi\) 的 CDF 一致距离为 \(O(1/n)\)。
+
+固定参数矩形上的叠加相位和严格计数。
+
+[原文](https://github.com/F1Justin/MathLab/blob/618c1436286434b1f692823e6122261afa6525b6/research/phase-ten/ordered/quadratic-bulk-law.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T14:47:04+08:00
+
+### ML-PART-INVERSE-TRUNCATED-EXPONENTIAL
+
+每个 \(j\ge2\) 的 \(Y_j(w)=\sum_{k\ge j}w^k/k!\) 的主逆 \(W_j\)，有 \(W_j(t)=\int_0^\infty\log(1+t/b)\,d\tau_j(b)\)，\(\tau_j\) 是有光滑正密度、几何均值为一的概率律。
+
+主逆的复几何与钥孔路径给对数表示。
+
+[原文](https://github.com/F1Justin/MathLab/blob/de2d33227cfddfde652c76516f4763d3d902df03/research/phase-ten/ordered/inverse-truncated-exponential.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T21:33:18+08:00
+
+### ML-PART-INVERSE-MELLIN-TAILS
+
+若 \(A_j\sim\tau_j\)，则 \(A_j^{1/j}\) 弱收敛到 \([0,e]\) 均匀律，所有 \(s>-1\) 的矩收敛。原 Mellin 积分给 \(-1/j<p<1\) 的范围，并给固定 \(v>1\) 的尾部速率 \(v-1-\log v\) 及高斯过渡因子 \(\phi/\Phi\)。
+
+截断指数的 Poisson 尾及积分奇点分析。
+
+[原文](https://github.com/F1Justin/MathLab/blob/de2d33227cfddfde652c76516f4763d3d902df03/research/phase-ten/ordered/inverse-mellin-and-tails.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T21:33:18+08:00
+
+### ML-PART-GAMMA-COMPLEX-LOG-VARIANCE
+
+以 \(T=-\eta^j Z/(j!\kappa),\ X(\eta)=\kappa\) 归一化极限零点后，所有 \(j,\kappa\) 有 \(\mathbb E\log|T|=0\)，\(\operatorname{Var}\log|T|=V_j(\eta)+\mathbb E(\arg T)^2\)。对 \(j\ge3\) 实际方差至少有一个内部全局极小值。
+
+在扇区上延拓收敛的 Mellin 差，取对数二阶导数。
+
+[原文](https://github.com/F1Justin/MathLab/blob/4885fca0b3030e308652657ebe9e31b2977c051c/research/phase-ten/ordered/complex-logarithmic-spread.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T17:28:08+08:00
+
+### ML-PART-GAMMA-LOG-DEPTH
+
+固定 \(j\)，先取行极限，再令 \(\eta\to\infty\)。\(\eta\,\Pr(|Z_\kappa|\le e^{-\beta\eta})\to j/\beta\) 对 \(0<\beta<1\)，对 \(\beta>1\) 则为零。深度测度为 \(j\beta^{-2}\mathbf 1_{(0,1)}\,d\beta+j\delta_1\)。任意 \(L\to\infty,\ L=o(\eta)\) 下 \(L\Pr(|Z_\kappa|\le\kappa e^{-tL})\to j/t\) 对 \(t>0\)。
+
+Jensen 及割线读出尺度变化。
+
+[原文](https://github.com/F1Justin/MathLab/blob/d33d88a4fe92bbd5f9c659cbb0c17dcb4f11da1c/research/phase-ten/ordered/all-cutoff-large-shape-scales.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T18:28:49+08:00
+
+### ML-PART-GAMMA-SMALL-ACTIVITY-HIGH-DEGREE
+
+每个满足 \(j/\sqrt{n\log(2n)}\to\infty\) 且 \(n/(j\sqrt\kappa)\to0\) 的正有限形状序列，最终所有根简单负实。
+
+系数集中与强分离根准则。
+
+[原文](https://github.com/F1Justin/MathLab/blob/eb9060d1789b3971308350b7feae35c765a4c946/research/phase-ten/ordered/growing-degrees.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-01T22:39:43+08:00
+
+### ML-PART-HETEROGENEOUS-SINGLETON-DELETION
+
+阈值二，将单元块 \(i\) 权取为 \(1-b_i+b_i t\)，每个 \(0\le b_i\le1\)，其余块权为 \(t\)。全阶实根，负根都简单，零根恰在某个 \(b_i=1\) 时以一次出现。除零后，通常插入严格交错且新最右根在右；首次插入 \(b_i=1\) 时同阶且相应根严格左移。
+
+精确标签插入与各单删除的共同归纳。
+
+[原文](https://github.com/F1Justin/MathLab/blob/a0d370934f8e4dcbe7cf8bf36b767ae2c0d73d9c/research/phase-ten/elementary/weighted-singleton-interlacing.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T00:32:11+08:00
+
+### ML-PART-DENSE-FIXED-DEFICIT-SMALL-ACTIVITY
+
+固定 \(j\ge4,r=j-1,h\ge0,K<\infty\)，充分大 \(n\) 时所有 \(0<\lambda\le\min(1,K/n)\) 有 \(U_{n-r,n-r-h,\lambda}\prec U_{n,n-h,\lambda}\)，根简单负实，后者相应根速度为正。对 \(0<\lambda\le1\)，两行在 \(n\to\infty, |t|/n\to\infty\) 的范围不能有共同负根。
+
+两幂鞍与固定亏损的精确截面导数。
+
+[原文](https://github.com/F1Justin/MathLab/blob/7d11076993ba2834aaa851d858cf9e41473abd24/research/phase-ten/elementary/fixed-ineligible-two-powers.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T17:59:25+08:00
+
+### ML-PART-TAGGED-AIRY-MOTION
+
+固定 \(j\ge4,r=j-1\)。若 \(r\le e\le n,\ 0<\lambda\le1,\ \lambda(e+1)^r\le K n^{r-1+(r+1)/(3r)}\)，充分大 \(n\) 的每个指定平移 Airy 邻域恰有一个简单实根 \(t_\ell\)。原折叠半径 \(a\) 下，\(dt_\ell/d\lambda\sim r\binom er a^{r-1}/[n^rT_j'(a)]\)。
+
+带标记鞍点在活度趋零时仍一致。
+
+[原文](https://github.com/F1Justin/MathLab/blob/d33d88a4fe92bbd5f9c659cbb0c17dcb4f11da1c/research/phase-ten/elementary/airy-root-velocity.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T18:28:49+08:00
+
+### ML-PART-TAGGED-ZERO-CROSSINGS
+
+固定 \(j\ge4,r=j-1,e\)，在充分大 \(n\) 时零标记有 \(\lfloor e/r\rfloor\) 个简单正活动度交点。若 \(-\rho_i\) 是对应匹配多项式根，则 \(\lambda_i/n^{r-1}\to \rho_i/(r-1)!\)。当 \(r\le e<2r\) 且普通行满足有向比较时，整行在任意正活动度都为简单实根。
+
+零标记的匹配多项式极限和两个行多项式的线性组合。
+
+[原文](https://github.com/F1Justin/MathLab/blob/755db431ed8faec41423c9e3eb5a50ea873308d8/research/phase-ten/elementary/positive-mark-crossings.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T01:19:00+08:00
+
+### ML-PART-SAMPLED-MOVING-POSITIVE-FRACTION
+
+固定 \(j\ge4\)，充分大 \(n\) 时对每个 \(d>0\)，最左 \(\lfloor c_j n\rfloor\) 个采样锚点简单负实、随 \(d\) 严格右移，且满足 \(AC<0\)。固定名次在 \(d/M^{j-3}\to\lambda>0\) 有由循环指数截面导出的交叉极限。
+
+尖锐外端比较和全强度位置控制。
+
+[原文](https://github.com/F1Justin/MathLab/blob/d26de8113f17fb9dec1f26eafa6ba3633f131fcb/research/phase-nine/elementary/positive-density-anchors.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-01T20:46:40+08:00
+
+### ML-PART-FINITE-COMPLEX-MASS
+
+对普通划分多项式，\(n=10^{100},j=340\) 时超过 \(10^{88}\) 个根非实（含重数）。同一比较还证实角模量单调性在 \(\pi/2,3\pi/4\) 失败。
+
+角窗与余项的有限 Arb 验收，参数固定。
+
+[原文](https://github.com/F1Justin/MathLab/blob/f6c5297508f1a84b2c9c8647d4eaffce9cac6ed7/research/priority-frontier/partitions/finite_alias_certificate.md) · [审计与证明定位](../../research/harvest/2026-12-09/threshold-audit.md) · 2026-11-29T01:02:32+08:00
+
+### ML-PART-OUTER-TWELVE-ALL-AGES
+
+对 \(j=5,6,7,8,\ n\ge0\)，普通划分行的 \(\min(12,\lfloor n/j\rfloor)\) 个最外根负且简单。如果余下根存在，其模都严格更小。
+
+倒数系数紧化、组合界及有限区间覆盖。
+
+[原文](https://github.com/F1Justin/MathLab/blob/58dbff7ba3472659f5f2219bfdba138a192a0ac1/research/phase-three/outer_roots.md) · [审计与证明定位](../../research/harvest/2026-12-09/threshold-audit.md) · 2026-11-29T11:28:11+08:00
+
+## 恢复的 Wiener–Turán 定理
+
+### ML-WT-JOINT-RELAXED-TWO-CELL
+
+对 2:1 双单元目标及其固定左边表，保留实偶和单位质量、支撑和平台、全线两范数及实际成本 \(B=5/9,H=8\)，松开两个逐点卷积约束。\(L=\log(1/\varepsilon)\) 时最小声明宽度为 \((2/\log2)(L-\tfrac12\log L)+O(1)\)。
+
+去卷积边缘在 \(-2\) 处有逆平方根分支。外部系数测试下界允许非网格窗表，截断和均值零扰动给同阶上界。
+
+[审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-30 18:16 +08:00（归档回执）
+
+### ML-WT-QUADRATIC-SAMPLED-DEFECT
+
+对 2:1 目标，窗在 \([-N,N]\) 上且 \(\delta=\|V*V-A\|_1\le c_0(1+N)^{-8}\)，导出对称 Laurent \(D\) 使 \(D(1)=1\)。对 \(q=1+\theta(z+z^{-1}-2)\)、\(0<\theta\le2/(100N)\)，有 \(\|D-qG\|_1\le C(1+N)^{11}\delta\)，而 \([2GD-qP]_k,[D^2]_k\ge-C(1+N)^{22}\delta^2\)。
+
+正的平滑连续平方减去平滑误差的平方，逐系数控制。
+
+[审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-30 20:01 +08:00（归档回执）
+
+### ML-WT-FIXED-IRRATIONAL-BOX-TABLE
+
+令 \(s=\sqrt2\)，\(A\) 为两中心质量一箱窗宽 \(1,s\) 的自相关均值，固定 \(T=\mathbf1_{[-3s/2,3s/2]}\)。不存在实偶质量一窗序列同时有 \(V*V\to A\) 于 \(L^1,L^\infty\)，且 \(T*V\to1\) 在 \([-s,s]\) 一致。
+
+正 Fourier 分支强 \(L^2\) 极限，常覆盖要求的局部反射与非零环面平均冲突。
+
+[审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-30 19:40 +08:00（归档回执）
+
+### ML-WT-GRID-ARBITRARY-BOUNDED-TABLE
+
+输入窗在固定均匀网格上、输入表可为任意有界表。有限宽度当且仅当网格自相关符号有归一化 Laurent 平方根 \(G\)，且边缘整函数除以 \(G(e^{-iz/2})\) 的全部奇点可去。否则，当 \(H>0\)，\(w_*=\Theta(\log(1/\varepsilon))\)，\(K_*=\Theta(\log^2(1/\varepsilon))\)。允许连续非网格输出。
+
+奇重零或不可去边缘零给 Rouché 界，解析滤波和紧修补给反向界。
+
+[原文](../harvest/2026-12-09/proof-sources/wt-joint-grid-dichotomy.md) · [审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-29 15:44:17 +08:00（7275694 原网格定理）
+
+### ML-WT-GENERAL-JOINT-PROBABILITY-LAWS
+
+允许任意概率空间上的联合可测实窗表，具有公共紧支撑、质量一和平台条件，且平方 \(L^2\) 范数期望有限并满足原平均约束。每个充分大实际半径 \(R\) 有声明宽 \(12R\)、覆盖半长 \(50R\) 的光滑全可行对，自相关两误差与窗成本误差为 \(o_A(R^{-2})\)，覆盖和表剩余成本收敛。
+
+在 Hilbert 空间延拓有限律论证，经向量解析零的可除性和双线性期望。
+
+[原文](https://github.com/F1Justin/MathLab/blob/a7aedd01cbca6d766f775da11a2a7201f2e81dbc/research/priority-frontier/wt/general_joint_laws.md) · [审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-29T00:26:01+08:00
+
+### ML-WT-UNIT-CELL-MINIMAX
+
+固定 \(d\ge1\)，对网格目标 \(A=\sum_{|j|\le d}s_j(1-|x-j|)_+\)，\(s_j\) 非负对称且和为一，符号非负。存在实际半径至多 \(R\) 的质量一实偶单位单元窗，使两个自相关误差分别为 \(O_d(R^{-2})\)。两单元给匹配的极小极大下界。
+
+逐系数正性修补在网格内完成，常数对靠近单位圆的符号零点一致。
+
+[原文](https://github.com/F1Justin/MathLab/blob/7ae73d565820b608ea4c826f029eda30227ae05a/research/priority-frontier/wt/finite_grid_minimax.md) · [审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-29T00:07:34+08:00
+
+### ML-WT-ANCHORED-MONOTONE-SEPARATION
+
+窗须在整个声明区间单调。单个确定性窗允许任一方向和任意表，有 \(\alpha\beta\ge1\) 并可取等号。随机半单元窗高 \(1+Z,1-Z\)，给定 \(u=\mathbb EZ^2\in[0,1]\) 时所有表中的最小乘积为 \((1+u)(1+4u-u^2)/(1+6u+u^2)\)，由 \(Z=\pm\sqrt{u}\) 实现。
+
+距端点的正自相关迫出符号，Gram 对偶给表的任意性。原有理结点与导数重新核对。
+
+[审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-28 22:00 +08:00（原工作区时间）
+
+## 恢复的 Eulerian 定理
+
+### ML-EULERIAN-ALL-POWERS-LOG-CAUCHY
+
+固定 \(p\ge2\)。Eulerian 矩阵 \(A^p\) 第 \(n\) 行在任意有界对数模区间 \(I=(a,b)\) 的不同负根数除以 \(n\)，收敛到 \(\int_I(\pi^2+t^2)^{-1}dt\)，有重数时同极限。全行按不同负根计的缺额为 \(O_p(n(\log\log n/\log n)^{1/3})\)。
+
+行多重和与共轭主极点，技术稿重写任意固定矩阵幂的证明。
+
+[源](../../research/harvest/2026-12-09/eulerian/sources/density_one.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+
+### ML-EULERIAN-FACTORIAL-WEIGHTED-ROWS
+
+每个 \(a>0\)，左上 Eulerian 行权为 \((a)_j\) 或单独为 \((j-1)!\) 时，有一个简单零根与 \(n-1\) 个简单负根。
+
+稳定符号的两端导数和有限差分证明。
+
+[源](../../research/harvest/2026-12-09/eulerian/sources/factorial_symbol.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+
+### ML-EULERIAN-TWO-SIDED-FACTORIAL-ROWS
+
+每个 \(p,q\ge1\)，\(\sum_{k=0}^{n-1}(p)_k(q)_{n-1-k}E(n,k)z^k\) 有简单负根，\(p=q=1\) 时偶数 \(n\) 在 \(-1\) 有简单根、奇数 \(n\ge3\) 在此有二重根。
+
+双侧升阶乘的稳定符号和归一化 Eulerian 端点。
+
+[源](../../research/harvest/2026-12-09/eulerian/sources/factorial_symbol.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+
+### ML-EULERIAN-COMPACT-PHASE-SPACING
+
+每个固定紧对数区间 \(I\)，充分大 \(n\) 后，半整数相位根在 \(O_I(e^{-c_In}/n)\) 内有唯一简单实际根。连续对数模间距为 \((\pi^2+t^2)(1+O_I(\log\log n/\log n))/n\)。
+
+复主极点归一化后在相位根附近解析扰动。
+
+[源](../../research/harvest/2026-12-09/eulerian/sources/factorial_symbol.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+
+### ML-EULERIAN-INNER-SQUARE-ROOT-RANKS
+
+每个固定 \(C>0\)，充分大 \(n\) 时前 \(\lfloor C\sqrt n\rfloor\) 个非零小模根简单负实，且 \(x_{n,k}=-(g(k)/g(k+1))^{n+1}(1+o_C(1))\)，\(g(u)=(u-1)/\log u,\ g(1)=1\)。\(n\ge100(K+2)^2\log(8(K+2))\) 时前 \(K\) 名相邻行严格交错。
+
+内侧两指数项边缘比较以及可计算误差界。
+
+[源](../../research/harvest/2026-12-09/eulerian/sources/paired_edge.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+
+### ML-EULERIAN-FIXED-OUTER-CLUSTERS
+
+固定 \(p,L\ge1\)。\(A^p\) 的倒数行第 \(p(L-1)+1,\ldots,pL\) 根为简单负实，渐近为 \(-\rho^n(z_i+o(1))\)，其中 \(\rho=L/(L+1)\)，\(z_i\) 是 \(\sum_{b=0}^p(-z)^b\rho^{\binom b2}e_b(\alpha)\) 的有序正根，\(\alpha_i=L^{-(p-i)}\rho^{(i-1)(L-1)}\)。
+
+固定外端极限与严格 \(
+ho\) 分离。
+
+[源](../../research/harvest/2026-12-09/eulerian/sources/paired_edge.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+
+### ML-EULERIAN-GROWING-OUTER-RANKS
+
+Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端负根。首 \(2L\) 个倒数根在 \(n\ge24(L+1)^2\log(8(L+1))\) 时简单负实且相邻行严格交错。另一有效界与有限证书接合，给每阶至多 12 个可用的最外根。
+
+显式外端双指标比较，旧整数有限证书跨接。
+
+[源](../../research/harvest/2026-12-09/eulerian/sources/effective_outer_ranks.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+
+### ML-EULERIAN-FIXED-LAGS-BULK
+
+取固定滞后 \(p\ge1\)，\(\ u(t)=1/2+\arctan(t/\pi)/\pi\)。每个紧区间若 \(pu(t)\) 与整数有正距离，旧行每个所述间隙恰有一个较新行根，名次 \(k+1+\lfloor pu(t)\rfloor\)，相对位置 \(1-\{pu(t)\}+o(1)\) 一致。
+
+相位推进的有限滞后公式，剔除整数共振。
+
+[源](../../research/harvest/2026-12-09/eulerian/sources/bulk_row_interlacing.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+
+### ML-EULERIAN-EVENTUAL-FULL-ADJACENT-INTERLACING
+
+存在 \(N\)，每个 \(n\ge N\)，旧行非零根的对数模 \(t_{n,k}\) 与新行满足 \(t_{n+1,k}<t_{n,k}<t_{n+1,k+1}\)，\(1\le k\le n-1\)。
+
+连接固定外端、内外过渡与中域相位；保存旧存在性证明。
+
+[源](../../research/harvest/2026-12-09/eulerian/sources/eventual_row_interlacing.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+
+### ML-EULERIAN-RECIPROCAL-TRANSFORM-OBSTRUCTION
+
+\((1+z)\prod_{j=0}^{13}(1+(2^{23}+j)z+z^2)\) 有 29 个简单负根，且归一化重数匹配。其二项加权变换有一对非实根及 28 个实根（含零）。
+
+精确反例与符号搜索分开存放，原回执给整数参数和完整根数。
+
+[源](../../research/harvest/2026-12-09/eulerian/sources/reciprocal_obstruction.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+
+### ML-EULERIAN-LONG-INSERTION-OBSTRUCTION
+
+每个固定 \(0<\epsilon<1,\ K\ge0\)，当 \(n\) 充分大，有正有理初始行使匹配端点至深度 \(K\) 的互反反例经过 \(\lfloor\epsilon n\rfloor\) 到 \(n\) 的每次普通 Eulerian 插入仍保持所述输入性质，最终输出违反对数凹。
+
+可沿插入传递的保形构造和有限例子。
+
+[源](../../research/harvest/2026-12-09/eulerian/sources/long_insertion_obstruction.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+
+## 早期资料中的定理与障碍
+
+### ML-OVERLAP-HISTORICAL-9408-CELLS
+
+存在 9408 等宽格的平衡有理阶梯函数使 \(C_{1b}\le179154668321010935597642661074399/470400000000000000000000000000000\)，唯一最大离散位移为所选取向下的 \(-3304\)。
+
+大整数卷积和独立 FLINT 比较，格点间由线性插值控制。
+
+[原文](https://github.com/F1Justin/MathLab/blob/bca79d83a7adcc2219ec02b63188f632b6a92cc0/research/phase-three/overlap.md) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 2026-11-29T11:37:26+08:00
+
+### ML-PART-HALFPLANE-FAILURE-18682
+
+\(j=9,n=18682\) 在 \(t=-1/2+i/100000\) 处有 \(\Im(P'(t)\overline{P(t)})>0\)，故有非实根。原严格有限信号与混叠误差上界之比大于 \(10^{8074}\)。
+
+上半平面实根对数导数符号，加上 262144 点 160-bit Arb Fourier 证书。
+
+[原文](https://github.com/F1Justin/MathLab/blob/58dbff7ba3472659f5f2219bfdba138a192a0ac1/research/phase-three/counterexamples.md) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 2026-11-29T11:36:29+08:00
+
+### ML-UNIT-DISTANCE-RANK-TWO-QUOTIENT
+
+对模的任意加法满射到 \(\mathbb F_5^2\)，若商图无环，则独立数至多四、色数至少七。即使每个颜色独立类选用自身两特征，六类也覆盖不了原图。
+
+差集与映射 \((x,y)\mapsto x+2y\) 的单射。等号时唯一铺砌与 Fourier 共轭给矛盾。
+
+[原文](https://github.com/F1Justin/MathLab/blob/90309dd786545f5b0d934173ea2f2debfc5db8e1/research/phase-three/heptagon_quotients.md) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 2026-11-29T12:04:20+08:00
+
+### ML-UNIT-DISTANCE-THREE-DIMENSIONAL-CHARACTER
+
+对 \(q=3\) 的线性商及 \(q=4\) 的相应 \(\mathbb F_4\) 线性商，二维无环像为完全图。三维无环像的独立数分别至多 5 和 10，色数至少 6 和 7。
+
+极小阻塞集、Bruen–Thas 和 Hoffman 界。
+
+[原文](https://github.com/F1Justin/MathLab/blob/90309dd786545f5b0d934173ea2f2debfc5db8e1/research/phase-three/heptagon_quotients.md) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 2026-11-29T12:04:20+08:00
+
+### ML-UNIT-DISTANCE-49-TRANSLATE-OBSTRUCTION
+
+反射七边形模上，无五染色可在整数环的 49 个平移各自通过某一加法 \(\mathbb F_5\) 特征和重标号得到，即使各平移允许分别挑选。
+
+相邻层迫使比例类一致，以两轴离散势归结为有限掩码。
+
+[原文](https://github.com/F1Justin/MathLab/blob/90309dd786545f5b0d934173ea2f2debfc5db8e1/research/phase-three/heptagon_quotients.md) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 2026-11-29T12:04:20+08:00
+
+### ML-UNIT-DISTANCE-SIX-FIBRE-OBSTRUCTION
+
+反射七边形模上，不存在每个适当加法六染色纤维内为仿射五标号的五染色。
+
+纤维连通强迫共同斜率，枚举六特征的对称轨道与查表。
+
+[原文](https://github.com/F1Justin/MathLab/blob/90309dd786545f5b0d934173ea2f2debfc5db8e1/research/phase-three/heptagon_quotients.md) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 2026-11-29T12:04:20+08:00
+
+### ML-WT-SIDON-FINITE-13689
+
+在 \(k=117^2=13689\) 时，Carter–O’Bryant–Tao 的完整式应用于 A.3、两窗与 MathLab 单窗的整数直径下界分别为 184380155、184380863、184380864。
+
+三份精确系数有理包络代入原完整有限公式。
+
+[源](../../papers/editions/even-windows/single-even-window.tex) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 8bdd3a320 · 2026-11-29T12:18:46+08:00
+
+### ML-WT-GRID-CARDINALITY-LOWER
+
+双单元固定轮廓的网格逼近考虑 \(\varepsilon\to0\)，且保留 \(\limsup\alpha\beta\le10/9\)。原位宽下界 \(\varepsilon\ge5\,2^{-S}/(648eS)\) 迫使充分 Sidon 基数阈值至少为 \(\log^2(1/\varepsilon)\) 阶。
+
+原去卷积尾的有向下界和明确有限能量到基数常数。
+
+[源](../../papers/editions/even-windows/single-even-window.tex) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 6c8c93175 · 2026-11-29T12:47:54+08:00
+
+### ML-DELANNOY-FORMAL-SHARP-ENDPOINT
+
+对任意实 \(d>0\)，\(1\le d+\sqrt{d(d+1)}\) 当且仅当 \(d\ge1/3\)。
+
+冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
+
+[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 6ad3da1f0 · 2026-11-29T11:53:12+08:00
+
+### ML-DELANNOY-FORMAL-BRANCH-DOMINANCE
+
+置 \(\chi_c(z)=(z-1)/(2\sqrt{cz})\)。若 \(c>0,\ 0<t<s,\ st>1\)，则 \(|\chi_c(t)|<\chi_c(s)\)。
+
+冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
+
+[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 6ad3da1f0 · 2026-11-29T11:53:12+08:00
+
+### ML-CYLINDER-FORMAL-COMMUTING-SHIFT
+
+若步进与平移交换且 \(u_{n+1}=\operatorname{step}(u_n)\)，则等式 \(u_{N+p}=\operatorname{shift}(u_N)\) 蕴含每个 \(t\ge0\) 上 \(u_{N+t+p}=\operatorname{shift}(u_{N+t})\)。
+
+冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
+
+[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 6ad3da1f0 · 2026-11-29T11:53:12+08:00
+
+### ML-CYLINDER-FORMAL-SUMMED-DEFECT
+
+若有限置换 \(f\) 上 \(P(f(i))-P(i)\le5(10w(i)-23)-e(i)\)，则 \(\sum e(i)\le5(10\sum w(i)-23|\iota|)\)。
+
+冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
+
+[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 6ad3da1f0 · 2026-11-29T11:53:12+08:00
+
+### ML-PART-FORMAL-NEAR-ARC-LOSS
+
+若 \(p,d\ge0,\ 0\le b\le2,\ c\ge-1,\ s=dK-pc,\ 1+c\le bs,\ e\le1-32p/5,\ bK+u/10\le F\)，则 \(22p/5+du/10\le dF-(c+e)\)。
+
+冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
+
+[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 457a94233 · 2026-11-29T12:45:29+08:00
+
+### ML-PART-FORMAL-CLOSING-ARC-LOSS
+
+若 \(p,\beta>0,\ \beta\le tp^2,\ 2p/5+t/10\le F\)，则 \(1/(10p^2)+2p/(5\beta)\le F/\beta\)。
+
+冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
+
+[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 457a94233 · 2026-11-29T12:45:29+08:00
+
+### ML-PART-FORMAL-ALL-SIMPLE-NEGATIVE
+
+非零实多项式 \(p\) 次数为 \(d\)。若有 \(d\) 个有序且内部互斥的区间 \((a_i,b_i)\) 满足 \(b_i\le0\) 和 \(p(a_i)p(b_i)<0\)，则该多项式在实数上完全分解，所有根不重复且严格负。
+
+冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
+
+[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 457a94233 · 2026-11-29T12:45:29+08:00

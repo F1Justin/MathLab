@@ -1393,41 +1393,176 @@
       "slug": "schubert-general",
       "identifier": "2612.00869v1",
       "url": "https://hexagonmath.org/2612.00869v1",
-      "http": 404,
-      "pdf_http": 404,
-      "source_http": 404
+      "http": 200,
+      "pdf_http": 200,
+      "source_http": 200,
+      "checked_at": "2026-12-09T10:21:23+08:00",
+      "pdf": {
+        "url": "https://hexagonmath.org/pdf/2612.00869v1",
+        "pages": 8,
+        "sha256": "540f2a3283b52e4652cdbd9fb38d3c008ab2c0f231df0c0cde54489d196622b9"
+      },
+      "source": {
+        "url": "https://hexagonmath.org/src/2612.00869v1",
+        "sha256": "28b8878387d7b822d2563c568fbd126fcb08f203bdd7ef74c70f83664f25f155",
+        "members": [
+          {
+            "name": "schubert-general.tex",
+            "sha256": "6f7f031208413b0958596a66739d386b234aa837ce2802428186da206ae73b15",
+            "matches_edition": true
+          }
+        ]
+      }
     },
     {
       "slug": "fixed-width-integer-domination",
       "identifier": "2612.00870v1",
       "url": "https://hexagonmath.org/2612.00870v1",
-      "http": 404,
-      "pdf_http": 404,
-      "source_http": 404
+      "http": 200,
+      "pdf_http": 200,
+      "source_http": 200,
+      "checked_at": "2026-12-09T10:21:23+08:00",
+      "pdf": {
+        "url": "https://hexagonmath.org/pdf/2612.00870v1",
+        "pages": 3,
+        "sha256": "926b1264e1057674f3466cfef7a1159beb30598e52318ebcd26221421ed29367"
+      },
+      "source": {
+        "url": "https://hexagonmath.org/src/2612.00870v1",
+        "sha256": "3f0ca23b3b4619cd73ea09a52f022d79730dbc560220630fd48a51682c22de43",
+        "members": [
+          {
+            "name": "fixed-width-integer-domination.tex",
+            "sha256": "565237cd49272f614fc183e10f2249bf2d7af8e95463118cb0a3101c1af53b2d",
+            "matches_edition": true
+          }
+        ]
+      }
     },
     {
       "slug": "vizing-packing-profiles",
       "identifier": "2612.00871v1",
       "url": "https://hexagonmath.org/2612.00871v1",
-      "http": 404,
-      "pdf_http": 404,
-      "source_http": 404
+      "http": 200,
+      "pdf_http": 200,
+      "source_http": 200,
+      "checked_at": "2026-12-09T10:21:23+08:00",
+      "pdf": {
+        "url": "https://hexagonmath.org/pdf/2612.00871v1",
+        "pages": 4,
+        "sha256": "fd4bf1b0a4a35e57aca13514543fa77501f0dbfd4327d013104552fa3bdc33a0"
+      },
+      "source": {
+        "url": "https://hexagonmath.org/src/2612.00871v1",
+        "sha256": "b41222cfa2136b5076cf38f783c96d5e7c110e8f5729ac964f83231127b03294",
+        "members": [
+          {
+            "name": "vizing-packing-profiles.tex",
+            "sha256": "15369995dfe4ffe6cd0157691ec4a371241c0f4863ee4f56f6316bf1d037c72a",
+            "matches_edition": true
+          }
+        ]
+      }
     },
     {
       "slug": "overlap-refinement",
       "identifier": "2612.00872v1",
       "url": "https://hexagonmath.org/2612.00872v1",
-      "http": 404,
-      "pdf_http": 404,
-      "source_http": 404
+      "http": 200,
+      "pdf_http": 200,
+      "source_http": 200,
+      "checked_at": "2026-12-09T10:21:23+08:00",
+      "pdf": {
+        "url": "https://hexagonmath.org/pdf/2612.00872v1",
+        "pages": 4,
+        "sha256": "13a919f5ca33c062ab3d46786b77da741e0710bb244a7f2ada714590700fef71"
+      },
+      "source": {
+        "url": "https://hexagonmath.org/src/2612.00872v1",
+        "sha256": "388b55abe6143ca3afe928f468adde4dac31a0b6819a2b9dcaba63c7c62f7a3a",
+        "members": [
+          {
+            "name": "overlap-refinement.tex",
+            "sha256": "3bda906f3cf7bb564de15d2a5959553132eb20ef313d76d61a54bd54339f5c02",
+            "matches_edition": true
+          }
+        ]
+      }
     },
     {
       "slug": "growing-blocks",
       "identifier": "2612.00873v1",
       "url": "https://hexagonmath.org/2612.00873v1",
-      "http": 404,
-      "pdf_http": 404,
-      "source_http": 404
+      "http": 200,
+      "pdf_http": 200,
+      "source_http": 200,
+      "checked_at": "2026-12-09T10:21:23+08:00",
+      "pdf": {
+        "url": "https://hexagonmath.org/pdf/2612.00873v1",
+        "pages": 16,
+        "sha256": "0a6b24aab7118e3ae5bcea1c004827530eaefc5f0a61fb05018ef630feddc7e5"
+      },
+      "source": {
+        "url": "https://hexagonmath.org/src/2612.00873v1",
+        "sha256": "f8dd7de8e140823b191ad3a3dac81c6ccbef17e32d18e123944a57344cef4573",
+        "members": [
+          {
+            "name": "growing-blocks.tex",
+            "sha256": "1e481b37550c1076b452261971b6897a4f7d36e48639e3cd3ac75732ed60e713",
+            "matches_edition": true
+          },
+          {
+            "name": "growing-blocks-proofs.tex",
+            "sha256": "d82b8ccc20994d8971345fd84f9aa038902cad0add216bd8dee2679085e1c39c",
+            "matches_edition": true
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "hexagon_receipt_check": {
+    "checked_at": "2026-12-09T01:54:51.916368+00:00",
+    "versions": [
+      {
+        "slug": "schubert-general",
+        "identifier": "2612.00869v1",
+        "url": "https://hexagonmath.org/2612.00869v1",
+        "http": 404,
+        "pdf_http": 404,
+        "source_http": 404
+      },
+      {
+        "slug": "fixed-width-integer-domination",
+        "identifier": "2612.00870v1",
+        "url": "https://hexagonmath.org/2612.00870v1",
+        "http": 404,
+        "pdf_http": 404,
+        "source_http": 404
+      },
+      {
+        "slug": "vizing-packing-profiles",
+        "identifier": "2612.00871v1",
+        "url": "https://hexagonmath.org/2612.00871v1",
+        "http": 404,
+        "pdf_http": 404,
+        "source_http": 404
+      },
+      {
+        "slug": "overlap-refinement",
+        "identifier": "2612.00872v1",
+        "url": "https://hexagonmath.org/2612.00872v1",
+        "http": 404,
+        "pdf_http": 404,
+        "source_http": 404
+      },
+      {
+        "slug": "growing-blocks",
+        "identifier": "2612.00873v1",
+        "url": "https://hexagonmath.org/2612.00873v1",
+        "http": 404,
+        "pdf_http": 404,
+        "source_http": 404
+      }
+    ]
+  }
 }

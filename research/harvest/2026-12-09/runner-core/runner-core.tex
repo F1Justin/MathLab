@@ -1,0 +1,254 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs}
+\usepackage[hmargin=1.05in,vmargin=0.95in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Eight extensions of a nearly synchronous runner core},pdfauthor={Chengyi Fang}}
+\newtheorem{theorem}{Theorem}
+\title{Eight extensions of a nearly synchronous runner core}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{9 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We fix 50 speeds from \(1,\ldots,58\) and require those runners
+to pass within a specified distance of the common origin at
+one time. Eight further speeds and phases are unrestricted apart
+from distinctness and integrality of the speeds. We prove that the
+minimum over this class of the shifted lonely-runner radius is
+\(1/59\). Intervals about rational grids force eight distinct
+divisibility roles, and nine test times on the denominator-59
+grid then give the bound. More generally, for a fixed nonempty
+speed prefix we give a finite decision procedure for strict
+extension whenever the remaining runners' total arc length is
+less than one.
+\end{abstract}
+
+\section{An exact minimum with eight unrestricted speeds}
+
+For distinct positive integer speeds \(v_i\) and real phases \(s_i\),
+write \(\|x\|\) for distance to the nearest integer and set
+\[
+ \rho(\mathbf v,\mathbf s)=\max_{t\in\mathbb R/\mathbb Z}
+                                      \min_i\|s_i+v_it\|.
+\]
+Counterexamples to the shifted lonely runner conjecture are known
+\cite{bcs,callens,sc,mv}. Our earlier extension theorem
+\cite{frozen} fixes a particular 57-runner seed and adds one runner.
+Here the core speeds are different, and their phases range over
+a neighborhood of synchrony. The general 58-runner question is
+open in the cited status ledger \cite{mv}.
+
+\begin{theorem}\label{th:exact}
+Put \(D=\{31,37,41,43,47,49,53,55\}\) and
+\(S=\{1,\ldots,58\}\setminus D\). Fix the core speeds \(S\)
+and add any eight distinct positive integer speeds disjoint
+from \(S\). If there is a real \(\tau\) such that
+\(\|s_j+j\tau\|\le4/9735\) for all \(j\in S\), then
+\(\rho(\mathbf v,\mathbf s)\ge1/59\). Equality is attained by
+speeds \(1,\ldots,58\) with all phases zero.
+\end{theorem}
+
+\begin{proof}
+Set \(r=1/59,\ e=4/9735\) and shift the time origin by \(\tau\),
+using phase representatives \(\theta_j\) of absolute value at most
+\(e\) for the core. Let \(W\) be the eight other speeds. Call a
+speed bad at \(t\) if \(\|\theta_v+vt\|<r\). Suppose there is
+a bad speed at every time.
+
+For \(q\in D\), set \(D_q=(1/q-r-e)/58>0\) and
+\(I_q=[-D_q,D_q]\). At \(x+a/q\) with \(x\in I_q\) and
+\(a\) a unit modulo \(q\), every core speed is good. Indeed
+no core speed is divisible by \(q\), since \(q>29\) and \(q\)
+is missing. The distance is at least \(1/q-e-58D_q=r\).
+Let \(C(q)\) denote the assertion that at every \(x\in I_q\)
+some \(q\)-multiple in \(W\) is bad at \(x\).
+A \(q\)-multiple is bad at \(x+a/q\) precisely when it is bad
+at \(x\). For a speed coprime to \(q\), at most two units \(a\)
+are bad, since the residues are distinct and \(2r<2/q\).
+Thus \(C(q)\) holds for each of the six primes in \(D\),
+as \(2\cdot8<q-1\).
+
+For a speed \(w=qb\), let \(f_q(w)\) be its bad fraction in
+\(I_q\). Over the interval it sweeps phase length \(L=2wD_q\).
+For \(L\le1\) the bad length in phase is at most \(2r\), and
+for \(L\ge1\) it is at most \(2r(\lfloor L\rfloor+1)\).
+Consequently
+\begin{equation}
+ f_q(qb)\le\max\{4r,A_q/b\},\qquad
+ A_q=\frac{r}{qD_q}=\frac{9570}{9735-169q}.
+ \label{eq:length}
+\end{equation}
+If \(C(q)\) holds and at most \(k\le8\) multiples are available,
+at least one has \(b\le kA_q\), because \(4rk<1\).
+
+Apply this observation successively to the six primes.
+\[
+\begin{array}{c|rrrrrr}
+ q&31&37&41&43&47&53\\
+ k&8&7&6&5&4&3\\
+ \lfloor kA_q\rfloor&17&19&20&19&21&36
+\end{array}
+\]
+The first five chosen cofactors are below 31, so none of their
+speeds is divisible by another member of \(D\). The choices are
+distinct. The speed chosen for 53 may also be a multiple of 31,
+but cannot be a multiple of 37 or 41.
+
+At least three of the eight speeds are coprime to 7. For
+\(p=31,37,41\), the number of \(p\)-multiples is at most
+\(4,3,3\), respectively. If all their cofactors below 31 were
+multiples of 7, the increasing cofactors would satisfy
+\(b_i\ge7i\). Using \(A_{31}<3\), \(A_{37},A_{41}<7/2\)
+in \eqref{eq:length}, the total bad fractions would be at
+most \(3\sum_{i=1}^4(7i)^{-1}=25/28\) and
+\((7/2)\sum_{i=1}^3(7i)^{-1}=11/12\), respectively.
+Here the \(4r\) term is below the smallest summand in each bound.
+Both contradict coverage. Hence each of those three primes
+has a cofactor below 31 coprime to 7, giving distinct speeds.
+
+Now test \(q=49\) with its 42 units. A speed divisible by 7
+but not by 49 can block at most seven units at a fixed offset,
+because its test is modulo 7 and \(2r<1/7\). Coprime speeds
+block at most two each. Without a 49-multiple bad at that
+offset, at most \(5\cdot7+3\cdot2=41\) units are blocked.
+Thus \(C(49)\) holds. Neither of the selected six prime roles
+is divisible by 49, so one may choose \(w_{49}\) with
+cofactor at most \(\lfloor2A_{49}\rfloor=13\). Reselect the
+53-multiple using \(C(53)\). The first five choices and
+\(w_{49}\) cannot contribute there, leaving at most two,
+so its cofactor can be at most \(\lfloor2A_{53}\rfloor=24\).
+We have seven distinct speeds \(w_q\) with cofactors below 31,
+each divisible by its assigned member of \(D\) only.
+Write \(u\) for the final unassigned speed.
+
+At most two speeds in \(W\) are divisible by 11. Indeed, if
+one of the \(w_q\) for \(q\le49\) has cofactor divisible by 11,
+the only other \(q\)-multiple could be \(u\). With
+\(A_q\le A_{49}<33/5\), if its cofactor were at least 22 then
+the two bad fractions would sum to at most
+\((33/5)(1/11+1/22)=9/10\). The same bound excludes cofactor
+11 for \(u\) since the cofactors are distinct. Thus \(u\) must
+be a \(q\)-multiple with cofactor below 22 and coprime to 11,
+and cannot be a multiple of another member of \(D\). At most
+one of the \(w_q\) for \(q\le49\) can use 11, along with
+possibly \(w_{53}\). If none of them uses 11, only \(w_{53}\)
+and \(u\) are candidates.
+
+To show \(C(55)\), view the 40 units as a \(4\)-by-\(10\)
+array under the two residues modulo 5 and 11.
+If no 55-multiple is bad at an offset, the \(k\le2\) speeds
+with gcd 11 can block at most one row each and the \(\ell\)
+speeds with gcd 5 can block at most one column each.
+At least \((4-k)(10-\ell)>2(8-k-\ell)\) cells remain,
+so the coprime speeds cannot block them all.
+Therefore \(u\) is the unique 55-multiple and has cofactor
+at most \(\lfloor A_{55}\rfloor=21\). It follows that in
+\(I_{55}\subset I_q\), every assigned speed \(w_q\) is
+strictly bad at the unshifted offset. None of the eight
+speeds is divisible by 59.
+
+Finally let \(x_*=-\theta_{29}/29\in I_{55}\), since
+\(D_{55}=e/29\). Now \(d_j=\theta_j+jx_*\) has
+\(d_{29}=0\) and \(|d_j|\le3e<r\). Test times \(x_*+a/59\)
+with \(a=1,\ldots,58\).
+Only the complementary pair whose residues are \(\pm1\) can
+be critical for the core at each test. For each \(h\in D\),
+the corresponding pair has only \(c=59-h\) in the core.
+Choose the orientation \(a=\pm c^{-1}\) whose signed critical
+residue agrees with \(d_c\), giving a core-good time.
+For the pair \(29,30\), speed 29 is exactly at distance \(r\),
+and the sign may make speed 30 good. These are nine distinct
+tests. Each \(w_q\) has offset of absolute value \(<r\) at
+\(x_*\), and permutes the nonzero residues modulo 59.
+Only one of the signed residues \(\pm1\) can then be strictly
+bad, so the eight speeds cannot block all nine tests.
+
+For attainment the 59 circle points \(0,t,\ldots,58t\)
+either coincide or have a cyclic gap at most \(1/59\).
+The corresponding speed difference is in \(S\cup D\).
+Thus the zero-phase configuration has radius at most \(1/59\),
+with equality at \(t=1/59\).
+\end{proof}
+
+\section{A finite extension decision}
+
+\begin{theorem}\label{th:finite}
+Fix a nonempty prefix of distinct positive integer speeds.
+Allow its phases to range over a nonempty compact rational
+polytope, including the unrestricted phase cube.
+Fix a rational \(d\in(0,1/2)\) and \(h\ge1\) with \(2dh<1\).
+There is an effective decision procedure for whether \(h\)
+further unrestricted runners can give radius strictly below \(d\).
+\end{theorem}
+
+\begin{proof}
+For a fixed speed list, weak and strict coverage are formulas
+of rational linear real arithmetic. For \(t\in[0,1]\) only
+finitely many integer translations of each phase band are
+in range. The same description finds the least weak coverage
+radius over the allowed compact phase set. This is a fixed-prefix
+procedure, beginning with a finite nonempty list of given speeds.
+
+At a node with \(h>0\), first ask whether the prefix alone can
+weakly cover all times at radius \(d\). If so, choose rational
+feasible phases by linear elimination. Every time not covered
+strictly lies among the finitely many rational band endpoints.
+Add an unused speed divisible by their denominators at phase
+zero. It covers every remaining endpoint strictly. Fill any
+remaining slots with fresh distinct speeds.
+
+Otherwise the optimum prefix radius is \(d+\gamma\) for some
+positive, effectively computable \(\gamma\), by compactness.
+Let \(V\) be the largest prefix speed. For every admissible
+phase choice, the \(V\)-Lipschitz property gives an interval of
+length \(L=2\gamma/V\) on the circle missed by all prefix
+strict bands at radius \(d\).
+For an added speed \(w\), the length covered in an interval
+of length \(L\) is at most \(2dL+2d(1-2d)/w\).
+To see this split \(wL\) into full periods and a remainder
+\(a\in[0,1)\). The covered remainder is at most
+\(\min(a,2d)\), whose excess over \(2da\) is at most
+\(2d(1-2d)\). If there is a strict cover, summing the lengths
+gives an upper bound on the slowest new speed:
+\[
+ w_{\min}\le\frac{d(1-2d)hV}{(1-2dh)\gamma}.
+\]
+Branch on each eligible integer below this bound, allow its
+phase to range over the full cube factor, and recurse.
+At \(h=0\), test strict coverage. The depth and branching at
+each node are finite, and the bounds depend only on the
+prefix and phase set of that node.
+\end{proof}
+
+\section*{Provenance and verification}
+
+Two OpenAI model contexts derived distinct proofs of
+Theorem~\ref{th:exact} in MathLab on 30 November 2026.
+The first also derived Theorem~\ref{th:finite}. The proof above
+uses the second derivation's denominator-59 argument. Chengyi
+Fang directed the project and research scope. Codex reconstructed
+the proofs from the original archived responses and independently
+replayed the rational inequalities. The arithmetic is auxiliary
+to the written argument. This work received internal model-assisted
+review.
+
+\begin{thebibliography}{9}\small\raggedright
+\setlength{\itemsep}{3pt}
+\bibitem{bcs} M. Blanco, F. Criado and F. Santos,
+Coloopless zonotopes and counterexamples to the Shifted Lonely Runner Conjecture,
+\href{https://arxiv.org/abs/2603.24784v4}{arXiv:2603.24784v4}.
+\bibitem{callens} Callens, exact counterexample data for 18--38
+runners, \href{https://doi.org/10.5281/zenodo.23842167}{Zenodo 23842167}.
+\bibitem{sc} Solved Conjectures,
+\href{https://itsdavis.com/solved-conjectures/results/shifted-lonely-runner-counterexamples/}
+{Shifted lonely runner counterexamples and attribution record}.
+\bibitem{mv} Munim Technologies,
+\href{https://github.com/munimtechnologies/shifted-lonely-runner}
+{Shifted lonely runner status}, 8 December 2026.
+\bibitem{frozen} C. Fang, One-runner extension and phase stability
+of a 57-runner shifted configuration,
+\href{https://doi.org/10.5281/zenodo.24990692}{Zenodo 24990692}.
+\end{thebibliography}
+\end{document}

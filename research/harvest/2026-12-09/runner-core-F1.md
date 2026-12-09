@@ -6,6 +6,8 @@
 \]
 其中 \(v_i\) 是互异正整数，\(\|x\|\) 是到最近整数的距离。
 
+[英文稿与复现材料](runner-core/)
+
 ## 陈述和范围
 
 令 \(D=\{31,37,41,43,47,49,53,55\}\)，\(S=\{1,\ldots,58\}\setminus D\)。58 名跑者包含速度集合 \(S\)，并且存在同一时刻 \(\tau\) 使 \(\|s_j+j\tau\|\le4/9735\) 对所有 \(j\in S\) 成立。另外八人的速度为任意与核心互异的正整数，起始相位任意。此类上 \(\gamma\) 的最小值为 \(1/59\)，由速度 1 至 58、零相位达到。结论量化了每个允许的 50 人相位和所有无界八人扩展。一般 58 人问题仍开放，超出这一近同步相位范围或改动指定核心均需另证。
@@ -35,6 +37,6 @@ Blanco、Criado 和 Santos 给出 5–17 人反例，Callens 在 10 月 31 日�
 
 [Blanco–Criado–Santos v4](https://arxiv.org/abs/2603.24784v4) · [Callens 18–38](https://doi.org/10.5281/zenodo.23842167) · [Callens 63](https://doi.org/10.5281/zenodo.24051700) · [Solved Conjectures 归属核查](https://itsdavis.com/solved-conjectures/results/shifted-lonely-runner-counterexamples/) · [Poliakova](https://arxiv.org/abs/2609.23952) · [MV2 12 月 8 日状态](https://github.com/munimtechnologies/shifted-lonely-runner#status-2026-12-08-1030-utc)
 
-MathLab 的 [固定 57 人扩展](https://hexagonmath.org/2611.01189v1) 固定的是 tomdif 的具体速度和相位，只有一名任意人及一些单独处理的破坏范围。这里固定另一组速度核心、允许其相位区间连续变化，且同时任意增加八人。MathLab 的 [兼容替换稿](https://hexagonmath.org/2611.01188v1) 有关于仿射局部规则的另一有限判别，输入和目标不同。Malikiosis–Santos–Schymura 的全配置有限检查论证对移位情形有附加条件；Beck–Everett 提供短整关系而非对给定核心的递归补全界。Zhang 的一项与少量速度替换相关工作研究同步情形，附录 §8.5 提出移位全局问题。该轮未找到这组 50 人核心或相同精确定理的外部在先陈述。现有公开载体是研究笔记；推荐将两条定理及其中一份自足证明集中写为短篇预印本，保持完全自由 58 人问题的现有表述。
+MathLab 的 [固定 57 人扩展](https://hexagonmath.org/2611.01189v1) 固定的是 tomdif 的具体速度和相位，允许一名任意扩展及若干单独处理的破坏范围。本稿固定另一组速度核心、允许其相位区间连续变化，并同时任意增加八人。MathLab 的 [兼容替换稿](https://hexagonmath.org/2611.01188v1) 另有仿射局部规则的有限判别。Malikiosis–Santos–Schymura 的全配置有限检查论证对移位情形有附加条件。Beck–Everett 提供短整关系。Zhang 的少量速度替换工作研究同步情形，附录 §8.5 提出移位全局问题。该轮未找到这组 50 人核心或相同精确定理的外部在先陈述。三页英文稿合并两个定理，自足写出分角色证明和递归补全判据。附有核验程序、源码包和引用条目。
 
 [Malikiosis–Santos–Schymura](https://arxiv.org/abs/2411.06903v2) · [Beck–Everett](https://arxiv.org/abs/2609.06259v3) · [Zhang v3](https://arxiv.org/html/2608.13599v3#S8)

@@ -1,0 +1,10 @@
+Host: Kanako
+Date: 2026-12-09 Asia/Taipei
+Python 3.13.5; python-flint 0.9.0
+Source SHA-256: 3b927be34440735dbc33dd07cb40e1be0ebbf3b6e52083bf232d2a2d2d28ba30
+Exit status: 0
+kanako_before {"available": 18125615104, "swap_free": 36327424, "memory_stall_10s": 0.0, "disk_free": 3116820451328}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Upper bound below -1/25 on all 128 parameter slabs.
+Largest upper endpoint (floating display only) -0.04682229
+peak_bytes 14622720

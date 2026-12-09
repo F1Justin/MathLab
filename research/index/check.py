@@ -84,8 +84,8 @@ def chunks(kind, contents):
         byte_offset += len(row)
 
 
-def scan_tree():
-    first = history()
+def scan_tree(current_only=False):
+    first = {} if current_only else history()
     tracked = set(git("ls-files").splitlines())
     entries = defaultdict(list)
     state = {}
@@ -140,6 +140,15 @@ def write_rows(p, rows):
     p.write_text("".join(json.dumps(r, ensure_ascii=False, sort_keys=True) + "\n" for r in rows))
 
 
+def locations(rows, current_only):
+    return {
+        (row["id"], location["source"], location["line"], location["current"])
+        for row in rows
+        for location in row["locations"]
+        if location["current"] or not current_only
+    }
+
+
 def check_reviewed(rows):
     required = ("id", "statement", "source", "proof", "publication", "priority", "decision")
     names = set()
@@ -155,10 +164,16 @@ def check_reviewed(rows):
             raise ValueError(f"Merge identical reviewed statements: {row['id']} and {exact_statements[normalized]}")
         exact_statements[normalized] = row["id"]
         source = row["source"]
-        if isinstance(source, dict) and source.get("audit_file"):
+        if not isinstance(source, dict):
+            continue
+        if source.get("audit_file"):
             if not (ROOT / source["audit_file"]).is_file():
                 raise ValueError(f"Missing audit for {row['id']}: {source['audit_file']}")
-        if isinstance(source, dict) and source.get("repo_file"):
+        if source.get("frozen_copy"):
+            archive = ROOT / source["frozen_copy"]
+            if not archive.is_file() or sha256(archive.read_bytes()).hexdigest() != source["frozen_sha256"]:
+                raise ValueError(f"Missing or changed frozen source for {row['id']}: {archive}")
+        elif source.get("repo_file"):
             relative_path = source["repo_file"]
             rev = source.get("commit")
             if rev:
@@ -171,22 +186,26 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--refresh", action="store_true", help="Refresh the mechanical source catalogue")
     parser.add_argument("--freeze", type=Path, help="Write the source-file snapshot for this freeze")
+    parser.add_argument("--current-only", action="store_true", help="Check the checked-out source files without requiring local archive refs")
     args = parser.parse_args()
-    rows, files = scan_tree()
-    old = {r["id"] for r in read_rows(CATALOGUE)}
-    new = {r["id"] for r in rows}
+    if args.current_only and (args.refresh or args.freeze):
+        parser.error("--current-only checks the checkout and cannot replace the full catalogue or freeze")
+    rows, files = scan_tree(args.current_only)
+    old = locations(read_rows(CATALOGUE), args.current_only)
+    new = locations(rows, args.current_only)
     reviewed = read_rows(REVIEWED)
     check_reviewed(reviewed)
     if args.refresh:
         write_rows(CATALOGUE, rows)
     if args.freeze:
         write_rows(args.freeze, files)
-    for r in rows:
-        if r["id"] not in old and not args.refresh:
-            print(f"New {r['kind']} {r['id']} at {r['source']}:{r['line']}")
     print(f"{len(files)} research sources, {len(rows)} source statements, "
           f"{len(reviewed)} reviewed results, {sum(len(r['locations']) > 1 for r in rows)} repeated texts")
     if not args.refresh and old != new:
+        for transition, changed in (("Added", new - old), ("Removed", old - new)):
+            for statement, source, line, current in sorted(changed):
+                origin = "checkout" if current else "archive"
+                print(f"{transition} {statement} at {source}:{line} ({origin})")
         raise SystemExit("Review the changed sources and update the result register before refreshing.")
 
 
