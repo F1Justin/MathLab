@@ -1,0 +1,15 @@
+Host: Kanako
+Date: 2026-12-09 Asia/Taipei
+Exit status: 0
+Commands: python3 -B research/harvest/2026-12-09/verify-runner-methods.py; python3 -B snapshot/research/runner/two_speed_search.py --self-test
+e102c97c3bd41f7109d747735dc944f0b52d8269f17297d3853fc3ba65c4efa1  research/harvest/2026-12-09/verify-runner-methods.py
+70a966e80c646ae1102f4a85a12fd9849cc02a4e205b71137f06affeb77252c0  snapshot/research/runner/two_speed_search.py
+kanako_before {"available": 18280517632, "swap_free": 131072, "memory_stall_10s": 0.0, "disk_free": 3116040826880}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+Closed slow-window construction hit every excluded endpoint at speeds 4, 16, 64.
+Prime 11: strict coverage of all ten archived signed-grid neighbourhoods.
+Cutoff 118: exact list of fourteen heavy types reproduced.
+Cutoff 192: eight distinct tracks serve all nine targeted primitive rows.
+self-test passed
+peak_bytes 14196736

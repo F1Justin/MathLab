@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 252 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 262 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -962,7 +962,7 @@ An exclusive assignment exists exactly when \(p\ge b_p\) at every vertex and \(h
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/odd-coverings/ternary-tower.tex#L105) · [Zenodo](https://doi.org/10.5281/zenodo.24990628)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/editions/odd-coverings/ternary-tower.tex#L105) · [Zenodo](https://doi.org/10.5281/zenodo.24990628) · [原答复溯源](../harvest/2026-12-09/model-response-audit.md)
 
 ## 确定性对称单窗
 
@@ -1006,7 +1006,7 @@ Let $p\ge7$ be prime. Take $Q=(p-1)/2$ if $p\equiv3\pmod4$ and $Q=(p-3)/2$ other
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/phases/phases.tex#L49) · [Zenodo](https://doi.org/10.5281/zenodo.24990681)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/phases/phases.tex#L49) · [Zenodo](https://doi.org/10.5281/zenodo.24990681) · [原答复溯源](../harvest/2026-12-09/model-response-audit.md)
 
 ### ML-PHASES-PAPER-TUBE
 
@@ -1014,7 +1014,7 @@ Let $p\ge7$ be prime. If the order of $2$ in $G$ is odd, then \[ R(u)\le \frac{2
 
 已刊英文学术稿逐条原陈述。有限证书、正式 Lean 声明和重跑范围按对应审计及复现包，保留发表版的量词。
 
-[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/phases/phases.tex#L115) · [Zenodo](https://doi.org/10.5281/zenodo.24990681)
+[原文](https://github.com/F1Justin/MathLab/blob/599b7fe1d4a46cbcd5e3983ec37dd3c1b9c602a7/papers/phases/phases.tex#L115) · [Zenodo](https://doi.org/10.5281/zenodo.24990681) · [原答复溯源](../harvest/2026-12-09/model-response-audit.md)
 
 ## 固定 57 人的最优扩展
 
@@ -1076,7 +1076,7 @@ The existence of such a rule of gain at least \(r\) is decidable. With \(L\) in 
 
 定理 1 的正规形。
 
-[原文](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/papers/editions/exact-cover-completion/exact-cover-completion.tex) · 2026-11-30T23:28:14+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990671)
+[原文](https://github.com/F1Justin/MathLab/blob/5aac568bf0b199fe1bb2efc4ab0efd70de85091f/papers/editions/exact-cover-completion/exact-cover-completion.tex) · 2026-11-30T23:28:14+08:00 · [Zenodo](https://doi.org/10.5281/zenodo.24990671) · [原答复溯源](../harvest/2026-12-09/model-response-audit.md)
 
 ### ML-SINGLETON-KOREC-COMPLETION
 
@@ -2086,3 +2086,85 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 560 个开放方块的总权 136270632，精确最大深度的上界 8015919。双重计数比 17 倍多九。
 
 [原始公开记录](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/3763) · 2026-11-27T15:56:26Z
+
+## 跑者替换的历史方法
+
+### ML-RUNNER-TWO-SPEED-TAIL
+
+设 \(0<d<1/4\)，\(H\subsetneq\mathbb R/\mathbb Z\) 是有限个有理端点闭弧及孤立点。固定慢速 \(v\in\mathbb Z_{>0}\)。存在任意大的整数快速度使两轨以严格半径 \(d\) 覆盖 \(H\)，当且仅当 \(C_v=\bigcap_{L_i>0}\{s:\|s+vc_i\|\le d-vL_i/2\}\ne\varnothing\)，其中 \(L_i,c_i\) 是分量长及中点。若交集空，倍增 \(W\) 直至长度筛为空所得的 \(W\) 排除全部 \(w\ge W\)。
+
+Kanako 精确端点回放覆盖速度 4、16、64 的一组闭窗示例。
+
+[原文](https://github.com/F1Justin/MathLab/blob/c9e755fa5f8152eaa89e2195d6c2b0b66b35034a/snapshot/package1/api_runs/two_free_001/answer.md#L39) · 2026-11-26T20:10:16+08:00 · [复核和计算范围](../harvest/2026-12-09/runner-methods.md)
+
+### ML-RUNNER-TWO-SPEED-REFLECTION
+
+对上述 \(H\)，若 \(H=h-H\)，\(0<d\le1/8\) 且 \(w>v\)，两侧慢轨未覆盖分量均短于 \(2d/w\) 的相位长度筛非空，当且仅当相位 \(-vh/2\) 或 \(-vh/2+1/2\) 通过。闭窗 \(C_v\) 的同一固定相位判定适用于 \(0<d<1/4\)。
+
+书面判据。实际补位仍需同一个兼容的快相位。
+
+[原文](https://github.com/F1Justin/MathLab/blob/c9e755fa5f8152eaa89e2195d6c2b0b66b35034a/snapshot/package1/api_runs/two_free_001/answer.md#L53) · 2026-11-26T20:10:16+08:00 · [复核和计算范围](../harvest/2026-12-09/runner-methods.md)
+
+### ML-RUNNER-TWO-SPEED-ENDPOINT-SWEEP
+
+对上述 \(H\) 与指定整数 \(0<v<w\)、\(0<d<1/4\)，在固定提升的慢相位区间 \(I\) 上，若剩余分量均短于 \(2d/w\)，令 \(T,U\) 分别为原时间端点及慢轨带边对快相位 \(t\) 和 \(t-(w/v)s\bmod 1\) 的约束交集。存在严格覆盖当且仅当 \(((w/v)I\bmod1)\cap(T-U)\ne\varnothing\)。有效慢速界后，区间及事件点可用 \(O(m\log m)\) 算术步骤扫过，\(m\) 是残差分量数。
+
+Kanako 重跑既刊闭漏盖带求解器的自检。复杂度来自扫线推导。
+
+[原文](https://github.com/F1Justin/MathLab/blob/c9e755fa5f8152eaa89e2195d6c2b0b66b35034a/snapshot/package1/api_runs/two_free_001/answer.md#L73) · 2026-11-26T20:10:16+08:00 · [复核和计算范围](../harvest/2026-12-09/runner-methods.md)
+
+### ML-RUNNER-TWO-SPEED-INTEGER-FEASIBILITY
+
+对有理 \(d,H\) 及固定正整数慢速 \(v\)，将慢相位按慢轨带边穿越原分量端点的事件划分。若某格残差为 \([\alpha_j+\beta_js,\gamma_j+\eta_js]\)，令实变量 \(y=ws,t\)，整数 \(w>v\) 和各整数 \(k_j\)。在该格存在严格覆盖，当且仅当加上 \(y/w\) 属该格、\(0\le t<1\) 后，全部 \(k_j-d<\alpha_jw+\beta_jy+t\) 与 \(\gamma_jw+\eta_jy+t<k_j+d\) 可行。可一次判定一个给定整数速度范围。
+
+准确性来自书面约化。回放使用已实现的定速求解器。
+
+[原答复溯源及复现](../harvest/2026-12-09/runner-methods.md) · 2026-11-26T20:10:16+08:00
+
+### ML-RUNNER-PRIME-SIGNED-WITNESSES
+
+对素数 \(p\ge5\)，从 \(1,\ldots,p-1\) 删除 \(m\) 个速度，余 \(C\)。在公共时刻的相位误差为 \(e_i\)，若每个完整互补对至少有一人满足 \(|e_i|/i\le D\)，则至少 \(L=(p-1)/2+e+a\) 个带符号非零网格点各有一次不超过 \(D\) 的移动，移动后所有保留跑者的净空至少 \(r_0=\max(0,\min(1/p,2/p-E))\)，且每个相反点对至少保留一处。\(E=\max_{i\in C}(|e_i|+iD)\)（空集取零），\(e\) 是全删对数，\(a\) 是唯一幸存者满足该误差条件的对数。
+
+通用论证为书面证明。
+
+[原答复溯源及复现](../harvest/2026-12-09/runner-methods.md) · 2026-11-26T21:55:05+08:00
+
+### ML-RUNNER-PRIME-MODULAR-REPAIR
+
+沿用 \(p,D,L,r_0\)。若 \(0<r\le r_0\) 而增添 \(m\ge1\) 轨后总半径小于 \(r\)，则集合 \(\{x\ne0:\|b+vx/p\|<r+vD\}\) 的并至少含 \(L\) 点且遇到每个相反点对。若新增速度都与 \(p\) 互素、最大为 \(V\)，半径至少 \(\max(0,\min(r_0,\lfloor(L-1)/m\rfloor/(2p)-VD))\)。在 \(r=1/p\)，设 \(\lambda=\|pb\|\)，当 \(pvD\le\lambda\) 时单轨至多命中两点，当 \(pvD\le1-\lambda\) 时至多三点。
+
+网格计数及误差下界由书面证明给出。
+
+[原答复溯源及复现](../harvest/2026-12-09/runner-methods.md) · 2026-11-26T21:55:05+08:00
+
+### ML-RUNNER-PRIME-11-LOCAL-REPAIR
+
+从速度 \(1,\ldots,10\) 中删除 \(1,10\)，添加 \(15,14\) 并分别在 \(\pm1/11\) 过零，存在显式有理相位严格覆盖每个非零十一分网格点的闭邻域 \([x/11-3/10000,x/11+3/10000]\)，覆盖半径取 \(1/11\)。
+
+Kanako 以有理端点和各相邻开区间测试点重放全部十个闭邻域。
+
+[原答复溯源及复现](../harvest/2026-12-09/runner-methods.md) · 2026-11-26T21:55:05+08:00
+
+### ML-RUNNER-PRIMITIVE-118-HEAVY-TYPES
+
+对行 \(q=2,4,\ldots,118\) 的原始分子 \(0\le k<q,\gcd(k,q/2)=1\) 及两端点 \(z=\pm1\) 平分每行单位质量。速度 \(v\) 的轨命中当 \(vk/q+a\in\mathbb Z,|x+(v/q)z|\le1\)。若偶速 \(v\le118\)，奇速任意，\(|x|\le1\)，质量超过一的 14 种型（忽略相位互素分子与倾角符号）是偶速 \(v=2s,c=2,s=3,6,\ldots,27,|x|=1/2\)，偶速 \(c=3,s=4,8,12,16,|x|=1/3\)，以及奇速 \(v=15,c=2,|x|=1/4\)。此处偶速 \(c=\operatorname{den}(a)\)，奇速 \(c=\operatorname{den}(2a)\)。
+
+Kanako 枚举 59 行、每个倾角断点及开段，复现全体 14 种型及超额。
+
+[原答复溯源及复现](../harvest/2026-12-09/runner-methods.md) · 2026-11-26T21:40:09+08:00
+
+### ML-RUNNER-PRIMITIVE-ROW-CAPACITY
+
+在 \(N\) 个单位质量的原始端点行上，若 \(N-g\) 条轨组成覆盖，逐行容量为 \(W_q(T)\)，总容量为 \(W(T)=\sum_q W_q(T)\)，记 \(H=\{T:W(T)>1\}\) 为该覆盖中的高负载轨，则 \(\sum_q\min(1,\sum_{T\in H}W_q(T))-|H|\ge g+\sum_{T\notin H}(1-W(T))\)，后一个和仅取该覆盖中的其余轨。
+
+一般必要条件由双重计数推出。118 截止整体可行性仍开放。
+
+[原答复溯源及复现](../harvest/2026-12-09/runner-methods.md) · 2026-11-26T21:40:09+08:00
+
+### ML-RUNNER-PRIMITIVE-LADDER
+
+在原始行局部模型中，任意奇正整数 \(t\)、整数 \(r\ge1\)，以 \(u_j=8t\,2^j\)（\(0\le j<2r\)）表示分层速度，针对 \(u_j,3u_j,12t\) 的 \(4r+1\) 行，存在 \(3r+2\) 条速度互异的明确替换轨覆盖所有原始端点。节省 \(r-1\)，最大受影响速度 \(24t\,2^{2r-1}\)。
+
+Kanako 重放首个正节省例 \(r=2,t=1\)，八条轨覆盖九行。
+
+[原答复溯源及复现](../harvest/2026-12-09/runner-methods.md) · 2026-11-26T21:40:09+08:00

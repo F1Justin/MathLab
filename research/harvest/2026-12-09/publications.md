@@ -18,7 +18,7 @@
 | 固定 57 人扩展 | [v1.1.0](https://github.com/F1Justin/MathLab/releases/tag/v1.1.0) | [10.5281/zenodo.24990692](https://doi.org/10.5281/zenodo.24990692) | [2611.01189v1](https://hexagonmath.org/2611.01189v1) 既有公开稿 |
 | 近同步跑者核心的八人扩展 | [v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/runner-near-synchronous-core-v1.0.0) | [10.5281/zenodo.24991478](https://doi.org/10.5281/zenodo.24991478) | 技术报告 |
 | Eulerian 矩阵平方零点 | [v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/eulerian-matrix-square-v1.0.0) | [10.5281/zenodo.24991480](https://doi.org/10.5281/zenodo.24991480) | 技术报告 |
-| 有限域 Cayley 染色线性化 | [v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/cubic-cayley-colourings-v1.0.0) | [10.5281/zenodo.24993144](https://doi.org/10.5281/zenodo.24993144) | 技术报告 |
+| 有限域 Cayley 染色线性化 | [v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/cubic-cayley-colourings-v1.0.0) | [10.5281/zenodo.24993144](https://doi.org/10.5281/zenodo.24993144) | — |
 
 奇数覆盖 v2.0.1 延续 Zenodo 10.5281/zenodo.24644419 作品族。旧 v1 和原 GitHub v2.0.0 保持可追溯。Singleton v1.0.1 专门修正 Korec 的归属。WT 指定轮廓宽度与规范偶根属于不同数学问题，保留各自引用。
 
@@ -26,6 +26,6 @@
 
 12 月 3 日的四个 Hexagon 旧提交均已公开。参见[发行前复查](platform-baseline.md)。账号当日五个名额已用完，平台显示 12 月 10 日 08:00（台北）重置。若合格审核计数提前达到下一档，名额可能提前增加。Singleton、WT、采样 Turán 和奇数覆盖四稿均已通过私有编译，保存于最终审阅页。奇数覆盖草稿依附原记录作为新版。四份私有草稿尚无新投稿编号，复验记录位于本地冷归档。
 
-其他恢复成果的可下载论文级技术稿包括[孤独跑者 50 人核心](runner-core/)、[Eulerian 矩阵平方](eulerian/)和[有限域 Cayley 染色](../../../papers/editions/cubic-cayley/)。逐定理技术范围及处理决定见[考古审计](README.md)。
+有限域 Cayley 染色按作者确认的渠道保留 GitHub 与 Zenodo 两份发行。论文级技术稿、可读证明及实验范围见各自目录。[孤独跑者 50 人核心](runner-core/) · [Eulerian 矩阵平方](eulerian/) · [有限域 Cayley 染色](../../../papers/editions/cubic-cayley/) · [考古审计](README.md)
 
 [匿名 HTTP 和完整 SHA-256](anonymous-publications.json) · [GitHub 发行回执](github-receipts.jsonl) · [此前平台逐件核对](platforms-before.json)
