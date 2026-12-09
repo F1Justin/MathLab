@@ -1,0 +1,216 @@
+\documentclass[11pt]{article}
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm}
+\usepackage[margin=1.05in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\F}{\mathbb F}
+\newcommand{\K}{K}
+\title{Linearization of cubic Cayley colourings over finite fields}
+\author{\href{https://orcid.org/0009-0006-1237-7763}{Chengyi Fang}}
+\date{9 December 2026}
+\hypersetup{pdftitle={Linearization of cubic Cayley colourings over finite fields},pdfauthor={Chengyi Fang}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For a finite field \(\K=\F_q\), we characterize when a proper
+\(\K\)-valued polynomial colouring of degree at most three of a Cayley
+graph on a \(\K\)-vector space guarantees a proper \(\K\)-linear
+colouring. This holds exactly for \(q\in\{2,3,5\}\) and for fields
+of characteristic greater than three with \(q\equiv1\pmod 3\).
+In the remaining fields we construct two-dimensional counterexamples of
+chromatic number \(q\), with the least possible obstructing degree.
+Over \(\F_5\), the linearization also holds for a sum of arbitrary
+one-variable functions of independent linear forms.
+\end{abstract}
+
+\section{The classification}
+
+Let \(V\) be a finite-dimensional vector space over \(\K\) and
+\(S=-S\subset V\setminus\{0\}\). A map \(f:V\to\K\) properly colours
+\(\operatorname{Cay}(V,S)\) when \(f(x+s)-f(x)\ne0\) for all \(x\in V\)
+and \(s\in S\). A proper \(\K\)-linear colouring is a linear functional
+that is nonzero on every step. A polynomial map has degree at most \(d\)
+if it is represented in linear coordinates by a polynomial of total
+degree at most \(d\). This condition is invariant under linear changes of
+coordinates. The question concerns when a proper colouring of prescribed
+algebraic form gives a linear homomorphism to the complete graph on
+\(q\) colours. For a broader matrix approach to homomorphisms of abelian
+Cayley graphs, see Cervantes and Krebs~\cite{ck}.
+
+\begin{theorem}\label{thm:classification}
+The implication from a proper \(\K\)-valued colouring of degree at most three
+to a proper \(\K\)-linear colouring holds for all \(V\) and \(S\) as above
+exactly when
+\[
+ q\in\{2,3,5\}\qquad\text{or}\qquad
+ \operatorname{char}\K>3\ \text{ and }\ q\equiv1\pmod 3 .
+\]
+For each other field there is a graph on \(\K^2\) of chromatic number
+\(q\) with a proper polynomial colouring of degree two in characteristic
+two and degree three in odd characteristic, and with no proper
+\(\K\)-linear colouring. These obstructing degrees are minimal.
+\end{theorem}
+
+\begin{theorem}\label{thm:separable}
+Let \(\K=\F_5\). If \(\operatorname{Cay}(V,S)\) is properly coloured by
+\(L+\sum_i h_i\circ\ell_i\), where \(L\) is linear, the \(\ell_i\) are
+independent linear forms and the \(h_i:\F_5\to\F_5\) are arbitrary,
+then it has a proper linear colouring.
+\end{theorem}
+
+\section{Extracting a common slope}
+
+For \(h:\K\to\K\) and \(a\in\K^*\), define the set of slopes at increment
+\(a\) by
+\[
+ D_a(h)=\{(h(x+a)-h(x))/a:x\in\K\}.
+\]
+If \(c_i\in\bigcap_{a\ne0}D_a(h_i)\) for each \(i\), then a proper
+colouring \(f=L+\sum_i h_i\circ\ell_i\) yields the proper linear
+colouring \(L+\sum_i c_i\ell_i\). For a fixed step \(s\), choose the
+coordinates \(\ell_i(x)\) so that each term with \(\ell_i(s)\ne0\) has slope
+\(c_i\). The independent forms permit all these choices simultaneously.
+The resulting linear expression at \(s\) equals \(f(x+s)-f(x)\) and is
+therefore nonzero. Our argument uses the intersection of the slope sets
+over all increments. Their union is the direction set studied by Ball~\cite{ball}.
+
+For \(\K=\F_5\) one has \(D_{-a}(h)=D_a(h)\), so there are only two
+sets to intersect. A singleton forces \(h\) to be affine, by going around
+the cycle of five steps of size \(a\). If there were exactly two slopes
+\(u,v\), with multiplicities \(m,5-m\), summing the five differences
+would give \(ma(u-v)=0\) with \(1\le m\le4\). This is impossible.
+Thus an affine \(h\) has its constant slope in both sets, and every
+other \(h\) gives two subsets of size at least three in a field of size
+five. This proves Theorem~\ref{thm:separable}.
+
+Suppose now that \(\operatorname{char}\K>3\) and \(q\equiv1\pmod3\).
+A cubic with leading coefficient \(A\ne0\) is a translate of
+\(h(x)=Ax^3+Cx+D\), with the same sets of slopes. For a nonzero increment
+\(a\), its slopes have the form
+\[
+ C+A(3z^2+a^2/4),\qquad z\in\K.
+\]
+A nontrivial cube root of unity gives a root of \(X^2+X+1\), so its
+discriminant \(-3\) is a square in \(\K\). Thus \(C\) occurs at every
+nonzero increment, by taking \(z^2=-a^2/12\). For an affine function its
+constant slope works, and for a genuine quadratic every slope occurs at
+each nonzero increment. This yields a common slope for every univariate
+polynomial of degree at most three in these fields.
+
+\section{Reducing multivariate cubics to one variable at a time}
+
+\begin{lemma}\label{lem:normal}
+Suppose \(\operatorname{char}\K>3\), \(S\) spans \(V\), and a polynomial
+\(f:V\to\K\) of total degree at most three properly colours
+\(\operatorname{Cay}(V,S)\). Then \(f=L+c+\sum_i h_i\circ\ell_i\), with
+\(L\) linear, \(c\) constant, the \(\ell_i\) independent and \(h_i\) of
+degree at most three.
+\end{lemma}
+
+\begin{proof}
+For use with the step differences, consider a quadratic polynomial
+\(Q(x)=B_0(x,x)+L_0(x)+c_0\) without a zero. If \(L_0\) were nonzero on
+the radical of \(B_0\), a line parallel to it would realize every field
+value. Complete the square on a complementary nondegenerate space.
+If the rank is at least two, the diagonal binary part \(aX^2+bY^2\)
+with \(a,b\ne0\) realizes every value \(v\). If \(U\) is the set of squares
+in the field, \(aU\) and \(v-bU\) each have \((q+1)/2\) elements, so they
+intersect. Therefore \(B_0\) has rank at most one and
+\(L_0\) vanishes on its radical.
+
+Choose a basis \(e_1,\ldots,e_d\) from \(S\). Write the homogeneous parts
+as \(f(x)=T(x,x,x)+B(x,x)+L(x)+c\), using symmetric forms \(T,B\) by
+polarization. The difference along \(e_i\) is quadratic, with quadratic
+part \(3T(e_i,x,x)\) and linear part \(3T(e_i,e_i,x)+2B(e_i,x)\).
+It avoids zero. Consequently each nonzero slice \(T_i=T(e_i,\cdot,\cdot)\)
+is \(a_i u_i\otimes u_i\) for some \(a_i\ne0\), and \(B(e_i,\cdot)\)
+lies in the span of \(u_i\). If \(T_i\) is zero then \(B(e_i,\cdot)\)
+is zero as well.
+
+Group the nonzero slices by the one-dimensional spans of their forms
+and choose a representative \(u_C\) for each class \(C\), absorbing
+scalars into \(a_i\). By symmetry, \(T_i(e_j,\cdot)=T_j(e_i,\cdot)\).
+For \(i\in C\) and \(j\notin C\), the equality forces
+\(u_C(e_j)=0\), since the two sides lie on different lines or the right
+side vanishes. For \(i,j\in C\) it gives
+\(a_i u_C(e_j)=a_j u_C(e_i)\). Some \(u_C(e_j)\ne0\) with \(j\in C\),
+so \(a_i=k_C u_C(e_i)\) on \(C\). It follows that
+\(T=\sum_C k_Cu_C^{\otimes3}\). The forms \(u_C\) are independent
+because they have disjoint nonempty supports in the step basis.
+Writing \(B(e_i,\cdot)=b_i u_C\) for \(i\in C\) and applying the same
+symmetry argument gives \(B=\sum_C m_Cu_C^{\otimes2}\). This is the
+required representation.
+\end{proof}
+
+For \(q=5\) and the fields of characteristic greater than three with
+\(q\equiv1\pmod3\), first restrict to the span of \(S\). The lemma and
+the common-slope argument give a proper linear functional on that span,
+which extends to \(V\). If \(S\) is empty, any linear functional suffices.
+
+For \(q=2,3\), the conclusion holds for an arbitrary proper colouring.
+On the step span choose a basis of steps. Each coordinate line is a
+clique of size \(q\), so the restriction to that line is a permutation
+and hence affine for these two fields. The slope in a coordinate is a
+nowhere-zero function of the other coordinates, affine separately in
+each one. A nonconstant affine map of one variable takes the value zero.
+Consequently each slope is constant. Subtracting the constant term
+of the colouring gives a linear functional on the step span.
+
+\section{Two-dimensional examples in the remaining fields}
+
+For any \(h:\K\to\K\), define \(f(x,y)=y+h(x)\) on \(\K^2\). Take as
+steps the nonzero vectors \((a,b)\) satisfying
+\(b+h(x+a)-h(x)\ne0\) for every \(x\). The resulting symmetric step set
+makes \(f\) a proper \(q\)-colouring and contains every nonzero vertical
+step. The vertical cliques show the chromatic number is exactly \(q\).
+Any proper linear colouring can be rescaled to \(y+cx\), since its
+vertical coefficient must be nonzero. This functional is proper
+precisely when \(c\in D_a(h)\) for every \(a\ne0\), because \((a,-ca)\)
+must be excluded from the step set.
+
+In characteristic \(p=2,3\) and over a nonprime field take \(h(x)=x^p\).
+The single slope at increment \(a\ne0\) is \(a^{p-1}\). The increment
+\(a=1\) forces \(c=1\), but the prime field is the full set of solutions
+to \(a^p=a\), so a common \(c\) is impossible.
+
+The remaining case has \(\operatorname{char}\K>3\), \(q\equiv2\pmod3\)
+and \(q>5\). Take \(h(x)=x^3\). A common slope \(c\) would require
+\(a^2+3u^2=4c\) to have a solution in \(u\) for every \(a\ne0\).
+Here \(-3\) is a nonsquare, since there is no nontrivial cube root of
+unity. For \(c=0\) the equation has only the trivial solution. For
+\(c\ne0\) it is a nonzero fibre of the norm from \(\K(\sqrt{-3})\) to
+\(\K\), containing exactly \(q+1\) pairs by cyclicity of the multiplicative
+groups. Each represented nonzero \(a\) contributes at least two pairs,
+except at most two values satisfying \(a^2=4c\). Representing all \(q-1\)
+nonzero \(a\) would require at least \(2q-4>q+1\) pairs, a contradiction.
+
+Affine colourings always yield linear ones. In odd characteristic,
+if \(B(x,x)+L(x)+c\) is proper, the difference of its values at \(s/2\)
+and \(-s/2\) is \(L(s)\ne0\) for every step. This proves the asserted
+minimal degrees and completes Theorem~\ref{thm:classification}.
+
+\paragraph{Source and verification.}
+This report recovers two MathLab proofs recorded on 29 November 2026.
+The accompanying source notes preserve both original versions. The
+finite checker enumerates all functions on \(\F_5\), the prime-field
+cubic slope examples through \(31\), and the Frobenius examples on
+\(\F_4\), \(\F_8\) and \(\F_9\). The theorems use the arguments given
+above. Chengyi Fang initiated and directed the project. AI systems
+generated the archived derivations and assisted with the manuscript and
+verification. The review recorded here was internal to MathLab.
+
+\begin{thebibliography}{9}
+\bibitem{ball}
+S. Ball, \emph{The number of directions determined by a function over a
+finite field}, J. Combin. Theory Ser. A \textbf{104} (2003), 341--350.
+\href{https://doi.org/10.1016/j.jcta.2003.09.006}{DOI}.
+\bibitem{ck}
+J. Cervantes and M. Krebs, \emph{Chromatic numbers of Cayley graphs of
+abelian groups: A matrix method}, Linear Algebra Appl. \textbf{676}
+(2023), 277--295. \href{https://doi.org/10.1016/j.laa.2023.07.016}{DOI}.
+\end{thebibliography}
+\end{document}

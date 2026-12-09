@@ -1,0 +1,13 @@
+F_5: all 3125 functions have a common slope, and the minimum count is 1.
+F_5: common slopes of X^3 = [1, 4]
+F_7: common slopes of X^3 = [0]
+F_11: common slopes of X^3 = []
+F_13: common slopes of X^3 = [0]
+F_17: common slopes of X^3 = []
+F_19: common slopes of X^3 = [0]
+F_23: common slopes of X^3 = []
+F_29: common slopes of X^3 = []
+F_31: common slopes of X^3 = [0]
+F_4: remainder of X^2 - X = [1, 0]
+F_8: remainder of X^2 - X = [0, 1, 1]
+F_9: remainder of X^3 - X = [0, 1]
