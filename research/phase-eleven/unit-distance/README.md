@@ -67,3 +67,5 @@
 1693 点底图的任意至多三点局部化模扩张中，每个相距 2 的点对在普通五染中均可同色、也可异色。新增终端的九类剩余几何位置至此闭合。在这个底图及局部化模中，长度二强制组件至少需要四个新增点。 [全三点定理](three-point-terminal-closure.md) · [断开核验](verification/disconnected-new-terminals-kanako.log) · [连通核验](verification/connected-new-terminals-kanako.log)
 
 反射给出新的三端充分条件。若原组件的任意五染一旦让 \(u,v\) 同色就也迫使 \(w\) 同色，且固定端点对的等距变换让 \(w\) 与像点相距一，则两份组件并合后强制 \(u,v\) 异色。长度二和 \(\sqrt3\) 都有精确模坐标判据，可分别接入现有双距离见证。 [三端引理](reflection-three-terminal-lemma.md)
+
+对任意 \(h\ge1\)，分母层 \(M_{h+1}\) 外的任意平面点在 \(M_h\) 中至多有 \(2h+1\) 个单位邻点，且 43 上方的素位为每个 \(h\) 给出等号坐标。对 \(h=2\)，三接触只可能来自一对直径端点，或来自 \(\delta,\delta^2\) 型有限旋转圆弧。 [分母层外接触锐界](outside-layer-contact-bound.md)

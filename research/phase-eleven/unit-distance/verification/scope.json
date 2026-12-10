@@ -188,7 +188,9 @@
     "research/phase-eleven/unit-distance/verify-new-connected-terminal-triples.py": "60a7bc1504ee49c4758997c7bcd2be7c91e860ae0d846dd8515b52c606dee7e8",
     "research/phase-eleven/unit-distance/verification/connected-new-terminals-kanako.log": "deee3e92c619d4877f1e9f1f8bde4f71fc14834b73f93d40a2f68ebb5a487114",
     "research/phase-eleven/unit-distance/verification/disconnected-new-terminals-kanako.log": "6d2eb6e2a933347d690cda0eb0d3e83eaa726145a594eae6bf540f5ac0c06aee",
-    "research/phase-eleven/unit-distance/reflection-three-terminal-lemma.md": "1a164936a3d1903658434e500de773002fe0e3503f0b9eb467ebd377624671f3"
+    "research/phase-eleven/unit-distance/reflection-three-terminal-lemma.md": "1a164936a3d1903658434e500de773002fe0e3503f0b9eb467ebd377624671f3",
+    "research/phase-eleven/unit-distance/outside-layer-contact-bound.md": "942ced988a28026df9fbc8593937c53ac863205b277ff14a7b9408e6df1f65e6",
+    "research/phase-eleven/unit-distance/verify-outside-layer-contact-bound.py": "7459134c14e9bbade0837b458c529b79f64753898a8bba449a274ff789d55a78"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -603,6 +605,12 @@
         "sqrt(3)"
       ],
       "method": "symmetry fixing an unordered endpoint pair and a cross unit edge"
+    },
+    {
+      "base_commit": "8ac9f511bd867be316adc77cb1ed490271ec63a7",
+      "rank": "all denominator layers h >= 1",
+      "sharpness": "explicit norm-43 equality for all h",
+      "geometry": "complete shape restrictions for exterior M2 triple contacts"
     }
   ]
 }

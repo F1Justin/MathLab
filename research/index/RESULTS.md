@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 675 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 677 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5481,3 +5481,21 @@ For any closed deletion-ratio interval inside (0,sqrt(3)-1), there is a fixed ne
 证明稿
 
 [原文](../phase-eleven/gessel-lin-zeng/interior-deletion-saddle.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UDG-OUTSIDE-LAYER-CONTACT-SHARP-BOUND
+
+For every integer h>=1, any complex point outside M_(h+1) has at most 2h+1 unit neighbours in M_h, and equality is attained by a fixed exterior norm-43 center at every layer.
+
+证明稿
+
+[原文](../phase-eleven/unit-distance/outside-layer-contact-bound.md)
+
+### ML-UDG-OUTSIDE-M3-TRIPLE-CONTACT-SHAPES
+
+Any center outside M_3 with three or more M_2 contacts has a diametric pair if its denominator has a prime over 2; otherwise its contacts lie on a five-position delta rotation arc or a three-position delta-squared arc.
+
+证明稿
+
+[原文](../phase-eleven/unit-distance/outside-layer-contact-bound.md)
