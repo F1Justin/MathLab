@@ -8,3 +8,11 @@
 python3 -B verify-disconnected-triple-terminals.py /path/to/input \
     --more disconnected-extra-colourings.json.gz
 ~~~
+
+第二轮从剩下的单边构型中选取 146 对旧端点上的 180 个约束。177 个取得逐边核验的同色五染，限制到底图后再留下 49 个新投影。对 874 份底模重新完整遍历，独立三点只留 5458 个同色缺口，单边加孤点只留 263 个。 [第二轮求解回执](verification/one-edge-825-solves-kanako.log) · [第二轮精确遍历](verification/disconnected-874-kanako.log) · [49 份新增五染](disconnected-one-edge-colourings.json.gz)
+
+~~~sh
+python3 -B verify-disconnected-triple-terminals.py /path/to/input \
+    --more disconnected-extra-colourings.json.gz \
+    --more disconnected-one-edge-colourings.json.gz
+~~~

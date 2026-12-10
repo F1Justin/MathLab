@@ -1,0 +1,7 @@
+d79bc0e19e92ba12a014bca6e945fec91582f45043b6bd08e3d5bd574b495276  collect-one-edge-gaps.py
+kanako_before {"available": 15684104192, "swap_free": 110592, "memory_stall_10s": 0.0, "disk_free": 3095907770368}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Collected 2657 one-edge queries across 146 terminal pairs.
+Input 2657 samples for 146 terminal pairs. Selected 180 projection signatures across 146 pairs, {'one-edge': 180}.
+{"counts": {"NEW_BANK_VERIFIED": 118, "SAT_VERIFIED": 59, "UNKNOWN": 3}, "attempted": 180, "selected": 180, "new_base_models": 49}
+peak_bytes 131284992

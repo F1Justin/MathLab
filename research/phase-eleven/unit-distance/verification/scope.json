@@ -153,12 +153,15 @@
     "research/phase-eleven/unit-distance/augmentation-trajectories.md": "ade81f16c43a01792b5435d458a877867c50356357fb2e4c1bda28330507eb8d",
     "research/phase-eleven/unit-distance/verify-augmentation-trajectories.py": "9d921580fde96c75a661b369f5dcf3ccc90ba53a8a9a130aaaee911a1bf82f39",
     "research/phase-eleven/unit-distance/augmentation-trajectories.json.gz": "4fb114fdabde4abd0a485f85a80082bdc417102029560579a87978721b1d7686",
-    "research/phase-eleven/unit-distance/shared-terminal-witnesses.md": "9719f17f5a281df56bae864b5ba3293e74c811e44ac7eda55076e5e725d2765d",
+    "research/phase-eleven/unit-distance/shared-terminal-witnesses.md": "e360b3eca30e242e3e24681374a0b365096dbef4f0e89100e06839376979b4a3",
     "research/phase-eleven/unit-distance/disconnected-extra-colourings.json.gz": "cbddeb095255e706296bd8cf7cd45fe28a2bf7e92c23ed3acbfa52b4584a8b70",
     "research/phase-eleven/unit-distance/verification/disconnected-shared-solve-kanako.log": "52768ab6b8a0e6d8f6de134eb47b8a3a3749d340e058e3eacc11d670ed22c83d",
     "research/phase-eleven/unit-distance/verification/disconnected-825-kanako.log": "f44e1b58a08b0016300536b2dfa2a21c18c0f0b4e5cc87775044129b53118697",
     "research/phase-eleven/unit-distance/ternary-cayley-plane-homomorphisms.md": "5a26e3e7ea024886e9f1d7dbaa55b5ce28ba2a2c6e5e8f4472cd7fa747424f7c",
-    "research/phase-eleven/unit-distance/short-cycle-cayley-homomorphisms.md": "48ee5bf81c0f75740d55038ad60419a382135c0ff86bf2e6e1cf2a9ec2701878"
+    "research/phase-eleven/unit-distance/short-cycle-cayley-homomorphisms.md": "48ee5bf81c0f75740d55038ad60419a382135c0ff86bf2e6e1cf2a9ec2701878",
+    "research/phase-eleven/unit-distance/disconnected-one-edge-colourings.json.gz": "492e78f9c44260fbaaefa68d4183cb6ca7ee93cba797519f10e10da3ba3a62ce",
+    "research/phase-eleven/unit-distance/verification/one-edge-825-solves-kanako.log": "263a97f76c6a31a0fe568811c82c03a7e06a86a281bbfe65f5513661ac31211f",
+    "research/phase-eleven/unit-distance/verification/disconnected-874-kanako.log": "d78773a4a61f72e2c5e811d08f73c98fe7d9ec654d99a9d41e10ee18f7ab2c55"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -526,6 +529,11 @@
     {
       "base_commit": "0948ef9b9058b4ae6170e400cb8482ff4ce041c9",
       "coverage": "允许重合的全边平面映射；三元 Cayley 的线性三染充要性，阿贝尔短步阶 2/3/4 的三染充要性与纯 2/4 的二染充要性"
+    },
+    {
+      "base_commit": "f868829f494debfdfe9d6c17325b553270c856cb",
+      "coverage": "断开三点的旧长度二端点同色关系，874 份底模精确遍历，余下独立和单边构型数",
+      "kanako_receipt": "research/phase-eleven/unit-distance/verification/disconnected-874-kanako.log"
     }
   ]
 }
