@@ -1,0 +1,5 @@
+kanako_before {"available": 14880505856, "swap_free": 1568768, "memory_stall_10s": 0.0, "disk_free": 3096432242688}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+171ea94379d131a30f2fa073075454881506a9bd393471293ef3607107264ec1  research/phase-eleven/unit-distance/verify-triple-terminal-layer-cutoff.py
+Verified 136 old wedges and excluded all fourth-layer two-neighbour terminal configurations.
+peak_bytes 84709376

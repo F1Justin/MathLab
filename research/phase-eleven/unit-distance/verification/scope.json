@@ -114,7 +114,10 @@
     "research/phase-eleven/unit-distance/two-point-terminal-closure.md": "9f69b54ac1d6c93051867ce667666c137b94d5b66c645f4cd90dab46fc8c54b6",
     "research/phase-eleven/unit-distance/verify-old-pair-double-extensions.py": "e00b5dfcdf001122ea53e3cf2c3024e2d5ef4f29b0d3ad7d144364967613811f",
     "research/phase-eleven/unit-distance/old-pair-double-extension-colourings.json.gz": "cbf3cef6164d1e6a8431a904317ee4ac21384ffb168825fbdc813980aeb7a395",
-    "research/phase-eleven/unit-distance/verification/unit-all-double-extension-kanako.log": "d25d61765a2fd8bcac8fa890480033b41727e9f998dbea296cf001f308fbba51"
+    "research/phase-eleven/unit-distance/verification/unit-all-double-extension-kanako.log": "d25d61765a2fd8bcac8fa890480033b41727e9f998dbea296cf001f308fbba51",
+    "research/phase-eleven/unit-distance/triple-terminal-layer-cutoff.md": "3ca10e772f88b4fea2c96668a451b3ba4898690dda2be1e1dd9bcc87d056db18",
+    "research/phase-eleven/unit-distance/verify-triple-terminal-layer-cutoff.py": "171ea94379d131a30f2fa073075454881506a9bd393471293ef3607107264ec1",
+    "research/phase-eleven/unit-distance/verification/triple-terminal-layer-kanako.log": "99ac7773f0368028dc9c7b1bc0d029e33beac2023cd48a85f4d5e4c75fd3ed15"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -387,6 +390,14 @@
       "high_neighbour_pairs": 3763396,
       "old_terminal_relations": 474,
       "receipt": "unit-all-double-extension-kanako.log",
+      "machine": "Kanako serial guard"
+    },
+    {
+      "base_commit": "118374b669d273f5f509e7bf26b11af42a594bb9",
+      "scope": "Finite layer reduction for hypothetical length-two locks in at most three vertex extensions, with a degree-one exception reduced to a finite distance list for a smaller extension.",
+      "layer_for_three_new_vertices": 3,
+      "exact_old_wedges": 136,
+      "receipt": "triple-terminal-layer-kanako.log",
       "machine": "Kanako serial guard"
     }
   ]

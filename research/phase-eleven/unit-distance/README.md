@@ -27,3 +27,5 @@
 任意两点扩张中，长度二的端点对只要包含一个新增点，同色与异色均由真五染实现。任意单点扩张中，指定的任意不同两点可取异色。分母估值给出长度二悬接的锐利增量 6 与 3。 [两点扩张](single-new-double-extension.md) · [任意点对的异色](one-extension-all-distinct.md) · [锐利分母界](mixed-distance-layer.md)
 
 1693 点拼接任意添加至多两个局部化模点后，每个相距二的端点对都允许同色和异色的真五染。两个端点均为旧点的最后一类，由 699 份真五染闭合。 [完整定理](two-point-terminal-closure.md) · [复验收据](verification/unit-all-double-extension-kanako.log)
+
+三点扩张中的长度二强制终端进一步缩到第三分母层。若强制终端必须位于更高分母层，则可归约为两点扩张在显式有限距离集合上的强制同色组件。 [范围与归约](triple-terminal-layer-cutoff.md) · [几何复验](verification/triple-terminal-layer-kanako.log)

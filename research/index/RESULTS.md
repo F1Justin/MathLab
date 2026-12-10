@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 594 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 595 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4717,3 +4717,13 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 将竖向核心缺失与各块超额支配点联系，构造 Q 的支配集。
 
 [原文](../phase-eleven/vizing/pendant-corona-product.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UDG-SEED1693-THREE-EXTENSION-LAYER-REDUCTION
+
+1693 点拼接的任意至多三点局部化模扩张若有长度二强制终端，则或可取新增点全在第三分母层的该类组件，或存在至多两点扩张中的强制同色端对，端点距离属于显式有限代数集合。
+
+剥去低度非终端，比较反射七边形模的精确估值，并在第四层排除三类两邻点搭接。
+
+[原文](../phase-eleven/unit-distance/triple-terminal-layer-cutoff.md)
