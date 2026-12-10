@@ -65,3 +65,5 @@
 任意秩，选中的倒数第二行高列达到 \(\lceil(n-2)/5\rceil\) 即严格交错空板。配合至多十列的结果，\(n\le57\) 的两种最高列可不限数量地加权混排。 [五分之一选列](schubert/penultimate-fifth-selection.md)
 
 借助反向 Gegenbauer 权的精确方差，倒数第二行高度的外端真节点带扩大为 \(\sqrt{1-x^2}\le m/(8N)\)。它适用于所有合法 \(m\)，从 \(m=31\) 起保证首节点。 [八分之一外端带](schubert/penultimate-outer-node-refinement.md)
+
+[倒数第二行六分之一选列](schubert/penultimate-sixth-selection.md)在所有秩证明，固定至少 \(\lceil(n-2)/6\rceil\) 个高度 \(n-2\) 的列时，剥离后的 gamma 严格交错空板。与至多十列的定理合并，两种最高列高在 \(n\le68\) 时可任意混排，且可赋任意非负的选列集权。

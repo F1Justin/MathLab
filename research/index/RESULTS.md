@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 777 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 778 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6479,3 +6479,13 @@ Any addition of up to five arbitrary plane points to the 1693-vertex base still 
 exact-exhaustion-with-structural-reduction
 
 [原文](../phase-eleven/unit-distance/five-point-four-old-reduction.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-SIXTH-SELECTION
+
+For every rank, a prescribed selection of m penultimate-height columns has strictly interlacing stripped gamma once m is at least ceil((n-2)/6). For n at most 68 the two highest column heights may be mixed in arbitrary widths with arbitrary nonnegative selection-set weights.
+
+exact-Bernstein-positivity-and-signed-tail-bounds
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-sixth-selection.md)
