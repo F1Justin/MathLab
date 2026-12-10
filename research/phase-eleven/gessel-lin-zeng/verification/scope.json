@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "dacbb40f6c836d75acac385e3fc02ea1b2d5d74731ef7d8af5e2f0d91a6853d8",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "b262c0164afcb9d66947154e27910b08863d29e7ecb43c9acaa4bf714c84bc1c",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -69,7 +69,8 @@
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-leftmost-roots.md": "d8e5f70f22a810ed3054f27313d3ff5a5c7bbae69e68576a04ac02e9a0e2c052",
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-growing-left-roots.md": "09f47d96c77ebf586a87995695db47b0392d31814d3000d478d6f9324b3c1426",
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-square-root-left-roots.md": "c7dfaab49adb9e0a69fd11896b2a268ebe4992fce0b2cda8ae4a781fa98cb8e6",
-    "research/phase-eleven/gessel-lin-zeng/interior-deletion-critical-log-left-roots.md": "ba31349e85730614a095e839b1cfc46b6dfa435da1a2d09ce7ffa62d9e432178"
+    "research/phase-eleven/gessel-lin-zeng/interior-deletion-critical-log-left-roots.md": "ba31349e85730614a095e839b1cfc46b6dfa435da1a2d09ce7ffa62d9e432178",
+    "research/phase-eleven/gessel-lin-zeng/interior-deletion-square-root-transition.md": "deeec7f75c6de919056991c617dcdfafcdff9601e5c366aeccd43a4c427185b1"
   },
   "subsequent_scope": [
     {
@@ -247,6 +248,12 @@
       "base_commit": "36aef9df230fdf531db939190693db8c3cc21cf3",
       "claim": "For any fixed C and compact linear deletion-ratio interval, the first C sqrt(k) left-root gaps strictly interlace, preserve the sharp same-index displacement, and have an explicit o(1)-accurate reciprocal phase correction.",
       "verification": "Two complex Gamma exponents integrated separately with a controlled absolute-to-complex moment ratio. Analytic coefficient saddle, joint Gaussian sine amplitude, doubled centering of adjacent extraction, and uniform strip Rouché.",
+      "status": "proved"
+    },
+    {
+      "base_commit": "f381302ce03e33cf48bfa79d926dd044a8a2adb7",
+      "claim": "On compact interior deletion ratios a fixed left half-line contains a linear number of actual labelled, simple strictly interlacing roots. All sublinear left indices retain the sharp same-index gap constant.",
+      "verification": "Uniform three-variable complex saddle with exact Gamma/Stirling amplitude, an O(1/k) normalized error against the adjacent phase shift, and overlap with counted square-root-window zeros.",
       "status": "proved"
     }
   ]

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 791 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 792 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6613,3 +6613,13 @@ Without an effective modulus 243, a hypothetical distinct odd cover avoiding mul
 exact-root-relaxation-exhaustion-with-conditional-reserve
 
 [原文](../phase-eleven/erdos-selfridge/no45-eight-group-missing-243.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-LEFT-HALF-INTERVAL-LINEAR-INTERLACING
+
+Every compact interior deletion-ratio interval has a common fixed left half-line containing a linear number of simple strictly interlacing root gaps with their actual left-to-right indices. For every J=o(k) the same-index displacement still has the uniform asymptotic 1/(j a^2 f'(a)).
+
+uniform-three-variable-saddle-and-adjacent-phase-count
+
+[原文](../phase-eleven/gessel-lin-zeng/interior-deletion-left-half-interval.md)

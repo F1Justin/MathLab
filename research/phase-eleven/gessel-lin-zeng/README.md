@@ -170,3 +170,5 @@ python3 -B verify.py
 [临界对数窗的左端根差](interior-deletion-critical-log-left-roots.md)对固定删除比例紧区间证明，任意固定 \(C>0\) 下，前 \(C\sqrt{k}/\log k\) 个左端根隙严格交错。同序根差仍以 \(1/[j a^2f'(a)]\) 为一致主项。
 
 [平方根过渡区左端根](interior-deletion-square-root-transition.md)把线性删除比例的严格左端交错推进到前 \(C\sqrt{k}\) 个根隙，对任意固定 \(C\) 一致保留 \(1/[j a^2 f'(a)]\) 的锐根差，并给出倒数根坐标精确到 \(o(1)\) 的相位修正。
+
+[固定左半区间的线性规模交错](interior-deletion-left-half-interval.md)对任意紧内部删除比例给出一个统一固定负端半区间。该区间有 \(\Theta(k)\) 个简单根和严格同序逐隙交错，整个 \(j=o(k)\) 范围保留先前的锐根差常数。
