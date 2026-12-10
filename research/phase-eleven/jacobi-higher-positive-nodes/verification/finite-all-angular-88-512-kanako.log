@@ -1,0 +1,23 @@
+313cffac38d7b99f618393bc335340d0131412d3987c4ed54cf94587341b3b8e  finite-all-angular.cpp
+kanako_before {"available": 14941802496, "swap_free": 1277952, "memory_stall_10s": 0.0, "disk_free": 3096443277312}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+completed rank 100 nodes 608 height pairs 387114
+completed rank 125 nodes 2014 height pairs 4059692
+completed rank 150 nodes 3733 height pairs 13836064
+completed rank 175 nodes 5764 height pairs 32901792
+completed rank 200 nodes 8108 height pairs 65043764
+completed rank 225 nodes 10764 height pairs 114611392
+completed rank 250 nodes 13733 height pairs 186572714
+completed rank 275 nodes 17014 height pairs 286438492
+completed rank 300 nodes 20608 height pairs 420360414
+completed rank 325 nodes 24514 height pairs 595008092
+completed rank 350 nodes 28733 height pairs 817719364
+completed rank 375 nodes 33264 height pairs 1096320192
+completed rank 400 nodes 38108 height pairs 1439337064
+completed rank 425 nodes 43264 height pairs 1855749792
+completed rank 450 nodes 48733 height pairs 2355276014
+completed rank 475 nodes 54514 height pairs 2948046892
+completed rank 500 nodes 60608 height pairs 3644973714
+completed rank 512 nodes 63644 height pairs 4019785984
+range 88 512 mode all nodes 63644 height_pairs 4019785984 minimum 7280880/274877906944 at 512 256 3 87 3
+peak_bytes 120827904
