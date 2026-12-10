@@ -1,0 +1,18 @@
+fd20263622713900e52c4e99dc1ba460352208d49f198a9364a983303d247f87  research/phase-eleven/cayley/check_norm_one_rank_four.py
+6bfe3f92f48c5d2c3f5805bb30fef3df772fb6fb0fd0c4f88d4d7eeea4f1321f  research/phase-eleven/cayley/check_ternary_rank_three.py
+kanako_before {"available": 14833115136, "swap_free": 118784, "memory_stall_10s": 0.0, "disk_free": 3095897567232}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Completed 20 orbit representatives.
+Completed 40 orbit representatives.
+Completed 60 orbit representatives.
+Completed 80 orbit representatives.
+Completed 100 orbit representatives.
+Completed 120 orbit representatives.
+Completed 140 orbit representatives.
+Exact independence numbers by orbit: {9: 78, 10: 1, 11: 24, 12: 38, 13: 2}.
+Exact independence numbers by kernel: {9: 5481, 10: 84, 11: 1554, 12: 2226, 13: 63}.
+Extremizing kernel (0, 3, 6, 81, 84, 87, 162, 165, 168), independent set (0, 32, 34, 40, 44, 48, 51, 59, 61, 66, 69, 76, 80).
+Extremizing kernel (0, 30, 60, 82, 112, 142, 164, 194, 224), independent set (0, 36, 40, 44, 45, 50, 52, 63, 68, 70, 72, 76, 80).
+Checked the seven-colouring on all 810 quotient edges.
+Checked the lifted seven-colouring and the additive nine-colouring on all 10206 original edges.
+peak_bytes 31911936

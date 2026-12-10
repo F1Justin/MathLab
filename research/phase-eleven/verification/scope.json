@@ -14,9 +14,12 @@
     "research/phase-eleven/verification/cayley-two-dimensional-kanako.log": "299197602de72bf77e1baea43cef73553014e3fabc77aea6e10c4d232ce996a2",
     "research/phase-eleven/cayley/product-level-gap.md": "6059c418d0509279c710573a878594e6fe1a92badf880d5e931fbb880fa8832d",
     "research/phase-eleven/cayley/product-level-extremizers.md": "ca245971909c5d112762f701ee2dab5e531d9793749bf90cf97f6b8cce204a86",
-    "research/phase-eleven/cayley/ternary-rank-three.md": "21b90e05c0bf4696c027ca58767e13f9dff515da6cf84657bf49718da2f041c8",
+    "research/phase-eleven/cayley/ternary-rank-three.md": "06fcf44627014744e4fec11195301c0eb4025d3ef288086b37c25f72d4010702",
     "research/phase-eleven/cayley/check_ternary_rank_three.py": "6bfe3f92f48c5d2c3f5805bb30fef3df772fb6fb0fd0c4f88d4d7eeea4f1321f",
-    "research/phase-eleven/verification/cayley-ternary-and-trajectories-kanako.log": "13d22a4571002a6efd1597b732e6b9cd32706db23c4fdbfa8c74f0179892df6e"
+    "research/phase-eleven/verification/cayley-ternary-and-trajectories-kanako.log": "13d22a4571002a6efd1597b732e6b9cd32706db23c4fdbfa8c74f0179892df6e",
+    "research/phase-eleven/cayley/norm-one-rank-four.md": "db9e2baa52abce07693d770ee7f2c980d3dbf09610e123e72d7642d8462e382c",
+    "research/phase-eleven/cayley/check_norm_one_rank_four.py": "fd20263622713900e52c4e99dc1ba460352208d49f198a9364a983303d247f87",
+    "research/phase-eleven/verification/norm-one-rank-four-kanako.log": "61cf18f8f4077bd41fed0604bfcc59bca39afb23b372403ed603dd57c586ad0e"
   },
   "subsequent_scope": [
     {
@@ -72,6 +75,11 @@
       "base_commit": "4342c9b9af9d2886d90d4b8791a865450e77f5e1",
       "coverage": "三元三维无环 Cayley 图线性三染与锐利七色间隙；七边形模范数一图的精确谱和低秩加法商障碍",
       "kanako_receipt": "research/phase-eleven/verification/cayley-ternary-and-trajectories-kanako.log"
+    },
+    {
+      "base_commit": "d50ba5fdf393a24d5f3259bcbf26f90e7b835b69",
+      "coverage": "9408 个 81 点无环加法商，143 轨道的完整独立数分布；关于不超过 81 点商的锐利七色；原 729 点图显式七染和最优加法九染",
+      "kanako_receipt": "research/phase-eleven/verification/norm-one-rank-four-kanako.log"
     }
   ]
 }

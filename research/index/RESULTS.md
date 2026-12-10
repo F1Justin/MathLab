@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 645 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 647 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5203,3 +5203,21 @@ A finite abelian Cayley graph whose generator orders are 2, 3 or 4 admits a plan
 短环方向积分解析证明
 
 [原文](../phase-eleven/unit-distance/short-cycle-cayley-homomorphisms.md)
+
+## [MathLab 第十一期](../phase-eleven//README.md)
+
+### ML-CAYLEY-NORM729-RANK-FOUR-SHARP-INDEPENDENCE
+
+For the ternary heptagon norm-one Cayley graph, every loopless 81-point additive quotient has independence number at most thirteen, attained in exactly two of 143 rotation-Frobenius orbits. The full kernel census contains 9408 loopless quotients.
+
+完整精确整数证书
+
+[原文](../phase-eleven/cayley/norm-one-rank-four.md)
+
+### ML-CAYLEY-NORM729-RANK-FOUR-SHARP-SEVEN-AND-LINEAR-NINE
+
+The minimum ordinary chromatic number among the loopless additive quotients of the ternary heptagon norm-one graph of order at most 81 is exactly seven. An explicit seven-colouring pulls back to all 10206 edges of the original graph. Its additive chromatic number is exactly nine.
+
+解析下界与全部逐边取等证书
+
+[原文](../phase-eleven/cayley/norm-one-rank-four.md)
