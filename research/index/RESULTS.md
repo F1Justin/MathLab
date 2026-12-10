@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 677 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 678 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5499,3 +5499,13 @@ Any center outside M_3 with three or more M_2 contacts has a diametric pair if i
 证明稿
 
 [原文](../phase-eleven/unit-distance/outside-layer-contact-bound.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-DOUBLE-LONG-NODE-13
+
+The thirteenth positive Jacobi node has strict outward signs for every present mixed group of 1^p,2^q,H,K at all admissible ranks, heights and finite nonnegative column weights. Four interval certificates and exact integers provide the bridge to rank 544.
+
+精确复算
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/further-positive-nodes.md)

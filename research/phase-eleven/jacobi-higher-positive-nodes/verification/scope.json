@@ -111,7 +111,7 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md": "b985bbb2c432c8df4f6695cc8724d87258f0e81bf84fd49f678c71f00c9567dd",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_central_prefix_legendre.py": "a12368a4be6c82d864dd59c7ccaf4eee6c362549f0a618d57e97a8ef0b2e4426",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-prefix-legendre.log": "32b66b6cfe53002f785e1b01018ed4e3f13bad45a6dc8f224a2f682270133e86",
-    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "c66cce3d8c4b21ccee3435a8fec176e9559f2b3afe5cb9b644428c62ce5719d2",
+    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "8b0de18ae4c60c14a8a40493f2723e9bccbb21a1b8cbbb78ac42c1f974959e03",
     "research/phase-ten/schubert/finite-central-cutoff.md": "d1c053938ce5ba1a8630184507c50e5ec42eb61f81fa3fe790e24f6662eedb0d",
     "research/phase-ten/schubert/finite-central-convolution.md": "c9b6dfa4433c6df02d821b333bd967f5b19a73b7818ad32ea5ed4f078d3f65fe",
     "research/phase-ten/schubert/free-frequency-cutoff.md": "283909e23773e36b60b34130cdc77117959e23457175606c188235af33c1a881",
@@ -152,7 +152,15 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/large-rank-22-trillion.md": "b74261fae5c45a2b4d7637d3bcf664f1c625e3e44c53a24ec7f9bb5d861d4491",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_large_rank_cutoff.py": "1c8ad160bc0b815f86790d3394f641cbec43c10a38c27756abb07eda606bdace",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/large-rank-cutoff-kanako.log": "b0ad3537fbab1bc472147f904f2cd7a41b5f88ee4fa05d5e41889944b23872d6",
-    "research/phase-eleven/jacobi-higher-positive-nodes/verification/finite-all-angular-513-544-kanako.log": "f997599f2a24b0ad6ddc18105089aaf0f444094a28b6e58710c97027582f2a99"
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/finite-all-angular-513-544-kanako.log": "f997599f2a24b0ad6ddc18105089aaf0f444094a28b6e58710c97027582f2a99",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/further-positive-nodes.md": "e5dbf4bc6a2c535b61b4af1a4ff17fcdb9869fff479d2b4cedc49c906569c781",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_further_nodes.py": "a973f98d0b336177b7bccee1b24364b9159e8903cab1a11a2842f3ee9c8b6ab4",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/node-13-native-guard.log": "4ef56097051f3d488ba6a8fd129b63dd83b9c0db3a872d461ec1b9f477538a54",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/node-13-native-finite.log": "325cfdfd5bd0e5c27b5c5ba4beacc5fe06d929c0bd94e95a47af11b72bf2d5c2",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/node-13-native-mask-0.log": "a6a8403c0619107737450284702ead8af04d75147e4d5926b4673c2b676673d3",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/node-13-native-mask-1.log": "28d9c9b9276180f3d0d32427a8a37502d713234ed572cceac2b81eb243de9b9c",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/node-13-native-mask-2.log": "621018e4ef6e22a868e6e563805f6cafa4414eaf8666ec893b18c6f1a250b787",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/node-13-native-mask-3.log": "ad560bc2dac55db814d4d82049a8802259bc5cba269a993031c558ceaf421128"
   },
   "subsequent_scope": [
     {
@@ -606,6 +614,12 @@
       "tuples": 1139598672,
       "minimum": "6257065/2^38",
       "method": "integer Jacobi brackets and streaming height prefixes"
+    },
+    {
+      "base_commit": "5a1972c185941e9ce962c7715c4ed9372c1c10d6",
+      "node": "13th positive Jacobi node, all admissible ranks",
+      "weights": "arbitrary finite nonnegative",
+      "continuum": "4 masks, finite integer supplement ranks 545 to 640"
     }
   ]
 }

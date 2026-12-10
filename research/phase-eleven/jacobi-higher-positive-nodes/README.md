@@ -32,3 +32,5 @@
 更紧的 Jacobi–Bessel 加权误差证明显式全角度大秩界 \(n\ge2.25\cdot10^{13}\)，允许所有合法双长列高度和独立有限非负列权。对每行得到 \(n\) 个简单负根。 [证明](schubert/large-rank-22-trillion.md) · [精确复算](verification/large-rank-cutoff-kanako.log)
 
 The exact all-angle verification for \(1^p,2^q,H,K\) extends through rank 544. The new ranks 513–544 have strict signs in every physical mixed group at every positive Jacobi node. [Finite-rank proof](schubert/finite-all-angular.md#extension-through-rank-544) · [Guarded receipt](verification/finite-all-angular-513-544-kanako.log)
+
+双长列 \(1^p,2^q,H,K\) 的第十三个正 Jacobi 节点已全秩覆盖。任意合法双高与有限非负列权下，每个实际混合组都有严格外向符号。连续证书覆盖 \(n\ge641\)，整数续验覆盖 545–640，较低秩沿用全角度证书。 [第十三节点证明](schubert/further-positive-nodes.md#the-thirteenth-positive-node) · [运行记录](verification/node-13-native-guard.log)
