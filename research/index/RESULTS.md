@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 698 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 699 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5691,3 +5691,13 @@ The same connected graph family admits no spanning Type X supergraph of the same
 证明稿
 
 [原文](../phase-eleven/vizing/connected-fair-reception-separation.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UDG-EXTERIOR-DOUBLE-CONTACT-FIELD-CLASSIFICATION
+
+For the exact 1693-point seed, K outside M_3 has precisely 6368 points with two unit contacts and 14 points with three. Sixteen complete-splitting primes and exact trace inversion certify the census and all contact coordinates.
+
+精确复算
+
+[原文](../phase-eleven/unit-distance/double-contact-field-classification.md)

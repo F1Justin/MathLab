@@ -1,0 +1,23 @@
+kanako_before {"available": 14701592576, "swap_free": 106496, "memory_stall_10s": 0.0, "disk_free": 3095314436096}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Old pairs with known module intersection: 113912
+More than two apart by interval: 393038
+Non-square modulo 1009: 904898
+Non-square modulo 1051: 16423
+Non-square modulo 1093: 30
+Non-square modulo 1303: 733
+Non-square modulo 1429: 0
+Non-square modulo 1471: 0
+Non-square modulo 1597: 0
+Non-square modulo 1723: 0
+Non-square modulo 1933: 0
+Non-square modulo 2017: 0
+Non-square modulo 2143: 0
+Non-square modulo 2269: 0
+Non-square modulo 2311: 0
+Non-square modulo 2437: 0
+Non-square modulo 2521: 0
+Non-square modulo 2647: 0
+Pairs for exact power-basis reconstruction: 3244
+{"counts": {"secant_pairs_in_K": 3166, "tangent_pairs": 78}, "degree_distribution": {"2": 6368, "3": 14}, "reviewed_pairs": 3244}
+peak_bytes 89403392

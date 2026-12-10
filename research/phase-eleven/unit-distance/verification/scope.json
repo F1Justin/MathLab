@@ -225,7 +225,12 @@
     "research/phase-eleven/unit-distance/verification/reflection-proof-001-kanako.log": "d971918ffa258a5b872f50d702137ae5b5637d53efa222ddae8309734562288a",
     "research/phase-eleven/unit-distance/verification/reflection-proof-002-kanako.log": "975c2e68533948ced09607b30d1af83229c03e00ea31d1221859c7e3543d63d4",
     "research/phase-eleven/unit-distance/verification/reflection-proof-001-cadical195-kanako.log": "1a5954688b4c46fef878f18d514ba2bc5075bcf1e3354f674e19100c976c80cb",
-    "research/phase-eleven/unit-distance/verification/reflected-amalgam-colourings-final-kanako.log": "1b7ed8855becf58911d1c822a6865dac5f3e24d4cd286d006d3332246e16cdcf"
+    "research/phase-eleven/unit-distance/verification/reflected-amalgam-colourings-final-kanako.log": "1b7ed8855becf58911d1c822a6865dac5f3e24d4cd286d006d3332246e16cdcf",
+    "research/phase-eleven/unit-distance/double-contact-field-classification.md": "b56b30eef66451d4a238476ccdbf37d4632016cf7a15f98ee68f320c0ab99481",
+    "research/phase-eleven/unit-distance/planar-exterior/k-double-contact-sieve.cpp": "32fb8bee140014272601727b76ff050eed55a74b3073d904cacade6d3f5a5be4",
+    "research/phase-eleven/unit-distance/planar-exterior/verify-k-double-contacts.py": "4c78ab47c66b56964fb014c1be65c4c14ce4f30fd2e0f1342d7e34989bf63f7f",
+    "research/phase-eleven/unit-distance/verification/k-double-contacts.json.gz": "052a5648b7633291ccb7b4ffcab6b5c9c18d5a1e98a559d0d034a0e4789a2c99",
+    "research/phase-eleven/unit-distance/verification/k-double-contacts-kanako.log": "83f59d41e0f526e66ade352b989bfa601b2cc08f2106ea346c36f7f80f8b7742"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -670,6 +675,11 @@
       "candidates": "two high-overlap reflected amalgams of the fixed 1693-point seed",
       "verification": "independent full unit-edge reconstruction and explicit six-colour assignments",
       "proof_boundary": "5<=chi<=6, ordinary-five and equal-five undecided"
+    },
+    {
+      "base_commit": "b83475198accef4d2785ee6b82a0364b21510a6d",
+      "field": "all of K outside M3",
+      "contacts": "complete two-or-more old contact census for the fixed seed"
     }
   ]
 }
