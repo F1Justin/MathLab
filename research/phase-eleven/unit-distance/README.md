@@ -6,4 +6,6 @@
 
 六色候选在每个三角纤维方向的交互图都必须含平均度至少 $21/4$ 的子图。[纤维密度定理](fibre-density.md)
 
+535 点组合种子的七辐接口全部可五染扩张。增加跨边后，得到 1693 点拼接。复算确认它恰需五色，并已保留全部单位边与五染的独立核验入口。[构造与证书](finite-seed-amalgams.md)
+
 [逐项结果](verification/results.jsonl) · [整数局部证书](verification/unit-distance-exact.log)

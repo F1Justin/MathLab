@@ -1,0 +1,8 @@
+LCM 678322237217625: 176 trees, 23 fixed-branch checks, largest loss 264840097782211/265258827982665
+LCM 779517163049625: 27 trees, 4 fixed-branch checks, largest loss 1007490272021789/1017207397236030
+LCM 596101359979125: 27 trees, 5 fixed-branch checks, largest loss 38076028183379/38158348517289
+LCM 962932966120125: 176 trees, 19 fixed-branch checks, largest loss 5448345102521/5450338964070
+LCM 687809261514375: 176 trees, 2 fixed-branch checks, largest loss 611302423304/611968333977
+Support ending at 31: 27 trees, 9 fixed-branch checks, largest loss 16284613437293/16297033977378
+1094 maximal exponent vectors satisfying the divisibility condition
+If an odd distinct covering has LCM <= 1000000000000000, its LCM equals 504393458443875.

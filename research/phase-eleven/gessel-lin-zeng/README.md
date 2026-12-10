@@ -113,6 +113,10 @@ Ma–Wang 的备注 1 将 $A_{k,4}$ 的实根性归约为 $D_{3k-7}A_{k-1,4}\pre
 
 两端各有一条严格相邻交错对所有阶成立，交替位置的固定删法也保持严格交错。四删归纳所需的通用两步插入判据有锐利障碍。[全阶交错](adjacent-deletion-strips.md) · [算子界](four-deletion-induction-obstruction.md)
 
+保留三字母的下降多项式可写成四项普通 Stirling 对角乘积所生成的分子。[乘积公式](stirling-product-transform.md)
+
+固定保留数 $m$ 时，右端已有 $\lfloor\sqrt{k}/(100\sqrt{m+1})\rfloor$ 个严格交错间隙。保留三字母是其中一例。[右端交错定理](retained-boundary-interlacing.md)
+
 ## 复算
 
 用 Python 标准库运行下列命令，核验全部整数证书。

@@ -31,13 +31,15 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "a5825639df6d865606dda8969c61f38cef0c40dfb70528fe2120b881fa37ac1d",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "de9e893f8c5a49b910de6fd24fcd00a40df68582d6179d9ac05eb6e6ca318b82",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
     "research/phase-eleven/gessel-lin-zeng/four-deletion-explicit-weights.md": "fe75d130c9f1ba544413120b5d7d3550509bca06a8bf9e2367b7127ce0d288b1",
     "research/phase-eleven/gessel-lin-zeng/adjacent-deletion-strips.md": "a489883dbaa627ae7121d5f66679f7d88bccd08d33ac0cf810651dd4d6bd6b67",
-    "research/phase-eleven/gessel-lin-zeng/four-deletion-induction-obstruction.md": "34cc5d2b2cef785c64cd0213937b6b3e0115dbcc1a7005601ffc60167260b58b"
+    "research/phase-eleven/gessel-lin-zeng/four-deletion-induction-obstruction.md": "34cc5d2b2cef785c64cd0213937b6b3e0115dbcc1a7005601ffc60167260b58b",
+    "research/phase-eleven/gessel-lin-zeng/stirling-product-transform.md": "3fb7d9cc1df4c50f2d2c95e58cf22bc92515da7c46fcd44142fd6a1b361a7f6f",
+    "research/phase-eleven/gessel-lin-zeng/retained-boundary-interlacing.md": "eaf1db7b7ad927b5f694ea3da0acc9e95a85e3347cf158a0fdbe47f520626520"
   },
   "subsequent_scope": [
     {
@@ -63,6 +65,15 @@
       "base_commit": "c9fdaa403e88b31513909890f89b809280f8890a",
       "scope": "Two unconditional full-order equal-weight neighboring strips, interlacing for alternating deletion sets, and a sharp upper endpoint for two-step insertion comparison.",
       "analytic_examples": "The rational D_5 D_3 and D_4 D_3 comparison at -2/19 was checked by exact arithmetic."
+    },
+    {
+      "base_commit": "6641f8d1ce43552ec3e82f405737916b45da55d4",
+      "scope": "A uniform finite Stirling-product expansion for every retained count m.",
+      "exact_cross_check": "462 values from the original complete-homogeneous recurrence, n<=6 and k<=10."
+    },
+    {
+      "base_commit": "6641f8d1ce43552ec3e82f405737916b45da55d4",
+      "scope": "Unconditional rightmost interlacing for fixed kept letters m>=1 and exactly the stated square-root window for sufficiently large k."
     }
   ]
 }

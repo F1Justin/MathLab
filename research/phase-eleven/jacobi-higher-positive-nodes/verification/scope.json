@@ -1,0 +1,112 @@
+{
+  "canonical_research_period": 11,
+  "base_commit": "6641f8d1ce43552ec3e82f405737916b45da55d4",
+  "scope": "All ranks, all permitted two long heights and all finite nonnegative weights at the ninth positive Jacobi node.",
+  "continuum": [
+    {
+      "index": 9,
+      "mask": 0,
+      "angle_cap": "9/100",
+      "root_upper": "29046829/1000000",
+      "rank_floor": 323,
+      "leaves": 1580,
+      "strips": 20,
+      "minimum": [
+        9956287442,
+        106,
+        1
+      ],
+      "scale": 1125899906842624
+    },
+    {
+      "index": 9,
+      "mask": 1,
+      "angle_cap": "1/10",
+      "root_upper": "29046829/1000000",
+      "rank_floor": 291,
+      "leaves": 1580,
+      "strips": 20,
+      "minimum": [
+        39166120900927,
+        40,
+        19
+      ],
+      "scale": 1125899906842624
+    },
+    {
+      "index": 9,
+      "mask": 2,
+      "angle_cap": "1/10",
+      "root_upper": "29046829/1000000",
+      "rank_floor": 291,
+      "leaves": 1580,
+      "strips": 20,
+      "minimum": [
+        38820905930943,
+        40,
+        19
+      ],
+      "scale": 1125899906842624
+    },
+    {
+      "index": 9,
+      "mask": 3,
+      "angle_cap": "1/10",
+      "root_upper": "29046829/1000000",
+      "rank_floor": 291,
+      "leaves": 1580,
+      "strips": 20,
+      "minimum": [
+        38803262247778,
+        40,
+        19
+      ],
+      "scale": 1125899906842624
+    }
+  ],
+  "finite_rank": {
+    "index": 9,
+    "rank_range": [
+      88,
+      322
+    ],
+    "second_heights": "87..n-1",
+    "height_pairs": 4575450,
+    "denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376",
+    "least_numerators": [
+      [
+        153803422776288146979033744578455410651734942764113742316385399865501014742825190876512256,
+        322,
+        1,
+        87
+      ],
+      [
+        152117035523703116121898187056822198456213379172812529812005770901640546003518176777202862,
+        322,
+        2,
+        87
+      ],
+      [
+        152117035523703116121898187056822198456213379172812529812005770901640546003518176777202862,
+        322,
+        2,
+        87
+      ],
+      [
+        150135795875278279826519922591936572129911477690963090543636901783717429577927516892261394,
+        322,
+        3,
+        87
+      ]
+    ]
+  },
+  "source_dependencies": {
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md": "6f834f59c14dde21a7df717e2660030ec969779beecb34f02b60d5fb66d65331",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_higher_nodes.py": "19f67e7832c1c8ecb0b8e2d93d73f6a2a706bb015f81a26f43f058855254e137",
+    "research/phase-eleven/jacobi-first-cut-mean/schubert/check_refined_triangles.py": "c9a507fe6fd66afb4d04b62cb964f63f4534a9dc11bd05231d17034af85ad289",
+    "research/phase-eleven/jacobi-first-cut-normalization/schubert/check_normalized_triangle.py": "709e1a48cb58877633411880045377bbd146a6a36dc9f4be0fce7fb2fa21868a",
+    "research/phase-eleven/jacobi-first-cut-normalization/schubert/check_lower_ranks.py": "4d9e4413434b2371099010ceae4b2250d3464d4c1abff144f670187c9f3dc52d",
+    "research/phase-eleven/short-height-interlacing/schubert/double-through-86.md": "5b8efa5f7537347c150b4ed8b606a381159c8ed3ed05369b72f7ae2858f98394",
+    "research/phase-ten/schubert/true-third-wave.md": "59f6354a53f4bccb094f4a78a8cbdf9df50a7f8e44f6e40a98e37f9189dba6c1"
+  }
+}

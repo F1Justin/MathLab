@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 453 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 464 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -3778,3 +3778,102 @@ Ma–Wang 的四删等权充分比较在 k=10 成立，把左端等权和替换�
 用同类克隆收缩得到积图退缩。最优单因子支配通过把一份选中副本换成共有邻点来覆盖剩余副本，保证截断不改支配数。
 
 [原文](../phase-eleven/vizing/affine-onset.md)
+
+## [Schubert 第九个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-TWO-CUT-MEAN-EXTENDED-C39-INTERPOLATION
+
+双长列的归一化首切差商证书可在 13≤c<39 保持使用 1.1×10⁻⁶ 统一插值附加误差，仍用首列均值的四次角度额度。
+
+提高 Bessel 多项式到 224 次并在扩大插值域上逐项界定终点、角度、首列和采样误差。
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md)
+
+### ML-SCHUBERT-NINTH-JACOBI-NODE-ALL-RANKS
+
+对每个第九正 Jacobi 节点存在的秩 n、所有 3≤H≤K<n 及任意有限非负列权，1^p,2^q,H,K 的各有效混合组在该节点均有严格外向符号。
+
+四个定向 Bernstein 证书、整数 Jacobi 有限区间及有界高度定理。
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md)
+
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ODD-COVER-TERNARY-BRANCH-CONVEX-LOWER-BOUND
+
+先把纯 3 幂的同余类取成不交，按真实三进首枝分别进行凸比较，可排除最小公倍数小于 226107412405875 的所有奇数互异覆盖；结合九素因子定理时，该下界提高至 473824157932125。
+
+对每一深度的权重分枝做有限凸极值，逐树形和逐极大指数向量进行整数核验。
+
+[原文](../phase-eleven/erdos-selfridge/three-adic-branches.md)
+
+### ML-ODD-COVER-LCM-504393458443875
+
+任何模数互异、全奇且大于 1 的有限覆盖系统的最小公倍数至少为 504393458443875。
+
+把部分同余类的真实三进分枝固定在状态期望之外，复核 9094 个极大指数向量及四组例外树形。
+
+[原文](../phase-eleven/erdos-selfridge/anchored-frontier.md)
+
+### ML-ODD-COVER-BOUNDED-LCM-DIVISIBLE-99225
+
+任意奇数互异覆盖的最小公倍数 Q 若满足 Q≤10¹⁵，则 99225∣Q。
+
+按 3、5、7 的缺失和低指数情形分别压缩素数，在六组范围内核对受限极大向量的精确比较损失。
+
+[原文](../phase-eleven/erdos-selfridge/bounded-divisibility.md)
+
+### ML-ODD-COVER-BOUNDED-LCM-DIVISIBLE-1488375
+
+任意奇数互异覆盖的最小公倍数 Q 若满足 Q≤10¹⁵，则 1488375∣Q。
+
+在已证的三素数指数约束之上继续排除 v₃=4 与 v₅=2，使用普通判据和四个例外轮廓的分枝比较。
+
+[原文](../phase-eleven/erdos-selfridge/stronger-divisibility.md)
+
+### ML-ODD-COVER-ONLY-LCM-504393458443875-BELOW-1E15
+
+如存在 Q≤10¹⁵ 的奇数互异覆盖，其最小公倍数必为唯一数值 504393458443875，素因子和指数分别为 (3,5,7,11,13,17,19,23,29) 和 (5,3,2,2,1,1,1,1,1)。
+
+使用两道精确整除，再检查 1094 个极大向量、五组例外树形、唯一向量的严格前驱，以及末素数替换为 31 的最小非规范支持。
+
+[原文](../phase-eleven/erdos-selfridge/single-candidate.md)
+
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-RETAINED-LETTERS-STIRLING-PRODUCT-FORMULA
+
+保留 m 个带横线字母的 Jacobi–Stirling 对角系数为 m+1 项普通第二类 Stirling 对角乘积的显式交替和，任意 n≥0、0≤m≤k 成立。
+
+在普通 Stirling 对角生成式的两个根上作对称乘积，按幂和的二项式递推抽取系数。
+
+[原文](../phase-eleven/gessel-lin-zeng/stirling-product-transform.md)
+
+### ML-GLZ-FIXED-RETAINED-LETTERS-SQUARE-ROOT-EDGE
+
+固定 m≥1，k 充分大时，保留 m 字母的 Aₖ,ₖ₋ₘ 最靠近原点的 J+1 个根为简单负根，Eₖ₊ₘ₋₁ 的前 J 个负根逐隙严格夹入，其中 J=⌊√k/(100√(m+1))⌋。
+
+用独立几何重数得到统一系数误差，Rouché 定理定位两组根，在 Eulerian 根处消去第一主项并精确定号。
+
+[原文](../phase-eleven/gessel-lin-zeng/retained-boundary-interlacing.md)
+
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-535-SEED-FLEXIBLE-INTERFACE
+
+由三个公开五色单位距离种子产生的 535 点诱导图恰需五色。每对非邻接点的同色与异色均可由五染实现，中心七辐点的全部四标签划分均可扩张为全图五染。
+
+以 Phi₄₂ 上的整数运算重建 2756 条边，核对覆盖非边的 70 份证书和 715 份接口配色。
+
+[原文](../phase-eleven/unit-distance/finite-seed-amalgams.md)
+
+### ML-UNIT-DISTANCE-1693-POINT-EXACT-FIVE-COLOURING
+
+由三个公开种子及三个平移旋转副本构成的明确坐标集有 1693 点、10182 条单位边，且恰需五色。
+
+对五染 CNF 用已有邻近候选进行软相位初始化，得到五染模型后独立重建并逐边复核。下界由已证五色的 G449 子图给出。
+
+[原文](../phase-eleven/unit-distance/finite-seed-amalgams.md)

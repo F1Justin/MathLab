@@ -1,0 +1,16 @@
+rank  1:    1 profiles
+rank  2:   19 profiles
+rank  3:  145 profiles
+rank  4:  539 profiles
+rank  5: 1254 profiles
+rank  6: 1852 profiles
+rank  7: 1871 profiles
+rank  8: 1240 profiles
+LCM 168131152814625: 6 tree shapes, largest verified loss 942426158153/942504030468
+LCM 320977655373375: 27 tree shapes, largest verified loss 305978113345/306114928119
+rank  9:  674 profiles
+rank 10:  185 profiles
+rank 11:   24 profiles
+rank 12:    1 profiles
+Self-contained: any odd distinct covering has LCM >= 226107412405875.
+Using the rank-nine theorem: any odd distinct covering has LCM >= 473824157932125.

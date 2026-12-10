@@ -1,0 +1,42 @@
+{
+  "input": {
+    "clauses": 69536,
+    "dimacs_sha256": "2370f77cc20d47c4595bfb9e6606db4c6cdcfb5297a1c0b8156852fd28fdd2e1",
+    "points": 1693,
+    "unit_edges": 10182,
+    "variables": 8465
+  },
+  "machine": "Kanako Linux x86-64 CPython 3.13.5",
+  "phase_initialization": {
+    "file": "seed-1693-phases.txt",
+    "hard_assumptions": [],
+    "sha256": "3e2cfab75f2528ddf53f8883bef4fbdd8fb1f3c03e1941a5c8fcf73e1ebff6d0",
+    "shared_verified_vertices": 1336,
+    "soft_phase_only": true,
+    "source": 1684
+  },
+  "result": {
+    "conflicts": 652,
+    "decisions": 3805,
+    "independently_verified_unit_edges": 10182,
+    "positive_color_labels_sha256": "c8817c3ff524478d009209fb54bc2e8acdc02f5ba515071d971d91f9d455d567",
+    "propagations": 291416,
+    "raw_log": "seed-1693-cadical300.log",
+    "raw_log_sha256": "67c5666c0231da6455dd8e48b1fbbe241b812044d433e450ae68be8ff0969fcf",
+    "remote_driver_exit_code": 0,
+    "resource_peak_bytes": 43556864,
+    "restarts": 9,
+    "solver_seconds": 0.071,
+    "status": "SATISFIABLE"
+  },
+  "solver": {
+    "conflict_chunk": 50000,
+    "distribution": "python-sat 1.9.dev27",
+    "driver_sha256": "253e14e05ff1243c049b27247a23eede1e9b2cc031a6aff8419675dd9b1ee3e5",
+    "hard_timeout_seconds": 300,
+    "name": "CaDiCaL 3.0.0",
+    "seconds_limit": 285,
+    "seed": 20261210,
+    "wheel_sha256": "512328075a11bbc2d4d4b6240f6e0137e254d76545e53197835f1833b1903824"
+  }
+}

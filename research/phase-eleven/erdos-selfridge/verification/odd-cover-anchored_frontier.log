@@ -1,0 +1,18 @@
+rank  1:    1 profiles
+rank  2:   20 profiles
+rank  3:  154 profiles
+rank  4:  585 profiles
+rank  5: 1411 profiles
+rank  6: 2156 profiles
+rank  7: 2277 profiles
+LCM 226107412405875: fixed branches, 27 tree shapes, largest loss 20645582161459/20932390843650
+rank  8: 1584 profiles
+LCM 168131152814625: separate branches, 6 tree shapes, largest loss 942426158153/942504030468
+LCM 320977655373375: separate branches, 27 tree shapes, largest loss 305978113345/306114928119
+rank  9:  689 profiles
+LCM 473824157932125: fixed branches, 6 tree shapes, largest loss 2349483374351/2360871152640
+rank 10:  191 profiles
+rank 11:   25 profiles
+rank 12:    1 profiles
+9094 maximal profiles checked
+Self-contained: any odd distinct covering has LCM >= 504393458443875.
