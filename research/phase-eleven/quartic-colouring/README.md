@@ -29,3 +29,5 @@
 Eulerian 矩阵平方及 Erdős 多活动平台最小重叠沿用[上一期的证书与边界](../README.md)。本期证明和回执均为本地研究稿，外部审查尚未进行。
 
 [逐项证据](verification/results.jsonl) · [运行回执](verification) · [文件摘要](verification/SHA256SUMS)
+
+无共同零点且各铅笔成员都有零点的仿射二次对，在任意奇有限域恰有五个共同本质变量的锐上界。取等只有一个仿射与铅笔等价类。对应的四次范数不可约且无零，可由五次染色的中心差分精确实现。四次范数局部判定由十四变量收紧到五变量，实际只需检查至多 \(q^3\) 个一元纤维。 [锐界和等号分类](cayley/sharp-five-form-quadratic-pencils.md)

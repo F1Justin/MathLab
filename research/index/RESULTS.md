@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 678 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 680 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5509,3 +5509,21 @@ The thirteenth positive Jacobi node has strict outward signs for every present m
 精确复算
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/further-positive-nodes.md)
+
+## [四次 Cayley 染色与全秩高度证书](../phase-eleven/quartic-colouring/README.md)
+
+### ML-CAYLEY-QUADRATIC-PENCIL-FIVE-BOUND
+
+A pair of affine quadratics over any odd finite field with no common zero and no zero-free pencil member has joint essential dimension at most five. This is sharp and the five-variable case is unique up to affine coordinates and pencil basis change, after discarding unused coordinates.
+
+证明稿
+
+[原文](../phase-eleven/quartic-colouring/cayley/sharp-five-form-quadratic-pencils.md)
+
+### ML-CAYLEY-QUINTIC-IRREDUCIBLE-FIVE-VARIABLE-DIFFERENCE
+
+Over every odd finite field, the sharp pencil gives a five-essential-variable irreducible zero-free quartic norm realized as the centered difference of a quintic polynomial.
+
+证明稿
+
+[原文](../phase-eleven/quartic-colouring/cayley/sharp-five-form-quadratic-pencils.md)

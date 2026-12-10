@@ -16,5 +16,17 @@
   "runner_capped_round_limits": 1,
   "archived_source_commit": "a18de13683419616201e71e167082688a463d2b1",
   "canonical_research_period": 11,
-  "archived_research_path": "research/phase-twelve"
+  "archived_research_path": "research/phase-twelve",
+  "source_dependencies": {
+    "research/phase-eleven/quartic-colouring/cayley/sharp-five-form-quadratic-pencils.md": "e921bbf15f4823d12a000f976e006e391a792df4f145dba21bf2477210862924",
+    "research/phase-eleven/quartic-colouring/cayley/higher-differences.md": "b238c930b9248ccf8fbeb182a0950f1c05f3efe6f4e12786117b4020e652977a"
+  },
+  "subsequent_scope": [
+    {
+      "base_commit": "5491b1bfede3e77e6d1bb78957319c87fba13446",
+      "fields": "all odd finite fields",
+      "degree": "affine quadratic pencils, irreducible quartic norms and genuine quintic differences",
+      "proof": "character sum rank reduction, affine spans, elementary isotropic line elimination"
+    }
+  ]
 }
