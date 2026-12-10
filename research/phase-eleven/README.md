@@ -46,6 +46,8 @@
 
 在外侧角区 \(r\ge63/64\)，频率门槛降至 \(n\sin\theta\ge900\)，从右数第 289 个及其后的正节点对所有合法双长列高度闭合。反射半区 \(K>n/2\) 在整个 \(r\ge1/2\) 角区也满足同一频率界。 [外侧节点与反射半区](jacobi-higher-positive-nodes/schubert/outer-node-index.md)
 
+双长列全部合法高度在 \(n\ge2.25\cdot10^{13}\) 时都有 \(n\) 个简单负根，允许任意独立有限非负列权。更紧的 Bessel 转移将此前无高度限制的秩门槛 \(4\cdot10^{22}\) 压低了九个数量级。 [全角度大秩定理](jacobi-higher-positive-nodes/schubert/large-rank-22-trillion.md)
+
 任意底板及其相邻行扩张，在每部分统一加足够多的单位权全高列后严格交错。所需宽度只依赖秩，旧列可以带任意非负权。固定原底板时，最靠近零的根有锐利首项 \(-(m-1)!q^{-(m-1)}\)。一般双长列及无宽度条件的相邻行交错仍开放。[宽板相邻行](schubert/wide-row-interlacing.md)
 
 ## Gamma 集合划分

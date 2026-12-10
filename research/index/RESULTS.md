@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 637 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 638 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5131,3 +5131,13 @@ Every pair of old vertices at Euclidean distance two in any at-most-three-point 
 证明稿与精确证书
 
 [原文](../phase-eleven/unit-distance/disconnected-triple-terminals.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-DOUBLE-UNRESTRICTED-LARGE-RANK-22-TRILLION
+
+Every two-long-column board of rank n >= 22500000000000 with arbitrary legal heights and independent finite nonnegative weights has n simple negative Z-roots. Sharpened weighted Jacobi–Bessel transfer and the uniform outer-node bound reduce the previous unrestricted-height rank threshold of 4*10^22.
+
+证明稿与精确证书
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/large-rank-22-trillion.md)

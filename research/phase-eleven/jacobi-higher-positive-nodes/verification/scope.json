@@ -111,7 +111,7 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md": "b985bbb2c432c8df4f6695cc8724d87258f0e81bf84fd49f678c71f00c9567dd",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_central_prefix_legendre.py": "a12368a4be6c82d864dd59c7ccaf4eee6c362549f0a618d57e97a8ef0b2e4426",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-prefix-legendre.log": "32b66b6cfe53002f785e1b01018ed4e3f13bad45a6dc8f224a2f682270133e86",
-    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "4853b8c6d0a756d90936adc623ab358eb05673b12088c5bb11d77455d67789ec",
+    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "183c15807e8f0b0c292a75c07704d99a5cacd87b1e9c15754d3e323b375193ad",
     "research/phase-ten/schubert/finite-central-cutoff.md": "d1c053938ce5ba1a8630184507c50e5ec42eb61f81fa3fe790e24f6662eedb0d",
     "research/phase-ten/schubert/finite-central-convolution.md": "c9b6dfa4433c6df02d821b333bd967f5b19a73b7818ad32ea5ed4f078d3f65fe",
     "research/phase-ten/schubert/free-frequency-cutoff.md": "283909e23773e36b60b34130cdc77117959e23457175606c188235af33c1a881",
@@ -148,7 +148,10 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/large-node-index-kanako.log": "3568f6af9ee39d1922b8717a843ffb665e07af100d7b7f619119bcac4c81ad01",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/outer-node-index.md": "5703c0cd5ac95da287b23b2c46bb8c8590821de6d828418744b93f344e78d671",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_outer_node_index.py": "32bd1627c304d5acf4beeb1462895cdc3d0f71b462809fa2f73957224fa17722",
-    "research/phase-eleven/jacobi-higher-positive-nodes/verification/outer-node-index-kanako.log": "51ac1cf8b5ca7aa945687c66dce4344e48faa0a38ee4fa25e339ece4ac8294e2"
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/outer-node-index-kanako.log": "51ac1cf8b5ca7aa945687c66dce4344e48faa0a38ee4fa25e339ece4ac8294e2",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/large-rank-22-trillion.md": "b74261fae5c45a2b4d7637d3bcf664f1c625e3e44c53a24ec7f9bb5d861d4491",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_large_rank_cutoff.py": "1c8ad160bc0b815f86790d3394f641cbec43c10a38c27756abb07eda606bdace",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/large-rank-cutoff-kanako.log": "b0ad3537fbab1bc472147f904f2cd7a41b5f88ee4fa05d5e41889944b23872d6"
   },
   "subsequent_scope": [
     {
@@ -586,6 +589,11 @@
       "base_commit": "0e82cb62c50c790875ad12d4f811b820e46eb076",
       "coverage": "所有 n sin(theta) >= 900 且 r>=63/64 的实际正 Jacobi 节点、任意双长列高度和有限非负权；同阈值下 r>=1/2 的反射高度也闭合",
       "kanako_receipt": "research/phase-eleven/jacobi-higher-positive-nodes/verification/outer-node-index-kanako.log"
+    },
+    {
+      "base_commit": "237cca323a55b333f23c8bb8bb3d4010921320c2",
+      "coverage": "所有 n≥22500000000000 的双长列所有高度与非负权，全部角区和整个 Z 行；复用 13–50 节点精确 Bessel 余量",
+      "kanako_receipt": "research/phase-eleven/jacobi-higher-positive-nodes/verification/large-rank-cutoff-kanako.log"
     }
   ]
 }

@@ -1,0 +1,7 @@
+1c8ad160bc0b815f86790d3394f641cbec43c10a38c27756abb07eda606bdace  check_large_rank_cutoff.py
+777fa83c2025d0befe61493bfa7f1e3793cedf60c20e4edeb0b0869ee570251b  research/phase-ten/verification/all-bessel-triangles.json
+kanako_before {"available": 14648061952, "swap_free": 106496, "memory_stall_10s": 0.0, "disk_free": 3095910301696}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Archived margins per Y or XY, nodes 13–50: 1033439/508550971392 1033439/2034203885568 260089/662175744
+Every positive node is covered at each rank from 22,500,000,000,000.
+peak_bytes 13398016
