@@ -127,7 +127,10 @@
     "research/phase-eleven/unit-distance/verification/moser-sector-anchors-kanako.log": "2aef3a49254b95b6de2db31e6924fb1b072e5a162564e773ed77918f93887e96",
     "research/phase-eleven/unit-distance/reduced-terminal-distances.md": "ae06a3cef379937f4464df6cf9ba3e8abb53c0583387c91766240e55a89badfb",
     "research/phase-eleven/unit-distance/verify-reduced-terminal-distances.py": "8329723aaac38ff414ab1f0c1b619c9d5a5341c1a7fd06e69d48236562be849c",
-    "research/phase-eleven/unit-distance/verification/reduced-terminal-distances-kanako.log": "7f51159990e02796e9d874b1093be1bfa6482b43e68c791d1f94a4ab157cea01"
+    "research/phase-eleven/unit-distance/verification/reduced-terminal-distances-kanako.log": "7f51159990e02796e9d874b1093be1bfa6482b43e68c791d1f94a4ab157cea01",
+    "research/phase-eleven/unit-distance/new-endpoint-inequality.md": "b46a53f057b3cca4de8b06b1754baeaf2917d74e8f78c8f2cd004580f9542d69",
+    "research/phase-eleven/unit-distance/verify-new-endpoint-inequality.py": "0f4cdbc1eb3258613f5c8c0b2155cccbe035ea7e55b438625e48ddd4f5749d02",
+    "research/phase-eleven/unit-distance/verification/new-endpoint-inequality-kanako.log": "717db1044e01401619f5b9f56b525a27f5c827e38fd1dfe02bd47e3b10fc7734"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -452,6 +455,12 @@
       "scope": "The 21 mixed squared distances in all localized two-point extensions, and the resulting elimination of the higher-denominator branch of the three-point distance-two terminal problem.",
       "receipt": "reduced-terminal-distances-kanako.log",
       "method": "Prime ideal valuation displacements and 699 proper colourings, checked in the Kanako serial guard."
+    },
+    {
+      "base_commit": "a04a0258b435b65fdf49d9ef0e408fb156c6aa81",
+      "scope": "Unequal colourability at arbitrary distances for any pair including a newly added point in a localized extension by at most two points.",
+      "receipt": "new-endpoint-inequality-kanako.log",
+      "method": "Exact unit neighbours and projections of 699 witnessed five-colourings."
     }
   ]
 }

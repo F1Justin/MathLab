@@ -37,3 +37,5 @@
 已把三环 Moser 名单步骤化为 20 点装置。13 个单位圆端点的五标签预染恰有 640 种不可延拓，且可完整刻画。普通五染仍须由额外单位边强迫出现这种预染。 [坐标和完整名单判据](moser-sector-anchors.md) · [整数区间复算](verification/moser-sector-anchors-kanako.log)
 
 此前三点扩张归约到的 21 个平方距离全部通过。1693 点拼接任意加至多两点后，这些距离的指定端点可以异色。于是只需在第三分母层内寻找至多三点的长度二组件。 [证明](reduced-terminal-distances.md) · [精确复验](verification/reduced-terminal-distances-kanako.log)
+
+1693 点拼接的任意至多两点扩张中，只要指定点对包含新点，就存在使它异色的五染，端点距离任意。 [证明](new-endpoint-inequality.md) · [精确复验](verification/new-endpoint-inequality-kanako.log)

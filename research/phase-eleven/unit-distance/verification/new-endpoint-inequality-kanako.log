@@ -1,0 +1,8 @@
+kanako_before {"available": 16218697728, "swap_free": 45056, "memory_stall_10s": 0.0, "disk_free": 3096191197184}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+0f4cdbc1eb3258613f5c8c0b2155cccbe035ea7e55b438625e48ddd4f5749d02  research/phase-eleven/unit-distance/verify-new-endpoint-inequality.py
+17 out of 5426 positions require a restrictive partner check.
+Verified the 676 restrictive nonadjacent pairs as double-new endpoints and against all old endpoints.
+Verified all old endpoints for the 14 restrictive adjacent pairs.
+Finished in 2.42s.
+peak_bytes 167530496
