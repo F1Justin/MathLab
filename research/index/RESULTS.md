@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 469 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 476 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -3924,3 +3924,67 @@ CRT 分解成模二与模三角色，以 29 个二元角色轨道为代表，精
 用第五码位约化去除平移重复，整数枚举所有 M₂ 单位步。以相邻层相容性形成精确状态图，并给出置换商中的周期抬升。
 
 [原文](../phase-eleven/unit-distance/line-strip.md)
+
+## [Schubert 第九、第十个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-TENTH-JACOBI-NODE-ALL-RANKS
+
+对第十个正 Jacobi 节点存在的每个秩 n，双长列 1^p,2^q,H,K 的有效混合组在所有 3≤H≤K<n 和任意有限非负权下具有严格外向符号。
+
+四掩码方向 Bernstein 检查与 88 至 402 的整数有限秩补齐，较小高度由已有全秩证书覆盖。
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md)
+
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ODD-COVER-SMOOTH-FOUR-PRIME-MULTIPLICITY
+
+任意奇数互异覆盖中，至少含四种素因子的模数，在最大素因子阈值 10⁶、10⁷、10⁸、10⁹ 下分别至少有 1、10、12、13 个，按素因子集合去重至少有 1、4、5、5 种。
+
+对 Schroeder 的小素数扭曲证书保留两个不同的早晚参数，精确估计移去多素因子类后剩余的概率，再用严格权重排序逼出数量。
+
+[原文](../phase-eleven/erdos-selfridge/smooth-support.md)
+
+### ML-ODD-COVER-AT-LEAST-THREE-NINE-MULTIPLES
+
+任意奇数互异覆盖至少有三个不同模数被 9 整除。
+
+将低深度同余类扩至保持互异的新模数，留下一个见证纤维。该纤维最深的三进叶子须有完整的三个同胞。
+
+[原文](../phase-eleven/erdos-selfridge/sibling-fibres.md)
+
+### ML-ODD-COVER-AT-LEAST-NINE-FIVE-MULTIPLES
+
+任意奇数互异覆盖至少有九个不同模数被 5 整除。
+
+把至多八个含 5 类分到五进首位。利用原文的概率余量和余因子权重，逐一排除各组并集覆盖剩余点集。
+
+[原文](../phase-eleven/erdos-selfridge/nine-multiples-of-five.md)
+
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-FIXED-RETAINED-BULK-THROUGH-SIX
+
+对固定 1≤m≤6 和任意固定负实紧区间，k 充分大时，Eₖ₊ₘ₋₁ 的区间内每对相邻根之间恰有 Aₖ,ₖ₋ₘ 一个简单负根。
+
+Lambert W 共轭双奇点决定交错相位。用两个解析端区和 3068 个有理网格证明 6(ψ−θ)<θ。
+
+[原文](../phase-eleven/gessel-lin-zeng/retained-six-phase.md)
+
+### ML-GLZ-FIXED-EULER-COMPARATOR-FAILS-FROM-SEVEN
+
+对每个固定 m≥7 且充分大的 k，第二阶 Eulerian 多项式 Eₖ₊ₘ₋₁ 与 Aₖ,ₖ₋ₘ 的全局严格交错失败。
+
+在 x=−1/2 处证明相位差为负，靠近零处为正，再在相位为负的固定区间验证比较根上的反向导数符号。
+
+[原文](../phase-eleven/gessel-lin-zeng/retained-comparator-obstruction.md)
+
+### ML-GLZ-FIXED-RETAINED-THETA-LOG-ENDPOINT-BAND
+
+固定 m≥1 和任意 D>π²，当 k 充分大，令 J=⌊√(k log k/D)⌋，Eₖ₊ₘ₋₁ 的前 J 个负根严格夹在 Aₖ,ₖ₋ₘ 最靠近原点的前 J+1 个简单负根中。
+
+从有限尺度的系数重数展开得到一致 Jacobi 三重积剖面。利用三重积分解给零点附近导数的相对误差，再经 Rouché 标记根序号及逐隙定号。
+
+[原文](../phase-eleven/gessel-lin-zeng/retained-theta-log-constant.md)

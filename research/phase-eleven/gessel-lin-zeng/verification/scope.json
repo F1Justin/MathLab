@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "a6064195ec659d05978da3feee38bfc51cbcb5c7ce841d3501738f0d388abf91",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "e07356ec520e473cd5c658e982267e361ad86fdf43d4514225ab1523392460b1",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -40,7 +40,14 @@
     "research/phase-eleven/gessel-lin-zeng/four-deletion-induction-obstruction.md": "34cc5d2b2cef785c64cd0213937b6b3e0115dbcc1a7005601ffc60167260b58b",
     "research/phase-eleven/gessel-lin-zeng/stirling-product-transform.md": "3fb7d9cc1df4c50f2d2c95e58cf22bc92515da7c46fcd44142fd6a1b361a7f6f",
     "research/phase-eleven/gessel-lin-zeng/retained-boundary-interlacing.md": "eaf1db7b7ad927b5f694ea3da0acc9e95a85e3347cf158a0fdbe47f520626520",
-    "research/phase-eleven/gessel-lin-zeng/retained-left-root-gap.md": "f82c6da84a6bdb75f173d07cc60b8dff8762730cc1cacae8fa106214cc908939"
+    "research/phase-eleven/gessel-lin-zeng/retained-left-root-gap.md": "f82c6da84a6bdb75f173d07cc60b8dff8762730cc1cacae8fa106214cc908939",
+    "research/phase-eleven/gessel-lin-zeng/retained-bulk-interlacing.md": "030e31ac4b865c14d456ba4d4cb53c173bcb66eaf011fdb40f0f12a22d1ccf56",
+    "research/phase-eleven/gessel-lin-zeng/retained-comparator-obstruction.md": "bb216ffb40ca99eb89ed85fdc0f9ac3853c1c00855410bb72fe985813eae2413",
+    "research/phase-eleven/gessel-lin-zeng/retained-theta-transition.md": "6c8e2ac7be9b5006baf0c0d2fd0f00b31b2518d49ad88f15fc2526e2fe6e3188",
+    "research/phase-eleven/gessel-lin-zeng/retained-theta-log-band.md": "8546829c300f1880a653c3e0d04f8f082225a7b2ca4ab286489b07f09a0c353f",
+    "research/phase-eleven/gessel-lin-zeng/retained-theta-log-constant.md": "7437d577b143640e1918ba8a79d3d22ffe6d620bbdb37638fc44222fe536d172",
+    "research/phase-eleven/gessel-lin-zeng/retained-six-phase.md": "6963b36f2559815e1e2f445968a7284c4b3ceacafeef6872b473c13f399989da",
+    "research/phase-eleven/gessel-lin-zeng/verify_six_phase.py": "850e6ddcb7c26f358649c59be289b6d284298f8c9435bbafd7fe069f4cca61a5"
   },
   "subsequent_scope": [
     {
@@ -80,6 +87,15 @@
       "base_commit": "fbe0dd45176af064c5e11adfbbe5529fb79035bb",
       "scope": "Fixed m>=0 and fixed left-end root index j>=1. First-order original-coordinate expansion and limit relative to the second-order Eulerian comparator.",
       "analytic_validation": "Reciprocal generating function traced to Proposition 8 of the original Jacobi–Stirling paper. Independent coefficient and tail calculations checked as part of the proof review."
+    },
+    {
+      "base_commit": "67d98f1f227bb196c78c3de22e824f26c9d2e4ea",
+      "scope": "Fixed negative intervals for retained counts up to six, an asymptotic comparator obstruction from seven, and the growing endpoint band for fixed retained counts.",
+      "bulk_retained_maximum": 6,
+      "comparator_failure_from": 7,
+      "phase_intervals": 3068,
+      "phase_minimum_lower": "9356236421/2^40",
+      "right_end_band": "floor(sqrt(k log k / D)) for any fixed D > pi^2"
     }
   ]
 }

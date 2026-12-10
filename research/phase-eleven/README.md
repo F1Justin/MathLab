@@ -19,7 +19,7 @@
 - [WT 正概率平滑与连续跑者目录](wt-positive-smoothing/README.md)
 - [Jacobi 混合和的首列归一化](jacobi-first-cut-normalization/README.md)
 - [Schubert 第七、第八正 Jacobi 节点](jacobi-first-cut-mean/README.md)
-- [Schubert 第九正 Jacobi 节点](jacobi-higher-positive-nodes/README.md)
+- [Schubert 第九、第十正 Jacobi 节点](jacobi-higher-positive-nodes/README.md)
 - [Erdős–Selfridge 奇数覆盖的最小公倍数下界](erdos-selfridge/README.md)
 - [反射七边形模的单位距离提升](unit-distance/README.md)
 - [复制独立点后的笛卡尔积支配数](vizing/README.md)

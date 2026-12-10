@@ -1,0 +1,5 @@
+P+ <= 10^6: reserve > 0.0036
+P+ <= 10^7: reserve > 0.0503, at least 10 moduli and 4 radicals
+P+ <= 10^8: reserve > 0.0596, at least 12 moduli and 5 radicals
+P+ <= 10^9: reserve > 0.06217, at least 13 moduli and 5 radicals
+Unrestricted P+: reserve > 0.062924, at least 13 moduli and 5 radicals

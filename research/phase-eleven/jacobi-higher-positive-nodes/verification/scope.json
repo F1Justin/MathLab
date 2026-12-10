@@ -101,12 +101,116 @@
     ]
   },
   "source_dependencies": {
-    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md": "6f834f59c14dde21a7df717e2660030ec969779beecb34f02b60d5fb66d65331",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md": "434c8cc4c79968d208d8334f25ec40f9fce002ee17bea1ca21d0eb71e74ef25a",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_higher_nodes.py": "19f67e7832c1c8ecb0b8e2d93d73f6a2a706bb015f81a26f43f058855254e137",
     "research/phase-eleven/jacobi-first-cut-mean/schubert/check_refined_triangles.py": "c9a507fe6fd66afb4d04b62cb964f63f4534a9dc11bd05231d17034af85ad289",
     "research/phase-eleven/jacobi-first-cut-normalization/schubert/check_normalized_triangle.py": "709e1a48cb58877633411880045377bbd146a6a36dc9f4be0fce7fb2fa21868a",
     "research/phase-eleven/jacobi-first-cut-normalization/schubert/check_lower_ranks.py": "4d9e4413434b2371099010ceae4b2250d3464d4c1abff144f670187c9f3dc52d",
     "research/phase-eleven/short-height-interlacing/schubert/double-through-86.md": "5b8efa5f7537347c150b4ed8b606a381159c8ed3ed05369b72f7ae2858f98394",
     "research/phase-ten/schubert/true-third-wave.md": "59f6354a53f4bccb094f4a78a8cbdf9df50a7f8e44f6e40a98e37f9189dba6c1"
-  }
+  },
+  "subsequent_scope": [
+    {
+      "base_commit": "67d98f1f227bb196c78c3de22e824f26c9d2e4ea",
+      "scope": "All admissible ranks, heights and weights at positive node ten.",
+      "continuum": [
+        {
+          "index": 10,
+          "mask": 0,
+          "angle_cap": "2/25",
+          "root_upper": "402371/12500",
+          "rank_floor": 403,
+          "leaves": 1955,
+          "strips": 23,
+          "minimum": [
+            1940738606,
+            123,
+            0
+          ],
+          "scale": 1125899906842624
+        },
+        {
+          "index": 10,
+          "mask": 1,
+          "angle_cap": "1/10",
+          "root_upper": "402371/12500",
+          "rank_floor": 322,
+          "leaves": 1955,
+          "strips": 23,
+          "minimum": [
+            34870074411660,
+            40,
+            22
+          ],
+          "scale": 1125899906842624
+        },
+        {
+          "index": 10,
+          "mask": 2,
+          "angle_cap": "1/10",
+          "root_upper": "402371/12500",
+          "rank_floor": 322,
+          "leaves": 1955,
+          "strips": 23,
+          "minimum": [
+            34544431938944,
+            40,
+            22
+          ],
+          "scale": 1125899906842624
+        },
+        {
+          "index": 10,
+          "mask": 3,
+          "angle_cap": "1/10",
+          "root_upper": "402371/12500",
+          "rank_floor": 322,
+          "leaves": 1955,
+          "strips": 23,
+          "minimum": [
+            34554318704871,
+            40,
+            22
+          ],
+          "scale": 1125899906842624
+        }
+      ],
+      "finite_rank": {
+        "index": 10,
+        "rank_range": [
+          88,
+          402
+        ],
+        "second_heights": "87..n-1",
+        "height_pairs": 9539250,
+        "denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376",
+        "least_numerators": [
+          [
+            115181496742199893440775907666374477155338697183493413638490012956682729463708491882430464,
+            402,
+            1,
+            87
+          ],
+          [
+            113981507645631233455731954148366467902343118277176091766433674125514678259372753586308877,
+            402,
+            2,
+            87
+          ],
+          [
+            113981507645631233455731954148366467902343118277176091766433674125514678259372753586308877,
+            402,
+            2,
+            87
+          ],
+          [
+            112607012843062734517824146423045662858556964360143006374127797146555897604944445013397692,
+            402,
+            3,
+            87
+          ]
+        ]
+      }
+    }
+  ]
 }
