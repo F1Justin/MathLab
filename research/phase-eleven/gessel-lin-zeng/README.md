@@ -168,3 +168,5 @@ python3 -B verify.py
 任意内部紧删除比例的左端交错现适用于 \(J_k(\log k)^2/\sqrt{k}\to0\) 的全部前 \(J_k\) 个根隙，并保持一致的锐利根差常数。可取 \(J_k=\lfloor\sqrt{k}/(\log k)^3\rfloor\)。 [平方根对数尺度左端](interior-deletion-square-root-left-roots.md)
 
 [临界对数窗的左端根差](interior-deletion-critical-log-left-roots.md)对固定删除比例紧区间证明，任意固定 \(C>0\) 下，前 \(C\sqrt{k}/\log k\) 个左端根隙严格交错。同序根差仍以 \(1/[j a^2f'(a)]\) 为一致主项。
+
+[平方根过渡区左端根](interior-deletion-square-root-transition.md)把线性删除比例的严格左端交错推进到前 \(C\sqrt{k}\) 个根隙，对任意固定 \(C\) 一致保留 \(1/[j a^2 f'(a)]\) 的锐根差，并给出倒数根坐标精确到 \(o(1)\) 的相位修正。

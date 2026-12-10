@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 786 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 787 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6565,3 +6565,13 @@ For the specified 58- and 60-runner threshold configurations, m replacement spee
 integer-endpoint-sweep-and-sharp-residue-cover
 
 [原文](../phase-eleven/row-cones-and-runner-thresholds/runner/prime-grid-replacement-barrier.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-SQUARE-ROOT-TRANSITION-LEFT-GAP
+
+For linearly many deletions on compact ratio intervals, the first C sqrt(k) left-root gaps strictly interlace for any fixed C, and the same-index displacement retains its sharp asymptotic (1+o(1))/(j a^2 f'(a)). The reciprocal zeros have an explicit uniform phase correction accurate to o(1).
+
+two-Gamma-waves-moving-coefficient-saddle-and-centered-moments
+
+[原文](../phase-eleven/gessel-lin-zeng/interior-deletion-square-root-transition.md)
