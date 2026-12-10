@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 766 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 767 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6369,3 +6369,13 @@ N=n−2，任意选列规模 m≥32，实际正节点只要 sqrt(1−x²)≤m/(1
 [原文](../phase-eleven/unit-distance/five-point-mixed-degree-two-closure.md)
 
 ## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-OUTER-NODE-ONE-EIGHTH
+
+对所有合法的倒数第二行选列规模 m，实际正节点 sqrt(1−x²)≤m/(8N) 时剥离 gamma 贡献严格向外。m≥31 时首节点必在该带。
+
+精确方差替代反向正幂的最大幅度，结合二项卷积形成相对误差界。
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-outer-node-refinement.md)
