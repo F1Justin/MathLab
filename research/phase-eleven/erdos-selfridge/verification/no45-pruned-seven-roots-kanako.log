@@ -1,0 +1,21 @@
+kanako_before {"available": 13083533312, "swap_free": 237568, "memory_stall_10s": 0.0, "disk_free": 3094834360320}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+a7aa877100acaa658b93ec490d4ad790517522d4cf83abe4dea174de54a8b9c8  suffix_moments.txt
+e7318f0c74f6fa21bffc10113784a5a8263b7a98b600111cd231addd2603fa72  tighten_no45_suffix_moments.py
+423f1e46d13c4414cdd4aab04949e2dc15027f9b58c9592d816da928a556798b  prepare_no45_pruned_seven_roots.py
+5e000f9c52d040a94c15fdce73e00ae064fe6849abe9d303ac43de4f5f6f18d8  verify_no45_pruned_seven_roots.cpp
+8ba778d5239873b45f0aa1c8bdbc9425dee7995429a901f2401c7dc6f6a3dc39  tight_suffix_moments.txt
+bafb1d1010ee90b73543e561fefbb0533b3d14ce59a2192e9d8178604c523268  pruned_root.txt
+P=4, C=0, D=3, two at one marked deeper cell: ordinary 1 6 104 0
+marked 0 0 0 104 0 6 1
+double cell 4, normalised interval 0/1 through 1/1
+243 ordinary profiles, 272103 search nodes, profile remains
+P=4, C=1, D=2, two at one marked deeper cell: ordinary 1 6 88 0
+marked 0 0 0 88 0 6 1
+double cell 4, normalised interval 0/1 through 45344/264447
+243 ordinary profiles, 247134 search nodes, profile remains
+P=5, C=0, D=2, two at one marked deeper cell: ordinary 1 74 4 16
+marked 0 0 0 16 0 74 5
+double cell 4, normalised interval 0/1 through 3759/389713
+294 ordinary profiles, 971774 search nodes, profile remains
+peak_bytes 122544128

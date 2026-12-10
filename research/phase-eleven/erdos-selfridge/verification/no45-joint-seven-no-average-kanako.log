@@ -1,0 +1,14 @@
+MainPID=0
+ActiveState=inactive
+kanako_before {"available": 14678843392, "swap_free": 245760, "memory_stall_10s": 0.0, "disk_free": 3094833033216}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+db7d63d90349c785034c3607eadcd066c70d576df2ee32c6cf978269cb8cdc30  verify_no45_joint_seven_roots_no_average.cpp
+bafb1d1010ee90b73543e561fefbb0533b3d14ce59a2192e9d8178604c523268  joint_root.txt
+P=4, C=0, D=3, doubled short: 715 ordinary profiles, 201300 search nodes, none feasible
+P=4, C=0, D=3, doubled long: 715 ordinary profiles, 314693 search nodes, none feasible
+P=4, C=1, D=2, doubled short: 715 ordinary profiles, 245582 search nodes, none feasible
+P=4, C=1, D=2, doubled long: 715 ordinary profiles, 381683 search nodes, none feasible
+P=5, C=0, D=2, doubled short: 715 ordinary profiles, 522537 search nodes, none feasible
+P=5, C=0, D=2, doubled long: 715 ordinary profiles, 964482 search nodes, none feasible
+joint-seven-no-average-exit-0
+peak_bytes 136314880

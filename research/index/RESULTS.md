@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 757 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 758 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6277,3 +6277,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 利用相邻三秩的回返层精确归并、统一 Bernstein 前缀与下降阶乘尾控制。
 
 [原文](../phase-eleven/full-height-columns/schubert/full-height-dense-short-masks.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-AT-LEAST-EIGHT-FOLDED-GROUPS
+
+任意无四十五倍模数的奇数互异覆盖，在 d>1、(d,30)=1、P⁺(d)≤10⁷、j≥1 的候选组 {3ʲd,5ʲd,3·5ʲd} 中，至少八组含有两个或以上实际模数。
+
+先缩至七组的三个根模板，再按生存三进子节点数联合禁深层标签；逐匹配有理整数排尽六支，并在不使用平均剪枝时复核。
+
+[原文](../phase-eleven/erdos-selfridge/no45-eight-folded-groups.md)
