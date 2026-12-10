@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "c2c320e7d2637f03cc8a37e58b3c6e456c23f3b857f5ffa31900aa8e1d8265af",
+    "research/phase-eleven/erdos-selfridge/README.md": "3cf1c0751b31efb3a3daeb9e836f34b72a50e593c3ca32c72ae8c806c99e8439",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -145,7 +145,10 @@
     "research/phase-eleven/erdos-selfridge/verification/no45-six-remaining-roots-kanako.log": "658325a9c8a7c0d0af630c7881117b4893cbbc8133f76a35fcd2d9b8911ca557",
     "research/phase-eleven/erdos-selfridge/no45-six-group-fifteen-long-branch.md": "7c9993fba0a3850c04259640a500d9996dfd364697e9192adf8167934ce92625",
     "research/phase-eleven/erdos-selfridge/prepare_no45_absorbed_roots.py": "755c8f75d1433cd0e348940c26790fe6e3d3be99326c77e5e2e46a0a963c4d5f",
-    "research/phase-eleven/erdos-selfridge/verification/no45-six-longer-slot-kanako.log": "72055c301068193f42a2753b5f1de1da27a418871faf0f86dcc33041fb5b6915"
+    "research/phase-eleven/erdos-selfridge/verification/no45-six-longer-slot-kanako.log": "72055c301068193f42a2753b5f1de1da27a418871faf0f86dcc33041fb5b6915",
+    "research/phase-eleven/erdos-selfridge/no45-six-group-shallow-deep-frontier.md": "791b8b36e2b576bcfe42e658af2d6a0c24e91db761be120dbd0c713ebe2ca052",
+    "research/phase-eleven/erdos-selfridge/verify_no45_absorbed_roots.cpp": "8a75c61d8b19c3d764b28786fa776d86f34c02d719aff348a544624785b25f1a",
+    "research/phase-eleven/erdos-selfridge/verification/no45-six-absorbed-short-kanako.log": "49e0f62f170f6c16c35651cfaa0cb8b19529c514e5280bf5c6d52269aad8c14c"
   },
   "subsequent_scope": [
     {
@@ -469,6 +472,15 @@
       },
       "method": "Stage-local absorption of shallow prime labels with jointly nested ternary indicators and adaptive deletion of both heaviest deep labels.",
       "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-six-longer-slot-kanako.log"
+    },
+    {
+      "base_commit": "4354a11c6e9d38bbbc9b0b649dcf9dced35856e4",
+      "scope": "Six folded repetitions in an odd distinct covering with no modulus divisible by 45.",
+      "remaining": "Five first-level prime-cofactor groups and one deeper group whose two removed labels can activate at the same matched root cell. Both pure moduli 25 and 75 are present and saturate the two depth-two exclusions with distinct second digits.",
+      "tested_templates": 12,
+      "closed_templates": 11,
+      "guarded_exit": "1 because a necessary-condition feasible profile remained, with the other eleven scans each exhausted",
+      "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-six-absorbed-short-kanako.log"
     }
   ]
 }

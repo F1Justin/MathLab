@@ -1,0 +1,23 @@
+kanako_before {"available": 14663827456, "swap_free": 204800, "memory_stall_10s": 0.0, "disk_free": 3095079890944}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+long extra: 252688 at scale 1000000 shapes []
+short extra average: 285815 at scale 1000000 shapes [(3, 0, 3), (3, 1, 2), (4, 0, 2), (4, 1, 1), (5, 0, 1), (5, 1, 0), (6, 0, 0)]
+755c8f75d1433cd0e348940c26790fe6e3d3be99326c77e5e2e46a0a963c4d5f  prepare_no45_absorbed_roots.py
+8a75c61d8b19c3d764b28786fa776d86f34c02d719aff348a544624785b25f1a  verify_no45_absorbed_roots.cpp
+371b90c74086d02e5553cf10b90cf540f96542c4ebfd0ca3243e1aed811266b4  root_data.txt
+P=3, C=0, D=3, one ordinary deeper label: 715 ordinary profiles, 11166 search nodes, none feasible
+P=3, C=0, D=3, two at one marked deeper cell: 187 ordinary profiles, 22489 search nodes, none feasible
+P=3, C=1, D=2, one ordinary deeper label: 715 ordinary profiles, 9115 search nodes, none feasible
+P=3, C=1, D=2, two at one marked deeper cell: 187 ordinary profiles, 19598 search nodes, none feasible
+P=4, C=0, D=2, one ordinary deeper label: 715 ordinary profiles, 40447 search nodes, none feasible
+P=4, C=0, D=2, two at one marked deeper cell: 187 ordinary profiles, 83571 search nodes, none feasible
+P=4, C=1, D=1, one ordinary deeper label: 715 ordinary profiles, 29191 search nodes, none feasible
+P=4, C=1, D=1, two at one marked deeper cell: 187 ordinary profiles, 54024 search nodes, none feasible
+P=5, C=0, D=1, one ordinary deeper label: 715 ordinary profiles, 107612 search nodes, none feasible
+P=5, C=0, D=1, two at one marked deeper cell: ordinary 1 10 20 0
+marked 0 0 0 20 0 10 1
+double cell 4, normalised interval 0/1 through 1161/6766
+75 ordinary profiles, 114074 search nodes, profile remains
+P=5, C=1, D=0: 715 ordinary profiles, 143424 search nodes, none feasible
+P=6, C=0, D=0: 715 ordinary profiles, 402725 search nodes, none feasible
+peak_bytes 116957184
