@@ -55,3 +55,5 @@
 指定倒数第二行高度的列达到三分之一时，剥离 gamma 在所有秩严格交错空板。配合已证的小规模，\(n\le35\) 时满高与倒数第二行高度可不限列数混用，允许任意非负选列集权。 [三分之一全秩定理](schubert/penultimate-third-selection.md)
 
 棋盘 \(1^p,(n-1)^h\) 在全秩和任意非负选列集权下的 \(Z\) 已有满秩个简单负根。证明同时将实际 Jacobi 节点径向矩的严格序推广到全秩和全部矩阶。 [全秩高一列与满高列](schubert/full-height-first-short-at-all-ranks.md)
+
+指定倒数第二行高度的选列达到四分之一时，剥离贡献在所有秩严格交错空板。配合已证的至多十列，\(n\le46\) 时两种最高列可不限列数混排，允许任意非负选列集权。 [四分之一全秩定理](schubert/penultimate-quarter-selection.md)

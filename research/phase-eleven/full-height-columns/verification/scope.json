@@ -235,7 +235,9 @@
     "research/phase-eleven/full-height-columns/schubert/penultimate-third-selection.md": "fe434c055480f61071109b542fb44e713bb1d77115a65afa3c43318d54827a4e",
     "research/phase-eleven/full-height-columns/schubert/check_penultimate_third_selection.py": "a8fcab138a792f112718949c5aa7c7f14dc69688390aa135a5690a0a60d0143c",
     "research/phase-eleven/full-height-columns/schubert/full-height-first-short-at-all-ranks.md": "6c5d0fc6ab578a6f3a6d62b889a65bbc9bb0cfab00b899fbb666b9237ee54072",
-    "research/phase-eleven/full-height-columns/schubert/check_full_height_first_short.py": "ae2b9d210f94134404415ee3d9cf4542ecaa631dd36b24a9c7d9cd3038e19fd2"
+    "research/phase-eleven/full-height-columns/schubert/check_full_height_first_short.py": "ae2b9d210f94134404415ee3d9cf4542ecaa631dd36b24a9c7d9cd3038e19fd2",
+    "research/phase-eleven/full-height-columns/schubert/penultimate-quarter-selection.md": "7e9409e70803048038d6d4e16e7523b83e8d3f0a151318438f20c25cc10980a2",
+    "research/phase-eleven/full-height-columns/schubert/check_penultimate_quarter_selection.py": "fe151b506264388a8fd2bea69f11444a47b9cb40ff03de0aab629b73612ab90c"
   },
   "subsequent_scope": [
     {
@@ -340,6 +342,11 @@
       "base_commit": "827d0017f02565d1fe08dc1e5ac9f9779319c5a7",
       "decision": "任意满高列加任意高一列已无秩门槛。",
       "proof_status": "径向矩的精确双端边界、留数符号、稠密九层 Bernstein 证书和小秩真节点复算。"
+    },
+    {
+      "base_commit": "305141d13913c4a774cb426a14be3d6f4606afb6",
+      "decision": "全秩比例带压到四分之一。",
+      "proof_status": "真节点带符号层，三十三层前缀和两次额外折减；精确表已独立复算。"
     }
   ]
 }

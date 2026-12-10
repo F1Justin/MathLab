@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 754 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 755 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6247,3 +6247,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 [原文](../phase-eleven/unit-distance/five-point-disconnected-three-old-closure.md)
 
 ## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-QUARTER-SELECTION
+
+倒数第二行高度的指定选列至少为 ceil((n−2)/4) 时，剥离 gamma 贡献在全部秩严格交错空板。配合 m≤10 阶段成果，秩 46 以内任意多两种最高列可加权混排。
+
+真节点统一的三十三层 Bernstein 证书和带符号层的两次下降阶乘折减。
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-quarter-selection.md)
