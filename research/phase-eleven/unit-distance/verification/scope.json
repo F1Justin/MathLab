@@ -282,7 +282,11 @@
     "research/phase-eleven/unit-distance/verify-pinned-five-terminal-colourings.py": "0ee9e99c0d6f2aa62494bcb0e5fa087a86640c281ee49a792263af6ca57e50f2",
     "research/phase-eleven/unit-distance/verification/pinned-five-kanako.log": "813dd38e361a8662a138346eb3a0cca611ea63d92d3ff09c810af7ca23efa1e4",
     "research/phase-eleven/unit-distance/verification/pinned-five-replay-kanako.log": "44c48d35dbc74e517233cf4e9d59c006c48ed3b155eef97de949c6dba6ddb8cf",
-    "research/phase-eleven/unit-distance/verification/pinned-five-coverage.json": "a50c52fad65308d80a967a73ba4da58b639f7214192be8df09876bf92eb3564b"
+    "research/phase-eleven/unit-distance/verification/pinned-five-coverage.json": "a50c52fad65308d80a967a73ba4da58b639f7214192be8df09876bf92eb3564b",
+    "research/phase-eleven/unit-distance/pinned-adjacent-terminal-closure.md": "1cbc47223595d228cd2d80b1911bf5bbf57a15c972a128a6023d67f8f3f030b1",
+    "research/phase-eleven/unit-distance/verify-pinned-five-adjacent-terminals.py": "6146b108b3aa2003117880385dc994290c4cfdfca29f6151c07eb504a25e29c3",
+    "research/phase-eleven/unit-distance/verification/pinned-five-adjacent-kanako.log": "c6060907e06baf4365d7840fb4721e28a54ef4cc2f17f4985b85c93b039542d2",
+    "research/phase-eleven/unit-distance/verification/pinned-five-adjacent.json": "44854f660dadfd19c22937f61a2f9a07b1ebcb80f28e714da391a811b61c3617"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -816,6 +820,17 @@
       "pairs": 3682947,
       "minimum_pair_support": 14,
       "receipt": "research/phase-eleven/unit-distance/verification/pinned-five-replay-kanako.log"
+    },
+    {
+      "base_commit": "e09661dc13b143d452773726a0a2b71ad56982b1",
+      "scope": "Exactly the fixed three sites and up to two extra sites with no edge to the three. The new two sites may have an edge between them.",
+      "terminal_ids": [
+        980,
+        1006
+      ],
+      "eligible_edges": 18121,
+      "support_minimum": 17,
+      "receipt": "research/phase-eleven/unit-distance/verification/pinned-five-adjacent-kanako.log"
     }
   ]
 }

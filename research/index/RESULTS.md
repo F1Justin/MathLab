@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 724 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 725 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5945,3 +5945,13 @@ For every rank n and either feasible selection size m=3 or m=4, the gamma contri
 Exact Jacobi differential reduction, certified angular separation of the first and remaining nodes, tensor coefficient positivity and a finite Cauchy index check.
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-three-four-node-signs.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UD-1693-PINNED-FIVE-NO-FIXED-CONTACT-CLOSURE
+
+Adding up to two further arbitrary planar points with no unit edge to the fixed independent triple always permits a five-colouring of the 1693-vertex seed keeping distance-two terminals 980 and 1006 equal, including when the new two points are adjacent.
+
+Degree reduction and exact all-plane contact pool, with 18,121 eligible edges checked against 115 verified equal-terminal seed colourings.
+
+[原文](../phase-eleven/unit-distance/pinned-adjacent-terminal-closure.md)

@@ -1,0 +1,8 @@
+kanako
+guard_before not-found inactive
+6146b108b3aa2003117880385dc994290c4cfdfca29f6151c07eb504a25e29c3  verify-pinned-five-adjacent-terminals.py
+kanako_before {"available": 14775574528, "swap_free": 217088, "memory_stall_10s": 0.0, "disk_free": 3095079673856}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"eligible_edges": 18121, "eligible_sites": 5388, "first_tight_edge_scale_343": [[-196, -245, 98, 196, 147, -196, -196, -196, 196, 98, 98, -196], [-147, -294, 196, -49, -98, -49, -98, -49, 196, 49, 196, 0]], "minimum_support": 17, "models": 115, "source_edges": 18432, "uncovered_edges": 0}
+peak_bytes 191524864
+guard_exit 0
