@@ -44,3 +44,11 @@ g++ -std=c++20 -O3 -Wall -Wextra check_finite_all_angular.cpp -o check_finite_al
 [Integer verifier](check_finite_all_angular.cpp) · [Guarded receipt](../verification/finite-all-angular-88-512-kanako.log)
 
 The independent [100-bit rank-512 spot check](../verification/finite-all-angular-rank512-spot-kanako.log) used the [earlier rational-polynomial verifier](../../../phase-ten/schubert/check_bounded_double.py) at the minimum-margin tuple. It proved a lower bound of \(2^5\) on the positive normalized quotient at that root.
+
+## Extension through rank 544
+
+The same integer verifier exhausts **ranks 513 through 544**. It checks 8,448 positive Jacobi nodes and 1,139,598,672 node–height tuples. Its least lower margin in the four physical groups is \(6{,}257{,}065/2^{38}\), at rank 544, node 272 from the right, \(H=3,K=87\), in the two-short group. Combined with the first run, every two-long-column board in the theorem has simple negative roots for all ranks through 544. [Guarded receipt](../verification/finite-all-angular-513-544-kanako.log)
+
+~~~sh
+./check_finite_all_angular 513 544 all
+~~~

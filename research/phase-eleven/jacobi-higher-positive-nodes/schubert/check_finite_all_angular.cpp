@@ -263,17 +263,23 @@ void certify(int n, int index, const Coefficients& data, Replay& report) {
 
 int main(int argc, char** argv) {
     try {
-        if (argc != 4) throw std::runtime_error("usage: checker FIRST_RANK LAST_RANK all|central");
+        if (argc != 4 && argc != 6)
+            throw std::runtime_error("usage: checker FIRST_RANK LAST_RANK all|central [FIRST_NODE LAST_NODE]");
         const int first = std::stoi(argv[1]), last = std::stoi(argv[2]);
         const std::string mode = argv[3];
         if (first < 88 || last < first || last > 1500 || (mode != "all" && mode != "central"))
             throw std::runtime_error("require 88 <= FIRST_RANK <= LAST_RANK <= 1500");
+        const int first_node = argc == 6 ? std::stoi(argv[4]) : 1;
+        const int last_node = argc == 6 ? std::stoi(argv[5]) : last/2;
+        if (first_node < 1 || last_node < first_node || last_node > last/2)
+            throw std::runtime_error("require 1 <= FIRST_NODE <= LAST_NODE <= LAST_RANK/2");
         Replay report;
         for (int n = first; n <= last; ++n) {
             I128 previous_left = root_scale;
             for (int index = 1; index <= n/2; ++index) {
                 const RootBox box = isolate_root(n,index,previous_left);
                 previous_left = box.center-box.radius;
+                if (index < first_node || index > last_node) continue;
                 if (mode == "central" && previous_left > root_scale/2) continue;
                 certify(n,index,coefficients(n,index,box),report);
                 ++report.nodes;
@@ -283,8 +289,9 @@ int main(int argc, char** argv) {
                           << " height pairs " << report.height_pairs << std::endl;
         }
         auto [n,index,h,k,group] = report.worst;
-        std::cout << "range " << first << ' ' << last << " mode " << mode
-                  << " nodes " << report.nodes << " height_pairs " << report.height_pairs
+        std::cout << "range " << first << ' ' << last << " mode " << mode;
+        if (argc == 6) std::cout << " node range " << first_node << ' ' << last_node;
+        std::cout << " nodes " << report.nodes << " height_pairs " << report.height_pairs
                   << " minimum " << report.minimum_margin << '/' << sum_scale
                   << " at " << n << ' ' << index << ' ' << h << ' ' << k << ' ' << group << '\n';
     } catch (const std::exception& error) {

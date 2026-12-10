@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 668 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 669 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5415,3 +5415,13 @@ A distinct odd cover with no modulus divisible by 45 must contain at least six d
 证明稿
 
 [原文](../phase-eleven/erdos-selfridge/no45-six-folded-groups.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-TWO-LONG-ALL-ANGLES-THROUGH-544
+
+The weighted two-long-column Schubert family with arbitrarily many columns of heights one and two has n simple negative Z-roots for every rank n <= 544, all admissible heights and all independent finite nonnegative column weights. For ranks 513 through 544 the integer verifier proves all mixed signs at every positive node.
+
+证明稿
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/finite-all-angular.md)

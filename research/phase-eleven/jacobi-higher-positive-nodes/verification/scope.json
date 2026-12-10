@@ -111,7 +111,7 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md": "b985bbb2c432c8df4f6695cc8724d87258f0e81bf84fd49f678c71f00c9567dd",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_central_prefix_legendre.py": "a12368a4be6c82d864dd59c7ccaf4eee6c362549f0a618d57e97a8ef0b2e4426",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-prefix-legendre.log": "32b66b6cfe53002f785e1b01018ed4e3f13bad45a6dc8f224a2f682270133e86",
-    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "183c15807e8f0b0c292a75c07704d99a5cacd87b1e9c15754d3e323b375193ad",
+    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "c66cce3d8c4b21ccee3435a8fec176e9559f2b3afe5cb9b644428c62ce5719d2",
     "research/phase-ten/schubert/finite-central-cutoff.md": "d1c053938ce5ba1a8630184507c50e5ec42eb61f81fa3fe790e24f6662eedb0d",
     "research/phase-ten/schubert/finite-central-convolution.md": "c9b6dfa4433c6df02d821b333bd967f5b19a73b7818ad32ea5ed4f078d3f65fe",
     "research/phase-ten/schubert/free-frequency-cutoff.md": "283909e23773e36b60b34130cdc77117959e23457175606c188235af33c1a881",
@@ -121,8 +121,8 @@
     "research/phase-nine/schubert/two-flag-theorem.md": "76c907c82c0a38202d27a64632fdec994b3eb6a25f0767606daa3f759c1112bb",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_central_transfer_by_height.py": "b6f2bf3d5843c29dc8f517e412231948925c5399c875e48f94d5df2d6e05df0e",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-transfer-by-height-kanako.log": "2ff33b0c61c88a5c2985aa24efeddc331285a4fe4e433cd2cdf75aa13a0cf304",
-    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/finite-all-angular.md": "ff5857aafa9396475477e70a12e8dc353334425ec93d23ab873842628df6150d",
-    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_finite_all_angular.cpp": "313cffac38d7b99f618393bc335340d0131412d3987c4ed54cf94587341b3b8e",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/finite-all-angular.md": "c0e3645cdc8be9bd62f09bbaf2e75342bd9fadd2d3b583164b23b0fcabd2e048",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_finite_all_angular.cpp": "52c9f3299e4e28458e37d91c9eb1d741c510b766492a56a4c20ef61148b23ccf",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/finite-all-angular-88-512-kanako.log": "9c817080098c5170f600bd27d373eab3e40bedb70a9d587697b523f2314a41ae",
     "research/phase-nine/schubert/finite-certificate.md": "d729a07966835d60e563e3fcda2928e09315f75185561dd9ca4a5e6c7463c168",
     "research/phase-ten/schubert/check_bounded_convolution.py": "bf406d4c8891b1e93f805c93adb768c3c044334e2f656112a1a3737c3135713d",
@@ -151,7 +151,8 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/outer-node-index-kanako.log": "51ac1cf8b5ca7aa945687c66dce4344e48faa0a38ee4fa25e339ece4ac8294e2",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/large-rank-22-trillion.md": "b74261fae5c45a2b4d7637d3bcf664f1c625e3e44c53a24ec7f9bb5d861d4491",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_large_rank_cutoff.py": "1c8ad160bc0b815f86790d3394f641cbec43c10a38c27756abb07eda606bdace",
-    "research/phase-eleven/jacobi-higher-positive-nodes/verification/large-rank-cutoff-kanako.log": "b0ad3537fbab1bc472147f904f2cd7a41b5f88ee4fa05d5e41889944b23872d6"
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/large-rank-cutoff-kanako.log": "b0ad3537fbab1bc472147f904f2cd7a41b5f88ee4fa05d5e41889944b23872d6",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/finite-all-angular-513-544-kanako.log": "f997599f2a24b0ad6ddc18105089aaf0f444094a28b6e58710c97027582f2a99"
   },
   "subsequent_scope": [
     {
@@ -594,6 +595,17 @@
       "base_commit": "237cca323a55b333f23c8bb8bb3d4010921320c2",
       "coverage": "所有 n≥22500000000000 的双长列所有高度与非负权，全部角区和整个 Z 行；复用 13–50 节点精确 Bessel 余量",
       "kanako_receipt": "research/phase-eleven/jacobi-higher-positive-nodes/verification/large-rank-cutoff-kanako.log"
+    },
+    {
+      "base_commit": "553d21622d17d17378232119f5a8905c2e322b24",
+      "verified_ranks": [
+        513,
+        544
+      ],
+      "nodes": 8448,
+      "tuples": 1139598672,
+      "minimum": "6257065/2^38",
+      "method": "integer Jacobi brackets and streaming height prefixes"
     }
   ]
 }

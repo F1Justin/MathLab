@@ -1,0 +1,7 @@
+52c9f3299e4e28458e37d91c9eb1d741c510b766492a56a4c20ef61148b23ccf  research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_finite_all_angular.cpp
+kanako_before {"available": 14895570944, "swap_free": 20480, "memory_stall_10s": 0.0, "disk_free": 3095610826752}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+completed rank 525 nodes 3370 height pairs 437550508
+completed rank 544 nodes 8448 height pairs 1139598672
+range 513 544 mode all nodes 8448 height_pairs 1139598672 minimum 6257065/274877906944 at 544 272 3 87 3
+peak_bytes 112078848
