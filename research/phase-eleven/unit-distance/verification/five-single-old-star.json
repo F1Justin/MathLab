@@ -1,0 +1,1 @@
+{"bank": 984, "census": false, "complete": ["third_layer", "fourth_layer", "outside_localization"], "gaps": [], "mode_counts": {"fourth_layer": {}, "outside_localization": {}, "third_layer": {"hubs_with_four_leaves": 7179, "hubs_with_independent_star": 5439, "independent_stars": 57197}}}

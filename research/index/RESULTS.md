@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 710 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 711 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5807,3 +5807,13 @@ For every compact interval for i/k in (0,1), there is a fixed interval [-exp(-V0
 Uniform moving-window beta and conjugate saddle transfer, a quantitative gap to secondary time poles, and exact agreement of the saddle shift and theta normalization constants.
 
 [原文](../phase-eleven/gessel-lin-zeng/interior-deletion-right-half-interval.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UD-1693-FIVE-POINT-SINGLE-OLD-STAR
+
+For the exact 1693-vertex heptagonal unit-distance seed, adjoining an arbitrary planar induced four-leaf star whose hub has exactly one seed neighbour always gives a graph of chromatic number five.
+
+Degree reduction and valuation/chord classification of a single-old-contact star centre, followed by complete exact checking of 57,197 independent stars against 984 verified five-colourings of the seed.
+
+[原文](../phase-eleven/unit-distance/five-point-single-old-star.md)

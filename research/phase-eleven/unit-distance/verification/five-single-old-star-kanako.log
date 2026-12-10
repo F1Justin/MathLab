@@ -1,0 +1,13 @@
+kanako
+guard_before not-found inactive
+28a083387eccc5cc742da4a1c5620dd7c2886a5712e0ee552cdb94668add809e  verify-five-single-old-star.py
+kanako_before {"available": 14792929280, "swap_free": 118784, "memory_stall_10s": 0.0, "disk_free": 3095081435136}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Starting third_layer
+{"counts": {"hubs_with_four_leaves": 7179, "hubs_with_independent_star": 5439, "independent_stars": 57197}, "gaps": 0, "mode": "third_layer"}
+Starting fourth_layer
+{"counts": {}, "gaps": 0, "mode": "fourth_layer"}
+Starting outside_localization
+{"counts": {}, "gaps": 0, "mode": "outside_localization"}
+peak_bytes 288071680
+guard_exit 0
