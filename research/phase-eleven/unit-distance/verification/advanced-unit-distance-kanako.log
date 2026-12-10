@@ -1,0 +1,114 @@
+2026-12-10, independent replay on Kanako, one guarded task.
+Exact seed coordinates and the recorded program hashes were checked before invocation.
+
+# Commands
+set -u
+unit=research/phase-eleven/unit-distance
+cover=research/phase-eleven/erdos-selfridge
+run() {
+  name=$1
+  shift
+  printf "START %s\n" "$name"
+  timeout --foreground 360 python3 -B -u "$@" > "logs/$name.log" 2>&1
+  status=$?
+  printf "STATUS %s %s\n" "$name" "$status"
+  tail -6 "logs/$name.log"
+}
+run unit-binary "$unit/verify-mod-two-hyperbola.py"
+run unit-length-two "$unit/verify-length-two-directions.py" . --write-three-cnf two-distance.cnf
+run unit-exoo "$unit/verify-exoo-ismailescu-426.py"
+run unit-distance-two-reduction "$unit/verify-distance-two-reduction.py"
+run unit-strip-partial "$unit/verify-strip-partial-five.py" .
+run unit-strip-triangle-patches "$unit/verify-strip-triangle-patches.py" . --write-cnf triangle-patches.cnf
+run unit-strip-five-points "$unit/verify-strip-five-point-lists.py" . --write-cnf five-points.cnf
+run unit-fixed-ends "$unit/verify-length-two-terminals.py" .
+run unit-added-ends "$unit/verify-added-point-terminals.py" .
+run unit-old-ends "$unit/verify-old-pair-extensions.py" .
+run unit-any-two "$unit/verify-two-point-extensions.py" .
+run unit-any-three "$unit/verify-three-point-extensions.py" .
+sha256sum two-distance.cnf triangle-patches.cnf five-points.cnf
+
+# Input SHA-256
+42fde5cb03882ad570377a465cf8010380e89338ca976542766ce1ead9b7bf66  research/phase-eleven/unit-distance/verify-added-point-terminals.py
+85396aed17d18aca582860293e18f92962c865fce1d8b62f7f8463a5e1863f3e  research/phase-eleven/unit-distance/verify-direction-intervals.py
+3a84088f634e875020dfa6eec29dc1c7165fa65bec793f5036032c1d3bb530a8  research/phase-eleven/unit-distance/verify-distance-two-reduction.py
+64806fa991c921e36cc06f4c82c7be3925c53fe14aa477f411e1d18bdc49238a  research/phase-eleven/unit-distance/verify-exoo-ismailescu-426.py
+9a970ef54f760f77fc29794bbb881634580f52f3e81342b88f9ed6f29580e5ae  research/phase-eleven/unit-distance/verify-fibre-density.py
+40c5b67023dac49c310546e0798edf7e5087d526fb7d75ede0fc49db29f95699  research/phase-eleven/unit-distance/verify-length-two-directions.py
+628b294d4422781ecfe21b381481d400c9be454691650ead878f681d175b0132  research/phase-eleven/unit-distance/verify-length-two-terminals.py
+6c516f1c7b2cfa93b23fe2d8ee1eb75f8525fd85aaa614818a2a7cc9bb8dffc7  research/phase-eleven/unit-distance/verify-line-strip.py
+dbfefaa073c1ccfcde9d5ee2d5dcc2dab5f48725385e8da240af69a8dd4b6bd7  research/phase-eleven/unit-distance/verify-localized-additive-eight.py
+a66663bf6b937087a60fd15292945aebfabb31887324faa857348b8f9585abb7  research/phase-eleven/unit-distance/verify-localized-fibre-triangles.py
+b7491d09090417eb7caa994f01e8bacb41047d46f6e9448df3b9cba076d519e1  research/phase-eleven/unit-distance/verify-mod-two-hyperbola.py
+28e8ffcfde4fc54dbd3d4daecfff7c0c725ae85060e5aeb1c9ebb195918dbc0d  research/phase-eleven/unit-distance/verify-old-pair-extensions.py
+894c0a56f08fde5e172dcbb266c9832a1a15bd0a94e9ab3113ad0fc05efb89a4  research/phase-eleven/unit-distance/verify-one-point-extension.py
+477ccab991b6fb8bbf9562ff633b2df157048b2ad5a746a4556149af8e23b5e4  research/phase-eleven/unit-distance/verify-second-layer-mod-seven.py
+73df5f26181c035c3a89c2b1858522a9b68cd73b8d8831c30d01912cf494c04a  research/phase-eleven/unit-distance/verify-second-layer-stars.py
+85d6ece2ce5b2d3c3ce0d310a4aaca1f7e306c1ec4c5b51540ec62ea4c88e018  research/phase-eleven/unit-distance/verify-second-layer.py
+88c7c0fa998d54b0c9187f57094be20d38e356b01a7bff89bb7ef003f868c59d  research/phase-eleven/unit-distance/verify-seed-amalgams.py
+66f44d9fd8a4453aa294ad69a35e797a3bfcecefb9b90cda9a6f696991c8d4e5  research/phase-eleven/unit-distance/verify-strip-five-point-lists.py
+6225ef6e999576b1e73fc0c72614b6235bd18bb3ae660636f7de279a780fe221  research/phase-eleven/unit-distance/verify-strip-list-propagation.py
+f133282382f49fadc33b2fff35e2b28090c5d54fb15f7d51ace8eb23f784b9fc  research/phase-eleven/unit-distance/verify-strip-partial-five.py
+32d78989188ad30e6eb1ec9d8f605b928da3c8c9353f01092551f4db8c7e2ccb  research/phase-eleven/unit-distance/verify-strip-structure.py
+7a9f938f940a96707a5e3d970b45ccaa576933913c9d1543db11921a70e28b04  research/phase-eleven/unit-distance/verify-strip-triangle-patches.py
+a30dfe12ccbf8ee6b8aaa7bcd333a558f99c52c8e29c63ac3370e283cdfc2e9e  research/phase-eleven/unit-distance/verify-three-point-extensions.py
+6a3ca2a78f7247fd42c6a6730230fe43939d1b3c686af0095e86857f57019799  research/phase-eleven/unit-distance/verify-two-point-extensions.py
+3e0085567aa351fd0928c63beb234b9c704178669fff2675f14d6343105804cb  research/phase-eleven/unit-distance/verify-vector-colouring.py
+
+# Guard and per-program exits
+kanako_before {"available": 16363765760, "swap_free": 258048, "memory_stall_10s": 0.0, "disk_free": 3096790683648}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+START unit-binary
+STATUS unit-binary 0
+Binary quotient: 4096 vertices, degree 63, least eigenvalue -13, alpha at most 700.
+Spectrum: [(-13, 378), (-9, 441), (-5, 756), (-1, 882), (3, 378), (7, 567), (11, 504), (15, 189), (63, 1)]
+START unit-length-two
+STATUS unit-length-two 0
+Loop-free binary section: two complete axes and the hyperbola; 64-color multiplier 2.
+1 layers: 1154 points, 5170 unit pairs, 112 length-two pairs.
+2 layers: 2308 points, 13738 unit pairs, 301 length-two pairs.
+3 layers: 3462 points, 22306 unit pairs, 1782 length-two pairs.
+5-color CNF, 17310 variables and 158525 clauses.
+START unit-exoo
+STATUS unit-exoo 0
+426 exact points: 2,009 unit edges, 892 length-two edges.
+Verified the six-coloring of both distances and the four-coloring of unit edges.
+START unit-distance-two-reduction
+STATUS unit-distance-two-reduction 0
+63 distinct binary unit directions, up to 29 length-two links per quotient edge.
+Total over all 129,024 quotient edges: 1,618,720 length-two links.
+START unit-strip-partial
+STATUS unit-strip-partial 0
+3,402 retained vertices, 21,053 exact induced unit edges, independently checked five-coloring.
+All 60 omitted points are blocked under every one-palette component permutation.
+START unit-strip-triangle-patches
+STATUS unit-strip-triangle-patches 0
+925 triangles: 777 triangle components, 68 diamonds, and four five-vertex patches.
+Each five-vertex patch admits a two-item list obstruction passing the old checks.
+29330 variables, 210683 clauses, SHA-256 7b616b6566c2d29032715e415fd06d748dbd9f311cbdf06553c438a6aef81fff.
+START unit-strip-five-points
+STATUS unit-strip-five-points 0
+8250 induced pentagons, 3605 bowties, 4 induced three-triangle patches.
+52410 variables, 509763 clauses, SHA-256 6f71febfcb623207fb0805842166b09336a104586198d251b02e96839a8560ee.
+START unit-fixed-ends
+STATUS unit-fixed-ends 0
+2308 vertices: all 301 distance-two pairs verified both ways from 34 proper colorings and component swaps.
+1693 vertices: all 237 distance-two pairs verified both ways from 30 proper colorings and component swaps.
+START unit-added-ends
+STATUS unit-added-ends 0
+Verified 60 proper colorings, 1,693 different signatures, and both relations for 7,528 pairs.
+START unit-old-ends
+STATUS unit-old-ends 0
+Verified all 1,300,656 old-pair conditions at the 2,744 high-degree extension points.
+181 base colorings cover all but 298 directly; component flips cover those 298.
+START unit-any-two
+STATUS unit-any-two 0
+All 3,763,396 high-degree pairs have a common extendible model.
+All 18,432 high-degree adjacent pairs can be extended with distinct colors.
+START unit-any-three
+STATUS unit-any-three 0
+181 base colorings cover every high-degree path and triangle and leave 418 triples.
+41 additional exact colorings cover all 398 independent triples and all 20 one-edge triples.
+9d4afd7d9ae2b640ecb9e6198d1f87436dde5730085120a9195ac85525baaeb6  two-distance.cnf
+7b616b6566c2d29032715e415fd06d748dbd9f311cbdf06553c438a6aef81fff  triangle-patches.cnf
+6f71febfcb623207fb0805842166b09336a104586198d251b02e96839a8560ee  five-points.cnf

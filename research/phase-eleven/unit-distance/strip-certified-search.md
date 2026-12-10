@@ -20,3 +20,7 @@ python3.13 continue-strip-list-search.py verify /path/to/inputs /path/to/run \
 `prove` 直接在静态中层公式上出证书，可从空工作目录开始，也可接上已有的禁色核。它找到的中层模型会供下一次 `search` 作为软相位。在同一工作目录续跑时，程序重核既有禁色核及相应的 `outer-*.drat`。`verify` 无需 PySAT。`five-colours.txt` 保存逐点五染，`middle.drat` 保存静态中层不可满足证书。求解用时间软限，外层单份证明的核验时限可另设，整次长跑由串行守卫控制。
 
 本机轻量检查用实际条带中含三角矛盾的已证核分别生成了两份二进制证明，CaDiCaL 1.9.5 生成 271 字节、CaDiCaL 3.0.0 生成 915 字节，DRAT-trim 均通过，损坏的证明被拒绝。空台账下重建的静态中层 CNF 与已冻结 SHA-256 一致。轻量搜索没有给出三层条带的普通五染判定。
+
+## Kanako 搜索回执
+
+取 3402 点部分五染的 1124 个中层标签，补出其余 30 位以形成软相位。这份相位在中层有 22 条同色边，求解时没有把任何相位写成硬子句。CaDiCaL 3.0.0 在串行守卫内搜索了 483.026 秒，累计 3,360,102 次冲突。首个中层候选仍未找到，复验状态为未知。没有生成外层割核或静态不可满足证书。[部分五染](strip-partial-five.md) · [软相位](verification/closed-list-middle-from-partial.txt) · [原始回执](verification/closed-list-cadical300-480-kanako.log)

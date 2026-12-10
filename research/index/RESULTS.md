@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 510 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 522 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4297,3 +4297,101 @@ M₂ 中非五染的有限单位距离图，在每个单位方向的纤维交互
 任意独立 K 子空间的首坐标相对于一个固定非零坐标的比例，在 K 上的次数至多二。K 或其二次子域上的范数图达到维数上界。
 
 [原文](../phase-eleven/cayley/product-level-colouring.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-BINARY-HYPERBOLA-PERIODIC-FIVE-OBSTRUCTION
+
+七边形模二方向按 δ 指数模三分成三类。取其中一类或两类时周期色数恰为四，三类全部出现时得到 F₆₄² 双曲线 Cayley 图，任意五标签至少产生 4506 条同色边。
+
+鉴定两分量有限域同构与每个单位方向，再以精确有限域 Kloosterman 谱的最小特征值 −13 估计每个色类的内部边数。
+
+[原文](../phase-eleven/unit-distance/mod-two-hyperbola.md)
+
+### ML-UNIT-DISTANCE-LENGTH-TWO-DIRECTION-VALUATION-CLASSIFICATION
+
+M_h 中全体长度二方向恰为 (2,η²,η̄²)·δ^k⟨ξ⟩，−h≤k≤h。全部三种模二单位方向与两条非零长度二坐标轴合并后的商图色数恰为 64。
+
+按 2 上方的两种共轭素理想估值分成三支，再应用单位方向分类。商图的坐标线给 64 点团，非立方系数的二次加法映射给 64 染。
+
+[原文](../phase-eleven/unit-distance/length-two-directions.md)
+
+### ML-UNIT-DISTANCE-SLAB-ONE-ONE-AND-TWO-FIVE-COLOURING
+
+1154 点的单层条带同时取单位边与全部 112 条长度二边后，仍存在五染。
+
+以 630 个精确方向重建首层条带中的所有长度二边，并核对给定五标签在 5282 条边上的合法性。
+
+[原文](../phase-eleven/unit-distance/length-two-directions.md)
+
+### ML-UNIT-DISTANCE-DISTANCE-TWO-CHAIN-LOWER-4506
+
+存在一个至多 1622816 点的实际平面单位距离图，对任何一份真五染，至少 4506 条指定链各含一处相距二的异色点。
+
+以一条实际单位边和至多 29 个长度二步实现每条模二边的锚点连接，再把模二至少 4506 条同色边转为各链上的几何异色步。
+
+[原文](../phase-eleven/unit-distance/distance-two-reduction.md)
+
+### ML-UNIT-DISTANCE-TWO-WAY-DISTANCE-TWO-GADGET-REDUCTION
+
+若一个可五染的 n 点单位图有相距二的两端且任何五染都强制同色或任何五染都强制异色，则可构造恰六色平面单位距离图，分别至多 2n−1 点或 426+892(n−2) 点。
+
+同色时重叠端点并旋转两副本，使另一对端点构成单位边。异色时替代 Exoo–Ismailescu 显式两距离图的 892 条长度二边，再取最小非五染顶点核。
+
+[原文](../phase-eleven/unit-distance/distance-two-terminal-dichotomy.md)
+
+### ML-UNIT-DISTANCE-EXOO-TWO-DISTANCE-COORDINATES-AND-COLORS
+
+Exoo–Ismailescu 的 426 点坐标含 2009 条单位边与 892 条长度二边，合图有一份六染，仅单位边的图有一份四染。
+
+从原论文 23 点种子及指定等距操作重建代数坐标，逐边检查两份配色。
+
+[原文](../phase-eleven/unit-distance/distance-two-terminal-dichotomy.md)
+
+### ML-UNIT-DISTANCE-STRIP-FIVE-POINT-LIST-CLASSIFICATION
+
+至多五点的平面单位图在单色名单传播和三角名单并检查后，未排除的不可染形状只有诱导五环、共顶点双三角和三三角相接块。三层条带每侧分别有 8250、3605、4 个对应形状。
+
+用平面单位图排除四点团与三重公共邻点，分类五点图并验证共享边的有序颜色对。按实际几何形状加局部名单约束。
+
+[原文](../phase-eleven/unit-distance/strip-five-point-lists.md)
+
+### ML-UNIT-DISTANCE-STRIP-3402-POINT-INDUCED-FIVE
+
+3462 点三层条带删去 60 点后有一份合法五染，保留 3402 点和 21053 条单位边。对这份配色，任取标签子集并在其各连通分量独立重标，仍无法单独加回任何删点。
+
+核对全部真实边。逐个删点和标签子集查询含其全部相应邻色的单个分量。
+
+[原文](../phase-eleven/unit-distance/strip-partial-five.md)
+
+### ML-UNIT-DISTANCE-LENGTH-TWO-TERMINAL-FLEXIBILITY-IN-TWO-SEEDS
+
+2308 点双层条带的 301 个以及 1693 点拼接的 237 个长度二端点对，每对都能在各自的真五染中分别同色和异色。
+
+精确枚举两距离端点，结合 34 份和 30 份真五染的二色连通分量交换，复验全部端点关系。
+
+[原文](../phase-eleven/unit-distance/length-two-terminal-flexibility.md)
+
+### ML-UNIT-DISTANCE-ONE-POINT-EXTENSIONS-ALL-LENGTH-TWO-PAIR-RELATIONS
+
+1693 点拼接任意添加一个 O[1/7] 点后，其每对相距二的端点都可在真五染中分别同色与异色。
+
+将 ≥2 邻的新旧端点缩到 7528 个有限检查，高邻的旧端点配对共有 1300656 条关系。应用核对过的 181 份旧配色和受固定翻转位限制的二色分量交换。
+
+[原文](../phase-eleven/unit-distance/one-point-terminal-closure.md)
+
+### ML-UNIT-DISTANCE-1693-ANY-TWO-LOCALIZED-ADDITIONS-EXACT-FIVE
+
+1693 点拼接任意添加两个 O[1/7] 点所得诱导单位距离图恰需五色。
+
+高旧邻新增坐标有限，检查 3763396 个可补色模型交集条件以及 18432 条真单位边的异色补入条件，其他配置用低度贪心。
+
+[原文](../phase-eleven/unit-distance/two-point-extension-closure.md)
+
+### ML-UNIT-DISTANCE-1693-ANY-THREE-LOCALIZED-ADDITIONS-EXACT-FIVE
+
+1693 点拼接任意添加三个 O[1/7] 点所得诱导单位距离图恰需五色。
+
+按三点之间的全部四种边形状分解。181 份原模型覆盖全部高邻路径和三角，41 份补充真五染覆盖剩余 398 个独立配置与 20 个单边配置。
+
+[原文](../phase-eleven/unit-distance/three-point-extension-closure.md)

@@ -10,12 +10,16 @@
 
 反射七边形局部化模的可加色数恰为八。沿单位方向复制得到每层 1154 点的精确条带，两层已证五色，三层有逐边核验的六染。[可加极值](localized-additive-eight.md) · [条带与精确转移](line-strip.md)
 
-第二分母层的最小可加色群阶也是八，已有 643 点普通恰五色而可加恰八色的有限例子。1693 点拼接在整个局部化模内添加任意一个点后仍需且只需五色。[第二层极值](second-layer-additive-minimum.md) · [逐点扩张](one-point-extension.md)
+第二分母层的最小可加色群阶也是八，已有 643 点普通恰五色而可加恰八色的有限例子。1693 点拼接任意添加至多三个局部化模点后仍恰需五色。任意单点扩张中，每个相距二的端点对均可分别同色和异色。[第二层极值](second-layer-additive-minimum.md) · [至多三点扩张](three-point-extension-closure.md) · [单点扩张中的终端](one-point-terminal-closure.md)
 
 连续单位方向层的最小可加色群阶，按层数 $1,2,3,4,\ge5$ 依次为 $3,4,6,6,8$。两层含一个 420 点的普通四色图，三染排除只用三角棱柱和短闭步。[方向层分类和坐标构造](direction-intervals.md)
 
 平衡纤维三角首次在第三分母层出现非零闭合差。第二分母层仍有 $21/4$ 的交互密度下界，整个局部化模有 $36/7$ 的下界。三层条带已缩至等价的 3439 点五核。两份双层五染在全部 480 种固定拼接中均不可扩张，三层的普通五染仍待判定。[平衡三角分类](localized-fibre-triangles.md) · [三层缩点和限制类](strip-structural-reductions.md)
 
 此前记录的 25 个外层禁色核都已用单色传播或三角形的名单条件独立验证。中层公式可接左右名单求解，逐核验证不可满足证明或逐边验证全图配色。[名单传播](strip-list-propagation.md) · [双侧搜索和证书复验](strip-certified-search.md)
+
+三层条带已有 3402 点的真五染诱导子图。五点外层名单的全部局部障碍也已分类，给出进一步的中层必要公式。[3402 点配色](strip-partial-five.md) · [五点名单判据](strip-five-point-lists.md)
+
+模二方向合并后三类恰给出有限域双曲线，排除了任意二周期五染。长度二方向另有全参数分类。若能构造一个相距二而在所有五染中固定同色或异色的有限单位距离组件，就能得到恰需六色的图。该组件尚待取得。[模二谱](mod-two-hyperbola.md) · [长度二方向](length-two-directions.md) · [双向构造](distance-two-terminal-dichotomy.md)
 
 [逐项结果](verification/results.jsonl) · [整数局部证书](verification/unit-distance-exact.log)

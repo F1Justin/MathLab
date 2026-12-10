@@ -59,9 +59,44 @@
     "research/phase-eleven/unit-distance/strip-list-propagation.md": "bc03ed8e129427c1d5a9a54d7b773ab47e7b3b3fda4f54f0daf97a0fac309f2b",
     "research/phase-eleven/unit-distance/strip-core-supports.json": "31e4e2e66114d78c37df7b2cc046bb632f2eaa5426c3c3908342bcb2a4461cbf",
     "research/phase-eleven/unit-distance/verify-strip-list-propagation.py": "6225ef6e999576b1e73fc0c72614b6235bd18bb3ae660636f7de279a780fe221",
-    "research/phase-eleven/unit-distance/strip-certified-search.md": "03eee2d535cff02cd17499c5739def1a2ee08641de8c3be12b2bdb6316171f14",
+    "research/phase-eleven/unit-distance/strip-certified-search.md": "05ca5a0c6581100755580431d19904f4b1807e4198bce4c30a205327e9c52d56",
     "research/phase-eleven/unit-distance/continue-strip-list-search.py": "204210edad7eb38605bd74638b8ff1f8c0f3bed5f0e3ad7c28676494a8f88bab",
-    "research/phase-eleven/verification/prime-heights-and-closed-lists-kanako.log": "982d55536e6ff7eed3993ed11eb766775bd563cb8271f123802c9f912d8fb5fc"
+    "research/phase-eleven/verification/prime-heights-and-closed-lists-kanako.log": "982d55536e6ff7eed3993ed11eb766775bd563cb8271f123802c9f912d8fb5fc",
+    "research/phase-eleven/unit-distance/added-point-terminal-colourings.json.gz": "a9427bc764fa3d1cc7ab0373dca2363b96eff339fb87f7aa851c0ed6827d6ec8",
+    "research/phase-eleven/unit-distance/added-point-terminal-flexibility.md": "afa5b64729d5151504e270ed1a300e15a4262f5a160a4b7e9bc801723b172ab6",
+    "research/phase-eleven/unit-distance/distance-two-reduction.md": "3bd20a611a4c79677818af976b652406ab99f90779bbf36585afa5c04d8d2118",
+    "research/phase-eleven/unit-distance/distance-two-terminal-dichotomy.md": "087c2e06fa515936e087ce51861fa6eff316cebcdb79f0d5a9a1623ce56bcb1f",
+    "research/phase-eleven/unit-distance/exoo-ismailescu-two-distance-six.txt": "1d0b4003e05d482c0c6f626375e64931a319bec2da8315a78bf30467e51b74d4",
+    "research/phase-eleven/unit-distance/exoo-ismailescu-unit-four.txt": "36d3efa6edc7c7785fc0f4b4aeb0c4d72e46967a443760ac3aa1049bacced8f4",
+    "research/phase-eleven/unit-distance/length-two-directions.md": "7ba88557777e657cb070d4a6cffc18ab9ba4eda49696858512417322e74b7ce9",
+    "research/phase-eleven/unit-distance/length-two-terminal-colourings.json.gz": "341aff8e1d3d6ae4d9907ebfaa9dee74c57b5e03356277bd0861ad2516f25d23",
+    "research/phase-eleven/unit-distance/length-two-terminal-flexibility.md": "3f19e7eccb365740df693527062bccba06ff8bd7c45fbbe9a8de8d7fd7c82764",
+    "research/phase-eleven/unit-distance/mod-two-hyperbola.md": "7f9b98f29d47a3c41b8cf0829f283fa1bf1856c13af132bd5474659b0c55d2ab",
+    "research/phase-eleven/unit-distance/one-point-terminal-closure.md": "18ac315cf4043abc1746ff034572c6eafba6e9df5cca081be32df12e8a726167",
+    "research/phase-eleven/unit-distance/old-pair-extension-colourings.json.gz": "c40da54ff168e7b93f219dcad237bfdf56a9860b012878afb153c72e714d2280",
+    "research/phase-eleven/unit-distance/strip-five-point-lists.md": "3597ece61c80c7d08ea77db45bbe0709bccf1af3e58dbf486e57ab2f84a2836b",
+    "research/phase-eleven/unit-distance/strip-partial-five.md": "c6be8f9b73fba051d1bc7cb30ea00def7de4b740c7577871513248beb519cafb",
+    "research/phase-eleven/unit-distance/strip-partial-five.txt": "b3aa46bb8e245351ecd22f6f122a0c88fff81d49e1518b39310c934085e5572e",
+    "research/phase-eleven/unit-distance/strip-triangle-patches.md": "bd016733844cf059acceac9333335557f7a6c40e6a9967ac0f606186f8447766",
+    "research/phase-eleven/unit-distance/three-point-extension-closure.md": "2e99775e1e94f59f34382d4f7147d8e40f45db3f81cf3ed0e718b7f47a9b5a78",
+    "research/phase-eleven/unit-distance/three-point-extension-colourings.json.gz": "28c1926a2f1868a4b0892bfb92577417686b7188834f4350003b006ec6b3114b",
+    "research/phase-eleven/unit-distance/two-distance-slab-one-five.txt": "6783ce4bdb9cb1076bba7a46beef20b3b6efe82e5278564844a0e85b42ab43f1",
+    "research/phase-eleven/unit-distance/two-point-extension-closure.md": "ff0bfa14badbc2d8f749f53264a9857517991e645856ef3f5bca229077aa8853",
+    "research/phase-eleven/unit-distance/verify-added-point-terminals.py": "42fde5cb03882ad570377a465cf8010380e89338ca976542766ce1ead9b7bf66",
+    "research/phase-eleven/unit-distance/verify-distance-two-reduction.py": "3a84088f634e875020dfa6eec29dc1c7165fa65bec793f5036032c1d3bb530a8",
+    "research/phase-eleven/unit-distance/verify-exoo-ismailescu-426.py": "64806fa991c921e36cc06f4c82c7be3925c53fe14aa477f411e1d18bdc49238a",
+    "research/phase-eleven/unit-distance/verify-length-two-directions.py": "40c5b67023dac49c310546e0798edf7e5087d526fb7d75ede0fc49db29f95699",
+    "research/phase-eleven/unit-distance/verify-length-two-terminals.py": "628b294d4422781ecfe21b381481d400c9be454691650ead878f681d175b0132",
+    "research/phase-eleven/unit-distance/verify-mod-two-hyperbola.py": "b7491d09090417eb7caa994f01e8bacb41047d46f6e9448df3b9cba076d519e1",
+    "research/phase-eleven/unit-distance/verify-old-pair-extensions.py": "28e8ffcfde4fc54dbd3d4daecfff7c0c725ae85060e5aeb1c9ebb195918dbc0d",
+    "research/phase-eleven/unit-distance/verify-strip-five-point-lists.py": "66f44d9fd8a4453aa294ad69a35e797a3bfcecefb9b90cda9a6f696991c8d4e5",
+    "research/phase-eleven/unit-distance/verify-strip-partial-five.py": "f133282382f49fadc33b2fff35e2b28090c5d54fb15f7d51ace8eb23f784b9fc",
+    "research/phase-eleven/unit-distance/verify-strip-triangle-patches.py": "7a9f938f940a96707a5e3d970b45ccaa576933913c9d1543db11921a70e28b04",
+    "research/phase-eleven/unit-distance/verify-three-point-extensions.py": "a30dfe12ccbf8ee6b8aaa7bcd333a558f99c52c8e29c63ac3370e283cdfc2e9e",
+    "research/phase-eleven/unit-distance/verify-two-point-extensions.py": "6a3ca2a78f7247fd42c6a6730230fe43939d1b3c686af0095e86857f57019799",
+    "research/phase-eleven/unit-distance/verification/closed-list-middle-from-partial.txt": "90e4eda665892cb7f6f7cdc8d3ede6c370ebc11b087e15d33567bfe4bb0cf6d0",
+    "research/phase-eleven/unit-distance/verification/closed-list-cadical300-480-kanako.log": "a9fad16353b1e74f63bf6f78166adf41d40a91c9449a7e519b4d9628ee12289e",
+    "research/phase-eleven/unit-distance/verification/advanced-unit-distance-kanako.log": "1a5aff023a2dd7ea30468ceeb7752a4c492119df16524c1b4b57246aeef31c8b"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -246,6 +281,49 @@
         "sha256": "ce8f364e6874237fc1b9f21960120954ed79358e813a4cc37ecc4cbde128a58d"
       },
       "independent_checker_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee"
+    },
+    {
+      "base_commit": "1e55095f91bbfc88b113e6ea8469abe623b92c18",
+      "scope": "Independent palette and direction results, and complete one-, two- and three-point extension exclusions.",
+      "evidence": "Written proofs, independently tested spectrum, and independent standard-library replay of all twelve exact programs under the Kanako serial guard.",
+      "binary_quotient": {
+        "vertices": 4096,
+        "regular_degree": 63,
+        "lowest_eigenvalue": -13,
+        "monochromatic_lower_bound_five_labels": 4506
+      },
+      "five_point_formula": {
+        "variables": 52410,
+        "clauses": 509763,
+        "sha256": "6f71febfcb623207fb0805842166b09336a104586198d251b02e96839a8560ee"
+      },
+      "partial_strips": {
+        "vertices": 3402,
+        "edges": 21053
+      },
+      "terminal_extensions": {
+        "old_pair_conditions": 1300656,
+        "finite_new_pair_conditions": 7528
+      },
+      "three_point_extensions": {
+        "verified_base_colourings": 181,
+        "verified_extra_colourings": 41,
+        "residual_independent_triples": 398,
+        "residual_one_edge_triples": 20
+      },
+      "closed_list_guarded_search": {
+        "solver": "CaDiCaL 3.0.0 via PySAT 1.9.dev27",
+        "seconds": 483.026,
+        "conflicts": 3360102,
+        "verified_outer_cores": 0,
+        "status": "UNKNOWN",
+        "peak_bytes": 233717760,
+        "receipts": [
+          "verification/closed-list-middle-from-partial.txt",
+          "verification/closed-list-cadical300-480-kanako.log"
+        ]
+      },
+      "verification_receipt": "verification/advanced-unit-distance-kanako.log"
     }
   ]
 }
