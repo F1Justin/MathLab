@@ -334,7 +334,14 @@
     "research/phase-eleven/unit-distance/verification/dense-seed-incremental-4437/incremental-result.json": "d9433f3eeddf2854490afd6d929a9e5a862cfce14ec7488fc37559d825c0fb68",
     "research/phase-eleven/unit-distance/verification/dense-seed-incremental-4437/active-sites.json": "b14fa5b69872d38c329f340dca0f9481019a9f5788ede16f1975ac2b99417942",
     "research/phase-eleven/unit-distance/verification/dense-seed-incremental-4437/dense-incremental-kanako.log": "c76083c5ef80ce016720e6a8959a0e4aea0b60ef25d319ab0b1fbed0cb3afa07",
-    "research/phase-eleven/unit-distance/verification/dense-seed-incremental-4437/best-bottom-five.txt": "c297e3603d244c3aad56ecb55c93e1c6341480d383d02a1841bfb38f22d9e9ce"
+    "research/phase-eleven/unit-distance/verification/dense-seed-incremental-4437/best-bottom-five.txt": "c297e3603d244c3aad56ecb55c93e1c6341480d383d02a1841bfb38f22d9e9ce",
+    "research/phase-eleven/unit-distance/dense-active-1747.md": "67b26545f9986addd35829c1cb1f4ca9529ee593a02484137ba96aa46c4b6529",
+    "research/phase-eleven/unit-distance/continue-dense-active-subgraph.py": "0a0560bb3f5d76ed88ff5190d680daaebedca84bf46dc731347c21071bb9f59b",
+    "research/phase-eleven/unit-distance/verification/dense-active-1747/geometry.json.gz": "fd1460fe001a6c94282865f9f49b6d0359816465610e428e3dc69d5953ccfece",
+    "research/phase-eleven/unit-distance/verification/dense-active-1747/witness-5.txt": "6b9898fd4a997e933a574a1ff4feead498d7deab5ed7e2ffa0b4ed477b21533b",
+    "research/phase-eleven/unit-distance/verification/dense-active-1747/dense-active-induced-kanako.log": "a0098d98305c2d077292bac683454d02d072bd1b293b56eeff8cc2bb255a9ebe",
+    "research/phase-eleven/unit-distance/verification/dense-active-1747/witness-6.txt": "8da111a3843eb97f53f815353bd6e5c6c19b983b50e29c85d456ec63e5a56b3b",
+    "research/phase-eleven/unit-distance/verification/dense-active-1747/search-result.json": "61153ce78973f6c5de9a2daa03f15d01b5ef382e584eb2c29b45eab3794e5dee"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -952,6 +959,11 @@
       "base_commit": "7ccfdbb3a52f49af2f2f118d6229cf7bcfbe8940",
       "decision": "第七轮 UNKNOWN，前六轮各有真五染；无全图五染或六色下界证书。",
       "proof_status": "实验记录和逐边回放。"
+    },
+    {
+      "base_commit": "dbad503da09630c12b1e16cae9788f888c6e9757",
+      "decision": "54 中心选出的 1747 点实际诱导图恰需五色；其独立松弛也可五染。",
+      "proof_status": "精确数域恢复 10,693 条全部边，静态求解得到独立可检的五色见证。"
     }
   ]
 }
