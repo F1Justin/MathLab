@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "6f7a4ce0a7c29b14511640db3f37f45f9f93dab0f013e14b39e0cbdf4f5b1037",
+    "research/phase-eleven/erdos-selfridge/README.md": "a4f62812bbcf3ab65a8e041576379fad816ca60411075021d6010b966d921107",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -167,7 +167,10 @@
     "research/phase-eleven/erdos-selfridge/verification/no45-without-five-fifteen-kanako.log": "1c53866f7cfdbb0c3f03dd453f2190a7c286ac8025bbbb6b92f43cd8f5c65255",
     "research/phase-eleven/erdos-selfridge/no45-seven-eight-root-shapes.md": "a0de0516f077011be55f13de5208a69bd5e754af3636c0178db6116c556a4a7d",
     "research/phase-eleven/erdos-selfridge/verify_no45_seven_group_shape.py": "bfdb6059a0dd6cd423a77b25f4a8bc6b775489820d3155f80b52662bf265928d",
-    "research/phase-eleven/erdos-selfridge/verification/no45-seven-eight-root-shapes-kanako.log": "66b67d56e9239bf3e9b0749a6b64d534dd0e95e04a21d1eb84980069a8d5967f"
+    "research/phase-eleven/erdos-selfridge/verification/no45-seven-eight-root-shapes-kanako.log": "66b67d56e9239bf3e9b0749a6b64d534dd0e95e04a21d1eb84980069a8d5967f",
+    "research/phase-eleven/erdos-selfridge/no45-seven-group-shallow-anchors.md": "56d0c0cafa36686f352b0ba5e0173cd1d597a10a396d8412ca49a28b70f86225",
+    "research/phase-eleven/erdos-selfridge/verify_no45_seven_group_anchors.py": "d5ee6881ca8dac6eb7524e6924bd384419be03bae14534c54aa2f427474e3cb4",
+    "research/phase-eleven/erdos-selfridge/verification/no45-seven-group-shallow-anchors-kanako.log": "5223617984c904608285adee9f8b5674c0ee3bd1fbe6eae8183ac4d487bddebc"
   },
   "subsequent_scope": [
     {
@@ -547,6 +550,11 @@
       "seven": "9 and 27 share a live ternary first digit and 15 uses the opposite live branch.",
       "eight": "A split of 9 and 27 forces 15 to the branch of 27. Three necessary root geometries remain.",
       "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-seven-eight-root-shapes-kanako.log"
+    },
+    {
+      "base_commit": "1a6e74760174d3ffae087a3ee1d6bc3083ebdad3",
+      "decision": "七组至少含两项新的强制浅层素数形状。",
+      "proof_status": "离散根匹配、有理端点上界和 Kanako 守卫回放。"
     }
   ]
 }

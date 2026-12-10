@@ -1,0 +1,11 @@
+kanako_before {"available": 13690351616, "swap_free": 266240, "memory_stall_10s": 0.0, "disk_free": 3094840459264}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+2f24b6029a1d91bf18e12eb3b55567e23024f7480fa64b5cd538c1c4a4fc3a78  verify_no45_ten_without_five.py
+bfdb6059a0dd6cd423a77b25f4a8bc6b775489820d3155f80b52662bf265928d  verify_no45_seven_group_shape.py
+d5ee6881ca8dac6eb7524e6924bd384419be03bae14534c54aa2f427474e3cb4  verify_no45_seven_group_anchors.py
+no shallow 7: upper 207085/10^6
+shallow 7 has only the ordinary label: upper 246040/10^6
+shallow 7 has only the marked label: upper 238526/10^6
+no shallow 11: upper 258288/10^6
+seven-group-shallow-anchors-exit-0
+peak_bytes 18923520
