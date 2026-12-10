@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "a4f62812bbcf3ab65a8e041576379fad816ca60411075021d6010b966d921107",
+    "research/phase-eleven/erdos-selfridge/README.md": "c14e7c74594ebb020cc45660cdf761db94890aa3f812a2c96f28a6d734da3633",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -170,7 +170,11 @@
     "research/phase-eleven/erdos-selfridge/verification/no45-seven-eight-root-shapes-kanako.log": "66b67d56e9239bf3e9b0749a6b64d534dd0e95e04a21d1eb84980069a8d5967f",
     "research/phase-eleven/erdos-selfridge/no45-seven-group-shallow-anchors.md": "56d0c0cafa36686f352b0ba5e0173cd1d597a10a396d8412ca49a28b70f86225",
     "research/phase-eleven/erdos-selfridge/verify_no45_seven_group_anchors.py": "d5ee6881ca8dac6eb7524e6924bd384419be03bae14534c54aa2f427474e3cb4",
-    "research/phase-eleven/erdos-selfridge/verification/no45-seven-group-shallow-anchors-kanako.log": "5223617984c904608285adee9f8b5674c0ee3bd1fbe6eae8183ac4d487bddebc"
+    "research/phase-eleven/erdos-selfridge/verification/no45-seven-group-shallow-anchors-kanako.log": "5223617984c904608285adee9f8b5674c0ee3bd1fbe6eae8183ac4d487bddebc",
+    "research/phase-eleven/erdos-selfridge/no45-seven-groups-forces-81.md": "08fa515e93175a508f2f9a43f810038a2695ae48c74d8bdd72dc0e7a0c85aa84",
+    "research/phase-eleven/erdos-selfridge/prepare_no45_seven_root_profiles.py": "2effb59d40e5d67da8634f2cc4a4705a6f2bce8ad4055f41cddf3d6bfa573354",
+    "research/phase-eleven/erdos-selfridge/verify_no45_seven_root_profiles.cpp": "a6d848fc0d0b6c1751e00f777332bbd36782aa201a1559f6ad7417283a86e831",
+    "research/phase-eleven/erdos-selfridge/verification/no45-seven-root-profiles-kanako.log": "359853447eefdccfd43124be2564db4b50dac5db89c86680111767f0cc9c1aea"
   },
   "subsequent_scope": [
     {
@@ -555,6 +559,11 @@
       "base_commit": "1a6e74760174d3ffae087a3ee1d6bc3083ebdad3",
       "decision": "七组至少含两项新的强制浅层素数形状。",
       "proof_status": "离散根匹配、有理端点上界和 Kanako 守卫回放。"
+    },
+    {
+      "base_commit": "56e0436caa82eb7fd2a5f577db8b25c67ba15b08",
+      "decision": "恰七组的全浅配置及缺有效模 81 配置均已排除。",
+      "proof_status": "有理根匹配包络、整数位置剪枝与两项 Kanako 原始回执。"
     }
   ]
 }

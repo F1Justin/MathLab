@@ -1,0 +1,24 @@
+kanako_before {"available": 14778294272, "swap_free": 266240, "memory_stall_10s": 0.0, "disk_free": 3094840455168}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+2effb59d40e5d67da8634f2cc4a4705a6f2bce8ad4055f41cddf3d6bfa573354  prepare_no45_seven_root_profiles.py
+a6d848fc0d0b6c1751e00f777332bbd36782aa201a1559f6ad7417283a86e831  verify_no45_seven_root_profiles.cpp
+shallow types: [(5, 2, 0), (6, 1, 0), (7, 0, 0)]
+fdbc4640afaf94d573d3a2681e7cfce7cfabcc8150a3a6faafdfc8564d87bc6f  shallow.txt
+P=5, C=2, D=0: 2795 ordinary profiles, 1245302 search nodes, none feasible
+P=6, C=1, D=0: 2795 ordinary profiles, 2971859 search nodes, none feasible
+P=7, C=0, D=0: 2795 ordinary profiles, 4530773 search nodes, none feasible
+shallow exit=0
+missing81 types: [(4, 0, 3), (4, 1, 2), (5, 0, 2), (5, 1, 1), (6, 0, 1)]
+25cb1e55aae46dcdc1075c00163ba19c2e6e97dca1db0dc9bde660f718e70d9e  missing81.txt
+P=4, C=0, D=3, one ordinary deeper label: 2795 ordinary profiles, 181890 search nodes, none feasible
+P=4, C=0, D=3, two at one marked deeper cell: 715 ordinary profiles, 382131 search nodes, none feasible
+P=4, C=1, D=2, one ordinary deeper label: 2795 ordinary profiles, 159812 search nodes, none feasible
+P=4, C=1, D=2, two at one marked deeper cell: 715 ordinary profiles, 324892 search nodes, none feasible
+P=5, C=0, D=2, one ordinary deeper label: 2795 ordinary profiles, 577019 search nodes, none feasible
+P=5, C=0, D=2, two at one marked deeper cell: 715 ordinary profiles, 1211631 search nodes, none feasible
+P=5, C=1, D=1, one ordinary deeper label: 2795 ordinary profiles, 356904 search nodes, none feasible
+P=5, C=1, D=1, two at one marked deeper cell: 715 ordinary profiles, 750625 search nodes, none feasible
+P=6, C=0, D=1, one ordinary deeper label: 2795 ordinary profiles, 801019 search nodes, none feasible
+P=6, C=0, D=1, two at one marked deeper cell: 715 ordinary profiles, 1590177 search nodes, none feasible
+missing81 exit=0
+peak_bytes 152489984

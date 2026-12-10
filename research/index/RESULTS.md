@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 745 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 746 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6159,3 +6159,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 迹-范数计数、同余层正交性、局部范数方程与弱逼近。
 
 [原文](../phase-eleven/unit-distance/local-norm-rotation-spectrum.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-SEVEN-FORCES-DISJOINT-81-AND-DEEP-GROUP
+
+没有四十五倍模数、恰七个三标签折叠组的奇数互异覆盖必出现与模 3、9、27 类均不交的模 81 类，且至少一个折叠组的深度大于等于二。
+
+分开核验全浅和缺有效模 81 的有限形状，每一合法根匹配的质量约束用有理整数运算穷尽。
+
+[原文](../phase-eleven/erdos-selfridge/no45-seven-groups-forces-81.md)
