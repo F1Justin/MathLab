@@ -1,0 +1,20 @@
+kanako
+guard_before not-found inactive
+92e4b7234fe5c73db687ac66a42754e46f890ad60a074d7b52842961114e6655  saturate-dense-active-induced.py
+5ebac11e88c2e582296222dea757785ea48ea777765de850b43da45224b05bea  grow-dense-active-induced.py
+a19fe6c5da2fc7f813a925228c58daa23820022728a908f33eda1f930c3992f7  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-dense-seed.ealxovfT/full/geometry.json.gz
+c2458e3cdcc95f7c49c8ebf838eb969650ae3fa43aa723287e518caac9e9bb72  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-dense-induced-growth.bDEBWGD7/result/latest/geometry.json.gz
+83979ab9fdcb81d4ede2b17f08863b3c4e316aa8fac4f3078174850fbe308c1c  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-dense-induced-growth.bDEBWGD7/result/latest/witness-5.txt
+kanako_before {"available": 14734663680, "swap_free": 249856, "memory_stall_10s": 0.0, "disk_free": 3094801260544}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"trial": 0, "vertices": 3935, "fixed_colour_blockers": 502}
+{"trial": 1, "vertices": 3937, "fixed_colour_blockers": 500}
+{"trial": 2, "vertices": 3932, "fixed_colour_blockers": 505}
+{"trial": 3, "vertices": 3942, "fixed_colour_blockers": 495}
+{"trial": 4, "vertices": 3932, "fixed_colour_blockers": 505}
+{"trial": 5, "vertices": 3940, "fixed_colour_blockers": 497}
+{"trial": 6, "vertices": 3939, "fixed_colour_blockers": 498}
+{"trial": 7, "vertices": 3937, "fixed_colour_blockers": 500}
+{"edges": 27689, "fixed_colour_blockers": 495, "initial_vertices": 1943, "status": "SAT_VERIFIED", "trial_orders": [3935, 3937, 3932, 3942, 3932, 3940, 3939, 3937], "vertices": 3942}
+peak_bytes 190328832
+guard_exit 0

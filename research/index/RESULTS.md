@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 759 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 760 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6297,3 +6297,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 保留新增点真实边的增量选择及完整五染核验。
 
 [原文](../phase-eleven/unit-distance/dense-induced-1943.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNITDIST-DENSE-INDUCED-3942-EXACT-FIVE
+
+固定 1943 诱导图的五染可扩到指定 3942 点、27,689 边的真实诱导单位图，其色数恰五；4437 候选中其余 495 个位置均无法延拓这份固定五染。
+
+固定颜色的逐点真实边延拓、全边回放和剩余位置逐个验证。
+
+[原文](../phase-eleven/unit-distance/dense-induced-3942.md)

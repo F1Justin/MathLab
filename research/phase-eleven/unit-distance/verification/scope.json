@@ -348,7 +348,14 @@
     "research/phase-eleven/unit-distance/verification/dense-induced-1943/growth-result.json": "58e342278858cf199b36324775b88113d2df0e4f7a05157d77372c72566e9c89",
     "research/phase-eleven/unit-distance/verification/dense-induced-1943/dense-induced-growth-kanako.log": "741324a1eaef1e96af0d3f229581d806bb884b87488e233023f696752eca6798",
     "research/phase-eleven/unit-distance/verification/dense-induced-1943/witness-5.txt": "83979ab9fdcb81d4ede2b17f08863b3c4e316aa8fac4f3078174850fbe308c1c",
-    "research/phase-eleven/unit-distance/verification/dense-induced-1943/witness-6.txt": "ddb09bdb895237e8e3ac2dccaa56d77f976d87f77ed9eec2bba531426e4b33df"
+    "research/phase-eleven/unit-distance/verification/dense-induced-1943/witness-6.txt": "ddb09bdb895237e8e3ac2dccaa56d77f976d87f77ed9eec2bba531426e4b33df",
+    "research/phase-eleven/unit-distance/dense-induced-3942.md": "53479dde714bb898e8d9fab9564f13340173e5f90ce5de484f2a141bf3fd42d0",
+    "research/phase-eleven/unit-distance/saturate-dense-active-induced.py": "92e4b7234fe5c73db687ac66a42754e46f890ad60a074d7b52842961114e6655",
+    "research/phase-eleven/unit-distance/verification/dense-induced-3942/geometry.json.gz": "5f2dd2027382c627f4237e7fdb225dca5554f75deb8a791afcca6dae3a44a24e",
+    "research/phase-eleven/unit-distance/verification/dense-induced-3942/saturation-result.json": "0892bf0bf3aaa071af8c4c4b905c5ced1d73157bdc17ec8caa4599aac76d26b0",
+    "research/phase-eleven/unit-distance/verification/dense-induced-3942/witness-5.txt": "296a7cf23f713e7576b159c6655422322b638261b458f3488c27560bd395ee21",
+    "research/phase-eleven/unit-distance/verification/dense-induced-3942/witness-6.txt": "e19122b3712975886c636f3bcc3a43e0e26695b9fa855a1d7bf3172b03c0b4b3",
+    "research/phase-eleven/unit-distance/verification/dense-induced-3942/dense-induced-saturation-kanako.log": "b5e4b884e7b5dc7156d4943662d0ffc155162d6c4722139b6a5217a269c42fb8"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -976,6 +983,11 @@
       "base_commit": "cd4866ee4168768a6c9f8853b4c5a97fa32d65c2",
       "decision": "1943 点真实诱导图恰需五色。",
       "proof_status": "精确几何与逐边五染，增长过程每批真实诱导。"
+    },
+    {
+      "base_commit": "b68939f68dc917eec5af29f96f97b44f77f7ec7e",
+      "decision": "3942 点诱导图恰五色；未纳入位置相对于这一个固定五染全部受阻。",
+      "proof_status": "标准库精确重建全部单位边，逐边核验实际五染并检查固定颜色的饱和。"
     }
   ]
 }
