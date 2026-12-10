@@ -47,3 +47,9 @@ The same mixed-group theorem holds at the tenth positive Jacobi zero for all its
 The strict mixed-group signs hold at the eleventh positive Jacobi zero for all ranks admitting it, all $3\le H\le K<n$, and arbitrary finite nonnegative weights. The upper enclosure of the matched Bessel zero is $8833077/250000$. The empty mask certifies at angle cap $3/40$, while all marked masks certify at $1/10$. This covers every rank from 472. The four masks each use 26 terminal bands and 2,392 spatial boxes. The least rounded lower ordinate is $881876244/2^{50}$.
 
 For ranks 88 through 471, integer evaluation at the genuine Jacobi nodes covers all 15,868,160 pairs with $1\le H\le K<n$ and $K>86$. Every reported mixed-group margin is positive. The bounded-height theorem covers the remaining cases. [Interval receipt](../verification/node-11-continuum.log) · [Finite-rank receipt](../verification/node-11-finite.log)
+
+## The twelfth positive node
+
+At the twelfth positive Jacobi zero, all present mixed groups have their strict outward signs for every admissible rank, pair $3\le H\le K<n$, and finite nonnegative weight choice. The matched Bessel zero is less than $38474767/1000000$. At the empty mask the angle cap is $7/100$, and at the three marked masks it is $1/10$. Together they cover every rank from 550. Each mask uses 30 terminal bands and 2,880 spatial boxes, with smallest lower ordinate $2829763445/2^{50}$ over all four masks.
+
+The integer continuation evaluates the genuine Jacobi zeros at ranks 88 through 549 and all 25,740,022 pairs $1\le H\le K<n$ with $K>86$. The four physical groups each have positive integer margin. The bounded-height theorem covers all remaining permitted ranks and heights. [Interval receipt](../verification/node-12-continuum.log) · [Finite-rank receipt](../verification/node-12-finite.log) · [Guard receipt](../verification/node-12-guard.log)

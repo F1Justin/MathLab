@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 498 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 499 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4192,3 +4192,13 @@ M₂ 中非五染的有限单位距离图，在每个单位方向的纤维交互
 从 Jacobi–Stirling 对角递推抽步数。通过有标记常微分递推及拉普拉斯卷积重建 Lagrange 基准，再用精确 Laurent 系数消去已知初值极部。
 
 [原文](../phase-eleven/gessel-lin-zeng/fixed-deletion-wave-reduction.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-TWELFTH-JACOBI-NODE-ALL-RANKS
+
+在从最右侧计的第十二个正 Jacobi 节点，任意合法秩及 3≤H≤K<n 的双长列 1^p,2^q,H,K 板，每个有效混合组在任意有限非负权下均有严格外向符号。
+
+四种短列掩码由正 Bernstein 下界覆盖秩至少 550。秩 88 至 549 时用整数前缀穷尽 25,740,022 个 K>86 的高度对，其余高度由有界高列定理覆盖。
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md)
