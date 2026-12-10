@@ -239,7 +239,8 @@
     "research/phase-eleven/full-height-columns/schubert/penultimate-quarter-selection.md": "7e9409e70803048038d6d4e16e7523b83e8d3f0a151318438f20c25cc10980a2",
     "research/phase-eleven/full-height-columns/schubert/check_penultimate_quarter_selection.py": "fe151b506264388a8fd2bea69f11444a47b9cb40ff03de0aab629b73612ab90c",
     "research/phase-eleven/full-height-columns/schubert/full-height-dense-short-masks.md": "34899704a55b86406fc9d9806f5102030b0dd756543f67f46980fba6f54a20db",
-    "research/phase-eleven/full-height-columns/schubert/check_full_height_dense_short_masks.py": "c4513c7b3ca2cf2a3ff1b7bdad9a42d48a7712921abe37f64ae08f5209f4a0e1"
+    "research/phase-eleven/full-height-columns/schubert/check_full_height_dense_short_masks.py": "c4513c7b3ca2cf2a3ff1b7bdad9a42d48a7712921abe37f64ae08f5209f4a0e1",
+    "research/phase-eleven/full-height-columns/schubert/penultimate-outer-node-moments.md": "b6e06e27dbd3c01ee3d68188ff16be1ffdc3a25c558854ea7328afae168eec61"
   },
   "subsequent_scope": [
     {
@@ -354,6 +355,11 @@
       "base_commit": "d55376346c1005943a8a5bd6c5918bb3f954cb78",
       "decision": "满高、高一、高二混合的半数选择带全秩成立。",
       "proof_status": "三个相邻秩的回返层归并、十一层 Bernstein 正性与精确尾部吸收。"
+    },
+    {
+      "base_commit": "0c63f232ee2e2018db2c4d00b9216249a7fa547a",
+      "decision": "稀疏规模在显式真实外端节点带严格向外。",
+      "proof_status": "带符号概率的正下降阶乘矩、反向 Jacobi Newton 差与显式误差吸收。"
     }
   ]
 }

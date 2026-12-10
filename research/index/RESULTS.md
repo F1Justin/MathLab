@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 760 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 761 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6307,3 +6307,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 固定颜色的逐点真实边延拓、全边回放和剩余位置逐个验证。
 
 [原文](../phase-eleven/unit-distance/dense-induced-3942.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-SPARSE-OUTER-NODE-MOMENTS
+
+N=n−2，任意选列规模 m≥32，实际正节点只要 sqrt(1−x²)≤m/(18N)，纯倒数第二行的剥离贡献就严格向外。m≥72 时首节点必在其中。
+
+带符号反向转移的正下降阶乘矩夹逼，真节点反向值的 Newton 差和精确二项卷积。
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-outer-node-moments.md)

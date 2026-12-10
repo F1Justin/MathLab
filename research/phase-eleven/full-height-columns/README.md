@@ -59,3 +59,5 @@
 指定倒数第二行高度的选列达到四分之一时，剥离贡献在所有秩严格交错空板。配合已证的至多十列，\(n\le46\) 时两种最高列可不限列数混排，允许任意非负选列集权。 [四分之一全秩定理](schubert/penultimate-quarter-selection.md)
 
 任意多满高列与高一、高二短列混用时，只要指定选列中的满高列数达到 \(\lceil(n-2)/2\rceil\)，所有物理短列组的剥离 gamma 在任意秩严格交错空板。另在 \(n\le15\) 对所有选列规模闭合。 [稠密满高与两种短列](schubert/full-height-dense-short-masks.md)
+
+任意 \(m\ge32\) 个倒数第二行高列，在实际空板节点 \(\sqrt{1-x^2}\le m/(18N)\) 上有严格向外符号。\(m\ge72\) 即覆盖首节点，允许选列比例趋零。 [外端节点矩定理](schubert/penultimate-outer-node-moments.md)
