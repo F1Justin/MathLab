@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 715 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 716 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5857,3 +5857,13 @@ At every rank, boards with at most two columns of height n-2 and arbitrarily man
 First-kind Chebyshev transfer and a concave quadratic evaluated throughout the true Jacobi node range, plus an elementary excursion identity at maximal occupancy.
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-two-column-node-signs.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UD-1693-FIVE-POINT-THIRD-LAYER-REDUCTION
+
+If an arbitrary planar extension by at most five points of the exact 1693-vertex unit-distance seed is not five-colourable, exactly five added points lie in M_3 and each has at least two seed neighbours. The remaining finite pool contains 31,677 positions.
+
+Independent modular and exact cyclotomic reconstruction of exterior edges, monotone degree peeling, complete rooted five-point enumeration, and positive five-colouring witnesses for the seven qualifying exterior configurations.
+
+[原文](../phase-eleven/unit-distance/planar-five-point-reduction.md)

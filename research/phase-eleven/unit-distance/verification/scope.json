@@ -272,7 +272,12 @@
     "research/phase-eleven/unit-distance/five-point-single-old-closure.md": "7870bca41b2fcfeb91e590bdd342ec427a6c840ad6ddc248cd98d567c0b488e9",
     "research/phase-eleven/unit-distance/planar-exterior/verify-five-single-old-leaf-edges.py": "f7b2d9fbd776c9b24c127c8da14d823b7ab6533c3640f6aeaba20b0badb9ff69",
     "research/phase-eleven/unit-distance/verification/five-single-old-leaf-edges-kanako.log": "16a466842bcbc47063c68d279c212abf0f9557a5ed42cb4f08339d21b342fce6",
-    "research/phase-eleven/unit-distance/verification/five-single-old-leaf-edges.json": "6144562cdd01cc75fb8053d0efbc11a811bec1e9d721f88e0f487b10c4e058e7"
+    "research/phase-eleven/unit-distance/verification/five-single-old-leaf-edges.json": "6144562cdd01cc75fb8053d0efbc11a811bec1e9d721f88e0f487b10c4e058e7",
+    "research/phase-eleven/unit-distance/planar-five-point-reduction.md": "eee5a2adee287d7c55e514164f70d4568ee11fa7513332067b10c6829823fb78",
+    "research/phase-eleven/unit-distance/planar-exterior/exterior-contact-edge-sieve.cpp": "15053b8c621adff2691cddf23e9dd44d65af084ae7a63d0879909db21d6a097a",
+    "research/phase-eleven/unit-distance/planar-exterior/verify-five-exterior-attachments.py": "79f24dfcb7efa9cd8b76772861caf2bb83c658f9d2640dd2c4910efa59fb676f",
+    "research/phase-eleven/unit-distance/verification/five-exterior-attachments-kanako.log": "43f0d5528d3c4dce25160542cd7d38c95533337d351eb170cb134312f0c1a887",
+    "research/phase-eleven/unit-distance/verification/five-exterior-attachments.json": "73f331062cbf29a7a062e25e4a881232192b412a9887790a88f146e817729318"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -785,6 +790,15 @@
       },
       "remaining_candidate_positions": 38059,
       "receipt": "research/phase-eleven/unit-distance/verification/five-single-old-leaf-edges-kanako.log"
+    },
+    {
+      "base_commit": "3e9c9de28513c6d7e27aeb70d0f78deaa14a887d",
+      "scope": "Every planar five-point obstruction to five-colourability of the 1693-point seed must lie in its third denominator layer.",
+      "external_edges": 6893,
+      "mixed_edges": 538,
+      "eligible_external_configurations": 7,
+      "remaining_candidate_positions": 31677,
+      "receipt": "research/phase-eleven/unit-distance/verification/five-exterior-attachments-kanako.log"
     }
   ]
 }

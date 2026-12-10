@@ -1,0 +1,13 @@
+kanako
+guard_before not-found inactive
+79f24dfcb7efa9cd8b76772861caf2bb83c658f9d2640dd2c4910efa59fb676f  verify-five-exterior-attachments.py
+15053b8c621adff2691cddf23e9dd44d65af084ae7a63d0879909db21d6a097a  exterior-contact-edge-sieve.cpp
+052a5648b7633291ccb7b4ffcab6b5c9c18d5a1e98a559d0d034a0e4789a2c99  k-double-contacts.json.gz
+kanako_before {"available": 15984214016, "swap_free": 204800, "memory_stall_10s": 0.0, "disk_free": 3095081041920}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+538 modular mixed pair candidates
+6893 modular exterior pair candidates
+{"edges": {"external": 6893, "mixed": 538, "modular_candidates": 7431}, "exterior_core": {"2": 1168, "3": 8}}
+{"complete": true, "counts": {"eligible_with_3_exterior": 7, "size_1": 1176, "size_3": 11, "size_4": 642, "size_5": 21}, "edges": {"external": 6893, "mixed": 538, "modular_candidates": 7431}, "exterior_core": {"2": 1168, "3": 8}, "gaps": 0}
+peak_bytes 199254016
+guard_exit 0
