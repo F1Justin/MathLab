@@ -1,0 +1,7 @@
+kanako_before {"available": 14906515456, "swap_free": 1306624, "memory_stall_10s": 0.0, "disk_free": 3096435806208}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+e00b5dfcdf001122ea53e3cf2c3024e2d5ef4f29b0d3ad7d144364967613811f  research/phase-eleven/unit-distance/verify-old-pair-double-extensions.py
+cbf3cef6164d1e6a8431a904317ee4ac21384ffb168825fbdc813980aeb7a395  research/phase-eleven/unit-distance/old-pair-double-extension-colourings.json.gz
+Verified both old terminal relations for all 18,432 adjacent attachments.
+Verified simultaneous extendibility for all 3,763,396 high-neighbour pairs and 474 old relations.
+peak_bytes 127811584
