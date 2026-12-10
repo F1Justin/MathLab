@@ -1,0 +1,7 @@
+kanako_before {"available": 14891507712, "swap_free": 1290240, "memory_stall_10s": 0.0, "disk_free": 3096441413632}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+6271680d7eb57f49e907224db9cece71be9417cf91f548b477fc2c8aa1441afc  verify_five_rich_seven_free.py
+T5 = 0 loss <= 728033850 / 10^9
+activated seven loss <= 995587620 / 10^9
+P+ <= 1000000 m <= 10^55, at least 2; margin >= 16545 / 10^9
+peak_bytes 51879936

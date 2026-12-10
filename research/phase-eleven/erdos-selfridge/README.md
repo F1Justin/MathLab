@@ -123,3 +123,5 @@ D-np^{a-1},\qquad n(p-1)p^{a-e-1}\ (1\le e<a),\qquad n\ (e=a).
 若恰有三个模数被 9 整除，则其余因子的最小公倍数只剩 347 个必要候选，三个模数均不超过 23,751。[九倍模数的有限范围](three-multiples-of-nine.md)
 
 在无十五倍模数的分支，至少 104 个模数含因子 5 和至少两种其他素因子，最大素因子不超过 \(10^7\) 且模数不超过 \(10^{66}\)。同一窗口中至少 35 个模数的五进指数恰为一。 [证明与四个窗口](five-mixed-support.md) · [精确计算回执](verification/odd-cover-five-mixed-support-kanako.log)
+
+无十五倍模数的奇数互异覆盖至少使用 110 种不同素因子，周期 \(Q>10^{251}\)。三素因子五倍模数在最大窗口中横跨至少 45 个不同素因子集合，且至少两个符合条件的模数恰含一次 5 并避开 7。 [素因子数](no15-rank.md) · [素因子集合](five-mixed-support-sets.md) · [避开 7](five-rich-seven-free.md)

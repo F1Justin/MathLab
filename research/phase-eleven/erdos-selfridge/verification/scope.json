@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "756cb500e3bd4263f9eadffcae66db854273921ad330eb0528724cd245bc57e0",
+    "research/phase-eleven/erdos-selfridge/README.md": "a1f4c7b051335c00d93fbddc4b7d13a5e5c2e4e1f24bebb5f990a1a39afb32fe",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -75,7 +75,16 @@
     "research/phase-eleven/erdos-selfridge/verification/odd-cover-advanced-kanako.log": "fbed0a78971df09357cc57d646d3025973de0a946269403ed90d0cdfd6ee24f0",
     "research/phase-eleven/erdos-selfridge/five-mixed-support.md": "c99cbfff56512ab2e612640a5a151f9b62cde13e5413cd1e8a5821963c63f1e0",
     "research/phase-eleven/erdos-selfridge/verify_five_mixed_support.py": "c98a5dfe79bfe4044a431c1a138dd68bc308912b7fa8426ab6e870bfc0c51123",
-    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-mixed-support-kanako.log": "2d29b275c3555c4f1ac541555b1df6666bc6bf6998f2d157f4ea4fa52af89190"
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-mixed-support-kanako.log": "2d29b275c3555c4f1ac541555b1df6666bc6bf6998f2d157f4ea4fa52af89190",
+    "research/phase-eleven/erdos-selfridge/no15-rank.md": "38a05794099a31de72e8648353cbdc5f8c8596693f2a20f971f84a435835e215",
+    "research/phase-eleven/erdos-selfridge/verify_no15_rank.py": "ed1e1723c089b9009018cc1f3b19691731aeef446f81b9bd2da864e8b9ea103b",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-no15-rank-kanako.log": "37eaeae09d99f82329ee99598ff791b8e180f3cf005fba1192900a8664e41759",
+    "research/phase-eleven/erdos-selfridge/five-mixed-support-sets.md": "9fc3338f2366258d5fd01206cb15d978bf763094a2bca940881124772c13abb4",
+    "research/phase-eleven/erdos-selfridge/verify_five_mixed_support_sets.py": "338370af3edaa604e043dd67120f87e18251d206eb17d24b59c6fc96ddf8acab",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-mixed-support-sets-kanako.log": "feb86fa707b5713528242da17cc7ddd937c464fafbb65b6168bcd2df4e01d147",
+    "research/phase-eleven/erdos-selfridge/five-rich-seven-free.md": "c9fddb31c4fc8093c03d5fb5cc3aeaf86df3d55ef249757279445f4718235555",
+    "research/phase-eleven/erdos-selfridge/verify_five_rich_seven_free.py": "6271680d7eb57f49e907224db9cece71be9417cf91f548b477fc2c8aa1441afc",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-rich-seven-free-kanako.log": "df700f453c5f06321bbeaf55e780049c1ef1c20642dcd4aeedd0f24304020498"
   },
   "subsequent_scope": [
     {
@@ -286,6 +295,29 @@
       "exact_five_exponent_one_loss_upper_bound": "923571701/1000000000",
       "machine": "Kanako serial guard",
       "replay": "odd-cover-five-mixed-support-kanako.log"
+    },
+    {
+      "base_commit": "24f24c093cab3df91fafd819edbc675817b2aaa1",
+      "scope": "No-fifteen branch lower bound of 110 distinct period primes, eight prime support and prime diversity bounds, and two bounded exact-five-exponent moduli avoiding seven.",
+      "period_primes": 110,
+      "period_greater_than": "10^251",
+      "small_rank_loss": "999274687/1000000000",
+      "max_window_supports": [
+        45,
+        24
+      ],
+      "max_window_other_primes": [
+        10,
+        7
+      ],
+      "seven_free_count": 2,
+      "seven_free_margin": "16545/1000000000",
+      "machine": "Kanako serial guard",
+      "receipts": [
+        "odd-cover-no15-rank-kanako.log",
+        "odd-cover-five-mixed-support-sets-kanako.log",
+        "odd-cover-five-rich-seven-free-kanako.log"
+      ]
     }
   ]
 }

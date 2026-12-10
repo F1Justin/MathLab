@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 587 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 590 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4653,3 +4653,29 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 高邻引理及低度延拓后，两端均为旧点时，699 份真五染逐边检验，并对 18,432 条相邻附着边和 3,763,396 个高邻点对核对全部 474 项旧端点关系。
 
 [原文](../phase-eleven/unit-distance/two-point-terminal-closure.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ERDOS-SELF-NO15-110-PERIOD-PRIMES
+
+奇数互异覆盖若没有十五倍模数，其周期至少有 110 个不同素因子且 Q>10^251。
+
+对固定位置的密度帽逐一按素数次序缩小，比较压到前 109 个奇素数。精确损失上界 999274687/10^9。
+
+[原文](../phase-eleven/erdos-selfridge/no15-rank.md)
+
+### ML-ERDOS-SELF-NO15-45-PRIME-SUPPORTS
+
+奇数互异覆盖若无十五倍模数，则在 5∣m、ω(m)≥3、P⁺(m)≤10^7、m≤10^66 的模数中至少出现 45 个不同素因子集合，其并集包含除 5 外至少 10 个素数。只计 v₅(m)=1 时仍分别至少为 24 和 7。
+
+按素因子集合汇总单模数扭曲质量，独立用集合排序和有限素数并的乘积界对比同一窗口的空点质量。
+
+[原文](../phase-eleven/erdos-selfridge/five-mixed-support-sets.md)
+
+### ML-ERDOS-SELF-NO15-EXACT-FIVE-AVOID-SEVEN
+
+奇数互异覆盖若没有十五倍模数，则至少两个模数同时满足 v₅(m)=1、7∤m、ω(m)≥3、P⁺(m)≤10^6 和 m≤10^55。
+
+在第七素数阶段对固定五进标签施两变量仿射推进，后续按原核比较。空点质量减去最重单模数后仍有严格正余量。
+
+[原文](../phase-eleven/erdos-selfridge/five-rich-seven-free.md)

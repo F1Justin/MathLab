@@ -1,0 +1,6 @@
+kanako_before {"available": 14849290240, "swap_free": 1310720, "memory_stall_10s": 0.0, "disk_free": 3096435597312}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+ed1e1723c089b9009018cc1f3b19691731aeef446f81b9bd2da864e8b9ea103b  verify_no15_rank.py
+rank <= 109: loss <= 999274687 / 10^9
+rank >= 110: period > 10^251
+peak_bytes 13529088

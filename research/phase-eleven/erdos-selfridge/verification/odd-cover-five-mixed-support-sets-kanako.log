@@ -1,0 +1,12 @@
+kanako_before {"available": 15855304704, "swap_free": 1306624, "memory_stall_10s": 0.0, "disk_free": 3096435806208}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+338370af3edaa604e043dd67120f87e18251d206eb17d24b59c6fc96ddf8acab  verify_five_mixed_support_sets.py
+P+ <= 10000 size exponent None all supports >= 15 other primes >= 6
+P+ <= 10000 size exponent None exact exponent one supports >= 3 other primes >= 4
+P+ <= 100000 size exponent None all supports >= 42 other primes >= 9
+P+ <= 100000 size exponent None exact exponent one supports >= 22 other primes >= 7
+P+ <= 10000000 size exponent 54 all supports >= 43 other primes >= 9
+P+ <= 10000000 size exponent 54 exact exponent one supports >= 23 other primes >= 7
+P+ <= 10000000 size exponent 66 all supports >= 45 other primes >= 10
+P+ <= 10000000 size exponent 66 exact exponent one supports >= 24 other primes >= 7
+peak_bytes 13787136
