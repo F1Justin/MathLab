@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 590 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 591 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4679,3 +4679,13 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 在第七素数阶段对固定五进标签施两变量仿射推进，后续按原核比较。空点质量减去最重单模数后仍有严格正余量。
 
 [原文](../phase-eleven/erdos-selfridge/five-rich-seven-free.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-TWO-LONG-UPPER-FREQUENCY-20000
+
+双长列 Schubert 板在任意真实正 Jacobi 节点 r=cos θ 上，只要 K sin θ≥20,000，全体有效混合组都具有严格外向符号，对所有第一列高和任意独立有限非负权成立。
+
+逆 Jacobi 状态、减去空组单截自由常数后的 Abel 转移、镜像与三段首频率估计。
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/upper-frequency-20000.md)

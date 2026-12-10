@@ -12,3 +12,5 @@
 ## 秩 512 以内的全部节点
 
 双长列的 \(Z\)-多项式在每个 \(n\le512\)、全部合法列高与有限非负权下都有 \(n\) 个简单负实根。精确整数验证覆盖补充区间的 63,644 个真实正 Jacobi 节点和 4,019,785,984 组节点与列高组合。 [证明与复算](schubert/finite-all-angular.md) · [运行收据](verification/finite-all-angular-88-512-kanako.log)
+
+高频区的全高度符号截点从 \(K\sin\theta\ge10^6\) 降到 \(K\sin\theta\ge20{,}000\)，覆盖所有正 Jacobi 节点及短列权重。 [高频证明](schubert/upper-frequency-20000.md)
