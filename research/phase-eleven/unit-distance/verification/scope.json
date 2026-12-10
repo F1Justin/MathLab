@@ -384,7 +384,13 @@
     "research/phase-eleven/unit-distance/verification/five-mixed-stars-high/at-least-four-two-shared.json": "a4faa20584b579e7cb422b623cbf9967d37276702a4a30b175cca958e6531bcc",
     "research/phase-eleven/unit-distance/verification/five-mixed-stars-high/at-least-four-two-shared-kanako.log": "ae3aa7fc183213aac49aebe0b27c24f027844372d795620da8d616ac12fc8588",
     "research/phase-eleven/unit-distance/verification/five-mixed-stars-high/at-least-four-one-shared.json": "323a879c18f6d3279b051e8e26ea6dadf0b93ea027d93f2d67167dd76dc3bcae",
-    "research/phase-eleven/unit-distance/verification/five-mixed-stars-high/at-least-four-one-shared-kanako.log": "67b1cbb40cc99b9143431aba743cb37756c3a6895019fc99f8ef77e72d1d4bc4"
+    "research/phase-eleven/unit-distance/verification/five-mixed-stars-high/at-least-four-one-shared-kanako.log": "67b1cbb40cc99b9143431aba743cb37756c3a6895019fc99f8ef77e72d1d4bc4",
+    "research/phase-eleven/unit-distance/search-five-induced-cover.py": "f1d7b8fd33ead13c08f03f5897f17a9b5ab30357dfdfe8260e2c3e94a1954062",
+    "research/phase-eleven/unit-distance/verify-five-induced-cover.py": "f2066a8e14008c84392e1cca27d70802210f3ec168f12a18fc03de1c63747879",
+    "research/phase-eleven/unit-distance/verification/five-induced-cover-pilot/artifacts.tar.xz": "2cf7fbe7b5c932fcb702d583cc0889d5017a307c893a982a0954927afcd72858",
+    "research/phase-eleven/unit-distance/verification/five-induced-cover-pilot/independent-replay.json": "81125e7b494b34fc4caefe8a05ae7529d4d45a281edaad7adcf1e5bfda0056cb",
+    "research/phase-eleven/unit-distance/verification/five-induced-cover-pilot/kanako.log": "c9cac371d2a7f8c20d119d74376d7ea8ef90ec1197d1996bb284346df59dc3cb",
+    "research/phase-eleven/unit-distance/verification/five-induced-cover-pilot/selection-result.json": "84170b79ef90a53f6b4a04a82d50500526cc56b885fee0f2e046873db0108f81"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1058,6 +1064,13 @@
       "claim": "Any addition of at most five arbitrary plane points to the 1693-point base has chromatic number five when any added point has at most three old unit neighbours.",
       "verification": "Five prior centre branches and the final exact 3,701,882 configurations were covered by 984 checked base colourings. Remaining five-point candidates are five positions out of the 5,426 with at least four old contacts.",
       "status": "proved"
+    },
+    {
+      "base_commit": "b8c5cae15cb59769a9d55d1ce89286cd4509e8f7",
+      "claim": "Independent geometry and ordinary colour replay for the high-contact five-point pilot and its larger induced colourings.",
+      "verification": "Complete 7,119 vertices and 55,498 exact unit edges. Verified 64 induced five-colourings, largest 6,199 vertices, and 24 ordinary five-colourings of tested extensions. Archived geometry, DIMACS, colourings, summary, and raw guarded replay.",
+      "status": "verified-partial-search",
+      "open": "The static selector and proof step was not reached. Whole pool and all planar five-point extensions remain open."
     }
   ]
 }
