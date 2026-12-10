@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "ad970231db9b3a15c2b9f85faafbddb2666c6a3703ddccdf7dea1defc492618c",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "99765abc2b1623b9872d25d8f2f042fb5c70dd7ce95916caa9330799f24a5609",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -58,7 +58,8 @@
     "research/phase-eleven/gessel-lin-zeng/four-deletion-right-half-line.md": "e4130c2f2f5d775a7dd2a9d0d45c5fcda41d4a35ccbaeb3f801bf2aa8039ab70",
     "research/phase-eleven/gessel-lin-zeng/four-deletion-left-end.md": "4ef79be433e2f959dc8d7d1f2870bc63809206689245ed0843c10e1deb8b39a2",
     "research/phase-eleven/gessel-lin-zeng/check_left_reversal.py": "ce71df001ce5d6e058eaca294b2b90fcb16e3a21f513418c73e24fb6f3cdfb06",
-    "research/phase-eleven/gessel-lin-zeng/verification/left-reversal-kanako.log": "e0415030628e073792070fdc85254b20aa5dd0f80c9851303ee0459c7db46fa8"
+    "research/phase-eleven/gessel-lin-zeng/verification/left-reversal-kanako.log": "e0415030628e073792070fdc85254b20aa5dd0f80c9851303ee0459c7db46fa8",
+    "research/phase-eleven/gessel-lin-zeng/fixed-deletion-adjacent-interlacing.md": "ad3731851e7d2f3520bf34118b5d4f9e341342b8f4243da92cf9a65bc7319e24"
   },
   "subsequent_scope": [
     {
@@ -167,6 +168,14 @@
       "reversed_operator_checks": 99,
       "machine": "Kanako serial guard for coefficient checks",
       "receipt": "left-reversal-kanako.log"
+    },
+    {
+      "base_commit": "fb5f424be86fa834e221be340f35a99c769a1b39",
+      "scope": "Eventual complete chain of simple negative roots and strict adjacent interlacing for every fixed maximum deletion count M.",
+      "all_fixed_deletion_counts": true,
+      "starting_rank": "depends on fixed M and is existential",
+      "weighted_scope": "equal coefficients among deletion sets",
+      "proof": "Gamma–Bessel reciprocal left end, signed characteristic-cone weight, and the general marked-triple-product right-end ordering."
     }
   ]
 }

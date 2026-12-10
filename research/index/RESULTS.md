@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 606 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 607 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4831,3 +4831,13 @@ Gamma–Bessel 倒数核在移动左端有一致相位差 arg(log(1/λ)+iπ/2)�
 Legendre 缺额的正性、装饰单截的精确无穷和与剩余尾，以及逐行的加权卷积误差。
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/upper-forward-450.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-ALL-FIXED-DELETIONS-EVENTUAL-ADJACENT-CHAIN
+
+对任意固定整数 M，存在 k₀(M)，对所有 k≥k₀(M)，等权 Jacobi–Stirling 列 A_{k,i} 在 0≤i≤M 有恰好 2k−i−1 个简单负根，并且 A_{k,i+1} 严格交错 A_{k,i}。
+
+用带符号的特征投影权无损控制任意固定阶的转折余项，再以指数型几何重数、Jacobi 三重积与相邻系数比确定原点根序。与此前的 Gamma–Bessel 左端重叠，最后按次数逐列归纳。
+
+[原文](../phase-eleven/gessel-lin-zeng/fixed-deletion-adjacent-interlacing.md)
