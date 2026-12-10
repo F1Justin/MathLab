@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "018bb5c2655ecb4e52891b29a9ca522f51e68cfa3a64395e3aafb294f1ef4e60",
+    "research/phase-eleven/erdos-selfridge/README.md": "9ababf92f7cc871fc1632b4f08ec8ee3f2cb122dd327f06ec56f526e066278be",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -151,7 +151,11 @@
     "research/phase-eleven/erdos-selfridge/verification/no45-six-absorbed-short-kanako.log": "49e0f62f170f6c16c35651cfaa0cb8b19529c514e5280bf5c6d52269aad8c14c",
     "research/phase-eleven/erdos-selfridge/no45-final-deep-case.md": "d3e393a8f41e6f4696b34e69dff59d9695b911e4e04b05c785bc1d0a8535eba8",
     "research/phase-eleven/erdos-selfridge/prepare_no45_final_deep_case.py": "94cb183a60ed77450c0a7dd07f4a4e7ae194f57014ce6b4af34090e34dcc5c0f",
-    "research/phase-eleven/erdos-selfridge/verification/no45-final-deep-case-kanako.log": "ce6c27d01abd2f16e4d1b27ec399ca194258aa1f8cc563a37bae7e9ce46f38f8"
+    "research/phase-eleven/erdos-selfridge/verification/no45-final-deep-case-kanako.log": "ce6c27d01abd2f16e4d1b27ec399ca194258aa1f8cc563a37bae7e9ce46f38f8",
+    "research/phase-eleven/erdos-selfridge/no45-without-five-nine-groups.md": "7fdeddef89f47a1b63ef87e9942d381ec59c14fa8fe41fa825834513ca840288",
+    "research/phase-eleven/erdos-selfridge/verify_no45_seven_without_five.py": "dada880c45effa4a9da1302bb9851abd62656bbfc26cf8137f727001e33d9548",
+    "research/phase-eleven/erdos-selfridge/verify_no45_eight_without_five.py": "796dba0b3ee55c16f230737a688ea0b49cfb3b812600b8150e0f6d661f6589e8",
+    "research/phase-eleven/erdos-selfridge/verification/no45-without-five-kanako.log": "6eb2f3354ad713f2f42d91d819d602c29168450fc2c9e75ea8088ca1964467a1"
   },
   "subsequent_scope": [
     {
@@ -492,6 +496,14 @@
       "proof": "Exhaustion of the six-group cases, using a stronger suffix expectation budget after subtracting the preceding undistorted stage losses and an exact small-product ternary probability.",
       "verification": "The last five-prime and one-deep template verified empty for both ordinary and double-mark envelopes, with independently pinned input hashes and exit 0.",
       "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-final-deep-case-kanako.log"
+    },
+    {
+      "base_commit": "ad3f796997b72bf2ff16a108845642ce11557c3e",
+      "scope": "No modulus divisible by 45, and no actual modulus 5.",
+      "minimum_groups": 9,
+      "conditional_without_5_or_15": 11,
+      "proof": "Certifies every root-matching geometry at budget 8, with only the same-branch and opposite-15 geometry surviving at budget 10.",
+      "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-without-five-kanako.log"
     }
   ]
 }
