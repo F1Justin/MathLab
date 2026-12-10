@@ -19,7 +19,8 @@
     "research/phase-eleven/vizing/verification/star-variable-corona-kanako.log": "4f5bda8c9349befee8d9eda0bd22cc6e226fa6e410b211ad7470fc92b24a9084",
     "research/phase-eleven/vizing/tight-neighborhood-projection.md": "3baa8e0c8ca2d3d8cf2e51c7d6648e950e2359fbfe9a7b20ee78e55ed3acbec3",
     "research/phase-eleven/vizing/heawood-rank-five.md": "64032e8091792b1e29aaa1de0eb5abd9ff48110ac7428d2e6fcb80625e49797d",
-    "research/phase-eleven/vizing/heawood-rank-six.md": "c5a100b52a284e35526574e902fccb4a7a3904830026e5240463d8765abca8ac"
+    "research/phase-eleven/vizing/heawood-rank-six.md": "c5a100b52a284e35526574e902fccb4a7a3904830026e5240463d8765abca8ac",
+    "research/phase-eleven/vizing/heawood-all-partners.md": "27643419bb2d8d8495bac0a21d353338dde070e5b87692f6c2dd6602d972259e"
   },
   "subsequent_scope": [
     {
@@ -74,6 +75,15 @@
       "theorem": "Heawood companion for all graphs of domination number six and a packing criterion for arbitrary partner graphs",
       "method": "analytic proof, Fano capacity inversion and tight-column row packing",
       "literature": "Hartnell and Rall, doi:10.7151/dmgt.1018"
+    },
+    {
+      "base_commit": "2114586a1c29f736f696b8471bdce8ba5581fdec",
+      "theorem": "sharp weighted integer four-projections for Heawood with every partner and placement, with every one of its 21 minimum dominating sets admissible as the anchor",
+      "method": "analytical two-token Hall obstruction ruled out by the balanced bipartition, using the recolouring argument of Wu and Peng, stated and proved here",
+      "extensions": [
+        "balanced bipartite factors of domination number four with an independent minimum dominating set",
+        "arbitrary false-twin multiplicities outside a fixed Heawood anchor"
+      ]
     }
   ]
 }

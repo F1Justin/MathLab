@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 657 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 660 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5313,3 +5313,29 @@ Every three-point O[1/7] extension of the 1693-vertex seed with two new distance
 证明稿
 
 [原文](../phase-eleven/unit-distance/new-terminal-midpoints.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-BALANCED-BIPARTITE-FOUR-PROJECTION
+
+If every minimum dominating 4-set of a bipartite graph is split two and two, each independent minimum 4-set anchors an integral four-projection of every dominating placement against every partner. This proves the constant-one column-weight inequality.
+
+证明稿
+
+[原文](../phase-eleven/vizing/heawood-all-partners.md)
+
+### ML-VIZING-HEAWOOD-ALL-PARTNERS
+
+The Heawood graph satisfies Vizing's inequality against every finite simple partner, sharply. Each of its 21 minimum dominating sets can be prescribed as anchors in the weighted integral four-projection of every placement.
+
+证明稿
+
+[原文](../phase-eleven/vizing/heawood-all-partners.md)
+
+### ML-VIZING-HEAWOOD-FALSE-TWIN-FAMILY
+
+Every false-twin blow-up of Heawood outside a fixed minimum dominating set has domination number four, two-packing number two, and a weighted integral four-projection against every partner.
+
+证明稿
+
+[原文](../phase-eleven/vizing/heawood-all-partners.md)
