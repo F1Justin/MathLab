@@ -305,7 +305,13 @@
     "research/phase-eleven/unit-distance/verification/dense-seed-4437/geometry.json.gz": "a19fe6c5da2fc7f813a925228c58daa23820022728a908f33eda1f930c3992f7",
     "research/phase-eleven/unit-distance/verification/dense-seed-4437/witness-6.txt": "fe950f9a0ce414a2abd4f858477dc1076dc540a77703037052c246387f544f14",
     "research/phase-eleven/unit-distance/verification/dense-seed-4437/dense-seed-kanako.log": "db8f8633e40e7afe89d1d31f332ba8faafefaebc7e4d1b46577d48ee218dfe94",
-    "research/phase-eleven/unit-distance/verification/dense-seed-4437/search-result.json": "40433b256c7ded6923d1115930b95cf299157c13824b7b6c345f698608426bee"
+    "research/phase-eleven/unit-distance/verification/dense-seed-4437/search-result.json": "40433b256c7ded6923d1115930b95cf299157c13824b7b6c345f698608426bee",
+    "research/phase-eleven/unit-distance/five-point-three-old-reduction.md": "2835e7929015148f90d8d08493b415c1a2cafb84dc5f09f579422006742db89b",
+    "research/phase-eleven/unit-distance/planar-exterior/verify-five-two-old-connected.py": "0018926a9be2b3d6b6a7fe8a65bb158ed22a4c29f849bedbfef39126ed63f47e",
+    "research/phase-eleven/unit-distance/verification/five-two-old-connected/five-two-old-connected-kanako.log": "e9bfc449a888fc7beae0d64f1cc4990632123616c78f9bd1da60e841b030e0e5",
+    "research/phase-eleven/unit-distance/verification/five-two-old-connected/four-neighbours.json": "2e6e7f30d17a18267f48c5f3907c3e0aa0be2362af5c04da648a579cd37bf74e",
+    "research/phase-eleven/unit-distance/verification/five-two-old-connected/one-shared.json": "5a29db85194d990ca65ea9aa95e3a85c62039b175316764b274d94bba7080704",
+    "research/phase-eleven/unit-distance/verification/five-two-old-connected/two-shared.json": "7e20c85ca9e293542c3d19a7c07bef7076869b406d243d019a4b7f5be18f90d3"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -888,6 +894,11 @@
       "six_colour_status": "Explicit SAT_VERIFIED on every exact edge.",
       "five_colour_status": "UNKNOWN after 82 seconds; no verified lower bound of six.",
       "receipt": "research/phase-eleven/unit-distance/verification/dense-seed-4437/dense-seed-kanako.log"
+    },
+    {
+      "base_commit": "df56c0aa2711bee694193b61febebbdf03cb9807",
+      "decision": "五点延拓中任何旧度至多二的情形已全闭合。",
+      "proof_status": "三支均由精确数域和实际种子着色回放完成。"
     }
   ]
 }

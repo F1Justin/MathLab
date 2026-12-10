@@ -1,0 +1,1 @@
+{"bank": 984, "complete": ["four-neighbours"], "counts": [{"cases": 66797, "mode": "four-neighbours", "new_edges": 4}, {"cases": 68228, "mode": "four-neighbours", "new_edges": 5}, {"cases": 5814, "mode": "four-neighbours", "new_edges": 6}], "edges": 203460, "gaps": [], "hubs": 19845, "sites": 31677}

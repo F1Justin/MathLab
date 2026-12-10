@@ -1,0 +1,1 @@
+{"bank": 984, "complete": ["two-shared"], "counts": [{"cases": 228872, "mode": "two-shared", "new_edges": 5}, {"cases": 85984, "mode": "two-shared", "new_edges": 6}, {"cases": 146, "mode": "two-shared", "new_edges": 7}], "edges": 203460, "gaps": [], "hubs": 19845, "sites": 31677}

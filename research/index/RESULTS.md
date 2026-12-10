@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 738 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 739 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6087,3 +6087,13 @@ Third-order real Jacobi-node enclosures from explicit series with positive Berns
 Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bernstein 正性。
 
 [原文](../phase-eleven/full-height-columns/schubert/double-near-full-with-short-columns.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNITDIST-FIVE-ADDITIONS-THREE-OLD-REDUCTION
+
+1693 点种子的任意五个新增平面点，只要其中至少一个对种子至多有二条单位边，扩展图的色数恰为五。因此潜在的五点阻碍全来自 11832 个种子旧度至少三的位置。
+
+精确单位圆交点、各候选的色表 Hall 条件、逐边核验的种子着色和完整局部构型遍历。
+
+[原文](../phase-eleven/unit-distance/five-point-three-old-reduction.md)

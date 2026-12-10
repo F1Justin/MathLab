@@ -1,0 +1,17 @@
+kanako
+guard_before not-found inactive
+0018926a9be2b3d6b6a7fe8a65bb158ed22a4c29f849bedbfef39126ed63f47e  verify-five-two-old-connected.py
+b938a5ef01f732878aaa41922fddd80f86a30735c6f61ff867c33a67c58b384c  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/advanced-next-attachments/paired-circle/exterior-colouring-source/research/phase-eleven/unit-distance/new-terminal-frontier.py
+kanako_before {"available": 14708281344, "swap_free": 266240, "memory_stall_10s": 0.0, "disk_free": 3094840471552}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"mode": "two-shared", "cases": 315002, "gaps_so_far": 0}
+{"bank": 984, "complete": ["two-shared"], "counts": [{"cases": 228872, "mode": "two-shared", "new_edges": 5}, {"cases": 85984, "mode": "two-shared", "new_edges": 6}, {"cases": 146, "mode": "two-shared", "new_edges": 7}], "edges": 203460, "gaps": 0, "hubs": 19845, "sites": 31677}
+branch_exit two-shared 0
+{"mode": "four-neighbours", "cases": 140839, "gaps_so_far": 0}
+{"bank": 984, "complete": ["four-neighbours"], "counts": [{"cases": 66797, "mode": "four-neighbours", "new_edges": 4}, {"cases": 68228, "mode": "four-neighbours", "new_edges": 5}, {"cases": 5814, "mode": "four-neighbours", "new_edges": 6}], "edges": 203460, "gaps": 0, "hubs": 19845, "sites": 31677}
+branch_exit four-neighbours 0
+{"mode": "one-shared", "cases": 3285918, "gaps_so_far": 0}
+{"bank": 984, "complete": ["one-shared"], "counts": [{"cases": 2286207, "mode": "one-shared", "new_edges": 4}, {"cases": 995920, "mode": "one-shared", "new_edges": 5}, {"cases": 3791, "mode": "one-shared", "new_edges": 6}], "edges": 203460, "gaps": 0, "hubs": 19845, "sites": 31677}
+branch_exit one-shared 0
+peak_bytes 228233216
+guard_exit 0
