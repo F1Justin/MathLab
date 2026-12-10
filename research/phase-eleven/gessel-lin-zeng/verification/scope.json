@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "73d30934e2ae95401416fd22c1c0d3dbcc663ecfbf1444d31ccbe7d8c599698e",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "185f4ce9a93badb59a8f8b1092658a49adb60518f410bfc2f3104c2840fcd92c",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -48,7 +48,9 @@
     "research/phase-eleven/gessel-lin-zeng/retained-theta-log-constant.md": "7437d577b143640e1918ba8a79d3d22ffe6d620bbdb37638fc44222fe536d172",
     "research/phase-eleven/gessel-lin-zeng/retained-six-phase.md": "6963b36f2559815e1e2f445968a7284c4b3ceacafeef6872b473c13f399989da",
     "research/phase-eleven/gessel-lin-zeng/verify_six_phase.py": "850e6ddcb7c26f358649c59be289b6d284298f8c9435bbafd7fe069f4cca61a5",
-    "research/phase-eleven/gessel-lin-zeng/retained-moving-right.md": "6384e1f340ff29f53e6e904f56acfc08dd360b8ee46437e3f393f42d372a6373"
+    "research/phase-eleven/gessel-lin-zeng/retained-moving-right.md": "ac639deae7f77093d49d597b1bf2831e336f687b5ae2bbb5160c06a485702715",
+    "research/phase-eleven/gessel-lin-zeng/retained-moving-left.md": "dde4adc327f41c701b560eb9f80365a7f117f2bd5b5e875b65338c9527a0d9c7",
+    "research/phase-eleven/gessel-lin-zeng/retained-adjacent-interlacing.md": "08189b397e32805b1ef11df7162a0e94b09db302c4d408deb3cd588f16a40262"
   },
   "subsequent_scope": [
     {
@@ -103,6 +105,14 @@
       "scope": "Every comparator gap in a fixed right half-line [-B,0) for retained counts up to six, at sufficiently large order.",
       "uniform_transition": "V_m <= v <= sqrt((11 pi^2/10) k/log k) with v=x-log(-x)-1, for fixed m>=2",
       "validated_by": "Independent verification of the characteristic coordinate, branch choice, contour attenuation and sign calculation."
+    },
+    {
+      "base_commit": "f8f811c33374157bd90d4fc4c68ed2f32db49eaf",
+      "scope": "Eventual simple negative roots and strict adjacent interlacing for every fixed retained count, and an independent uniform Eulerian comparison up to six.",
+      "analytic_validation": "Reviewed strip inverse, Puiseux parity and weight bound, full cut Beta integral, phase and derivative signs, adjacent-column ratio transfer and splice root counts. Deduced fixed-window all-root counting independently of the adjacent chain.",
+      "uniform_left_move": "V_m <= v <= epsilon_m k, v = -x+1+log(-x)",
+      "left_neighbour_limit": "-2/j at any fixed left index j",
+      "right_neighbour_asymptotic": "w_j^b/j throughout c sqrt(k) <= j <= floor(sqrt(k log k/D)), any fixed D>pi^2 and c>0, for m>=2"
     }
   ]
 }

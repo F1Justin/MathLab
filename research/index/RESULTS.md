@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 483 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 488 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4052,3 +4052,48 @@ Lambert W 共轭双奇点决定交错相位。用两个解析端区和 3068 个�
 由固定负实区间与右端对数带夹住移动尺度。对 Lambert W 双奇点使用统一钥匙孔轮廓，将各次主项的相位误差压为 o(1/v)，再以相邻 k 的导数恒等式定向穿越。
 
 [原文](../phase-eleven/gessel-lin-zeng/retained-moving-right.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-ALL-FIXED-RETAINED-FINAL-STRICT-CHAIN
+
+对任意固定整数 M≥1，充分大的 k 满足 Aₖ,ₖ≺Aₖ,ₖ₋₁≺⋯≺Aₖ,ₖ₋ₘ（末项 m=M）。各固定保留列的等权多项式最终全部为简单负根。
+
+相邻保留列的 Lambert W 奇点相位差恒为 2θ−ψ。左右移动带各以一致转移补齐，并由近零 theta 位移与固定左根展开接续。逐隙根数和两侧外根恰为目标次数。
+
+[原文](../phase-eleven/gessel-lin-zeng/retained-adjacent-interlacing.md)
+
+### ML-GLZ-RETAINED-ONE-TO-SIX-FINAL-EULERIAN-STRICT
+
+对固定的 1≤m≤6 和充分大的 k，二阶 Eulerian 多项式 Eₖ₊ₘ₋₁ 在整个负实轴上与 Aₖ,ₖ₋ₘ 严格交错。
+
+利用只有两条左割线的逆函数以及整数极点的二阶次数损失，将左迁移带与定序号根接合，再用固定中段的锐利相位界和统一右带补齐。
+
+[原文](../phase-eleven/gessel-lin-zeng/retained-moving-left.md)
+
+### ML-GLZ-NEIGHBOUR-RETAINED-SHARP-TAIL-DISPLACEMENT
+
+固定相邻保留数 m−1,m。固定第 j 个最左根之差趋于 −2/j；对固定 D>π² 及 c>0，当 c√k≤j≤⌊√(k log k/D)⌋，两列第 j 个最右根之差一致渐近于 (j/(j+1))^(k+m−1+j)/j（右端公式 m≥2）。
+
+左端作互反 Gamma 生成式的一阶差。右端在下列根处减去同系数比的零值，再将 theta 导数的相对界和实际位移尺度相消。
+
+[原文](../phase-eleven/gessel-lin-zeng/retained-adjacent-interlacing.md)
+
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-CONSECUTIVE-DIRECTION-ADDITIVE-CLASSIFICATION
+
+七边形局部化模中，连续 ℓ 个单位方向层张成的诱导单位距离图的最小可加染色群阶，对 ℓ=1,2,3,4,≥5 依次为 3,4,6,6,8。
+
+由两支共轭素理想的估值确定全部实际单位方向，给出单层、双层和四层的显式角色，并调用三层及五层的已证下界。
+
+[原文](../phase-eleven/unit-distance/direction-intervals.md)
+
+### ML-UNIT-DISTANCE-TWO-DIRECTION-LAYERS-EXACT-FOUR
+
+两个连续单位方向层张成的诱导单位距离图的普通色数恰为四，已有显式 420 点、1217 条单位边的普通四色有限图。
+
+用三角棱柱沿每次单位步传输模三色差，16 条短闭步将三染假设约化成三种模三矛盾。两个二元角色给出四色上界。
+
+[原文](../phase-eleven/unit-distance/direction-intervals.md)

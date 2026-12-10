@@ -39,11 +39,16 @@
     "research/phase-eleven/unit-distance/one-point-extension.md": "a7be35b88500f33575d692a2de28216e5c22fb803a12743236afe2564edb03ae",
     "research/phase-eleven/unit-distance/verify-one-point-extension.py": "894c0a56f08fde5e172dcbb266c9832a1a15bd0a94e9ab3113ad0fc05efb89a4",
     "research/phase-eleven/unit-distance/one-point-colourings.json": "d07e865524324c38eeb2a2dc2bcdbe8942dc6f310759993279caf20b60b9ac51",
-    "research/phase-eleven/unit-distance/line-strip-search.md": "2d66067cf507a7213b48281b257c71b8ab2d12bc42846c32d00bb5e6e1e55936",
+    "research/phase-eleven/unit-distance/line-strip-search.md": "65b6c42d698b9f80a6ac4767ee87ee7f342e8725f274e008601f189b976a373a",
     "research/phase-eleven/unit-distance/line-strip-cadical300.log": "6cefed0b4cfbc9edda69a418435c5dd89d9eafafa7f6a96249eecbe839fe0195",
     "research/phase-eleven/unit-distance/line-strip-guard.log": "79e70174cc53afe61d179a0f63055c83826753bf34d04c862bd6ff81e9ea5df9",
     "research/phase-eleven/unit-distance/search-three-layer-lists.py": "e99201ca2636eb902ee557f254d77fd67eb728a9133bcccbc92cd027100fd7b1",
-    "research/phase-eleven/unit-distance/line-strip-list-cores.jsonl": "7af28b9d76819e92b9dfdfe53d7b2e52576eabb90600c33ff84c2def480b2076"
+    "research/phase-eleven/unit-distance/line-strip-list-cores.jsonl": "7af28b9d76819e92b9dfdfe53d7b2e52576eabb90600c33ff84c2def480b2076",
+    "research/phase-eleven/unit-distance/direction-intervals.md": "9442629550935a92f605faf28e74f06d279821c4f16bf07e2c05c4d32d2b1544",
+    "research/phase-eleven/unit-distance/verify-direction-intervals.py": "85396aed17d18aca582860293e18f92962c865fce1d8b62f7f8463a5e1863f3e",
+    "research/phase-eleven/unit-distance/run-strip-3462-sat.py": "fd929bcd4658d1fb449fef8d4839ab527669dfea71a6a9671d9894886d241dc2",
+    "research/phase-eleven/unit-distance/strip-three-phases.txt": "bc09ac067e3f72171d89914dda879c51b0a81b55b1d9af62ab89abe0fc9a92fa",
+    "research/phase-eleven/unit-distance/strip-three-run.json": "7f84d746a803174fa6220b382cdc7ef4ad06d42ee5d356c7f68136614408f283"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -154,6 +159,35 @@
       "solver_status": "UNKNOWN",
       "seconds": 287.205,
       "conflicts": 2250040
+    },
+    {
+      "base_commit": "f8f811c33374157bd90d4fc4c68ed2f32db49eaf",
+      "scope": "Exact additive chromatic number of each consecutive direction interval. Two consecutive layers have ordinary chromatic number four.",
+      "layers": [
+        1,
+        2,
+        3,
+        4,
+        "at least 5"
+      ],
+      "least_additive_orders": [
+        3,
+        4,
+        6,
+        6,
+        8
+      ],
+      "finite_graph": {
+        "vertices": 420,
+        "unit_edges": 1217,
+        "ordinary_chromatic_number": 4,
+        "short_closed_walks": 16
+      },
+      "replay": {
+        "command": "python3 -B verify-direction-intervals.py",
+        "method": "Short integer and modular identities"
+      },
+      "three_layer_prior_run_receipt": "strip-three-run.json"
     }
   ]
 }

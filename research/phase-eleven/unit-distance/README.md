@@ -12,4 +12,6 @@
 
 第二分母层的最小可加色群阶也是八，已有 643 点普通恰五色而可加恰八色的有限例子。1693 点拼接在整个局部化模内添加任意一个点后仍需且只需五色。[第二层极值](second-layer-additive-minimum.md) · [逐点扩张](one-point-extension.md)
 
+连续单位方向层的最小可加色群阶，按层数 $1,2,3,4,\ge5$ 依次为 $3,4,6,6,8$。两层含一个 420 点的普通四色图，三染排除只用三角棱柱和短闭步。[方向层分类和坐标构造](direction-intervals.md)
+
 [逐项结果](verification/results.jsonl) · [整数局部证书](verification/unit-distance-exact.log)

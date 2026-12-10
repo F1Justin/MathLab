@@ -1,0 +1,42 @@
+{
+  "input": {
+    "clauses": 149615,
+    "dimacs_sha256": "e1e99fda491837c27884a7cccc4886393c712179914181da0caffdce64b05dfd",
+    "edges": 22306,
+    "points": 3462,
+    "variables": 17310
+  },
+  "machine": "Kanako Linux x86-64 CPython 3.13.5",
+  "phase_initialization": {
+    "file": "strip-three-phases.txt",
+    "hard_assumptions": [],
+    "sha256": "bc09ac067e3f72171d89914dda879c51b0a81b55b1d9af62ab89abe0fc9a92fa",
+    "soft_phase_only": true,
+    "source_geometric_points": 2308,
+    "source_layers": 2
+  },
+  "result": {
+    "conflicts": 2250040,
+    "decisions": 10728045,
+    "guard_log": "line-strip-guard.log",
+    "guard_log_sha256": "79e70174cc53afe61d179a0f63055c83826753bf34d04c862bd6ff81e9ea5df9",
+    "propagations": 1296820480,
+    "raw_log": "line-strip-cadical300.log",
+    "raw_log_sha256": "6cefed0b4cfbc9edda69a418435c5dd89d9eafafa7f6a96249eecbe839fe0195",
+    "resource_peak_bytes": 1226412032,
+    "restarts": 55869,
+    "solver_seconds": 287.205,
+    "status": "UNKNOWN"
+  },
+  "solver": {
+    "conflict_chunk": 50000,
+    "driver": "run-strip-3462-sat.py",
+    "driver_sha256": "fd929bcd4658d1fb449fef8d4839ab527669dfea71a6a9671d9894886d241dc2",
+    "hard_timeout_seconds": 300,
+    "name": "CaDiCaL 3.0.0",
+    "pysat": "1.9.dev27",
+    "seconds_limit": 285,
+    "seed": 20261210,
+    "wheel_sha256": "512328075a11bbc2d4d4b6240f6e0137e254d76545e53197835f1833b1903824"
+  }
+}
