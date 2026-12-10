@@ -6,8 +6,8 @@
   "source_dependencies": {
     "research/phase-eleven/vizing/clone-product.md": "fe0fd289c16f8d27b96ebd89c48e40103a41698067222b9e81252d881028bacd",
     "research/phase-three/vizing.md": "67ffeaeb03204fa6026424f7b2d8a8673c0249d7ddc2f80f4adbe0b64e476832",
-    "research/phase-eleven/vizing/clone-multiplicity-regions.md": "c7041ea28cc77d1333d729fe2eb027ddfe7afa1e903685bc4053cb1951aac7e2",
-    "research/phase-eleven/vizing/affine-onset.md": "997df068a297909a15e16476fba0d590254822230e82ce27550da452c371ca55"
+    "research/phase-eleven/vizing/clone-multiplicity-regions.md": "6e82e3587508cc37a2c6d9c8317e9ece8a2be4c744c1a3c1a1648afccc2cc08c",
+    "research/phase-eleven/vizing/affine-onset.md": "32ce4d359c1317a4bb423029e49e8850089674b5ab47b13a7f10f216cdd2baf0"
   },
   "subsequent_scope": [
     {
@@ -19,6 +19,13 @@
     {
       "base_commit": "c9fdaa403e88b31513909890f89b809280f8890a",
       "scope": "Earlier uniform affine onset and comparator-only reduction to at most two copies per nonisolated independent type."
+    },
+    {
+      "base_commit": "fde1f016e7b90e483083c8c15407c277c47c25d6",
+      "scope": "Asymmetric row and column cutoffs and true or false twin restrictions for a smallest hypothetical counterexample.",
+      "row_cutoff": "|P||Q|+|Q|+1",
+      "column_cutoff": "|P||Q|+|P|+1",
+      "proof_validation": "Checked all adjacency types in the representative compression and weak projection under a true-twin identification. Restored broken TeX and made the shared bound explicit."
     }
   ]
 }

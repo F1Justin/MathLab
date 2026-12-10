@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "20cd25bdd7d6a38244688f827e2d9ccb7baf0e4986d5ff553df814da068e542c",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "b324ff4b7dea548579ce208a20f1637eb1b979d7042c2c9503ac03ca23758664",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -51,7 +51,8 @@
     "research/phase-eleven/gessel-lin-zeng/retained-moving-right.md": "ac639deae7f77093d49d597b1bf2831e336f687b5ae2bbb5160c06a485702715",
     "research/phase-eleven/gessel-lin-zeng/retained-moving-left.md": "dde4adc327f41c701b560eb9f80365a7f117f2bd5b5e875b65338c9527a0d9c7",
     "research/phase-eleven/gessel-lin-zeng/retained-adjacent-interlacing.md": "08189b397e32805b1ef11df7162a0e94b09db302c4d408deb3cd588f16a40262",
-    "research/phase-eleven/gessel-lin-zeng/four-deletion-theta-band.md": "5bf641be368b7fd7feb042b5fd09e9c3a00033369612cc6fa4ce7317093494d0"
+    "research/phase-eleven/gessel-lin-zeng/four-deletion-theta-band.md": "5bf641be368b7fd7feb042b5fd09e9c3a00033369612cc6fa4ce7317093494d0",
+    "research/phase-eleven/gessel-lin-zeng/fixed-deletion-wave-reduction.md": "6e36891f5454b6e7cd1b1b9ea7aac1d6024e60ef5853a67675097e2f9db43abe"
   },
   "subsequent_scope": [
     {
@@ -120,6 +121,11 @@
       "scope": "Rightmost gaps of Ma–Wang four-deletion sufficient comparison",
       "gap_count": "floor(sqrt(2r log r / D)), r=k-2, any fixed D>pi^2",
       "analytic_validation": "Checked squared geometric moments, exact first-mean difference, proxy spacing, weighted theta sign and root labels."
+    },
+    {
+      "base_commit": "fde1f016e7b90e483083c8c15407c277c47c25d6",
+      "scope": "Exact unmarked wave reduction of fixed-deletion generating functions, initial data through order four and the turning-point potential.",
+      "proof_validation": "Recomputed the four Laurent principal parts over the rationals and independently verified the coordinate and potential identities."
     }
   ]
 }

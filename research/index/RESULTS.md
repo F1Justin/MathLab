@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 495 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 498 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4163,3 +4163,32 @@ M₂ 中非五染的有限单位距离图，在每个单位方向的纤维交互
 依据真实单位边逐点剥离并验证五核，重建纤维投影和固定拼接的全部相容列表。
 
 [原文](../phase-eleven/unit-distance/strip-structural-reductions.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-ASYMMETRIC-CLONE-TEMPLATE-CUTOFFS
+
+记 U=|P||Q|。独立非孤立类型作任意异质假孪生复制时，分别把行复制和列复制截在 U+|Q|+1 与 U+|P|+1 即得到全直积支配数的精确有限模板及分段仿射公式。
+
+每个大类型中参与已选克隆对的点数至多为 U。跨核心方向分别保护至多 |Q| 或 |P| 个混合见证，剩余副本可重复该类型的最低代价代表。
+
+[原文](../phase-eleven/vizing/clone-multiplicity-regions.md)
+
+### ML-VIZING-MINIMAL-COUNTEREXAMPLE-TWIN-NEIGHBORHOODS
+
+取总点数最小的潜在 Vizing 反例。两因子均无真孪生点，非空开邻域的假孪生类大小至多二。若 u,v 为一对假孪生且所在因子为 G，则 γ(G−v)=γ(G)−1，每个 G−v 的最小支配集包含 u 并避开共同开邻域。
+
+真孪生或假孪生收缩后，投影全直积的支配集。沿用两份复制截断，再以反例最小性把剩余假孪生化为单点支配临界。
+
+[原文](../phase-eleven/vizing/affine-onset.md)
+
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-FIXED-DELETION-UNMARKED-WAVE-REDUCTION
+
+固定删除数的步数指数生成函数满足 (1−x)Qₜₜ−wΘₓQₜ−Θₓ²Q=0。缩放和平移使所有 w 系数共用 (1−X)Hττ−Θₓ²H=0。四阶初值的极部有精确公式，其转折点换到特征坐标后具有势 −X(4+X)/(16(1−X)³) 及局部指标 1/6、5/6。
+
+从 Jacobi–Stirling 对角递推抽步数。通过有标记常微分递推及拉普拉斯卷积重建 Lagrange 基准，再用精确 Laurent 系数消去已知初值极部。
+
+[原文](../phase-eleven/gessel-lin-zeng/fixed-deletion-wave-reduction.md)
