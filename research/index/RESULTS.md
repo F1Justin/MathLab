@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 608 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 609 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4851,3 +4851,13 @@ Legendre 缺额的正性、装饰单截的精确无穷和与剩余尾，以及�
 反射自由尾的精确总和、相邻逆状态的抵消与按最大段反射的加权卷积上界，加上中央与半秩节点定理。
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/upper-reflected-1000.md)
+
+## [MathLab 第十一期](../phase-eleven/./README.md)
+
+### ML-CAYLEY-NONFIELD-SHARP-PRODUCT-LEVEL-INDEPENDENCE-GAP
+
+设 S 为任意有限域扩张 F/K 上的 m 维 K 线性乘积水平集，m≥2。若 S 不是子域的标量倍，则 α(G_S)≤|K|^{2m−2}，每个 K 和每个 m 都有取等例。任意 S 均不可能有 α(G_S)=|K|^{2m−1}。
+
+乘积极化给出首坐标和、斜核及其乘法稳定子。极端两个维数的情形强迫子域乘法闭合，二次相对范数对每个 m 构造取等。
+
+[原文](../phase-eleven/cayley/product-level-gap.md)

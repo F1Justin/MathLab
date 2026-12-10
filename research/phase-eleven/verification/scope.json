@@ -11,7 +11,8 @@
     "research/phase-eleven/cayley/product-level-colouring.md": "5307594b3c8971adf662b9045a53f6dd207858963764285170ce64f0e73bb6a9",
     "research/phase-eleven/cayley/two-dimensional-product-levels.md": "79a38a69ef5fdbb08dd7db2b12e7ea92d4ca03828bd6734c6b6377544d4bb7f5",
     "research/phase-eleven/cayley/check_two_dimensional_product_levels.py": "cecf16aa036574ddbbc035cc03d08e10be43244979fbbb6864ec8ff0707315ed",
-    "research/phase-eleven/verification/cayley-two-dimensional-kanako.log": "299197602de72bf77e1baea43cef73553014e3fabc77aea6e10c4d232ce996a2"
+    "research/phase-eleven/verification/cayley-two-dimensional-kanako.log": "299197602de72bf77e1baea43cef73553014e3fabc77aea6e10c4d232ce996a2",
+    "research/phase-eleven/cayley/product-level-gap.md": "6059c418d0509279c710573a878594e6fe1a92badf880d5e931fbb880fa8832d"
   },
   "subsequent_scope": [
     {
@@ -49,6 +50,14 @@
         "rank_four": 4,
         "rank_two": 357
       }
+    },
+    {
+      "base_commit": "0f74939a6212933a5721999995ac764b97f1d197",
+      "scope": "Sharp all-dimensional independence gap for nonfield finite-field product levels, all characteristics and all m>=2.",
+      "nonfield_upper_exponent": "2m-2",
+      "sharp_in_every_dimension": true,
+      "excluded_exponent": "2m-1 for all m>=2",
+      "proof": "Multiplicative stabilizers and norm graphs."
     }
   ]
 }
