@@ -1,0 +1,7 @@
+kanako_before {"available": 14945787904, "swap_free": 49152, "memory_stall_10s": 0.0, "disk_free": 3096190861312}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+1085687e88bae5fd71119271a0b33d2f0525c99320d5fb828e28b8e592d09624  verify-low-degree-terminal-wedges.py
+c5ea98d89007dde88929db5b663122261c5c4b96e2caa84216d35633ff92c8ed  adjacent-attachment-inequality-colouring.json
+9,052 exact second-layer wedges yield 7,409 old endpoint pairs. All are distinguishable with every relevant independent attachment.
+Verified 7,109 minimal target sets and 2,082 minimal attachment sets in 10.59s.
+peak_bytes 175542272

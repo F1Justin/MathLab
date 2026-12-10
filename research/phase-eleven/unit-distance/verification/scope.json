@@ -134,7 +134,10 @@
     "research/phase-eleven/unit-distance/adjacent-attachment-inequality.md": "086d34898211bb59767ba007087f12ecbac872f4e830bef9f4355cf4308699c9",
     "research/phase-eleven/unit-distance/verify-adjacent-attachment-inequality.py": "b5d31e308e8885876557b880233137a3ae1eef26dd81456b8eb3be7af5f00a69",
     "research/phase-eleven/unit-distance/adjacent-attachment-inequality-colouring.json": "c5ea98d89007dde88929db5b663122261c5c4b96e2caa84216d35633ff92c8ed",
-    "research/phase-eleven/unit-distance/verification/adjacent-attachment-inequality-kanako.log": "eb85b7dbd6ab5316d8aaae2c068e38efc49cdd0a38167aee5d0b3c737708f25c"
+    "research/phase-eleven/unit-distance/verification/adjacent-attachment-inequality-kanako.log": "eb85b7dbd6ab5316d8aaae2c068e38efc49cdd0a38167aee5d0b3c737708f25c",
+    "research/phase-eleven/unit-distance/low-degree-terminal-wedges.md": "13f92bbe3d813e8de3db17dd098df330cd259d79a10faed31fb6475729b692af",
+    "research/phase-eleven/unit-distance/verify-low-degree-terminal-wedges.py": "1085687e88bae5fd71119271a0b33d2f0525c99320d5fb828e28b8e592d09624",
+    "research/phase-eleven/unit-distance/verification/low-degree-terminal-wedges-kanako.log": "79269ce40e9be6cc49b77ad96a18dd75add1d34fc9687f136c76a63f05ee8afb"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -471,6 +474,12 @@
       "scope": "Every old pair at arbitrary distance with a unit edge between the two localized attachment points.",
       "receipt": "adjacent-attachment-inequality-kanako.log",
       "method": "Exact unit-neighbour enumeration and distinct colour signatures over 700 witnessed models."
+    },
+    {
+      "base_commit": "a7bce3182724193a0449d7c3cf27e57c6d2b2849",
+      "scope": "Degree at most one at a new distance-two terminal in every localized extension by at most three points.",
+      "receipt": "low-degree-terminal-wedges-kanako.log",
+      "method": "Higher-valuation displacement classification and exact second-layer wedge and list masks."
     }
   ]
 }
