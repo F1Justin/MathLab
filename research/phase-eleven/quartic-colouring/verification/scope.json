@@ -19,7 +19,8 @@
   "archived_research_path": "research/phase-twelve",
   "source_dependencies": {
     "research/phase-eleven/quartic-colouring/cayley/sharp-five-form-quadratic-pencils.md": "01132603fe5a79881b7335c507483ceb56b364023cf29669c8f38404eb4b0ad5",
-    "research/phase-eleven/quartic-colouring/cayley/higher-differences.md": "b238c930b9248ccf8fbeb182a0950f1c05f3efe6f4e12786117b4020e652977a"
+    "research/phase-eleven/quartic-colouring/cayley/higher-differences.md": "b238c930b9248ccf8fbeb182a0950f1c05f3efe6f4e12786117b4020e652977a",
+    "research/phase-eleven/quartic-colouring/verification/check-maximal-norm-differences.py": "33cd3b23d9cc786c2a02d6236e0199589d099127dfd73f4f57fc2a3fd3bb513e"
   },
   "subsequent_scope": [
     {
@@ -32,6 +33,12 @@
       "base_commit": "4addc485ca93f3dd94c5a5a3d2761ed63e4ebd5e",
       "new_followup": "equality normal form for q=3,5, and sharp ambient dimension by characteristic",
       "prior_result": "ML-CAYLEY-QUADRATIC-PENCIL-FIVE-SHARP"
+    },
+    {
+      "base_commit": "99e11260b991c8b67ca380396679984983fef5b1",
+      "claim": "The exact minimal degree for simultaneous translation primitives, a sharp finite-field identity test in codimension r, and a classification of realizable directions for maximal-rank affine norm differences in every extension degree.",
+      "verification": "Self-contained Artin–Schreier basis and leading homogeneous ideal proofs. Independent norm orbit enumeration over base fields of sizes 2, 3, 4, and 5 includes extension degrees beyond the total-degree shortcut.",
+      "status": "proved"
     }
   ]
 }

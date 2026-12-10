@@ -31,3 +31,5 @@ Eulerian 矩阵平方及 Erdős 多活动平台最小重叠沿用[上一期的�
 [逐项证据](verification/results.jsonl) · [运行回执](verification) · [文件摘要](verification/SHA256SUMS)
 
 先前的五变量锐界及其 \(q\ge7\) 等号分类已登记。本次用各向同性直线把等号分类推到 \(\mathbb F_3,\mathbb F_5\)，覆盖全部奇有限域，并确定取等四次范数成为真实中心差分所需的最小维数。特征三恰需六维，其余奇特征恰需五维。四次范数局部测试可由低秩项化为至多 \(q^3\) 个一元纤维。 [全奇域正规形与最小维数](cayley/sharp-five-form-quadratic-pencils.md)
+
+[高次差分与极大秩范数](cayley/translation-primitives-and-maximal-norms.md)给出多个独立方向上轨道和、交换差分与最低实现次数的充要判据。余维 \(r\) 的多重仿射零检验在 \(q>r+1\) 时形式有效且阈值锐利，进而完成所有扩张次数上最大秩无零范数作为差分的步长分类。

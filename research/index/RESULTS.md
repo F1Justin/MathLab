@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 779 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 782 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6499,3 +6499,29 @@ A hypothetical distinct odd cover avoiding multiples of 45 and having exactly ei
 exact-rational-and-integer-exhaustion
 
 [原文](../phase-eleven/erdos-selfridge/no45-eight-group-ternary-depth.md)
+
+## [四次 Cayley 染色与全秩高度证书](../phase-eleven/quartic-colouring/README.md)
+
+### ML-CAYLEY-FILTERED-SIMULTANEOUS-TRANSLATION
+
+For K-independent directions on a finite field of characteristic p, orbit totals zero and pairwise commuting differences characterize simultaneous polynomial primitives. The least degree is one beyond the maximum degree of the nonzero input differences.
+
+filtered-binomial-Artin-Schreier-basis
+
+[原文](../phase-eleven/quartic-colouring/cayley/translation-primitives-and-maximal-norms.md)
+
+### ML-CAYLEY-SHARP-MULTIAFFINE-CODIMENSION-TEST
+
+On a K-affine subspace of codimension r, a polynomial that is multi-affine in some split linear coordinates vanishes identically if it vanishes on every K point and q>r+1. The field-size threshold is sharp in this class.
+
+Frobenius-stable-leading-ideal
+
+[原文](../phase-eleven/quartic-colouring/cayley/translation-primitives-and-maximal-norms.md)
+
+### ML-CAYLEY-MAXIMAL-RANK-NORM-DIFFERENCE
+
+For every extension degree d, an affine norm of rank d-1 over q>2 with d at least p-1 is a directional difference only in kernel directions, except for quadratic extensions in characteristic two whose projected step is determined by the trace. For d<p-1 or q=2 every nonzero direction is allowed.
+
+orbit-norm-expansion-and-sharp-affine-identity-test
+
+[原文](../phase-eleven/quartic-colouring/cayley/translation-primitives-and-maximal-norms.md)
