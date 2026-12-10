@@ -1,0 +1,6 @@
+kanako_before {"available": 15410696192, "swap_free": 69632, "memory_stall_10s": 0.0, "disk_free": 3105227026432}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+5-core: 3439/22223; the degree-five vertices induce 28 singletons and 4 edges.
+Parallel-fibre projections: 688 phases / 4228 gains, 2064 mod-three classes / 13855 edges.
+The 480 fixed-witness middles each have at least 74 points with both choices forbidden.
+peak_bytes 27217920

@@ -14,4 +14,6 @@
 
 连续单位方向层的最小可加色群阶，按层数 $1,2,3,4,\ge5$ 依次为 $3,4,6,6,8$。两层含一个 420 点的普通四色图，三染排除只用三角棱柱和短闭步。[方向层分类和坐标构造](direction-intervals.md)
 
+平衡纤维三角首次在第三分母层出现非零闭合差。第二分母层仍有 $21/4$ 的交互密度下界，整个局部化模有 $36/7$ 的下界。三层条带已缩至等价的 3439 点五核。两份双层五染在全部 480 种固定拼接中均不可扩张，三层的普通五染仍待判定。[平衡三角分类](localized-fibre-triangles.md) · [三层缩点和限制类](strip-structural-reductions.md)
+
 [逐项结果](verification/results.jsonl) · [整数局部证书](verification/unit-distance-exact.log)

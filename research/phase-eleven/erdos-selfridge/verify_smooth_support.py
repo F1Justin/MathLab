@@ -38,6 +38,11 @@ def restricted_charge(delta):
 def smooth_reserve(power, log_ten, delta, degree):
     cutoff = 10**power
     lo, hi = (power * x for x in log_ten)
+    return smooth_reserve_at(cutoff, lo, hi, delta, degree)
+
+
+def smooth_reserve_at(cutoff, lo, hi, delta, degree):
+    """Use certified lower/upper bounds lo, hi for log(cutoff)."""
     assert delta <= F(1, 2) and degree * (1 - delta) > 3
     assert 3 * 1000 - 1 <= degree * (1 - delta) * (1000 - 2)
     i4 = sum(F(factorial(4), factorial(4 - j)) / lo**j for j in range(5))
@@ -48,12 +53,16 @@ def smooth_reserve(power, log_ten, delta, degree):
     return 1 - restricted_charge(delta) - tail
 
 
-def largest_weights(group_by_support, count):
+def small_prime_caps():
     primes = (3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61)
     deltas = (0, 0, F(1, 5), F(1, 3), F(6, 11), F(29, 50), F(11, 17),
               F(16, 25), F(19, 27), F(18, 25), F(37, 50), F(29, 39),
               F(31, 41), F(34, 45), F(19, 25), F(37, 50), F(37, 50))
-    caps = {p: F(p - 1, p - 2) / (1 - delta) for p, delta in zip(primes, deltas)}
+    return {p: F(p - 1, p - 2) / (1 - delta) for p, delta in zip(primes, deltas)}
+
+
+def largest_weights(group_by_support, count):
+    caps = small_prime_caps()
     offset = int(group_by_support)
     singles = sorted((c / (p - offset) for p, c in caps.items()), reverse=True)
     later = F(2 * 66, 65 * (67 - offset))

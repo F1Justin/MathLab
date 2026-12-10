@@ -1,0 +1,17 @@
+kanako_before {"available": 15158239232, "swap_free": 53248, "memory_stall_10s": 0.0, "disk_free": 3105243234304}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+420 points and 1,217 unit edges; four-color witness and the three modular cases verified.
+The single-layer three-character and the four-layer six-character separate all steps.
+Both exact nonzero balanced sums occur at exponent six, and no others occur.
+The exceptional hexagon has triangles and no four-clique.
+P+ <= 10^6: reserve > 0.0036
+P+ <= 10^7: reserve > 0.0503, at least 10 moduli and 4 radicals
+P+ <= 10^8: reserve > 0.0596, at least 12 moduli and 5 radicals
+P+ <= 10^9: reserve > 0.06217, at least 13 moduli and 5 radicals
+Unrestricted P+: reserve > 0.062924, at least 13 moduli and 5 radicals
+B=2000000: scaled Euler product <= 2471339893049713/10000000000
+B=10000000: scaled Euler product <= 14612962168227463/10000000000
+m <= 10^42: at least 1 modulus with four or more different primes
+m <= 10^48: at least 5 such moduli on at least 2 supports
+m <= 10^55: at least 10 such moduli on at least 4 supports
+peak_bytes 29327360

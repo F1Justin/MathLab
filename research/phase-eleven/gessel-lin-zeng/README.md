@@ -113,6 +113,8 @@ Ma–Wang 的备注 1 将 $A_{k,4}$ 的实根性归约为 $D_{3k-7}A_{k-1,4}\pre
 
 四删列的等权充分比较已验证至 $k=47$。任意非负加权的四删族首次在 $k=31$ 失效。[四删证明和复算](four-deletions.md)
 
+在同一个四删充分比较中，任意固定 $D>\pi^2$ 时，充分大的 $k$ 有至少 $\lfloor\sqrt{2(k-2)\log(k-2)/D}\rfloor$ 个最右根间隙逐一严格交错。[四删右端对数带](four-deletion-theta-band.md)
+
 两端各有一条严格相邻交错对所有阶成立，交替位置的固定删法也保持严格交错。四删归纳所需的通用两步插入判据有锐利障碍。[全阶交错](adjacent-deletion-strips.md) · [算子界](four-deletion-induction-obstruction.md)
 
 保留三字母的下降多项式可写成四项普通 Stirling 对角乘积所生成的分子。[乘积公式](stirling-product-transform.md)

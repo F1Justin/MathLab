@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "e909682b10ae4299f559ce38db6e5a3417fa5224fe0dbb9b184952c1ee880aa3",
+    "research/phase-eleven/erdos-selfridge/README.md": "7e53eb62fff5820a6d90f2a46e2e9665597d76fd5cb9c2e3c0614849b1d324a4",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -38,11 +38,15 @@
     "research/phase-eleven/erdos-selfridge/last-candidate.md": "6ad57b577aecda2067d56c3517d608102ce4f623c9266703206a48fe1f17b2e2",
     "research/phase-eleven/erdos-selfridge/verify_last_candidate.py": "301e3141c0ea5c0bcd196648f68a82e33d61028f842157db15e08fca2806ed7b",
     "research/phase-eleven/erdos-selfridge/smooth-support.md": "e1bbc2caf6c8eecd67c40cf39ea8784c23eb857d879675b0395066e09ff8a1c1",
-    "research/phase-eleven/erdos-selfridge/verify_smooth_support.py": "da8d72d2981205554e0509268287bcb0c295c7521c87171a6958a02e10be521b",
+    "research/phase-eleven/erdos-selfridge/verify_smooth_support.py": "dceb076eb263187ff29cc7307cd42273c41fba26e5fe4605d8fa259a7dbc6eea",
     "research/phase-eleven/erdos-selfridge/sibling-fibres.md": "592ad299e60d876fc1f40ddae354c2342089900c78a19d7ba71001055891ff7b",
     "research/phase-eleven/erdos-selfridge/nine-multiples-of-five.md": "6cf353d1bdb186515b0104b0b7e0c8a3831afd37c35395af159a6d15a0da44b2",
     "research/phase-eleven/erdos-selfridge/three-multiples-of-nine.md": "47f17e65d65b1e7e71c5620bd9da396dc35cae31d3dec2309ce9a16c1b702c11",
-    "research/phase-eleven/erdos-selfridge/verify_three_multiples_of_nine.py": "012cdcdcbdf09f4ebe17d7e3bd92155fc1b8e781055210324094e0cac926a2cc"
+    "research/phase-eleven/erdos-selfridge/verify_three_multiples_of_nine.py": "012cdcdcbdf09f4ebe17d7e3bd92155fc1b8e781055210324094e0cac926a2cc",
+    "research/phase-eleven/erdos-selfridge/bounded-modulus.md": "efc125dfe6b3b40a210f4efbda28d1c6d384b64e8506b9d8327e7e6620832168",
+    "research/phase-eleven/erdos-selfridge/folded-prime-pairs.md": "6e6db1864774bb115e9245e98c8f252fa262e44267c495c4113d299868733e5f",
+    "research/phase-eleven/erdos-selfridge/verify_modulus_window.py": "ffe03c8b966a12b42279e654121f79a7b7e485de9a7cd97de26b9ec5d864102b",
+    "research/phase-eleven/verification/modulus-window-and-fibre-kanako.log": "3cdc38f12bdf7a3d13f91538763c59e1b856171c9002af8b7e83b3adbb4949dd"
   },
   "subsequent_scope": [
     {
@@ -163,6 +167,17 @@
       "joint_equalities_cofactor_lcm_count": 197,
       "joint_equalities_largest_cofactor_lcm": 2219,
       "joint_equalities_largest_multiple_of_nine": 19971
+    },
+    {
+      "base_commit": "f4cf06874016404cd2220224e5b8a2eae2b89aa0",
+      "scope": "Three absolute modulus windows and the conditional 3/5 pairing theorem",
+      "window_bound_log": "../verification/modulus-window-and-fibre-kanako.log",
+      "window_replay": "python3 -B verify_modulus_window.py",
+      "window_upper_products": {
+        "2000000": "2471339893049713/10000000000",
+        "10000000": "14612962168227463/10000000000"
+      },
+      "folded_external_input": "Dai–Li–Li–Yi, arXiv:2611.15110v1, Section 4.3"
     }
   ]
 }

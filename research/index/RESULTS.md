@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 489 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 495 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4107,3 +4107,59 @@ Lambert W 共轭双奇点决定交错相位。用两个解析端区和 3068 个�
 四种短列掩码由归一化 Bernstein 证书覆盖秩至少 472。秩 88 至 471 时用整数前缀穷尽 15,868,160 个 K>86 的高度对，其余高度由有界高列定理覆盖。
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-FOUR-DELETION-RIGHT-THETA-LOG-WINDOW
+
+令 r=k−2，G=Aᵣ,₀，F=D₃ᵣ₋₁ Aᵣ₊₁,₄。任意固定 D>π² 时，充分大的 r 满足 gⱼ>fⱼ>gⱼ₊₁ 对 j≤⌊√(2r log r/D)⌋ 成立，两列均从原点按模长计根。
+
+用平方型几何重数展开系数比，利用一阶矩的精确差分抵消零值，再用 Jacobi 三重积的导数下界和 Rouché 定理控制右端。
+
+[原文](../phase-eleven/gessel-lin-zeng/four-deletion-theta-band.md)
+
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ODD-COVER-BOUNDED-MODULUS-WINDOWS
+
+任何奇数互异覆盖中，含至少四种素因子的模数，在 m≤10⁴² 且 P⁺≤2×10⁶ 时至少有一个，在 m≤10⁴⁸ 且 P⁺≤2×10⁶ 时至少有五个且涉及两种素因子集合，在 m≤10⁵⁵ 且 P⁺≤10⁷ 时至少有十个且涉及四种素因子集合。
+
+把去掉高素因子数类得到的测度余量与正指数 Euler 暴尾比较，取整数上根和定点向上取整。
+
+[原文](../phase-eleven/erdos-selfridge/bounded-modulus.md)
+
+### ML-ODD-COVER-FOLDED-THREE-FIVE-PRIME-PAIRING
+
+奇数互异覆盖若无 15 的倍数，则至少有七个 (d,j) 配对使 3ʲd、5ʲd 同时出现，涉及至少五种 d>1，其中 (d,30)=1 且 P⁺(d)≤10⁷。若无 45 的倍数，则至少有两个 (d,j) 组各含 3ʲd、5ʲd、3·5ʲd 中至少两个模数。
+
+随机将三叉前缀嵌入五叉前缀以消去五进坐标，用条件期望控制配对产生的重复类总质量。
+
+[原文](../phase-eleven/erdos-selfridge/folded-prime-pairs.md)
+
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-LOCALIZED-BALANCED-FIBRE-TRIANGLES
+
+七边形模 M₂ 的每个相位平衡三角形均几何闭合，M₃ 已有带非零闭合差的全平衡纤维 K₄，整个 O[1/7] 中不存在全平衡纤维 K₅。
+
+两个共轭估值将规范化的异常指数界在七以内，精确枚举 330 个单位方向，唯一异常来自指数六并与变号和保相位共轭等价。
+
+[原文](../phase-eleven/unit-distance/localized-fibre-triangles.md)
+
+### ML-UNIT-DISTANCE-LOCALIZED-CRITICAL-FIBRE-DENSITY
+
+M₂ 中非五染的有限单位距离图，在每个单位方向的纤维交互图中都有平均度至少 21/4 的子图。整个 O[1/7] 中有同样形式的 36/7 下界。
+
+度对应染色给出低度块分解，删去完全平衡 K₄ 或 K₅ 的可能性后使用有理放电转移。
+
+[原文](../phase-eleven/unit-distance/localized-fibre-triangles.md)
+
+### ML-UNIT-DISTANCE-STRIP-5CORE-FIXED-MIDDLE-WITNESSES
+
+3462 点条带可五染当且仅当其 3439 点、22223 边的五核可五染。两份固定双层五染经全部 480 种选择与标签置换后，每种固定拼接至少有 74 个中层点的两个候选色都被禁止。
+
+依据真实单位边逐点剥离并验证五核，重建纤维投影和固定拼接的全部相容列表。
+
+[原文](../phase-eleven/unit-distance/strip-structural-reductions.md)

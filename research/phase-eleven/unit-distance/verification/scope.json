@@ -48,7 +48,14 @@
     "research/phase-eleven/unit-distance/verify-direction-intervals.py": "85396aed17d18aca582860293e18f92962c865fce1d8b62f7f8463a5e1863f3e",
     "research/phase-eleven/unit-distance/run-strip-3462-sat.py": "fd929bcd4658d1fb449fef8d4839ab527669dfea71a6a9671d9894886d241dc2",
     "research/phase-eleven/unit-distance/strip-three-phases.txt": "bc09ac067e3f72171d89914dda879c51b0a81b55b1d9af62ab89abe0fc9a92fa",
-    "research/phase-eleven/unit-distance/strip-three-run.json": "7f84d746a803174fa6220b382cdc7ef4ad06d42ee5d356c7f68136614408f283"
+    "research/phase-eleven/unit-distance/strip-three-run.json": "7f84d746a803174fa6220b382cdc7ef4ad06d42ee5d356c7f68136614408f283",
+    "research/phase-eleven/unit-distance/localized-fibre-triangles.md": "957cb2a248c353c383bf3227644284e0e167824409980040e46a89567aa870d6",
+    "research/phase-eleven/unit-distance/verify-localized-fibre-triangles.py": "a66663bf6b937087a60fd15292945aebfabb31887324faa857348b8f9585abb7",
+    "research/phase-eleven/unit-distance/strip-structural-reductions.md": "302c0a0b433cb420908a780fb584d94d5562e7bd27df9c2253fda7362f9813db",
+    "research/phase-eleven/unit-distance/verify-strip-structure.py": "32d78989188ad30e6eb1ec9d8f605b928da3c8c9353f01092551f4db8c7e2ccb",
+    "research/phase-eleven/unit-distance/strip-second-pair-colours.json": "f8808a0fc4d86517163f709da2ae77dce58d37767a15c9f53cb9301116a75e6a",
+    "research/phase-eleven/verification/modulus-window-and-fibre-kanako.log": "3cdc38f12bdf7a3d13f91538763c59e1b856171c9002af8b7e83b3adbb4949dd",
+    "research/phase-eleven/unit-distance/verification/unit-distance-strip-structure-kanako.log": "577accd31e9ab1aaf3960945f1b2cca5f0b4e2ca6a5f77c3d90649b70072354d"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -188,6 +195,30 @@
         "method": "Short integer and modular identities"
       },
       "three_layer_prior_run_receipt": "strip-three-run.json"
+    },
+    {
+      "base_commit": "f4cf06874016404cd2220224e5b8a2eae2b89aa0",
+      "scope": "Exact fibre balance classification, density and structural strip reductions",
+      "replay_receipts": [
+        "../verification/modulus-window-and-fibre-kanako.log",
+        "verification/unit-distance-strip-structure-kanako.log"
+      ],
+      "strip_core": {
+        "vertices": 3439,
+        "edges": 22223
+      },
+      "phase_interaction": {
+        "fibres": 688,
+        "gains": 4228
+      },
+      "mod_three_graph": {
+        "vertices": 2064,
+        "edges": 13855
+      },
+      "fixed_witnesses": {
+        "combinations": 480,
+        "minimum_both_forbidden": 74
+      }
     }
   ]
 }
