@@ -51,3 +51,5 @@
 断开的三点扩张也已闭合旧端点异色。结合连通分支和删点归约，在这个 1693 点底图的任意至多三点局部扩张中，两旧端点相距二就总有使两者异色的五染。断开构型的同色关系仍有待判定的组合。 [证明](disconnected-triple-terminals.md) · [纯证书复算](verification/disconnected-unequal-kanako.log)
 
 有限阿贝尔 Cayley 图能单射保持全部单位边，恰当且仅当各反向步对应的循环子群构成直积。每种可实现的图都有忠实代数坐标，色数至多三。另归档两条各新增 36 点的精确五染轨迹及 23 份新增同色底模。 [几何分类](finite-abelian-cayley-embeddings.md) · [扩张轨迹](augmentation-trajectories.md) · [共享底模](shared-terminal-witnesses.md)
+
+对三元 Cayley 图，即使允许非邻顶点重合，保留全部平面单位边也等价于线性三染。一般有限阿贝尔 Cayley 图若步阶仅为 2、3、4，则保单位边映射等价于普通三染，纯二、四阶时等价于二染。短环形式方向的证明也给出一般图的有理循环空间判据。 [三元线性定理](ternary-cayley-plane-homomorphisms.md) · [短环推广](short-cycle-cayley-homomorphisms.md)

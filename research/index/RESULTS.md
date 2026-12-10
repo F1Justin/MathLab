@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 643 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 645 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5185,3 +5185,21 @@ An independently verified 825-colouring bank reduces the old-terminal equality g
 无求解器复算
 
 [原文](../phase-eleven/unit-distance/shared-terminal-witnesses.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-TERNARY-CAYLEY-PLANE-HOMOMORPHISM-LINEAR-THREE
+
+A loopless Cayley graph on F_3^d admits a plane unit-distance homomorphism, with nonadjacent vertices allowed to coincide, if and only if it admits a linear three-colouring.
+
+解析充要条件
+
+[原文](../phase-eleven/unit-distance/ternary-cayley-plane-homomorphisms.md)
+
+### ML-UNIT-SHORT-ORDER-ABELIAN-CAYLEY-HOMOMORPHISMS
+
+A finite abelian Cayley graph whose generator orders are 2, 3 or 4 admits a plane unit-distance homomorphism exactly when it is three-colourable. For generators of orders 2 or 4 the corresponding condition is bipartiteness. More generally triangle-and-square generation of the rational cycle space forces three colours in such a realization, and square generation forces two.
+
+短环方向积分解析证明
+
+[原文](../phase-eleven/unit-distance/short-cycle-cayley-homomorphisms.md)
