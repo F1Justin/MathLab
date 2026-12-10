@@ -144,3 +144,5 @@ python3 -B verify.py
 固定删除数的根间交错已经延伸到随 \(k\) 移动的幂尺度区间。对某个 \(\epsilon_M>0\)，两端距原点分别约为 \(k^{2\epsilon_M}/4\) 和 \(4e^{-2}e^{-k^{\epsilon_M}}\)，各列未覆盖的根至多有 \(O_M(k^{1-\epsilon_M})\) 个。Ma–Wang 四删充分比较覆盖同一移动带。 [统一传播和转移证明](fixed-deletion-moving-band.md)
 
 四删充分比较的右端全部接通。对任意固定 \(B>0\)，充分大的 \(r\) 时，\([-B,0)\) 内比较多项式的全部相邻根间隙逐根严格交错，最右根次序也已确定。 [斜割缝的统一转移证明](four-deletion-right-half-line.md)
+
+等权四删列已证明最终全阶实根。对所有充分大的 \(r\)，\(D_{3r-1}A_{r+1,4}\prec A_{r,0}\)，故充分大的 \(k\) 下 \(A_{k,4}\) 恰有 \(2k-5\) 个简单负根。起始阶为存在性常数。任意固定删除数的相邻交错也覆盖了全部左端。 [全比较证明](four-deletion-left-end.md) · [倒数恒等式复算](verification/left-reversal-kanako.log)

@@ -1,0 +1,6 @@
+kanako_before {"available": 15114289152, "swap_free": 2310144, "memory_stall_10s": 0.0, "disk_free": 3096428339200}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+ce71df001ce5d6e058eaca294b2b90fcb16e3a21f513418c73e24fb6f3cdfb06  check_left_reversal.py
+Reversed elementary-symmetric series: 810 exact coefficient agreements.
+Reversed four-deletion insertion: 99 exact coefficient agreements.
+peak_bytes 12648448

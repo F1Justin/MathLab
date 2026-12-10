@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "661be2ca5b928f7f9bdb112c78fee6564279e1a63d67740adb0a4bcd1a0d3ea2",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "ad970231db9b3a15c2b9f85faafbddb2666c6a3703ddccdf7dea1defc492618c",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -55,7 +55,10 @@
     "research/phase-eleven/gessel-lin-zeng/fixed-deletion-wave-reduction.md": "6e36891f5454b6e7cd1b1b9ea7aac1d6024e60ef5853a67675097e2f9db43abe",
     "research/phase-eleven/gessel-lin-zeng/fixed-deletion-bulk.md": "f73b93483bd322a4abeebcc8b7d8672e46aa58b20f8043594bde943236b70e02",
     "research/phase-eleven/gessel-lin-zeng/fixed-deletion-moving-band.md": "163cb068ef3d104056710bf47ecef4a79a7a35a9726885627347e3f25707adce",
-    "research/phase-eleven/gessel-lin-zeng/four-deletion-right-half-line.md": "e4130c2f2f5d775a7dd2a9d0d45c5fcda41d4a35ccbaeb3f801bf2aa8039ab70"
+    "research/phase-eleven/gessel-lin-zeng/four-deletion-right-half-line.md": "e4130c2f2f5d775a7dd2a9d0d45c5fcda41d4a35ccbaeb3f801bf2aa8039ab70",
+    "research/phase-eleven/gessel-lin-zeng/four-deletion-left-end.md": "4ef79be433e2f959dc8d7d1f2870bc63809206689245ed0843c10e1deb8b39a2",
+    "research/phase-eleven/gessel-lin-zeng/check_left_reversal.py": "ce71df001ce5d6e058eaca294b2b90fcb16e3a21f513418c73e24fb6f3cdfb06",
+    "research/phase-eleven/gessel-lin-zeng/verification/left-reversal-kanako.log": "e0415030628e073792070fdc85254b20aa5dd0f80c9851303ee0459c7db46fa8"
   },
   "subsequent_scope": [
     {
@@ -153,6 +156,17 @@
       "right_transfer_overlap_D": "11 pi^2 / 10",
       "remaining_gap_bound": "O(r^(1-epsilon)) on the left",
       "proof": "Analytic slit-sector wave estimate and theta-band overlap."
+    },
+    {
+      "base_commit": "472adcb34d41a64e17a8f50eda093a9eb0897fb9",
+      "scope": "Eventual strict Ma–Wang sufficient comparison on the whole negative real line and all simple negative roots for the equal-weight deletion count four, together with full left-end adjacent interlacing for every fixed deletion band.",
+      "all_roots": true,
+      "starting_rank": "existential",
+      "validated_small_rank_through": 47,
+      "elementary_identity_checks": 810,
+      "reversed_operator_checks": 99,
+      "machine": "Kanako serial guard for coefficient checks",
+      "receipt": "left-reversal-kanako.log"
     }
   ]
 }

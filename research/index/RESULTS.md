@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 602 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 604 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4793,3 +4793,21 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 逐个加法陪集独立随机化有限图的仿射标签，使用稠密核与有限群平均识别连续投影，随后逐位移求相关。
 
 [原文](../phase-eleven/unit-distance/residue-colouring-stationary-law.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-UNWEIGHTED-FOUR-DELETION-EVENTUAL-ALL-NEGATIVE
+
+存在整数 k₀，使等权四删 Jacobi–Stirling 下降多项式 A_{k,4} 对每个 k≥k₀ 都有 2k−5 个简单负根。更强地，D_{3k−7}A_{k−1,4} 严格交错 A_{k−2,0}。
+
+反转级数的 Gamma 积分化成 Bessel K 核，统一旋转两条复射线控制左端主相位。左端固定尺度、中段与原点带接合，继而应用 Ma–Wang 插入算子恒等式。
+
+[原文](../phase-eleven/gessel-lin-zeng/four-deletion-left-end.md)
+
+### ML-GLZ-FIXED-DELETION-ALL-LEFT-END-GAPS
+
+对任意固定删除数上限 M，存在 B_M>0，使得充分大的 k 时，等权 A_{k,i} 在 (−∞,−B_M] 的每个根间隙恰有一个 A_{k,i+1} 的简单负根，对 0≤i<M 一致成立。
+
+Gamma–Bessel 倒数核在移动左端有一致相位差 arg(log(1/λ)+iπ/2)。固定最左根共用 sin(πh)/(πh) 而一阶删除修正严格排序。
+
+[原文](../phase-eleven/gessel-lin-zeng/four-deletion-left-end.md)

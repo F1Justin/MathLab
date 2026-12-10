@@ -19,11 +19,11 @@
 - [WT 正概率平滑与连续跑者目录](wt-positive-smoothing/README.md)
 - [Jacobi 混合和的首列归一化](jacobi-first-cut-normalization/README.md)
 - [Schubert 第七、第八正 Jacobi 节点](jacobi-first-cut-mean/README.md)
-- [Schubert 第九至第十二正 Jacobi 节点](jacobi-higher-positive-nodes/README.md)
+- [Schubert 中央全秩、前十二节点和高频界](jacobi-higher-positive-nodes/README.md)
 - [Erdős–Selfridge 奇数覆盖的最小公倍数下界](erdos-selfridge/README.md)
 - [反射七边形模的单位距离提升](unit-distance/README.md)
 - [复制独立点后的笛卡尔积支配数](vizing/README.md)
-- [Gessel–Lin–Zeng 固定保留数的最终全根交错](gessel-lin-zeng/README.md)
+- [Gessel–Lin–Zeng 四删最终全根实性与固定保留数交错](gessel-lin-zeng/README.md)
 
 
 2026 年 12 月 9 日。本轮得到有限域平面 Cayley 染色的最小障碍次数全分类，闭合增长阈值在 \(j/W(n)\to1\) 的非实根缺口，并推进 Schubert 相邻行、Gamma 有序六次条带、WT 窗口近似和多平台最小重叠。证明及计算材料为本地研究稿，外部审查尚未进行。
@@ -38,7 +38,7 @@
 
 ## Schubert 拟阵
 
-双长列 \(1^p,2^q,H,K\) 在 \(K\le86\) 时全秩实根。从最右侧起的前十二个正 Jacobi 节点已覆盖全部合法列高。中央正节点 \(0<r\le1/2\) 的所有有效混合组在 \(n\ge1501\) 时均有严格外向符号，覆盖全部合法列高和非负权。[全秩短高度](short-height-interlacing/schubert/double-through-86.md) · [前十二节点](jacobi-higher-positive-nodes/schubert/enlarged-domain.md) · [中央节点](jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md)
+双长列 \(1^p,2^q,H,K\) 在 \(K\le86\) 时全秩实根，在 \(n\le512\) 时覆盖全部合法列高。所有秩的中央正节点 \(0<r\le1/2\)、从最右侧起的前十二个正节点，以及 \(K\sin\theta\ge20{,}000\) 的正节点均已有严格混合符号，允许任意独立有限非负列权。[全秩短高度](short-height-interlacing/schubert/double-through-86.md) · [秩 512 内全节点](jacobi-higher-positive-nodes/schubert/finite-all-angular.md) · [中央全秩](jacobi-higher-positive-nodes/schubert/central-mid-ranks.md) · [高频界](jacobi-higher-positive-nodes/schubert/upper-frequency-20000.md)
 
 任意底板及其相邻行扩张，在每部分统一加足够多的单位权全高列后严格交错。所需宽度只依赖秩，旧列可以带任意非负权。固定原底板时，最靠近零的根有锐利首项 \(-(m-1)!q^{-(m-1)}\)。一般双长列及无宽度条件的相邻行交错仍开放。[宽板相邻行](schubert/wide-row-interlacing.md)
 
