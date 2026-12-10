@@ -40,11 +40,13 @@
 
 双长列 \(1^p,2^q,H,K\) 在 \(K\le86\) 时全秩实根，在 \(n\le512\) 时覆盖全部合法列高。所有秩的中央正节点 \(0<r\le1/2\)、从最右侧起的前十二个正节点，以及 \(K\sin\theta\ge500\) 的正节点均已有严格混合符号，允许任意独立有限非负列权。[全秩短高度](short-height-interlacing/schubert/double-through-86.md) · [秩 512 内全节点](jacobi-higher-positive-nodes/schubert/finite-all-angular.md) · [中央全秩](jacobi-higher-positive-nodes/schubert/central-mid-ranks.md) · [全高度 500 与半秩 225 界](jacobi-higher-positive-nodes/schubert/upper-500-and-225.md)
 
+若 \(n\ge118K\)，双长列在全部角区有严格混合符号，因而全行有 \(n\) 个简单负根。这把此前同一范围的秩高倍数从 256 降到 118。 [全角度比例界](jacobi-higher-positive-nodes/schubert/short-proportion-118.md)
+
 任意底板及其相邻行扩张，在每部分统一加足够多的单位权全高列后严格交错。所需宽度只依赖秩，旧列可以带任意非负权。固定原底板时，最靠近零的根有锐利首项 \(-(m-1)!q^{-(m-1)}\)。一般双长列及无宽度条件的相邻行交错仍开放。[宽板相邻行](schubert/wide-row-interlacing.md)
 
 ## Gamma 集合划分
 
-在有序点 \(\kappa=1\)，任意阈值 \(j\ge2\) 的次数不超过六的所有行都有简单负根。六次条带用四个固定探针和一个高次系数探针，剩余 486 行由整数 Sturm 余式核验。结合全形状比例阈值定理，得到对这些行统一适用的 \(\kappa=1\) 开邻域，宽度为存在性结论。高次有序行和连续形状的全相图仍开放。[证明和复算](ordered/ordered-sextics.md)
+在有序点 \(\kappa=1\)，任意阈值 \(j\ge2\) 的次数不超过十的所有行都有简单负根，并共享一个包含 \(\kappa=1\) 的开形状区间。区间宽度为存在性结论。次数继续增长的有序行和连续形状全相图仍开放。 [十次及以下全参数证明](row-cones-and-runner-thresholds/ordered/full-nine-ten.md)
 
 ## WT 逼近
 
@@ -60,20 +62,22 @@
 
 高次乘积水平集有锐利的独立数缺口。若 \(m=\dim_K S\ge2\)，且 \(S\) 不是子域的标量倍，则 \(\alpha(G_S)\le |K|^{2m-2}\)。每个基域和每个 \(m\ge2\) 都有取等例。所有水平集都跳过 \(\alpha=|K|^{2m-1}\) 这一档。 [证明与范数构造](cayley/product-level-gap.md)
 
+对维数 \(m\ge4\) 的非子域型乘积水平集，锐界 \(\alpha=|K|^{2m-2}\) 有完整取等判据。水平集须含 \(m-1\) 维子域的一条标量线，且上方扩张为偶次。每个最大独立集都是相应二次共轭图的平移。三维有不含这种标量线的取等例。 [取等分类](cayley/product-level-extremizers.md)
+
+对五次和六次多项式，真步的相互作用及其范数块已有结构定理。七次及以上则可利用极化的正维奇点恢复满坐标线性范数。 [五次相互作用](row-cones-and-runner-thresholds/cayley/maximal-step-interactions.md) · [六次分解](row-cones-and-runner-thresholds/cayley/sextic-norm-blocks.md) · [高次极化](row-cones-and-runner-thresholds/cayley/higher-norm-polars.md)
+
 ## Eulerian 矩阵平方
 
-把全行简单实根性及去零后的严格相邻交错证书从第 1040 行连到第 1200 行。与旧有大阶定理之间仍有缺口。[证书](eulerian/finite-extension.md)
+全行简单实根性及去零后的严格相邻交错已连续验证到第 1500 行。从第 1501 行到已有大阶定理之间仍有缺口。 [有向舍入证书](row-cones-and-runner-thresholds/eulerian/finite-1500.md)
 
 ## 增长阈值集合划分
 
-若 \(j/W(n)\to1\)，每个充分大行有简单非实根。泊松中心附近用 \(t=1\) 旁的双鞍点，中心下方用未标记块的独立鞍点。两条证明覆盖全部斜率一序列，并分别给出非实根计数阶与相邻间距。\(W(n)^{3/2}\) 尺度的完整相图仍开放。[中心](threshold/poisson-center.md) · [中心下方](threshold/poisson-lower-shoulder.md)
+若 \(j/W(n)\to1\)，每个充分大行有简单非实根。\(j\) 在 \(W(n)^{3/2}\) 尺度时，主阶实根和非实根的两个开区均已判定。临界曲线上的对数尺度分界及两个开半圆内的下一常数也已求得，完整边界相图仍开放。 [斜率一的中心](threshold/poisson-center.md) · [斜率一的下侧](threshold/poisson-lower-shoulder.md) · [主阶实根区](row-cones-and-runner-thresholds/threshold/strict-real-region.md) · [临界常数](row-cones-and-runner-thresholds/threshold/first-half-boundary-constant.md)
 
 ## Erdős 最小重叠
 
-对任意多个活动平台，给出严格二分存在的充要条件，以及指定首阶方向时、逐个活动格点在一阶或二阶严格下降的充要条件。完整对偶允许任意行间依赖。存在某个严格改善细分的一般问题仍开放。[多平台判据](overlap/plateau-dual.md)
+对任意多个活动平台，给出严格二分存在的充要条件，以及指定首阶方向时、逐个活动格点在一阶或二阶严格下降的充要条件。三等分有独立的线性充分判据和两活动平台的有理达例。存在某个严格改善细分的一般问题仍开放。 [多平台判据](overlap/plateau-dual.md) · [三等分判据与见证](row-cones-and-runner-thresholds/overlap/linear-trisection.md)
 
 ## 证据
 
 [Kanako 原始回执与近失数据](verification) · [逐项证据与来源](verification/results.jsonl) · [本轮文件摘要](verification/SHA256SUMS)
-
-对维数 \(m\ge4\) 的非子域型乘积水平集，锐界 \(\alpha=|K|^{2m-2}\) 有完整取等判据。水平集须含 \(m-1\) 维子域的一条标量线，且上方扩张为偶次。每个最大独立集都是相应二次共轭图的平移。三维有不含这种标量线的取等例。 [取等分类](cayley/product-level-extremizers.md)

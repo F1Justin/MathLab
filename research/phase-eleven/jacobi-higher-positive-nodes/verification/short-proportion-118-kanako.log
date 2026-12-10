@@ -1,0 +1,9 @@
+kanako_before {"available": 15009988608, "swap_free": 65536, "memory_stall_10s": 0.0, "disk_free": 3096184635392}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+b74312c77f74950771b3277c1fcefac1b1fe99ffa6638e6cda31e06519a6a79e  check_proportion_118.py
+[1/2,3/4]: empty loss < 0.023, decorated loss < 0.13
+[3/4,15/16]: empty loss < 0.091, decorated loss < 0.226
+[15/16,63/64]: empty loss < 0.5083, decorated loss < 0.387
+Short-first strip: free margin > 0.01848, transfer loss < 0.01773.
+All increments with k*u >= 128 are positive.
+peak_bytes 11927552

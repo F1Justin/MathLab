@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 622 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 623 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4987,3 +4987,13 @@ For a star with ell >= 2 leaves and a variable corona, product domination differ
 证明稿
 
 [原文](../phase-eleven/vizing/star-variable-corona.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-DOUBLE-SHORT-PROPORTION-118
+
+For every legal double-long-column board 1^p,2^q,H,K with n >= 118K and independent finite nonnegative column weights, all n roots are simple negative; this includes every angular band.
+
+证明稿
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/short-proportion-118.md)
