@@ -31,3 +31,5 @@
 共同高度 \(n-2\) 的任意指定非空列集也有全秩定理。其剥离 \(y\) 的 gamma 贡献始终仅有简单负根，每个根严格落在同序空板间隙的右端左侧。Chebyshev 第一类乘子把两条互相交错的 Laguerre 符号转成整族严格交错的 gamma 贡献。 [倒数第二行指定列定理](schubert/penultimate-selected-column-gamma-roots.md)
 
 任意多满高列加至多两列 \(n-2\) 高列时，所有秩、任意非负选列集权下 \(Z\) 全为简单负根。任意宽度也允许纯 \(n-2\) 高选列的规模取 \(1,2,n-2\)。双列情形由实际 Jacobi 节点上的凹二次符号闭合。 [倒数第二行双列定理](schubert/penultimate-two-column-node-signs.md)
+
+高度 \(n-2\) 的指定列集若选择至少 \(3(n-2)/4\) 列，或恰选 \(n-3\) 列，剥离贡献在每一秩都严格交错空板。连同一列、两列和任意满高选列，给出相应混排板在任意非负选列集权下 \(Z\) 的全秩实根定理。 [近满占用的全秩带](schubert/penultimate-near-maximal-selection.md)
