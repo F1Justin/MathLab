@@ -286,7 +286,11 @@
     "research/phase-eleven/unit-distance/pinned-adjacent-terminal-closure.md": "1cbc47223595d228cd2d80b1911bf5bbf57a15c972a128a6023d67f8f3f030b1",
     "research/phase-eleven/unit-distance/verify-pinned-five-adjacent-terminals.py": "6146b108b3aa2003117880385dc994290c4cfdfca29f6151c07eb504a25e29c3",
     "research/phase-eleven/unit-distance/verification/pinned-five-adjacent-kanako.log": "c6060907e06baf4365d7840fb4721e28a54ef4cc2f17f4985b85c93b039542d2",
-    "research/phase-eleven/unit-distance/verification/pinned-five-adjacent.json": "44854f660dadfd19c22937f61a2f9a07b1ebcb80f28e714da391a811b61c3617"
+    "research/phase-eleven/unit-distance/verification/pinned-five-adjacent.json": "44854f660dadfd19c22937f61a2f9a07b1ebcb80f28e714da391a811b61c3617",
+    "research/phase-eleven/unit-distance/pinned-five-unrestricted-terminal-closure.md": "bf87b88feb73ad1473e51014dc86a723460e0845d828a0cea0f50e0103947559",
+    "research/phase-eleven/unit-distance/planar-exterior/verify-pinned-five-touching-terminals.py": "45551501683ac796fa6bca417f9ca9cb64857fa2abbd36d2f0f59667a4d0c4b7",
+    "research/phase-eleven/unit-distance/verification/pinned-five-touching-kanako.log": "d4c762cd516535227c8cb06e3ec76e76ca66fe7a094783137b1faa1a3422b740",
+    "research/phase-eleven/unit-distance/verification/pinned-five-touching.json": "cd74a7a287a31b7a9d456bb77ee9ad2f420a6bf1a569da0f5d866c1e58d109c0"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -831,6 +835,21 @@
       "eligible_edges": 18121,
       "support_minimum": 17,
       "receipt": "research/phase-eleven/unit-distance/verification/pinned-five-adjacent-kanako.log"
+    },
+    {
+      "base_commit": "a698bbe6f7c9168ae7daf3fe16a9b7bc0653f910",
+      "scope": "All planar attachments of at most two points to the exact seed and its fixed triple, with no constraint on edges touching the triple or between attachments.",
+      "terminal_ids": [
+        980,
+        1006
+      ],
+      "candidate_sites": 5443,
+      "final_cases": {
+        "single": 35,
+        "adjacent": 375,
+        "nonadjacent": 95528
+      },
+      "receipt": "research/phase-eleven/unit-distance/verification/pinned-five-touching-kanako.log"
     }
   ]
 }

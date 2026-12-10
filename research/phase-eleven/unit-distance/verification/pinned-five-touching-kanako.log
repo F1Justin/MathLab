@@ -1,0 +1,9 @@
+kanako
+guard_before not-found inactive
+45551501683ac796fa6bca417f9ca9cb64857fa2abbd36d2f0f59667a4d0c4b7  planar-exterior/verify-pinned-five-touching-terminals.py
+052a5648b7633291ccb7b4ffcab6b5c9c18d5a1e98a559d0d034a0e4789a2c99  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/five-exterior-attachments.X717gGWC/k-double-contacts.json.gz
+kanako_before {"available": 14679457792, "swap_free": 241664, "memory_stall_10s": 0.0, "disk_free": 3095079653376}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"complete": true, "counts": {"adjacent_pair": 375, "nonadjacent_pair": 95528, "single": 35}, "exterior_slots": 0, "gaps": 0, "models": 115, "slots": 5443}
+peak_bytes 191660032
+guard_exit 0
