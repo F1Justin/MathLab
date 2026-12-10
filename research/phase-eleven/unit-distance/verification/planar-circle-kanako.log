@@ -1,0 +1,9 @@
+kanako_before {"available": 14829989888, "swap_free": 45056, "memory_stall_10s": 0.0, "disk_free": 3095605833728}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Prepared 1693 fixed-field old points and 33370 known contact centers.
+Old pairs with two module intersections (counting tangency once): 113912
+Uncovered old pairs with possible intersections: 925328
+Unique pair/cell incidences: 1850911
+Cells still requiring exact reconstruction: 67957
+{"counts_at_least": {"3": 14, "4": 0, "5": 0}, "exact_pair_attempts": 185889, "outside_M3": 14, "threshold": 3, "unresolved_cells_checked": 67957}
+peak_bytes 172421120

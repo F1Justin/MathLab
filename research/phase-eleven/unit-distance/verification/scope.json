@@ -190,7 +190,19 @@
     "research/phase-eleven/unit-distance/verification/disconnected-new-terminals-kanako.log": "6d2eb6e2a933347d690cda0eb0d3e83eaa726145a594eae6bf540f5ac0c06aee",
     "research/phase-eleven/unit-distance/reflection-three-terminal-lemma.md": "1a164936a3d1903658434e500de773002fe0e3503f0b9eb467ebd377624671f3",
     "research/phase-eleven/unit-distance/outside-layer-contact-bound.md": "942ced988a28026df9fbc8593937c53ac863205b277ff14a7b9408e6df1f65e6",
-    "research/phase-eleven/unit-distance/verify-outside-layer-contact-bound.py": "7459134c14e9bbade0837b458c529b79f64753898a8bba449a274ff789d55a78"
+    "research/phase-eleven/unit-distance/verify-outside-layer-contact-bound.py": "7459134c14e9bbade0837b458c529b79f64753898a8bba449a274ff789d55a78",
+    "research/phase-eleven/unit-distance/planar-three-point-closure.md": "3e6ec3cd368b6201f0b742abd508efe8bab093ce87d5b6bdf575ef31325ebd6b",
+    "research/phase-eleven/unit-distance/planar-exterior/export-unit-circles.py": "39fb36fb650f6ffae515faffbf072582673c6128b584987b9f44b0409f7c97a3",
+    "research/phase-eleven/unit-distance/planar-exterior/unit-circle-cover.cpp": "af98e71b7d9c7aa92cc6bc0a055979cdffabdddd602cf276f103ae8477501371",
+    "research/phase-eleven/unit-distance/planar-exterior/finish-unit-circle-cover.py": "b48f6a61ef48ded13e8e249c86d81447af5bb39aed06fe91d303b8f016bb0618",
+    "research/phase-eleven/unit-distance/planar-exterior/verify-exterior-contact-arcs.py": "2e124ee8eb6308352c6d3c74a74d348059c18be40d273b0ba50b3f7afbf6e96f",
+    "research/phase-eleven/unit-distance/planar-exterior/verify-exterior-triple-colouring.py": "5ed8b9eca31bcc0994aae127da3374704e05e026e97c5ca0c6c0fcc360aa715c",
+    "research/phase-eleven/unit-distance/verification/planar-circle-complete.json": "2f1e45b985042fdc63139b68b582b0523e00143ac4f48d3b1d0b0d22afb74ba2",
+    "research/phase-eleven/unit-distance/verification/planar-circle-arcs.json": "730a171bbe625c712902b81c40193e99a034fc3f0a57beeaaf1251ed6fa3d64d",
+    "research/phase-eleven/unit-distance/verification/exterior-triple-colouring.json": "0eddc6d783c4f9a53572e7838a892b3a9011236cb5d4052122c0768aeae0d064",
+    "research/phase-eleven/unit-distance/verification/planar-circle-kanako.log": "a603b9201552a672751bb2d316bc81dfcc1eb3f4e27b152ea989235586601bd8",
+    "research/phase-eleven/unit-distance/verification/planar-circle-arcs-kanako.log": "fd4e03a04e6e9477466437d83848ac94d139380d18a55c1f06f45d430fabec65",
+    "research/phase-eleven/unit-distance/verification/exterior-triple-colouring-replay-kanako.log": "eb90cc15b8adfc23990ebd0215ac6a93e6317306bca963b2a5caca607e89a0cf"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -611,6 +623,13 @@
       "rank": "all denominator layers h >= 1",
       "sharpness": "explicit norm-43 equality for all h",
       "geometry": "complete shape restrictions for exterior M2 triple contacts"
+    },
+    {
+      "base_commit": "d814d931671c4fd11269f3c94dbced50f7469044",
+      "graph": "1693 fixed exact seed vertices",
+      "extensions": "arbitrary plane points, at most three",
+      "terminal_pairs": "old endpoints at distance two for at most three; all different old endpoints separable for at most two",
+      "verification": "two independently implemented full exterior-circle enumerations and guarded exact edge check"
     }
   ]
 }
