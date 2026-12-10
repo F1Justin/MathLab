@@ -129,3 +129,5 @@ D-np^{a-1},\qquad n(p-1)p^{a-e-1}\ (1\le e<a),\qquad n\ (e=a).
 在无十五倍数情形，三进与五进配对至少涉及九个不同余因子。若恰为九个，其中至少七个必须是素数。在无四十五倍数的情形，至少有四组三候选标签实际出现两种以上。 [余因子证明](folded-distinct-cofactors.md) · [四组证明](folded-prime-pairs.md#提高配对数) · [精确复算](verification/folded-distinct-cofactors-kanako.log)
 
 若无十五倍模数，周期必须含每个不超过 31 的奇素数。无条件的五倍模数窗口也缩到 \(m\le1{,}367{,}219\) 且 \(P^+(m)\le127\)，还有三组更严格的最大素因子窗。 [十个小奇素数](no15-small-prime-divisibility.md) · [四个新窗口](five-window-refinements.md)
+
+无四十五倍模数时，若只有四个组出现至少两个标签，则至少三个组出现全部标签，并强迫六个具体模数 21、35、105、33、55、165。五组时至少两组全有，六至八组时至少一组全有。 [证明](folded-no45-structure.md) · [精确复算](verification/folded-no45-structure-kanako.log)

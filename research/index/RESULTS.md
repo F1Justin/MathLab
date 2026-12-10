@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 619 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 620 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4957,3 +4957,13 @@ If a degree-two new terminal of a distance-two pair in an at-most-three-point lo
 精确证书
 
 [原文](../phase-eleven/unit-distance/two-old-neighbour-wedges.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-FOUR-GROUPS-SIX-MODULI
+
+In a distinct odd cover with no modulus divisible by 45, four folded groups force at least three complete three-label groups and the six individual moduli 21, 35, 105, 33, 55 and 165. Five groups force two complete groups and six to eight groups force at least one.
+
+精确证书
+
+[原文](../phase-eleven/erdos-selfridge/folded-no45-structure.md)

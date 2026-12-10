@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "16213ee67f4b0884f57e6542594ab4c852f414f9a2a96b0aec44fcbe4c39d720",
+    "research/phase-eleven/erdos-selfridge/README.md": "a67baa93eb73434cd9069b9ed3ff82bcf86f88658ca5f9f385dabae927c2055e",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -97,7 +97,10 @@
     "research/phase-eleven/erdos-selfridge/verify_five_window_pareto.py": "1d7010fcf7b287692fbdbc7fa4edecbc6a354fd2b1b517aaedddeeedb640c312",
     "research/phase-eleven/erdos-selfridge/verification/odd-cover-no15-support-kanako.log": "f6b393bb709ea2a43ccde177f13d406136d5dac03cefb594ae56abd74639d134",
     "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-refinements-kanako.log": "987ec76ca034b71d4662bc2e66d9535414c2fef70366c1b57a572e4ccfca1eff",
-    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-pareto-kanako.log": "5b8899a50c691ebab5a6b54040891885b63822258babf00e7341444f69b0bd93"
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-pareto-kanako.log": "5b8899a50c691ebab5a6b54040891885b63822258babf00e7341444f69b0bd93",
+    "research/phase-eleven/erdos-selfridge/folded-no45-structure.md": "f2d36d9f431cabf79155655311c92579befc1bb85dacf69289265774f8d9ad12",
+    "research/phase-eleven/erdos-selfridge/verify_folded_no45_structure.py": "3736cf1495481cc2f36f91788d72f1d46a6fc9f6af590b4de2d46224b77d2bfa",
+    "research/phase-eleven/erdos-selfridge/verification/folded-no45-structure-kanako.log": "4bd8c2395a31c689070dca4529fb5eaa68d5026aace42472d98d537c8841d31a"
   },
   "subsequent_scope": [
     {
@@ -347,6 +350,12 @@
         "odd-cover-five-pareto-kanako.log"
       ],
       "method": "Rankwise prime input monotonicity and independent uniform five-coordinate insertion."
+    },
+    {
+      "base_commit": "fa0c5155a7873b6b5c576bc132402c9f0183f0aa",
+      "scope": "Full three-label groups and six forced moduli when no modulus is divisible by 45.",
+      "receipt": "folded-no45-structure-kanako.log",
+      "method": "Exact folded weight ordering and the jointly hit first-digit prime union bound."
     }
   ]
 }

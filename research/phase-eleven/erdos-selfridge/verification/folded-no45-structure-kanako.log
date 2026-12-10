@@ -1,0 +1,9 @@
+kanako_before {"available": 16295383040, "swap_free": 53248, "memory_stall_10s": 0.0, "disk_free": 3096184741888}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+3736cf1495481cc2f36f91788d72f1d46a6fc9f6af590b4de2d46224b77d2bfa  verify_folded_no45_structure.py
+at most 3 groups and 3 triples: mass <= 13415/54054
+at most 4 groups and 2 triples: mass <= 77045/306306
+at most 5 groups and 1 triples: mass <= 36853/149226
+at most 8 groups and 0 triples: mass <= 171975031/663558280
+four groups with a pair at (11,1): mass <= 239111/918918
+peak_bytes 13438976
