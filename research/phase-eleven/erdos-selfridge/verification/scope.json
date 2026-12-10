@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "30e27c070dfc4062ca46ebf987e29218d8f756de9de22b04d7bf7d95768863b6",
+    "research/phase-eleven/erdos-selfridge/README.md": "2c6023e68a7e045b569ea0d321913f3d8a9f43357905d977609706043fc06842",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -196,7 +196,8 @@
     "research/phase-eleven/erdos-selfridge/verification/no45-eight-group-fifteen-kanako.log": "0a7005a44badb4d28b809baff12499e3ca905645e9f146ef374255c81cd057ae",
     "research/phase-eleven/erdos-selfridge/no45-eight-group-second-anchor.md": "adba89f22d2b3edb4a2ec7a17c3b6b62f9723176760bd9cb74c0cd2d6ba81cb1",
     "research/phase-eleven/erdos-selfridge/verify_no45_eight_group_second_anchor.py": "68802dad9e0c009a985bc32c50abcd13758f700921316911515d1d64377de567",
-    "research/phase-eleven/erdos-selfridge/verification/no45-eight-group-second-anchor-kanako.log": "ce566a2eb0900b8cc2c15358f575283512c2ac837ffeb9247e7fd17b9fba4436"
+    "research/phase-eleven/erdos-selfridge/verification/no45-eight-group-second-anchor-kanako.log": "ce566a2eb0900b8cc2c15358f575283512c2ac837ffeb9247e7fd17b9fba4436",
+    "research/phase-eleven/erdos-selfridge/no45-branch-mass-reserve.md": "33db8d2a189c38f83c319a47f44c7135161287f5a6e814679af6b1edb8d202d0"
   },
   "subsequent_scope": [
     {
@@ -611,6 +612,11 @@
       "base_commit": "d8435c37083f752cba39f1ac1d9714113b29166d",
       "decision": "浅层余因子 11 的组强制出现。",
       "proof_status": "深层分格贡献与固定根匹配分布的有理严格核验，守卫退出 0。"
+    },
+    {
+      "base_commit": "4334edede6339a06c86948d34227a109c0acfda4",
+      "decision": "得到随活枝质量改善的显式余量，并严格增强有效 81 在长枝时的界。",
+      "proof_status": "三个已核验头部律的精确概率混合，共同高素数尾界。"
     }
   ]
 }

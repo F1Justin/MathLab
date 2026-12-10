@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 775 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 776 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6459,3 +6459,13 @@ N=n−2，任意选列规模 m≥32，实际正节点只要 sqrt(1−x²)≤m/(1
 第五坐标由两个单位圆交点唯一确定，高旧度分支 576841 构型全部有补色。
 
 [原文](../phase-eleven/unit-distance/five-point-mixed-two-shared-closure.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-TERNARY-BRANCH-MASS-RESERVE
+
+无四十五倍模数且有模 3 类时，满足三进帽插值条件的留空质量有随活枝质量变化的显式仿射下界；有效 81 与 9、27 分枝时余量至少 0.271060334。
+
+对同一后缀逆推函数混合三种已经核验的头部初值律。
+
+[原文](../phase-eleven/erdos-selfridge/no45-branch-mass-reserve.md)
