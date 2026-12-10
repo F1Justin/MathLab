@@ -360,7 +360,13 @@
     "research/phase-eleven/unit-distance/planar-exterior/verify-five-mixed-path-cycle.py": "6478f41a1b3f1af011c574129e6e5f7fb8e6096d55bd38d3aa5a0655be051ff0",
     "research/phase-eleven/unit-distance/verification/five-mixed-path-cycle/five-mixed-path-cycle-kanako.log": "a424b52ee8d10433a4d5e6033c83261716fc482b09115198b561baf46ef69360",
     "research/phase-eleven/unit-distance/verification/five-mixed-path-cycle/path.json": "25dbbb6b4d0d4030cbf7d76e3d9652bd2c11aff1b3afd1a176c012ee3aa78667",
-    "research/phase-eleven/unit-distance/verification/five-mixed-path-cycle/cycle.json": "43b6c04c75576d3ee7031819d6c73a2d1fde34868d83a6fdc15543fcaeb4a2ba"
+    "research/phase-eleven/unit-distance/verification/five-mixed-path-cycle/cycle.json": "43b6c04c75576d3ee7031819d6c73a2d1fde34868d83a6fdc15543fcaeb4a2ba",
+    "research/phase-eleven/unit-distance/dense-release-search.md": "764918d599c9071a687757e29dce6a8933f6e3c11fe3efb692e9894f5a61aee3",
+    "research/phase-eleven/unit-distance/solve-dense-by-releasing-colours.py": "4f62816066e47c3ef3a40fc2b93554bcec73255a55b2c03a74ea803dc1190a5f",
+    "research/phase-eleven/unit-distance/verification/dense-release-4437/final-pins.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "research/phase-eleven/unit-distance/verification/dense-release-4437/release-result.json": "8bea278050f52b72f935a009b35fb322200a8f9d873095e1d0146db341e7ab10",
+    "research/phase-eleven/unit-distance/verification/dense-release-4437/phase-five.txt": "6ccdb421d9d09b9f86f2ec1c041c0ed0d39e59776675069cd3875eee3131000e",
+    "research/phase-eleven/unit-distance/verification/dense-release-4437/dense-release-kanako.log": "6b1effbd1b2c599bdfde222c2058e4933aa8660a8976bf8bc8cc44158c1c45a1"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -998,6 +1004,11 @@
       "base_commit": "39f4c311b9967f7f2cb9dea2cdbbc8c8c8ff2253",
       "decision": "含三旧接触点的五点最大度二情况全部闭合。",
       "proof_status": "三位接触的独立底模、真五圈及真路径覆盖的位集验证。"
+    },
+    {
+      "base_commit": "fe0b3f42565add284263b1f9b646b44af6c456f2",
+      "decision": "全部假设撤销后的真实 4437 图仍限时未知。",
+      "proof_status": "实验原始日志、逐步解除项和空终点假设。"
     }
   ]
 }

@@ -6367,3 +6367,5 @@ N=n−2，任意选列规模 m≥32，实际正节点只要 sqrt(1−x²)≤m/(1
 归约连通形状为 P5/C5 后，精确五圈与两臂路径的真五染位集完整验证。
 
 [原文](../phase-eleven/unit-distance/five-point-mixed-degree-two-closure.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
