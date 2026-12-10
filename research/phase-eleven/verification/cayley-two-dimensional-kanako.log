@@ -1,0 +1,22 @@
+2026-12-10, exact enumeration on Kanako under the serial guard.
+Command: python3 -B -u check_two_dimensional_product_levels.py
+
+cecf16aa036574ddbbc035cc03d08e10be43244979fbbb6864ec8ff0707315ed  check_two_dimensional_product_levels.py
+kanako_before {"available": 15155691520, "swap_free": 479232, "memory_stall_10s": 0.0, "disk_free": 3096745197568}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+F=4, K=2, normalized planes=1, independent ranks={2: 1}
+F=8, K=2, normalized planes=3, independent ranks={2: 3}
+F=16, K=2, normalized planes=7, independent ranks={2: 6, 4: 1}
+F=16, K=4, normalized planes=1, independent ranks={2: 1}
+F=32, K=2, normalized planes=15, independent ranks={2: 15}
+F=64, K=2, normalized planes=31, independent ranks={2: 31}
+F=64, K=4, normalized planes=5, independent ranks={2: 5}
+F=256, K=2, normalized planes=127, independent ranks={2: 126, 4: 1}
+F=256, K=4, normalized planes=21, independent ranks={2: 20, 4: 1}
+F=9, K=3, normalized planes=1, independent ranks={2: 1}
+F=27, K=3, normalized planes=4, independent ranks={2: 4}
+F=81, K=3, normalized planes=13, independent ranks={2: 12, 4: 1}
+F=81, K=9, normalized planes=1, independent ranks={2: 1}
+F=729, K=3, normalized planes=121, independent ranks={2: 121}
+F=729, K=9, normalized planes=10, independent ranks={2: 10}
+peak_bytes 13770752

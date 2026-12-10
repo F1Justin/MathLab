@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 571 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 573 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4507,3 +4507,21 @@ Exoo–Ismailescu 的 426 点坐标含 2009 条单位边与 892 条长度二边�
 按坏首位组直接类与第二位孩子计数，利用互异余因子的最小公倍数约束逐分支排除；删减后复用有界素因子数的精确高度比较。
 
 [原文](../phase-eleven/erdos-selfridge/five-fibre-depth-fourteen.md)
+
+## [二维乘积水平集](../phase-eleven/cayley/two-dimensional-product-levels.md)
+
+### ML-CAYLEY-TWO-DIMENSIONAL-PRODUCT-LEVEL-CLASSIFICATION
+
+设 S 为 F 上的二维 K-线性水平集。边差满足 xy=0 或 xy∉S 的图，精确色数为 q²/|K|²。恰在 S=cE、[E:K]=2 且 [F:E] 为偶数时，精确色数为 q²/|K|⁴。
+
+先将独立集化为具有单射双坐标的线性子空间。用 x+y 的纤维、极化和三次相对迹在全部特征上排除一般水平集的三维空间。构造二维空间与二次范数例外达到上界。
+
+[原文](../phase-eleven/cayley/two-dimensional-product-levels.md)
+
+### ML-CAYLEY-SHARP-PRODUCT-LEVEL-INDEPENDENCE
+
+任意正维 K-线性乘积水平集 S 有 α(G_S)≤|S|²。等号当且仅当 S 是含 K 的一个子域 E 的标量倍且 [F:E] 为偶数。
+
+归一化非零点使 (1,1) 在独立空间内，x+y 和其核的维数各至多 dim S。取等时乘法闭合迫使水平集为子域标量倍，反向由二次范数构造实现。
+
+[原文](../phase-eleven/cayley/two-dimensional-product-levels.md)

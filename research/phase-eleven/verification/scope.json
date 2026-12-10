@@ -8,7 +8,10 @@
   "archived_source_commit": "a18de13683419616201e71e167082688a463d2b1",
   "canonical_research_period": 11,
   "source_dependencies": {
-    "research/phase-eleven/cayley/product-level-colouring.md": "5307594b3c8971adf662b9045a53f6dd207858963764285170ce64f0e73bb6a9"
+    "research/phase-eleven/cayley/product-level-colouring.md": "5307594b3c8971adf662b9045a53f6dd207858963764285170ce64f0e73bb6a9",
+    "research/phase-eleven/cayley/two-dimensional-product-levels.md": "79a38a69ef5fdbb08dd7db2b12e7ea92d4ca03828bd6734c6b6377544d4bb7f5",
+    "research/phase-eleven/cayley/check_two_dimensional_product_levels.py": "cecf16aa036574ddbbc035cc03d08e10be43244979fbbb6864ec8ff0707315ed",
+    "research/phase-eleven/verification/cayley-two-dimensional-kanako.log": "299197602de72bf77e1baea43cef73553014e3fabc77aea6e10c4d232ce996a2"
   },
   "subsequent_scope": [
     {
@@ -34,6 +37,17 @@
           16,
           64
         ]
+      }
+    },
+    {
+      "base_commit": "af1f14afd726afcc1dd6495021838b0e92c65607",
+      "scope": "Sharp independence rigidity in every positive dimension and complete chromatic classification for two-dimensional product levels in all characteristics.",
+      "replay": {
+        "receipt": "verification/cayley-two-dimensional-kanako.log",
+        "field_pairs": 15,
+        "normalized_planes": 361,
+        "rank_four": 4,
+        "rank_two": 357
       }
     }
   ]
