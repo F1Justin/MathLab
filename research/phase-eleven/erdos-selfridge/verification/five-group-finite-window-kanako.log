@@ -1,0 +1,14 @@
+kanako_before {"available": 13690138624, "swap_free": 16384, "memory_stall_10s": 0.0, "disk_free": 3095653560320}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+depth 1: 1739 cofactors, d <= 10703, P+ <= 5003
+depth 2: 554 cofactors, d <= 3311, P+ <= 1667
+depth 3: 177 cofactors, d <= 1001, P+ <= 577
+depth 4: 57 cofactors, d <= 259, P+ <= 193
+depth 5: 16 cofactors, d <= 77, P+ <= 59
+depth 6: 5 cofactors, d <= 19, P+ <= 19
+depth 7: 1 cofactors, d <= 7, P+ <= 7
+A depth-4 group forces 4 mutually disjoint pure ternary classes.
+A depth-5 group forces 5 mutually disjoint pure ternary classes.
+A depth-6 group forces 6 mutually disjoint pure ternary classes.
+A depth-7 group forces 10 mutually disjoint pure ternary classes.
+peak_bytes 15511552

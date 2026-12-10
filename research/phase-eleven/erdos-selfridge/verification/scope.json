@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "c22d8b7fe0384fae56a87828df2bd68bc66b5996ba3b7e09bedccd0239309dde",
+    "research/phase-eleven/erdos-selfridge/README.md": "1c2183aa0b84ebb31c21549c8ad27e9c29c05d1941ed4212f40b90431f03cdb6",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -128,7 +128,10 @@
     "research/phase-eleven/erdos-selfridge/verification/no15-pure-mass-frontier-kanako.log": "d982a512091b5ae65e359c1ac4af8ef2f7bae65708f72bc26006287a34f82ec4",
     "research/phase-eleven/erdos-selfridge/no45-five-group-forced-mixed-labels.md": "cdf8d00fe7b69e6ad308661d0c3b8cdedf22f4ffddb22534ba9a1d5b27a542e0",
     "research/phase-eleven/erdos-selfridge/verify_five_group_anchors.py": "5947e7a2bcc84d9f8c172b38d0496c60ca999e4c54e27b47c3dcf1bb19eb8ef4",
-    "research/phase-eleven/erdos-selfridge/verification/five-group-anchors-kanako.log": "1212279593e43c9d2d1c92c3a2dea94884382e7a06bd703b54b05dad5967f6c1"
+    "research/phase-eleven/erdos-selfridge/verification/five-group-anchors-kanako.log": "1212279593e43c9d2d1c92c3a2dea94884382e7a06bd703b54b05dad5967f6c1",
+    "research/phase-eleven/erdos-selfridge/no45-five-group-finite-window.md": "c076b75b245c6fbab83f8762889aa73d78c3de487b5d32bbbd70aeac6432f760",
+    "research/phase-eleven/erdos-selfridge/verify_five_group_window.py": "9e83249de84cc39a8f300d6db7e4c8ed087cd1af9a1eb607f2d106e339245b2d",
+    "research/phase-eleven/erdos-selfridge/verification/five-group-finite-window-kanako.log": "99ad476f7af4ed266fbcdbb5998cc8c0f3925d738c52a0e07f1191b37a78fa68"
   },
   "subsequent_scope": [
     {
@@ -415,6 +418,13 @@
       "repeated_groups": 5,
       "cofactor_smoothness_limit": 10000000,
       "method": "integer upper bounds for the least of six root matchings, with three weight-profile exclusions"
+    },
+    {
+      "base_commit": "e5df75e3c6daf680bb8c1c6066c9ea65906c87d2",
+      "absence": "multiples of 45",
+      "repeated_groups": 5,
+      "cofactor_smoothness_limit": 10000000,
+      "method": "uniform four-group root matching upper bound, exact fifth-group weight and cofactor sieve"
     }
   ]
 }

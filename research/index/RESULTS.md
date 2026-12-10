@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 666 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 667 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5395,3 +5395,13 @@ In the common rightmost theta range c sqrt(k) <= j <= floor(sqrt((2k-i) log(k)/D
 证明稿
 
 [原文](../phase-eleven/gessel-lin-zeng/all-columns-theta-interlacing.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-FIVE-GROUP-FINITE-WINDOW
+
+In the five-group reduction, all repeated groups lie in d <= 10703, P+(d) <= 5003 and j <= 7. The only depth-seven group is (7,7), which forces ten pairwise disjoint pure ternary classes.
+
+证明稿
+
+[原文](../phase-eleven/erdos-selfridge/no45-five-group-finite-window.md)
