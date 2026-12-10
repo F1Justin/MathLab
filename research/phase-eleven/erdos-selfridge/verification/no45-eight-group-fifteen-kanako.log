@@ -1,0 +1,10 @@
+kanako_before {"available": 14715174912, "swap_free": 163840, "memory_stall_10s": 0.0, "disk_free": 3094800838656}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+8ba778d5239873b45f0aa1c8bdbc9425dee7995429a901f2401c7dc6f6a3dc39  joint_suffix_moments.txt
+b2d6ab83f506415a0f57be3090860fbb067a4fa0b2b301d533c26db7ae6056b1  verify_no45_eight_group_fifteen.py
+(4, 0, 4) joint upper 260686/10^6
+(4, 1, 3) joint upper 260818/10^6
+(5, 0, 3) joint upper 259612/10^6
+15 short: maximum 260818/10^6 at (4, 1, 3)
+eight-group-fifteen-exit-0
+peak_bytes 14647296
