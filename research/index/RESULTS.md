@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 631 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 633 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5073,3 +5073,21 @@ In any localized three-point extension of the 1693-point amalgam whose new unit 
 证明稿与精确证书
 
 [原文](../phase-eleven/unit-distance/connected-triple-terminals.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-CUBIC-FOUR-SLACK-INTEGER-PROJECTION
+
+For any dominating placement in G square H with H connected cubic, order at least 14 and cyclic edge connectivity at least five, closed-neighbourhood total slack at most four guarantees an integral gamma(G)-projection under the column capacities. Thus all nonnegative column costs satisfy the constant-one inequality.
+
+证明稿
+
+[原文](../phase-eleven/vizing/tight-neighborhood-projection.md)
+
+### ML-VIZING-GAMMA4-CUBIC-FOUR-Q-PLUS-TWO
+
+Vizing's inequality holds for all G with gamma(G)=4 against every connected cubic H on 4q+2 vertices with gamma(H)=q+1, order at least 14, and cyclic edge connectivity at least five. In particular it holds for H equal to the Heawood graph.
+
+证明稿
+
+[原文](../phase-eleven/vizing/tight-neighborhood-projection.md)

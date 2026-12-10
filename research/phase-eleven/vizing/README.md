@@ -13,3 +13,5 @@
 任意图与变叶数冠图的直积有逐核心块下界。冠图核心无孤立点时，支配数达到 \(|V(G)||V(Q)|\) 当且仅当每个核心点的叶子数至少为 \(\Delta(G)+1\)。完全图因子在所有变叶数下还有精确公式。 [阈值和精确公式](one-pendant-corona.md) · [复算](verification/one-pendant-corona-kanako.log)
 
 星图与任意变叶数冠图的直积可取一个只在核心图上优化的公式。每个分量的单叶核心点少于星图叶数时公式精确。一般误差的逐分量整数界对每个星图大小都可取等。 [公式与锐例](star-variable-corona.md) · [精确复算](verification/star-variable-corona-kanako.log)
+
+在阶数至少 14、循环边割至少 5 的连通三正则图上，只要支配放置的闭邻域令牌总松弛不超过 4，就存在整数 \(k=\gamma(G)\) 投影。这对任意非负列成本给出常数一，并证明 \(\gamma(G)=4,\ |H|=4q+2,\ \gamma(H)=q+1\) 的整个搭档类，包含 Heawood 图。 [证明](tight-neighborhood-projection.md)
