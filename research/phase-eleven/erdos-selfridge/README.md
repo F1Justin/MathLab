@@ -139,3 +139,5 @@ D-np^{a-1},\qquad n(p-1)p^{a-e-1}\ (1\le e<a),\qquad n\ (e=a).
 若无四十五倍模数的覆盖恰有五个折叠组，则模 \(3,5,9,15,21,27,35\) 全部出现。模 \(9,27\) 的类位于同一活三进支，模 \(5,15\) 占用两个不同的五进首位，模 \(35\) 避开这两个首位。 [证明](no45-five-group-positions.md) · [整数回执](verification/no45-five-group-positions-kanako.log)
 
 在无十五倍模数的分支，缺模 \(5\) 强迫纯三幂并集质量至少为 \(29660450323/61841536618\)，并强迫模 \(9,27\) 类处于同一活三进支。纯五幂并集质量低于 \(593738363/92382126776\) 时，模 \(81\) 类出现且未被浅层纯三幂类覆盖。 [证明](no15-pure-mass-frontier.md) · [精确回执](verification/no15-pure-mass-frontier-kanako.log)
+
+若恰有五个组出现至少两个标签，模 105 必在允许的三进、五进首位上出现。若余因子 11 的首层未形成组，则模 63、175、525 三个标签齐备，并且后两类均用活五进首位、模 525 用活三进首位。 [证明](no45-five-group-forced-mixed-labels.md) · [精确回执](verification/five-group-anchors-kanako.log)

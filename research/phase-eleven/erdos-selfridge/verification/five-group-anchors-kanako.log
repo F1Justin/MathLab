@@ -1,0 +1,16 @@
+kanako_before {"available": 14791139328, "swap_free": 12288, "memory_stall_10s": 0.0, "disk_free": 3095656132608}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+ineffective 105: P=4, C=0, D=0, repair <= 1517/5967
+ineffective 105: P=3, C=1, D=0, repair <= 10091/41769
+ineffective 105: P=3, C=0, D=1, repair <= 3022/11781
+ineffective 105: P=2, C=0, D=2, repair <= 322/1287
+ineffective 105: 4 profiles checked with maximal repair 3022/11781
+missing (11,1) and (7,2): P=4, C=0, D=0, repair <= 2817/10948
+missing (11,1) and (7,2): P=3, C=1, D=0, repair <= 1995482/8024289
+missing (11,1) and (7,2): P=3, C=0, D=1, repair <= 2232226/8729721
+missing (11,1) and (7,2): P=2, C=0, D=2, repair <= 110588/459459
+missing (11,1) and (7,2): 4 profiles checked with maximal repair 2817/10948
+missing (11,1) with ineffective (7,2) tag: P=3, C=0, D=0, repair <= 1171/4641
+missing (11,1) with ineffective (7,2) tag: P=2, C=0, D=1, repair <= 2815/11781
+missing (11,1) with ineffective (7,2) tag: 2 profiles checked with maximal repair 1171/4641
+peak_bytes 14843904

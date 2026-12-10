@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 660 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 662 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5339,3 +5339,21 @@ Every false-twin blow-up of Heawood outside a fixed minimum dominating set has d
 证明稿
 
 [原文](../phase-eleven/vizing/heawood-all-partners.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-FIVE-GROUP-105-LIVE
+
+If a distinct odd covering with no multiple of 45 has exactly five repeated folded groups over 10^7-smooth cofactors, modulus 105 must occur and its residue class uses live first digits in both the 3-adic and 5-adic coordinates.
+
+证明稿
+
+[原文](../phase-eleven/erdos-selfridge/no45-five-group-forced-mixed-labels.md)
+
+### ML-ES-NO45-FIVE-GROUP-SECOND-ANCHOR
+
+In the same setting, if the (11,1) folded group is absent, moduli 63, 175 and 525 all occur. The 5-adic first digits at 175 and 525 and the 3-adic first digit at 525 lie in the live branches.
+
+证明稿
+
+[原文](../phase-eleven/erdos-selfridge/no45-five-group-forced-mixed-labels.md)

@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "0e7cb76447a2adb50eb20faffe06d489176ca39861d213c7518f5167ba7379d8",
+    "research/phase-eleven/erdos-selfridge/README.md": "c22d8b7fe0384fae56a87828df2bd68bc66b5996ba3b7e09bedccd0239309dde",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -125,7 +125,10 @@
     "research/phase-eleven/erdos-selfridge/no15-pure-mass-frontier.md": "3936cf10098712882514e96f8c47a1d9874bd4e4287438a26c271679f6269524",
     "research/phase-eleven/erdos-selfridge/check_no15_pure_mass_frontier.py": "f2611b2b723269e00c1daa6bd74045a8855aefa4df3bbd0b43dcae6dc7e7525c",
     "research/phase-eleven/erdos-selfridge/verify_no15_split_without_five.py": "7b2b5d5e913611e30b40c9c59d6e2cf2d2ad79b5133763a706a4f23c7f4251bb",
-    "research/phase-eleven/erdos-selfridge/verification/no15-pure-mass-frontier-kanako.log": "d982a512091b5ae65e359c1ac4af8ef2f7bae65708f72bc26006287a34f82ec4"
+    "research/phase-eleven/erdos-selfridge/verification/no15-pure-mass-frontier-kanako.log": "d982a512091b5ae65e359c1ac4af8ef2f7bae65708f72bc26006287a34f82ec4",
+    "research/phase-eleven/erdos-selfridge/no45-five-group-forced-mixed-labels.md": "cdf8d00fe7b69e6ad308661d0c3b8cdedf22f4ffddb22534ba9a1d5b27a542e0",
+    "research/phase-eleven/erdos-selfridge/verify_five_group_anchors.py": "5947e7a2bcc84d9f8c172b38d0496c60ca999e4c54e27b47c3dcf1bb19eb8ef4",
+    "research/phase-eleven/erdos-selfridge/verification/five-group-anchors-kanako.log": "1212279593e43c9d2d1c92c3a2dea94884382e7a06bd703b54b05dad5967f6c1"
   },
   "subsequent_scope": [
     {
@@ -405,6 +408,13 @@
       "base_commit": "e089fbde774dcc6187e62ec886b0ed27b5ebe601",
       "coverage": "无十五倍模数奇数互异覆盖的纯三幂与纯五幂质量下界，及缺模5时的三进首位归约",
       "kanako_receipt": "research/phase-eleven/erdos-selfridge/verification/no15-pure-mass-frontier-kanako.log"
+    },
+    {
+      "base_commit": "0a9b227639b70e94ac9c9d8bff7eaf3b5a40c12d",
+      "absence": "multiples of 45",
+      "repeated_groups": 5,
+      "cofactor_smoothness_limit": 10000000,
+      "method": "integer upper bounds for the least of six root matchings, with three weight-profile exclusions"
     }
   ]
 }
