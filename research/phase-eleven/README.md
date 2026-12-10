@@ -36,7 +36,9 @@
 
 ## Schubert 拟阵
 
-双长列 \(1^p,2^q,H,K\) 的全秩证书从 \(K\le33\) 扩展到 \(K\le64\)。任意底板及其相邻行扩张，在每部分统一加足够多的单位权全高列后严格交错。所需宽度只依赖秩，旧列可以带任意非负权。固定原底板时，最靠近零的根有锐利首项 \(-(m-1)!q^{-(m-1)}\)。剩余双长列区间及一般底板的相邻行交错仍开放。[双长列](schubert/double-through-64.md) · [相邻行](schubert/wide-row-interlacing.md)
+双长列 \(1^p,2^q,H,K\) 在 \(K\le86\) 时全秩实根。从最右侧起的前十二个正 Jacobi 节点已覆盖全部合法列高。中央正节点 \(0<r\le1/2\) 的四组符号覆盖 \(n\ge4500\) 或 \(K\ge1500\)，空组在 \(n\ge1501\) 的全部列高成立。[全秩短高度](short-height-interlacing/schubert/double-through-86.md) · [前十二节点](jacobi-higher-positive-nodes/schubert/enlarged-domain.md) · [中央节点](jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md)
+
+任意底板及其相邻行扩张，在每部分统一加足够多的单位权全高列后严格交错。所需宽度只依赖秩，旧列可以带任意非负权。固定原底板时，最靠近零的根有锐利首项 \(-(m-1)!q^{-(m-1)}\)。一般双长列及无宽度条件的相邻行交错仍开放。[宽板相邻行](schubert/wide-row-interlacing.md)
 
 ## Gamma 集合划分
 

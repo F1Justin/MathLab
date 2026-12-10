@@ -1,0 +1,2 @@
+Bernstein minima for D=1 through 6: 3/4, 1/2, 27/32, 3/4, 1257/1280, 29/32
+Exact comparisons passed for the reflected prefix and the rank-4500 transfer.

@@ -107,7 +107,18 @@
     "research/phase-eleven/jacobi-first-cut-normalization/schubert/check_normalized_triangle.py": "709e1a48cb58877633411880045377bbd146a6a36dc9f4be0fce7fb2fa21868a",
     "research/phase-eleven/jacobi-first-cut-normalization/schubert/check_lower_ranks.py": "4d9e4413434b2371099010ceae4b2250d3464d4c1abff144f670187c9f3dc52d",
     "research/phase-eleven/short-height-interlacing/schubert/double-through-86.md": "5b8efa5f7537347c150b4ed8b606a381159c8ed3ed05369b72f7ae2858f98394",
-    "research/phase-ten/schubert/true-third-wave.md": "59f6354a53f4bccb094f4a78a8cbdf9df50a7f8e44f6e40a98e37f9189dba6c1"
+    "research/phase-ten/schubert/true-third-wave.md": "59f6354a53f4bccb094f4a78a8cbdf9df50a7f8e44f6e40a98e37f9189dba6c1",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md": "6ef35ed98a7b7fb34c5853c3b15c76bc98255312b22128fec9be015c40bd6fa9",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_central_prefix_legendre.py": "a12368a4be6c82d864dd59c7ccaf4eee6c362549f0a618d57e97a8ef0b2e4426",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-prefix-legendre.log": "32b66b6cfe53002f785e1b01018ed4e3f13bad45a6dc8f224a2f682270133e86",
+    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "3725e0edc3b834287d7c4407cbf01c9c1f3f70bb8e5f7de8670a886ec6f2063e",
+    "research/phase-ten/schubert/finite-central-cutoff.md": "d1c053938ce5ba1a8630184507c50e5ec42eb61f81fa3fe790e24f6662eedb0d",
+    "research/phase-ten/schubert/finite-central-convolution.md": "c9b6dfa4433c6df02d821b333bd967f5b19a73b7818ad32ea5ed4f078d3f65fe",
+    "research/phase-ten/schubert/free-frequency-cutoff.md": "283909e23773e36b60b34130cdc77117959e23457175606c188235af33c1a881",
+    "research/phase-ten/verification/free-central-all.json": "5751279dc74a9d6f972c467377414a62cd1e8eabdc71814859b390b159df9882",
+    "research/phase-nine/schubert/central-all-ranks.md": "e13dacb04eef8c29907b40f8d3c502195ef0a4dc74465fd1d09834510b7ce441",
+    "research/phase-nine/schubert/short-prefix.md": "fec682424503216ef5f83d73999eeef029d8dbe8d262a26d2f9225730bf6937a",
+    "research/phase-nine/schubert/two-flag-theorem.md": "76c907c82c0a38202d27a64632fdec994b3eb6a25f0767606daa3f759c1112bb"
   },
   "subsequent_scope": [
     {
@@ -427,6 +438,20 @@
       },
       "machine": "Kanako serial guard with one CPU, 2 GiB memory and no swap",
       "peak_bytes": 76230656
+    },
+    {
+      "base_commit": "0b9a8c88289b763c651b1a82866bf62c449d67fa",
+      "scope": "Strict physical mixed signs at all positive central Jacobi zeros through 1/2.",
+      "all_present_groups": {
+        "rank_floor": 4500,
+        "or_second_height_floor": 1500
+      },
+      "empty_group": {
+        "rank_floor": 1501,
+        "all_heights": true
+      },
+      "legendre_free_deficit_bound": "5.4/sqrt(D+1)",
+      "rational_replay": "verification/central-prefix-legendre.log"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 573 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 576 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4525,3 +4525,29 @@ Exoo–Ismailescu 的 426 点坐标含 2009 条单位边与 892 条长度二边�
 归一化非零点使 (1,1) 在独立空间内，x+y 和其核的维数各至多 dim S。取等时乘法闭合迫使水平集为子域标量倍，反向由二次范数构造实现。
 
 [原文](../phase-eleven/cayley/two-dimensional-product-levels.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-LEGENDRE-FREE-CENTRAL-DEFICIT
+
+在整个 0≤r≤1/2 区间，任意 D≥1 的自由中央单前缀满足 0<u²Sᴰ*<2，以及 0<2−u²Sᴰ*≤5.4/√(D+1)。D≥7 时可将常数换为 4.52。
+
+Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰动给缺口定号，前六个 Bernstein 最小系数用有理算术核验。
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md)
+
+### ML-SCHUBERT-LEGENDRE-CENTRAL-ALL-HEIGHTS-4500
+
+对双长列 1ᵖ,2ᑫ,H,K 的每个中央正 Jacobi 节点 0<r≤1/2，若 n≥4500 或 K≥1500，则四个出现的物理混合组都有严格外向符号。覆盖所有合法列高及独立有限非负列权。
+
+用 Legendre 自由前缀界压低三段格点卷积，保留实际反向三项式的 r 因子，再用精确首半边 Abel 变换和三档秩转移消除小高度缺口。
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md)
+
+### ML-SCHUBERT-LEGENDRE-EMPTY-CENTRAL-ALL-HEIGHTS-1501
+
+对任意 n≥1501 及 1≤H≤K<n，双长列 1ᵖ,2ᑫ,H,K 的空混合组在所有中央正 Jacobi 节点 0<r≤1/2 有严格外向符号。
+
+实际单前缀在首半边用 Abel 变换严格下界为 0.39/u²，在另一半用完整卷积的精确反射。中间高度保留最后切片作反向段，压低空组三段项。
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md)
