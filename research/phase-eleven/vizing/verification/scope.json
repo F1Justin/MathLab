@@ -21,7 +21,8 @@
     "research/phase-eleven/vizing/heawood-rank-five.md": "64032e8091792b1e29aaa1de0eb5abd9ff48110ac7428d2e6fcb80625e49797d",
     "research/phase-eleven/vizing/heawood-rank-six.md": "c5a100b52a284e35526574e902fccb4a7a3904830026e5240463d8765abca8ac",
     "research/phase-eleven/vizing/heawood-all-partners.md": "27643419bb2d8d8495bac0a21d353338dde070e5b87692f6c2dd6602d972259e",
-    "research/phase-eleven/vizing/neighbourhood-edge-cover-projections.md": "8007660d99885e4f57e3b7112c6a6e7c09b60d61fcaa062e3dfa2325a12670f3"
+    "research/phase-eleven/vizing/neighbourhood-edge-cover-projections.md": "8007660d99885e4f57e3b7112c6a6e7c09b60d61fcaa062e3dfa2325a12670f3",
+    "research/phase-eleven/vizing/connected-fair-reception-separation.md": "ea45519f38cb41cdc9569dce69dcdfd03d3e64a37a4c17b418627490dd4af87a"
   },
   "subsequent_scope": [
     {
@@ -91,6 +92,12 @@
       "graphs": "arbitrary finite minimum dominating set whose closed neighborhoods cover the edges",
       "weights": "arbitrary nonnegative costs per partner column",
       "comparison": "fair reception incidence family, exact two-packing and fractional domination parameters"
+    },
+    {
+      "base_commit": "c1fd590f2bdb013844fc2faa441788aa52ed142f",
+      "graphs": "connected 11+2t family, all t>=0",
+      "parameters": "domination, fair reception, independence-domination and 2-packing",
+      "previous_classes": "excludes all equal-domination Type X spanning supergraphs"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 696 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 698 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5673,3 +5673,21 @@ Two explicitly coordinated reflected amalgams of the 1693-point seed have orders
 精确复算
 
 [原文](../phase-eleven/unit-distance/reflected-seed-amalgam-candidates.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-EDGE-COVER-FAIR-RECEPTION-CONNECTED-SEPARATION
+
+For each t>=0 a connected 11+2t vertex graph supports the anchored integral projection criterion and has gamma=t+3, fair reception and independence domination numbers t+2, and two-packing number t+1. The criterion and the equality fair reception criterion are incomparable.
+
+证明稿
+
+[原文](../phase-eleven/vizing/connected-fair-reception-separation.md)
+
+### ML-VIZING-NO-EQUAL-GAMMA-TYPE-X-SUPERGRAPH
+
+The same connected graph family admits no spanning Type X supergraph of the same domination number, by forbidden edges from near-dominating sets and the diameter-two core.
+
+证明稿
+
+[原文](../phase-eleven/vizing/connected-fair-reception-separation.md)
