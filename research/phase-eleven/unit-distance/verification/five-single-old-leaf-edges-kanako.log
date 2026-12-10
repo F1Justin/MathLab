@@ -1,0 +1,17 @@
+kanako
+guard_before not-found inactive
+f7b2d9fbd776c9b24c127c8da14d823b7ab6533c3640f6aeaba20b0badb9ff69  verify-five-single-old-leaf-edges.py
+052a5648b7633291ccb7b4ffcab6b5c9c18d5a1e98a559d0d034a0e4789a2c99  k-double-contacts.json.gz
+kanako_before {"available": 14765838336, "swap_free": 204800, "memory_stall_10s": 0.0, "disk_free": 3095081267200}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Starting leaf_path
+{"mode": "leaf_path", "configurations": 0, "gaps": 0}
+Starting path_and_isolate
+{"mode": "path_and_isolate", "configurations": 397, "gaps": 0}
+Starting two_leaf_edges
+14931 hubs admit a leaf edge.
+{"mode": "two_leaf_edges", "configurations": 6944, "gaps": 0}
+Starting edge_and_two_isolates
+{"mode": "edge_and_two_isolates", "configurations": 71375, "gaps": 0}
+peak_bytes 209149952
+guard_exit 0

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 712 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 713 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5827,3 +5827,13 @@ If an odd distinct covering has no modulus divisible by 45 and exactly six folde
 Adaptive second-digit absorption of the heaviest deep label, prime-overlap bounds and exact exhaustion of four labelled root-matching templates with guarded numerical replay.
 
 [原文](../phase-eleven/erdos-selfridge/no45-six-group-root-obstructions.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UD-1693-FIVE-POINT-LOW-OLD-DEGREE-CLOSURE
+
+Every planar extension by at most five points of the exact 1693-vertex unit-distance seed is five-colourable if some added point has at most one seed neighbour. Any five-vertex obstruction to five-colouring must be contained in the exact 38,059 positions with at least two seed neighbours.
+
+Minimum-degree reduction, exact diameter, square-root-three and equilateral reconstruction of the four possible nonindependent leaf graphs, and complete checked positive list-colour support.
+
+[原文](../phase-eleven/unit-distance/five-point-single-old-closure.md)
