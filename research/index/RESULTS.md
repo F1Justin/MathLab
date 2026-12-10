@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 737 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 738 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6077,3 +6077,13 @@ For every feasible rank and selected column-set size m=9 or 10, the stripped gam
 Third-order real Jacobi-node enclosures from explicit series with positive Bernstein coefficients, and finite exact Cauchy indices.
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-nine-ten-node-signs.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-DOUBLE-NEAR-FULL-ALL-SHORT-WEIGHTS
+
+所有秩中，两个高度分别属于 n−2、n−1 的正长列与任意多个高一、高二短列混合，在任意有限非负选列集权、空集权一时，整个 Z 有 n 个简单负根。
+
+Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bernstein 正性。
+
+[原文](../phase-eleven/full-height-columns/schubert/double-near-full-with-short-columns.md)

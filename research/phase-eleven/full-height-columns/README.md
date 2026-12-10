@@ -43,3 +43,5 @@
 任意秩的纯 \(n-2\) 高选列规模七、八已闭合，任意多满高列加至多八列 \(n-2\) 高列皆有全实根。首节点证明另给出真实 Jacobi 节点的二阶有理窄带。 [七八列全秩定理](schubert/penultimate-seven-eight-node-signs.md)
 
 纯 \(n-2\) 高选列规模九、十在全部秩的严格交错已证明。任意非负选列集权、至多十列倒数第二行高度与任意多满高列可以混用。首、次节点的全秩三阶有理窄带给出大秩证明。 [九十列定理](schubert/penultimate-nine-ten-node-signs.md)
+
+两列高度各取 \(n-2,n-1\) 中的正值时，可再混用任意数量的高一与高二短列。任意非负指定选列集权下，整个 Schubert \(Z\) 有满秩个简单负根。闭合所需的六个物理短列节点符号已用精确 Bernstein 系数复算。 [近满双列与任意短列](schubert/double-near-full-with-short-columns.md)

@@ -1,0 +1,12 @@
+5f14ddd049f0f3329452a3cb7e61fc2db3689be5ad76cc70dae00f6d9cb70da5  check_penultimate_three_four.py
+0d5bf8beff3f287a45566273d9547b0491bd8abd7e5b763b8b312e6828154c9b  check_double_near_full_short_masks.py
+kanako_before {"available": 14766391296, "swap_free": 258048, "memory_stall_10s": 0.0, "disk_free": 3094840487936}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+full, first: first band minimum 1209/50, other nodes 2
+full, combined: first band minimum 3627/50, other nodes 1
+full, double: first band minimum 1209/50, other nodes 2/3
+penultimate, first: first band minimum 1209/50, other nodes 2/3
+penultimate, combined: first band minimum 3627/50, other nodes 1
+penultimate, double: first band minimum 1209/50, other nodes 1/3
+peak_bytes 13373440
+guard_exit 0

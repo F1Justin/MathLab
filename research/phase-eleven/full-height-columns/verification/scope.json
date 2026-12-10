@@ -224,7 +224,10 @@
     "research/phase-eleven/full-height-columns/verification/penultimate-seven-eight-kanako.log": "eb5df44e74d37a350203525286ff5c0e5550f2fb411797041fc3dcb7abcd0c94",
     "research/phase-eleven/full-height-columns/schubert/penultimate-nine-ten-node-signs.md": "5abe237d6d6f91c2242cee2cdf5ed8ae2fa7ba8e83336fb291df6f8b6e3aaadc",
     "research/phase-eleven/full-height-columns/schubert/check_penultimate_nine_ten.py": "c42903e0399e74cabbdbda6f58083c98ead955080292045fd6b7610df83b5363",
-    "research/phase-eleven/full-height-columns/verification/penultimate-nine-ten-kanako.log": "1b9b0732a509af6b411c38299575abea607c2d884e60e382f50970740f16fa7d"
+    "research/phase-eleven/full-height-columns/verification/penultimate-nine-ten-kanako.log": "1b9b0732a509af6b411c38299575abea607c2d884e60e382f50970740f16fa7d",
+    "research/phase-eleven/full-height-columns/schubert/double-near-full-with-short-columns.md": "fa621e72ecb76f0498efdba42acce493c5b87c6531abb54d4f13e49fae81326d",
+    "research/phase-eleven/full-height-columns/schubert/check_double_near_full_short_masks.py": "0d5bf8beff3f287a45566273d9547b0491bd8abd7e5b763b8b312e6828154c9b",
+    "research/phase-eleven/full-height-columns/verification/double-near-full-short-masks-kanako.log": "856453b5c154385b0dbe8496eed5aacf198b40e0c0068f87761dd1d2f2c3e44d"
   },
   "subsequent_scope": [
     {
@@ -299,6 +302,11 @@
       "selection": "m=9 or 10 pure penultimate height, extending the combined all-rank range to sizes 1..10.",
       "certificate": "Exact third order first/second-node enclosures, shared Bernstein transfer, and 61 earlier exact signed-remainder checks.",
       "receipt": "research/phase-eleven/full-height-columns/verification/penultimate-nine-ten-kanako.log"
+    },
+    {
+      "base_commit": "f0f02f825bcf0887083e653016f8651a824e2c50",
+      "decision": "全秩近满双列和任意高一/二列的加权实根性成立。",
+      "proof_status": "解析归约与精确 Bernstein 证书，Kanako 守卫退出 0。"
     }
   ]
 }
