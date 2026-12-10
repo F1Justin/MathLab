@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 592 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 594 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4699,3 +4699,21 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 特征锥势积分为 O(log |λ|)，时间排序的迭代只放大固定幂，并在相邻临界值间距缩小时统一做双奇点转移。
 
 [原文](../phase-eleven/gessel-lin-zeng/fixed-deletion-moving-band.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-PENDANT-CORONA-COMMON-LEAVES-EXACT
+
+对任意非空有限核心图 P,Q 和任意共同挂叶数 L≥1，冠图直积支配数为 L|V(P)||V(Q)|+aγ(Q)+bγ(P)−ab，其中 a,b 为核心孤立点数。
+
+最大割提供同数挂叶的达界构造，星图分支由逐块差额强制原核心的支配集，最后按连通分量求和。
+
+[原文](../phase-eleven/vizing/pendant-corona-product.md)
+
+### ML-VIZING-STAR-VARIABLE-CORONA-SHARP-LOWER
+
+星图每点挂 ℓ 个叶子，与核心各点 q 分别挂 m_q≥1 片叶的冠图的直积，支配数至少为 Σ_q min(ℓ,m_q)+γ(Q)。当全部叶数相等时取等。
+
+将竖向核心缺失与各块超额支配点联系，构造 Q 的支配集。
+
+[原文](../phase-eleven/vizing/pendant-corona-product.md)

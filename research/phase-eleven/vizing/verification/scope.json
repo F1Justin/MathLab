@@ -7,7 +7,10 @@
     "research/phase-eleven/vizing/clone-product.md": "fe0fd289c16f8d27b96ebd89c48e40103a41698067222b9e81252d881028bacd",
     "research/phase-three/vizing.md": "67ffeaeb03204fa6026424f7b2d8a8673c0249d7ddc2f80f4adbe0b64e476832",
     "research/phase-eleven/vizing/clone-multiplicity-regions.md": "6e82e3587508cc37a2c6d9c8317e9ece8a2be4c744c1a3c1a1648afccc2cc08c",
-    "research/phase-eleven/vizing/affine-onset.md": "32ce4d359c1317a4bb423029e49e8850089674b5ab47b13a7f10f216cdd2baf0"
+    "research/phase-eleven/vizing/affine-onset.md": "32ce4d359c1317a4bb423029e49e8850089674b5ab47b13a7f10f216cdd2baf0",
+    "research/phase-eleven/vizing/pendant-corona-product.md": "2a3f00a09d27fb1010e6746e15bbf4be803891f04c80a044a1cb01b247634650",
+    "research/phase-eleven/vizing/check_pendant_corona_product.py": "95d92d2eaecb8988c383de6de543a84ce39110921e8329ecec2906dc873286db",
+    "research/phase-eleven/vizing/verification/pendant-corona-product-kanako.log": "f2d1bf663dd7918ae0f723d14ad3ada426aee852b63ac76a38bc2e12239b1abb"
   },
   "subsequent_scope": [
     {
@@ -26,6 +29,14 @@
       "row_cutoff": "|P||Q|+|Q|+1",
       "column_cutoff": "|P||Q|+|P|+1",
       "proof_validation": "Checked all adjacency types in the representative compression and weak projection under a true-twin identification. Restored broken TeX and made the shared bound explicit."
+    },
+    {
+      "base_commit": "1666fc22c202eff4e38e25682d7897e247486766",
+      "scope": "Exact domination of products of pendant coronas at every common positive leaf multiplicity and sharp inequality for star versus variable pendant corona.",
+      "exact_examples": 9,
+      "variable_leaf_examples": 3,
+      "guard_log": "pendant-corona-product-kanako.log",
+      "machine": "Kanako serial guard"
     }
   ]
 }

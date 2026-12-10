@@ -7,3 +7,5 @@
 共同复制的精确仿射期从 $2|P||Q|+\max(|P|,|Q|)+1$ 开始。对固定基础因子的 Vizing 不等式，只需考虑每类一份或两份。[阈值与收缩证明](affine-onset.md)
 
 [逐项结果](verification/results.jsonl)
+
+若两个核心图每点都挂同数 \(L\) 个叶子，则直积支配数恰为 \(L|V(P)||V(Q)|+a\gamma(Q)+b\gamma(P)-ab\)，其中 \(a,b\) 是两个核心的孤立点数。星图与每点挂不同叶数的冠图还具有锐利可达的下界。 [公式与证明](pendant-corona-product.md) · [精确复算](verification/pendant-corona-product-kanako.log)
