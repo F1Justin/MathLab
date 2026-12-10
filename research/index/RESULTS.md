@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 763 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 764 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6337,3 +6337,13 @@ N=n−2，任意选列规模 m≥32，实际正节点只要 sqrt(1−x²)≤m/(1
 利用校准素数后缀矩对两类根部匹配及五个反设进行有理排除。
 
 [原文](../phase-eleven/erdos-selfridge/no45-eight-group-anchors.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-JS-LINEAR-DELETION-FIXED-LEFT-ROOTS-SHARP-GAP
+
+任一紧内部 i/k 比例下，固定左端序号 j 的 Jacobi–Stirling 下降根满足 x/k=−(1+a)/(ja)+o(1)，a log(1+1/a)=i/k。相邻列同序根差等于 1/[j a²(log(1+1/a)−1/(1+a))]+o(1)，故逐隙严格交错。
+
+大正标记的 Gamma 复倾斜、非中心弧精确组合幂积控制、同圆系数协方差提取一阶位移。
+
+[原文](../phase-eleven/gessel-lin-zeng/interior-deletion-leftmost-roots.md)
