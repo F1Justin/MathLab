@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "2627441bf6ef53a97b03d537ef6b82884db7e98679e49fd4c4a8fefa5f5ddfb7",
+    "research/phase-eleven/erdos-selfridge/README.md": "f6fc7b3ba5c99334758ef5ee2267687d3c8621cd7654dcb0c2c53d1647d5e577",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -161,7 +161,10 @@
     "research/phase-eleven/erdos-selfridge/verification/no45-nine-without-five-kanako.log": "f3b94c984edd833e872f930a4b13393443ef1aa492cb71a89367e2b7ae23b5b7",
     "research/phase-eleven/erdos-selfridge/no45-without-five-eleven-groups.md": "89450e1a7fa2b745e1fb212e6acf0fb9e969ab4825bc64300c4d2fd9a9e53109",
     "research/phase-eleven/erdos-selfridge/verify_no45_ten_without_five.py": "2f24b6029a1d91bf18e12eb3b55567e23024f7480fa64b5cd538c1c4a4fc3a78",
-    "research/phase-eleven/erdos-selfridge/verification/no45-ten-without-five-kanako.log": "b950dd1f5d5f19aced6f704134aa7b82820db42e13e940824b3b40b6aa3e2064"
+    "research/phase-eleven/erdos-selfridge/verification/no45-ten-without-five-kanako.log": "b950dd1f5d5f19aced6f704134aa7b82820db42e13e940824b3b40b6aa3e2064",
+    "research/phase-eleven/erdos-selfridge/no45-without-five-fifteen-fifteen-groups.md": "659cd1f3c715cd7270d11b8073689a26c85e8c82897b7efb9c66af6330cd7bca",
+    "research/phase-eleven/erdos-selfridge/verify_no45_fourteen_without_five_fifteen.py": "409230a73012a2f3d56dfa81e969872d5996226c8dd4f1bc48dbb558f3050f11",
+    "research/phase-eleven/erdos-selfridge/verification/no45-without-five-fifteen-kanako.log": "1c53866f7cfdbb0c3f03dd453f2190a7c286ac8025bbbb6b92f43cd8f5c65255"
   },
   "subsequent_scope": [
     {
@@ -526,6 +529,14 @@
       "required_mass_lower_bound": "261175342/10^9",
       "proof": "Absorbed-stage discounts at each of the states 2 through 12 from exact prefix product distributions.",
       "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-ten-without-five-kanako.log"
+    },
+    {
+      "base_commit": "cbbaf5b15baaf21f67f86864b871048d262be6b3",
+      "scope": "Odd distinct covering with no actual multiple of 45 and neither actual modulus 5 nor actual modulus 15.",
+      "minimum_groups": 15,
+      "largest_same_branch_upper_bound": "259846/10^6",
+      "verification": "All four ternary shapes under every ordered allocation of two distinct quinary first digits, with exact rational guarded exit 0.",
+      "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-without-five-fifteen-kanako.log"
     }
   ]
 }

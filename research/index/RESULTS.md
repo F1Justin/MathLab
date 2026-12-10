@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 729 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 730 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5995,3 +5995,13 @@ An odd distinct covering with no modulus divisible by 45 and without actual modu
 Exact integration over the eligible small divisor-count states up to twelve and an affine comparison covering every ten-group template.
 
 [原文](../phase-eleven/erdos-selfridge/no45-without-five-eleven-groups.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-NO5-NO15-FIFTEEN-FOLDED-GROUPS
+
+In an odd distinct covering with no actual multiple-of-45 modulus and neither actual modulus 5 nor actual modulus 15, at least fifteen folded repetition groups must occur.
+
+Exact average of 20 permissible quinary placements and multi-state distortion reductions certifies all four ternary shapes at budget fourteen.
+
+[原文](../phase-eleven/erdos-selfridge/no45-without-five-fifteen-fifteen-groups.md)

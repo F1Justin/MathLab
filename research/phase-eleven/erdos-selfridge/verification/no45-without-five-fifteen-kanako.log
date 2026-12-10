@@ -1,0 +1,12 @@
+MainPID=0
+ActiveState=inactive
+kanako_before {"available": 14288896000, "swap_free": 241664, "memory_stall_10s": 0.0, "disk_free": 3095079358464}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+2f24b6029a1d91bf18e12eb3b55567e23024f7480fa64b5cd538c1c4a4fc3a78  verify_no45_ten_without_five.py
+409230a73012a2f3d56dfa81e969872d5996226c8dd4f1bc48dbb558f3050f11  verify_no45_fourteen_without_five_fifteen.py
+missing effective 9: 234793/10^6 at (6, 2, 6), reserve above 388257/10^6
+missing effective 27: 250343/10^6 at (6, 2, 6), reserve above 309378/10^6
+9 and 27 split: 246835/10^6 at (6, 2, 6), reserve above 290832/10^6
+9 and 27 in the same branch: 259846/10^6 at (6, 2, 6), reserve above 261175/10^6
+fourteen-groups-without-five-fifteen-exit-0
+peak_bytes 18927616
