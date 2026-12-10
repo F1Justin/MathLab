@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 596 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 598 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4737,3 +4737,21 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 逆状态修正、真实反射、掩码 Bernstein 下界和三个有理卷积界归约到 1,116,270 组有向高度比较，配合秩 512 以内及 1501 起的证书覆盖全秩。
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/central-mid-ranks.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-ONE-VARIABLE-CORONA-SATURATION
+
+对任意 G，冠图核心 Q 无孤立点时，γ(G□Q_m)=|V(G)||V(Q)| 当且仅当 m_q≥Δ(G)+1 对每个核心点 q 成立。一般 Q 有逐块下界 Σ_q min_{S⊂V(G)}(m_q|S|+|V(G)|−|N_G[S]|)。
+
+在每个核心块选最小叶层给出准确局部需求，若某块低于阈值则借一条核心边给出严格省点构造。
+
+[原文](../phase-eleven/vizing/one-pendant-corona.md)
+
+### ML-VIZING-CLIQUE-VARIABLE-CORONA-EXACT
+
+完全图 K_d 与任意变叶数冠图的直积支配数由核心列 B_q 的有限极小公式给出。满列成本 d，适当非空列成本 |B_q|+m_q，空列成本 max(m_q,d−|∪_{q′∼q}B_{q′}|)。
+
+核心选点固定后，叶列都是团。空核心列只需要让未受邻核心列覆盖的行至少出现一次。
+
+[原文](../phase-eleven/vizing/one-pendant-corona.md)

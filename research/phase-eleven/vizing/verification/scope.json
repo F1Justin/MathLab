@@ -10,7 +10,10 @@
     "research/phase-eleven/vizing/affine-onset.md": "32ce4d359c1317a4bb423029e49e8850089674b5ab47b13a7f10f216cdd2baf0",
     "research/phase-eleven/vizing/pendant-corona-product.md": "2a3f00a09d27fb1010e6746e15bbf4be803891f04c80a044a1cb01b247634650",
     "research/phase-eleven/vizing/check_pendant_corona_product.py": "95d92d2eaecb8988c383de6de543a84ce39110921e8329ecec2906dc873286db",
-    "research/phase-eleven/vizing/verification/pendant-corona-product-kanako.log": "f2d1bf663dd7918ae0f723d14ad3ada426aee852b63ac76a38bc2e12239b1abb"
+    "research/phase-eleven/vizing/verification/pendant-corona-product-kanako.log": "f2d1bf663dd7918ae0f723d14ad3ada426aee852b63ac76a38bc2e12239b1abb",
+    "research/phase-eleven/vizing/one-pendant-corona.md": "4859d24b85e4b561eeb2528a02472b5ce0fc639b6c5284e13b50509ca0936baf",
+    "research/phase-eleven/vizing/check_one_pendant_corona.py": "13fe985675b0fa8c0c0bdc1e360f1978e2cf7310a4ade2003bf8d0d99ae1e7d1",
+    "research/phase-eleven/vizing/verification/one-pendant-corona-kanako.log": "558d795296000ace674ac917331467b695e8ac4435318a389560208e8b990178"
   },
   "subsequent_scope": [
     {
@@ -37,6 +40,14 @@
       "variable_leaf_examples": 3,
       "guard_log": "pendant-corona-product-kanako.log",
       "machine": "Kanako serial guard"
+    },
+    {
+      "base_commit": "100cf764117717b0eabbd0d4e0df836b59fbe2f2",
+      "scope": "General graph versus a variable pendant corona, its exact saturation threshold for isolate-free cores, and the complete-factor formula.",
+      "clique_examples": 8,
+      "threshold_examples": 2,
+      "machine": "Kanako serial guard",
+      "receipt": "one-pendant-corona-kanako.log"
     }
   ]
 }

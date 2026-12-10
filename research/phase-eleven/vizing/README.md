@@ -9,3 +9,5 @@
 [逐项结果](verification/results.jsonl)
 
 若两个核心图每点都挂同数 \(L\) 个叶子，则直积支配数恰为 \(L|V(P)||V(Q)|+a\gamma(Q)+b\gamma(P)-ab\)，其中 \(a,b\) 是两个核心的孤立点数。星图与每点挂不同叶数的冠图还具有锐利可达的下界。 [公式与证明](pendant-corona-product.md) · [精确复算](verification/pendant-corona-product-kanako.log)
+
+任意图与变叶数冠图的直积有逐核心块下界。冠图核心无孤立点时，支配数达到 \(|V(G)||V(Q)|\) 当且仅当每个核心点的叶子数至少为 \(\Delta(G)+1\)。完全图因子在所有变叶数下还有精确公式。 [阈值和精确公式](one-pendant-corona.md) · [复算](verification/one-pendant-corona-kanako.log)
