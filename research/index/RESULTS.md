@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 700 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 701 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5711,3 +5711,13 @@ Any non-five-colorable extension of the 1693-point seed by at most four arbitrar
 精确复算
 
 [原文](../phase-eleven/unit-distance/planar-four-point-reduction.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UDG-PLANAR-FOUR-POINT-OLD-DEGREE-TWO-CLOSURE
+
+The exact 1693-point seed admits a five-colouring after adjoining up to four arbitrary planar points whenever one addition has at most two old unit neighbours. All 111306 locally eligible star-centred configurations have explicit five-colouring extensions.
+
+精确复算
+
+[原文](../phase-eleven/unit-distance/local-four-star-centres.md)

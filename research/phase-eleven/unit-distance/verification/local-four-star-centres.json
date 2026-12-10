@@ -1,0 +1,1 @@
+{"base_models": 984, "centres": 19845, "counts": {"induced_new_edges_3": 73289, "induced_new_edges_4": 37932, "induced_new_edges_5": 85, "minimum_degree_five": 111306, "star_choices": 4859061}, "failures": [], "local_sites": 31677}

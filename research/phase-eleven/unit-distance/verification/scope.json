@@ -234,7 +234,11 @@
     "research/phase-eleven/unit-distance/planar-four-point-reduction.md": "f1732d0b231af861b7abb6e6689d21af19d671345f5317a451103e2a7ac1c0c2",
     "research/phase-eleven/unit-distance/planar-exterior/verify-exterior-four-attachments.py": "7b148e97bfc1d4e622d711dbb1bc4b3cf364875a334f29a94072abe12c8ede6a",
     "research/phase-eleven/unit-distance/verification/exterior-four-attachments.json": "9e34a624378536be2e0ec4f591845aab9e175ed408d8e2ed61c0a4b92266bd1b",
-    "research/phase-eleven/unit-distance/verification/exterior-four-attachments-kanako.log": "a49151ea4ec8a0047e9049faa3b5f73968984c9e7e77f5b534c0c7c8a3f98faa"
+    "research/phase-eleven/unit-distance/verification/exterior-four-attachments-kanako.log": "a49151ea4ec8a0047e9049faa3b5f73968984c9e7e77f5b534c0c7c8a3f98faa",
+    "research/phase-eleven/unit-distance/local-four-star-centres.md": "497b365b1cf059e4766d2e108506f5bc38225f4995c3446f3c73c2588250c270",
+    "research/phase-eleven/unit-distance/planar-exterior/verify-local-four-star-centres.py": "09fede86d1c12b932041725f4f3cfa4a62be73b012c544fbf8f94824a584299b",
+    "research/phase-eleven/unit-distance/verification/local-four-star-centres.json": "6d6bc52ab2a27c6f746fa14b3b7440f78cd882af041a1cc5972cc883c79868c4",
+    "research/phase-eleven/unit-distance/verification/local-four-star-centres-kanako.log": "2f38f250cc14972db4f15ea68ec26bf15f751dc9a047354a917e4ee4271628c5"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -690,6 +694,12 @@
       "graph": "exact 1693-point seed",
       "extensions": "at most four arbitrary points in the plane",
       "proof": "no minimum-degree-five extension crossing M3 after the complete heptagonal-field double-contact enumeration"
+    },
+    {
+      "base_commit": "c52873c32dc9f9982697e5da83ad58a2b622f475",
+      "graph": "fixed exact 1693-point seed",
+      "extensions": "up to four arbitrary planar points with at least one addition of old degree at most two",
+      "verification": "complete minimal-degree local star geometry, 984 checked base five-colourings"
     }
   ]
 }
