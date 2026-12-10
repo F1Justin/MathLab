@@ -44,6 +44,8 @@
 
 在 \(n\sin\theta\ge2650\) 的实际正 Jacobi 节点，双长列的所有有效混合组均严格外向，列高任意。于是从右数第 1021 个及其后的正节点全部闭合。 [统一节点指标界](jacobi-higher-positive-nodes/schubert/large-node-index.md)
 
+在外侧角区 \(r\ge63/64\)，频率门槛降至 \(n\sin\theta\ge900\)，从右数第 289 个及其后的正节点对所有合法双长列高度闭合。反射半区 \(K>n/2\) 在整个 \(r\ge1/2\) 角区也满足同一频率界。 [外侧节点与反射半区](jacobi-higher-positive-nodes/schubert/outer-node-index.md)
+
 任意底板及其相邻行扩张，在每部分统一加足够多的单位权全高列后严格交错。所需宽度只依赖秩，旧列可以带任意非负权。固定原底板时，最靠近零的根有锐利首项 \(-(m-1)!q^{-(m-1)}\)。一般双长列及无宽度条件的相邻行交错仍开放。[宽板相邻行](schubert/wide-row-interlacing.md)
 
 ## Gamma 集合划分

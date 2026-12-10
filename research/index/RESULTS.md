@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 627 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 628 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5035,3 +5035,13 @@ There exist absolute c>0 and k0 such that whenever k>=k0 and M log(M+2)<=c log l
 证明稿
 
 [原文](../phase-eleven/gessel-lin-zeng/growing-deletion-interlacing.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-DOUBLE-OUTER-NODE-INDEX
+
+At positive Jacobi nodes with r >= 63/64 and n sin(theta) >= 900, all present mixed quotients for every admissible pair of long heights have the strict outward sign, with arbitrary finite nonnegative weights. This covers right-hand positive indices from 289 in the outer angular range. The same frequency threshold covers all reflected heights K > n/2 at r >= 1/2.
+
+证明稿
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/outer-node-index.md)

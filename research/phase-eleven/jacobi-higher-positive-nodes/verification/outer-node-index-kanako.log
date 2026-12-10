@@ -1,0 +1,10 @@
+32bd1627c304d5acf4beeb1462895cdc3d0f71b462809fa2f73957224fa17722  check_outer_node_index.py
+b72b1db460ca3121d82cc7f37b2eaab224c8cd18727eae5a21bfaec9bdcc2765  check_large_node_index.py
+kanako_before {"available": 14290501632, "swap_free": 282624, "memory_stall_10s": 0.0, "disk_free": 3095915429888}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Ordinary three-piece convolution constants: 10.6 on the first half and 21.2 in total.
+Every forward empty increment from k*u = 14 has its strict sign.
+Every forward marked pair from k*u = 14 has its strict sign.
+All reflected heights from n*u = 900 have their strict signs.
+Every outer positive node of right-hand index at least 289 is covered.
+peak_bytes 12656640

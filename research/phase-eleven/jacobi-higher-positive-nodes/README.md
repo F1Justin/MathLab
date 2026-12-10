@@ -26,3 +26,5 @@
 双长列的全角度秩高比例界从 \(n\ge256K\) 降至 \(n\ge118K\)。所有合法第一列高和任意独立有限非负列权都适用，全行恰有 \(n\) 个简单负根。 [证明](schubert/short-proportion-118.md) · [有理复算](verification/short-proportion-118-kanako.log)
 
 当 \(n\sin\theta\ge2650\) 时双长列在该正 Jacobi 节点的所有有效混合组严格外向，列高和有限非负权任意。从右计第 1021 个及其后的正节点因此全秩闭合。 [证明](schubert/large-node-index.md) · [有理复算](verification/large-node-index-kanako.log)
+
+在外侧角区 \(r\ge63/64\) 将全高度统一频率门槛降至 \(n\sin\theta\ge900\)，从右计第 289 个及其后的正节点全秩闭合。在整个 \(r\ge1/2\) 角区，同一频率门槛覆盖反射半区 \(K>n/2\)。 [证明](schubert/outer-node-index.md) · [有理复算](verification/outer-node-index-kanako.log)
