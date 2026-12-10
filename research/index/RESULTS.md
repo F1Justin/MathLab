@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 610 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 611 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4871,3 +4871,13 @@ Every terminal pair at one of the 21 mixed distances in any two-point extension 
 精确证书
 
 [原文](../phase-eleven/unit-distance/reduced-terminal-distances.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-UPPER-500-AND-225
+
+Every present mixed group of the weighted two-long-column family has the strict outward sign at all positive Jacobi nodes r >= 1/2 with K sin(theta) >= 500, or with K sin(theta) >= 225 if K <= n/2.
+
+证明稿
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/upper-500-and-225.md)

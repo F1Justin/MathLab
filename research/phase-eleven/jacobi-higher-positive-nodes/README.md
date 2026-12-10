@@ -20,3 +20,5 @@
 第二列高至多半秩时，高频截点进一步降到 \(K\sin\theta\ge450\)。第一列高可取任何合法值，四组实际节点符号均严格成立。 [半秩高频证明](schubert/upper-forward-450.md) · [有理不等式复算](verification/upper-forward-450-kanako.log)
 
 双长列的全高度高频截点由 \(K\sin\theta\ge20{,}000\) 降到 \(K\sin\theta\ge1{,}000\)。若 \(K\le n/2\)，此前的 450 界仍适用。 [反射半区证明](schubert/upper-reflected-1000.md) · [精确有理复算](verification/upper-reflected-1000-kanako.log)
+
+改进 Fejér 尾质量与自由首截估计后，全高度截点降至 \(K\sin\theta\ge500\)，在 \(K\le n/2\) 时降至 225。两条界都允许任意有限非负列权。 [证明](schubert/upper-500-and-225.md) · [有理复算](verification/upper-500-and-225-kanako.log)

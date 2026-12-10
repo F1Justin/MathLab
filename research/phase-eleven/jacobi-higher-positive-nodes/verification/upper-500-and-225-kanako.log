@@ -1,0 +1,7 @@
+kanako_before {"available": 14615117824, "swap_free": 45056, "memory_stall_10s": 0.0, "disk_free": 3096191438848}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+c731b127f8ffcfbcd73330e9b6412cde8a1b64ada4590098698aabcb7679e2f4  check_upper_500_and_225.py
+Strict H/5 free first-cut signs: 45 polynomials, 69 leaves, depth 2.
+All rational comparisons for K*u >= 225 with K <= n/2 hold.
+All rational comparisons for K*u >= 500 with K > n/2 hold.
+peak_bytes 12431360

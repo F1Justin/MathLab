@@ -111,7 +111,7 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md": "b985bbb2c432c8df4f6695cc8724d87258f0e81bf84fd49f678c71f00c9567dd",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_central_prefix_legendre.py": "a12368a4be6c82d864dd59c7ccaf4eee6c362549f0a618d57e97a8ef0b2e4426",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-prefix-legendre.log": "32b66b6cfe53002f785e1b01018ed4e3f13bad45a6dc8f224a2f682270133e86",
-    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "3af911f3ab34b040d41406e6f72e7ee319f489bc96fb2c0692ab46986cf4c49a",
+    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "c28f8e4d9622c026902183da11585d1f91c5819ce2798b3a515dfd5011179f9d",
     "research/phase-ten/schubert/finite-central-cutoff.md": "d1c053938ce5ba1a8630184507c50e5ec42eb61f81fa3fe790e24f6662eedb0d",
     "research/phase-ten/schubert/finite-central-convolution.md": "c9b6dfa4433c6df02d821b333bd967f5b19a73b7818ad32ea5ed4f078d3f65fe",
     "research/phase-ten/schubert/free-frequency-cutoff.md": "283909e23773e36b60b34130cdc77117959e23457175606c188235af33c1a881",
@@ -136,7 +136,10 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/upper-reflected-1000.md": "51f3ce2c983828e378685003647122f59cc229f88330bb1cd275dad977d3101d",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_upper_reflected_1000.py": "1b5d2d78c61ec5831f1ba47a6c077363ab9315fb73f6d0d34197bb313c15d7dd",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/upper-reflected-1000-kanako.log": "8449999a08e7193b637915f844054cabdcf728b73370e7f142434ba1455e2451",
-    "research/phase-eleven/jacobi-higher-positive-nodes/verification/finite-all-angular-rank512-spot-kanako.log": "1c12df5c7fa4c9f055e63c017d2786e157cf3b3129d4a2ace62058379088aaaf"
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/finite-all-angular-rank512-spot-kanako.log": "1c12df5c7fa4c9f055e63c017d2786e157cf3b3129d4a2ace62058379088aaaf",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/upper-500-and-225.md": "5720b335384adfd419f3c3e2398947603deecb04c09c1e6353a71f03ace5516a",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_upper_500_and_225.py": "c731b127f8ffcfbcd73330e9b6412cde8a1b64ada4590098698aabcb7679e2f4",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/upper-500-and-225-kanako.log": "edfa70a25e2e633b14f20665a4a91a35af099a46a7f68ae83c96856dc9b3992c"
   },
   "subsequent_scope": [
     {
@@ -551,6 +554,12 @@
       "independent_rank512_spot": "power-of-two quotient lower bound 2^5 on the minimum C++ sign location",
       "machine": "Kanako serial guard",
       "receipt": "upper-reflected-1000-kanako.log"
+    },
+    {
+      "base_commit": "4704a35b71eecea0d2915258d51c741d27cdd94f",
+      "scope": "All upper Jacobi nodes at K sin(theta) >= 500, and the forward half K <= n/2 at K sin(theta) >= 225.",
+      "receipt": "upper-500-and-225-kanako.log",
+      "method": "Beta-binomial Fejer mass, free Bernstein first cuts and analytic forward and reflected transfers."
     }
   ]
 }
