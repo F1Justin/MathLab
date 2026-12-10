@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 771 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 772 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6419,3 +6419,13 @@ N=n−2，任意选列规模 m≥32，实际正节点只要 sqrt(1−x²)≤m/(1
 五点单位距离的双叶唯一交点和 984 份真底染的名单位集。
 
 [原文](../phase-eleven/unit-distance/five-point-three-old-two-shared.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNITDIST-THREE-OLD-MAXIMUM-DEGREE-CENTRE-CLOSURE
+
+固定 1693 点种子，潜在五点极小非五染扩张若有旧度三点，则每个具有最大新增度的新增点都至少有四条旧单位边。
+
+连同四邻与双叶分支，单共享叶的 3798814 个实际构型均有真五染。
+
+[原文](../phase-eleven/unit-distance/five-point-three-old-one-shared.md)
