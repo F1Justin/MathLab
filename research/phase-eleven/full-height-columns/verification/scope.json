@@ -229,7 +229,9 @@
     "research/phase-eleven/full-height-columns/schubert/check_double_near_full_short_masks.py": "0d5bf8beff3f287a45566273d9547b0491bd8abd7e5b763b8b312e6828154c9b",
     "research/phase-eleven/full-height-columns/verification/double-near-full-short-masks-kanako.log": "856453b5c154385b0dbe8496eed5aacf198b40e0c0068f87761dd1d2f2c3e44d",
     "research/phase-eleven/full-height-columns/schubert/penultimate-edge-polynomial.md": "5b5e3cc9b3b992d976d622d40aee6999a9be4a8c8c2087eea723c6e966ba1ab5",
-    "research/phase-eleven/full-height-columns/schubert/penultimate-effective-density-angle.md": "cfb0dba36d9a5056c17b904ef9bf0dbc558fed7379cfa50c20544d3998ee7e3b"
+    "research/phase-eleven/full-height-columns/schubert/penultimate-effective-density-angle.md": "cfb0dba36d9a5056c17b904ef9bf0dbc558fed7379cfa50c20544d3998ee7e3b",
+    "research/phase-eleven/full-height-columns/schubert/penultimate-half-selection.md": "614f142c809929e7deeb3b12d834c75d9817c7a67eddd228a3c4e827de742a1b",
+    "research/phase-eleven/full-height-columns/schubert/check_penultimate_half_selection.py": "2003ca1e14de3dc7ae31c4898502813f785e7a2ec9e4daab54fb2ad9fca8cc3e"
   },
   "subsequent_scope": [
     {
@@ -319,6 +321,11 @@
       "base_commit": "d1d22b40c3ad96591112ac806696275e08ae7eb7",
       "decision": "纯 n−2 高选列的另一有效全节点交错范围闭合。",
       "proof_status": "带角向权的二项耦合与显式相对误差上界。"
+    },
+    {
+      "base_commit": "5921114517b9c8f6a7a6646afe12da3cf1955f81",
+      "decision": "纯 n−2 高选列的全秩比例带从四分之三扩大至一半。",
+      "proof_status": "解析尾和，前九层的 2900 个严格正 Bernstein/rank 系数已独立精确复核。"
     }
   ]
 }

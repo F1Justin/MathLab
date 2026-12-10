@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 746 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 747 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6169,3 +6169,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 分开核验全浅和缺有效模 81 的有限形状，每一合法根匹配的质量约束用有理整数运算穷尽。
 
 [原文](../phase-eleven/erdos-selfridge/no45-seven-groups-forces-81.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-HALF-SELECTION
+
+只要 ceil((n−2)/2)≤m≤n−2，每个 m 个倒数第二行高度的指定选列集剥离 gamma 在所有秩严格交错空板。配合已证小规模，n≤24 时满高和倒数第二行高度任意混排均有满秩个简单负 Z 根。
+
+精确正时刻层展开、真节点九层前缀的统一 Bernstein 正性与下降阶乘尾吸收。
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-half-selection.md)
