@@ -1,0 +1,6 @@
+kanako_before {"available": 15690346496, "swap_free": 2183168, "memory_stall_10s": 0.0, "disk_free": 3096429383680}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+c1e58f5a11dd6799f85f3753038e26851305e317fad8f999f5a3178a47374af8  research/phase-eleven/unit-distance/verify-finite-rotation-rigidity.py
+Wild binary orbit: 63 unit residues, coefficient -13/63, minimum attained at [41, 42, 50, 55, 56, 63].
+Proper eight-label quotient: 512 points per label, continuous-factor correlation 1/64, residual correlation -1/64 on every unit step.
+peak_bytes 15822848

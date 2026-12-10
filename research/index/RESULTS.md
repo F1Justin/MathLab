@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 599 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 601 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4765,3 +4765,21 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 在最近转折点的斜割缝上控制波动余项，将一致奇点转移推进到略过 π² 门槛的对数带，并与右端根序证书重叠。
 
 [原文](../phase-eleven/gessel-lin-zeng/four-deletion-right-half-line.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UDG-FINITE-ROTATION-WILD-SPECTRUM-EXACT
+
+在全代数平面的加法离散对偶上，任意预先给定的有限旋转表与有限位移表，都有野生概率对所有指定旋转不变，且所有指定 Fourier 值恰为一。
+
+在包含全部给定数据的代数数域选惰性素位，取稠密整值子群零化子的 Haar 律并用线性投影拉回代数平面。
+
+[原文](../phase-eleven/unit-distance/finite-rotation-rigidity.md)
+
+### ML-UDG-HEPTAGON-BINARY-WILD-MINUS-13
+
+在七边形模的模二非平凡角色谱类中，所有单位旋转不变的概率，其单位位移系数最小值为 −13/63。真八染的连续谱分量在每个单位位移处为 1/64，恰由野生分量抵消。
+
+有限域双曲线角色轨道的 Kloosterman 谱，以及八个大小相同的角色颜色类的精确单位边相关。
+
+[原文](../phase-eleven/unit-distance/finite-rotation-rigidity.md)

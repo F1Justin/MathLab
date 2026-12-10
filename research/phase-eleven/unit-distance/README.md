@@ -29,3 +29,5 @@
 1693 点拼接任意添加至多两个局部化模点后，每个相距二的端点对都允许同色和异色的真五染。两个端点均为旧点的最后一类，由 699 份真五染闭合。 [完整定理](two-point-terminal-closure.md) · [复验收据](verification/unit-all-double-extension-kanako.log)
 
 三点扩张中的长度二强制终端进一步缩到第三分母层。若强制终端必须位于更高分母层，则可归约为两点扩张在显式有限距离集合上的强制同色组件。 [范围与归约](triple-terminal-layer-cutoff.md) · [几何复验](verification/triple-terminal-layer-kanako.log)
+
+有限轮转检验无法替代全代数旋转的谱刚性。任意给定有限旋转表和位移表，都存在野生旋转不变谱使这些位移的相关恰为一。在七边形模有限谱类中，单位步系数的最小值是 \(-13/63\)，另有一份真八染在连续投影后产生单位边正相关。 [谱障碍](finite-rotation-rigidity.md) · [整数复核](verification/finite-rotation-rigidity-kanako.log)

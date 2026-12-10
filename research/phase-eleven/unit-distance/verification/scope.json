@@ -117,7 +117,10 @@
     "research/phase-eleven/unit-distance/verification/unit-all-double-extension-kanako.log": "d25d61765a2fd8bcac8fa890480033b41727e9f998dbea296cf001f308fbba51",
     "research/phase-eleven/unit-distance/triple-terminal-layer-cutoff.md": "3ca10e772f88b4fea2c96668a451b3ba4898690dda2be1e1dd9bcc87d056db18",
     "research/phase-eleven/unit-distance/verify-triple-terminal-layer-cutoff.py": "171ea94379d131a30f2fa073075454881506a9bd393471293ef3607107264ec1",
-    "research/phase-eleven/unit-distance/verification/triple-terminal-layer-kanako.log": "99ac7773f0368028dc9c7b1bc0d029e33beac2023cd48a85f4d5e4c75fd3ed15"
+    "research/phase-eleven/unit-distance/verification/triple-terminal-layer-kanako.log": "99ac7773f0368028dc9c7b1bc0d029e33beac2023cd48a85f4d5e4c75fd3ed15",
+    "research/phase-eleven/unit-distance/finite-rotation-rigidity.md": "7de79227a3e1029e347ad5018a407f4af298656f566a434e6d75b62d869748bd",
+    "research/phase-eleven/unit-distance/verify-finite-rotation-rigidity.py": "c1e58f5a11dd6799f85f3753038e26851305e317fad8f999f5a3178a47374af8",
+    "research/phase-eleven/unit-distance/verification/finite-rotation-rigidity-kanako.log": "44384a518ffd46e709956cd2d39a42c94634d402539cd39c989b65b1b783a82c"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -399,6 +402,16 @@
       "exact_old_wedges": 136,
       "receipt": "triple-terminal-layer-kanako.log",
       "machine": "Kanako serial guard"
+    },
+    {
+      "base_commit": "31378b115b0e141d01196d5bf53045e38325ea31",
+      "scope": "Exact obstruction to finite-rotation truncation in the wild spectral class of the full algebraic plane, and a sharp binary quotient wild orbit and proper-colouring projection obstruction.",
+      "binary_unit_residues": 63,
+      "wild_minimum": "-13/63",
+      "continuous_factor": "1/64",
+      "wild_colour_cancellation": "-1/64",
+      "machine": "Kanako serial guard",
+      "receipt": "finite-rotation-rigidity-kanako.log"
     }
   ]
 }
