@@ -98,7 +98,19 @@
     "research/phase-eleven/unit-distance/verification/closed-list-cadical300-480-kanako.log": "a9fad16353b1e74f63bf6f78166adf41d40a91c9449a7e519b4d9628ee12289e",
     "research/phase-eleven/unit-distance/verification/advanced-unit-distance-kanako.log": "1a5aff023a2dd7ea30468ceeb7752a4c492119df16524c1b4b57246aeef31c8b",
     "research/phase-eleven/unit-distance/search-strip-fixed-neighbourhoods.py": "04ffa3969e9098ab3738c276db7328c679513782e992e77c1c1e508d5a38e400",
-    "research/phase-eleven/unit-distance/verification/strip-neighbourhood-repair-kanako.log": "c02512249fec117169dbe46a7c4cc9279e698daa37e0f00c004e2926d861923e"
+    "research/phase-eleven/unit-distance/verification/strip-neighbourhood-repair-kanako.log": "c02512249fec117169dbe46a7c4cc9279e698daa37e0f00c004e2926d861923e",
+    "research/phase-eleven/unit-distance/mixed-distance-layer.md": "4201cca5a11aa4ac2705e25254963e93befcacc39a33658b1a259eafe2115189",
+    "research/phase-eleven/unit-distance/verify-mixed-distance-layer.py": "97980c54b4353f87f3361cc133b0b0433876e91bca062c721b33b4a8943cbcba",
+    "research/phase-eleven/unit-distance/double-new-terminal-flexibility.md": "56848483603948d8b36bb3ae872e6c48f7c6c37b9f1bbf055a2f4d9290315e8e",
+    "research/phase-eleven/unit-distance/verify-double-new-terminals.py": "29e9e7dafaef41ad62c1c5c2c7aeebd8c7b7c769bab1af18d51c3f0e76e73e50",
+    "research/phase-eleven/unit-distance/one-extension-all-distinct.md": "ead0890853213fdc07256d7e57f621c154036a1a25af2c1c9d98710f77e30d2b",
+    "research/phase-eleven/unit-distance/verify-one-extension-all-distinct.py": "8ca5d361b52945c6e967a8acf2c8a183b8da546256881bc5de6cb14799148734",
+    "research/phase-eleven/unit-distance/one-extension-all-distinct-colourings.json.gz": "733bf78c7b15fef4529e0744d7988806f9283c854a0eea4844e1d17c760c9760",
+    "research/phase-eleven/unit-distance/single-new-double-extension.md": "0ac7919b3b8332153d33d0a7ec18e351e207e323b04bc8b24ef3f6f3365da8bd",
+    "research/phase-eleven/unit-distance/verify-single-new-double-extension.py": "62b49e0eccfd0c6411632777b5d85787968a3ff46ea2a8f8f0274edeb3535355",
+    "research/phase-eleven/unit-distance/single-new-double-extension-colourings.json.gz": "172e6037234a1ef2ebbf8eb5bee499351347a004ea35541046d1156213f7fa45",
+    "research/phase-eleven/unit-distance/verification/unit-double-new-kanako.log": "90d10008011a28a0bb04b25194b6744f30843a45c32807be4d96a08121d4cef1",
+    "research/phase-eleven/unit-distance/verification/unit-single-new-kanako.log": "2c10e5706dbba8135205afc5ce9003e46b22f59d9d4026f515f8e0c8d8eb4722"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -339,6 +351,28 @@
           0
         ]
       }
+    },
+    {
+      "base_commit": "495c7101ee61e92aa7764248d62df4547fb9ad3c",
+      "scope": "Sharp mixed-distance layers and all terminal pairs at distance two with at least one new vertex in two-point extensions of the 1693-point seed.",
+      "sharp_layer_increments": [
+        6,
+        3,
+        3
+      ],
+      "double_new_finite_pairs": 30790,
+      "single_new_adjacent_cases": 48764,
+      "fourth_layer_wedges": 136,
+      "nonadjacent_equalities": 147,
+      "new_models": [
+        17,
+        50
+      ],
+      "machine": "Kanako serial guard",
+      "receipts": [
+        "unit-double-new-kanako.log",
+        "unit-single-new-kanako.log"
+      ]
     }
   ]
 }

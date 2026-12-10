@@ -1,0 +1,11 @@
+kanako_before {"available": 14850371584, "swap_free": 1306624, "memory_stall_10s": 0.0, "disk_free": 3096437178368}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+8ca5d361b52945c6e967a8acf2c8a183b8da546256881bc5de6cb14799148734  research/phase-eleven/unit-distance/verify-one-extension-all-distinct.py
+733bf78c7b15fef4529e0744d7988806f9283c854a0eea4844e1d17c760c9760  research/phase-eleven/unit-distance/one-extension-all-distinct-colourings.json.gz
+62b49e0eccfd0c6411632777b5d85787968a3ff46ea2a8f8f0274edeb3535355  research/phase-eleven/unit-distance/verify-single-new-double-extension.py
+172e6037234a1ef2ebbf8eb5bee499351347a004ea35541046d1156213f7fa45  research/phase-eleven/unit-distance/single-new-double-extension-colourings.json.gz
+The 222 old models leave 34 distinctness obligations; 17 new five-colourings cover them all.
+All 48,764 adjacent-attachment cases have both relations. Only 147 nonadjacent equalities need more models.
+No M4 wedge has a second new vertex with the necessary four old neighbours.
+The 50 additional exact five-colourings cover all 147 cases.
+peak_bytes 137834496

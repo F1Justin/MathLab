@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 581 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 584 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4599,3 +4599,29 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 联合扭曲的条件化比较分开复制权重与固定五进权重，以精确整数上界估计各窗损失，再用单模数质量排序。
 
 [原文](../phase-eleven/erdos-selfridge/five-mixed-support.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UDG-MIXED-DISTANCE-SHARP-LAYER
+
+设单位邻点 w 和距离二终端 z 均属于 M_b。新增点 x 的第 b 层以上分母增量至多 6、3、3，分别对应长度二方向的三个乘子 2、η²、共轭 η 的平方。每个 b≥0 的三个界均能取到。
+
+七上两个素理想的精确估值和任意层取等构造，坐标例用精确整数复跑。
+
+[原文](../phase-eleven/unit-distance/mixed-distance-layer.md)
+
+### ML-UDG-SEED1693-ONE-EXTENSION-DISTINCTNESS
+
+1693 点拼接在局部化模内任意添加一点后，任意两个不同顶点均可由某份真五染分配不同颜色。
+
+有限高邻域适用 222 份基态五染，剩下 34 条异色义务由 17 份精确检查的五染覆盖，低度点由名单补色。
+
+[原文](../phase-eleven/unit-distance/one-extension-all-distinct.md)
+
+### ML-UDG-SEED1693-TWO-EXTENSION-MIXED-TERMINALS
+
+1693 点拼接任意添加两个局部化模点后，相距二的任意端点对，若至少一个是新增点，则分别存在同色和异色的真五染。
+
+两新端点用 30,790 对精确核查及低度补色。单新端点以七进几何排除第四层悬接，再用 48,764 项相邻配置和 147 项非相邻同色请求的精确五染覆盖。
+
+[原文](../phase-eleven/unit-distance/single-new-double-extension.md)

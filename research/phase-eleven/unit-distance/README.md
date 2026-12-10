@@ -23,3 +23,5 @@
 模二方向合并后三类恰给出有限域双曲线，排除了任意二周期五染。长度二方向另有全参数分类。若能构造一个相距二而在所有五染中固定同色或异色的有限单位距离组件，就能得到恰需六色的图。该组件尚待取得。[模二谱](mod-two-hyperbola.md) · [长度二方向](length-two-directions.md) · [双向构造](distance-two-terminal-dichotomy.md)
 
 [逐项结果](verification/results.jsonl) · [整数局部证书](verification/unit-distance-exact.log)
+
+任意两点扩张中，长度二的端点对只要包含一个新增点，同色与异色均由真五染实现。任意单点扩张中，指定的任意不同两点可取异色。分母估值给出长度二悬接的锐利增量 6 与 3。 [两点扩张](single-new-double-extension.md) · [任意点对的异色](one-extension-all-distinct.md) · [锐利分母界](mixed-distance-layer.md)

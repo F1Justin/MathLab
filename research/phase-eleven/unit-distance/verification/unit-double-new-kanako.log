@@ -1,0 +1,8 @@
+kanako_before {"available": 14971764736, "swap_free": 1286144, "memory_stall_10s": 0.0, "disk_free": 3096441413632}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+97980c54b4353f87f3361cc133b0b0433876e91bca062c721b33b4a8943cbcba  research/phase-eleven/unit-distance/verify-mixed-distance-layer.py
+29e9e7dafaef41ad62c1c5c2c7aeebd8c7b7c769bab1af18d51c3f0e76e73e50  research/phase-eleven/unit-distance/verify-double-new-terminals.py
+Verified both exponent signs for the sharp +6 and +3 mixed-distance examples.
+Verified both terminal relations on all 30,790 finite distance-two pairs.
+Each of the seven singleton-list exceptions can take a colour different from any given old point.
+peak_bytes 125431808
