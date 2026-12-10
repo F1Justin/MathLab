@@ -39,3 +39,5 @@
 此前三点扩张归约到的 21 个平方距离全部通过。1693 点拼接任意加至多两点后，这些距离的指定端点可以异色。于是只需在第三分母层内寻找至多三点的长度二组件。 [证明](reduced-terminal-distances.md) · [精确复验](verification/reduced-terminal-distances-kanako.log)
 
 1693 点拼接的任意至多两点扩张中，只要指定点对包含新点，就存在使它异色的五染，端点距离任意。 [证明](new-endpoint-inequality.md) · [精确复验](verification/new-endpoint-inequality-kanako.log)
+
+当两个新增点相距一时，1693 点拼接的任意端点对均能异色，端点距离不限。700 份真五染覆盖 18,432 条需要检查的附件边。 [证明与补充见证](adjacent-attachment-inequality.md) · [精确复验](verification/adjacent-attachment-inequality-kanako.log)

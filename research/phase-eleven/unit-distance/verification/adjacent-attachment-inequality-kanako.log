@@ -1,0 +1,6 @@
+kanako_before {"available": 16141221888, "swap_free": 45056, "memory_stall_10s": 0.0, "disk_free": 3096190873600}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+b5d31e308e8885876557b880233137a3ae1eef26dd81456b8eb3be7af5f00a69  verify-adjacent-attachment-inequality.py
+c5ea98d89007dde88929db5b663122261c5c4b96e2caa84216d35633ff92c8ed  adjacent-attachment-inequality-colouring.json
+All 1,693 old endpoints have distinct established colour signatures for the 9,966 minimal model sets of all 18,432 adjacent high-neighbour pairs. Checked in 7.97s.
+peak_bytes 152330240
