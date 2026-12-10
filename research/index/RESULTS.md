@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 783 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 784 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6535,3 +6535,13 @@ On compact linear deletion-ratio intervals and for any fixed C, the first C sqrt
 Gamma-MGF-Gaussian-tilt-and-complex-covariance
 
 [原文](../phase-eleven/gessel-lin-zeng/interior-deletion-critical-log-left-roots.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ERDOS-SELFRIDGE-NO45-EIGHT-81-WITH-9-27
+
+A hypothetical distinct odd cover avoiding multiples of 45 and having exactly eight folded groups puts the effective modulus 81 class in the live ternary branch with moduli 9 and 27. Its other live branch contains the modulus 15 class.
+
+exact-branch-interval-exhaustion
+
+[原文](../phase-eleven/erdos-selfridge/no45-eight-group-81-short.md)
