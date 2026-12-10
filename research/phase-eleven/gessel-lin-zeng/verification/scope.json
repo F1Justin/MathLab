@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "de9e893f8c5a49b910de6fd24fcd00a40df68582d6179d9ac05eb6e6ca318b82",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "a6064195ec659d05978da3feee38bfc51cbcb5c7ce841d3501738f0d388abf91",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -39,7 +39,8 @@
     "research/phase-eleven/gessel-lin-zeng/adjacent-deletion-strips.md": "a489883dbaa627ae7121d5f66679f7d88bccd08d33ac0cf810651dd4d6bd6b67",
     "research/phase-eleven/gessel-lin-zeng/four-deletion-induction-obstruction.md": "34cc5d2b2cef785c64cd0213937b6b3e0115dbcc1a7005601ffc60167260b58b",
     "research/phase-eleven/gessel-lin-zeng/stirling-product-transform.md": "3fb7d9cc1df4c50f2d2c95e58cf22bc92515da7c46fcd44142fd6a1b361a7f6f",
-    "research/phase-eleven/gessel-lin-zeng/retained-boundary-interlacing.md": "eaf1db7b7ad927b5f694ea3da0acc9e95a85e3347cf158a0fdbe47f520626520"
+    "research/phase-eleven/gessel-lin-zeng/retained-boundary-interlacing.md": "eaf1db7b7ad927b5f694ea3da0acc9e95a85e3347cf158a0fdbe47f520626520",
+    "research/phase-eleven/gessel-lin-zeng/retained-left-root-gap.md": "f82c6da84a6bdb75f173d07cc60b8dff8762730cc1cacae8fa106214cc908939"
   },
   "subsequent_scope": [
     {
@@ -74,6 +75,11 @@
     {
       "base_commit": "6641f8d1ce43552ec3e82f405737916b45da55d4",
       "scope": "Unconditional rightmost interlacing for fixed kept letters m>=1 and exactly the stated square-root window for sufficiently large k."
+    },
+    {
+      "base_commit": "fbe0dd45176af064c5e11adfbbe5529fb79035bb",
+      "scope": "Fixed m>=0 and fixed left-end root index j>=1. First-order original-coordinate expansion and limit relative to the second-order Eulerian comparator.",
+      "analytic_validation": "Reciprocal generating function traced to Proposition 8 of the original Jacobi–Stirling paper. Independent coefficient and tail calculations checked as part of the proof review."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 464 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 466 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -3877,3 +3877,24 @@ Ma–Wang 的四删等权充分比较在 k=10 成立，把左端等权和替换�
 对五染 CNF 用已有邻近候选进行软相位初始化，得到五染模型后独立重建并逐边复核。下界由已证五色的 G449 子图给出。
 
 [原文](../phase-eleven/unit-distance/finite-seed-amalgams.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ODD-COVER-LCM-ABOVE-1E15
+
+每个模数两两不同、全奇且大于 1 的有限覆盖系统，其最小公倍数都严格大于 10¹⁵。
+
+先以整数判据压到 Q≤10¹⁵ 的唯一规范值，再逐一核验 27 种三进树形。两棵最坏树在模 15 类所在首枝改变五进分布，并耦合两枝的五进比较变量。
+
+[原文](../phase-eleven/erdos-selfridge/last-candidate.md)
+
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-RETAINED-LEFT-ROOT-SHARP-GAP
+
+固定保留数 m≥0 与左根序号 j≥1，该等权 Jacobi–Stirling 多项式的第 j 个最左根为 −k/j+log k+1+γ−Hⱼ₋₁−(1+2m)/j+o(1)。m≥1 时，它与 Eₖ₊ₘ₋₁ 的对应根之差趋于 −(m+1)/j。
+
+在第一类互反生成式展开阶乘和新增因子，用固定阶微分算子控制截断误差并展开 Gamma 比值，由 Rouché 和一阶零点扰动定出常数。
+
+[原文](../phase-eleven/gessel-lin-zeng/retained-left-root-gap.md)

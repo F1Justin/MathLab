@@ -117,6 +117,8 @@ Ma–Wang 的备注 1 将 $A_{k,4}$ 的实根性归约为 $D_{3k-7}A_{k-1,4}\pre
 
 固定保留数 $m$ 时，右端已有 $\lfloor\sqrt{k}/(100\sqrt{m+1})\rfloor$ 个严格交错间隙。保留三字母是其中一例。[右端交错定理](retained-boundary-interlacing.md)
 
+同一比较多项式在最左端也成立。固定第 $j$ 个左根，两者间隙趋于 $(m+1)/j$，保留三字母时为 $4/j$。[左端锐利常数](retained-left-root-gap.md)
+
 ## 复算
 
 用 Python 标准库运行下列命令，核验全部整数证书。
