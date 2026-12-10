@@ -42,3 +42,5 @@ g++ -std=c++20 -O3 -Wall -Wextra check_finite_all_angular.cpp -o check_finite_al
 ~~~
 
 [Integer verifier](check_finite_all_angular.cpp) · [Guarded receipt](../verification/finite-all-angular-88-512-kanako.log)
+
+The independent [100-bit rank-512 spot check](../verification/finite-all-angular-rank512-spot-kanako.log) used the [earlier rational-polynomial verifier](../../../phase-ten/schubert/check_bounded_double.py) at the minimum-margin tuple. It proved a lower bound of \(2^5\) on the positive normalized quotient at that root.

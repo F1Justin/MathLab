@@ -18,3 +18,5 @@
 中央正 Jacobi 节点 \(0<r\le1/2\) 已覆盖全部秩。新证明补齐秩 513 至 1500 及全部合法双长列高度，1,116,270 组高度对的共同最小余量为 \(153/25\)。 [中央全秩定理](schubert/central-mid-ranks.md) · [精确运行收据](verification/central-mid-rank-kanako.log)
 
 第二列高至多半秩时，高频截点进一步降到 \(K\sin\theta\ge450\)。第一列高可取任何合法值，四组实际节点符号均严格成立。 [半秩高频证明](schubert/upper-forward-450.md) · [有理不等式复算](verification/upper-forward-450-kanako.log)
+
+双长列的全高度高频截点由 \(K\sin\theta\ge20{,}000\) 降到 \(K\sin\theta\ge1{,}000\)。若 \(K\le n/2\)，此前的 450 界仍适用。 [反射半区证明](schubert/upper-reflected-1000.md) · [精确有理复算](verification/upper-reflected-1000-kanako.log)

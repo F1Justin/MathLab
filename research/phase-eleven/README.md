@@ -38,7 +38,7 @@
 
 ## Schubert 拟阵
 
-双长列 \(1^p,2^q,H,K\) 在 \(K\le86\) 时全秩实根，在 \(n\le512\) 时覆盖全部合法列高。所有秩的中央正节点 \(0<r\le1/2\)、从最右侧起的前十二个正节点，以及 \(K\sin\theta\ge20{,}000\) 的正节点均已有严格混合符号，允许任意独立有限非负列权。[全秩短高度](short-height-interlacing/schubert/double-through-86.md) · [秩 512 内全节点](jacobi-higher-positive-nodes/schubert/finite-all-angular.md) · [中央全秩](jacobi-higher-positive-nodes/schubert/central-mid-ranks.md) · [高频界](jacobi-higher-positive-nodes/schubert/upper-frequency-20000.md)
+双长列 \(1^p,2^q,H,K\) 在 \(K\le86\) 时全秩实根，在 \(n\le512\) 时覆盖全部合法列高。所有秩的中央正节点 \(0<r\le1/2\)、从最右侧起的前十二个正节点，以及 \(K\sin\theta\ge1{,}000\) 的正节点均已有严格混合符号，允许任意独立有限非负列权。[全秩短高度](short-height-interlacing/schubert/double-through-86.md) · [秩 512 内全节点](jacobi-higher-positive-nodes/schubert/finite-all-angular.md) · [中央全秩](jacobi-higher-positive-nodes/schubert/central-mid-ranks.md) · [全高度高频界](jacobi-higher-positive-nodes/schubert/upper-reflected-1000.md) · [半秩 450 界](jacobi-higher-positive-nodes/schubert/upper-forward-450.md)
 
 任意底板及其相邻行扩张，在每部分统一加足够多的单位权全高列后严格交错。所需宽度只依赖秩，旧列可以带任意非负权。固定原底板时，最靠近零的根有锐利首项 \(-(m-1)!q^{-(m-1)}\)。一般双长列及无宽度条件的相邻行交错仍开放。[宽板相邻行](schubert/wide-row-interlacing.md)
 

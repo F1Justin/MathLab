@@ -1,0 +1,9 @@
+kanako_before {"available": 14893699072, "swap_free": 45056, "memory_stall_10s": 0.0, "disk_free": 3096193945600}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+1b5d2d78c61ec5831f1ba47a6c077363ab9315fb73f6d0d34197bb313c15d7dd  check_upper_reflected_1000.py
+All rational margins for K*u >= 1000 and K > n/2 hold.
+Empty three-piece bounds (rounded) 12.483612 X, 73.085328, 109.627992
+Reflected correction loss < 17.3/u
+Decorated three-piece loss < 42.1 H/u
+Final decorated margin > 2.395 H/u
+peak_bytes 12345344

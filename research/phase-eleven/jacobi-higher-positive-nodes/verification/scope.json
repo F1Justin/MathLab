@@ -111,7 +111,7 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md": "b985bbb2c432c8df4f6695cc8724d87258f0e81bf84fd49f678c71f00c9567dd",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_central_prefix_legendre.py": "a12368a4be6c82d864dd59c7ccaf4eee6c362549f0a618d57e97a8ef0b2e4426",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-prefix-legendre.log": "32b66b6cfe53002f785e1b01018ed4e3f13bad45a6dc8f224a2f682270133e86",
-    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "c8d2712a1df2f1df924ffa44cd9e53bd820f5deb9f39b66848a99c2bd3cef3cc",
+    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "3af911f3ab34b040d41406e6f72e7ee319f489bc96fb2c0692ab46986cf4c49a",
     "research/phase-ten/schubert/finite-central-cutoff.md": "d1c053938ce5ba1a8630184507c50e5ec42eb61f81fa3fe790e24f6662eedb0d",
     "research/phase-ten/schubert/finite-central-convolution.md": "c9b6dfa4433c6df02d821b333bd967f5b19a73b7818ad32ea5ed4f078d3f65fe",
     "research/phase-ten/schubert/free-frequency-cutoff.md": "283909e23773e36b60b34130cdc77117959e23457175606c188235af33c1a881",
@@ -121,7 +121,7 @@
     "research/phase-nine/schubert/two-flag-theorem.md": "76c907c82c0a38202d27a64632fdec994b3eb6a25f0767606daa3f759c1112bb",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_central_transfer_by_height.py": "b6f2bf3d5843c29dc8f517e412231948925c5399c875e48f94d5df2d6e05df0e",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-transfer-by-height-kanako.log": "2ff33b0c61c88a5c2985aa24efeddc331285a4fe4e433cd2cdf75aa13a0cf304",
-    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/finite-all-angular.md": "abf5fc2f22ec6e84b88e33f89269f4008ad5bbc0935546dbc028e12fcb1ca842",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/finite-all-angular.md": "ff5857aafa9396475477e70a12e8dc353334425ec93d23ab873842628df6150d",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_finite_all_angular.cpp": "313cffac38d7b99f618393bc335340d0131412d3987c4ed54cf94587341b3b8e",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/finite-all-angular-88-512-kanako.log": "9c817080098c5170f600bd27d373eab3e40bedb70a9d587697b523f2314a41ae",
     "research/phase-nine/schubert/finite-certificate.md": "d729a07966835d60e563e3fcda2928e09315f75185561dd9ca4a5e6c7463c168",
@@ -132,7 +132,11 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-mid-rank-kanako.log": "b80b04fc12925010497978f281cca7766b5851428f39014f7923b82daeea3534",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/upper-forward-450.md": "e7e1e0009750f37300deb974a783672bb32a42b30697f03f2000c95f91fcd929",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_upper_forward_450.py": "28c3354d3530473e95f9a82cb0d6c683be72ae94f8a8d66f2df1b1da2086a1df",
-    "research/phase-eleven/jacobi-higher-positive-nodes/verification/upper-forward-450-kanako.log": "624e1b1bfa987a9b149ef15a44a6a8a08cc1026631f2479f44cca8918518e750"
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/upper-forward-450-kanako.log": "624e1b1bfa987a9b149ef15a44a6a8a08cc1026631f2479f44cca8918518e750",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/upper-reflected-1000.md": "51f3ce2c983828e378685003647122f59cc229f88330bb1cd275dad977d3101d",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_upper_reflected_1000.py": "1b5d2d78c61ec5831f1ba47a6c077363ab9315fb73f6d0d34197bb313c15d7dd",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/upper-reflected-1000-kanako.log": "8449999a08e7193b637915f844054cabdcf728b73370e7f142434ba1455e2451",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/finite-all-angular-rank512-spot-kanako.log": "1c12df5c7fa4c9f055e63c017d2786e157cf3b3129d4a2ace62058379088aaaf"
   },
   "subsequent_scope": [
     {
@@ -536,6 +540,17 @@
       "decorated_margin_per_H_over_u": "greater than 0.901583",
       "machine": "Kanako serial guard",
       "receipt": "upper-forward-450-kanako.log"
+    },
+    {
+      "base_commit": "ed112d50d61b1231a73ab9fc5d3e0777920b0762",
+      "scope": "All physical mixed signs at all true positive nodes with K sin(theta) >= 1000. Forward half-height K<=n/2 keeps cutoff 450.",
+      "combined_cutoff": 1000,
+      "reflected_condition": "K>n/2",
+      "forward_cutoff": 450,
+      "reflected_decorated_margin_per_H_over_u": "greater than 2.395",
+      "independent_rank512_spot": "power-of-two quotient lower bound 2^5 on the minimum C++ sign location",
+      "machine": "Kanako serial guard",
+      "receipt": "upper-reflected-1000-kanako.log"
     }
   ]
 }

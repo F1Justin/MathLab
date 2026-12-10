@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 607 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 608 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4841,3 +4841,13 @@ Legendre 缺额的正性、装饰单截的精确无穷和与剩余尾，以及�
 用带符号的特征投影权无损控制任意固定阶的转折余项，再以指数型几何重数、Jacobi 三重积与相邻系数比确定原点根序。与此前的 Gamma–Bessel 左端重叠，最后按次数逐列归纳。
 
 [原文](../phase-eleven/gessel-lin-zeng/fixed-deletion-adjacent-interlacing.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-TWO-LONG-ALL-HEIGHT-UPPER-FREQUENCY-1000
+
+双长列 Schubert 板在任意真实正 Jacobi 节点上，若 K sin θ≥1,000，则所有有效混合组均有严格外向符号，对全部合法列高与独立有限非负权成立。
+
+反射自由尾的精确总和、相邻逆状态的抵消与按最大段反射的加权卷积上界，加上中央与半秩节点定理。
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/upper-reflected-1000.md)
