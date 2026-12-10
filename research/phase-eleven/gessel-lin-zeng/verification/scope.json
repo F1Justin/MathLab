@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "b54939e55dadacda8999ad7d218b87b9af2bf92bfa4d55db68ade350f4a591f3",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "2fde1d9d1122a02a1603264e211f0d482772abb86558bb973ffb14c6e24ab9c1",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -235,6 +235,12 @@
       "base_commit": "f3dc072a0b446f4e923fff17b44e5d74f138e598",
       "decision": "左端覆盖由严格小于三分之一次幂推进至平方根除以对数幂。",
       "proof_status": "Gamma 振幅的复角上界、局部高斯抑制和保留根差主项的同圆协方差。"
+    },
+    {
+      "base_commit": "b6c27bd7f5ffb63045a01d32022d24f0e4782e97",
+      "claim": "The sharp adjacent-deletion left-root gap is uniform for J_k at most any fixed C times sqrt(k)/log k on compact deletion-ratio intervals.",
+      "verification": "Extract the exact two-Gamma moment generating factor, retain the finite Gaussian Fourier tilt in near-arc extraction, and center the same-circle covariance to preserve leading gap.",
+      "status": "proved"
     }
   ]
 }

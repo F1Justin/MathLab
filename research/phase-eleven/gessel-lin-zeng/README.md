@@ -166,3 +166,5 @@ python3 -B verify.py
 任一内部紧删除比例的左端严格交错现覆盖 \(j\le\lfloor k^\eta\rfloor\)、任意固定 \(\eta<1/3\)。相邻列同序根差保留统一的 \(1/[ja^2(\log(1+1/a)-1/(1+a))]\) 精确首项。 [幂尺度左端交错](interior-deletion-growing-left-roots.md)
 
 任意内部紧删除比例的左端交错现适用于 \(J_k(\log k)^2/\sqrt{k}\to0\) 的全部前 \(J_k\) 个根隙，并保持一致的锐利根差常数。可取 \(J_k=\lfloor\sqrt{k}/(\log k)^3\rfloor\)。 [平方根对数尺度左端](interior-deletion-square-root-left-roots.md)
+
+[临界对数窗的左端根差](interior-deletion-critical-log-left-roots.md)对固定删除比例紧区间证明，任意固定 \(C>0\) 下，前 \(C\sqrt{k}/\log k\) 个左端根隙严格交错。同序根差仍以 \(1/[j a^2f'(a)]\) 为一致主项。

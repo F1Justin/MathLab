@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 782 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 783 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6525,3 +6525,13 @@ For every extension degree d, an affine norm of rank d-1 over q>2 with d at leas
 orbit-norm-expansion-and-sharp-affine-identity-test
 
 [原文](../phase-eleven/quartic-colouring/cayley/translation-primitives-and-maximal-norms.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-CRITICAL-LOG-LEFT-GAP
+
+On compact linear deletion-ratio intervals and for any fixed C, the first C sqrt(k)/log k left-root gaps strictly interlace, with uniform same-index displacement (1+o(1))/(j a^2 f'(a)).
+
+Gamma-MGF-Gaussian-tilt-and-complex-covariance
+
+[原文](../phase-eleven/gessel-lin-zeng/interior-deletion-critical-log-left-roots.md)
