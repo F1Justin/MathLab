@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 714 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 715 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5847,3 +5847,13 @@ At every admissible rank, the gamma contribution of a specified m-element column
 Exact last-row Chebyshev factorization, Laguerre residue signs and strict real-rootedness through a positive diagonal multiplier.
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-selected-column-gamma-roots.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-TWO-PENULTIMATE-WEIGHTED-ALL-RANK
+
+At every rank, boards with at most two columns of height n-2 and arbitrarily many of height n-1 have n simple negative Z-roots for arbitrary nonnegative selection-set weights and empty weight one. The same holds when the feasible active selections consisting entirely of penultimate-height columns have size 1, 2 or n-2.
+
+First-kind Chebyshev transfer and a concave quadratic evaluated throughout the true Jacobi node range, plus an elementary excursion identity at maximal occupancy.
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-two-column-node-signs.md)

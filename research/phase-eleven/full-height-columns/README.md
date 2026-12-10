@@ -29,3 +29,5 @@
 满高板的每个 Gamma 根对每个独立列权的导数严格为正，零权处取右导数。整个 \(Z\) 的两支非中心根随增权远离 \(-1\)。固定满高选列数的贡献除去 \(y\) 后，根在每个空板间隙内随选列数严格右移。 [全秩根迁移定理](schubert/full-height-root-monotonicity.md)
 
 共同高度 \(n-2\) 的任意指定非空列集也有全秩定理。其剥离 \(y\) 的 gamma 贡献始终仅有简单负根，每个根严格落在同序空板间隙的右端左侧。Chebyshev 第一类乘子把两条互相交错的 Laguerre 符号转成整族严格交错的 gamma 贡献。 [倒数第二行指定列定理](schubert/penultimate-selected-column-gamma-roots.md)
+
+任意多满高列加至多两列 \(n-2\) 高列时，所有秩、任意非负选列集权下 \(Z\) 全为简单负根。任意宽度也允许纯 \(n-2\) 高选列的规模取 \(1,2,n-2\)。双列情形由实际 Jacobi 节点上的凹二次符号闭合。 [倒数第二行双列定理](schubert/penultimate-two-column-node-signs.md)

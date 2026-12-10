@@ -209,7 +209,8 @@
     "research/phase-eleven/full-height-columns/schubert/selected-column-gamma-roots.md": "dc53bc1668bb49f71ca0bf69e6b27c91140f45bde91addd59ac8a5bb1702bedc",
     "research/phase-eleven/full-height-columns/schubert/full-height-gamma-interlacing.md": "a198ddd00694e278663b963d349b8de9026570e40c649dc301601b47cb8e08cc",
     "research/phase-eleven/full-height-columns/schubert/full-height-root-monotonicity.md": "7678828c396ca6ea35a4a49c07790afad13436716e493c27f8aa2b5870c4e6dc",
-    "research/phase-eleven/full-height-columns/schubert/penultimate-selected-column-gamma-roots.md": "7a8fa0aff3bafd20c13627035d5c91bba424a5b419f4aeb7abf9e2c0d438bea8"
+    "research/phase-eleven/full-height-columns/schubert/penultimate-selected-column-gamma-roots.md": "7a8fa0aff3bafd20c13627035d5c91bba424a5b419f4aeb7abf9e2c0d438bea8",
+    "research/phase-eleven/full-height-columns/schubert/penultimate-two-column-node-signs.md": "d77501be64a09f6d6236b2fe84d761c3d9b46aaaec8425f9904510f1ada4bba5"
   },
   "subsequent_scope": [
     {
@@ -237,6 +238,13 @@
       "heights": "the selected columns have common height n-2",
       "selection": "all 1 <= m <= n-2",
       "method": "Exact last-step decomposition, a Laguerre pencil with negative residues and a first-kind Chebyshev Pólya–Schur transfer."
+    },
+    {
+      "base_commit": "f7019d6a84b45d2bfb6b14c0c577141dd293f710",
+      "rank": "all positive ranks",
+      "boards": "two penultimate-height columns plus arbitrarily many full-height columns without further heights, or arbitrary width with active all-penultimate selections restricted to sizes 1,2,n-2",
+      "weights": "arbitrary finite nonnegative weights on sets of selected columns",
+      "proof": "Exact Jacobi-node quadratic, endpoint spectral bound and primitive-excursion formula at maximal occupancy."
     }
   ]
 }
