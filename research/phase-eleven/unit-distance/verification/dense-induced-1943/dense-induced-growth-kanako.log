@@ -1,0 +1,98 @@
+kanako
+guard_before not-found inactive
+5ebac11e88c2e582296222dea757785ea48ea777765de850b43da45224b05bea  grow-dense-active-induced.py
+0a0560bb3f5d76ed88ff5190d680daaebedca84bf46dc731347c21071bb9f59b  continue-dense-active-subgraph.py
+53d41842ebe9aaa1651053505c8dcf6590e6fc06bac6b5f08ac85368bae287db  search-dense-seed-attachments.py
+a19fe6c5da2fc7f813a925228c58daa23820022728a908f33eda1f930c3992f7  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-dense-seed.ealxovfT/full/geometry.json.gz
+fd1460fe001a6c94282865f9f49b6d0359816465610e428e3dc69d5953ccfece  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-dense-induced-growth.bDEBWGD7/verification/dense-active-1747/geometry.json.gz
+6b9898fd4a997e933a574a1ff4feead498d7deab5ed7e2ffa0b4ed477b21533b  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-dense-induced-growth.bDEBWGD7/verification/dense-active-1747/witness-5.txt
+31fdb281142b0a1f311b034ff3e635f60b8f1108ba63ffdabdb3048fdf986132  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/prime-heights-and-closed-lists/drat-trim
+kanako_before {"available": 15425773568, "swap_free": 245760, "memory_stall_10s": 0.0, "disk_free": 3094833020928}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"k": 5, "cnf_sha256": "59e283dc6d7078bce9f537e3f076ac6367e1341c75813307f37a0d58607dc466", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 471, "conflicts": 8344, "decisions": 99899, "propagations": 5227358}, "solver_answer": true}
+{"added": 63, "edges": 10776, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1756}
+{"k": 5, "cnf_sha256": "73576a44bf3ad2be9ed9dd9ab2c07ef756c2bdef2075678801c3d4bed1fbf456", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 143, "conflicts": 4144, "decisions": 35833, "propagations": 2336274}, "solver_answer": true}
+{"added": 72, "edges": 10849, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1765}
+{"k": 5, "cnf_sha256": "77dc680f9a2392b6adbabba32394efae79cbc3a2fdf3088e2e0083a013b4a4bf", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 142, "conflicts": 5915, "decisions": 37972, "propagations": 3038396}, "solver_answer": true}
+{"added": 81, "edges": 10937, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1774}
+{"k": 5, "cnf_sha256": "4f668a099d2d8a701ad08d557097d8affde56c46f20f17fa0bcfe9ca52f9e172", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 154, "conflicts": 2931, "decisions": 31491, "propagations": 1907158}, "solver_answer": true}
+{"added": 90, "edges": 11014, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1783}
+{"k": 5, "cnf_sha256": "3df1b5fec1aa9f8c65e3ecc961c02263eea7e3a1439f8708e8ba122b7b546102", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 54, "conflicts": 941, "decisions": 12884, "propagations": 559101}, "solver_answer": true}
+{"added": 99, "edges": 11098, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1792}
+{"k": 5, "cnf_sha256": "680aa3f6b9e348aec707f03f19311a1917aeab1e97d1a42ecdf7587ff8466b53", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 5, "conflicts": 327, "decisions": 2714, "propagations": 185449}, "solver_answer": true}
+{"added": 108, "edges": 11173, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1801}
+{"k": 5, "cnf_sha256": "59fcad14b7a1ab13f616dd063c53d8f5d799dd15b82f7807ec9d7958cda045db", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 144, "conflicts": 5303, "decisions": 37758, "propagations": 2972895}, "solver_answer": true}
+{"added": 117, "edges": 11256, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1810}
+{"k": 5, "cnf_sha256": "c734b1093d3f6c4867b016767d7a42d83a76fe1185392a090e840df60e915d4a", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 56, "conflicts": 3243, "decisions": 18348, "propagations": 1641433}, "solver_answer": true}
+{"added": 126, "edges": 11332, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1819}
+{"k": 5, "cnf_sha256": "ceaf72c16386ea3ee578ed43aef6255fe909c4ad25624295711ce99e29892d5c", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 26, "conflicts": 678, "decisions": 7820, "propagations": 361512}, "solver_answer": true}
+{"added": 135, "edges": 11417, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1828}
+{"k": 5, "cnf_sha256": "17caab9e7463dd7a8a289de63043f4856b32b5d861ca3f37d96fd709c1257417", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 36, "conflicts": 2001, "decisions": 12453, "propagations": 944437}, "solver_answer": true}
+{"added": 144, "edges": 11502, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1837}
+{"k": 5, "cnf_sha256": "925057fd2fb1121525ae01bfa5790056f3b27f0f18ea1f0ea5cdbb5f13a9ef3b", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 18, "conflicts": 303, "decisions": 5360, "propagations": 210675}, "solver_answer": true}
+{"added": 153, "edges": 11590, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1846}
+{"k": 5, "cnf_sha256": "bbfda5188660c5a5e3097cd6637a8dc88371dd6b74da112d91e36eaff2e047d0", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 13, "conflicts": 555, "decisions": 5165, "propagations": 276586}, "solver_answer": true}
+{"added": 162, "edges": 11669, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1855}
+{"k": 5, "cnf_sha256": "9f30b341a8c8b0d941746ffda236aa9fc343a1598bae5ed1e33236764630d9a5", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 8, "conflicts": 229, "decisions": 3005, "propagations": 149303}, "solver_answer": true}
+{"added": 171, "edges": 11755, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1864}
+{"k": 5, "cnf_sha256": "67e12662b320b78d6d141573d71a36c6a7c78a70f114a88fef363b69c6a83ead", "starting_conflicts": 10}
+{"k": 5, "stats": {"restarts": 1164, "conflicts": 27818, "decisions": 253642, "propagations": 15382340}, "solver_answer": true}
+{"added": 180, "edges": 11837, "initial_clashes": 10, "status": "SAT_VERIFIED", "vertices": 1873}
+{"k": 5, "cnf_sha256": "5381c9d7cca25da3c9fe41e416061be3ff13a6c3144231b2359c08f5cfd946f1", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 615, "conflicts": 15176, "decisions": 144960, "propagations": 8748116}, "solver_answer": true}
+{"added": 189, "edges": 11916, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1882}
+{"k": 5, "cnf_sha256": "20a8856c830eb22198ba9e1789daa04482c81669db1e26c37b85e39cac2bcf0d", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 6244, "conflicts": 70013, "decisions": 1346256, "propagations": 52740855}, "solver_answer": null}
+{"added": 198, "edges": 11993, "initial_clashes": 9, "status": "UNKNOWN", "vertices": 1891}
+{"k": 5, "cnf_sha256": "30aa84e9b2bf19bf2c5380864fd8d9bd0847559f1704d719de29738ae23c1523", "starting_conflicts": 4}
+{"k": 5, "stats": {"restarts": 179, "conflicts": 3813, "decisions": 44779, "propagations": 2407610}, "solver_answer": true}
+{"added": 193, "edges": 11953, "initial_clashes": 4, "status": "SAT_VERIFIED", "vertices": 1886}
+{"k": 5, "cnf_sha256": "f5feb4e7176b2580a5fc8b21438e638a757d951d2aa014033402726dbade9c4c", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 6, "conflicts": 157, "decisions": 2882, "propagations": 108535}, "solver_answer": true}
+{"added": 202, "edges": 12035, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1895}
+{"k": 5, "cnf_sha256": "d8c212f83d977010e11b6cfb6dee500289cededb7dde5ea5ed991efb823af516", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 107, "conflicts": 4437, "decisions": 28702, "propagations": 2438586}, "solver_answer": true}
+{"added": 211, "edges": 12120, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1904}
+{"k": 5, "cnf_sha256": "e44bdd109ebf9ec8ac5795b0db1fa4c86dbad79dc94518dfb35f053d34f971aa", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 285, "conflicts": 10200, "decisions": 77552, "propagations": 5855926}, "solver_answer": true}
+{"added": 220, "edges": 12196, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1913}
+{"k": 5, "cnf_sha256": "5555468156b15a71a832600dfdc9de94572bea4a5455881775a403ef443b6da6", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 1156, "conflicts": 17597, "decisions": 245219, "propagations": 12480607}, "solver_answer": true}
+{"added": 229, "edges": 12271, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1922}
+{"k": 5, "cnf_sha256": "5c1eb08e475cc8afe114599d18317171a377ffac37329753dd6577edd3634bea", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 6875, "conflicts": 77011, "decisions": 1287710, "propagations": 55633629}, "solver_answer": null}
+{"added": 238, "edges": 12358, "initial_clashes": 9, "status": "UNKNOWN", "vertices": 1931}
+{"k": 5, "cnf_sha256": "9c3a928f1e7edd0fb7ee54389403b57f6f4daa795f18b02d74513f8a46f1659b", "starting_conflicts": 4}
+{"k": 5, "stats": {"restarts": 2839, "conflicts": 36959, "decisions": 567388, "propagations": 25856615}, "solver_answer": true}
+{"added": 233, "edges": 12312, "initial_clashes": 4, "status": "SAT_VERIFIED", "vertices": 1926}
+{"k": 5, "cnf_sha256": "5da432ccc76957f2bca539040290981c0e7e068266f601f4fd988e4245b72f36", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 5570, "conflicts": 77004, "decisions": 1110270, "propagations": 52048512}, "solver_answer": null}
+{"added": 242, "edges": 12396, "initial_clashes": 9, "status": "UNKNOWN", "vertices": 1935}
+{"k": 5, "cnf_sha256": "54622cbf59d122b3f671f673d01d4e07b174d40edfa067a84a540b0f1f5d2784", "starting_conflicts": 4}
+{"k": 5, "stats": {"restarts": 189, "conflicts": 9041, "decisions": 57037, "propagations": 5051205}, "solver_answer": true}
+{"added": 237, "edges": 12348, "initial_clashes": 4, "status": "SAT_VERIFIED", "vertices": 1930}
+{"k": 5, "cnf_sha256": "cbde3b64ffa2f092770629e97a5eacbfea89126a1f72d3149c94d91c8bf56ff8", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 5283, "conflicts": 84010, "decisions": 1116632, "propagations": 54038481}, "solver_answer": null}
+{"added": 246, "edges": 12433, "initial_clashes": 9, "status": "UNKNOWN", "vertices": 1939}
+{"k": 5, "cnf_sha256": "00f80258e915a70f4a817a82e00231232e639ea8e2d1d72eab64877db6fd846f", "starting_conflicts": 4}
+{"k": 5, "stats": {"restarts": 297, "conflicts": 10390, "decisions": 82935, "propagations": 6006354}, "solver_answer": true}
+{"added": 241, "edges": 12384, "initial_clashes": 4, "status": "SAT_VERIFIED", "vertices": 1934}
+{"k": 5, "cnf_sha256": "a548e3271d2f1269cba00c192ef77d3f7d907b4dc9d252e2cda55ba1808e5bc0", "starting_conflicts": 9}
+{"k": 5, "stats": {"restarts": 5472, "conflicts": 64251, "decisions": 1142421, "propagations": 47006820}, "solver_answer": true}
+{"added": 250, "edges": 12468, "initial_clashes": 9, "status": "SAT_VERIFIED", "vertices": 1943}
+{"largest_verified_vertices": 1943, "status": "SAT_TRAJECTORY"}
+peak_bytes 247037952
+guard_exit 0
