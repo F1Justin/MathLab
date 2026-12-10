@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "9ababf92f7cc871fc1632b4f08ec8ee3f2cb122dd327f06ec56f526e066278be",
+    "research/phase-eleven/erdos-selfridge/README.md": "4b090a273a402a8c558b107a21aaa108f2c1b49e1e74b9d47c863d1fb5757b06",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -155,7 +155,10 @@
     "research/phase-eleven/erdos-selfridge/no45-without-five-nine-groups.md": "7fdeddef89f47a1b63ef87e9942d381ec59c14fa8fe41fa825834513ca840288",
     "research/phase-eleven/erdos-selfridge/verify_no45_seven_without_five.py": "dada880c45effa4a9da1302bb9851abd62656bbfc26cf8137f727001e33d9548",
     "research/phase-eleven/erdos-selfridge/verify_no45_eight_without_five.py": "796dba0b3ee55c16f230737a688ea0b49cfb3b812600b8150e0f6d661f6589e8",
-    "research/phase-eleven/erdos-selfridge/verification/no45-without-five-kanako.log": "6eb2f3354ad713f2f42d91d819d602c29168450fc2c9e75ea8088ca1964467a1"
+    "research/phase-eleven/erdos-selfridge/verification/no45-without-five-kanako.log": "6eb2f3354ad713f2f42d91d819d602c29168450fc2c9e75ea8088ca1964467a1",
+    "research/phase-eleven/erdos-selfridge/no45-without-five-ten-groups.md": "750d3e99256765f85921d28dcbebe8249de7ec5f31c1b5060c6ea1836a86cdb1",
+    "research/phase-eleven/erdos-selfridge/verify_no45_nine_without_five.py": "64425c8c404bf145b204d8874cea961697b17d9e8fadf811f1a4a95eef706149",
+    "research/phase-eleven/erdos-selfridge/verification/no45-nine-without-five-kanako.log": "f3b94c984edd833e872f930a4b13393443ef1aa492cb71a89367e2b7ae23b5b7"
   },
   "subsequent_scope": [
     {
@@ -504,6 +507,13 @@
       "conditional_without_5_or_15": 11,
       "proof": "Certifies every root-matching geometry at budget 8, with only the same-branch and opposite-15 geometry surviving at budget 10.",
       "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-without-five-kanako.log"
+    },
+    {
+      "base_commit": "3fe0b6c2391581d4353b0cb3cec8ba40dbd94b47",
+      "scope": "No modulus divisible by 45 and no actual modulus 5.",
+      "minimum_groups": 10,
+      "proof": "An additional cut at divisor count three and exact endpoint matching averages for the only nine-group geometry.",
+      "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-nine-without-five-kanako.log"
     }
   ]
 }

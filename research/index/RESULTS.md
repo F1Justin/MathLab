@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 727 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 728 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5975,3 +5975,13 @@ Without a multiple-of-45 modulus and without actual modulus 5, an odd distinct c
 Four pure ternary geometries and adaptive five-position matching averaged with exact stage-local discounts.
 
 [原文](../phase-eleven/erdos-selfridge/no45-without-five-nine-groups.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-NO5-TEN-FOLDED-GROUPS
+
+An odd distinct covering without a modulus divisible by 45 and without actual modulus 5 requires at least ten folded repetition groups.
+
+An extra absorbed-stage discount at divisor count three brings every nine-group template below the required repair mass.
+
+[原文](../phase-eleven/erdos-selfridge/no45-without-five-ten-groups.md)
