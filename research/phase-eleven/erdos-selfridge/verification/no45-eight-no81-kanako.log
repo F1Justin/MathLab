@@ -1,0 +1,31 @@
+MainPID=0
+ActiveState=inactive
+kanako_before {"available": 15644934144, "swap_free": 188416, "memory_stall_10s": 0.0, "disk_free": 3094087802880}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+8ba778d5239873b45f0aa1c8bdbc9425dee7995429a901f2401c7dc6f6a3dc39  joint_suffix_moments.txt
+bf1506ee56e749d0a0c5849200e27226745e88115431abb0a1f996c58c74ea96  prepare_no45_eight_ternary_tail.py
+5c0dba1a6cd9e332793494dd2351e95956376ea623037e3a0d3f261f9f124b2e  verify_no45_eight_ternary_tail.cpp
+no81 [(3, 0, 5), (3, 1, 4), (3, 2, 3), (4, 0, 4), (4, 1, 3), (4, 2, 2), (5, 0, 3), (5, 1, 2), (5, 2, 1), (6, 0, 2)] reserve 139008209/500000000 46951512529/166000000000
+2c88828c8c2df808bea2eccdf563a478831ad374b3ff7d87894d257c2c3c2c64  no81.txt
+shapes 3 0 5
+306603 ordinary profiles, 15301446 nodes, none feasible
+shapes 3 1 4
+306603 ordinary profiles, 19029693 nodes, none feasible
+shapes 3 2 3
+306603 ordinary profiles, 22602317 nodes, none feasible
+shapes 4 0 4
+306603 ordinary profiles, 64352058 nodes, none feasible
+shapes 4 1 3
+306603 ordinary profiles, 95371703 nodes, none feasible
+shapes 4 2 2
+306603 ordinary profiles, 95781974 nodes, none feasible
+shapes 5 0 3
+306603 ordinary profiles, 256068468 nodes, none feasible
+shapes 5 1 2
+306603 ordinary profiles, 295993542 nodes, none feasible
+shapes 5 2 1
+306603 ordinary profiles, 243140129 nodes, none feasible
+shapes 6 0 2
+306603 ordinary profiles, 582431337 nodes, none feasible
+peak_bytes 128462848
+no81 exit=0

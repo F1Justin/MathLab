@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "2c6023e68a7e045b569ea0d321913f3d8a9f43357905d977609706043fc06842",
+    "research/phase-eleven/erdos-selfridge/README.md": "e6bdfecb0de3d53649b6fec29afd00fad1a21d5e495434041d78ed95bfea8704",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -197,7 +197,10 @@
     "research/phase-eleven/erdos-selfridge/no45-eight-group-second-anchor.md": "adba89f22d2b3edb4a2ec7a17c3b6b62f9723176760bd9cb74c0cd2d6ba81cb1",
     "research/phase-eleven/erdos-selfridge/verify_no45_eight_group_second_anchor.py": "68802dad9e0c009a985bc32c50abcd13758f700921316911515d1d64377de567",
     "research/phase-eleven/erdos-selfridge/verification/no45-eight-group-second-anchor-kanako.log": "ce566a2eb0900b8cc2c15358f575283512c2ac837ffeb9247e7fd17b9fba4436",
-    "research/phase-eleven/erdos-selfridge/no45-branch-mass-reserve.md": "33db8d2a189c38f83c319a47f44c7135161287f5a6e814679af6b1edb8d202d0"
+    "research/phase-eleven/erdos-selfridge/no45-branch-mass-reserve.md": "33db8d2a189c38f83c319a47f44c7135161287f5a6e814679af6b1edb8d202d0",
+    "research/phase-eleven/erdos-selfridge/prepare_no45_eight_ternary_tail.py": "bf1506ee56e749d0a0c5849200e27226745e88115431abb0a1f996c58c74ea96",
+    "research/phase-eleven/erdos-selfridge/verify_no45_eight_ternary_tail.cpp": "5c0dba1a6cd9e332793494dd2351e95956376ea623037e3a0d3f261f9f124b2e",
+    "research/phase-eleven/erdos-selfridge/verification/no45-eight-no81-kanako.log": "e17a5b4fc8f0f5a6d92e601cdbd3a2964a6e47206f9474aa1585e22ca25a30d4"
   },
   "subsequent_scope": [
     {
@@ -617,6 +620,12 @@
       "base_commit": "4334edede6339a06c86948d34227a109c0acfda4",
       "decision": "得到随活枝质量改善的显式余量，并严格增强有效 81 在长枝时的界。",
       "proof_status": "三个已核验头部律的精确概率混合，共同高素数尾界。"
+    },
+    {
+      "base_commit": "fe866808ed027727beaffba1260d4964991a1ed5",
+      "claim": "Exactly eight folded groups in a hypothetical distinct odd cover with no modulus divisible by 45 force an effective modulus 81 disjoint from 3, 9, and 27.",
+      "verification": "Ten residual type triples exhausted independently at 306,603 symmetry-reduced ordinary positions per triple. Guarded Kanako source replay returned exit 0.",
+      "status": "proved"
     }
   ]
 }

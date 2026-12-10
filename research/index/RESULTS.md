@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 778 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 779 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6489,3 +6489,13 @@ For every rank, a prescribed selection of m penultimate-height columns has stric
 exact-Bernstein-positivity-and-signed-tail-bounds
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-sixth-selection.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ERDOS-SELFRIDGE-NO45-EIGHT-EFFECTIVE-81
+
+A hypothetical distinct odd cover avoiding multiples of 45 and having exactly eight folded groups must contain a modulus 81 class disjoint from the modulus 3, 9, and 27 classes.
+
+exact-rational-and-integer-exhaustion
+
+[原文](../phase-eleven/erdos-selfridge/no45-eight-group-ternary-depth.md)
