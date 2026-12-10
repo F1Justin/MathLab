@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "b262c0164afcb9d66947154e27910b08863d29e7ecb43c9acaa4bf714c84bc1c",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "ef609d87aff16dee8de92582e5736a715be74dc7c604f13763f1877614d918b9",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -70,7 +70,8 @@
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-growing-left-roots.md": "09f47d96c77ebf586a87995695db47b0392d31814d3000d478d6f9324b3c1426",
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-square-root-left-roots.md": "c7dfaab49adb9e0a69fd11896b2a268ebe4992fce0b2cda8ae4a781fa98cb8e6",
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-critical-log-left-roots.md": "ba31349e85730614a095e839b1cfc46b6dfa435da1a2d09ce7ffa62d9e432178",
-    "research/phase-eleven/gessel-lin-zeng/interior-deletion-square-root-transition.md": "deeec7f75c6de919056991c617dcdfafcdff9601e5c366aeccd43a4c427185b1"
+    "research/phase-eleven/gessel-lin-zeng/interior-deletion-square-root-transition.md": "deeec7f75c6de919056991c617dcdfafcdff9601e5c366aeccd43a4c427185b1",
+    "research/phase-eleven/gessel-lin-zeng/interior-deletion-left-half-interval.md": "b2ec4289e6e9c9d69f0936b670ca1a5022e4ee9425931557ff52838315d4b8af"
   },
   "subsequent_scope": [
     {
@@ -254,6 +255,12 @@
       "base_commit": "f381302ce03e33cf48bfa79d926dd044a8a2adb7",
       "claim": "On compact interior deletion ratios a fixed left half-line contains a linear number of actual labelled, simple strictly interlacing roots. All sublinear left indices retain the sharp same-index gap constant.",
       "verification": "Uniform three-variable complex saddle with exact Gamma/Stirling amplitude, an O(1/k) normalized error against the adjacent phase shift, and overlap with counted square-root-window zeros.",
+      "status": "proved"
+    },
+    {
+      "base_commit": "23a1fc677bfafd2f823a3c83381965130a642876",
+      "claim": "The integer phase of the three-variable left saddle is the absolute left-root index, with O(1/k) phase error and O(1) endpoint count error.",
+      "verification": "Match the second-order real-saddle phase and the square-root correction; the Gamma Stirling phase caused by the complex shift is O(1/k).",
       "status": "proved"
     }
   ]

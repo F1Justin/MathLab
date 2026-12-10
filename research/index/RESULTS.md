@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 795 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 796 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6651,3 +6651,13 @@ In degree p for odd characteristic p and in degree p+1 for p at least five, affi
 trace-vanishing-and-Witt-index
 
 [原文](../phase-eleven/quartic-colouring/cayley/affine-quartic-norm-differences.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-LEFT-SADDLE-ABSOLUTE-PHASE-INDEX
+
+Throughout the fixed left-half-line saddle band, the phase at the actual j-th leftmost root equals pi j plus O(1/k), giving an O(1)-accurate asymptotic counting formula for the whole half-line.
+
+second-order-phase-matching
+
+[原文](../phase-eleven/gessel-lin-zeng/interior-deletion-left-phase-index.md)

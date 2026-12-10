@@ -172,3 +172,5 @@ python3 -B verify.py
 [平方根过渡区左端根](interior-deletion-square-root-transition.md)把线性删除比例的严格左端交错推进到前 \(C\sqrt{k}\) 个根隙，对任意固定 \(C\) 一致保留 \(1/[j a^2 f'(a)]\) 的锐根差，并给出倒数根坐标精确到 \(o(1)\) 的相位修正。
 
 [固定左半区间的线性规模交错](interior-deletion-left-half-interval.md)对任意紧内部删除比例给出一个统一固定负端半区间。该区间有 \(\Theta(k)\) 个简单根和严格同序逐隙交错，整个 \(j=o(k)\) 范围保留先前的锐根差常数。
+
+[三维左端鞍的绝对根序号](interior-deletion-left-phase-index.md)在平方根重叠区逐项匹配两套二阶相位。三维区整数节点就是实际根序号，固定左半轴的根数可用鞍相位逼近到 \(O(1)\)。
