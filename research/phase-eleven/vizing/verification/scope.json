@@ -17,7 +17,8 @@
     "research/phase-eleven/vizing/star-variable-corona.md": "c74ceaf66b32b5492025962bdf46cef173cb54ce9d8fa3794ad5c0ea10e4de9c",
     "research/phase-eleven/vizing/check_star_variable_corona.py": "80074526e841aaa37edca42a19fcfb5bf86cb4ca043bfd7fcfe47b3c85b91a22",
     "research/phase-eleven/vizing/verification/star-variable-corona-kanako.log": "4f5bda8c9349befee8d9eda0bd22cc6e226fa6e410b211ad7470fc92b24a9084",
-    "research/phase-eleven/vizing/tight-neighborhood-projection.md": "3baa8e0c8ca2d3d8cf2e51c7d6648e950e2359fbfe9a7b20ee78e55ed3acbec3"
+    "research/phase-eleven/vizing/tight-neighborhood-projection.md": "3baa8e0c8ca2d3d8cf2e51c7d6648e950e2359fbfe9a7b20ee78e55ed3acbec3",
+    "research/phase-eleven/vizing/heawood-rank-five.md": "64032e8091792b1e29aaa1de0eb5abd9ff48110ac7428d2e6fcb80625e49797d"
   },
   "subsequent_scope": [
     {
@@ -62,6 +63,10 @@
     {
       "base_commit": "9758ffdcbd1b4dbe76f6b6dd0be5f0442fb2fa51",
       "coverage": "连通三正则 H 阶数≥14，循环边割≥5，支配放置闭邻域令牌总松弛≤4，整数投影及任意非负列成本；γ(G)=4 的 4q+2 阶搭档推论"
+    },
+    {
+      "base_commit": "c7f2c9868a6a5cb59fd2f87d45f95db7d0918234",
+      "coverage": "Heawood 图搭档的所有 γ(G)=5 情形，四种正容量结构和零容量的解析归约"
     }
   ]
 }
