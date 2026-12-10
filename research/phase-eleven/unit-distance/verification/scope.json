@@ -187,7 +187,8 @@
     "research/phase-eleven/unit-distance/verify-new-terminal-cover.py": "cca43667cc47fb52e957e3f192bdbf9b2c98cf5825296b62fc42bc2abff966ab",
     "research/phase-eleven/unit-distance/verify-new-connected-terminal-triples.py": "60a7bc1504ee49c4758997c7bcd2be7c91e860ae0d846dd8515b52c606dee7e8",
     "research/phase-eleven/unit-distance/verification/connected-new-terminals-kanako.log": "deee3e92c619d4877f1e9f1f8bde4f71fc14834b73f93d40a2f68ebb5a487114",
-    "research/phase-eleven/unit-distance/verification/disconnected-new-terminals-kanako.log": "6d2eb6e2a933347d690cda0eb0d3e83eaa726145a594eae6bf540f5ac0c06aee"
+    "research/phase-eleven/unit-distance/verification/disconnected-new-terminals-kanako.log": "6d2eb6e2a933347d690cda0eb0d3e83eaa726145a594eae6bf540f5ac0c06aee",
+    "research/phase-eleven/unit-distance/reflection-three-terminal-lemma.md": "1a164936a3d1903658434e500de773002fe0e3503f0b9eb467ebd377624671f3"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -593,6 +594,15 @@
       "bank": 984,
       "new_terminal_shapes": "nine exhaustive branches, including the prior midpoint path",
       "method": "geometry and list-mask witness verification without SAT; reductions across all denominator layers"
+    },
+    {
+      "base_commit": "ba05ceb95fcc252f03b3bfbaee032f60bd4b6c6f",
+      "kind": "conditional unit-distance gadget construction",
+      "distances": [
+        "2",
+        "sqrt(3)"
+      ],
+      "method": "symmetry fixing an unordered endpoint pair and a cross unit edge"
     }
   ]
 }
