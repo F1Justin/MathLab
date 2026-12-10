@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 466 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 469 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -3898,3 +3898,29 @@ Ma–Wang 的四删等权充分比较在 k=10 成立，把左端等权和替换�
 在第一类互反生成式展开阶乘和新增因子，用固定阶微分算子控制截断误差并展开 Gamma 比值，由 Rouché 和一阶零点扰动定出常数。
 
 [原文](../phase-eleven/gessel-lin-zeng/retained-left-root-gap.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-HEPTAGON-NO-ADDITIVE-SIX-AT-M2
+
+第二分母层 M₂ 的 210 个单位步不存在有限阿贝尔群阶六的可加真染色。
+
+CRT 分解成模二与模三角色，以 29 个二元角色轨道为代表，精确枚举所有满足基步条件的三元补全。第一分母层的对照精确给出 8568 个阶六角色。
+
+[原文](../phase-eleven/unit-distance/localized-additive-eight.md)
+
+### ML-UNIT-HEPTAGON-LOCALIZATION-EXACT-ADDITIVE-EIGHT
+
+局部化模 O[1/7] 作为平面单位距离图时，可加真染色的最小有限色群阶恰为八，由 F₂³ 实现。
+
+排除阶五六七并用已证普通五色图排除阶至多四。模二下 δ³=ξ⁷，三条显式角色的联合值分离全部 63 个单位步余类。
+
+[原文](../phase-eleven/unit-distance/localized-additive-eight.md)
+
+### ML-UNIT-HEPTAGON-1154-VERTEX-STRIP-TRANSFER
+
+对 1336 点五色拼接沿单位方向 ξ⁵ 平移生成的实际平面条带，每层有 1154 点和 5170 条同层边，相邻层有 3398 条单位边，其他层间无边。条带五染等价于有限层状态转移图存在有向环。
+
+用第五码位约化去除平移重复，整数枚举所有 M₂ 单位步。以相邻层相容性形成精确状态图，并给出置换商中的周期抬升。
+
+[原文](../phase-eleven/unit-distance/line-strip.md)

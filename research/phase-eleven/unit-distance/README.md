@@ -8,4 +8,6 @@
 
 535 点组合种子的七辐接口全部可五染扩张。增加跨边后，得到 1693 点拼接。复算确认它恰需五色，并已保留全部单位边与五染的独立核验入口。[构造与证书](finite-seed-amalgams.md)
 
+反射七边形局部化模的可加色数恰为八。沿单位方向复制得到每层 1154 点的精确条带，两层已证五色，三层有逐边核验的六染。[可加极值](localized-additive-eight.md) · [条带与精确转移](line-strip.md)
+
 [逐项结果](verification/results.jsonl) · [整数局部证书](verification/unit-distance-exact.log)
