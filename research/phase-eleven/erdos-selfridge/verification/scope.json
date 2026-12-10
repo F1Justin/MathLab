@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "7e53eb62fff5820a6d90f2a46e2e9665597d76fd5cb9c2e3c0614849b1d324a4",
+    "research/phase-eleven/erdos-selfridge/README.md": "26631a5d41dcbc6af6148baf854d137df40ab868d8a00aceff4951c55a35484a",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -41,12 +41,18 @@
     "research/phase-eleven/erdos-selfridge/verify_smooth_support.py": "dceb076eb263187ff29cc7307cd42273c41fba26e5fe4605d8fa259a7dbc6eea",
     "research/phase-eleven/erdos-selfridge/sibling-fibres.md": "592ad299e60d876fc1f40ddae354c2342089900c78a19d7ba71001055891ff7b",
     "research/phase-eleven/erdos-selfridge/nine-multiples-of-five.md": "6cf353d1bdb186515b0104b0b7e0c8a3831afd37c35395af159a6d15a0da44b2",
-    "research/phase-eleven/erdos-selfridge/three-multiples-of-nine.md": "47f17e65d65b1e7e71c5620bd9da396dc35cae31d3dec2309ce9a16c1b702c11",
-    "research/phase-eleven/erdos-selfridge/verify_three_multiples_of_nine.py": "012cdcdcbdf09f4ebe17d7e3bd92155fc1b8e781055210324094e0cac926a2cc",
+    "research/phase-eleven/erdos-selfridge/three-multiples-of-nine.md": "489a7c2f395fe27295cfb7fc1f35550469a4aa42411edec3f411c51ec520131b",
+    "research/phase-eleven/erdos-selfridge/verify_three_multiples_of_nine.py": "788748bdecf8c01b1d576d9f969961ceb47fcc5665268387588d8684361105a0",
     "research/phase-eleven/erdos-selfridge/bounded-modulus.md": "efc125dfe6b3b40a210f4efbda28d1c6d384b64e8506b9d8327e7e6620832168",
     "research/phase-eleven/erdos-selfridge/folded-prime-pairs.md": "6e6db1864774bb115e9245e98c8f252fa262e44267c495c4113d299868733e5f",
     "research/phase-eleven/erdos-selfridge/verify_modulus_window.py": "ffe03c8b966a12b42279e654121f79a7b7e485de9a7cd97de26b9ec5d864102b",
-    "research/phase-eleven/verification/modulus-window-and-fibre-kanako.log": "3cdc38f12bdf7a3d13f91538763c59e1b856171c9002af8b7e83b3adbb4949dd"
+    "research/phase-eleven/verification/modulus-window-and-fibre-kanako.log": "3cdc38f12bdf7a3d13f91538763c59e1b856171c9002af8b7e83b3adbb4949dd",
+    "research/phase-eleven/erdos-selfridge/prefix-tree-extremum.md": "94cfcf9dd46e1d86f20020606581be789897edc08ca68c6cfde2252d1f0b9d5c",
+    "research/phase-eleven/erdos-selfridge/unbounded-small-prime-heights.md": "5408fc011050356981f01633142c12a861bbae39215b0d8750c97826c1a3a5c7",
+    "research/phase-eleven/erdos-selfridge/verify_unbounded_heights.py": "16bd9d401fc53bda90df3feae17d1c13bfabded8328cab40073570fbd0a6ad14",
+    "research/phase-eleven/erdos-selfridge/five-window.md": "a288efe50f1a020a5e3ae8aac3bd38a1a04c7889c190d08db9994d2599ef59d4",
+    "research/phase-eleven/erdos-selfridge/verify_five_window.py": "f2b6e9dc41c12884b34e3c4b40b83488c17d88eb646cf6a04041110da726b02e",
+    "research/phase-eleven/verification/prime-heights-and-closed-lists-kanako.log": "982d55536e6ff7eed3993ed11eb766775bd563cb8271f123802c9f912d8fb5fc"
   },
   "subsequent_scope": [
     {
@@ -178,6 +184,36 @@
         "10000000": "14612962168227463/10000000000"
       },
       "folded_external_input": "Dai–Li–Li–Yi, arXiv:2611.15110v1, Section 4.3"
+    },
+    {
+      "base_commit": "85de4afeb53dce15c2608579be1f6a12d3ebcc4e",
+      "machine": "Kanako serial guard",
+      "replay_receipt": "../verification/prime-heights-and-closed-lists-kanako.log",
+      "scope": "Unbounded remaining heights, the prime-gap cofactor reduction and unconditional smooth windows for at least one multiple of five.",
+      "precise_checks": [
+        "verify_unbounded_heights.py",
+        "verify_three_multiples_of_nine.py",
+        "verify_five_window.py"
+      ],
+      "verified_windows": [
+        [
+          300000000,
+          281
+        ],
+        [
+          500000000,
+          251
+        ],
+        [
+          10000000000,
+          197
+        ]
+      ],
+      "cofactor_lcm_counts": {
+        "13": 143,
+        "14": 156,
+        "28_joint": 145
+      }
     }
   ]
 }

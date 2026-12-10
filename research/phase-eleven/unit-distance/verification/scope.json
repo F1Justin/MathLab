@@ -55,7 +55,13 @@
     "research/phase-eleven/unit-distance/verify-strip-structure.py": "32d78989188ad30e6eb1ec9d8f605b928da3c8c9353f01092551f4db8c7e2ccb",
     "research/phase-eleven/unit-distance/strip-second-pair-colours.json": "f8808a0fc4d86517163f709da2ae77dce58d37767a15c9f53cb9301116a75e6a",
     "research/phase-eleven/verification/modulus-window-and-fibre-kanako.log": "3cdc38f12bdf7a3d13f91538763c59e1b856171c9002af8b7e83b3adbb4949dd",
-    "research/phase-eleven/unit-distance/verification/unit-distance-strip-structure-kanako.log": "577accd31e9ab1aaf3960945f1b2cca5f0b4e2ca6a5f77c3d90649b70072354d"
+    "research/phase-eleven/unit-distance/verification/unit-distance-strip-structure-kanako.log": "577accd31e9ab1aaf3960945f1b2cca5f0b4e2ca6a5f77c3d90649b70072354d",
+    "research/phase-eleven/unit-distance/strip-list-propagation.md": "bc03ed8e129427c1d5a9a54d7b773ab47e7b3b3fda4f54f0daf97a0fac309f2b",
+    "research/phase-eleven/unit-distance/strip-core-supports.json": "31e4e2e66114d78c37df7b2cc046bb632f2eaa5426c3c3908342bcb2a4461cbf",
+    "research/phase-eleven/unit-distance/verify-strip-list-propagation.py": "6225ef6e999576b1e73fc0c72614b6235bd18bb3ae660636f7de279a780fe221",
+    "research/phase-eleven/unit-distance/strip-certified-search.md": "03eee2d535cff02cd17499c5739def1a2ee08641de8c3be12b2bdb6316171f14",
+    "research/phase-eleven/unit-distance/continue-strip-list-search.py": "204210edad7eb38605bd74638b8ff1f8c0f3bed5f0e3ad7c28676494a8f88bab",
+    "research/phase-eleven/verification/prime-heights-and-closed-lists-kanako.log": "982d55536e6ff7eed3993ed11eb766775bd563cb8271f123802c9f912d8fb5fc"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -219,6 +225,27 @@
         "combinations": 480,
         "minimum_both_forbidden": 74
       }
+    },
+    {
+      "base_commit": "85de4afeb53dce15c2608579be1f6a12d3ebcc4e",
+      "machine": "Kanako serial guard",
+      "replay_receipt": "../verification/prime-heights-and-closed-lists-kanako.log",
+      "scope": "Validated singleton and triangle list obstructions and independent two-sided proof replay.",
+      "local_obstructions": {
+        "total": 25,
+        "sizes": [
+          3,
+          30
+        ],
+        "singleton": 24,
+        "triangle": 1
+      },
+      "closed_list_formula": {
+        "variables": 28850,
+        "clauses": 208275,
+        "sha256": "ce8f364e6874237fc1b9f21960120954ed79358e813a4cc37ecc4cbde128a58d"
+      },
+      "independent_checker_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee"
     }
   ]
 }

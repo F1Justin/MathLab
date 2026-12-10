@@ -1,0 +1,28 @@
+kanako_before {"available": 15434403840, "swap_free": 192512, "memory_stall_10s": 0.0, "disk_free": 3105084256256}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+12 primes, positive 3-height at most 2: loss < 997/1000
+12 primes, no 3: loss < 107/1000
+11 primes, with 3 and 5-height 1: loss < 988/1000
+11 primes, no 5: loss < 367/1000
+27 primes, 3-height at most 2 and 5-height 1: loss < 994/1000
+13 primes, 3-height and 5-height at most 2: loss < 976/1000
+27 primes, no 3: loss < 162/1000
+27 primes, 3-height at most 2 and no 5: loss < 355/1000
+47 primes, no 7: loss < 999/1000
+347 possible cofactor LCMs; counts by prime support: [12, 293, 42, 0]
+Cofactor LCM <= 2639. All three multiples of 9 are <= 23751.
+Cofactor LCM counts by largest-prime cutoff: {7: 11, 11: 21, 29: 93, 31: 107, 37: 118, 43: 143, 47: 156}
+Cofactor LCM candidates with no prime other than 5: [25, 125, 625]
+With exactly nine multiples of 5: 197 LCMs <= 2219; the three multiples of 9 are <= 19971.
+With exactly nine multiples of 5 and nine prime factors of Q: the intermediate numerical filter keeps 29 LCMs <= 841.
+With exactly nine multiples of 5 and 28 prime factors of Q: 145 LCMs <= 1927.
+25 independent list obstructions on 3–30 points: 24 singleton contradictions,
+and one two-color triangle (13, 24, 48) after propagation.
+Middle-layer relaxation: 28850 variables, 208275 clauses, 925 triangles.
+ce8f364e6874237fc1b9f21960120954ed79358e813a4cc37ecc4cbde128a58d  strip-closed-lists.cnf
+P+ <= 197: surviving mass >= 80081994602519275762508977/12500000000000000000000000000
+m <= 300000000 P+ <= 281 margin >= 977420742745552403961797709/500000000000000000000000000000
+m <= 500000000 P+ <= 251 margin >= 570003964476973103454661297/250000000000000000000000000000
+m <= 1000000000 P+ <= 251 margin >= 7849405621596744379661848499/1000000000000000000000000000000
+m <= 10000000000 P+ <= 197 margin >= 266698347977450613026653423/200000000000000000000000000000
+peak_bytes 55488512

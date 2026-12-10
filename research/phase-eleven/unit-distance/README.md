@@ -16,4 +16,6 @@
 
 平衡纤维三角首次在第三分母层出现非零闭合差。第二分母层仍有 $21/4$ 的交互密度下界，整个局部化模有 $36/7$ 的下界。三层条带已缩至等价的 3439 点五核。两份双层五染在全部 480 种固定拼接中均不可扩张，三层的普通五染仍待判定。[平衡三角分类](localized-fibre-triangles.md) · [三层缩点和限制类](strip-structural-reductions.md)
 
+此前记录的 25 个外层禁色核都已用单色传播或三角形的名单条件独立验证。中层公式可接左右名单求解，逐核验证不可满足证明或逐边验证全图配色。[名单传播](strip-list-propagation.md) · [双侧搜索和证书复验](strip-certified-search.md)
+
 [逐项结果](verification/results.jsonl) · [整数局部证书](verification/unit-distance-exact.log)

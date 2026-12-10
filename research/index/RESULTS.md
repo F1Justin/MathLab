@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 499 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 505 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4202,3 +4202,56 @@ M₂ 中非五染的有限单位距离图，在每个单位方向的纤维交互
 四种短列掩码由正 Bernstein 下界覆盖秩至少 550。秩 88 至 549 时用整数前缀穷尽 25,740,022 个 K>86 的高度对，其余高度由有界高列定理覆盖。
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ODD-COVER-PRIME-PREFIX-TREE-EXTREMUM
+
+对有限互异覆盖、素数 p 与整数 a>b≥0，若删去所有 pᵃ 倍模数后有空点，则至少 1+(p−1)(a−b) 个原模数被 pᵇ⁺¹ 整除。取等时纤维划分的内部节点恰是一条路径，vₚ(Q)=a，所有删后空点落在同一个模 pᵃ⁻¹L 的同余类。
+
+固定删后空点的非 p 坐标和前 b 个 p 位。相应满 p 叉树的叶数为 1+(p−1)I，到深度 a 的叶强制至少 a−b 个内部节点。
+
+[原文](../phase-eleven/erdos-selfridge/prefix-tree-extremum.md)
+
+### ML-ODD-COVER-UNBOUNDED-HEIGHT-SMALL-PRIME-MULTIPLE-COUNTS
+
+奇数互异覆盖若 ω(Q)≤12，则 n₂₇≥3、n₉≥5。若 ω(Q)≤11，则 n₂₅≥5 且 n₅≥10。若 ω(Q)≤47，则 n₇≥7。另 ω(Q)≤27 时 n₉≥5 或 n₅≥10，ω(Q)≤13 时可把后者加强为 n₉≥5 或 n₅≥13。
+
+以完整一阶矩加小状态正部校正运行九条有理扭曲比较，只对选中的素数约束高度，再由删类前缀树和五倍取等结构计数。
+
+[原文](../phase-eleven/erdos-selfridge/unbounded-small-prime-heights.md)
+
+### ML-ODD-COVER-NINE-EQUALITY-PRIME-GAP-CANDIDATES
+
+若一个奇数互异覆盖恰有三个九倍模数，记其余因子最小公倍数为 L，则 Q 的最小漏奇素数严格大于 P⁺(L)。当 ω(Q) 分别为 13、14 时，必要 L 候选为 143、156 个。若同时恰有九个五倍模数，则 ω(Q)≥28。在等于 28 时，L 只余 145 个必要候选且 L≤1927。
+
+若 Q 在 P⁺(L) 以前漏了奇素数，把基底覆盖的相应坐标逆像到较小素数树，可避开空点且保留模数互异，和无九因子的排除定理矛盾。再用素因子截点筛选旧候选。
+
+[原文](../phase-eleven/erdos-selfridge/three-multiples-of-nine.md)
+
+### ML-ODD-COVER-FIVE-MODULUS-PRIME-SMOOTH-WINDOWS
+
+任何奇数互异覆盖，对于 (X,B) 等于 (3×10⁸,281)、(5×10⁸,251)、(10¹⁰,197) 中的每一对，都含一个满足 5∣m、m≤X、P⁺(m)≤B 的模数。
+
+删去窗口内所有含五的光滑模数，用含完整一阶矩的五进扭曲下界控制余量，再用固定分母对数格卷积控制窗口外同类模数的尾质量。
+
+[原文](../phase-eleven/erdos-selfridge/five-window.md)
+
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-STRIP-25-LIST-CORES-CERTIFIED
+
+3462 点真实三层条带先前记录的 25 个外层名单禁色核均不可满足，有限诱导支撑有 3 至 30 点。24 个只需单位名单传播，唯一剩余的 6 点证书以一个两色三角形终结。
+
+从精确同层单位边重建禁色传播和三角列表并集，逐实例给出独立核验，同时构造无需传播轮数的必要公式。
+
+[原文](../phase-eleven/unit-distance/strip-list-propagation.md)
+
+### ML-UNIT-DISTANCE-STRIP-CERTIFIED-TWO-SIDED-SEARCH
+
+三层条带的中层必要公式允许加入经独立核验的外层禁色子句。静态中层不可满足将排除真实条带的五染，两侧名单均可扩张则产生逐边可查的真实五染。
+
+外层核以单位禁色写成独立 CNF 并验证 DRAT，合并子句后的中层证明重新从静态 CNF 生成。
+
+[原文](../phase-eleven/unit-distance/strip-certified-search.md)

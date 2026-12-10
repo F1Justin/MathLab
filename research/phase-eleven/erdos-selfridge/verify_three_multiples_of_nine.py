@@ -45,9 +45,14 @@ def main():
     assert largest_prime == 1794 and largest_cofactor == 14357
 
     counts = [0] * 5
+    small_support_counts = {7: 0, 11: 0, 29: 0, 31: 0, 37: 0, 43: 0, 47: 0}
+    powers_of_five = []
     last = 0
     joint_counts = [0] * 6
     joint_last = 0
+    joint_rank_nine = []
+    joint_rank_twenty_eight = []
+    joint_without_eleven = []
     for value in range(5, largest_cofactor + 1, 2):
         if value % 3 == 0:
             continue
@@ -58,19 +63,42 @@ def main():
         weight = prod(cap(p) for p, _ in factors) / value
         if weight >= reserve:
             counts[len(factors)] += 1
+            largest_factor = factors[-1][0]
+            for cutoff in small_support_counts:
+                if largest_factor <= cutoff:
+                    small_support_counts[cutoff] += 1
+            if largest_factor == 5:
+                powers_of_five.append(value)
             last = value
             if value % 5 and divisor_count <= 5:
                 joint_counts[divisor_count] += 1
                 joint_last = value
+                if largest_factor <= 29:
+                    joint_rank_nine.append(value)
+                if largest_factor <= 109:
+                    joint_rank_twenty_eight.append(value)
+                if largest_factor <= 7:
+                    joint_without_eleven.append(value)
 
     assert counts == [0, 12, 293, 42, 0]
+    assert small_support_counts == {7: 11, 11: 21, 29: 93, 31: 107, 37: 118, 43: 143, 47: 156}
+    assert powers_of_five == [25, 125, 625]
     assert last == 2639
     assert joint_counts == [0, 0, 0, 8, 189, 0]
     assert joint_last == 2219
+    assert len(joint_rank_nine) == 29 and joint_rank_nine[-1] == 841
+    assert len(joint_rank_twenty_eight) == 145 and joint_rank_twenty_eight[-1] == 1927
+    assert joint_without_eleven == [49, 343]
     print(f"{sum(counts)} possible cofactor LCMs; counts by prime support: {counts[1:]}")
     print(f"Cofactor LCM <= {last}. All three multiples of 9 are <= {9 * last}.")
+    print(f"Cofactor LCM counts by largest-prime cutoff: {small_support_counts}")
+    print(f"Cofactor LCM candidates with no prime other than 5: {powers_of_five}")
     print(f"With exactly nine multiples of 5: {sum(joint_counts)} LCMs <= {joint_last}; "
           f"the three multiples of 9 are <= {9 * joint_last}.")
+    print(f"With exactly nine multiples of 5 and nine prime factors of Q: "
+          f"the intermediate numerical filter keeps {len(joint_rank_nine)} LCMs <= {joint_rank_nine[-1]}.")
+    print(f"With exactly nine multiples of 5 and 28 prime factors of Q: "
+          f"{len(joint_rank_twenty_eight)} LCMs <= {joint_rank_twenty_eight[-1]}.")
 
 
 if __name__ == "__main__":
