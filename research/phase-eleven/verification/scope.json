@@ -13,7 +13,10 @@
     "research/phase-eleven/cayley/check_two_dimensional_product_levels.py": "cecf16aa036574ddbbc035cc03d08e10be43244979fbbb6864ec8ff0707315ed",
     "research/phase-eleven/verification/cayley-two-dimensional-kanako.log": "299197602de72bf77e1baea43cef73553014e3fabc77aea6e10c4d232ce996a2",
     "research/phase-eleven/cayley/product-level-gap.md": "6059c418d0509279c710573a878594e6fe1a92badf880d5e931fbb880fa8832d",
-    "research/phase-eleven/cayley/product-level-extremizers.md": "ca245971909c5d112762f701ee2dab5e531d9793749bf90cf97f6b8cce204a86"
+    "research/phase-eleven/cayley/product-level-extremizers.md": "ca245971909c5d112762f701ee2dab5e531d9793749bf90cf97f6b8cce204a86",
+    "research/phase-eleven/cayley/ternary-rank-three.md": "21b90e05c0bf4696c027ca58767e13f9dff515da6cf84657bf49718da2f041c8",
+    "research/phase-eleven/cayley/check_ternary_rank_three.py": "6bfe3f92f48c5d2c3f5805bb30fef3df772fb6fb0fd0c4f88d4d7eeea4f1321f",
+    "research/phase-eleven/verification/cayley-ternary-and-trajectories-kanako.log": "13d22a4571002a6efd1597b732e6b9cd32706db23c4fdbfa8c74f0179892df6e"
   },
   "subsequent_scope": [
     {
@@ -64,6 +67,11 @@
       "base_commit": "ad42d7b020be57cc185ba8b7aa8c5cfdb1cf3c0d",
       "scope": "Equality mechanism and every maximum independent set of the nonfield product-level bound for dimension m >= 4.",
       "method": "Linear Kneser, stabilizer dimensions, and a complete argument for arbitrary independent sets."
+    },
+    {
+      "base_commit": "4342c9b9af9d2886d90d4b8791a865450e77f5e1",
+      "coverage": "三元三维无环 Cayley 图线性三染与锐利七色间隙；七边形模范数一图的精确谱和低秩加法商障碍",
+      "kanako_receipt": "research/phase-eleven/verification/cayley-ternary-and-trajectories-kanako.log"
     }
   ]
 }

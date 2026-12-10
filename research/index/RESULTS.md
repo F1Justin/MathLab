@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 638 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 640 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5141,3 +5141,21 @@ Every two-long-column board of rank n >= 22500000000000 with arbitrary legal hei
 证明稿与精确证书
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/large-rank-22-trillion.md)
+
+## [MathLab 第十一期](../phase-eleven//README.md)
+
+### ML-CAYLEY-TERNARY-RANK-THREE-SHARP-SEVEN-GAP
+
+Every nonempty loopless Cayley graph on F_3^3 either admits a linear three-colouring and has chromatic number three, or has chromatic number at least seven. An explicit six-direction connection set attains seven.
+
+解析下界与逐边取等证书
+
+[原文](../phase-eleven/cayley/ternary-rank-three.md)
+
+### ML-CAYLEY-HEPTAGON-TERNARY-NORM-ONE-SPECTRUM
+
+The mod-three reduction of the heptagon unit directions is the norm-one Cayley graph on F_729, of degree 28 and least eigenvalue -8 with multiplicity 112. It needs at least five colours, and none of its loopless additive quotients of rank at most three admits a five-colouring.
+
+证明稿与精确证书
+
+[原文](../phase-eleven/cayley/ternary-rank-three.md)

@@ -1,0 +1,10 @@
+9d921580fde96c75a661b369f5dcf3ccc90ba53a8a9a130aaaee911a1bf82f39  research/phase-eleven/unit-distance/verify-augmentation-trajectories.py
+4fb114fdabde4abd0a485f85a80082bdc417102029560579a87978721b1d7686  research/phase-eleven/unit-distance/augmentation-trajectories.json.gz
+6bfe3f92f48c5d2c3f5805bb30fef3df772fb6fb0fd0c4f88d4d7eeea4f1321f  research/phase-eleven/cayley/check_ternary_rank_three.py
+kanako_before {"available": 14819352576, "swap_free": 110592, "memory_stall_10s": 0.0, "disk_free": 3095907799040}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+The six-direction example has a proper seven-colouring and blocks every linear three-colouring.
+Reduced root (9, 15), delta (0, 2), spectrum {-8: 112, -5: 84, -2: 168, 1: 84, 4: 168, 7: 84, 10: 28, 28: 1}.
+Ordinary run: 36 exact five-colour witnesses, 10509 final edges.
+Equal-terminal run: initial witness and 33 exact five-colour witnesses, 10506 final edges and one old length-two terminal pair.
+peak_bytes 20893696

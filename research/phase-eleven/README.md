@@ -72,6 +72,8 @@
 
 对五次和六次多项式，真步的相互作用及其范数块已有结构定理。七次及以上则可利用极化的正维奇点恢复满坐标线性范数。 [五次相互作用](row-cones-and-runner-thresholds/cayley/maximal-step-interactions.md) · [六次分解](row-cones-and-runner-thresholds/cayley/sextic-norm-blocks.md) · [高次极化](row-cones-and-runner-thresholds/cayley/higher-norm-polars.md)
 
+在 \(\mathbb F_3^3\) 上，非空 Cayley 图或者线性三染，或者至少需要七色，七色界有显式取等。七边形模的 729 点三元约化为范数一图，精确谱给出至少五色，并排除所有不超过 27 点的无环加法商五染。 [证明、见证和复算](cayley/ternary-rank-three.md)
+
 ## Eulerian 矩阵平方
 
 全行简单实根性及去零后的严格相邻交错已连续验证到第 1500 行。从第 1501 行到已有大阶定理之间仍有缺口。 [有向舍入证书](row-cones-and-runner-thresholds/eulerian/finite-1500.md)
