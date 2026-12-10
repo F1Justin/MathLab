@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 765 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 766 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6357,3 +6357,13 @@ N=n−2，任意选列规模 m≥32，实际正节点只要 sqrt(1−x²)≤m/(1
 四种必禁第二位几何的平均补量界，用有理数逐型排尽。
 
 [原文](../phase-eleven/erdos-selfridge/no45-eight-group-fifteen-long.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNITDIST-THREE-OLD-DEGREE-TWO-FIVE-ATTACHMENTS
+
+固定 1693 点种子，五点扩张若新增图最大度至多二且至少一个点的旧度至多三，则扩张恰需五色。
+
+归约连通形状为 P5/C5 后，精确五圈与两臂路径的真五染位集完整验证。
+
+[原文](../phase-eleven/unit-distance/five-point-mixed-degree-two-closure.md)
