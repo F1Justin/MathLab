@@ -31,3 +31,5 @@
 三点扩张中的长度二强制终端进一步缩到第三分母层。若强制终端必须位于更高分母层，则可归约为两点扩张在显式有限距离集合上的强制同色组件。 [范围与归约](triple-terminal-layer-cutoff.md) · [几何复验](verification/triple-terminal-layer-kanako.log)
 
 有限轮转检验无法替代全代数旋转的谱刚性。任意给定有限旋转表和位移表，都存在野生旋转不变谱使这些位移的相关恰为一。在七边形模有限谱类中，单位步系数的最小值是 \(-13/63\)，另有一份真八染在连续投影后产生单位边正相关。 [谱障碍](finite-rotation-rigidity.md) · [整数复核](verification/finite-rotation-rigidity-kanako.log)
+
+定常真染色能实现固定数域的整条负谱壳层。若一种颜色的密度为 \(m\)，在单位步上连续项为 \(m^2\)，非连续项恰为 \(-m^2\)。高斯有理平面的真二染分别取得 \(1/4\) 与 \(-1/4\)。 [定常染色构造](residue-colouring-stationary-law.md)

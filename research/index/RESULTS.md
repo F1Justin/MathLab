@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 601 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 602 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4783,3 +4783,13 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 有限域双曲线角色轨道的 Kloosterman 谱，以及八个大小相同的角色颜色类的精确单位边相关。
 
 [原文](../phase-eleven/unit-distance/finite-rotation-rigidity.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UDG-PROPER-STATIONARY-COLOURING-WILD-SHELL
+
+固定数域的有限剩余图真染色可提升为平移及单位旋转不变的真染色律，任一密度 m 的颜色连续投影为常数 m，且单位步非连续相关为 −m²。剩余类逐点异色时归一谱恰是局部 Haar 壳层。
+
+逐个加法陪集独立随机化有限图的仿射标签，使用稠密核与有限群平均识别连续投影，随后逐位移求相关。
+
+[原文](../phase-eleven/unit-distance/residue-colouring-stationary-law.md)
