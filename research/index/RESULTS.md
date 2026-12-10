@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 735 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 736 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6057,3 +6057,13 @@ For every feasible rank and m=7 or 8, the stripped gamma contribution of any spe
 Certified tight first Jacobi node interval from an exact terminating series, certified second and farther node intervals, and signed Euclidean remainders in small ranks.
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-seven-eight-node-signs.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UD-4437-DENSE-SEED-EXPLICIT-SIX-COLOURING
+
+The exact 4437-vertex induced unit-distance graph obtained from the 1693-point seed by adding all 2744 at-least-five-contact sites has 33226 edges and an explicit verified six-colouring. It contains the seed and hence has chromatic number 5 or 6.
+
+Exact norm geometry, a saved six-colour witness and per-edge positive verification.
+
+[原文](../phase-eleven/unit-distance/dense-seed-4437.md)

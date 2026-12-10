@@ -1,0 +1,1 @@
+{"attachment_degree_histogram": {"5": 1317, "6": 830, "7": 337, "8": 154, "9": 74, "10": 23, "11": 6, "12": 2, "14": 1}, "edges": 33226, "limit": 0, "minimum_old": 5, "new_edges": 6888, "old_new_edges": 16156, "scale": 343, "verdict": {"5": "UNKNOWN", "6": "SAT_VERIFIED"}, "vertices": 4437}

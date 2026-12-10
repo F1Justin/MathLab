@@ -299,7 +299,13 @@
     "research/phase-eleven/unit-distance/five-point-disconnected-two-old-closure.md": "9f1a642274f87419a5b7d2e68f978ddc4ff690648b399e96580bf788b69a159f",
     "research/phase-eleven/unit-distance/planar-exterior/verify-five-two-old-isolate.py": "a050235004b6b4a9e5e13365e5bde9ba27bd5d26bedcbd0842c3e3b1d18d7493",
     "research/phase-eleven/unit-distance/verification/five-two-old-isolate-kanako.log": "5002e896fc3c696b4411933c36b9e8b327a6503bdc0168c64d51df766d0afecb",
-    "research/phase-eleven/unit-distance/verification/five-two-old-isolate.json": "cdebee2d07b7532da644efdabb722fba6ed0e25d54a881f4efd87586ac2a2034"
+    "research/phase-eleven/unit-distance/verification/five-two-old-isolate.json": "cdebee2d07b7532da644efdabb722fba6ed0e25d54a881f4efd87586ac2a2034",
+    "research/phase-eleven/unit-distance/dense-seed-4437.md": "fde3ebdd5ea66e7f7cbc1e94aa4ac47c7d77a0655c2501a5e19bed0d39cbf0c9",
+    "research/phase-eleven/unit-distance/search-dense-seed-attachments.py": "53d41842ebe9aaa1651053505c8dcf6590e6fc06bac6b5f08ac85368bae287db",
+    "research/phase-eleven/unit-distance/verification/dense-seed-4437/geometry.json.gz": "a19fe6c5da2fc7f813a925228c58daa23820022728a908f33eda1f930c3992f7",
+    "research/phase-eleven/unit-distance/verification/dense-seed-4437/witness-6.txt": "fe950f9a0ce414a2abd4f858477dc1076dc540a77703037052c246387f544f14",
+    "research/phase-eleven/unit-distance/verification/dense-seed-4437/dense-seed-kanako.log": "db8f8633e40e7afe89d1d31f332ba8faafefaebc7e4d1b46577d48ee218dfe94",
+    "research/phase-eleven/unit-distance/verification/dense-seed-4437/search-result.json": "40433b256c7ded6923d1115930b95cf299157c13824b7b6c345f698608426bee"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -874,6 +880,14 @@
       "four_point_components": 111306,
       "qualified_isolates": 2744,
       "receipt": "research/phase-eleven/unit-distance/verification/five-two-old-isolate-kanako.log"
+    },
+    {
+      "base_commit": "fb11ba5fbe251b7ec4d3cc664174524c54872051",
+      "scope": "Exact induced 4437-vertex planar unit-distance graph formed from the seed and every added site with at least five seed contacts.",
+      "edges": 33226,
+      "six_colour_status": "Explicit SAT_VERIFIED on every exact edge.",
+      "five_colour_status": "UNKNOWN after 82 seconds; no verified lower bound of six.",
+      "receipt": "research/phase-eleven/unit-distance/verification/dense-seed-4437/dense-seed-kanako.log"
     }
   ]
 }

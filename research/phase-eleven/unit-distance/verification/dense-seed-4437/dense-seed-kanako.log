@@ -1,0 +1,17 @@
+kanako
+guard_before not-found inactive
+53d41842ebe9aaa1651053505c8dcf6590e6fc06bac6b5f08ac85368bae287db  search-dense-seed-attachments.py
+b938a5ef01f732878aaa41922fddd80f86a30735c6f61ff867c33a67c58b384c  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/advanced-next-attachments/paired-circle/exterior-colouring-source/research/phase-eleven/unit-distance/new-terminal-frontier.py
+31fdb281142b0a1f311b034ff3e635f60b8f1108ba63ffdabdb3048fdf986132  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/prime-heights-and-closed-lists/drat-trim
+kanako_before {"available": 14879629312, "swap_free": 258048, "memory_stall_10s": 0.0, "disk_free": 3095079317504}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"scale": 343, "vertices": 4437, "edges": 33226, "new_edges": 6888, "old_new_edges": 16156, "attachment_degree_histogram": {"14": 1, "12": 2, "11": 6, "10": 23, "9": 74, "8": 154, "7": 337, "6": 830, "5": 1317}, "minimum_old": 5, "limit": 0, "geometry_sha256": "3cb74359f6e8fc27337868cfb33347258b37af5ae215bc4b8485f359cbb5a8cb"}
+{"k": 6, "cnf_sha256": "406e78b5c8855fd2f440d2308054be7db39889a5501ff1107949d5b3fb81461f", "starting_conflicts": 123}
+{"k": 6, "stats": {"restarts": 2, "conflicts": 97, "decisions": 8959, "propagations": 135622}, "solver_answer": true}
+{"k": 6, "status": "SAT_VERIFIED"}
+{"k": 5, "cnf_sha256": "d2856938a5912d206c07fb71880d456a5be2632e8f4a8d89e5d58077e6788e2d", "starting_conflicts": 877}
+{"k": 5, "stats": {"restarts": 23504, "conflicts": 574065, "decisions": 3457602, "propagations": 494928554}, "solver_answer": null}
+{"k": 5, "status": "UNKNOWN"}
+{"attachment_degree_histogram": {"5": 1317, "6": 830, "7": 337, "8": 154, "9": 74, "10": 23, "11": 6, "12": 2, "14": 1}, "edges": 33226, "limit": 0, "minimum_old": 5, "new_edges": 6888, "old_new_edges": 16156, "scale": 343, "verdict": {"5": "UNKNOWN", "6": "SAT_VERIFIED"}, "vertices": 4437}
+peak_bytes 409174016
+guard_exit 0
