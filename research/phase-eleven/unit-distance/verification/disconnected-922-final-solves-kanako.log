@@ -1,0 +1,6 @@
+268d440936bd5d9ef5f7970e73d112f509651a05651acce5010616caaa395f67  solve-disconnected-terminal-all-small.py
+kanako_before {"available": 14753075200, "swap_free": 364544, "memory_stall_10s": 0.0, "disk_free": 3095890485248}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Input 594 samples for 102 terminal pairs. Selected 594 projection signatures across 102 pairs, {'one-edge': 49, 'independent': 545}.
+{"counts": {"NEW_BANK_VERIFIED": 478, "SAT_VERIFIED": 113, "UNKNOWN": 3}, "attempted": 594, "selected": 594, "new_base_models": 61}
+peak_bytes 134758400

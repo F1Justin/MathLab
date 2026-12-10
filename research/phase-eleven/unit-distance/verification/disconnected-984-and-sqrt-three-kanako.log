@@ -1,0 +1,25 @@
+kanako_before {"available": 14932910080, "swap_free": 614400, "memory_stall_10s": 0.0, "disk_free": 3095887392768}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+62 fourth-round rows, sha256 5afff06733f317e4ccaf51296f5f4e0e3836cc9077c74e9d5bc53504eba935b5.
+984 verified seed models, 474 distinct relation masks for 474 terminal constraints.
+25/474 relation masks, 0 gaps in 3.6s.
+50/474 relation masks, 0 gaps in 6.7s.
+75/474 relation masks, 0 gaps in 9.9s.
+100/474 relation masks, 0 gaps in 13.3s.
+125/474 relation masks, 0 gaps in 17.2s.
+150/474 relation masks, 0 gaps in 20.6s.
+175/474 relation masks, 0 gaps in 25.0s.
+200/474 relation masks, 0 gaps in 30.0s.
+225/474 relation masks, 0 gaps in 34.7s.
+250/474 relation masks, 0 gaps in 37.8s.
+275/474 relation masks, 0 gaps in 39.6s.
+300/474 relation masks, 0 gaps in 41.6s.
+325/474 relation masks, 0 gaps in 43.4s.
+350/474 relation masks, 0 gaps in 45.4s.
+375/474 relation masks, 0 gaps in 47.1s.
+400/474 relation masks, 0 gaps in 48.8s.
+425/474 relation masks, 0 gaps in 50.5s.
+450/474 relation masks, 0 gaps in 52.1s.
+{"bank": 984, "isolated_sites": 2744, "no_bank_witness": {}, "one_edges": 18432, "relations": 474, "unique_relation_masks": 474}
+{"bank": 984, "constraints": {"base": 454, "new-terminal-one-addition": 10958, "old-pair-one-addition": 1245776}, "missing": {}, "rarest_base_pairs": [[71, 138, 1563], [76, 318, 1669], [90, 914, 1068], [92, 62, 1344], [96, 197, 686], [97, 628, 1478], [99, 232, 1000], [100, 51, 1088], [101, 481, 1358], [112, 870, 1042], [117, 732, 1539], [120, 123, 690]]}
+peak_bytes 163561472

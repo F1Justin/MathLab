@@ -170,11 +170,15 @@
     "research/phase-eleven/unit-distance/disconnected-third-colourings.json.gz": "e3e3a13ad09637384adea092f9c06003561bc64056e3aa96425931c19ec61f43",
     "research/phase-eleven/unit-distance/verification/disconnected-874-solves-kanako.log": "6a3125e1f19e63f0192420ae809a00e01662cdbcab36330a9c66aeeddec91dba",
     "research/phase-eleven/unit-distance/verification/disconnected-922-kanako.log": "ad93904700679eee27e2f7507847170fffafea6cf876f2bb050153f5df931eed",
-    "research/phase-eleven/unit-distance/sqrt-three-directions.md": "563042fc9ba17a69f4fdcf749e8f5c847714854d7fe245aa6d3307f4e92d01d0",
+    "research/phase-eleven/unit-distance/sqrt-three-directions.md": "713456f523083a21d41519f6f34ff13b78319317e16df0d4dbe84e51707a657a",
     "research/phase-eleven/unit-distance/verify-sqrt-three-witness.py": "2561b2691aed651ebd5df5c98d7ef7cc8ccd9112ce5fe217addca3b1a7a238b1",
     "research/phase-eleven/unit-distance/search-sqrt-three-lock.py": "9216c9729222e11b8660059afe30a3e8dd9e2a05ebd48c648d843407c2f8b99e",
     "research/phase-eleven/unit-distance/verification/sqrt-three-and-disconnected-983-kanako.log": "1d5fdea06f9fdb3438dc2e71f70811963ec12491250cf13a46c086586149dafd",
-    "research/phase-eleven/unit-distance/verification/disconnected-last-and-sqrt-three-base-kanako.log": "9575f0b2d59389dde597644cd2500f6fd2c2770c82f618c9368d967d0f2c0a6e"
+    "research/phase-eleven/unit-distance/verification/disconnected-last-and-sqrt-three-base-kanako.log": "9575f0b2d59389dde597644cd2500f6fd2c2770c82f618c9368d967d0f2c0a6e",
+    "research/phase-eleven/unit-distance/three-old-terminals-complete.md": "9003a7aeba1dded7958f701fe779bc8ff2f4e559b94ddfa7dd2b348e30a43a39",
+    "research/phase-eleven/unit-distance/disconnected-fourth-colourings.json.gz": "5afff06733f317e4ccaf51296f5f4e0e3836cc9077c74e9d5bc53504eba935b5",
+    "research/phase-eleven/unit-distance/verification/disconnected-922-final-solves-kanako.log": "0d88ef002c0a718b5b15f04198c3a3a2865db623fdf529854987ab35ef8dbcfe",
+    "research/phase-eleven/unit-distance/verification/disconnected-984-and-sqrt-three-kanako.log": "6e0ac5d0ffc26b2760a10859d3628300b9c0c6230e81606e16eb604c04f4f379"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -557,6 +561,11 @@
       "base_commit": "258d71a76ee0cc2f247afea7619be3e7edf25935",
       "coverage": "七边形模各层的 3^(m/2) 位移分类与根号三几何；33 点双距离文献结果的独立整数复算；1693 底图全部根号三端点相等",
       "kanako_receipt": "research/phase-eleven/unit-distance/verification/sqrt-three-and-disconnected-983-kanako.log"
+    },
+    {
+      "base_commit": "337ed00dc4456fb98fa6eeb5d29c10de090f4b98",
+      "coverage": "任意至多三点扩张的两旧长度二端点均能实现两种色关系；任意至多一点扩张的 sqrt(3) 端点两种色关系；984 五染无求解器全量复算",
+      "kanako_receipt": "research/phase-eleven/unit-distance/verification/disconnected-984-and-sqrt-three-kanako.log"
     }
   ]
 }
