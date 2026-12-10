@@ -45,3 +45,5 @@
 三点扩张的任一新增长度二端点若总度至多一，两端均可同色或异色。证书核对了 9052 个第二分母层楔，排除全部低度分支。 [证明](low-degree-terminal-wedges.md) · [精确复验](verification/low-degree-terminal-wedges-kanako.log)
 
 三点扩张中，若新增长度二端点恰有两个单位邻点且两邻点均旧，则它与另一端点可同色也可异色。因而剩余的度二分支必含新增点之间的单位边。 [证明](two-old-neighbour-wedges.md) · [精确复验](verification/two-old-neighbour-wedges-kanako.log)
+
+在 1693 点拼接底图的任意三个连通新增模点中，两个旧端点相距二时，两种颜色关系均可实现。用 802 份逐边核验的底图五染，完成 186587 条路径、8460 个三角形和 237 对旧端点的无求解器复算。 [证明](connected-triple-terminals.md) · [Kanako 回执](verification/connected-triple-terminals-kanako.log)

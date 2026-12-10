@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 630 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 631 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5063,3 +5063,13 @@ Without a modulus divisible by 45, missing the pure modulus 3 forces at least tw
 证明稿与精确证书
 
 [原文](../phase-eleven/erdos-selfridge/folded-pure-three-shape.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-CONNECTED-TRIPLE-OLD-TERMINALS-FLEXIBLE
+
+In any localized three-point extension of the 1693-point amalgam whose new unit graph is connected, every old terminal pair at Euclidean distance two admits both an equal-colour and an unequal-colour proper five-colouring. A solver-free replay checks all 237 pairs on 186587 eligible paths and 8460 eligible triangles using 802 verified base colourings.
+
+证明稿与精确证书
+
+[原文](../phase-eleven/unit-distance/connected-triple-terminals.md)

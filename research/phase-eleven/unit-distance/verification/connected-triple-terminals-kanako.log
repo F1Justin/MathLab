@@ -1,0 +1,6 @@
+12c62ada29d71d388d477cb00442b60c3c6c610fe1690405d3c53eee9ad4ac80  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/advanced-fibre-and-cover/research/phase-eleven/unit-distance/verify-connected-triple-terminals.py
+bd393b34196d8a3ac98ea7569d639d91f5b1bb31d9c061806997edeab0715063  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/advanced-fibre-and-cover/research/phase-eleven/unit-distance/connected-triple-terminal-colourings.json.gz
+kanako_before {"available": 15779012608, "swap_free": 65536, "memory_stall_10s": 0.0, "disk_free": 3095915257856}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Both relations for all 237 old length-two pairs on each of 186,587 paths and 8,460 triangles, with 802 verified base colourings.
+peak_bytes 145698816
