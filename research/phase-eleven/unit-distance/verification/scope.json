@@ -203,7 +203,14 @@
     "research/phase-eleven/unit-distance/verification/planar-circle-kanako.log": "a603b9201552a672751bb2d316bc81dfcc1eb3f4e27b152ea989235586601bd8",
     "research/phase-eleven/unit-distance/verification/planar-circle-arcs-kanako.log": "fd4e03a04e6e9477466437d83848ac94d139380d18a55c1f06f45d430fabec65",
     "research/phase-eleven/unit-distance/verification/exterior-triple-colouring-replay-kanako.log": "eb90cc15b8adfc23990ebd0215ac6a93e6317306bca963b2a5caca607e89a0cf",
-    "research/phase-eleven/unit-distance/field-escape-degree-bound.md": "6a0dabd59580b7f4c6ffd72fc0b7a48ac4023e1d95071e8818d7bc6bfb2b8dae"
+    "research/phase-eleven/unit-distance/field-escape-degree-bound.md": "6a0dabd59580b7f4c6ffd72fc0b7a48ac4023e1d95071e8818d7bc6bfb2b8dae",
+    "research/phase-eleven/unit-distance/seven-outside-moser-reduction.md": "2e7f51e7341542c06c9a2e5b21348458519618016df33e8422882173f337984f",
+    "research/phase-eleven/unit-distance/seven-point-unit-lists.cpp": "22652029dcd7942a36361c35200e4f000e0c54c188e500cd68b067a5c81a915e",
+    "research/phase-eleven/unit-distance/planar-exterior/moser-eleven-pairs.cpp": "c37617bcabfdbb61bf36928a928283301a08bdd5008dcb4b555fdac5f80ea488",
+    "research/phase-eleven/unit-distance/planar-exterior/verify-moser-eleven-pairs.py": "f45a8cd3d4a9aa2af98111ad03c46b6711d4d605cc432ab36b82f25f1d1fa0b6",
+    "research/phase-eleven/unit-distance/verification/moser-eleven-kanako.log": "db84205d4d285087ddfb37b11c815eb71126b7e0f1b1bef864bc8600e86a32be",
+    "research/phase-eleven/unit-distance/verification/moser-eleven-result.json": "bd4975b35bc4fc839a2e05ec8a6b3f23dd0118518c5cdc429cc11856df2fdf94",
+    "research/phase-eleven/unit-distance/verification/seven-point-unit-lists-kanako.log": "aa3ba40b1ae1473855cdfdb98145b8b74fe419fae56fbd4e06008422a14eadb6"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -637,6 +644,11 @@
       "graph": "arbitrary finite planar unit-distance graph",
       "field": "any conjugation-stable subfield of C, quadratic-extension refinement when sqrt(-3) belongs to it",
       "proof": "geometric common-neighbor cap and list coloring"
+    },
+    {
+      "base_commit": "6ccdf1c439641a2c6254e0a89ad0df188cd751b2",
+      "graph": "general seven exterior vertices and fixed 1693-vertex seed",
+      "proof": "six exact small graph classes, 5-label list checks, cyclotomic reduction modulo 11 and pairwise norm recheck"
     }
   ]
 }

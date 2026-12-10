@@ -1,0 +1,6 @@
+kanako_before {"available": 16184176640, "swap_free": 102400, "memory_stall_10s": 0.0, "disk_free": 3095321915392}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Pairs at residue 0: 0
+Pairs at residue 4: 237
+{"counts": {"residue_4": 237, "tangent": 237}, "old_pairs_not_ruled_out": 0}
+peak_bytes 84660224

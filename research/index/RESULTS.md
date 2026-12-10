@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 692 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 695 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5637,3 +5637,29 @@ The complete pair-incidence family with two vertices per pair has domination num
 证明稿
 
 [原文](../phase-eleven/vizing/neighbourhood-edge-cover-projections.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UDG-SEVEN-EXTERIOR-MOSER-NORMAL-FORM
+
+With exactly seven exterior vertices in a vertex-minimal non-five-colorable planar unit graph whose conjugation-stable field part is five-colorable, the exterior vertices form a Moser spindle and every one has two field neighbours using a common pair of colours. When the field contains sqrt(-3) but not sqrt(33) their common quadratic extension is K(sqrt(33)).
+
+精确复算
+
+[原文](../phase-eleven/unit-distance/seven-outside-moser-reduction.md)
+
+### ML-UDG-SEED-SEVEN-PLANAR-ADDITIONS-FIELD-REDUCTION
+
+Any non-five-colorable extension of the fixed 1693-vertex seed by at most seven arbitrary planar points remains non-five-colorable after deleting additions outside K=Q(zeta_42). An exact reduction modulo 11 excludes every old contact-pair chord required by an exterior Moser spindle.
+
+精确复算
+
+[原文](../phase-eleven/unit-distance/seven-outside-moser-reduction.md)
+
+### ML-UDG-MOSER-PRECOLOURED-SEVEN-EXTERIOR-EXAMPLE
+
+An explicit 14-anchor configuration over Q(sqrt(-3),sqrt(5),sqrt(37)) with a proper two-color precolouring prevents its seven exterior Moser points from being extended to five colours, realizing the seven-point common-list obstruction geometrically.
+
+证明稿
+
+[原文](../phase-eleven/unit-distance/seven-outside-moser-reduction.md)

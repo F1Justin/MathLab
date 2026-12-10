@@ -1,0 +1,10 @@
+kanako_before {"available": 16001531904, "swap_free": 106496, "memory_stall_10s": 0.0, "disk_free": 3095314485248}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+120383 lists 0 edges 01 02 03 04 05 06 15 16 24 26 34 35
+120444 lists 0 edges 03 04 05 06 12 15 16 24 26 34 35
+120568 lists 0 edges 04 05 06 12 13 15 16 24 26 34 35
+122616 lists 1 edges 04 05 06 12 13 15 16 23 24 26 34 35
+378106 lists 1 edges 02 04 05 06 12 13 16 26 34 35 45
+380278 lists 1 edges 02 03 05 06 12 14 16 23 26 34 35 45
+8190 labeled graphs, 6 classes
+peak_bytes 88723456
