@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 584 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 586 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4625,3 +4625,21 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 两新端点用 30,790 对精确核查及低度补色。单新端点以七进几何排除第四层悬接，再用 48,764 项相邻配置和 147 项非相邻同色请求的精确五染覆盖。
 
 [原文](../phase-eleven/unit-distance/single-new-double-extension.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-FIXED-DELETION-BULK-INTERLACING
+
+对任意固定 M 和负实轴任意紧区间，当 k 充分大时，等权 Jacobi–Stirling 下降多项式 A_{k,i} 与 A_{k,i+1} 在该区间的根间隙严格交错，对 0≤i<M 一致。每个固定 i 至少有 2k−i−1−o(k) 个简单负根。
+
+分离波动方程的两条逆支，在两近转折点对标记余项做有权 Duhamel 估计，再对主项作双奇点转移。
+
+[原文](../phase-eleven/gessel-lin-zeng/fixed-deletion-bulk.md)
+
+### ML-GLZ-FOUR-DELETION-SUFFICIENT-BULK-COMPARISON
+
+对任意固定紧区间 I⊂(−∞,0)，r 充分大时，G=A_{r,0} 在 I 中的每个根间隙恰含一枚 F=D_{3r−1}A_{r+1,4} 的简单负根，且每个 g∈I 的 G 根满足 F(g)/G′(g)>0。
+
+复乘子给出相位差 4arg(log(−x)+iπ)−3arg λ(x)。用有理 Taylor 界逐段严格夹在 0 与 π 之间。
+
+[原文](../phase-eleven/gessel-lin-zeng/fixed-deletion-bulk.md)

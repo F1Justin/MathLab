@@ -138,3 +138,5 @@ python3 -B verify.py
 ~~~
 
 选项 --weighted-only 只复算五删权重区间和四删逐项障碍，--maximum N 指定等权交错的规模上限。
+
+固定任意有限组删除数后，相邻删除数的等权 Jacobi–Stirling 下降多项式在每个固定负实区间最终严格交错，各列至少已有 \(2k-i-1-o(k)\) 个简单负根。Ma–Wang 四删除数的充分比较也在同一区间取得逐根严格符号。 [双转折点传播和负根相位](fixed-deletion-bulk.md)
