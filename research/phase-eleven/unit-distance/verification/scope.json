@@ -370,7 +370,10 @@
     "research/phase-eleven/unit-distance/five-point-three-old-four-neighbours.md": "54121e88713fafb8104d878be45aae2a7d5dab74b81f3e6830367f6263d48aac",
     "research/phase-eleven/unit-distance/planar-exterior/verify-five-mixed-stars.py": "c7adc04931979e508664df61b63ff502d2b8e445884487f94157887f2b170c76",
     "research/phase-eleven/unit-distance/verification/five-mixed-stars-three/three-four-neighbours.json": "5dd813689b9f5af734999a1e45e330e81f58fd6eff2b8584a3e97b1c1556fafd",
-    "research/phase-eleven/unit-distance/verification/five-mixed-stars-three/three-four-neighbours-kanako.log": "a03ee766dda344066202474cd4927e39a4ef48bae5e11e3fe273a19a474c4c5e"
+    "research/phase-eleven/unit-distance/verification/five-mixed-stars-three/three-four-neighbours-kanako.log": "a03ee766dda344066202474cd4927e39a4ef48bae5e11e3fe273a19a474c4c5e",
+    "research/phase-eleven/unit-distance/five-point-three-old-two-shared.md": "a01542e4380709b28e36667ab0b8aeba0c93cc3a704d8dbb8f0c8b8205cae858",
+    "research/phase-eleven/unit-distance/verification/five-mixed-stars-three/three-two-shared.json": "dfec5b563cdef38c9bea603749aca0f784925170a3ad69990741e24b434e093e",
+    "research/phase-eleven/unit-distance/verification/five-mixed-stars-three/three-two-shared-kanako.log": "c5751c0ee8fdb507d0c243eca6e306a2cd6551e0d77df7096d76ac07ab78efc0"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1018,6 +1021,11 @@
       "base_commit": "2db97e7510013073982bf9981d07d6d551ebfae9",
       "decision": "三旧接触且新增度四的星心分支闭合。",
       "proof_status": "精确四邻几何与逐边底图五染，守卫复算退出 0。"
+    },
+    {
+      "base_commit": "2a11bf7b3e9a31597980e88a285769713b0094ba",
+      "decision": "最大新增度三、代表星心旧度三的双叶支闭合。",
+      "proof_status": "共同邻点的唯一几何位置、去重后的真名单证书。"
     }
   ]
 }

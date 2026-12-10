@@ -137,3 +137,5 @@
 以 3942 点五染为试探相位在实际 4437 点图逐次撤销固定色。最终固定色集为空，限时状态仍为 UNPINNED_UNKNOWN，完整过程按原结果保存。 [逐次解锁回执](dense-release-search.md)
 
 混合五点扩张的四个新增邻点若围绕一个恰三旧接触的星心，238,144 个真构型全部有五染。 [四邻星心闭合](five-point-three-old-four-neighbours.md)
+
+五点新增度最大为三时，代表三星心有恰三个旧邻点、第五点接两片星叶的 391,435 个真构型全部五染。 [双叶闭合](five-point-three-old-two-shared.md)
