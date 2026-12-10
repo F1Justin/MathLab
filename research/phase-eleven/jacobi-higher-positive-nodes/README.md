@@ -16,3 +16,5 @@
 高频区的全高度符号截点从 \(K\sin\theta\ge10^6\) 降到 \(K\sin\theta\ge20{,}000\)，覆盖所有正 Jacobi 节点及短列权重。 [高频证明](schubert/upper-frequency-20000.md)
 
 中央正 Jacobi 节点 \(0<r\le1/2\) 已覆盖全部秩。新证明补齐秩 513 至 1500 及全部合法双长列高度，1,116,270 组高度对的共同最小余量为 \(153/25\)。 [中央全秩定理](schubert/central-mid-ranks.md) · [精确运行收据](verification/central-mid-rank-kanako.log)
+
+第二列高至多半秩时，高频截点进一步降到 \(K\sin\theta\ge450\)。第一列高可取任何合法值，四组实际节点符号均严格成立。 [半秩高频证明](schubert/upper-forward-450.md) · [有理不等式复算](verification/upper-forward-450-kanako.log)

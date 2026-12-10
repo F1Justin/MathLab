@@ -1,0 +1,10 @@
+kanako_before {"available": 16246501376, "swap_free": 12288, "memory_stall_10s": 0.0, "disk_free": 3096197033984}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+28c3354d3530473e95f9a82cb0d6c683be72ae94f8a8d66f2df1b1da2086a1df  check_upper_forward_450.py
+All rational margins for K*u >= 450 and K <= n/2 hold.
+Medium empty-prefix margin per X > 0.014699
+Large empty-prefix margin > 0.091083
+Decorated second-cut loss < 4.368513/u
+Decorated three-piece loss < 18.808743 H/u
+Final decorated margin > 0.901583 H/u
+peak_bytes 12087296

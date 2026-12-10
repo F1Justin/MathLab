@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 605 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 606 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4821,3 +4821,13 @@ Gamma–Bessel 倒数核在移动左端有一致相位差 arg(log(1/λ)+iπ/2)�
 两三角菱形的名单分析给出七点的唯一三名单障碍，精确根式放置与有理区间固定全部边和端点。
 
 [原文](../phase-eleven/unit-distance/moser-sector-anchors.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-TWO-LONG-FORWARD-UPPER-FREQUENCY-450
+
+双长列 Schubert 板在真实正 Jacobi 节点上，若第二列高 K≤n/2 且 K sin θ≥450，全部有效混合组均有严格外向符号，对任意合法第一列高和有限非负列权成立。
+
+Legendre 缺额的正性、装饰单截的精确无穷和与剩余尾，以及逐行的加权卷积误差。
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/upper-forward-450.md)

@@ -111,7 +111,7 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md": "b985bbb2c432c8df4f6695cc8724d87258f0e81bf84fd49f678c71f00c9567dd",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_central_prefix_legendre.py": "a12368a4be6c82d864dd59c7ccaf4eee6c362549f0a618d57e97a8ef0b2e4426",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-prefix-legendre.log": "32b66b6cfe53002f785e1b01018ed4e3f13bad45a6dc8f224a2f682270133e86",
-    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "ab98c7450eb40cad589560b31c507666d25c1713e98080f5dc49b473aaa0c6c1",
+    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "c8d2712a1df2f1df924ffa44cd9e53bd820f5deb9f39b66848a99c2bd3cef3cc",
     "research/phase-ten/schubert/finite-central-cutoff.md": "d1c053938ce5ba1a8630184507c50e5ec42eb61f81fa3fe790e24f6662eedb0d",
     "research/phase-ten/schubert/finite-central-convolution.md": "c9b6dfa4433c6df02d821b333bd967f5b19a73b7818ad32ea5ed4f078d3f65fe",
     "research/phase-ten/schubert/free-frequency-cutoff.md": "283909e23773e36b60b34130cdc77117959e23457175606c188235af33c1a881",
@@ -129,7 +129,10 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/upper-frequency-20000.md": "0fee89081d9b009820e17d7a1ff2ff779ed84420015131a739a2fd1a96ec535b",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/central-mid-ranks.md": "ef9e1d9a2ffc7cb8399186e598e717fff9643a7fbfb394d5e169c73bb38222b6",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_central_mid_ranks.py": "41d14823b8d5afb76af67117cf54a1b2b8ceda491edc75053e36dda1269ec6c6",
-    "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-mid-rank-kanako.log": "b80b04fc12925010497978f281cca7766b5851428f39014f7923b82daeea3534"
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-mid-rank-kanako.log": "b80b04fc12925010497978f281cca7766b5851428f39014f7923b82daeea3534",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/upper-forward-450.md": "e7e1e0009750f37300deb974a783672bb32a42b30697f03f2000c95f91fcd929",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_upper_forward_450.py": "28c3354d3530473e95f9a82cb0d6c683be72ae94f8a8d66f2df1b1da2086a1df",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/upper-forward-450-kanako.log": "624e1b1bfa987a9b149ef15a44a6a8a08cc1026631f2479f44cca8918518e750"
   },
   "subsequent_scope": [
     {
@@ -523,6 +526,16 @@
       "machine": "Kanako serial guard",
       "peak_bytes": 17997824,
       "replay": "central-mid-rank-kanako.log"
+    },
+    {
+      "base_commit": "acb069c6142e1e283d5d69adce3b3c14a5d68653",
+      "scope": "All upper-angle mixed signs for K <= n/2 and K sin(theta) >= 450, uniformly in the first height.",
+      "cutoff": 450,
+      "second_height_condition": "K<=n/2",
+      "bound_on_nu": 900,
+      "decorated_margin_per_H_over_u": "greater than 0.901583",
+      "machine": "Kanako serial guard",
+      "receipt": "upper-forward-450-kanako.log"
     }
   ]
 }
