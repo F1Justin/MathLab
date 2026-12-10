@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 680 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 682 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5527,3 +5527,21 @@ Over every odd finite field, the sharp pencil gives a five-essential-variable ir
 证明稿
 
 [原文](../phase-eleven/quartic-colouring/cayley/sharp-five-form-quadratic-pencils.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-SIX-GROUP-TERNARY-SHAPE
+
+An odd distinct cover with no modulus divisible by 45 and exactly six repeated folded groups has actual 3, 5, 9 and 27 classes, with the pure ternary classes pairwise disjoint. If 9 and 27 occupy separate live branches, modulus 15 occurs, occupies the 27 branch and uses a fifth digit different from modulus 5.
+
+精确复算
+
+[原文](../phase-eleven/erdos-selfridge/no45-six-group-ternary-shape.md)
+
+### ML-ES-NO45-MISSING-5-OR-15-GROUP-BOUNDS
+
+With no modulus divisible by 45, absence of literal modulus 5 forces at least seven repeated folded groups, or at least nine when 15 is absent as well. For exactly seven and no 5, the 9 and 27 classes are in the same live branch and 15 is in the other.
+
+精确复算
+
+[原文](../phase-eleven/erdos-selfridge/no45-six-group-ternary-shape.md)

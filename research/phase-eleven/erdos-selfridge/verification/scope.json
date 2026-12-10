@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "5b3b46c91835383d51f9484c3f92404dd402d46685e4ec85f44b734544b3ad4a",
+    "research/phase-eleven/erdos-selfridge/README.md": "e70464a8c0fe9312400beb4e84cca7db4ec6d275cfe02bc16b1f68b18128409c",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -135,7 +135,10 @@
     "research/phase-eleven/erdos-selfridge/no45-six-folded-groups.md": "357dca88524da212beed593be8d067ae6d975941ed295f5c55e83b2e4d1fb384",
     "research/phase-eleven/erdos-selfridge/verify_no45_six_groups.cpp": "70cd5b86632c0dc0f5efbc91c36e0764c65a26d9b6d08fd7f1bd19b7aa9fe897",
     "research/phase-eleven/erdos-selfridge/check_no45_six_group_weights.py": "03e0b72de145b3b5b9f683c32afe90811c9af4927516380986913647bc18e999",
-    "research/phase-eleven/erdos-selfridge/verification/no45-six-groups-kanako.log": "f8dbd86c0205e1f117200bd39d2facd43cf2edc6c74e0fdd7c589306204e020e"
+    "research/phase-eleven/erdos-selfridge/verification/no45-six-groups-kanako.log": "f8dbd86c0205e1f117200bd39d2facd43cf2edc6c74e0fdd7c589306204e020e",
+    "research/phase-eleven/erdos-selfridge/no45-six-group-ternary-shape.md": "d27b8755b672377fd907614e5c42cb5d0696833b1deb020587175e68d4df66b7",
+    "research/phase-eleven/erdos-selfridge/check_no45_six_ternary_weights.py": "e0e242a4c92c142a0515ee771fcce15d15d87f0360361f0d5c048d67cec21604",
+    "research/phase-eleven/erdos-selfridge/verification/no45-six-ternary-kanako.log": "59359e9d567bc7b137123c5a5ea7365f3023860200b836515cabd413dc4067e3"
   },
   "subsequent_scope": [
     {
@@ -436,6 +439,11 @@
       "repeat_group_lower_bound": 6,
       "cofactor_smoothness_limit": 10000000,
       "method": "branch-aware 15-slot local embeddings, exact integer interval intersections after directed rounding"
+    },
+    {
+      "base_commit": "1cc7e03b8a2f796801e291e2c575c735d96515ad",
+      "profiles": "exactly 6 folded groups, and missing-5 subcases",
+      "proof": "weighted ternary root matchings and adaptive fifth-adic second-digit deletion"
     }
   ]
 }

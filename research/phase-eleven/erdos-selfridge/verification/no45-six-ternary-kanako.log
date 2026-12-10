@@ -1,0 +1,9 @@
+kanako_before {"available": 14848622592, "swap_free": 45056, "memory_stall_10s": 0.0, "disk_free": 3095605833728}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+missing effective 27, pure-prime slack: 161650095081/259202453125000, eliminated by overlap
+missing effective 27, deep slack after adaptive deletion: 4846476769/2414929687500, also eliminated
+no 5: at least seven groups; at least eight unless 15 forbids the long branch
+no 5 or 15 classes: at least nine groups
+split 9 and 27 with six groups: effective distinct 5 and 15, and 15 on the long branch
+no 5 with seven groups: pure 27 present and in the same live branch as pure 9
+peak_bytes 13647872
