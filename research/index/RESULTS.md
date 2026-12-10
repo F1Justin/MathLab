@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 436 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 442 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -3624,3 +3624,56 @@ Green 定宽脉冲修复可在所有 x≥H>u₁ 取得卷积上界 O(exp[-a(ρx+
 最优支配中的复制点对数目有界。选可删除且不含独占见证的行列代表，通过增减代表的两个构造证明相邻整数复制数的精确差分。
 
 [原文](../phase-eleven/vizing/clone-product.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-ADJACENT-CROSS-TWO-REDUCTION
+
+等权 Jacobi–Stirling 下降多项式的跨两列比较 D₍₃ᵣ₋ⱼ₋₂₎Aᵣ,ⱼ₊₂ ≺ Aᵣ,ⱼ 若在第 R 行前始终成立，则到第 R 行都有简单负根及严格相邻列交错。
+
+插入算子递推与分式展开的保持交错性质，逐项比较后一行的两组括号。
+
+[原文](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-EQUAL-WEIGHT-ROWS-THROUGH-25
+
+在 1≤k≤25、0≤i≤k 上，等权 Jacobi–Stirling 下降多项式 Aₖ,ᵢ 所有根均简单为负，同一行相邻 i 的两多项式严格交错。
+
+整数负余式独立证出 325 个相邻列比较和 300 个跨两列比较。
+
+[原文](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-FIVE-DELETION-EXACT-WEIGHT-PHASES
+
+五删族的任意非负加权实根性首次在 k=16 失效。在首尾两删法的 f+wg 中，四个临界权重依次落于 (241,242)、(272,273)、(463,464)、(632,633)，相邻成对的两个开区间恰有一对非实共轭根，各端点恰有一个实二重根。
+
+精确验证极端删法的共同交错，用导数组合的 Sturm–Tarski 证书隔离四个权重及对应根数。
+
+[原文](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-FOUR-DELETION-TERM-BLOCKS-MA-WANG-ROUTE
+
+Ma–Wang 的四删等权充分比较在 k=10 成立，把左端等权和替换为最早四删法的单项后，严格交错在 k=10 失效。
+
+对等权和及单项分别构造精确整数负余式序列，单项在次数 11 处首项符号反转。
+
+[原文](../phase-eleven/gessel-lin-zeng/README.md)
+
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-HEPTAGON-26M-OVER-9-TRANSFER
+
+对 m≥10，反射七边形模商中顶点数 N<(26m−10)/9、最小度至少五的任意连通子图均可保留原单位边标签单射提升至平面。
+
+追加较长偏步的外点邻域计数，把其与迹代价及第一层计数作正线性组合。迹八位移用精确线性泛函。
+
+[原文](../phase-eleven/unit-distance/second-layer-transfer.md)
+
+### ML-UNIT-DISTANCE-HEPTAGON-STRICT-VECTOR-19-OVER-5
+
+反射七边形模单位距离图有显式严格向量 19/5 染色，6∣m 时同一构造下降到 Q_m，任一相应有限子图 F 都有 ϑ(补图 F)≤19/5。
+
+对一个显式的模六角色在二面体群下平均，两个步方向轨道的平均余弦同为 −5/14。
+
+[原文](../phase-eleven/unit-distance/strict-vector-colouring.md)

@@ -1,0 +1,37 @@
+{
+  "canonical_research_period": 11,
+  "base_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
+  "scope": "Equal-weight Jacobi–Stirling descent rows through k=25 and exact weighted obstruction certificates at four and five deletions.",
+  "maximum_equal_weight_row": 25,
+  "strict_adjacent_interlacings": 325,
+  "cross_two_comparisons": 300,
+  "open_parameter_instances": 190,
+  "least_failing_size_for_arbitrary_five_deletion_weights": 16,
+  "five_deletion_critical_weight_brackets": [
+    [
+      241,
+      242
+    ],
+    [
+      272,
+      273
+    ],
+    [
+      463,
+      464
+    ],
+    [
+      632,
+      633
+    ]
+  ],
+  "four_deletion_single_term_comparison_obstruction": 10,
+  "replay": {
+    "command": "python3 -B verify.py",
+    "log": "gessel-lin-zeng-exact.log"
+  },
+  "source_dependencies": {
+    "research/phase-eleven/gessel-lin-zeng/README.md": "92dc500b7d970dfb18d8a5df703e194ea79e30fa68f4316604e9be90d7e16342",
+    "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec"
+  }
+}

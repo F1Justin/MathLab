@@ -1,0 +1,15 @@
+k <= 25: 325 adjacent, 300 D-comparisons, 190 open-range polynomials certified
+Ma–Wang Remark 1: k = 10 aggregate passes, earliest four-deletion term fails
+weight 241: Tarski variations 23, 27
+weight 242: Tarski variations 24, 26
+weight 272: Tarski variations 24, 26
+weight 273: Tarski variations 25, 25
+weight 463: Tarski variations 25, 25
+weight 464: Tarski variations 26, 24
+weight 632: Tarski variations 26, 24
+weight 633: Tarski variations 27, 23
+weight 0: Sturm variations 26, 0
+weight 250: Sturm variations 25, 1
+weight 300: Sturm variations 26, 0
+weight 500: Sturm variations 25, 1
+weight 650: Sturm variations 26, 0

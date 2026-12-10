@@ -2,4 +2,6 @@
 
 对每个整数 $m\ge10$，连通的反射七边形模 $Q_m$ 子图只要最小度至少五、顶点数小于 $20m/7-1$，就能逐边保持原标签提升到平面。若这一范围内的子图不能五染，其极小非五染顶点核给出恰需六色的显式平面单位距离图。这样的候选核仍待构造。[证明和坐标恢复](winding-transfer.md)
 
+加强后的提升范围为 $N<(26m-10)/9$。整个反射七边形模另有显式严格向量 $19/5$ 染色，给每个有限候选补图的 Lovász $\vartheta$ 同一个上界。[加强提升证明](second-layer-transfer.md) · [向量染色证书](strict-vector-colouring.md)
+
 [逐项结果](verification/results.jsonl) · [整数局部证书](verification/unit-distance-exact.log)

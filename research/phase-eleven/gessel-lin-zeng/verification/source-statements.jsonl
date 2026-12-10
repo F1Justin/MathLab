@@ -1,0 +1,1 @@
+{"id": "ML-SRC-48fc7b98302b4d6c", "kind": "note", "line": 1, "source": "research/phase-eleven/gessel-lin-zeng/README.md", "statement": "# 第十一期 · Gessel–Lin–Zeng 猜想\n\n等权 Jacobi–Stirling 下降多项式的实根性，经精确整数运算验证至 $k=25$，覆盖此前文献未给出全参数证明的 190 个 $(k,i)$，并同时得到这一范围内的严格相邻交错。任意非负加权的五删族在 $k=16$ 首次失败。对其首尾删法，权重轴上恰有两个开区间产生一对非实根，四个端点各出现一个实二重根。原等权猜想仍有待全参数证明。"}

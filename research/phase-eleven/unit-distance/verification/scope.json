@@ -12,6 +12,25 @@
     "research/phase-eleven/unit-distance/winding-transfer.md": "1462bfdf9d886bece390b44ced410d73b60b9894d643388ab6b5170a69fe63ed",
     "research/phase-eleven/unit-distance/verify.py": "6d8249e5250b6b52ae78b783825eff45273720169a901fdef778251993ab7dcd",
     "research/phase-six/notes/evidence/transfer.md": "6ff761fa3d784cedd2908c0488c389104665a54bb288a3ecf4fea98719846b5a",
-    "research/phase-three/heptagon.md": "d5fe6b2650185fe21b2be4455d1f0c8ec70bf98583f73d449531490e4b97e42f"
-  }
+    "research/phase-three/heptagon.md": "d5fe6b2650185fe21b2be4455d1f0c8ec70bf98583f73d449531490e4b97e42f",
+    "research/phase-eleven/unit-distance/second-layer-transfer.md": "61ba0ae7132c5dec6841fed810dc3f10a62f062a7699c23c7a76974246345d9a",
+    "research/phase-eleven/unit-distance/verify-second-layer.py": "85d6ece2ce5b2d3c3ce0d310a4aaca1f7e306c1ec4c5b51540ec62ea4c88e018",
+    "research/phase-eleven/unit-distance/strict-vector-colouring.md": "5d6baefe8e5b03b2de4215eba88a31395a9083de952d793ddb517277b1e4a586",
+    "research/phase-eleven/unit-distance/verify-vector-colouring.py": "3e0085567aa351fd0928c63beb234b9c704178669fff2675f14d6343105804cb",
+    "research/phase-six/notes/evidence/transfer.py": "fa9e14cb76dc3b393ed6bfa210d8e0e351158d1ae5ff7880d067701e90d10356"
+  },
+  "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
+  "improved_size_bound": "N < (26m - 10)/9",
+  "strict_vector_upper_bound": "19/5",
+  "heptagonal_orbit_mean": "-5/14",
+  "additional_replays": [
+    {
+      "command": "python3 -B verify-second-layer.py",
+      "log": "unit-distance-second-layer.log"
+    },
+    {
+      "command": "python3 -B verify-vector-colouring.py",
+      "log": "unit-distance-vector.log"
+    }
+  ]
 }

@@ -22,6 +22,7 @@
 - [Erdős–Selfridge 奇数覆盖的最小公倍数下界](erdos-selfridge/README.md)
 - [反射七边形模的单位距离提升](unit-distance/README.md)
 - [复制独立点后的笛卡尔积支配数](vizing/README.md)
+- [Gessel–Lin–Zeng 等权交错与五删临界权重](gessel-lin-zeng/README.md)
 
 
 2026 年 12 月 9 日。本轮得到有限域平面 Cayley 染色的最小障碍次数全分类，闭合增长阈值在 \(j/W(n)\to1\) 的非实根缺口，并推进 Schubert 相邻行、Gamma 有序六次条带、WT 窗口近似和多平台最小重叠。证明及计算材料为本地研究稿，外部审查尚未进行。
