@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 789 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 790 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6593,3 +6593,13 @@ Attaching every new vertex to the full closed neighbourhood of some original ver
 universal-row-map-and-support-preserving-lift
 
 [原文](../phase-eleven/vizing/universal-row-map.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNITDIST-INDUCED-FIVE-64-PAIR-FRONTIER
+
+Exactly 14,718,023 of the 14,718,025 unordered pairs of distinct sites in the high-contact pool are jointly covered by the fixed 64 induced five-colour certificates. The two exceptions are (14,250) and (96,402) in the exact site order.
+
+induced-colour-support-intersections-and-direct-pair-enumeration
+
+[原文](../phase-eleven/unit-distance/five-induced-cover-pair-frontier.md)

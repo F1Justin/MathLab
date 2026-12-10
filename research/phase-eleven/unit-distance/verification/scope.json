@@ -390,7 +390,8 @@
     "research/phase-eleven/unit-distance/verification/five-induced-cover-pilot/artifacts.tar.xz": "2cf7fbe7b5c932fcb702d583cc0889d5017a307c893a982a0954927afcd72858",
     "research/phase-eleven/unit-distance/verification/five-induced-cover-pilot/independent-replay.json": "81125e7b494b34fc4caefe8a05ae7529d4d45a281edaad7adcf1e5bfda0056cb",
     "research/phase-eleven/unit-distance/verification/five-induced-cover-pilot/kanako.log": "c9cac371d2a7f8c20d119d74376d7ea8ef90ec1197d1996bb284346df59dc3cb",
-    "research/phase-eleven/unit-distance/verification/five-induced-cover-pilot/selection-result.json": "84170b79ef90a53f6b4a04a82d50500526cc56b885fee0f2e046873db0108f81"
+    "research/phase-eleven/unit-distance/verification/five-induced-cover-pilot/selection-result.json": "84170b79ef90a53f6b4a04a82d50500526cc56b885fee0f2e046873db0108f81",
+    "research/phase-eleven/unit-distance/verify-five-shortest-cover.py": "73e3501b019c2b8503dcea55a15a4242eb13fa224cde95b609d9cf45a8ab870d"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1071,6 +1072,12 @@
       "verification": "Complete 7,119 vertices and 55,498 exact unit edges. Verified 64 induced five-colourings, largest 6,199 vertices, and 24 ordinary five-colourings of tested extensions. Archived geometry, DIMACS, colourings, summary, and raw guarded replay.",
       "status": "verified-partial-search",
       "open": "The static selector and proof step was not reached. Whole pool and all planar five-point extensions remain open."
+    },
+    {
+      "base_commit": "a04b6af53c193c25bf221354447613cf6d7b8ad2",
+      "claim": "The 64 independently verified induced colourings jointly contain every pair of high-contact sites except (14,250) and (96,402).",
+      "verification": "Extremal-support replay and a separate direct enumeration over all 14,718,025 pairs give exactly the same two pairs.",
+      "status": "proved-for-fixed-witness-bank"
     }
   ]
 }
