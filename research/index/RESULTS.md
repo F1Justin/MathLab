@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 751 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 753 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6217,3 +6217,21 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 直接构造素数后缀的正矩上界，重新核验所有根匹配并排除低深度与不同枝。
 
 [原文](../phase-eleven/erdos-selfridge/no45-seven-group-saturated-deep.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-FULL-HEIGHT-ALL-FIRST-ROW-SHORTS
+
+任意秩 n≥2 的棋盘 1^p,(n−1)^h 在任意有限非负选列集权、空集权一时，Z 有 n 个简单负根，并且每个非零强制第一行的剥离贡献严格交错空板。
+
+全秩径向矩序控制较稀层，真节点统一 Bernstein 与快速衰减尾控制较密层。
+
+[原文](../phase-eleven/full-height-columns/schubert/full-height-first-short-at-all-ranks.md)
+
+### ML-SCHUBERT-ALL-RANKS-RADIAL-MOMENT-ORDER
+
+在任一秩与每个实际正 Jacobi 节点，归一径向矩 ν_j=j(j+1)μ_j 从 j=1 起严格递增为正，且趋于 1/(1−U)。
+
+尾端正项几何展开、中心节点界和有效的双端递推边界。
+
+[原文](../phase-eleven/full-height-columns/schubert/full-height-first-short-at-all-ranks.md)

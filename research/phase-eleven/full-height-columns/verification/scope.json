@@ -233,7 +233,9 @@
     "research/phase-eleven/full-height-columns/schubert/penultimate-half-selection.md": "614f142c809929e7deeb3b12d834c75d9817c7a67eddd228a3c4e827de742a1b",
     "research/phase-eleven/full-height-columns/schubert/check_penultimate_half_selection.py": "2003ca1e14de3dc7ae31c4898502813f785e7a2ec9e4daab54fb2ad9fca8cc3e",
     "research/phase-eleven/full-height-columns/schubert/penultimate-third-selection.md": "fe434c055480f61071109b542fb44e713bb1d77115a65afa3c43318d54827a4e",
-    "research/phase-eleven/full-height-columns/schubert/check_penultimate_third_selection.py": "a8fcab138a792f112718949c5aa7c7f14dc69688390aa135a5690a0a60d0143c"
+    "research/phase-eleven/full-height-columns/schubert/check_penultimate_third_selection.py": "a8fcab138a792f112718949c5aa7c7f14dc69688390aa135a5690a0a60d0143c",
+    "research/phase-eleven/full-height-columns/schubert/full-height-first-short-at-all-ranks.md": "6c5d0fc6ab578a6f3a6d62b889a65bbc9bb0cfab00b899fbb666b9237ee54072",
+    "research/phase-eleven/full-height-columns/schubert/check_full_height_first_short.py": "ae2b9d210f94134404415ee3d9cf4542ecaa631dd36b24a9c7d9cd3038e19fd2"
   },
   "subsequent_scope": [
     {
@@ -333,6 +335,11 @@
       "base_commit": "a80bd137e57851d4f02e18bdf8fe8057c22d49fd",
       "decision": "全秩范围由半数以上扩大到三分之一以上。",
       "proof_status": "带符号层转移几何尾上界和分块 Bernstein 正性，系数表已独立复核。"
+    },
+    {
+      "base_commit": "827d0017f02565d1fe08dc1e5ac9f9779319c5a7",
+      "decision": "任意满高列加任意高一列已无秩门槛。",
+      "proof_status": "径向矩的精确双端边界、留数符号、稠密九层 Bernstein 证书和小秩真节点复算。"
     }
   ]
 }
