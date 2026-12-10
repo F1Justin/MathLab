@@ -112,6 +112,12 @@
       "base_commit": "354b62a18ff47a2bad0744412aa569efe5322845",
       "decision": "环幂的所有正团大小和逐列预置标签规则完全分类。",
       "proof_status": "单点遗漏的总量取等、强连通性、有限循环 Fourier 支撑和显式配色。"
+    },
+    {
+      "base_commit": "1e295a561d300388f3d57c9f043b6196b6b8d27b",
+      "claim": "An arbitrary vertex map is domination preserving in every Cartesian partner exactly when it preserves every dominating set for the two-vertex path. This is equivalent to a single closed-neighbourhood representative in each target fibre.",
+      "verification": "A direct row test, an explicit two-column failure witness, a surjective P4-to-P3 ordinary-domination counterexample, and a nonhomomorphic attachment construction preserve exact ordinary and fractional domination.",
+      "status": "proved"
     }
   ]
 }

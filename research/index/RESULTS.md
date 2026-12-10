@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 787 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 789 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6575,3 +6575,21 @@ For linearly many deletions on compact ratio intervals, the first C sqrt(k) left
 two-Gamma-waves-moving-coefficient-saddle-and-centered-moments
 
 [原文](../phase-eleven/gessel-lin-zeng/interior-deletion-square-root-transition.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-TWO-COLUMN-UNIVERSAL-ROW-MAP
+
+A fixed row map preserves every dominating set for every Cartesian partner if and only if it does so for K2, equivalently each target row has a source fibre representative whose closed neighbourhood maps into its closed neighbourhood. The singleton partner is insufficient even for surjective maps.
+
+two-column-witness-and-closed-neighbourhood-transfer
+
+[原文](../phase-eleven/vizing/universal-row-map.md)
+
+### ML-VIZING-ARBITRARILY-ADJACENT-NEIGHBOURHOOD-ATTACHMENTS
+
+Attaching every new vertex to the full closed neighbourhood of some original vertex, and freely joining new vertices, preserves ordinary and fractional domination numbers and transfers any all-partner integer capacity projection while retaining original anchor rows.
+
+universal-row-map-and-support-preserving-lift
+
+[原文](../phase-eleven/vizing/universal-row-map.md)
