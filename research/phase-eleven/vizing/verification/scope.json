@@ -18,7 +18,8 @@
     "research/phase-eleven/vizing/check_star_variable_corona.py": "80074526e841aaa37edca42a19fcfb5bf86cb4ca043bfd7fcfe47b3c85b91a22",
     "research/phase-eleven/vizing/verification/star-variable-corona-kanako.log": "4f5bda8c9349befee8d9eda0bd22cc6e226fa6e410b211ad7470fc92b24a9084",
     "research/phase-eleven/vizing/tight-neighborhood-projection.md": "3baa8e0c8ca2d3d8cf2e51c7d6648e950e2359fbfe9a7b20ee78e55ed3acbec3",
-    "research/phase-eleven/vizing/heawood-rank-five.md": "64032e8091792b1e29aaa1de0eb5abd9ff48110ac7428d2e6fcb80625e49797d"
+    "research/phase-eleven/vizing/heawood-rank-five.md": "64032e8091792b1e29aaa1de0eb5abd9ff48110ac7428d2e6fcb80625e49797d",
+    "research/phase-eleven/vizing/heawood-rank-six.md": "c5a100b52a284e35526574e902fccb4a7a3904830026e5240463d8765abca8ac"
   },
   "subsequent_scope": [
     {
@@ -67,6 +68,12 @@
     {
       "base_commit": "c7f2c9868a6a5cb59fd2f87d45f95db7d0918234",
       "coverage": "Heawood 图搭档的所有 γ(G)=5 情形，四种正容量结构和零容量的解析归约"
+    },
+    {
+      "base_commit": "3305001a6ea5f0524b5b0bc40876568f4c5eb3ee",
+      "theorem": "Heawood companion for all graphs of domination number six and a packing criterion for arbitrary partner graphs",
+      "method": "analytic proof, Fano capacity inversion and tight-column row packing",
+      "literature": "Hartnell and Rall, doi:10.7151/dmgt.1018"
     }
   ]
 }

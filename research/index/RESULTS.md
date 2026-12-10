@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 654 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 656 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5285,3 +5285,21 @@ In every localized at-most-one-point extension of the 1693-point amalgam, every 
 分母层归约与完整整数证书
 
 [原文](../phase-eleven/unit-distance/sqrt-three-directions.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-HEAWOOD-GAMMA-SIX
+
+For every finite simple graph G of domination number six, gamma(G square Heawood) is at least 24. Equality is attained for six isolated vertices. Fano incidence inversion and the tight-column packing lemma close the remaining eight-slack placement.
+
+证明稿
+
+[原文](../phase-eleven/vizing/heawood-rank-six.md)
+
+### ML-VIZING-TIGHT-COLUMN-ROW-PACKING
+
+In any dominating placement in G square H, the rows supplied from neighboring columns to a tight column form a two-packing in G. All rows of a group of columns with pairwise common tight neighbors and with a tight neighbor of every column form a two-packing of size equal to the total column capacity.
+
+证明稿
+
+[原文](../phase-eleven/vizing/heawood-rank-six.md)

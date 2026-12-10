@@ -17,3 +17,5 @@
 在阶数至少 14、循环边割至少 5 的连通三正则图上，只要支配放置的闭邻域令牌总松弛不超过 4，就存在整数 \(k=\gamma(G)\) 投影。这对任意非负列成本给出常数一，并证明 \(\gamma(G)=4,\ |H|=4q+2,\ \gamma(H)=q+1\) 的整个搭档类，包含 Heawood 图。 [证明](tight-neighborhood-projection.md)
 
 对任意支配数为 5 的图 \(G\)，\(\gamma(G\square\mathrm{Heawood})\ge20\)。通过 Fano 关联矩阵反演容量，所有正容量反例只剩四型，各型都可用紧分量的距离二补色得到五个整数投影。 [证明](heawood-rank-five.md)
+
+Heawood 图与任意支配数为 6 的图满足 Vizing 不等式，下界 24 可以取等。Fano 关联矩阵将正容量反例减至一型，其五条线上的六个令牌行形成闭邻域两两不交的打包。紧列引出的打包引理适用于任意搭档。 [证明](heawood-rank-six.md)
