@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 664 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 666 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5377,3 +5377,21 @@ For arbitrary fixed A and j, uniformly in 0 <= i <= A log k the j-th negative ro
 证明稿
 
 [原文](../phase-eleven/gessel-lin-zeng/logarithmic-deletions-left-roots.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-ALL-COLUMNS-RIGHT-THETA-INTERLACING
+
+For every fixed D > pi^2 and sufficiently large k, uniformly in all deletion counts 0 <= i <= k, the rightmost 1 + floor(sqrt((2k-i) log(k)/D)) roots are simple negative, and the corresponding rightmost adjacent-column gaps strictly interlace.
+
+证明稿
+
+[原文](../phase-eleven/gessel-lin-zeng/all-columns-theta-interlacing.md)
+
+### ML-GLZ-ALL-COLUMNS-RIGHT-SHARP-ROOT-SHIFT
+
+In the common rightmost theta range c sqrt(k) <= j <= floor(sqrt((2k-i) log(k)/D)), adjacent columns have rightmost same-index root difference asymptotic to |g(i,j)|/j, uniformly in the deletion count, for a fixed positive c and D > pi^2.
+
+证明稿
+
+[原文](../phase-eleven/gessel-lin-zeng/all-columns-theta-interlacing.md)

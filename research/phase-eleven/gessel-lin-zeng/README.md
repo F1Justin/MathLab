@@ -152,3 +152,5 @@ python3 -B verify.py
 删除数现在允许随秩增长。存在绝对 \(c>0\)，充分大秩时只要 \(M\log(M+2)\le c\log\log k\)，等权列 \(A_{k,0},\ldots,A_{k,M}\) 全为简单负根，相邻严格交错。起始秩和 \(c\) 尚未量化。 [统一增长界](growing-deletion-interlacing.md)
 
 固定任意 \(A>0\)，在 \(0\le i\le A\log k\) 的对数删除尺度，固定第 \(j\) 个左端根满足 \(x_{k,i,j}/k^2=-1/[j(j+i/\log k)]+O(1/\log k)\)。相邻列的同序根差主项为 \(k^2/[j(j+i/\log k)^2\log k]\)，给出左端逐隙严格交错及精确常数。 [定理与证明](logarithmic-deletions-left-roots.md)
+
+固定任意 \(D>\pi^2\)，充分大秩时，全部等权列 \(0\le i\le k\) 最靠近原点的 \(J_i+1\) 个根为简单负根，其中 \(J_i=\lfloor\sqrt{(2k-i)\log k/D}\rfloor\)。每对相邻列在前 \(J_i\) 个根间隙严格交错。达到平方根尺度后，相邻列同序根差的主项为 \(|g_{i,j}|/j\)。 [统一右端定理](all-columns-theta-interlacing.md)
