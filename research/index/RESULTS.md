@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 707 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 708 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5777,3 +5777,13 @@ For five-point obstructions of the 1693-point seed, at most one added point has 
 证明稿
 
 [原文](../phase-eleven/unit-distance/small-extensions-circle-intersections.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UDG-PINNED-TRIPLE-INDEPENDENT-FOURTH-OLD-EQUALITY
+
+For the recorded independent triple on the 1693-vertex seed and length-two old terminals 980 and 1006, every fourth arbitrary planar point independent of the triple permits a proper five-colouring making the old terminals equal. The full 285-site list is covered by 114 distinct verified base colourings.
+
+精确复算
+
+[原文](../phase-eleven/unit-distance/pinned-four-terminal-closure.md)

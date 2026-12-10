@@ -251,7 +251,20 @@
     "research/phase-eleven/unit-distance/verify-four-disconnected-edges.py": "895f249d81f0249c27ec818535cc2a5289262900db46c0ab173f671957593c53",
     "research/phase-eleven/unit-distance/verification/four-disconnected-edges.json": "ed07c6c8b59ceaa36dba54041b7495a3715d2828afde707db1fad0c02675aac7",
     "research/phase-eleven/unit-distance/verification/four-disconnected-edges-kanako.log": "bb8a47ab19dba33aea1c7c11deea65045a34f4a91cc30233f9c656b9eaf3769e",
-    "research/phase-eleven/unit-distance/small-extensions-circle-intersections.md": "76b7c64e2f79894ef4c69d2547230dab0b03358f7a9c4487d60b25bfdd001a0b"
+    "research/phase-eleven/unit-distance/small-extensions-circle-intersections.md": "76b7c64e2f79894ef4c69d2547230dab0b03358f7a9c4487d60b25bfdd001a0b",
+    "research/phase-eleven/unit-distance/pinned-four-terminal-closure.md": "0566671f86ff74c0c33f35ff129a33bc00dafb19da507024e178d201b5ffe575",
+    "research/phase-eleven/unit-distance/verify-pinned-four-terminal-colourings.py": "70e60793a3e4e60c2b8492e7039f0f355f4e45798b8efa38631f2761597479e4",
+    "research/phase-eleven/unit-distance/search-pinned-four-terminals.py": "289bd12bdbd8ae9c88755834683025e53a14a975403e9a14e6b17811db4c0648",
+    "research/phase-eleven/unit-distance/grow-independent-cegis.py": "f510f210a7136205b6d8015a5f2da63285760e28c20274f3f515559854664f11",
+    "research/phase-eleven/unit-distance/verification/pinned-four-shortlist.json": "95b765e538f566d79d9894b26730b62be87b764a4b7cae44e51734fc0d204ea1",
+    "research/phase-eleven/unit-distance/verification/pinned-four-first-colourings.json.gz": "b3b914047ea0cd796cf445526060e0b07bfc6c4136672f1a694c72a2e3c3cea3",
+    "research/phase-eleven/unit-distance/verification/pinned-four-more-colourings.json.gz": "fea1e7859376da224e9708fd857431eef160eae8a5f4d8f0ade7f92a5d5694c2",
+    "research/phase-eleven/unit-distance/verification/pinned-four-kanako.log": "58575c9b6570127735f3589f5c6cbc486833985b539cf2aff0dbce5ca0860fca",
+    "research/phase-eleven/unit-distance/verification/pinned-four-full-kanako.log": "44895aa2019d950618f121ff056d780d498b08015d64bea0c0b7500d1267c27f",
+    "research/phase-eleven/unit-distance/verification/pinned-four-coverage.json": "95b0e16212b512c9bd37ae21088f9468a0e959caa2bb597a101259a6e0575167",
+    "research/phase-eleven/unit-distance/verification/pinned-four-coverage-kanako.log": "f1a3ed8216f1392a2c1382998ab5aa9ab54bb4ba8f17abd2e402ceeeab38e5a5",
+    "research/phase-eleven/unit-distance/verification/independent-five-cegis-kanako.log": "cbd11008d3cd9ea991e81849b7fb59ea88834679056f515d0099352a50fb2d47",
+    "research/phase-eleven/unit-distance/verification/independent-five-cegis-cd195-kanako.log": "1b5491c9d6971577fbdfe171c5b01c0d4d6139c3618cb473712952ba8e951058"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -737,6 +750,12 @@
       "graph": "arbitrary fixed planar unit-distance base and colouring constraints on the base",
       "extensions": "minimal non-extendable additions of at most ten points and explicit finite five-addition search for the 1693-point seed",
       "proof": "circle intersections, regularity at order ten, four-list colouring"
+    },
+    {
+      "base_commit": "c969e343c40c4409e3ac98708a9a7f4aaacf05ec",
+      "graph": "fixed 1693-point seed and exact hardest previously observed independent triple",
+      "terminal_condition": "old endpoints 980 and 1006 equal",
+      "fourth": "any point in the plane independent of the triple"
     }
   ]
 }

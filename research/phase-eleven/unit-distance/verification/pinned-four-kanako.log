@@ -1,0 +1,34 @@
+kanako_before {"available": 14838255616, "swap_free": 110592, "memory_stall_10s": 0.0, "disk_free": 3095312805888}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+285 exact independent fourth attachments outside the known equality support.
+{"case": 0, "status": "SAT_VERIFIED", "verified_unit_edges": 10226}
+{"case": 1, "status": "SAT_VERIFIED", "verified_unit_edges": 10225}
+{"case": 2, "status": "SAT_VERIFIED", "verified_unit_edges": 10225}
+{"case": 3, "status": "SAT_VERIFIED", "verified_unit_edges": 10225}
+{"case": 4, "status": "SAT_VERIFIED", "verified_unit_edges": 10224}
+{"case": 5, "status": "SAT_VERIFIED", "verified_unit_edges": 10224}
+{"case": 6, "status": "SAT_VERIFIED", "verified_unit_edges": 10224}
+{"case": 7, "status": "SAT_VERIFIED", "verified_unit_edges": 10224}
+{"case": 8, "status": "SAT_VERIFIED", "verified_unit_edges": 10224}
+{"case": 9, "status": "SAT_VERIFIED", "verified_unit_edges": 10224}
+{"case": 10, "status": "SAT_VERIFIED", "verified_unit_edges": 10224}
+{"case": 11, "status": "SAT_VERIFIED", "verified_unit_edges": 10224}
+{"case": 12, "status": "SAT_VERIFIED", "verified_unit_edges": 10224}
+{"case": 13, "status": "SAT_VERIFIED", "verified_unit_edges": 10224}
+{"case": 14, "status": "SAT_VERIFIED", "verified_unit_edges": 10224}
+{"case": 15, "status": "SAT_VERIFIED", "verified_unit_edges": 10224}
+{"case": 16, "status": "SAT_VERIFIED", "verified_unit_edges": 10224}
+{"case": 17, "status": "SAT_VERIFIED", "verified_unit_edges": 10223}
+{"case": 18, "status": "SAT_VERIFIED", "verified_unit_edges": 10223}
+{"case": 19, "status": "SAT_VERIFIED", "verified_unit_edges": 10223}
+{"case": 20, "status": "SAT_VERIFIED", "verified_unit_edges": 10223}
+{"case": 21, "status": "SAT_VERIFIED", "verified_unit_edges": 10223}
+{"case": 22, "status": "SAT_VERIFIED", "verified_unit_edges": 10223}
+{"case": 23, "status": "SAT_VERIFIED", "verified_unit_edges": 10223}
+{"case": 24, "status": "SAT_VERIFIED", "verified_unit_edges": 10223}
+{"case": 25, "status": "SAT_VERIFIED", "verified_unit_edges": 10223}
+{"case": 26, "status": "SAT_VERIFIED", "verified_unit_edges": 10223}
+{"case": 27, "status": "SAT_VERIFIED", "verified_unit_edges": 10223}
+{"case": 28, "status": "SAT_VERIFIED", "verified_unit_edges": 10223}
+{"case": 29, "status": "SAT_VERIFIED", "verified_unit_edges": 10223}
+peak_bytes 191635456

@@ -1,0 +1,5 @@
+kanako_before {"available": 14768779264, "swap_free": 110592, "memory_stall_10s": 0.0, "disk_free": 3095312805888}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+984 verified old rows, 984 match the terminal filter, 2744 high-contact sites, 6888 site edges, 977 different blocking sets.
+{"attempts": 0, "statistics": {}, "status": "SELECTION_UNKNOWN"}
+peak_bytes 332431360
