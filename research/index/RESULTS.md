@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 720 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 721 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5905,3 +5905,13 @@ The no-45 case with exactly six folded repetition groups forces five first-level
 The absorbed prime-stage and prime-union bounds jointly eliminate eleven exact root matching templates. The one remaining template forces joint saturation of the depth-two child restrictions.
 
 [原文](../phase-eleven/erdos-selfridge/no45-six-group-shallow-deep-frontier.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-SEVEN-FOLDED-GROUPS
+
+An odd distinct covering with no actual multiple-of-45 modulus must have at least seven folded groups (d,j), d>1, gcd(d,30)=1, P+(d)<=10^7 and j>=1, in which at least two of 3^j d, 5^j d and 3*5^j d occur.
+
+Complete six-group elimination. For its final template, deduct exact prefix losses from the distortion suffix budget and use exact low-product distribution before 187 double-mark root assignments are exhausted.
+
+[原文](../phase-eleven/erdos-selfridge/no45-final-deep-case.md)

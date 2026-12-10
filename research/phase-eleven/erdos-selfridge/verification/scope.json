@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "3cf1c0751b31efb3a3daeb9e836f34b72a50e593c3ca32c72ae8c806c99e8439",
+    "research/phase-eleven/erdos-selfridge/README.md": "018bb5c2655ecb4e52891b29a9ca522f51e68cfa3a64395e3aafb294f1ef4e60",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -148,7 +148,10 @@
     "research/phase-eleven/erdos-selfridge/verification/no45-six-longer-slot-kanako.log": "72055c301068193f42a2753b5f1de1da27a418871faf0f86dcc33041fb5b6915",
     "research/phase-eleven/erdos-selfridge/no45-six-group-shallow-deep-frontier.md": "791b8b36e2b576bcfe42e658af2d6a0c24e91db761be120dbd0c713ebe2ca052",
     "research/phase-eleven/erdos-selfridge/verify_no45_absorbed_roots.cpp": "8a75c61d8b19c3d764b28786fa776d86f34c02d719aff348a544624785b25f1a",
-    "research/phase-eleven/erdos-selfridge/verification/no45-six-absorbed-short-kanako.log": "49e0f62f170f6c16c35651cfaa0cb8b19529c514e5280bf5c6d52269aad8c14c"
+    "research/phase-eleven/erdos-selfridge/verification/no45-six-absorbed-short-kanako.log": "49e0f62f170f6c16c35651cfaa0cb8b19529c514e5280bf5c6d52269aad8c14c",
+    "research/phase-eleven/erdos-selfridge/no45-final-deep-case.md": "d3e393a8f41e6f4696b34e69dff59d9695b911e4e04b05c785bc1d0a8535eba8",
+    "research/phase-eleven/erdos-selfridge/prepare_no45_final_deep_case.py": "94cb183a60ed77450c0a7dd07f4a4e7ae194f57014ce6b4af34090e34dcc5c0f",
+    "research/phase-eleven/erdos-selfridge/verification/no45-final-deep-case-kanako.log": "ce6c27d01abd2f16e4d1b27ec399ca194258aa1f8cc563a37bae7e9ce46f38f8"
   },
   "subsequent_scope": [
     {
@@ -481,6 +484,14 @@
       "closed_templates": 11,
       "guarded_exit": "1 because a necessary-condition feasible profile remained, with the other eleven scans each exhausted",
       "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-six-absorbed-short-kanako.log"
+    },
+    {
+      "base_commit": "6ee230ca049caffd35e1a3e6e378d13dee172467",
+      "scope": "Odd distinct covers without a modulus divisible by 45.",
+      "folded_repetition_lower_bound": 7,
+      "proof": "Exhaustion of the six-group cases, using a stronger suffix expectation budget after subtracting the preceding undistorted stage losses and an exact small-product ternary probability.",
+      "verification": "The last five-prime and one-deep template verified empty for both ordinary and double-mark envelopes, with independently pinned input hashes and exit 0.",
+      "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-final-deep-case-kanako.log"
     }
   ]
 }

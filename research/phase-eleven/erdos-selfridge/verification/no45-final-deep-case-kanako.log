@@ -1,0 +1,10 @@
+kanako_before {"available": 14289010688, "swap_free": 208896, "memory_stall_10s": 0.0, "disk_free": 3095079673856}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+755c8f75d1433cd0e348940c26790fe6e3d3be99326c77e5e2e46a0a963c4d5f  prepare_no45_absorbed_roots.py
+94cb183a60ed77450c0a7dd07f4a4e7ae194f57014ce6b4af34090e34dcc5c0f  prepare_no45_final_deep_case.py
+8a75c61d8b19c3d764b28786fa776d86f34c02d719aff348a544624785b25f1a  verify_no45_absorbed_roots.cpp
+7891a073c820b204593917d10b086e66b067a908e14a92cabe6925edb3aa04eb  final_root_data.txt
+P=5, C=0, D=1, one ordinary deeper label: 715 ordinary profiles, 95467 search nodes, none feasible
+P=5, C=0, D=1, two at one marked deeper cell: 187 ordinary profiles, 207086 search nodes, none feasible
+final-deep-case-exit-0
+peak_bytes 113389568
