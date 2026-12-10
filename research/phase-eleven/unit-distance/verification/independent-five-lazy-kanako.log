@@ -1,0 +1,13 @@
+kanako
+guard_before not-found inactive
+b155ab82e2266c2320661f6dc65d2e7a4b6b5ad763eb80fbecc94d92639760ca  grow-five-independent-lazy.py
+f510f210a7136205b6d8015a5f2da63285760e28c20274f3f515559854664f11  grow-independent-cegis.py
+ca7afc1fd62d5c4997c62d78ebf70a948d7336cb6c1c230d52d67b426140cf4d  verify-four-independent-cover.py
+b938a5ef01f732878aaa41922fddd80f86a30735c6f61ff867c33a67c58b384c  new-terminal-frontier.py
+31fdb281142b0a1f311b034ff3e635f60b8f1108ba63ffdabdb3048fdf986132  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/prime-heights-and-closed-lists/drat-trim
+kanako_before {"available": 13926293504, "swap_free": 241664, "memory_stall_10s": 0.0, "disk_free": 3095079596032}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"bank": 984, "columns_after_subsumption": 935, "initial_clauses": 24, "sites": 2744}
+{"active_clauses": 108, "counts": {"relaxed_models": 14}, "status": "SELECTOR_UNKNOWN"}
+peak_bytes 353894400
+guard_exit 0

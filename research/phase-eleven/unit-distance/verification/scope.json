@@ -290,7 +290,12 @@
     "research/phase-eleven/unit-distance/pinned-five-unrestricted-terminal-closure.md": "bf87b88feb73ad1473e51014dc86a723460e0845d828a0cea0f50e0103947559",
     "research/phase-eleven/unit-distance/planar-exterior/verify-pinned-five-touching-terminals.py": "45551501683ac796fa6bca417f9ca9cb64857fa2abbd36d2f0f59667a4d0c4b7",
     "research/phase-eleven/unit-distance/verification/pinned-five-touching-kanako.log": "d4c762cd516535227c8cb06e3ec76e76ca66fe7a094783137b1faa1a3422b740",
-    "research/phase-eleven/unit-distance/verification/pinned-five-touching.json": "cd74a7a287a31b7a9d456bb77ee9ad2f420a6bf1a569da0f5d866c1e58d109c0"
+    "research/phase-eleven/unit-distance/verification/pinned-five-touching.json": "cd74a7a287a31b7a9d456bb77ee9ad2f420a6bf1a569da0f5d866c1e58d109c0",
+    "research/phase-eleven/unit-distance/independent-five-lazy-search.md": "e4992a22df90f179f977cd8f39e7807e4b8e03904736cafd45b2e2b4cb7196da",
+    "research/phase-eleven/unit-distance/grow-five-independent-lazy.py": "b155ab82e2266c2320661f6dc65d2e7a4b6b5ad763eb80fbecc94d92639760ca",
+    "research/phase-eleven/unit-distance/verification/independent-five-lazy-kanako.log": "575851678d6ea608aa6f222b0f267ef7c1aee5a268bc03e34c0b4285af2ad37e",
+    "research/phase-eleven/unit-distance/verification/independent-five-lazy-result.json": "e78e3d22130fcf82144d874e371e1a9b88bbc3ab32df3048437b91516d8552c4",
+    "research/phase-eleven/unit-distance/verification/independent-five-lazy-clauses.json.gz": "9c54f96427f2be9bf9f803b2ad32167fef7d9d34716ca0f9a73fa5baa9aa9810"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -850,6 +855,14 @@
         "nonadjacent": 95528
       },
       "receipt": "research/phase-eleven/unit-distance/verification/pinned-five-touching-kanako.log"
+    },
+    {
+      "base_commit": "519be8f85a04032d3820c3948a4d50345fb797a1",
+      "scope": "A bounded lazy selector run for five independent M_3 attachments.",
+      "outcome": "SELECTOR_UNKNOWN, with no full-bank candidate and no actual graph-colouring solve.",
+      "active_rows": 108,
+      "eligible_sites": 2744,
+      "receipt": "research/phase-eleven/unit-distance/verification/independent-five-lazy-kanako.log"
     }
   ]
 }

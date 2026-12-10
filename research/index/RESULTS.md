@@ -6025,3 +6025,5 @@ For either selection cardinality m=5 or 6 and every feasible rank, the stripped 
 A narrow explicit first-node Bessel interval, positive exact angular coefficient bands and finite exact Sturm–Cauchy comparison.
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-five-six-node-signs.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
