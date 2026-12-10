@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 669 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 671 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5425,3 +5425,21 @@ The weighted two-long-column Schubert family with arbitrarily many columns of he
 证明稿
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/finite-all-angular.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-FULL-HEIGHT-SELECTION-GAMMA-SIMPLE
+
+For all ranks and every nonempty selected full-height column set, its Motzkin-rook gamma polynomial after division by y has floor(n/2)-1 simple negative zeros. The same applies to size-weight mixtures whose size generating polynomial has all zeros in [-1,0], including a required full-height column and optional weights at least one or zero.
+
+证明稿
+
+[原文](../phase-eleven/full-height-columns/schubert/selected-column-gamma-roots.md)
+
+### ML-SCHUBERT-POSITIVE-TIMES-RANK-INTERLACING
+
+For every fixed number h of positive interior times of a Motzkin excursion, the gamma polynomials for this conditioned path count after division by y strictly alternate across consecutive admissible ranks whenever both are nonconstant.
+
+证明稿
+
+[原文](../phase-eleven/full-height-columns/schubert/selected-column-gamma-roots.md)

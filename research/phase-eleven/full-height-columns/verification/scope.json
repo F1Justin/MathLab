@@ -204,5 +204,16 @@
   },
   "archived_source_commit": "a18de13683419616201e71e167082688a463d2b1",
   "canonical_research_period": 11,
-  "archived_research_path": "research/phase-eighteen"
+  "archived_research_path": "research/phase-eighteen",
+  "source_dependencies": {
+    "research/phase-eleven/full-height-columns/schubert/selected-column-gamma-roots.md": "dc53bc1668bb49f71ca0bf69e6b27c91140f45bde91addd59ac8a5bb1702bedc"
+  },
+  "subsequent_scope": [
+    {
+      "base_commit": "1b9b4b9f8c66a3dba8666092633bdc741feffd07",
+      "rank": "all admissible ranks",
+      "selection": "individual nonempty full-height column sets of arbitrary cardinality and mixtures with a size polynomial rooted in [-1,0]",
+      "method": "Motzkin positive-time law, Laguerre spectral multipliers and Pólya–Schur"
+    }
+  ]
 }

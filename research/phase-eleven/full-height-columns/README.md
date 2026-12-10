@@ -21,3 +21,5 @@
 精确构造和根模证书已覆盖第 1 至 1800 行。每行有一个简单零根和简单负实非零根，去掉零根后相邻行严格交错。本轮从第 1500 行接续此前证书。已有渐近定理从 \(\log n\ge1200\) 起效，中间仍有空档。[连续认证与计算记录](eulerian/finite-1800.md)
 
 本轮为本地证明稿与计算证书，尚无外部评阅。[成果题录](verification/results.jsonl) · [冻结范围](verification/scope.json) · [文件摘要](verification/SHA256SUMS)
+
+固定任意秩和任意非空满高选列数，其 Motzkin–rook Gamma 贡献除以必有的 \(y\) 因子后只有简单负根。Laguerre 乘子表述同时覆盖一类选列数混合，包括指定一列必选、其余列权在 \(\{0\}\cup[1,\infty)\) 的情形。固定正高度内点数的去因子 Gamma 行在任意相邻秩严格交替。 [证明](schubert/selected-column-gamma-roots.md)
