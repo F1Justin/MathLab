@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 768 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 769 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6389,3 +6389,13 @@ N=n−2，任意选列规模 m≥32，实际正节点只要 sqrt(1−x²)≤m/(1
 移动 Γ 振幅归一、复倾斜的统一估计和带权同圆差分。
 
 [原文](../phase-eleven/gessel-lin-zeng/interior-deletion-growing-left-roots.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-EIGHT-SHALLOW-ELEVEN-ANCHOR
+
+无 45 倍模数且恰八个折叠组时，33、55、165 中至少两个实际出现。
+
+第二层联合禁用的全深组估计与三种余型的有理覆盖亏空。
+
+[原文](../phase-eleven/erdos-selfridge/no45-eight-group-second-anchor.md)

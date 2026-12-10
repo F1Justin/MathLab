@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "c4acdaf7ef1b6d2dc9d1271f6b8fd219f1ec88a96f5317617996a610e16d5401",
+    "research/phase-eleven/erdos-selfridge/README.md": "30e27c070dfc4062ca46ebf987e29218d8f756de9de22b04d7bf7d95768863b6",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -193,7 +193,10 @@
     "research/phase-eleven/erdos-selfridge/verification/no45-eight-group-anchors-kanako.log": "0b1104056efd814175c044881a3a8207e6fd83ee831270d958b3eee371876f5e",
     "research/phase-eleven/erdos-selfridge/no45-eight-group-fifteen-long.md": "32d51bbc58618429249979a83bbacf6f05d3266dfeb3810ad81647681cf2cca4",
     "research/phase-eleven/erdos-selfridge/verify_no45_eight_group_fifteen.py": "b2d6ab83f506415a0f57be3090860fbb067a4fa0b2b301d533c26db7ae6056b1",
-    "research/phase-eleven/erdos-selfridge/verification/no45-eight-group-fifteen-kanako.log": "0a7005a44badb4d28b809baff12499e3ca905645e9f146ef374255c81cd057ae"
+    "research/phase-eleven/erdos-selfridge/verification/no45-eight-group-fifteen-kanako.log": "0a7005a44badb4d28b809baff12499e3ca905645e9f146ef374255c81cd057ae",
+    "research/phase-eleven/erdos-selfridge/no45-eight-group-second-anchor.md": "adba89f22d2b3edb4a2ec7a17c3b6b62f9723176760bd9cb74c0cd2d6ba81cb1",
+    "research/phase-eleven/erdos-selfridge/verify_no45_eight_group_second_anchor.py": "68802dad9e0c009a985bc32c50abcd13758f700921316911515d1d64377de567",
+    "research/phase-eleven/erdos-selfridge/verification/no45-eight-group-second-anchor-kanako.log": "ce566a2eb0900b8cc2c15358f575283512c2ac837ffeb9247e7fd17b9fba4436"
   },
   "subsequent_scope": [
     {
@@ -603,6 +606,11 @@
       "base_commit": "cbe572b999ae6ab2470ebf670aebfe4fb417f0b7",
       "decision": "八组下短枝上的模 15 已整体排除。",
       "proof_status": "四种次位禁用布局的根匹配平均、三个余型精确有理核验，守卫退出 0。"
+    },
+    {
+      "base_commit": "d8435c37083f752cba39f1ac1d9714113b29166d",
+      "decision": "浅层余因子 11 的组强制出现。",
+      "proof_status": "深层分格贡献与固定根匹配分布的有理严格核验，守卫退出 0。"
     }
   ]
 }
