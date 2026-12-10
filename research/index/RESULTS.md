@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 667 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 668 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5405,3 +5405,13 @@ In the five-group reduction, all repeated groups lie in d <= 10703, P+(d) <= 500
 证明稿
 
 [原文](../phase-eleven/erdos-selfridge/no45-five-group-finite-window.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-SIX-FOLDED-GROUPS
+
+A distinct odd cover with no modulus divisible by 45 must contain at least six distinct folded pairs (d,j), d>1, gcd(d,30)=1, P+(d)<=10^7, j>=1, with at least two of 3^j d, 5^j d and 3*5^j d present. The proof enlarges the root matching family using the row restriction of modulus 15, and certifies all residual position profiles.
+
+证明稿
+
+[原文](../phase-eleven/erdos-selfridge/no45-six-folded-groups.md)

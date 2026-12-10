@@ -1,0 +1,13 @@
+kanako_before {"available": 14496206848, "swap_free": 16384, "memory_stall_10s": 0.0, "disk_free": 3095653560320}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Prime, composite and deeper effective weights verified.
+P=2, C=0, D=3: standard roots exclude all 629856 position profiles
+P=2, C=1, D=2: standard roots exclude all 629856 position profiles
+P=2, C=2, D=1: standard roots exclude all 629856 position profiles
+P=3, C=0, D=2: conditional 15 slot excludes all 6291456 position profiles, 1794 needed the extra slot
+P=3, C=1, D=1: conditional 15 slot excludes all 6291456 position profiles, 822 needed the extra slot
+P=3, C=2, D=0: standard roots exclude all 629856 position profiles
+P=4, C=0, D=1: conditional 15 slot excludes all 6291456 position profiles, 5176 needed the extra slot
+P=4, C=1, D=0: conditional 15 slot excludes all 6291456 position profiles, 450 needed the extra slot
+P=5, C=0, D=0: conditional 15 slot excludes all 6291456 position profiles, 3154 needed the extra slot
+peak_bytes 91865088

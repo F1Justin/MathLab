@@ -143,3 +143,5 @@ D-np^{a-1},\qquad n(p-1)p^{a-e-1}\ (1\le e<a),\qquad n\ (e=a).
 若恰有五个组出现至少两个标签，模 105 必在允许的三进、五进首位上出现。若余因子 11 的首层未形成组，则模 63、175、525 三个标签齐备，并且后两类均用活五进首位、模 525 用活三进首位。 [证明](no45-five-group-forced-mixed-labels.md) · [精确回执](verification/five-group-anchors-kanako.log)
 
 恰五组的中间归约得到显式有限窗。每个重复组 \((d,j)\) 均满足 \(d\le10703,\ P^+(d)\le5003,\ j\le7\)。深度七只允许 \((7,7)\)，并强迫前十个纯三幂类全部出现且两两不交。 [证明](no45-five-group-finite-window.md)
+
+若无模数被 45 整除，至少有六个三标签组各出现至少两个标签。模 15 的五进首位只对它指定的三进分支禁用，由此多出至少三个可选根匹配。精确整数区间核验排除了恰五组的全部标签位置。 [六组下界](no45-six-folded-groups.md) · [Kanako 回执](verification/no45-six-groups-kanako.log)
