@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 773 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 774 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6439,3 +6439,13 @@ N=n−2，任意选列规模 m≥32，实际正节点只要 sqrt(1−x²)≤m/(1
 独立控制复角的 Γ 振幅和相位，去掉粗弧限制，沿统一高斯同圆提取根差。
 
 [原文](../phase-eleven/gessel-lin-zeng/interior-deletion-square-root-left-roots.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNITDIST-FIVE-MIXED-ALL-FOUR-NEIGHBOUR-CENTRES
+
+给 1693 点种子任加五点，若至少一新点旧度至多三且新增图有一新点与另四点全相邻，则扩张恰需五色。
+
+低／高旧度星心分支精确枚举，新增图的全部真单位边有一致底图五染。
+
+[原文](../phase-eleven/unit-distance/five-point-mixed-four-neighbours-closure.md)

@@ -1,0 +1,1 @@
+{"bank": 984, "candidate_sites": 11832, "center": "at-least-four", "complete": ["four-neighbours"], "counts": [{"cases": 214395, "mode": "four-neighbours", "new_edges": 5}, {"cases": 28504, "mode": "four-neighbours", "new_edges": 6}, {"cases": 422, "mode": "four-neighbours", "new_edges": 7}], "gaps": [], "hubs": 5426, "status": "complete"}
