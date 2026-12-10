@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 620 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 621 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4967,3 +4967,13 @@ In a distinct odd cover with no modulus divisible by 45, four folded groups forc
 精确证书
 
 [原文](../phase-eleven/erdos-selfridge/folded-no45-structure.md)
+
+## [MathLab 第十一期](../phase-eleven/./README.md)
+
+### ML-CAYLEY-NONFIELD-PRODUCT-LEVEL-ALL-EXTREMIZERS
+
+For m >= 4, a non-scaled-subfield K-linear level S attains alpha=k^(2m-2) precisely when it contains a scalar multiple of a degree-(m-1) subfield E with [F:E] even. Every maximum independent set is an affine quadratic conjugation graph over E. An m=3 counterexample to this equality characterization is explicit.
+
+证明稿
+
+[原文](../phase-eleven/cayley/product-level-extremizers.md)

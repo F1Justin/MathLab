@@ -75,3 +75,5 @@
 ## 证据
 
 [Kanako 原始回执与近失数据](verification) · [逐项证据与来源](verification/results.jsonl) · [本轮文件摘要](verification/SHA256SUMS)
+
+对维数 \(m\ge4\) 的非子域型乘积水平集，锐界 \(\alpha=|K|^{2m-2}\) 有完整取等判据。水平集须含 \(m-1\) 维子域的一条标量线，且上方扩张为偶次。每个最大独立集都是相应二次共轭图的平移。三维有不含这种标量线的取等例。 [取等分类](cayley/product-level-extremizers.md)

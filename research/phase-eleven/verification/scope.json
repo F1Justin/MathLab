@@ -12,7 +12,8 @@
     "research/phase-eleven/cayley/two-dimensional-product-levels.md": "79a38a69ef5fdbb08dd7db2b12e7ea92d4ca03828bd6734c6b6377544d4bb7f5",
     "research/phase-eleven/cayley/check_two_dimensional_product_levels.py": "cecf16aa036574ddbbc035cc03d08e10be43244979fbbb6864ec8ff0707315ed",
     "research/phase-eleven/verification/cayley-two-dimensional-kanako.log": "299197602de72bf77e1baea43cef73553014e3fabc77aea6e10c4d232ce996a2",
-    "research/phase-eleven/cayley/product-level-gap.md": "6059c418d0509279c710573a878594e6fe1a92badf880d5e931fbb880fa8832d"
+    "research/phase-eleven/cayley/product-level-gap.md": "6059c418d0509279c710573a878594e6fe1a92badf880d5e931fbb880fa8832d",
+    "research/phase-eleven/cayley/product-level-extremizers.md": "ca245971909c5d112762f701ee2dab5e531d9793749bf90cf97f6b8cce204a86"
   },
   "subsequent_scope": [
     {
@@ -58,6 +59,11 @@
       "sharp_in_every_dimension": true,
       "excluded_exponent": "2m-1 for all m>=2",
       "proof": "Multiplicative stabilizers and norm graphs."
+    },
+    {
+      "base_commit": "ad42d7b020be57cc185ba8b7aa8c5cfdb1cf3c0d",
+      "scope": "Equality mechanism and every maximum independent set of the nonfield product-level bound for dimension m >= 4.",
+      "method": "Linear Kneser, stabilizer dimensions, and a complete argument for arbitrary independent sets."
     }
   ]
 }
