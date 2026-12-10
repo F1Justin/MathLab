@@ -1,0 +1,4 @@
+kanako_before {"available": 14600392704, "swap_free": 110592, "memory_stall_10s": 0.0, "disk_free": 3095312818176}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"base_models": 984, "connected_shape_counts": {"(1, 1, 1, 3)": 405188, "(1, 1, 2, 2)": 1919427, "(1, 2, 2, 3)": 153480, "(2, 2, 2, 2)": 49416, "(2, 2, 3, 3)": 1166}, "failures": 0, "sites": 11832}
+peak_bytes 190705664
