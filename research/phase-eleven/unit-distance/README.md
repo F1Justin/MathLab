@@ -35,3 +35,5 @@
 定常真染色能实现固定数域的整条负谱壳层。若一种颜色的密度为 \(m\)，在单位步上连续项为 \(m^2\)，非连续项恰为 \(-m^2\)。高斯有理平面的真二染分别取得 \(1/4\) 与 \(-1/4\)。 [定常染色构造](residue-colouring-stationary-law.md)
 
 已把三环 Moser 名单步骤化为 20 点装置。13 个单位圆端点的五标签预染恰有 640 种不可延拓，且可完整刻画。普通五染仍须由额外单位边强迫出现这种预染。 [坐标和完整名单判据](moser-sector-anchors.md) · [整数区间复算](verification/moser-sector-anchors-kanako.log)
+
+此前三点扩张归约到的 21 个平方距离全部通过。1693 点拼接任意加至多两点后，这些距离的指定端点可以异色。于是只需在第三分母层内寻找至多三点的长度二组件。 [证明](reduced-terminal-distances.md) · [精确复验](verification/reduced-terminal-distances-kanako.log)

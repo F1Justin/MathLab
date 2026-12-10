@@ -1,0 +1,12 @@
+kanako_before {"available": 12850573312, "swap_free": 45056, "memory_stall_10s": 0.0, "disk_free": 3096191610880}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+8329723aaac38ff414ab1f0c1b619c9d5a5341c1a7fd06e69d48236562be849c  research/phase-eleven/unit-distance/verify-reduced-terminal-distances.py
+ec96c3a0a527cbe0ee184fc6b1e7b9b6654f363f0ebb485ba36595beedaa6b52  G440.k21
+4f3b3a55ea559825ddcae760e56bb6ed69889ed2cd86e3596931a6bd3372a379  G442.k21
+58a45c4e653ff63e0218e1dec988e0a532905969dda3fc7bf84a3c83874a3848  G449.k21
+Exact terminal displacements: 17,514 over 21 squared distances.
+Verified unequal colouring for 17,236 double-new endpoint pairs.
+Old and new endpoints: 119,699 adjacent attachment checks and 10,482 independent-attachment endpoint pairs.
+Verified all 1,174 old endpoint pairs with every relevant adjacent or nonadjacent attachment.
+Finished in 7.19s.
+peak_bytes 197668864
