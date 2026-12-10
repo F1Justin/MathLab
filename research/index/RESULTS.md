@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 797 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 798 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6671,3 +6671,13 @@ If modulus 243 is ineffective in a distinct odd cover with no multiple of 45 and
 exact-restricted-root-envelope-exhaustion
 
 [原文](../phase-eleven/erdos-selfridge/no45-eight-group-deep-seven.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ERDOS-SELFRIDGE-NO45-NO243-DEEP-SEVEN-POSITION
+
+If modulus 243 is ineffective at the eight-group boundary, 63, 175, and 525 are all genuine moduli. The last two share the quinary root digit of 25 and 75, avoid both second-digit bans, and 525 is in the long ternary branch. The five forced congruence classes each have a private point.
+
+exact-root-position-replay-and-private-point-deletion
+
+[原文](../phase-eleven/erdos-selfridge/no45-eight-group-deep-seven-position.md)
