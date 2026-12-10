@@ -1,0 +1,61 @@
+{
+  "kind": "guarded_run_stdout_summary",
+  "date": "2026-12-10",
+  "host": "kanako",
+  "work_directory": "/data/mathlab-glz-four.2JxqvJ",
+  "systemd_unit": "mathlab-phase-nine.service",
+  "command": [
+    "python3",
+    "-B",
+    "run_on_kanako.py",
+    "--work",
+    "/data/mathlab-glz-four.2JxqvJ",
+    "--",
+    "timeout",
+    "135s",
+    "python3",
+    "-B",
+    "mathlab-glz-four.py",
+    "--maximum",
+    "54",
+    "--seconds",
+    "95"
+  ],
+  "source_sha256": {
+    "mathlab-glz-four.py (published as verify_four_deletions.py)": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
+    "verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec"
+  },
+  "before": {
+    "available_bytes": 15562813440,
+    "swap_free_bytes": 61440,
+    "memory_stall_10s": 0.0,
+    "disk_free_bytes": 3105548279808
+  },
+  "enforced": {
+    "memory.max": "2147483648",
+    "memory.high": "1610612736",
+    "memory.swap.max": "0",
+    "cpu.max": "100000 100000",
+    "pids.max": "32"
+  },
+  "exit_code": 0,
+  "peak_bytes": 31408128,
+  "elapsed_seconds_reported_at_last_row": 102.79,
+  "four_deletion_aggregate_comparison_k_inclusive": [5, 47],
+  "four_deletion_extrema_strict_interlacing_k_inclusive": [5, 30],
+  "first_incompatible_extrema": {
+    "k": 31,
+    "cut": "-1473/64",
+    "roots_left_earliest": 4,
+    "roots_left_latest": 6
+  },
+  "verbatim_selected_lines": [
+    "k=5: Ma–Wang sufficient comparison certified (0.03s)",
+    "k=30: Ma–Wang sufficient comparison certified (6.97s)",
+    "four-deletion incompatible k=31, cut -1473/64, root counts (4, 6)",
+    "k=31: Ma–Wang sufficient comparison certified (11.06s)",
+    "k=46: Ma–Wang sufficient comparison certified (88.47s)",
+    "k=47: Ma–Wang sufficient comparison certified (102.79s)",
+    "peak_bytes 31408128"
+  ]
+}

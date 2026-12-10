@@ -4,4 +4,6 @@
 
 加强后的提升范围为 $N<(26m-10)/9$。整个反射七边形模另有显式严格向量 $19/5$ 染色，给每个有限候选补图的 Lovász $\vartheta$ 同一个上界。[加强提升证明](second-layer-transfer.md) · [向量染色证书](strict-vector-colouring.md)
 
+六色候选在每个三角纤维方向的交互图都必须含平均度至少 $21/4$ 的子图。[纤维密度定理](fibre-density.md)
+
 [逐项结果](verification/results.jsonl) · [整数局部证书](verification/unit-distance-exact.log)

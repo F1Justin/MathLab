@@ -31,7 +31,31 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "92dc500b7d970dfb18d8a5df703e194ea79e30fa68f4316604e9be90d7e16342",
-    "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec"
-  }
+    "research/phase-eleven/gessel-lin-zeng/README.md": "fffcb9b5c475f9a97ef77fa83287e246d8383b37511dc9ad69771f5933b8f9d8",
+    "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
+    "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
+    "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
+    "research/phase-eleven/gessel-lin-zeng/four-deletion-explicit-weights.md": "fe75d130c9f1ba544413120b5d7d3550509bca06a8bf9e2367b7127ce0d288b1"
+  },
+  "subsequent_scope": [
+    {
+      "base_commit": "a3f8cf18e9144733d372549d4cbe32a4c9bf5ebf",
+      "scope": "Ma–Wang four-deletion sufficient comparison through k=47 and first failure of arbitrary nonnegative weights.",
+      "tested_rows": [
+        5,
+        47
+      ],
+      "first_four_deletion_weighted_failure": 31,
+      "rational_cutpoint": "-1473/64",
+      "counts_below_cutpoint": [
+        4,
+        6
+      ],
+      "replay_receipt": "four-deletions-run.json",
+      "explicit_weights": [
+        900,
+        1400
+      ]
+    }
+  ]
 }

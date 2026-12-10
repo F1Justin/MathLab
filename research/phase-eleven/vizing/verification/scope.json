@@ -5,6 +5,15 @@
   "proof_validation": "Analytic proof and independent proof reading of the representative repair and addition/deletion arguments.",
   "source_dependencies": {
     "research/phase-eleven/vizing/clone-product.md": "fe0fd289c16f8d27b96ebd89c48e40103a41698067222b9e81252d881028bacd",
-    "research/phase-three/vizing.md": "67ffeaeb03204fa6026424f7b2d8a8673c0249d7ddc2f80f4adbe0b64e476832"
-  }
+    "research/phase-three/vizing.md": "67ffeaeb03204fa6026424f7b2d8a8673c0249d7ddc2f80f4adbe0b64e476832",
+    "research/phase-eleven/vizing/clone-multiplicity-regions.md": "c7041ea28cc77d1333d729fe2eb027ddfe7afa1e903685bc4053cb1951aac7e2"
+  },
+  "subsequent_scope": [
+    {
+      "base_commit": "a3f8cf18e9144733d372549d4cbe32a4c9bf5ebf",
+      "scope": "Arbitrary positive integer multiplicities of the independent non-isolated cloning types.",
+      "truncation": "M+1, where M=|P||Q|+max(|P|,|Q|)",
+      "proof_validation": "Template compression checked by adjacency type. Exact enumeration of products of two stars with one to four leaves checks the sharpness family."
+    }
+  ]
 }

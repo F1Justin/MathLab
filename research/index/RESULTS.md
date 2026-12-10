@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 442 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 448 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -3677,3 +3677,59 @@ Ma–Wang 的四删等权充分比较在 k=10 成立，把左端等权和替换�
 对一个显式的模六角色在二面体群下平均，两个步方向轨道的平均余弦同为 −5/14。
 
 [原文](../phase-eleven/unit-distance/strict-vector-colouring.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-FOUR-DELETION-EQUAL-WEIGHT-THROUGH-47
+
+对每个 5≤k≤47，Ma–Wang 四删充分比较 D₍₃ₖ₋₇₎Aₖ₋₁,₄≺Aₖ₋₂,₀ 成立，故等权四删多项式有 2k−5 个简单负根。
+
+在 Kanako 对每一行验证整数负余式序列，再用已知三删交错和插入算子。
+
+[原文](../phase-eleven/gessel-lin-zeng/four-deletions.md)
+
+### ML-GLZ-FOUR-DELETION-FIRST-WEIGHTED-FAILURE-31
+
+四删族任意非零非负加权的实根性第一次在 k=31 失效。该行的首尾删法在有理切点 −1473/64 左侧分别有 4、6 个根，因而某个正权重组合出现非实根。
+
+精确验证此前各行的极端交错，结合根序单调性和两个端点的 Sturm 根计数，用任意实根变形的根数连续性推出矛盾。
+
+[原文](../phase-eleven/gessel-lin-zeng/four-deletions.md)
+
+### ML-GLZ-FOUR-DELETION-WEIGHTS-900-1400
+
+在 k=31 的首尾四删多项式 f,g 中，f+900g 与 f+1400g 各有 55 个简单负根和一对简单共轭非实根。
+
+每个组合的次数为 57，整数 Sturm 变号数为 (56,1)，且余式序列终于非零常数。
+
+[原文](../phase-eleven/gessel-lin-zeng/four-deletion-explicit-weights.md)
+
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-HEPTAGON-FIBRE-DENSITY-21-OVER-4
+
+反射七边形模中任一有限非五染单位距离图在每个三角纤维方向的交互图均含平均度至少 21/4、最小度至少五的子图。m≥10 且 5∣m 的标量商亦然。
+
+逐向整数验证平衡三角的几何，再由对应染色的块刻画及 1/8 放电计算。每个度恰为五的连通分量对总度下界多贡献 3/8。
+
+[原文](../phase-eleven/unit-distance/fibre-density.md)
+
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-CLONE-MULTIPLICITY-FINITE-AFFINE-FORMULA
+
+从任意两个固定因子复制由非孤立点组成的独立点集，把各复制数截在 M+1，M=|P||Q|+max(|P|,|Q|)，保留图上的有限模板就能精确给出全直积支配数。固定小复制数后，其余参数上的公式是有限个非降仿射函数的最小值。
+
+用加权矩形下界将大复制类中参与已选复制点对的点数压在 |P||Q|，再保留混合支配见证并重复最便宜的普通复制点。
+
+[原文](../phase-eleven/vizing/clone-multiplicity-regions.md)
+
+### ML-VIZING-CLONE-RECTANGLE-SHARP-CORE-GAP
+
+对每对正核心大小 p,q，加权复制矩形值与全笛卡尔积支配数的上界差 pq 可取等，且同一对基础因子的全部异质正整数复制数都取等。
+
+两个星图的乘积支配数等于 1 加较小的叶子数。取两组不交星图并使用支配数与矩形值的可加性。
+
+[原文](../phase-eleven/vizing/clone-multiplicity-regions.md)
