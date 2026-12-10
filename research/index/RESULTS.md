@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 580 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 581 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4589,3 +4589,13 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 已有第二列高 86 定理配合 63,644 个真实正 Jacobi 节点的精确隔离与 4,019,785,984 组高度对的整数下界。最小认证余量 7,280,880/2^38。
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/finite-all-angular.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ERDOS-SELF-PENTA-RICH-NO15-104
+
+假定奇数互异覆盖中无 15 的倍数，则至少 104 个模数同时满足 5∣m、ω(m)≥3、P⁺(m)≤10^7、m≤10^66，其中至少 35 个模数的五进指数恰为一。
+
+联合扭曲的条件化比较分开复制权重与固定五进权重，以精确整数上界估计各窗损失，再用单模数质量排序。
+
+[原文](../phase-eleven/erdos-selfridge/five-mixed-support.md)

@@ -1,0 +1,18 @@
+kanako_before {"available": 14828068864, "swap_free": 1290240, "memory_stall_10s": 0.0, "disk_free": 3096441413632}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+c98a5dfe79bfe4044a431c1a138dd68bc308912b7fa8426ab6e870bfc0c51123  verify_five_mixed_support.py
+T5 = 1 loss <= 1093549371 / 10^9
+T5 = 2 loss <= 1649824967 / 10^9
+T5 = 3 loss <= 2328677296 / 10^9
+T5 = 4 loss <= 3059051627 / 10^9
+T5 = 5 loss <= 3859645710 / 10^9
+T5 = 6 loss <= 4679739797 / 10^9
+T5 = 7 loss <= 5547584524 / 10^9
+T5 = 8 loss <= 6434924623 / 10^9
+restricted loss <= 872202824 / 10^9
+restricted loss for exact exponent one <= 923571701 / 10^9
+P+ <= 10000 size exponent None at least 32 positive margin >= 931528 / 10^9 ; exact exponent one at least 5 positive margin >= 419437 / 10^9
+P+ <= 100000 size exponent None at least 97 positive margin >= 488663 / 10^9 ; exact exponent one at least 32 positive margin >= 412307 / 10^9
+P+ <= 10000000 size exponent 54 at least 100 positive margin >= 193479 / 10^9 ; exact exponent one at least 33 positive margin >= 614344 / 10^9
+P+ <= 10000000 size exponent 66 at least 104 positive margin >= 122928 / 10^9 ; exact exponent one at least 35 positive margin >= 425802 / 10^9
+peak_bytes 51916800

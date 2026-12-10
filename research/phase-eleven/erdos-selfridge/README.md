@@ -121,3 +121,5 @@ D-np^{a-1},\qquad n(p-1)p^{a-e-1}\ (1\le e<a),\qquad n\ (e=a).
 不设最小公倍数上限时，至少九个模数须被 5 整除，至少三个须被 9 整除。另至少有十三个不同模数各含至少四种素因子，且其最大素因子均不超过 $10^9$。[含 5 的模数](nine-multiples-of-five.md) · [含 9 的模数](sibling-fibres.md) · [多素因子模数](smooth-support.md)
 
 若恰有三个模数被 9 整除，则其余因子的最小公倍数只剩 347 个必要候选，三个模数均不超过 23,751。[九倍模数的有限范围](three-multiples-of-nine.md)
+
+在无十五倍模数的分支，至少 104 个模数含因子 5 和至少两种其他素因子，最大素因子不超过 \(10^7\) 且模数不超过 \(10^{66}\)。同一窗口中至少 35 个模数的五进指数恰为一。 [证明与四个窗口](five-mixed-support.md) · [精确计算回执](verification/odd-cover-five-mixed-support-kanako.log)

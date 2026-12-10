@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "e2c236e6fd0e16ba1e89f1315fbc8aa4c0c630278596f11f651425b1f98844f8",
+    "research/phase-eleven/erdos-selfridge/README.md": "756cb500e3bd4263f9eadffcae66db854273921ad330eb0528724cd245bc57e0",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -72,7 +72,10 @@
     "research/phase-eleven/erdos-selfridge/five-fibre-depth-fourteen.md": "742f2c092b7bd0fe82ecd46a794cce1f80816b31425e3aebd6b2172ac6bd334b",
     "research/phase-eleven/erdos-selfridge/verification/odd-cover-mixed-fifteen.log": "ad71439047692f0a7c6ce784ad04d135ac6237533d3c09023fc5a054362bf4c9",
     "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-groups-ten.log": "c841794d8dd8422496f7a9b1d4062e9cc4ed11c8d574cf6abe5c360dc604dc14",
-    "research/phase-eleven/erdos-selfridge/verification/odd-cover-advanced-kanako.log": "fbed0a78971df09357cc57d646d3025973de0a946269403ed90d0cdfd6ee24f0"
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-advanced-kanako.log": "fbed0a78971df09357cc57d646d3025973de0a946269403ed90d0cdfd6ee24f0",
+    "research/phase-eleven/erdos-selfridge/five-mixed-support.md": "c99cbfff56512ab2e612640a5a151f9b62cde13e5413cd1e8a5821963c63f1e0",
+    "research/phase-eleven/erdos-selfridge/verify_five_mixed_support.py": "c98a5dfe79bfe4044a431c1a138dd68bc308912b7fa8426ab6e870bfc0c51123",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-mixed-support-kanako.log": "2d29b275c3555c4f1ac541555b1df6666bc6bf6998f2d157f4ea4fa52af89190"
   },
   "subsequent_scope": [
     {
@@ -249,6 +252,40 @@
         "folded_pairs": 19
       },
       "height_four_exact_loss_upper_bound": "993582350/1000000000"
+    },
+    {
+      "base_commit": "64cbc41a67461bf2766fbe52911b4d2f7a86b0cc",
+      "scope": "Four lower bounds on the number of five-multiples with at least three distinct prime factors when no modulus is a multiple of fifteen, including separate counts of exact exponent one.",
+      "windows": [
+        [
+          10000,
+          null,
+          32,
+          5
+        ],
+        [
+          100000,
+          null,
+          97,
+          32
+        ],
+        [
+          10000000,
+          54,
+          100,
+          33
+        ],
+        [
+          10000000,
+          66,
+          104,
+          35
+        ]
+      ],
+      "loss_upper_bound": "872202824/1000000000",
+      "exact_five_exponent_one_loss_upper_bound": "923571701/1000000000",
+      "machine": "Kanako serial guard",
+      "replay": "odd-cover-five-mixed-support-kanako.log"
     }
   ]
 }
