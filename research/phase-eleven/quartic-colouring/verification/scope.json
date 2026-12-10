@@ -20,7 +20,8 @@
   "source_dependencies": {
     "research/phase-eleven/quartic-colouring/cayley/sharp-five-form-quadratic-pencils.md": "01132603fe5a79881b7335c507483ceb56b364023cf29669c8f38404eb4b0ad5",
     "research/phase-eleven/quartic-colouring/cayley/higher-differences.md": "b238c930b9248ccf8fbeb182a0950f1c05f3efe6f4e12786117b4020e652977a",
-    "research/phase-eleven/quartic-colouring/verification/check-maximal-norm-differences.py": "33cd3b23d9cc786c2a02d6236e0199589d099127dfd73f4f57fc2a3fd3bb513e"
+    "research/phase-eleven/quartic-colouring/verification/check-maximal-norm-differences.py": "33cd3b23d9cc786c2a02d6236e0199589d099127dfd73f4f57fc2a3fd3bb513e",
+    "research/phase-eleven/quartic-colouring/cayley/translation-primitives-and-maximal-norms.md": "04c68132b3166fce996b7ceb3a3b00e67a8e6413faa690f3136d1e6c3ff0979b"
   },
   "subsequent_scope": [
     {
@@ -38,6 +39,12 @@
       "base_commit": "99e11260b991c8b67ca380396679984983fef5b1",
       "claim": "The exact minimal degree for simultaneous translation primitives, a sharp finite-field identity test in codimension r, and a classification of realizable directions for maximal-rank affine norm differences in every extension degree.",
       "verification": "Self-contained Artin–Schreier basis and leading homogeneous ideal proofs. Independent norm orbit enumeration over base fields of sizes 2, 3, 4, and 5 includes extension degrees beyond the total-degree shortcut.",
+      "status": "proved"
+    },
+    {
+      "base_commit": "ef6203e7ddec5ee8b3230ac7c7724add8fec7ba6",
+      "claim": "All-rank direction classification of affine-linear quartic norm differences over every finite field, plus sharp maximal ranks in degrees p and p+1 in the specified odd characteristics.",
+      "verification": "Quadratic intermediate-field norm in characteristic two, trace-form discriminant in characteristic three, and trace and Witt reductions in adjacent degrees. Independent enumeration checks every normalized line over F3, F4, and F8.",
       "status": "proved"
     }
   ]

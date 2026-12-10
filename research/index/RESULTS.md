@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 793 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 795 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6633,3 +6633,21 @@ There exist 66 true five-coloured induced subgraphs of the 7,119-vertex geometri
 exact-geometry-induced-colour-witnesses-and-complete-pair-check
 
 [原文](../phase-eleven/unit-distance/five-shortest-cover.md)
+
+## [四次 Cayley 染色与全秩高度证书](../phase-eleven/quartic-colouring/README.md)
+
+### ML-CAYLEY-ALL-RANK-AFFINE-QUARTIC-NORM
+
+Affine-linear quartic norms admit a complete nonkernel step classification over every finite base field. The maximal possible rank is two in characteristic two with q>2, one in characteristic three, and three over F2 or characteristic at least seven. Characteristic five admits no nonkernel step.
+
+intermediate-field-trace-and-trace-form-square-class
+
+[原文](../phase-eleven/quartic-colouring/cayley/affine-quartic-norm-differences.md)
+
+### ML-CAYLEY-TRACE-QUADRATIC-ADJACENT-NORM-RANKS
+
+In degree p for odd characteristic p and in degree p+1 for p at least five, affine-linear norms realizable as a difference along a nonkernel step have sharp maximal ranks p-2 and (p-1)/2, respectively, attained by trace-zero affine subspaces and Witt-maximal isotropic subspaces.
+
+trace-vanishing-and-Witt-index
+
+[原文](../phase-eleven/quartic-colouring/cayley/affine-quartic-norm-differences.md)
