@@ -227,7 +227,8 @@
     "research/phase-eleven/full-height-columns/verification/penultimate-nine-ten-kanako.log": "1b9b0732a509af6b411c38299575abea607c2d884e60e382f50970740f16fa7d",
     "research/phase-eleven/full-height-columns/schubert/double-near-full-with-short-columns.md": "fa621e72ecb76f0498efdba42acce493c5b87c6531abb54d4f13e49fae81326d",
     "research/phase-eleven/full-height-columns/schubert/check_double_near_full_short_masks.py": "0d5bf8beff3f287a45566273d9547b0491bd8abd7e5b763b8b312e6828154c9b",
-    "research/phase-eleven/full-height-columns/verification/double-near-full-short-masks-kanako.log": "856453b5c154385b0dbe8496eed5aacf198b40e0c0068f87761dd1d2f2c3e44d"
+    "research/phase-eleven/full-height-columns/verification/double-near-full-short-masks-kanako.log": "856453b5c154385b0dbe8496eed5aacf198b40e0c0068f87761dd1d2f2c3e44d",
+    "research/phase-eleven/full-height-columns/schubert/penultimate-edge-polynomial.md": "5b5e3cc9b3b992d976d622d40aee6999a9be4a8c8c2087eea723c6e966ba1ab5"
   },
   "subsequent_scope": [
     {
@@ -307,6 +308,11 @@
       "base_commit": "f0f02f825bcf0887083e653016f8651a824e2c50",
       "decision": "全秩近满双列和任意高一/二列的加权实根性成立。",
       "proof_status": "解析归约与精确 Bernstein 证书，Kanako 守卫退出 0。"
+    },
+    {
+      "base_commit": "a4ebd005d04f22e7da8d3a9dcf3936ae5d8a5009",
+      "decision": "固定选列规模的极限多项式与比较根差成立。",
+      "proof_status": "Jacobi 节点极限、Bessel 矩 Wronskian 恒等式及交错尾解析证明。"
     }
   ]
 }

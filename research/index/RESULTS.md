@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 740 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 741 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6109,3 +6109,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 分段根匹配与首层素数覆盖的多计数扣减，四种反设均产生严格质量亏空。
 
 [原文](../phase-eleven/erdos-selfridge/no45-seven-group-shallow-anchors.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-EDGE-POLYNOMIAL
+
+固定倒数第二行选列规模的节点多项式边缘极限有显式 Bessel 截断闭式；随选列规模增大，其每个固定 Bessel 根附近的简单根具有可显式给出的交替位移和二阶相对误差。
+
+在真实节点求 Jacobi–Bessel 极限，经局部插值确定整体极限多项式，用 Bessel 矩和 Wronskian 化为截断闭式。
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-edge-polynomial.md)
