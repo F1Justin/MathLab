@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 747 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 748 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6179,3 +6179,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 精确正时刻层展开、真节点九层前缀的统一 Bernstein 正性与下降阶乘尾吸收。
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-half-selection.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-THIRD-SELECTION
+
+倒数第二行高度的指定选列集只要有至少 ceil((n−2)/3) 列，剥离贡献即在所有秩严格交错空板。配合 m≤10，秩 35 以内的两种最高列可不限列数加权混排。
+
+精确带符号层、下降阶乘吸收总变差、固定 Bernstein 前缀。
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-third-selection.md)

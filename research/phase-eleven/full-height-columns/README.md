@@ -51,3 +51,5 @@
 写 \(N=n-2\)。新的显式全节点条件是 \(m^3\ge8\,000\,000N^2\)。借助角向衰减，固定选列比例下有效秩阈值对比例倒数的依赖由五次降为三次。 [立方有效秩界](schubert/penultimate-effective-density-angle.md)
 
 倒数第二行高度的指定选列只要达到一半，就在所有秩严格交错空板。配合至多十列的闭合，\(n\le24\) 时满高与倒数第二行高度可不限列数混用，并允许任意非负选列集权。 [半数全秩定理](schubert/penultimate-half-selection.md)
+
+指定倒数第二行高度的列达到三分之一时，剥离 gamma 在所有秩严格交错空板。配合已证的小规模，\(n\le35\) 时满高与倒数第二行高度可不限列数混用，允许任意非负选列集权。 [三分之一全秩定理](schubert/penultimate-third-selection.md)
