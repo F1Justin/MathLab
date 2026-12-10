@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "4e98fd5e0e91ab691212b213c0cc056da9d296bfa13b6a52f0e45e6eedc44ca5",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "74b7ed47ba4e5bef67c8edf42333bfe9f4b950d6a3038a62f12181f0ba53d3ca",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -62,7 +62,8 @@
     "research/phase-eleven/gessel-lin-zeng/fixed-deletion-adjacent-interlacing.md": "ad3731851e7d2f3520bf34118b5d4f9e341342b8f4243da92cf9a65bc7319e24",
     "research/phase-eleven/gessel-lin-zeng/growing-deletion-interlacing.md": "1571eda573ff71fa8f7d3483f833504b3de84537c5e59940eba0ccac4d840321",
     "research/phase-eleven/gessel-lin-zeng/logarithmic-deletions-left-roots.md": "03ae46abdf529307953b67c4a0bae9e43fe4a015f18a4e11e3ddf1c044cc7fcb",
-    "research/phase-eleven/gessel-lin-zeng/all-columns-theta-interlacing.md": "ed28fabc90bb742d67a9d08acac9e38aa4d7ff1b60c46ebd037fe34554975d83"
+    "research/phase-eleven/gessel-lin-zeng/all-columns-theta-interlacing.md": "ed28fabc90bb742d67a9d08acac9e38aa4d7ff1b60c46ebd037fe34554975d83",
+    "research/phase-eleven/gessel-lin-zeng/interior-deletion-saddle.md": "57e983908d88e4e7984608b59616bde1a466ca5cee102474fbb2539e4f17bb97"
   },
   "subsequent_scope": [
     {
@@ -196,6 +197,12 @@
       "deletions": "all 0 <= i <= k with a common rank threshold for fixed D > pi^2",
       "roots": "rightmost 1+floor(sqrt((2k-i)log(k)/D)) roots and adjacent column interlacing gaps",
       "method": "finite-population geometric tilt, Jacobi triple product and adjacent coefficient cancellation"
+    },
+    {
+      "base_commit": "b511589ca9feb9860e4af5ad6d4e5ef09077c82f",
+      "deletions": "i/k in any compact subinterval of (0,sqrt(3)-1)",
+      "roots": "Theta(k) simple negative roots and adjacent-column strict interlacing on a fixed negative interval",
+      "method": "exact two-wave Laplace density, beta coefficient transfer, and conjugate marking saddles"
     }
   ]
 }

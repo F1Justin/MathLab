@@ -154,3 +154,5 @@ python3 -B verify.py
 固定任意 \(A>0\)，在 \(0\le i\le A\log k\) 的对数删除尺度，固定第 \(j\) 个左端根满足 \(x_{k,i,j}/k^2=-1/[j(j+i/\log k)]+O(1/\log k)\)。相邻列的同序根差主项为 \(k^2/[j(j+i/\log k)^2\log k]\)，给出左端逐隙严格交错及精确常数。 [定理与证明](logarithmic-deletions-left-roots.md)
 
 固定任意 \(D>\pi^2\)，充分大秩时，全部等权列 \(0\le i\le k\) 最靠近原点的 \(J_i+1\) 个根为简单负根，其中 \(J_i=\lfloor\sqrt{(2k-i)\log k/D}\rfloor\)。每对相邻列在前 \(J_i\) 个根间隙严格交错。达到平方根尺度后，相邻列同序根差的主项为 \(|g_{i,j}|/j\)。 [统一右端定理](all-columns-theta-interlacing.md)
+
+删除比例 \(i/k\) 落在 \((0,\sqrt3-1)\) 的任意固定闭子区间时，存在一个与秩无关的固定负实区间。每列在该区间内有线性量级的简单负根，邻列逐间隙严格交错。证明由两个精确 Laplace 波、时间系数的 Beta 转移和共轭标记鞍给出相位。 [线性删除比例定理](interior-deletion-saddle.md)
