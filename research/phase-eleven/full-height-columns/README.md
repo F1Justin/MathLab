@@ -47,3 +47,5 @@
 两列高度各取 \(n-2,n-1\) 中的正值时，可再混用任意数量的高一与高二短列。任意非负指定选列集权下，整个 Schubert \(Z\) 有满秩个简单负根。闭合所需的六个物理短列节点符号已用精确 Bernstein 系数复算。 [近满双列与任意短列](schubert/double-near-full-with-short-columns.md)
 
 固定倒数第二行选列规模时，真实 Jacobi 节点多项式的边缘极限给出一个显式 Bessel 截断多项式。其任一固定 Bessel 根邻域内有唯一简单根，根差具有精确首项常数、交替符号和二阶相对误差。 [边缘闭式与根差](schubert/penultimate-edge-polynomial.md)
+
+写 \(N=n-2\)。新的显式全节点条件是 \(m^3\ge8\,000\,000N^2\)。借助角向衰减，固定选列比例下有效秩阈值对比例倒数的依赖由五次降为三次。 [立方有效秩界](schubert/penultimate-effective-density-angle.md)

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 741 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 742 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6119,3 +6119,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 在真实节点求 Jacobi–Bessel 极限，经局部插值确定整体极限多项式，用 Bessel 矩和 Wronskian 化为截断闭式。
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-edge-polynomial.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-ANGLE-CUBIC-DENSITY
+
+当 m³≥8,000,000(n−2)² 时，任一 m 个倒数第二行高度指定选列的 gamma 贡献除以 y 严格交错空板。固定比例 δ 时，显式秩阈值至多 2+⌈8,000,000δ⁻³⌉。
+
+带角向衰减的二项耦合、自由和正下界、既有回返尾估计。
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-effective-density-angle.md)
