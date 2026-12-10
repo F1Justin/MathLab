@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 640 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 643 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5159,3 +5159,29 @@ The mod-three reduction of the heptagon unit directions is the norm-one Cayley g
 证明稿与精确证书
 
 [原文](../phase-eleven/cayley/ternary-rank-three.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-FINITE-ABELIAN-CAYLEY-PLANE-CLASSIFICATION
+
+For a finite abelian group with a symmetric loopless connection set, the entire Cayley graph is a planar unit-distance graph exactly when its distinct signed generator directions give a direct product of cyclic subgroups. Every such graph has a faithful algebraic-coordinate realization and chromatic number at most three.
+
+解析充要条件与显式构造
+
+[原文](../phase-eleven/unit-distance/finite-abelian-cayley-embeddings.md)
+
+### ML-UNIT-EXACT-36-POINT-AUGMENTATION-TRAJECTORIES
+
+An ordinary and an equal-terminal trajectory each extend the 1693-point amalgam to 1729 points and retain a verified proper five-colouring at every computed prefix. In every re-solved step the new point sees all five colours of the preceding witness; the equal-terminal final graph has 10506 true unit edges.
+
+可重放坐标与逐边证书
+
+[原文](../phase-eleven/unit-distance/augmentation-trajectories.md)
+
+### ML-UNIT-DISCONNECTED-825-BASE-COLOURS
+
+An independently verified 825-colouring bank reduces the old-terminal equality gaps on disconnected triples to 79775 independent triples and 2657 edge-plus-isolate triples counted with terminal pairs. A shared solver batch adds 23 distinct verified base projections.
+
+无求解器复算
+
+[原文](../phase-eleven/unit-distance/shared-terminal-witnesses.md)

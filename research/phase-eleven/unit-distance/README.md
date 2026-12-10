@@ -49,3 +49,5 @@
 在 1693 点拼接底图的任意三个连通新增模点中，两个旧端点相距二时，两种颜色关系均可实现。用 802 份逐边核验的底图五染，完成 186587 条路径、8460 个三角形和 237 对旧端点的无求解器复算。 [证明](connected-triple-terminals.md) · [Kanako 回执](verification/connected-triple-terminals-kanako.log)
 
 断开的三点扩张也已闭合旧端点异色。结合连通分支和删点归约，在这个 1693 点底图的任意至多三点局部扩张中，两旧端点相距二就总有使两者异色的五染。断开构型的同色关系仍有待判定的组合。 [证明](disconnected-triple-terminals.md) · [纯证书复算](verification/disconnected-unequal-kanako.log)
+
+有限阿贝尔 Cayley 图能单射保持全部单位边，恰当且仅当各反向步对应的循环子群构成直积。每种可实现的图都有忠实代数坐标，色数至多三。另归档两条各新增 36 点的精确五染轨迹及 23 份新增同色底模。 [几何分类](finite-abelian-cayley-embeddings.md) · [扩张轨迹](augmentation-trajectories.md) · [共享底模](shared-terminal-witnesses.md)
