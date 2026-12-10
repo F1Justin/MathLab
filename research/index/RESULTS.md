@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 774 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 775 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6449,3 +6449,13 @@ N=n−2，任意选列规模 m≥32，实际正节点只要 sqrt(1−x²)≤m/(1
 低／高旧度星心分支精确枚举，新增图的全部真单位边有一致底图五染。
 
 [原文](../phase-eleven/unit-distance/five-point-mixed-four-neighbours-closure.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNITDIST-FIVE-MIXED-ALL-TWO-SHARED-STAR-CENTRES
+
+五点扩张的新增图连通、最大度三并含旧度至多三点时，若按三旧接触优先选定的代表三星心之非邻点接两片星叶，则由 1693 底图扩张仍恰需五色。
+
+第五坐标由两个单位圆交点唯一确定，高旧度分支 576841 构型全部有补色。
+
+[原文](../phase-eleven/unit-distance/five-point-mixed-two-shared-closure.md)

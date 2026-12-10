@@ -1,0 +1,1 @@
+{"bank": 984, "candidate_sites": 11832, "center": "at-least-four", "complete": ["two-shared"], "counts": [{"cases": 544714, "mode": "two-shared", "new_edges": 5}, {"cases": 32127, "mode": "two-shared", "new_edges": 6}], "gaps": [], "hubs": 5426, "status": "complete"}
