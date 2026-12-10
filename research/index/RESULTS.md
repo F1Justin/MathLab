@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 685 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 688 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5573,3 +5573,29 @@ Exactly fourteen centers outside M_3 have at least three contacts with the 1693-
 [原文](../phase-eleven/unit-distance/planar-three-point-closure.md)
 
 ## [四次 Cayley 染色与全秩高度证书](../phase-eleven/quartic-colouring/README.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UDG-CRITICAL-FIELD-ESCAPE-7-10
+
+For any conjugation-stable K contained in C, a vertex-minimal non-five-colorable planar unit-distance graph whose K-induced subgraph is five-colorable has at least seven non-K vertices. With six colors the corresponding lower bound is ten.
+
+证明稿
+
+[原文](../phase-eleven/unit-distance/field-escape-degree-bound.md)
+
+### ML-UDG-MINIMUM-ORDER-MINIMUM-DEGREE-3-4
+
+The minimum orders of planar unit-distance graphs of minimum degree at least three and at least four are six and nine. The only six-vertex case at minimum degree three is the triangular prism, and every nine-vertex case at minimum degree four is four-regular.
+
+证明稿
+
+[原文](../phase-eleven/unit-distance/field-escape-degree-bound.md)
+
+### ML-UDG-OUTSIDE-PRISM-COMMON-QUADRATIC-EXTENSION
+
+For a conjugation-stable field K containing sqrt(-3), an exterior unit triangular prism whose vertices each meet two K unit contacts lies in a common quadratic extension. Explicit six- and nine-vertex configurations over K(sqrt(6)) attain the corresponding geometric minimum-degree orders for the heptagonal field.
+
+证明稿
+
+[原文](../phase-eleven/unit-distance/field-escape-degree-bound.md)

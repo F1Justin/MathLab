@@ -202,7 +202,8 @@
     "research/phase-eleven/unit-distance/verification/exterior-triple-colouring.json": "0eddc6d783c4f9a53572e7838a892b3a9011236cb5d4052122c0768aeae0d064",
     "research/phase-eleven/unit-distance/verification/planar-circle-kanako.log": "a603b9201552a672751bb2d316bc81dfcc1eb3f4e27b152ea989235586601bd8",
     "research/phase-eleven/unit-distance/verification/planar-circle-arcs-kanako.log": "fd4e03a04e6e9477466437d83848ac94d139380d18a55c1f06f45d430fabec65",
-    "research/phase-eleven/unit-distance/verification/exterior-triple-colouring-replay-kanako.log": "eb90cc15b8adfc23990ebd0215ac6a93e6317306bca963b2a5caca607e89a0cf"
+    "research/phase-eleven/unit-distance/verification/exterior-triple-colouring-replay-kanako.log": "eb90cc15b8adfc23990ebd0215ac6a93e6317306bca963b2a5caca607e89a0cf",
+    "research/phase-eleven/unit-distance/field-escape-degree-bound.md": "6a0dabd59580b7f4c6ffd72fc0b7a48ac4023e1d95071e8818d7bc6bfb2b8dae"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -630,6 +631,12 @@
       "extensions": "arbitrary plane points, at most three",
       "terminal_pairs": "old endpoints at distance two for at most three; all different old endpoints separable for at most two",
       "verification": "two independently implemented full exterior-circle enumerations and guarded exact edge check"
+    },
+    {
+      "base_commit": "8bd77b42154a1aee46c21f95a625f35fa4f24143",
+      "graph": "arbitrary finite planar unit-distance graph",
+      "field": "any conjugation-stable subfield of C, quadratic-extension refinement when sqrt(-3) belongs to it",
+      "proof": "geometric common-neighbor cap and list coloring"
     }
   ]
 }
