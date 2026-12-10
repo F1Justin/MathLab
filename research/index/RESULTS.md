@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 742 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 743 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6129,3 +6129,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 带角向衰减的二项耦合、自由和正下界、既有回返尾估计。
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-effective-density-angle.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-NONUNIFORM-CYCLE-POWER-CLIQUE-BLOWUP
+
+设 k≥3、d≥1、n=(2d+1)(k−1)+1。C_n^d 的非均匀团扩张允许全搭档的预置行标签规则，恰当且仅当 k 整除 d，或每一个团的大小至少是 k。若 k 不整除 d，每团必须出现全部 k 个标签。
+
+单点遗漏支配集的平衡计数迫使所有团同时单色或全标签，循环 Fourier 分解刻画单色方案的可能性。
+
+[原文](../phase-eleven/vizing/nonuniform-blowups-of-cycle-powers.md)

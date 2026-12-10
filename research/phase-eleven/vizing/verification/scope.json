@@ -23,7 +23,8 @@
     "research/phase-eleven/vizing/heawood-all-partners.md": "27643419bb2d8d8495bac0a21d353338dde070e5b87692f6c2dd6602d972259e",
     "research/phase-eleven/vizing/neighbourhood-edge-cover-projections.md": "8007660d99885e4f57e3b7112c6a6e7c09b60d61fcaa062e3dfa2325a12670f3",
     "research/phase-eleven/vizing/connected-fair-reception-separation.md": "ea45519f38cb41cdc9569dce69dcdfd03d3e64a37a4c17b418627490dd4af87a",
-    "research/phase-eleven/vizing/fixed-row-projections-and-clique-blowups.md": "1780e8c2e5b5e296fe5e7a82a9b6f8f4239324f1f730b4f84f1e6905bcaac229"
+    "research/phase-eleven/vizing/fixed-row-projections-and-clique-blowups.md": "1780e8c2e5b5e296fe5e7a82a9b6f8f4239324f1f730b4f84f1e6905bcaac229",
+    "research/phase-eleven/vizing/nonuniform-blowups-of-cycle-powers.md": "028055c82879637d9627a3ed0852a1909fa24673e51f01eba24261b84b3619ff"
   },
   "subsequent_scope": [
     {
@@ -106,6 +107,11 @@
       "sharp_family": "For all k>=3, C_(3k-2)[K_r] fails the fixed-row label rule for all r<k, while r=k works for every base graph of domination number k.",
       "rank_two": "Any prescribed minimum dominating pair anchors the two projections, with no blow-up.",
       "method": "A two-level star necessity witness, a cyclic near-dominating set incidence count, and a pinned complement cut."
+    },
+    {
+      "base_commit": "354b62a18ff47a2bad0744412aa569efe5322845",
+      "decision": "环幂的所有正团大小和逐列预置标签规则完全分类。",
+      "proof_status": "单点遗漏的总量取等、强连通性、有限循环 Fourier 支撑和显式配色。"
     }
   ]
 }
