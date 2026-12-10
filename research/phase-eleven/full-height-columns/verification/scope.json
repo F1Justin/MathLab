@@ -207,7 +207,8 @@
   "archived_research_path": "research/phase-eighteen",
   "source_dependencies": {
     "research/phase-eleven/full-height-columns/schubert/selected-column-gamma-roots.md": "dc53bc1668bb49f71ca0bf69e6b27c91140f45bde91addd59ac8a5bb1702bedc",
-    "research/phase-eleven/full-height-columns/schubert/full-height-gamma-interlacing.md": "a198ddd00694e278663b963d349b8de9026570e40c649dc301601b47cb8e08cc"
+    "research/phase-eleven/full-height-columns/schubert/full-height-gamma-interlacing.md": "a198ddd00694e278663b963d349b8de9026570e40c649dc301601b47cb8e08cc",
+    "research/phase-eleven/full-height-columns/schubert/full-height-root-monotonicity.md": "7678828c396ca6ea35a4a49c07790afad13436716e493c27f8aa2b5870c4e6dc"
   },
   "subsequent_scope": [
     {
@@ -222,6 +223,12 @@
       "heights": "every column full-height n-1",
       "weights": "arbitrary finite nonnegative weights on selected column sets, empty set weight one",
       "method": "Laguerre root bracketing under Rodrigues differentiation and coordinatewise monotonicity of the Chebyshev coefficient multiplier"
+    },
+    {
+      "base_commit": "03fc420fd5a3c230787390cd62d4b4011fc049ba",
+      "boards": "all ranks n>=2 and arbitrary finite widths, all full-height columns",
+      "weights": "independent nonnegative weights or size totals ordered by two-by-two minors",
+      "proof": "strict Laguerre root movement, Chebyshev multiplier dilation and signed Wronskians"
     }
   ]
 }

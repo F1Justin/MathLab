@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 688 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 690 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5599,3 +5599,21 @@ For a conjugation-stable field K containing sqrt(-3), an exterior unit triangula
 证明稿
 
 [原文](../phase-eleven/unit-distance/field-escape-degree-bound.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-FULL-HEIGHT-SELECTION-ROOT-ORDER
+
+For every fixed rank, the roots of the stripped full-height selected-set gamma contributions strictly increase coordinatewise with selection size, one per common consecutive empty-board gap.
+
+证明稿
+
+[原文](../phase-eleven/full-height-columns/schubert/full-height-root-monotonicity.md)
+
+### ML-SCHUBERT-FULL-HEIGHT-COLUMN-WEIGHT-ROOT-MOTION
+
+For arbitrary full-height Schubert board widths and ranks at least two, each gamma root has positive derivative in any independent finite nonnegative column weight, with the right derivative at zero. Both reciprocal branches of noncentral Z roots move away from -1. The comparison extends to distinct selection-size weight sequences ordered by all two-by-two minors.
+
+证明稿
+
+[原文](../phase-eleven/full-height-columns/schubert/full-height-root-monotonicity.md)
