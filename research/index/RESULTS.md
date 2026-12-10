@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 761 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 762 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6317,3 +6317,13 @@ N=n−2，任意选列规模 m≥32，实际正节点只要 sqrt(1−x²)≤m/(1
 带符号反向转移的正下降阶乘矩夹逼，真节点反向值的 Newton 差和精确二项卷积。
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-outer-node-moments.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-FIFTH-SELECTION
+
+任意秩中，指定倒数第二行高度的选列规模达到 ceil((n−2)/5)，剥离 gamma 即严格交错空板。连同 m≤10，秩 57 以内两种最高列可不限数量加权混排。
+
+精确带符号层的角向权总变差和五块固定 Bernstein 前缀证书。
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-fifth-selection.md)

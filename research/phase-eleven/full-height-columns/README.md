@@ -61,3 +61,5 @@
 任意多满高列与高一、高二短列混用时，只要指定选列中的满高列数达到 \(\lceil(n-2)/2\rceil\)，所有物理短列组的剥离 gamma 在任意秩严格交错空板。另在 \(n\le15\) 对所有选列规模闭合。 [稠密满高与两种短列](schubert/full-height-dense-short-masks.md)
 
 任意 \(m\ge32\) 个倒数第二行高列，在实际空板节点 \(\sqrt{1-x^2}\le m/(18N)\) 上有严格向外符号。\(m\ge72\) 即覆盖首节点，允许选列比例趋零。 [外端节点矩定理](schubert/penultimate-outer-node-moments.md)
+
+任意秩，选中的倒数第二行高列达到 \(\lceil(n-2)/5\rceil\) 即严格交错空板。配合至多十列的结果，\(n\le57\) 的两种最高列可不限数量地加权混排。 [五分之一选列](schubert/penultimate-fifth-selection.md)

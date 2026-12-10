@@ -240,7 +240,9 @@
     "research/phase-eleven/full-height-columns/schubert/check_penultimate_quarter_selection.py": "fe151b506264388a8fd2bea69f11444a47b9cb40ff03de0aab629b73612ab90c",
     "research/phase-eleven/full-height-columns/schubert/full-height-dense-short-masks.md": "34899704a55b86406fc9d9806f5102030b0dd756543f67f46980fba6f54a20db",
     "research/phase-eleven/full-height-columns/schubert/check_full_height_dense_short_masks.py": "c4513c7b3ca2cf2a3ff1b7bdad9a42d48a7712921abe37f64ae08f5209f4a0e1",
-    "research/phase-eleven/full-height-columns/schubert/penultimate-outer-node-moments.md": "b6e06e27dbd3c01ee3d68188ff16be1ffdc3a25c558854ea7328afae168eec61"
+    "research/phase-eleven/full-height-columns/schubert/penultimate-outer-node-moments.md": "b6e06e27dbd3c01ee3d68188ff16be1ffdc3a25c558854ea7328afae168eec61",
+    "research/phase-eleven/full-height-columns/schubert/penultimate-fifth-selection.md": "7d3a932d988c1f7eff351a64e76febf9f870fbf76dd0c37e3821c3a7eddb833f",
+    "research/phase-eleven/full-height-columns/schubert/check_penultimate_fifth_selection.py": "5eef1ec52516cc8098b78e34a134db0d500b3b946e81490cc92b86f2385432a0"
   },
   "subsequent_scope": [
     {
@@ -360,6 +362,11 @@
       "base_commit": "0c63f232ee2e2018db2c4d00b9216249a7fa547a",
       "decision": "稀疏规模在显式真实外端节点带严格向外。",
       "proof_status": "带符号概率的正下降阶乘矩、反向 Jacobi Newton 差与显式误差吸收。"
+    },
+    {
+      "base_commit": "092465070c6e49ca5fcdc73d4797006cc99b94b9",
+      "decision": "全秩比例界降到五分之一；低秩无列数限制到 57。",
+      "proof_status": "角向加权变差及五个分块 Bernstein 证书，已独立精确核验。"
     }
   ]
 }
