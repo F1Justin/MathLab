@@ -1,0 +1,2001 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Nzero}{\mathbb N_0}
+\newcommand{\F}{\mathbb F}
+\newcommand{\PP}{\mathcal Q}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\rr}{r}
+\newcommand{\floor}[1]{\lfloor #1\rfloor}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\diam}{diam}
+\DeclareMathOperator{\supp}{supp}
+\setlength{\emergencystretch}{2em}
+\setcounter{tocdepth}{1}
+\raggedbottom
+
+\title{Power-of-two cycles in Petersen covers and sparse graphs}
+\author{MathLab\\\small Chengyi Fang, research sponsor}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Every vertex of an abelian Petersen cover lies on a simple cycle of
+length eight or sixteen. We characterize the adjacent commutation
+patterns on the six rim voltages that force such a cycle somewhere,
+and those that force one through every vertex above a specified root.
+We also prove that minimum degree three and pathwidth at most three
+force a four- or eight-cycle. Additional results concern the cubic
+components of a minimal counterexample, binary suppression and
+enumeration with at most two degree defects, and integer bounds for
+missing nonbacktracking walk lengths.
+\end{abstract}
+\section{Introduction}
+Erd\H{o}s and Gy\'arf\'as ask whether every finite simple graph of
+minimum degree at least three has a simple cycle whose length is a
+power of two \cite{problem}. Liu and Montgomery answered this for
+sufficiently large minimum degree \cite{liu-montgomery}.
+For minimum degree three, Carr's cubic-vertex
+structure \cite{carr} was strengthened by Ducoffe and Dumitru
+\cite{two-defect-suppression:dd}. Olsen's computational and
+nonbacktracking programme supplies further baselines. The sections
+below give results for particular graph classes or conditional
+constraints on counterexamples. In particular the exclusions in the
+Petersen-cover constructions apply to each prescribed finite length cap.
+\tableofcontents
+
+
+\section{Petersen covers and adjacent commutations}
+
+Choose a vertex $o$ of the Petersen graph. Its breadth-first tree $T$ of
+depth two has three branches $b_0,b_1,b_2$. Its six leaves form a cycle
+$q_0q_1\cdots q_5q_0$, with $q_i$ joined to $b_{i\bmod3}$.
+These edges, the three edges incident with $o$, and the six rim edges
+describe the whole graph. Rim indices below are taken modulo 6.
+One can use this presentation at any vertex by vertex transitivity.
+
+In a graph cover, identify the fibre over each vertex with the fibre
+$\Omega$ over $o$ by lifting the unique tree path. Each tree edge then
+preserves the sheet. Write $x_i\in\Sym(\Omega)$ for the permutation
+assigned to $q_iq_{i+1}$ in the forward direction, and use a right action
+so that products are read in traversal order. The reverse edge acts by
+$x_i^{-1}$. Changing the identification at $o$ conjugates all six
+permutations together.
+
+\begin{theorem}\label{petersen-covers:thm}
+If $x_i x_{i+1}=x_{i+1}x_i$ for at least five of the six indices $i$,
+then every vertex over $o$ lies on a simple 8- or 16-cycle.
+\end{theorem}
+
+\begin{lemma}\label{petersen-covers:theta}
+Fix a sheet $t$. If $p=x_i$ and $r=x_{i+1}$ commute and both move $t$,
+then either $tpr=t$ or there is a simple 16-cycle through $(o,t)$.
+\end{lemma}
+\begin{proof}
+There are three internally disjoint paths from $o$ to $q_{i+1}$.
+The tree path $A$ has length 2. The paths $B$ and $C$ go through
+$q_i$ and $q_{i+2}$ respectively and have length 3. Their sheet maps
+are $1,p,r^{-1}$. The abelian group $\langle p,r\rangle$ acts on the
+orbit of $t$ as translations of its quotient by the stabilizer of $t$.
+Use additive coordinates on that quotient with $t=0$. If $tpr\ne t$,
+the three translations $0,u,v$ for $A,B,C$ are pairwise distinct.
+
+Lift $AB^{-1}CA^{-1}BC^{-1}$ from $(o,t)$. The three visits to $o$
+before the return have coordinates $0,-u,v-u$, and the three visits to
+$q_{i+1}$ have coordinates $0,v-u,v$. Each list has distinct entries,
+and the walk returns to its starting sheet. Different base paths have
+disjoint interiors. The two lifts of the same path start, when oriented
+from $o$, at different sheets, so their interiors are disjoint as well.
+The length is $2(2+3+3)=16$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{petersen-covers:thm}]
+Fix $t\in\Omega$, and suppose that $(o,t)$ lies on neither an 8-cycle
+nor a 16-cycle. Call an index fixed if $tx_i=t$. By Lemma~\ref{petersen-covers:theta},
+the ordered product of two consecutive nonfixed permutations fixes $t$
+whenever that pair commutes.
+
+Two observations give 8-cycles. First, any four consecutive rim edges
+whose product fixes $t$ give such a cycle through $(o,t)$. Their
+endpoints are on different branches, so the four rim edges and the
+four-edge tree path between their endpoints form a simple base cycle.
+Second, two fixed indices cannot differ by 2. Indeed, the rim edge
+$q_iq_{i+1}$ and its tree return form a pentagon through $o$. For the
+edges at $i$ and $i+2$, these pentagons intersect exactly in the edge
+$ob_{i\bmod3}$ and its endpoints. If both indices are fixed, the lifted
+pentagons through $(o,t)$ intersect in that same lifted edge and its
+endpoints. Their complementary four-edge paths give a simple 8-cycle
+through $(o,t)$.
+
+Each parity class of the six indices contains at most one fixed index,
+since any two indices of the same parity differ by $2$ or $-2$. This
+leaves three cases.
+\begin{enumerate}
+\item With at most one fixed index, rotate the labels so $1,2,3,4,5$
+are nonfixed. The block $1,2,3,4$ uses the pairs $(1,2),(3,4)$.
+The block $2,3,4,5$ uses $(2,3),(4,5)$. At most one of the four
+distinct pairs fails to commute. In at least one block both ordered
+pair products fix $t$.
+\item With adjacent fixed indices, take them to be $0,1$. The blocks
+$0,1,2,3$ and $4,5,0,1$ need only $(2,3)$ and $(4,5)$ to commute,
+respectively. At least one does.
+\item With opposite fixed indices, take them to be $0,3$. The blocks
+$0,1,2,3$ and $3,4,5,0$ need only $(1,2)$ and $(4,5)$ to commute,
+respectively. Again at least one does.
+\end{enumerate}
+In each case a four-edge block fixes $t$, which gives the required
+contradiction.
+\end{proof}
+
+\begin{corollary}
+Every vertex of a regular abelian cover of the Petersen graph lies on
+a simple 8- or 16-cycle. The same conclusion holds above any base
+subgraph isomorphic to the Petersen graph when the restricted cover
+has abelian monodromy.
+\end{corollary}
+\begin{proof}
+Choose the projection of the specified vertex as $o$. In the abelian
+cover all six permutations commute. Restricting a cover to a subgraph
+gives a cover of that subgraph, with the lifted cycles still simple in
+the ambient graph.
+\end{proof}
+
+\begin{theorem}\label{petersen-covers:three}
+An arbitrary Petersen cover contains a simple 8- or 16-cycle if the
+pairs $(x_0,x_1)$, $(x_2,x_3)$ and $(x_4,x_5)$ commute.
+\end{theorem}
+\begin{proof}
+Use the fixed indices for a sheet $t$ as above, now assuming there is
+no 8- or 16-cycle anywhere. Any two nonfixed permutations in one of
+the three listed pairs have ordered product fixing $t$. As in
+Theorem~\ref{petersen-covers:thm}, there is at most one fixed index of each parity.
+If at most one index is fixed, at least two of the three listed pairs
+are wholly nonfixed. They form a four-edge block in one of the two
+cyclic orders. If opposite indices are fixed, the two intervening
+pairs of nonfixed indices start at positions of opposite parity. One
+pair is listed, so the four-edge arc consisting of the two fixed edges
+and that intervening pair fixes $t$.
+
+If two adjacent indices are fixed and form a listed pair, the other two
+listed pairs give a four-edge block. Otherwise, rotate by an even
+number of steps so that $x_1,x_2$ fix $t$. Both $x_4,x_5$ move $t$,
+so $x_4x_5$ fixes $t$. The rim paths $q_1q_2q_3$ and $q_4q_5q_0$
+start and finish on sheet $t$. Join $q_1$ to $q_4$ via their common
+parent and $q_3$ to $q_0$ via theirs. The two parents are different,
+and these four paths form a simple 8-cycle on lifting. This last
+cycle avoids the chosen root.
+\end{proof}
+
+\begin{theorem}\label{petersen-covers:four}
+For any $M\ge16$ there is a finite connected regular Petersen cover
+having exactly four commuting adjacent rim pairs and no power-of-two
+cycle of length at most $M$.
+\end{theorem}
+\begin{proof}
+Take a finite group generated by $a,b,c,d$ with no nontrivial freely
+reduced relation of length at most $M$. To see existence directly,
+take the ball of radius $M$ in the reduced words on four letters.
+For each positive generator extend its partial right multiplication
+map within that ball to a permutation of the ball. When read from
+the empty word, any reduced word of length at most $M$ follows its
+successive prefixes, so every nonempty such word acts nontrivially.
+The four permutations generate the required finite group.
+
+In its regular action assign the six voltages in cyclic order
+$(1,a,b,1,c,d)$. The pairs $(a,b)$ and $(c,d)$ fail to commute by
+the choice of group. Every sheet contains a copy of $T$ plus the two
+identity rim edges. Its only cycles are two pentagons and a hexagon:
+the two pentagons share exactly the path $b_0ob_1$, and all other
+edges off their union form trees. Contract each such copy to a vertex.
+The result is the Cayley graph on $a,b,c,d$, with each edge
+corresponding to exactly one edge between original copies. This Cayley
+graph is simple and has girth greater than $M$, by the reduced-word
+condition. A simple cycle using any inter-copy edge projects to a
+nonempty closed trail in the contracted graph, since it cannot use the
+same inter-copy edge twice. Such a trail contains a simple cycle and
+therefore has length greater than $M$. The original cover is connected
+since the voltages generate the group.
+\end{proof}
+
+\begin{theorem}\label{petersen-covers:classify}
+Let $S\subseteq\mathbb Z/6$ prescribe the relations
+$[x_i,x_{i+1}]=1$ for $i\in S$. Every finite Petersen cover satisfying
+these relations has an 8- or 16-cycle if and only if $S$ contains all
+three even indices or all three odd indices. In every other case and for
+each $M\ge16$, some finite connected regular cover satisfying $S$
+avoids every power-of-two cycle of length at most $M$.
+\end{theorem}
+\begin{proof}
+Theorem~\ref{petersen-covers:three} and rotation give sufficiency. Otherwise there are
+two omitted indices of opposite parity. They are opposite or adjacent
+on the rim. For opposite omissions, rotate the construction of
+Theorem~\ref{petersen-covers:four}. For adjacent omissions, rotate the indices so the
+omissions are 1 and 2. In the free group $F(a,b,c)$ assign
+\[
+        (x_0,x_1,x_2,x_3,x_4,x_5)=(1,a,b,c,c^{-1},c).
+\]
+The infinite regular cover has the prescribed commutations. Its sheets
+split along the right-$c$ lines $\{g c^s:s\in\mathbb Z\}$.
+The edges for $a,b$ are bridges: each is the only edge above its
+corresponding $a$- or $b$-edge in the Cayley tree of $F(a,b,c)$
+under the map which contracts each sheet to a point and identifies
+the three $c$ connections between consecutive sheets. Thus a cycle
+lies entirely over one $c$-line.
+
+Each sheet of this line contains $K=T+q_0q_1$, whose only cycle is a
+pentagon. Write $j_s$ for $q_j$ in sheet $s$. Each interface from $s$
+to $s+1$ has precisely the three edges
+\[
+       3_s4_{s+1},\qquad 5_s4_{s+1},\qquad 5_s0_{s+1}.
+\]
+A simple cycle that crosses an interface uses exactly two of its
+edges, by parity across the cut. For distinct endpoints in its
+leftmost sheet, the two possible $q_3$--$q_5$ paths in $K$ have
+lengths 4 and 7. For distinct endpoints in its rightmost sheet, the two
+possible $q_4$--$q_0$ paths have lengths 3 and 4. Coincident endpoints
+give a path of length zero. A cycle crossing exactly one interface
+therefore has length in $\{5,6,9,10,12,13\}$: choosing the first two
+edges makes the right path trivial, choosing the last two makes the
+left path trivial, and choosing the first and third requires two
+nontrivial paths.
+
+For $k\ge2$ interfaces, each intermediate sheet must contain two
+vertex-disjoint paths joining $\{q_4,q_0\}$ to $\{q_3,q_5\}$.
+Indeed, if the two crossing edges share an endpoint on the interior
+side of a cut, the cycle closes without reaching the next sheet.
+Pairing two left ports together inside an intermediate sheet also
+closes the cycle on that side. To see uniqueness of the through
+pairing, the path ending at $q_5$ must use $o$ and $b_2$, and the
+other path must end via $b_0$ at $q_3$. In $K-o$ every path from
+$q_4$ to $b_0$ uses $q_0$. Since $q_0$ is the other left port,
+$q_0$ must be paired with $q_3$. Their path is $q_0 b_0 q_3$.
+The other path is then $q_4 b_1 o b_2 q_5$. Their lengths sum to 6.
+Consequently the length of the whole cycle is
+\[
+     2k+6(k-1)+u+v,\qquad
+     u\in\{0,4,7\},\quad v\in\{0,3,4\}.
+\]
+No such $u+v$ is $6$ modulo 8. No cycle in the infinite cover has
+length divisible by 8, and there is no 4-cycle.
+
+For the finite construction replace $F(a,b,c)$ by the finite group
+of permutations on its radius-$M$ ball constructed as in
+Theorem~\ref{petersen-covers:four}. A simple cycle of length at most $M$ in the
+quotient cover has a voltage word of length at most $M$ that represents
+the identity in this group. Its freely reduced word must be empty,
+so its lift to the infinite cover closes after one traversal. That
+lift is simple since its projection is simple. This rules out the
+claimed lengths in the finite cover.
+\end{proof}
+
+\begin{theorem}\label{petersen-covers:pointwise}
+The prescribed set $S$ forces an 8- or 16-cycle through each vertex
+over the specified root in every cover if and only if $|S|\ge5$.
+For each $|S|\le4$ and each $M\ge16$, there is a finite connected
+regular cover satisfying $S$ in which no vertex over the root is
+on a power-of-two cycle of length at most $M$.
+\end{theorem}
+\begin{proof}
+Apply Theorem~\ref{petersen-covers:thm} for sufficiency. If the complement of $S$
+contains indices of opposite parities, Theorem~\ref{petersen-covers:classify} gives
+necessity. Otherwise rotate the indices so that 3 and 5 are omitted.
+Assign $(a,1,1,b,c,c^{-1})$ in $F(a,b,c)$. Only the adjacent pairs
+at 3 and 5 fail to commute. As before, the $a$- and $b$-edges are
+bridges, so consider one $c$-line. Within a sheet the graph is
+$K'=T+q_1q_2+q_2q_3$. Its only cycles are the two pentagons and
+the hexagon of a $(2,3,3)$-theta. The two edges at the interface
+from $s$ to $s+1$ form the path $4_s5_{s+1}0_s$. A simple cycle
+cannot span two interfaces: at its first interface it enters the
+upper side and must return via the same vertex $5_{s+1}$, leaving
+no room for a path farther on. Thus each crossing cycle is this
+two-edge path plus a $q_0$--$q_4$ path in $K'$.
+
+The latter path starts via $b_0$ and ends via $b_1$. Removing these
+two terminal edges leaves a $b_0$--$b_1$ path of length 2, 4, 5, or
+5. They are respectively $b_0 o b_1$, $b_0 q_3 q_2 q_1 b_1$,
+$b_0 o b_2 q_2 q_1 b_1$, and $b_0 q_3 q_2 b_2 o b_1$.
+The four possible crossing cycles thus have lengths 6, 8, 9, and 9.
+Only the 8-cycle is a power-of-two cycle, and its path avoids $o$.
+The finite quotients constructed in Theorem~\ref{petersen-covers:classify} preserve
+this property through any fixed length $M$ by lifting any hypothetical
+short simple cycle through a root vertex to the free-group cover.
+\end{proof}
+
+\paragraph{Sharpness and nonabelian examples.}
+Exoo proved that an abelian lift of an $m$-edge theta has girth at most
+$2m$. He constructed a 960-vertex Petersen lift with voltage group
+$\mathbb Z_{48}\times\mathbb Z_2$ and girth 16
+\cite[Section~2, Observation~2 and Figure~1]{petersen-covers:exoo}. This example
+attains the bound in Theorem~\ref{petersen-covers:thm}. The theta girth bound alone
+allows cycles of other lengths when the doubled walk has collisions.
+The doubled theta walk also appears in
+\cite[Definition~4.2 and Proposition~4.4]{petersen-covers:kelley}. With vertex-simple
+cycles, its exact length need not survive in each lift: the identity
+cover of the $(2,3,3)$-theta has only 5- and 6-cycles. The sheet
+distinctions in Lemma~\ref{petersen-covers:theta} are what guarantee simplicity here.
+
+For each $n\ge3$, augment the six tree-normalized voltages of this lift
+with a second coordinate in $S_n$. Put $(1\ 2)$ and $(1\ 2\ \cdots\ n)$
+on two nonadjacent rim edges and put the identity on the others.
+Let $H$ be the subgroup of the direct product generated by these six
+pairs. Its projection onto $S_n$ is surjective, so the corresponding
+connected regular $H$-cover has at least $10n!$ vertices and nonabelian
+deck group. All adjacent pairs commute at the chosen root. Projection
+to Exoo's lift is a cover, and a simple cycle projects to a cyclically
+nonbacktracking walk containing a cycle of no greater length. Hence the
+new cover has girth at least 16, and Theorem~\ref{petersen-covers:thm} gives girth 16.
+
+\paragraph{Further lifts.}
+If a graph contains a simple cycle of length $L$, its inverse image in
+a regular cover with finite $2$-group of deck transformations is a union
+of simple cycles of length $L\,2^s$. Indeed, the return map on a fibre
+acts by a group element of order $2^s$. In particular, every further
+tower of regular finite $2$-group covers, including iterated double
+covers, preserves the pointwise power-of-two conclusion. Applied to the
+abelian Petersen cover, the lifted lengths have the form $8\cdot2^s$ or
+$16\cdot2^s$, where the exponent may grow at each stage.
+
+\section{Pathwidth three forces a four- or eight-cycle}
+
+\begin{theorem}
+Every nonempty finite simple graph of minimum degree at least three and
+pathwidth at most three contains a simple cycle of length four or eight.
+\end{theorem}
+
+\begin{proof}
+Suppose there is a counterexample. By taking disjoint copies we can
+assume there are at least twelve vertices. Concatenating decompositions
+preserves the width. Use a smooth path decomposition of width three.
+Each bag has size four and each step forgets exactly one vertex and
+introduces a fresh vertex. Such a decomposition exists for every graph
+of pathwidth at most three on at least four vertices (see
+\cite[Section 2]{pathwidth-three:bachtler}). After each forgetting step the three
+remaining vertices form the boundary. The forgotten vertex has all its
+neighbors among earlier forgotten vertices and the other three in its bag.
+Record edges incident to vertices as they are forgotten. This convention
+leaves edges within the boundary undecided.
+
+The first forgotten vertex $u$ is adjacent to all three other vertices
+$a,b,c$. The next fresh vertex $x$ cannot itself be forgotten immediately.
+It would have to join $a,b,c$, making a four-cycle with $u$. Thus up to
+symmetry $a$ goes next. It needs two further neighbors among $b,c,x$,
+and cannot join both $b,c$ since $a,b,u,c,a$ would be a four-cycle.
+Relabel so that it joins $b,x$. In the resulting boundary $b,c,x$, all
+three pairs are already connected by a three-edge path:
+\[
+ b,a,u,c\qquad b,u,a,x\qquad c,u,a,x .
+\]
+No two boundary vertices can therefore be adjacent. A fresh vertex cannot
+be the next forgotten one since joining both $b,c$ makes a four-cycle
+through $u$. Neither $c$ nor $x$ can be forgotten with degree three,
+since each has only one recorded edge and can gain only the edge to the
+fresh vertex. Consequently $b$ is forgotten and joins the fresh vertex.
+
+There is now a triangle $t_1t_2t_3$ with one boundary leaf $p_i$ at
+each $t_i$. A boundary edge would close a three-edge path. The only
+recorded edge at each leaf is its edge to the triangle, so it has
+insufficient degree to be forgotten. The next step forgets the
+fresh vertex $z$ and joins it to
+$p_1,p_2,p_3$. Call the resulting seven-vertex graph $H$. For any
+distinct $i,j$ and the remaining index $k$, there are simple paths
+between $p_i,p_j$ of lengths $2,3,4,5$:
+\[
+\begin{array}{c|l}
+2&p_i,z,p_j\\
+3&p_i,t_i,t_j,p_j\\
+4&p_i,t_i,t_k,t_j,p_j\\
+5&p_i,z,p_k,t_k,t_j,p_j .
+\end{array}
+\]
+
+Suppose the current boundary consists of one terminal for each $i$,
+either $p_i$ itself or a new leaf $p'_i$ joined to $p_i$. Say the latter
+arm is extended. No two terminals can be adjacent. Two unextended
+terminals have a path of length three, a mixed pair has a path of length
+$1+2=3$, and two extended terminals have a path of length $1+5+1=7$.
+The paths just listed are simple even if the remaining arm is extended.
+Also, the fresh vertex cannot be forgotten immediately. Two of the
+three terminals have the same extension status. If they are unextended
+they share a path of length two. If extended they share a path of
+length $1+4+1=6$. Joining the fresh vertex to the pair thus closes a
+four- or eight-cycle.
+
+It follows that a forgotten terminal can gain only one edge, to the
+fresh vertex. An extended terminal has just one recorded edge, so it
+cannot be forgotten. Each unextended terminal has exactly two recorded
+edges, and forgetting it extends its arm once. After three extensions
+no step is possible. The decomposition of a graph on at least twelve
+vertices has at least eight forgetting steps before its last bag. The
+eighth is impossible (three initial steps, the step at $z$, and at most
+three extensions). This is the contradiction.
+\end{proof}
+
+In particular every counterexample to the Erd\H{o}s--Gy\'arf\'as
+conjecture has pathwidth at least four. The path decomposition is
+essential in this argument: at a branching bag of a tree decomposition,
+another entire subgraph can attach to its boundary.
+
+\section{Cubic components of a minimal counterexample}
+
+Let $G$ be a finite simple graph of minimum degree at least three, without a
+cycle of power-of-two length. Suppose $G$ is minimal under taking proper
+subgraphs with these properties. A counterexample minimizing order and then
+size in any subgraph-closed class has this minimality. Write $L$ for its
+degree-three vertices, $H$ for the remaining vertices, and
+$\ell=|L|$, $h=|H|$, $n=\ell+h$. For $h=0$, every vertex is cubic, so all
+the lower bounds on $\ell/n$ below hold directly. We assume $h>0$ henceforth.
+
+Ducoffe and Dumitru prove $\ell\ge 2n/3+1$ for a minimum-order, minimum-size
+counterexample in the unrestricted class
+(\href{https://arxiv.org/abs/2609.28594}{arXiv:2609.28594}, Theorem 3.7).
+Bisch identifies the common degree-four neighbour of an isolated edge of
+$G[L]$ (\href{https://ajbisch.github.io/papers/erdos-gyarfas.html}{July 2026}).
+The following component count gives a girth-dependent bound and quantifies
+the structure near cubic density $2/3$.
+
+\begin{theorem}
+Let $g$ be the girth of $G$. Every component $C$ of $G[L]$ has at least
+$g-1$ vertices. Moreover, if $c$ is the number of these components,
+$b=|E(G[L])|-\ell+c$ is their total cycle rank, and
+$e=\sum_{x\in H}(\deg_G(x)-4)$, then
+\begin{align}
+ 2(\ell-2h)&=\sum_C (|V(C)|-2)+2b+e, \label{degree-structure:eq:identity}\\
+ \frac{\ell}{n}&\ge\frac{4(g-1)}{5g-3}. \label{degree-structure:eq:girth}
+\end{align}
+In particular, a triangle-free example has at least $8n/11$ cubic vertices,
+and a bipartite example has at least $20n/27$ cubic vertices.
+\end{theorem}
+
+\begin{proof}
+$H$ is independent, since an edge of $G[H]$ could be deleted while preserving
+minimum degree three. For any component $C$ of $G[L]$, the nonempty graph
+$G-V(C)$ is a proper subgraph. Thus some vertex $x$ outside $C$ has degree
+at most two in it. Such $x$ belongs to $H$, since the degrees of all the
+remaining cubic vertices are unchanged. It follows that $x$ has at least
+$\deg_G(x)-2\ge2$ neighbours in $C$. Two of them, a simple path between
+them in $C$, and $x$ form a cycle of length at most $|V(C)|+1$. This proves
+the component size bound. If $|V(C)|=g-1$, the shortest path in $C$
+between the two chosen neighbours has length exactly $g-2$ and visits every
+vertex of $C$. Any chord would shorten it, so $C$ is an induced path and
+$x$ sees its two ends. Counting the edges between $L$ and $H$ gives
+\[
+ 4h+e=3\ell-2|E(G[L])|=\ell+2c-2b.
+\]
+Rearranging gives \eqref{degree-structure:eq:identity}. Since $c\le\ell/(g-1)$ and
+$b,e\ge0$, it follows that $4h\le (1+2/(g-1))\ell$, proving
+\eqref{degree-structure:eq:girth}. A counterexample has no $4$-cycle, so triangle-free
+implies $g\ge5$ and bipartite implies $g\ge6$.
+\end{proof}
+
+\begin{corollary}
+Put $d=\ell-2h$ and let $p$ be the number of two-vertex components of $G[L]$.
+They extend to $p$ pairwise vertex-disjoint triangles, each on two cubic
+vertices and a vertex of degree four. Their number satisfies
+\[
+ p\ \ge\ h-\tfrac52 d+3b+\tfrac32e.
+\]
+In particular, at most $17d/2$ vertices of $G$ lie outside these triangles.
+\end{corollary}
+
+\begin{proof}
+For a two-vertex component $uv$, the witness $x$ from the preceding proof
+sees both vertices and has degree four. Uniqueness follows because two
+common neighbours would form a $4$-cycle with $u,v$.
+If $x$ served two components, its four neighbours would be their four
+vertices. Each of them has one additional neighbour in $H$ besides $x$.
+The four additional neighbours are distinct, since a repeated endpoint
+would have two common neighbours with $x$ and hence give a $4$-cycle.
+Removing $x$ and the two components leaves
+these four vertices with degree at least three, and changes no other
+surviving degree. This contradicts minimality. Thus the triangles are
+vertex-disjoint.
+
+For each integer $s\ge3$ one has $s\le3(s-2)$. It follows from
+\eqref{degree-structure:eq:identity} that
+\[
+ \ell-2p=\sum_{|V(C)|\ge3}|V(C)|
+ \le 3(2d-2b-e).
+\]
+Substitute $\ell=2h+d$ and rearrange. Finally,
+$n-3p=3h+d-3p\le17d/2$.
+\end{proof}
+
+\begin{corollary}
+If $\nu$ is the maximum number of vertex-disjoint triangles of $G$, then
+\[
+ 11\ell\ \ge\ 8n-3\nu+2e+4b.
+\]
+\end{corollary}
+\begin{proof}
+Let $q$ count components of $G[L]$ on three vertices. Such a component
+cannot be a triangle, since a high vertex adjacent to two of its vertices
+would form a $4$-cycle with them and the third. Thus it is a path of length
+two. A witness $x$ whose degree falls below three when this component is
+deleted must see two adjacent vertices on the path, since seeing both ends
+would give a $4$-cycle. This $x$ has degree four and is unique because the
+middle vertex of the path has just one high neighbour.
+
+Each two- or three-vertex component thereby gives a triangle with a
+designated high vertex. No high vertex serves more than two such
+components, since it has degree four and sends two edges into each.
+By the preceding corollary it serves at most one two-vertex component.
+Give weight two to each two-vertex component and one to each three-vertex
+component. Each distinct high vertex used has weight at most three.
+Choosing one of its triangles for each such high vertex gives a
+vertex-disjoint packing. Therefore $2p+q\le3\nu$. Counting components by
+size gives $4c\le\ell+2p+q$. Substitution in
+$8h+2e=2\ell+4c-4b$ gives the result.
+\end{proof}
+
+The next argument uses addition of path-length intervals under vertex
+replacement. A general treatment for three-terminal replacements is given
+in \href{https://arxiv.org/abs/2609.04686}{arXiv:2609.04686}.
+
+\begin{theorem}
+Contract the $p$ triangles of the corollary to obtain a graph $Q$.
+Call their contracted vertices marked. For a cycle $C$ of length $r$ in
+$Q$, let $t(C)$ count the marked vertices at which the two cycle edges were
+attached to distinct vertices of the original triangle. The simple cycles
+of $G$ projecting onto $C$ realize exactly the integer interval
+\[
+ [r+t(C),\ r+2t(C)].
+\]
+Orient every edge between marked vertices from the triangle where it meets
+a cubic vertex towards the triangle where it meets the degree-four vertex.
+If every vertex of $C$ is marked and $s$ is the number of sinks on this
+oriented cycle, then its interval is
+\[
+ [2r-s,\ 3r-2s].
+\]
+In particular it contains $2r$. If the cycle is consistently directed,
+its interval is $[2r,3r]$.
+\end{theorem}
+
+\begin{proof}
+Write $x_i$ for the degree-four vertex of marked triangle $i$. Both cubic
+vertices of the triangle have a single exterior neighbour, always in $H$.
+Each exterior neighbour of $x_i$ is cubic. Thus an edge between two
+triangles has the asserted orientation. Two edges between $i$ and $j$, in
+either combination of directions, would give two distinct common neighbours
+of $x_i$ and $x_j$, a $4$-cycle. Similarly, an uncontracted vertex in $H$
+has at most one neighbour in triangle $i$ by the same $4$-cycle exclusion,
+and an uncontracted cubic vertex can attach only to $x_i$. Consequently
+$Q$ is simple and contraction preserves minimum degree at least three.
+
+Inside each contracted triangle, if the two cycle edges attach at the
+same vertex, simplicity forces the lift to pass directly through that
+vertex. If they attach at distinct vertices, one may connect them by a
+path of length one or two inside the triangle. These choices are
+independent, as the triangles are vertex-disjoint and $C$ visits each
+contracted vertex just once. The $r$ exterior edges and the internal path
+lengths give the claimed exact interval.
+
+At a sink the two incoming edges both attach to $x_i$. At a source they
+attach to the two different cubic vertices. At a vertex with one incoming
+and one outgoing edge they attach to $x_i$ and a cubic vertex.
+Thus $t(C)=r-s$ on a wholly marked cycle. The sum of the indegrees along
+it is $r$, so its number of sources is also $s$, whence $2s\le r$ and
+$2r$ lies in the displayed interval.
+\end{proof}
+
+If $G$ is minimal first in order and then in size among \emph{all}
+counterexamples and $p>0$, then $Q$ is smaller with minimum degree at
+least three. It must contain a power-of-two cycle. For every such cycle
+$C$ of length $r$, the lifting formula and avoidance of $r$ and $2r$ in
+$G$ give $1\le t(C)<r/2$. In particular, $C$ must meet an unmarked vertex.
+This last use of minimality requires that the contracted graph be in
+the comparison class, and does not follow from subgraph-minimality alone.
+
+These conclusions concern the structure of hypothetical minimal
+counterexamples. Formula \eqref{degree-structure:eq:girth} at $g=3$ has leading constant
+$2/3$. A fixed improvement to this unrestricted constant would require
+additional information ruling out concentrations of the disjoint triangles
+above.
+
+\section{Pathwidth near the cubic density threshold}
+
+\begin{theorem}
+Let $G$ minimize the number of vertices and then edges among all
+counterexamples to the Erd\H{o}s--Gy\'arf\'as conjecture. Let $\ell$ be
+the number of vertices of degree three and let $h$ count the remaining
+vertices. Then
+\[
+                  \operatorname{pw}(G)\le 4(\ell-2h)+3.
+\]
+\end{theorem}
+\begin{proof}
+The case $h=0$ follows from $\operatorname{pw}(G)\le |V(G)|-1$. Let
+$H$ consist of the $h>0$ high-degree vertices. They form an independent
+set, by edge minimality. A cubic vertex with three high neighbours could
+be deleted without reducing any surviving degree below three. Thus the
+cubic vertices split into $L_0,L_1,L_2$ according to their number of
+neighbours in $H$. Write $a_i=|L_i|$ and
+$e=\sum_{v\in H}(d_G(v)-4)$. Counting the edges across the partition gives
+\[
+           4h+e=a_1+2a_2,\qquad 2(\ell-2h)=2a_0+a_1+e.
+\]
+
+Use the auxiliary graph $M$ on $H$ of Ducoffe and Dumitru
+(\href{https://arxiv.org/html/2609.28594v1}{Lemma 3.5}). Each vertex
+of $L_2$ supplies one edge between its two high neighbours. This is a
+simple graph, since parallel edges would give a four-cycle in $G$. Its
+edges are realised in $G$ by internally disjoint paths of length two,
+so a power-of-two cycle in $M$ would give one in $G$. A subgraph of $M$
+of minimum degree three would thus be a smaller counterexample, which
+is impossible. Order its vertices $v_1,\ldots,v_h$ by successively
+removing a vertex with at most two remaining neighbours.
+
+Let $B_i$ be the number of edges between the first $i$ vertices and the
+rest of $M$. If $v_i$ has $s_i$ later neighbours, then
+\[
+ B_i-B_{i-1}=2s_i-d_M(v_i)\le4-d_M(v_i).
+\]
+Since $d_G(v)\ge4$, summing positive increments gives
+\[
+ \max_i B_i\le\sum_{v\in H}(4-d_M(v))_+
+        \le\sum_{v\in H}(d_G(v)-d_M(v))=a_1 .
+\]
+
+Each $u\in L_2$ has exactly one cubic neighbour. If that neighbour
+$w$ also belongs to $L_2$, the component $uw$ must have a common
+degree-four neighbour $c\in H$: otherwise deleting $u,w$ would leave
+minimum degree at least three. Two common neighbours would make a
+four-cycle. The same $c$ cannot serve two such pairs. If it did, the
+four cubic neighbours of $c$ would have four distinct additional high
+neighbours (a repetition would give a four-cycle with $c$). Deleting
+$c$ and the four cubic vertices would leave those additional neighbours
+with degree at least three and give a smaller counterexample.
+
+Replace each such centre $c$ in $M$ by the triangle $c,u,w$. Move the
+$c$-ends of the two edges represented by $u,w$ to $u,w$, respectively.
+All other edges keep their endpoints there. Call the resulting graph $K$.
+The blocks replacing different vertices are disjoint. Order the blocks
+in the order $v_1,\ldots,v_h$, and each block internally in any order.
+At a cut between blocks at most $a_1$ vertices in the prefix have
+neighbours in the suffix, since each such vertex has a distinct crossing
+edge of $M$. At a cut inside a block, previous blocks can contribute no
+more vertices than they did at the start of this block, and at most two
+vertices of the current block have entered. Thus the largest such
+boundary has size at most $a_1+2$. This bounds pathwidth: use bags
+consisting of the preceding prefix boundary and the next vertex.
+
+To obtain $G-(L_0\cup L_1)$ from $K$, subdivide once every edge represented
+by an unpaired $L_2$ vertex. Indeed the latter vertex's sole cubic neighbour
+was deleted. Subdividing these edges increases pathwidth by at most one:
+at a bag containing the ends of an edge insert a copy with its subdivision
+vertex added, using a separate copy for each edge. Finally include
+$L_0\cup L_1$ in every bag. This proves
+\[
+ \operatorname{pw}(G)\le a_0+2a_1+3
+       =4(\ell-2h)+3-3a_0-2e .
+\]
+\end{proof}
+The use of minimality here includes comparison with subgraphs of $M$,
+which need not be subgraphs of $G$ or members of a restricted graph class.
+
+The same order describes the departures from degree four in $M$.
+Set $d=\ell-2h$. Summing the numbers of later neighbours gives
+\[
+ \sum_{i=1}^h(2-s_i)=2h-|E(M)|=\frac{a_1-e}{2}\le d .
+\]
+Thus at most $d$ vertices have fewer than two later neighbours.
+Moreover
+\[
+ \sum_{v\in H}|d_M(v)-4|
+ \le \sum_{v\in H}(d_G(v)-d_M(v))+
+     \sum_{v\in H}(d_G(v)-4)
+ =a_1+e\le 2d.
+\]
+When edges point from earlier to later vertices, all but at most
+$3d$ vertices have two incoming and two outgoing edges. Every
+prefix cut meets at most $a_1$ edges. Both statements concern $M$
+with all its vertices present.
+
+\section{Binary suppression with two degree defects}
+
+A graph is \emph{power-free} if it contains no simple cycle of length
+$2^k$ for any $k\ge2$. All graphs are nonempty, finite and simple. A
+subcubic graph of minimum degree two has at most $j$ defects if at most
+$j$ of its vertices have degree two. Let $d_j$ be the least order of a
+power-free graph with at most $j$ defects, or $+\infty$ if there is no
+such graph. In particular $d_0$ is the least order of a cubic
+counterexample.
+
+\begin{lemma}\label{two-defect-suppression:lem:suppression}
+Let $G$ be a power-free cubic graph, let $A$ be an independent set, and
+write $B=V(G)\setminus A$. Let $M\in\mathbb F_2^{B\times A}$ record the
+edges between $A$ and $B$. If $x\ne0$ and $Mx$ has weight $j\le2$, there
+is a power-free graph with at most $j$ defects on at most $|x|$ vertices.
+If $j=1$, it has exactly one defect and order $|x|$.
+\end{lemma}
+
+\begin{proof}
+Put $S=\operatorname{supp}(x)$. Each row of $M$ has at most three
+entries equal to one. The number of neighbours in $S$ is zero or two
+at each even row. At each odd row discard one incidence with $S$.
+Suppress every row with two remaining neighbours in $S$, and ignore
+the others. The new graph has vertex set $S$. Its edges lift to
+two-edge paths with distinct internal vertices. Parallel edges would
+give a four-cycle in $G$. Thus each cycle lifts to a simple cycle of
+twice the length, and the new simple graph is power-free.
+
+Each vertex of $S$ starts with three incidences with $B$, because $A$
+is independent. Each discarded incidence reduces its degree by one.
+If both losses are at a single vertex, delete that vertex of degree one.
+Its neighbour then has degree two and all other vertices are cubic.
+In every other case the claimed bounds follow directly.
+\end{proof}
+
+\begin{theorem}\label{two-defect-suppression:thm:bipartite}
+Suppose there is a power-free cubic bipartite graph with $m$ vertices
+in each part. If its biadjacency matrix $M$ is singular over
+$\mathbb F_2$, then $m\ge 3d_0/2$. If $M$ is invertible, then
+\[
+ d_1\le\left\lfloor\frac{2m+1}{3}\right\rfloor,
+ \qquad
+ d_2\le 2\left\lfloor\frac{m^2}{4(m-1)}\right\rfloor.
+\]
+In the invertible case, if $D$ is an integer lower bound for $d_1$
+or for $d_2+1$ with $m/2\le D\le m$, then
+\begin{equation}\label{two-defect-suppression:eq:plotkin}
+ d_2\le 2\left\lfloor\frac{D(m-D)}{m-1}\right\rfloor.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+If $M$ is singular, apply Lemma~\ref{two-defect-suppression:lem:suppression} to a nonzero
+kernel vector $x$. Every row contributes at most two incidences with
+its support, so the resulting cubic graph has $d_0\le |x|\le 2m/3$.
+
+Now suppose $M$ is invertible. Write $x_i=M^{-1}e_i$ for its inverse
+columns. Each has odd weight, since all columns of $M$ have odd
+weight. At most one row contributes three incidences with $\operatorname{supp}(x_i)$,
+and the other rows contribute at most two. Thus Lemma~\ref{two-defect-suppression:lem:suppression}
+gives $d_1\le |x_i|\le (2m+1)/3$. Applying the same step to $M^T$
+shows that every row of $M^{-1}$ also has weight at least $d_1$.
+
+For each $i$ choose $a\in\operatorname{supp}(x_i)\cap N(i)$, which
+exists by the odd syndrome at $i$. If $j,k$ are the two other
+neighbours of $a$, then $M(x_i+e_a)=e_j+e_k$. This gives a graph with
+at most two defects on at most $|x_i|-1$ vertices. In particular
+$|x_i|\ge d_2+1$, and applying the same argument to $M^T$ gives that
+lower bound for the inverse row weights as well.
+
+For distinct $i,j$, the vector $x_i+x_j$ is nonzero and its image is
+$e_i+e_j$. It has even weight. If the row weights of $M^{-1}$ are $w_a$,
+the mean Hamming distance between unordered pairs of columns is
+\[
+ \frac{1}{\binom{m}{2}}\sum_{a\in A}w_a(m-w_a).
+\]
+Each summand is at most $m^2/4$, and at most $D(m-D)$ if
+$w_a\ge D\ge m/2$. Some distance is at most this mean, rounded down
+to an even integer. Apply Lemma~\ref{two-defect-suppression:lem:suppression} to its pair.
+\end{proof}
+
+\begin{corollary}\label{two-defect-suppression:cor:bipartite-four}
+If $d_2\ge t$, every power-free cubic bipartite graph with invertible
+binary biadjacency matrix has at least $4t$ vertices.
+\end{corollary}
+
+\begin{proof}
+Suppose $m\le 2t-1$. All inverse columns and rows have weight at least
+$t+1$, as in Theorem~\ref{two-defect-suppression:thm:bipartite}. This requires $t+1\le m$.
+Substituting $D=t+1$ in the unrounded pair bound gives
+\[
+ d_2 \le \frac{2(t+1)(m-t-1)}{m-1} < t,
+\]
+where the strict inequality is equivalent to
+$m<2t-1+4/(t+2)$. This contradicts the hypothesis.
+\end{proof}
+
+\begin{theorem}\label{two-defect-suppression:thm:independence}
+Let $G$ be a cubic counterexample of minimum order. Suppose $A$ is
+independent, $a=|A|$, and $|V(G)|=2a+q$ with $q\ge0$. The matrix $M$
+of Lemma~\ref{two-defect-suppression:lem:suppression} is injective, and its image contains
+no unit vector. In particular $q>0$.
+
+Suppose a class of $r\ge2$ rows has identical columns in a full-rank
+$q\times(a+q)$ binary matrix $P$ with $\ker P=\operatorname{im} M$. Then
+\begin{equation}\label{two-defect-suppression:eq:class}
+ d_2\le 2\left\lfloor\frac{a r}{4(r-1)}\right\rfloor.
+\end{equation}
+There is such a class if $a+q>2^q-1$, with
+$r\ge\lceil(a+q)/(2^q-1)\rceil$.
+\end{theorem}
+
+\begin{proof}
+A kernel vector gives a smaller cubic counterexample by
+Lemma~\ref{two-defect-suppression:lem:suppression}. A unit image gives a graph of order at
+most $a$ with exactly one defect. Two copies joined at their defects
+by a bridge give a cubic counterexample. Its order is at most $2a$,
+which is less than $|V(G)|$ for $q>0$. If $q=0$, the row count for a
+unit image gives the stronger upper bound $2\lfloor(2a+1)/3\rfloor<2a$,
+as $a\ge3$ in a simple cubic bipartite graph. Therefore a square
+$M$ could be neither singular nor invertible.
+
+The columns of $P$ are all nonzero, since $e_b\in\ker P$ precisely when
+column $b$ is zero. Choose a base row $i_0$ in the indicated class.
+For each row $i$ in the class there is a unique $y_i\in\mathbb F_2^A$
+with $My_i=e_i+e_{i_0}$, using $y_{i_0}=0$. The $y_i$ are distinct,
+and $M(y_i+y_j)=e_i+e_j$ for $i\ne j$. Their pairwise distances are
+even. A coordinate with $w$ ones contributes $w(r-w)$ to the sum
+of unordered pair distances, at most $r^2/4$. Some pair has distance
+at most $ar/(2(r-1))$. Lemma~\ref{two-defect-suppression:lem:suppression} and the bound on the
+number of distinct nonzero columns of $P$ give the result.
+\end{proof}
+
+\begin{corollary}\label{two-defect-suppression:cor:three}
+If $q=2$ in Theorem~\ref{two-defect-suppression:thm:independence}, each vertex of $A$ has one
+neighbour in each of the three column classes of $P$. The graph
+arising from the pair step can be taken to have an even spanning
+two-factor and a proper edge-colouring with three colours.
+\end{corollary}
+
+\begin{proof}
+The three columns of $P$ on the neighbours of a vertex in $A$ sum to
+zero and are nonzero, so they are the three distinct nonzero vectors
+of $\mathbb F_2^2$. Colour each suppressed edge by its row's class.
+The two odd rows are in the same class, and their discarded incidences
+are at distinct vertices: each vertex in $A$ has just one incidence
+in that class. Every vertex of the suppressed graph has one edge of
+each of the two other colours. Those two matchings form the asserted
+two-factor. The remaining edges, in the third colour, are another
+matching.
+\end{proof}
+
+\begin{corollary}\label{two-defect-suppression:cor:independence-bound}
+If $d_2\ge t\ge4$, a minimum-order cubic counterexample of order
+$n\le4t-6$ has independence number at most $n/2-2$.
+\end{corollary}
+
+\begin{proof}
+An independent set of size $n/2$ would have $q=0$ in
+Theorem~\ref{two-defect-suppression:thm:independence}. For an independent set of size
+$a=n/2-1$, take $q=2$ and $r\ge(a+2)/3$. Then the even support in
+\eqref{two-defect-suppression:eq:class} has size at most
+\[
+ \frac{ar}{2(r-1)}\le \frac{a(a+2)}{2(a-1)}
+ = \frac{a+3+3/(a-1)}{2} < t
+\]
+when $3\le a\le2t-4$. The last expression is increasing for
+$a\ge3$ and is below $t$ at $a=2t-4$. In the case $a=2$, cubic
+$G$ has order six and contains a four-cycle: it is the complement
+of a six-cycle or of two triangles. No cubic counterexample has
+smaller order. This contradicts $d_2\ge t$.
+\end{proof}
+
+\begin{lemma}\label{two-defect-suppression:lem:finite}
+If every power-free subcubic graph of minimum degree two with at most
+one defect has order above $N$, then to show $d_2>N$ it suffices to
+exclude biconnected power-free graphs of even order at most $N$ with
+exactly two defects.
+\end{lemma}
+
+\begin{proof}
+A minimum-order example with at most two defects is connected, because
+one could otherwise take a component. In a connected subcubic graph,
+a cut vertex must have an incident bridge. Choose a side of that
+bridge containing at most one original defect. If the endpoint in this
+side was cubic, the side has minimum degree at least two and at most two
+defects. If the endpoint was a defect, it now has degree one and its
+neighbour in the side was cubic. Deleting the degree-one vertex leaves
+the neighbour as the unique defect. Both cases give a smaller graph.
+Thus a minimum-order example is biconnected, and if its order is at
+most $N$, has exactly two defects by hypothesis. The degree sum forces
+even order.
+\end{proof}
+
+\begin{corollary}\label{two-defect-suppression:cor:edgecuts}
+Let $G$ be a connected, bridgeless, power-free cubic graph of order $n$.
+If $r\ge2$ distinct edges are such that deleting any two disconnects
+$G$, then $r d_2\le n$.
+\end{corollary}
+
+\begin{proof}
+Delete the $r$ edges and contract each remaining component to a vertex.
+The resulting multigraph is connected and has no loops: the ends of
+each deleted edge are separated by one of the two-edge cuts. Every
+cycle in the multigraph can be lifted to a simple cycle in $G$, by
+choosing a path inside each component between the pertinent ends of
+its two incident edges. A path may have length zero if the ends
+coincide. Any cycle using one of the deleted edges must use all $r$ of
+them, since every pair is an edge cut. A cycle exists in the multigraph,
+as the image of a simple cycle through any deleted edge is a nonempty
+closed trail. Hence the multigraph consists of a single cycle, which
+can be a pair of parallel edges when $r=2$.
+
+Each of its components in $G$ attaches to the rest by two edges. These
+edges attach to distinct vertices in the component: if they met at a
+single vertex, its third edge, internal to the component, would be a
+bridge of $G$. Each component therefore has two defects, and has at
+least $d_2$ vertices. Their orders sum to $n$.
+\end{proof}
+
+\subsection*{Finite verification}
+
+An exact generation with \texttt{geng} from nauty 2.9.3 excludes every
+biconnected power-free graph of order at most 24 with exactly two
+degree-two vertices and all other vertices cubic. The inputs are even
+$v=4,6,\ldots,24$, minimum degree two, maximum degree three, and
+exactly $3v/2-1$ edges. These degree and edge constraints impose the
+required degrees. The native four-cycle filter and an exact
+simple-path search through the newest vertex reject the three
+relevant cycle lengths $4,8,16$. Any newly created cycle uses that
+vertex, so the test is sound at every step of vertex augmentation.
+On orders through 12 the sets from the four- and eight-cycle filters
+were compared graph-for-graph to unpruned generation filtered by a
+separate Python cycle search. Source, the completion lines, and
+reproduction instructions are in \texttt{verification/two-defects/}.
+
+\begin{corollary}\label{two-defect-suppression:cor:finite-bounds}
+Using Ducoffe and Dumitru's cubic exclusion through order 48, every
+power-free cubic bipartite graph has at least 100 vertices, and a
+minimum-order cubic counterexample on at most 94 vertices has
+independence number at most $n/2-2$. With Olsen's reported one-defect
+exclusion through order 32, the corresponding bounds are 108 and 98.
+\end{corollary}
+
+\begin{proof}
+Ducoffe and Dumitru~\cite{two-defect-suppression:dd} give $d_0\ge50$. A graph with one
+defect on at most 24 vertices could be joined to a copy by a bridge
+at the defects, giving a cubic counterexample on at most 48 vertices.
+Thus $d_1\ge25$, and the enumeration and Lemma~\ref{two-defect-suppression:lem:finite}
+give $d_2\ge25$. The singular case requires at least 150 vertices,
+and Corollary~\ref{two-defect-suppression:cor:bipartite-four} yields 100 in the invertible
+case. Corollary~\ref{two-defect-suppression:cor:independence-bound} gives the independence bound.
+
+With Olsen's exclusion~\cite{two-defect-suppression:olsen}, $d_1\ge33$. A minimum-order
+graph with at most two defects below order 26 would then be
+biconnected with exactly two defects, hence of even order and excluded
+by the enumeration. This gives $d_2\ge26$, and an invertible
+bipartite graph has at least 104 vertices. If each part has $m=52$
+or $53$ vertices, use $D=33$ in \eqref{two-defect-suppression:eq:plotkin}. The right-hand side
+is at most $2\lfloor 33\cdot20/52\rfloor=24$, a contradiction.
+Thus there are at least 108 vertices. The independence bound uses
+$t=26$ in Corollary~\ref{two-defect-suppression:cor:independence-bound}.
+\end{proof}
+
+\section{Inverse codes for cubic bipartite graphs}
+
+Call a graph \emph{power-free} if it contains no simple cycle whose
+length is a power of two. All graphs here are finite and simple.
+
+\begin{lemma}\label{binary-suppression:lem:binary}
+Let $G=(A,B;E)$ be a bipartite graph without a four-cycle. Assume
+$|A|>0$, every vertex in $A$ has degree at least three, and every vertex
+in $B$ has degree at most three. Let $M\in\mathbb F_2^{B\times A}$ be
+its biadjacency matrix. If $x\ne0$ and $Mx$ has weight at most one, then
+$G$ contains the subdivision of a nonempty simple graph $K$ obtained
+by replacing every edge by a two-edge path. The vertices of $K$ are
+the support $S$ of $x$. All vertices have degree at least three, with
+at most one exception of degree two. If $Mx=0$ there is no exception.
+Moreover, writing $b=|B|$,
+\[
+  3|S|\le
+  \begin{cases}
+  2b & \text{if }Mx=0,\\
+  2b+1 & \text{if }Mx\ne0.
+  \end{cases}
+\]
+In the second case the inequality strengthens to $3|S|\le 2b-1$
+when the exceptional row has exactly one neighbour in $S$.
+\end{lemma}
+\begin{proof}
+Each row of parity zero has either zero or two neighbours in $S$.
+If there is one odd row, drop one of its incident edges to $S$.
+It now also has zero or two such neighbours. The deleted edge costs
+just one unit of degree, at its end in $S$. Suppress every vertex in
+$B$ with two neighbours in the remaining graph on $S\cup B$ and
+discard isolated vertices of $B$. There are no loops, and two
+parallel edges would give a four-cycle in $G$. Distinct edges of $K$
+have distinct suppressible vertices. Before the deletion, the degree
+sum from $S$ into $B$ is at least $3|S|$. Each even row contributes at
+most two and the odd row, if present, contributes one or three.
+\end{proof}
+
+If $G$ is power-free, then $K$ is power-free, since its simple cycles
+lift to simple cycles of twice the length. A graph $K$ with a single
+degree-two vertex gives a power-free graph of minimum degree three
+on $2|V(K)|-1$ vertices by identifying that vertex in two disjoint
+copies. If all other vertices of $K$ have degree exactly three, joining
+the two copies by a bridge between the degree-two vertices gives a
+power-free cubic graph on $2|V(K)|$ vertices. A simple cycle in either
+construction stays in one copy.
+
+\begin{theorem}\label{binary-suppression:thm:cubic}
+Suppose an $n$-vertex cubic bipartite graph is power-free. There exists
+a power-free cubic graph on at most $2\lfloor(n+1)/3\rfloor<n$ vertices.
+If its binary biadjacency matrix is singular, there exists one on at
+most $\lfloor n/3\rfloor$ vertices.
+\end{theorem}
+\begin{proof}
+The two parts have size $n/2$. If $M$ is singular, choose a nonzero
+kernel vector. Otherwise choose the unique solution of $Mx=e_j$ for
+any unit vector $e_j$. Apply Lemma~\ref{binary-suppression:lem:binary}. All the vertices
+of $K$ remain cubic except the one degree-two vertex in the unit
+syndrome case. In that case join two copies by a bridge as above.
+In particular, if $g_3$ is a lower bound for the order of a cubic
+counterexample, every power-free cubic bipartite graph has an even
+order $n$ satisfying
+\[
+n\ge \frac{3g_3}{2}-1,
+\qquad
+n\ge 3g_3\quad\text{when $M$ is singular}.
+\]
+\end{proof}
+
+\begin{theorem}\label{binary-suppression:thm:global}
+A counterexample of minimum order among all simple graphs cannot
+contain a bipartite subgraph $G'=(A,B;E')$ as in Lemma~\ref{binary-suppression:lem:binary}
+whose matrix has a nonzero kernel or has a unit vector in its image.
+In particular this excludes such a subgraph if $|B|=|A|$, or if
+$|B|=|A|+1$ and some vertex of $A$ has odd degree in $G'$.
+\end{theorem}
+\begin{proof}
+The kernel or image condition gives $K$ by the lemma. If necessary,
+glue two copies at its unique degree-two vertex. Counting edges of
+$G'$ gives $3|A|\le|E'|\le3|B|$, so the new graph has order at most
+$2|A|-1<|A|+|B|$. It is a smaller counterexample.
+
+For the last assertion assume $M$ has full column rank. The image is
+all of $\mathbb F_2^B$ in the square case. In the other case it is a
+hyperplane. If a hyperplane contains no unit vectors, its nonzero
+defining functional has all coordinates equal to one. Its elements
+would all have even weight, whereas the column for the specified
+vertex has odd weight.
+\end{proof}
+
+\subsection*{Bipartite sides of small cuts}
+
+The kernel-or-unit argument in Theorem~\ref{binary-suppression:thm:global} also applies
+when one part of a subcubic bipartite graph has no degree loss or
+when it has just one vertex of degree two. In the latter case drop
+that vertex from the branch candidates and retain the other part
+as rows. All remaining branch candidates still have three incident
+edges. Whenever there are at least as many candidates as rows minus
+one, either comparison produces a cubic graph by joining two
+copies at the deficient vertex if one occurs.
+
+\begin{corollary}\label{binary-suppression:cor:shores}
+Suppose $G$ minimizes the order of a cubic counterexample. There
+is no nontrivial bipartite connected induced subgraph $F$ with
+at most three edges of $G$ between $V(F)$ and its complement.
+Here nontrivial means $|V(F)|\ge2$.
+\end{corollary}
+\begin{proof}
+For the parts $A,B$ of $F$, let $q_A,q_B$ count the edges leaving
+through their respective vertices. The degree sum identity is
+$3(|A|-|B|)=q_A-q_B$. When $q_A+q_B\le3$, the possible cases up
+to reflection are $(0,0),(1,1),(0,3)$. In the first case the two
+parts are cubic and balanced. In the second case each part has
+one degree-two vertex. Take the cubic vertices on one part as
+branch candidates, leaving one more row than column. In the last
+case the smaller part has only cubic vertices, and the larger
+part has one extra vertex. The possible degree-one vertices on
+the row side cause no problem in Lemma~\ref{binary-suppression:lem:binary}.
+
+In all three cases our construction, with a bridge if necessary,
+gives a cubic counterexample on at most $2\lfloor(2b+1)/3\rfloor$
+vertices, where $b$ is the size of the row side. Since the branch
+candidates have degree three in $F$, there are at least three
+rows. For $b\ge3$ one has $\lfloor(2b+1)/3\rfloor\le b-1$ and
+the shore has at least $2b-1$ vertices. The new graph is strictly
+smaller than $F$ and hence than $G$.
+\end{proof}
+
+In a cubic bipartite graph one may also apply the construction
+after excluding any chosen vertex from the branch candidates.
+The rows still number only one more than the candidates. If the
+graph after deleting that vertex has no power-of-two cycle, its
+suppressed graph has at most $\lfloor(n+1)/3\rfloor$ vertices and
+has minimum degree three or a single degree-two exception.
+Thus the exclusion through order 32 allowing one exception
+in~\cite{binary-suppression:olsen} implies that every cubic bipartite graph on at
+most 96 vertices has a power-of-two cycle avoiding any one
+prescribed vertex.
+
+\begin{theorem}\label{binary-suppression:thm:localcodes}
+Let $G=(A,B;E)$ be as in Lemma~\ref{binary-suppression:lem:binary} and assume that $G$
+contains no power-of-two cycle. For each $a\in A$ choose a binary
+linear space $C_a$ on its incident edges such that every nonzero
+vector has weight at least three. If $\sum_{a\in A}\dim C_a\ge |B|$,
+then there is a smaller graph of minimum degree three without a
+power-of-two cycle. In particular, a minimum-order counterexample
+cannot contain such a bipartite subgraph.
+\end{theorem}
+\begin{proof}
+Send the direct sum of the $C_a$ to $\mathbb F_2^B$ by adding the
+selected edge indicators at each $b$. If the map has a nonzero kernel,
+use any nonzero kernel vector. Otherwise dimensions imply it is a
+linear isomorphism, and a unit vector has a nonzero preimage.
+Retain the edges indicated by the preimage. At each used vertex in
+$A$ there are at least three edges. Every row has zero or two selected
+edges except possibly one, where we drop one edge. Suppress and,
+if needed, identify the degree-two vertices of two copies as in
+Lemma~\ref{binary-suppression:lem:binary} and Theorem~\ref{binary-suppression:thm:global}. The resulting
+graph has at most $2|A|-1<|A|+|B|$ vertices.
+\end{proof}
+
+For a vertex of degree $d$, take direct sums on blocks of incident
+edges. A block of size three contributes one dimension by repetition.
+A block of size five contributes two, using generators $11100$ and
+$00111$. A block of size seven contributes four, using the kernel
+of a $3\times7$ matrix whose columns are the distinct nonzero binary
+triples. A block of size four contributes one by repetition.
+For $d\ne4$ and $d\ge3$ a decomposition into blocks of sizes
+three, five and seven always exists. Each has dimension at least
+one third of its size. If every vertex in $B$ has degree three,
+then $|B|=\sum_{a\in A}d(a)/3$. Consequently a bipartite graph whose
+one part is cubic and whose other part has no vertex of degree four
+is excluded from the unrestricted minimum-order case. The same
+holds if the surplus from the five- and seven-edge blocks covers
+the deficit of the four-edge blocks.
+
+\subsection*{The boundary of the order estimate}
+
+Let $m=|A|=|B|$ in the cubic case and suppose $M$ is invertible over
+$\mathbb F_2$. For each $j\in B$ put $x_j=M^{-1}e_j$,
+$S_j=\operatorname{supp}(x_j)$, and
+$Z_j^0=\{b\in B: N(b)\cap S_j=\varnothing\}$.
+
+\begin{lemma}\label{binary-suppression:lem:equalzeros}
+Assume $G$ has no power-of-two cycle. If $i\ne j$ and $Z_i^0=Z_j^0$,
+there exists a nonempty graph on at most $|S_i\mathbin{\triangle}S_j|$
+vertices without a power-of-two cycle, with minimum degree at least
+three or with precisely one vertex of degree two and all others
+of degree three.
+\end{lemma}
+\begin{proof}
+Use $D_1=S_i\setminus S_j$ and $D_2=S_j\setminus S_i$ as branch
+vertices. For $b\notin\{i,j\}$ both sets $S_i,S_j$ have either no
+neighbours or two neighbours, and in the two-neighbour case the
+two pairs must intersect. The row supplies zero or two neighbours
+in $D_1\cup D_2$, with one from each side in the latter case.
+At each of $i,j$ there are one or three neighbours in the symmetric
+difference. In the three-neighbour case the two colours occur,
+since the even set at that row has two neighbours and the odd
+set has one. Drop one edge in each odd row so that the remaining
+rows are empty or meet both colours once. Then suppress as in
+Lemma~\ref{binary-suppression:lem:binary}. The resulting graph $D$ is bipartite, cubic
+apart from two degree losses, and every cycle lifts to twice its
+length in $G$.
+
+If both losses affect a single vertex, delete that vertex of degree
+one. Its former neighbour is the only vertex of degree two. If there
+are two degree-two vertices in different components, take one
+component with an exception. It remains to handle two such vertices
+$u,v$ in the same component. If they lie in the same part, add $uv$.
+New cycles close even-length paths with one edge and hence have odd
+length. If they lie in opposite parts they have disjoint
+neighbourhoods. Identify them when nonadjacent and contract $uv$ when
+adjacent. In either case new cycles come from odd-length $u$--$v$
+paths and keep those odd lengths. The merged vertex has degree four
+in the identification case and degree two in the contraction case.
+\end{proof}
+
+If
+$3|\operatorname{supp}(x_j)|=2m+1$ for every $j$, the count in
+Lemma~\ref{binary-suppression:lem:binary} is an equality row by row. In particular the
+selected set has three neighbours at row $j$ and two at every other
+row. The complement $U_j=A\setminus\operatorname{supp}(x_j)$ therefore
+has no neighbour at $j$ and exactly one at each other row. Here the
+matrix $Z$ of column indicators of $U_j$ satisfies $MZ=J-I$ over
+the integers, a negative Lehman pair~\cite{binary-suppression:lehman}. Each column has
+size $s=(m-1)/3$. Each row of $Z$ has size $s$ as well, since
+$MZ\boldsymbol{1}=(m-1)\boldsymbol{1}$, $M\boldsymbol{1}=3\boldsymbol{1}$,
+and $M$ is invertible over the reals by $MZ=J-I$.
+
+\begin{lemma}\label{binary-suppression:lem:two}
+Assume $G$ is power-free and the complement sets above attain
+equality for every $j$. There exists a nonempty power-free graph on
+at most $2\lfloor(2m+1)/9\rfloor$ vertices that either has minimum
+degree three or has precisely one vertex of degree two and all
+others of degree three.
+\end{lemma}
+\begin{proof}
+The average of $|U_i\mathbin{\triangle}U_j|$ over unordered pairs
+is $2s(m-s)/(m-1)=(4m+2)/9$. Choose a pair with size at most the
+average, rounded down to an even integer, which is
+$2\lfloor(2m+1)/9\rfloor$. Complementation preserves the symmetric
+difference and each $Z_j^0$ is empty. Apply Lemma~\ref{binary-suppression:lem:equalzeros}.
+\end{proof}
+
+\begin{corollary}\label{binary-suppression:cor:bound}
+The cubic and general exclusions through orders 48 and 40 reported by
+Ducoffe and Dumitru imply that a cubic bipartite counterexample has
+at least 76 vertices, or at least 150 if its biadjacency matrix is
+singular over $\mathbb F_2$. Using instead the cubic lower bound of
+54 attributed to Markstr\"om by Exoo~\cite{binary-suppression:exoo} gives thresholds
+82 and 162 respectively, still using the general exclusion.
+Combining the Ducoffe--Dumitru exclusions with the computational
+exclusion through order 32 allowing one degree-two vertex reported
+in~\cite{binary-suppression:olsen} gives a lower bound of 100 vertices.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{binary-suppression:thm:cubic} first gives $n\ge74$, and $n\ge150$ in the
+singular case. At $n=74$ every inverse column must have weight at
+least 25 by the cubic exclusion, and at most 25 by the row count.
+Hence equality holds and Lemma~\ref{binary-suppression:lem:two} gives a graph on at
+most 16 vertices. If it has minimum degree three this contradicts
+the general exclusion. Otherwise joining two copies by a bridge
+contradicts the cubic exclusion. If the cubic lower bound is 54,
+the first candidate order becomes 80. Every inverse column would
+then have weight 27, and the same equality argument gives a graph
+on at most 18 vertices.
+
+The second search forces every kernel support, or unit preimage
+support, to have at least 33 vertices. In the invertible case this
+first gives $n\ge98$. If $n=98$, every unit preimage attains the
+upper bound 33 and Lemma~\ref{binary-suppression:lem:two} gives a graph on at most
+22 vertices, again contradicting the reported exclusions. All
+orders of cubic bipartite graphs are even.
+\end{proof}
+
+\begin{corollary}
+Assume the exclusions used for the bound 100 in
+Corollary~\ref{binary-suppression:cor:bound}. A cubic bipartite counterexample on 100
+vertices would admit a colour-preserving automorphism fixing at most
+one vertex of each colour.
+\end{corollary}
+\begin{proof}
+The earlier bounds force $M$ to be invertible. Every $S_j$ has odd
+size, since each column of $M$ has odd weight and $Mx_j$ has odd
+weight. Each $S_j$ has at least 33 elements by the one-exception
+exclusion and at most $\lfloor101/3\rfloor=33$ by the row count.
+The same argument for $M^T$ shows that the binary inverse has all
+row and column sums 33 over the integers.
+
+Call $j$ of the first type if it sees one neighbour in $S_j$.
+Such a column has no empty row, by counting incidences. The other
+type sees three neighbours at $j$ and has precisely one empty row
+$p(j)$. Put $p(j)=j$ for the first type. If there are two columns
+of the first type, apply the construction of Lemma~\ref{binary-suppression:lem:equalzeros}.
+The branch set has at most 34 vertices since both complements have
+size 17. The defects are on opposite sides. A separate component
+with a single defect has at most 32 vertices, as the other component
+needs at least three. The adjacent-defect contraction also has
+at most 32 vertices when the branch set has size at most 32.
+
+In the remaining case of size 34 the complements are disjoint.
+Each exceptional row has all three of its neighbours in the branch
+set, two of one colour and one of the other. Choose which of the
+two same-colour incidences to drop at each row. The edges generated
+by these two rows never join the two chosen defects. If all four
+choices gave adjacent defects, the edges from the other rows would
+contain a four-cycle, giving an eight-cycle in $G$. Thus the defects
+can be chosen nonadjacent. Merging them when in the same component
+gives minimum degree three on at most 33 vertices. In all cases
+two columns of the first type contradict an exclusion.
+
+Let $Z$ now be the integer matrix of complement indicators. Then
+$MZ=J-I+2P$, where column $j$ of $P$ has a one only at $p(j)$.
+Since $Z$ has row and column sums 17, comparing row sums in this
+identity gives $P\boldsymbol{1}=\boldsymbol{1}$. Thus $P$ is a
+permutation matrix. Applying the same calculation on the other
+part gives $ZM=J-I+2Q$ for a permutation matrix $Q$. Associativity
+and $JM=MJ$ give $PM=MQ$, which says $PMQ^{-1}=M$. The fixed
+points of $P$ are precisely the columns of the first type. The
+traces of $MZ$ and $ZM$ are equal, so $P$ and $Q$ have equally
+many fixed points. This gives the stated automorphism.
+\end{proof}
+
+\subsection*{Using the adjacency matrix of a nonbipartite graph}
+
+For a cubic graph, the direct analogue would select an independent
+branch set from a nonzero kernel vector or a unit preimage of its
+full binary adjacency matrix. Independence allows the vertices
+outside the branch set to serve as distinct internal vertices of
+the length-two paths. All four of Markstr\"om's 24-vertex cubic
+graphs without 4- or 8-cycles lack such a support. Their binary
+ranks in the graph6 table order are $20,24,22,24$.
+The script \texttt{check\_binary\_examples.py} enumerates each
+feasible affine solution space and tests independence. It also
+reconstructs 8-cycles by both suppression cases on the 14- and
+16-vertex cyclic Haar graphs with offsets $0,1,3$.
+The four Markstr\"om graphs contain 16-cycles. The calculation
+excludes an adjacency-matrix extension based only on forbidding
+4- and 8-cycles. The graph6 inputs are from~\cite{binary-suppression:austegard}.
+
+The same script checks that the second graph in the table has no
+uniform four-edge subdivision of $K_4$. It enumerates branch
+quadruples and checks all six required paths for disjoint interiors.
+In a cubic graph a uniform two-edge subdivision with at most one
+degree-two branch would supply an independent support of the tested
+kind. At most one branch has an unused ambient edge, and an unused
+edge between two branches would require two such incidences. For a
+uniform four-edge subdivision, the absence of 4- and 8-cycles also
+excludes a loop or parallel edges in the kernel. A simple kernel
+on more than four vertices with at most one exception needs at
+least 26 vertices after the subdivision. The only four-vertex
+kernel is $K_4$. Lengths of eight or more for the individual paths
+already require at least 46 vertices. Thus this example also
+excludes a universal dyadic subdivision reduction based only on
+the 4- and 8-cycle restrictions.
+
+Ducoffe and Dumitru give the uniform two-edge subdivision
+reduction~\cite[Lemma~3.5 and Theorem~3.8]{binary-suppression:dd} and report the cubic
+exclusion used in Corollary~\ref{binary-suppression:cor:bound}.
+Their one-exception equivalence~\cite[Theorem~4.2]{binary-suppression:dd} is the
+identification operation used here. The search allowing one
+degree-two vertex is documented in~\cite{binary-suppression:olsen}.
+
+\section{Integer nonbacktracking bounds}
+
+Let $G$ be a finite simple cubic graph on $n$ vertices. Write $A$ for
+its adjacency matrix and $B$ for its nonbacktracking matrix on directed
+edges. The trace $\operatorname{tr}B^j$ counts cyclically nonbacktracking
+closed walks of length $j$. In the bipartite case write $m=n/2$; in
+the general case write $m=n$. The starting point is the spectral bound
+of Olsen for $\operatorname{tr} B^L=0$~\cite{nonbacktracking-bounds:olsen}. The integrality of
+the entries of an adjacency polynomial strengthens it.
+
+\begin{theorem}\label{nonbacktracking-bounds:thm:trace}
+Let $k\ge2$ be even. If $\operatorname{tr} B^{2k}=0$, then
+\[
+ m\ \ge\ 2^{k-1}+5.
+\]
+In particular, for a missing nonbacktracking walk length $16$, the
+order of a cubic graph is at least $134$, or $266$ if bipartite.
+\end{theorem}
+
+\begin{proof}
+Let $p_j(t)=\mu_+(t)^j+\mu_-(t)^j$ where $\mu_\pm(t)$ are the roots
+of $z^2-tz+2$. Equivalently $p_0=2$, $p_1=t$ and
+$p_j=tp_{j-1}-2p_{j-2}$, so $P=p_k(A)$ is symmetric and integral.
+Put $s=2^k$. The Ihara--Bass determinant identity in the cubic case
+gives, for even $j$,
+\[
+ \operatorname{tr}B^j=n+\operatorname{tr}p_j(A).
+\]
+The extra $n$ comes from the $n/2$ eigenvalues of $B$ at each of $1$
+and $-1$ in the determinant factor $(1-u^2)^{n/2}$. Also
+$p_{2k}=p_k^2-2s$ and $p_k(3)=s+1$. A cyclically nonbacktracking
+walk of length $k$ could be traversed twice, so its trace is zero as
+well. Consequently
+\[
+ \operatorname{tr}P=-n,\qquad
+ \sum_{x,y}P_{xy}^2=n(2s-1),\qquad
+ P\boldsymbol{1}=(s+1)\boldsymbol{1}.
+\]
+When $G$ is bipartite, $P$ has support within the two parts because
+$p_k$ is an even polynomial. Count all $nm$ entries within the parts
+in that case, or all $nm=n^2$ entries otherwise. For each integer
+$z$, put $f(z)=z^2-3z+2=(z-1)(z-2)\ge0$. On the diagonal,
+$\sum_x P_{xx}^2\ge n$ by Cauchy--Schwarz and the diagonal sum $-n$.
+Thus the diagonal alone contributes at least $6n$ to the sum of $f$.
+The total sum of $f$ on the counted entries is
+$n(2s-1)-3n(s+1)+2nm=n(2m-s-4)$, proving the bound.
+\end{proof}
+
+\begin{corollary}\label{nonbacktracking-bounds:cor:girth}
+Suppose $k$ is even, $G$ has girth $g$ with $k<g\le 2k$, and $G$
+has no simple cycle of length $2k$. Put $h=g-k-1$ and
+\[
+ e=1+\!\!\sum_{\substack{2\le j\le h\\j\text{ even}}}\!3\cdot2^{j-1},
+ \qquad
+ o=\!\!\sum_{\substack{1\le j\le h\\j\text{ odd}}}\!3\cdot2^{j-1}.
+\]
+Then $n\ge 2^{k-1}+2+3e+o$. If $G$ is bipartite,
+$n\ge 2(2^{k-1}+2+3e)$.
+\end{corollary}
+
+\begin{proof}
+A cyclically nonbacktracking closed walk with a repeated vertex splits
+at that vertex into two nonempty closed walks with no internal
+backtrack. Each contains a simple cycle and has length at least $g$.
+To see the cycle, take a shortest nonempty subwalk between repeated
+vertices of either piece. It is neither a loop nor an internal
+two-edge backtrack. Therefore $2k<2g$ and the absence of $C_{2k}$
+imply $\operatorname{tr}B^{2k}=0$.
+
+Let $W_j$ count nonbacktracking walks of length $j$ with given start
+and end vertices, without imposing a condition at the start/end
+junction. Then $W_0=I$, $W_1=A$, $W_2=A^2-3I$ and
+$W_j=AW_{j-1}-2W_{j-2}$ for $j\ge3$. Substituting the recurrences
+gives for positive even $k$
+\[
+ p_k(A)=W_k-W_{k-2}-W_{k-4}-\cdots-W_0.
+\]
+Every nonbacktracking walk of length at most $k$ is simple, since the
+girth exceeds $k$. If $x,y$ are at distance $j\le h$, their shortest
+path is the only path of length at most $k$ between them: any two such
+paths, one of length $j$, would have a cycle in their union of length
+at most $j+k<g$. This also covers $x=y$ using the walk of length zero.
+Thus $P_{xy}=-1$ at the even distances $j\le h$ and $P_{xy}=0$ at
+the odd ones. Since $2h+1<g$, every vertex has the stated numbers of
+vertices at these distances by the cubic tree count. In the sum of
+$f$ from Theorem~\ref{nonbacktracking-bounds:thm:trace}, each such $-1$ contributes $6$ and
+each such zero contributes $2$. In the bipartite case the odd distances
+are outside the counted entries. This gives both bounds.
+\end{proof}
+
+For example, a cubic graph of girth at least $12$ on fewer than $166$
+vertices contains a $16$-cycle, and a cubic bipartite graph of girth at
+least $12$ on fewer than $302$ vertices contains one. For girths $12$
+through $15$ this follows from the bounds with $h\ge3$. Girth $16$
+already supplies the required cycle. At girth at least $17$, the
+radius-eight cubic tree count gives at least $766$ vertices.
+
+\section{Shortest odd cycles and pentagon components}
+
+Robertson classified connected cubic graphs of girth five whose edges
+all lie on pentagons~\cite{pentagon-support:robertson}. We study the components of the
+pentagon union when eight-cycles are forbidden, and first give a
+cycle-cover argument that applies at any odd girth.
+
+\begin{lemma}\label{pentagon-support:lem:cover}
+Suppose a family of simple cycles of a finite cubic graph covers all
+its edges. Some two cycles share an edge and take different
+continuations at both endpoints of that edge.
+\end{lemma}
+
+\begin{proof}
+At an endpoint of an edge $e$, call $e$ mixed if cycles in the family
+through $e$ use both possible continuations there. If $e$ is mixed at
+both endpoints, two cycles differ at both: their pairs of continuation
+choices lie in $\{0,1\}^2$, and any subset projecting onto both
+coordinates contains an opposite pair.
+
+Assume no edge is mixed at both endpoints. At each vertex the family
+uses at least two of the three incident edge pairs. Where it uses
+all three, all incident edges are mixed. Where it uses exactly two,
+their common edge is the only mixed edge at that vertex. Its cycle
+count is the sum of the two other incident edge counts, so is greater
+than either of them. Starting at any vertex, follow a mixed edge to
+its other end. There it is unmixed, so just two edge pairs are used
+and the unique mixed edge has a strictly greater count. Iterating
+would give an indefinitely increasing sequence of cycle counts.
+\end{proof}
+
+\begin{theorem}\label{pentagon-support:thm:odd}
+Suppose a finite cubic graph has odd girth $g$ and every edge lies on
+a cycle of length $g$, where $g$ denotes the girth among all cycles.
+Then it contains a cycle of length $2g-2$. In particular this proves
+the Erd\H{o}s--Gy\'arf\'as conjecture for cubic graphs of girth
+$2^k+1$ whose shortest cycles cover their edges.
+\end{theorem}
+
+\begin{proof}
+Between any two vertices on a girth cycle of odd length $g$, the
+shorter arc is the unique shortest path. A different path of no
+greater length would give a cycle of length at most $g-1$ in the
+union. Thus the intersection of two distinct girth cycles is
+connected whenever nonempty, and is a path. Its length is at most
+$(g-1)/2$, since a longer shared path would force the complementary
+shorter arc to be shared too. Apply Lemma~\ref{pentagon-support:lem:cover} to the
+girth cycles. The two cycles it gives share just the edge with
+different continuations. Their symmetric difference is the desired
+cycle.
+\end{proof}
+
+\begin{theorem}\label{pentagon-support:thm:pentagons}
+Suppose a finite simple cubic graph is triangle-free and contains
+neither $C_4$ nor $C_8$. In the subgraph formed by the union of its
+pentagons, each connected component consists of one of the following.
+\begin{enumerate}
+\item A single pentagon.
+\item Two pentagons with a common path of length two, forming a theta
+      with path lengths $2,3,3$.
+\item Three pentagons on seven vertices. The union is a triangle and
+      three internally disjoint two-edge paths from its vertices to
+      a common centre.
+\end{enumerate}
+Each component is induced. At least $3|V(G)|/14$ edges of $G$ lie on
+no pentagon.
+\end{theorem}
+
+\begin{proof}
+If there are pentagons then the girth is five. By the geodesic
+argument in Theorem~\ref{pentagon-support:thm:odd}, any two intersect in a path of
+length at most two. It contains an edge by cubicity, and its length
+cannot be one, since that would give an eight-cycle. If an edge is in
+more than one pentagon, at one endpoint all the pentagons through it
+must use the same continuation, by the continuation-pair argument in
+Lemma~\ref{pentagon-support:lem:cover}. Otherwise two of them would share just that
+edge. A fixed two-edge path is on at most two pentagons: extend it by
+one edge at an end in at most two ways, and the last vertex must then
+be a common neighbour of the two end vertices. There is at most one
+such neighbour because $G$ is $C_4$-free. Hence an edge is on at most
+two pentagons.
+
+In the intersection graph of pentagons, a vertex has at most two
+neighbours, because each neighbour uses two edges of that pentagon
+and the overlaps are edge-disjoint. If a pentagon intersects two
+others, the two overlap paths meet at a vertex of that pentagon.
+The other two pentagons therefore intersect as well. This makes the
+intersection graph a disjoint union of cliques of order at most
+three. In a component of three pentagons, let $v$ be the common
+vertex just found. Each pair shares a two-edge path starting at
+$v$, and the three paths take the three distinct incident edges.
+They have no further common vertices, since that would form a
+triangle or a four-cycle. Each pentagon uses two of the paths and
+joins their outer ends by one edge. This is the third listed shape.
+
+Any additional edge inside a component would join two of its
+degree-two vertices. In the first shape a chord of the pentagon
+gives a triangle. In the second shape every nonadjacent pair of
+degree-two vertices is at distance two or three, and in the third
+shape all degree-two vertices have the common neighbour $v$. An
+additional interior edge in any shape gives a triangle or a
+four-cycle.
+
+The three shapes have orders $5,7,7$ and respectively $5,5,3$
+incidences with edges outside the pentagon union. Vertices off the
+union have three such incidences each. The total number of those
+incidences is at least $3|V(G)|/7$, and each edge counts twice.
+\end{proof}
+
+\begin{corollary}
+The Erd\H{o}s--Gy\'arf\'as conjecture holds for every cubic graph built
+by joining copies of the seven-vertex three-pentagon shape at their
+three degree-two vertices, one new edge at each such vertex, between
+distinct copies.
+\end{corollary}
+
+\begin{proof}
+Write $p_i$ for the degree-two vertices and $x_i$ for their neighbours
+on the outer triangle. Between $p_1$ and $p_2$ there are paths of
+every length $2$ through $6$. Use the centre for length two, one or
+two edges of the triangle for lengths three and four, and the centre,
+$p_3$ and one or two edges of the triangle for lengths five and six.
+By symmetry the same holds for each pair of ports. Contracting the
+shapes gives a loopless cubic multigraph. A cycle of length $r\ge2$
+in it, allowing a pair of parallel edges as a two-cycle, lifts to
+cycles of every length from $3r$ to $7r$. This interval contains a
+power of two.
+\end{proof}
+
+\begin{corollary}
+If a triangle-free vertex-transitive cubic graph of girth five avoids
+$C_4$ and $C_8$, its pentagons form a spanning two-factor.
+\end{corollary}
+
+\begin{proof}
+Vertex transitivity makes the number of pentagons per vertex constant
+and positive. In the theta shape that number is one or two. In the
+three-pentagon shape it is two away from the centre and three at the
+centre. Thus only the single-pentagon components can occur.
+\end{proof}
+
+\subsection*{Pentagon truncation}
+
+Let $Q$ be any finite simple $5$-regular graph with a rotation system.
+Its truncation replaces each vertex by a pentagon with its five
+incident edges attached in their cyclic order. Suppose two distinct
+faces have simple boundaries and meet precisely in their shared edge
+and its ends. This holds, for example, if $Q$ has a polyhedral embedding
+in any surface and the rotation system is taken from that embedding.
+The symmetric difference is a simple cycle of length $r\ge4$. It
+uses adjacent ports in each pentagon apart from the ends of the shared
+edge. At each of those ends it uses the ports on either side of the
+shared edge, at distance two on the pentagon. Lifting this cycle, the
+ordinary turns add $1$ or $4$ internal edges and the two exceptional
+turns add $2$ or $3$ each. The new graph therefore contains a cycle of
+every length in $[2r+2,5r-2]$. This interval contains $16$ if $r$ is
+four or five, and it contains a power of two for every $r\ge6$ by
+its endpoint ratio. Thus these truncations satisfy the conjecture.
+
+\section{Two-terminal constructions around a ring}
+
+Let $H$ be a connected finite simple graph with two distinct degree-two
+vertices $x,y$, and all other degrees at least three. Suppose $H$ has no
+simple cycle of length $2^k$ for $k\ge2$. Let $S$ be the set of lengths
+of its simple $x$--$y$ paths. A recent path-length reformulation
+observes that one can make a counterexample by joining copies of $H$
+in a ring when $\max S\le2\min S$~\cite{two-terminal-rings:pathreformulation}. Here we
+allow two kinds of joining and give an effective decision for this
+construction for every finite $S$.
+
+Take $r\ge3$ disjoint copies. At each interface between $y_i$ and
+$x_{i+1}$, either add an edge or identify the two vertices. Do this at
+all $r$ interfaces, with subscripts taken modulo $r$. Write $u$ for
+the number of added edges. Every unmerged terminal has degree three,
+and every merged terminal has degree four. The graph is simple, since
+different copies share at most one vertex and each terminal takes part
+in only one interface. A simple cycle using multiple copies uses each
+interface at most once. Its route around the ring must then use all
+interfaces and one terminal path in every copy. Conversely every such
+selection gives a simple cycle. Outside the copies, the exact set of
+cycle lengths is
+\begin{equation}\label{two-terminal-rings:eq:ring}
+ rS+u=\{s_1+\cdots+s_r+u:s_i\in S\}.
+\end{equation}
+Thus this construction gives a counterexample precisely when
+$rS+u$ avoids the powers of two. All those lengths are at least three,
+so treating $1$ and $2$ as powers makes no difference.
+
+\begin{lemma}\label{two-terminal-rings:lem:fringes}
+Let $a=\min S$, $b=\max S$ and $\Delta=b-a$. Assume
+$\gcd\{s-a:s\in S\}=1$. Write $U=S-a$ and $V=b-S$, and let
+$F_-$ and $F_+$ be the nonnegative integers missing from the additive
+semigroups generated by $U$ and $V$, respectively. Then $F_-$ and
+$F_+$ are finite, and for all sufficiently large $r$,
+\[
+ rS=[ra,rb]\cap\mathbb Z\ \setminus\bigl((ra+F_-)\cup(rb-F_+)\bigr).
+\]
+There are computable nonnegative integers $C,D$ such that even before
+this equality holds, $rS$ contains $[ra+C,rb-D]\cap\mathbb Z$ for
+every $r$.
+\end{lemma}
+
+\begin{proof}
+For each residue $i$ modulo $\Delta$, choose a sum $s_i$ of $t_i$
+elements of $U$ in that residue. These sums exist since the residues
+of $U$ generate the finite cyclic group, so their nonnegative sums
+also generate it. When $r\ge t_i$, the values
+$s_i+k\Delta$, $0\le k\le r-t_i$, lie in $rU$ by adjoining copies of
+$\Delta$ and padding with zeros. In all cases the values of residue
+$i$ in $[C,r\Delta-D]$, where
+\[
+ C=\max_i s_i,\qquad D=\max_i(t_i\Delta-s_i),
+\]
+lie in that progression. In particular, there are no semigroup gaps
+at or beyond $C$ on the lower side, or at or beyond $D$ on the upper
+side, by choosing $r$ large and reflecting $rU$ into $rV$ for the latter.
+This proves finiteness and the central interval. For each
+representable value below $C$ or $D$, choose one finite representation
+in the relevant semigroup. Once $r$ exceeds the lengths of all these
+representations, padding with zeros gives exactly the asserted fringes.
+\end{proof}
+
+Call a residue modulo an integer \emph{recurrent} if it is the residue
+of $2^k$ for infinitely many $k$. They can be listed by iterating the
+doubling map modulo that integer until a residue repeats.
+
+\begin{theorem}\label{two-terminal-rings:thm:ring}
+Write $a=\min S$, $b=\max S$, and put $g=\gcd\{s-a:s\in S\}$, taking
+$g=0$ when $S$ is a singleton.
+\begin{enumerate}
+\item If $g\ne1$ or $b\le2a$, there are arbitrarily large rings that
+      avoid powers of two.
+\item If $g=1$ and $b>2a+1$, every sufficiently large ring contains
+      a power of two, for every choice of its interfaces. In fact
+      this holds for every $r$ satisfying $r(b-2a-1)\ge2C+D$,
+      with $C,D$ from Lemma~\ref{two-terminal-rings:lem:fringes}.
+\item If $g=1$ and $b=2a+1$, put $A=a+1$ and use the sets $F_-,F_+$
+      from Lemma~\ref{two-terminal-rings:lem:fringes}. There are arbitrarily large
+      avoiding rings precisely when at least one of the following
+      finite tests succeeds, for $0\le s<2C+D$.
+      \begin{itemize}
+      \item There is $h\in F_-$ such that $h-s$ is recurrent modulo
+            $A$ and either $2h>s$ or $s-2h\in F_+$.
+      \item There is $h\in F_+$ such that $-s-h$ is recurrent modulo
+            $2A$ and either $h>s$ or $(s-h)/2\in F_-$.
+      \end{itemize}
+\end{enumerate}
+When there are only finitely many avoiding rings, a bound for $r$ and
+the individual surviving $(r,u)$ can be computed from $S$.
+\end{theorem}
+
+\begin{proof}
+In the singleton case, choose $u$ so $ra+u$ is odd. For $g>1$ even,
+all sums have the parity of $ra+u$, so the same choice works. When
+$g>1$ is odd, choose a prime $p$ dividing $g$ and set $u\equiv-ra\pmod p$.
+For $r\ge p-1$ such a choice is possible with $0\le u\le r$, and
+every sum is divisible by $p$. For $b\le2a$ take $u=r$, and for large
+$k$ choose $r$ strictly between $2^k/(a+1)$ and $2^{k+1}/(b+1)$.
+The interval of possible lengths then lies strictly between two powers.
+
+For $g=1$ and $b>2a+1$, Lemma~\ref{two-terminal-rings:lem:fringes} places an integer
+interval from $ra+u+C$ to $rb+u-D$ inside $rS+u$. Its upper endpoint
+is at least twice the lower one when $r(b-2a)-u\ge 2C+D$. This proves
+the stated uniform bound.
+
+Suppose $g=1$ and $b=2a+1$. Write $s=r-u$ for the number of
+identifications. The possible range is $[L,R]$ where
+\[
+ L=rA-s,\qquad R=2rA-s=2L+s.
+\]
+For $s\ge2C+D$, the central interval itself has upper endpoint at
+least twice its lower endpoint, so only finitely many $s$ need be
+considered. Fix one of them. For all large $r$ the fringe formula
+applies. The interval $[L,R]$ contains at least one power. To avoid
+all powers in the sumset, every power in the interval must lie in
+one of its two sets of holes.
+
+If there is a power $P=L+h$ for $h\in F_-$, the only other power
+that might be in the interval is $2P$, since $L$ grows and $s,h$ are
+fixed. It is in the interval precisely when $2h\le s$, at distance
+$s-2h$ from $R$. Also $r=(P+s-h)/A$ is an integer precisely when
+$P\equiv h-s\pmod A$. If instead there is a power $P=R-h$ with
+$h\in F_+$, the only other possibility is $P/2$, and it is in the
+interval precisely when $h\le s$, at distance $(s-h)/2$ from $L$.
+Here $r=(P+s+h)/(2A)$ requires $P\equiv -s-h\pmod{2A}$. For large
+$r$, each possible residue in these equations is recurrent. Conversely
+each successful test supplies unbounded $P$ in the indicated residue,
+and hence unbounded integer $r$ with $u=r-s$ and no power in the sumset.
+
+The choices of the finite residue representatives in
+Lemma~\ref{two-terminal-rings:lem:fringes} bound when the fringes stabilize. Taking $L$
+larger than twice the sum of the fringe bounds and $s$ ensures that no
+third power fits in either test. The finite doubling orbits also
+bound the powers in nonrecurrent residues. These bounds, together
+with the uniform central interval bound in the second case, give a
+finite search for any remaining $(r,u)$.
+\end{proof}
+
+\begin{corollary}
+Suppose $b=2a+1$ and $a+1$ is odd. If $a+1\notin S$, an arbitrarily
+large ring gives a counterexample. The same conclusion holds if
+$a+1$ is a power of two and $a+1\notin S$.
+\end{corollary}
+
+\begin{proof}
+The case $g\ne1$ is already covered. Otherwise $1\in F_-$. If
+$A=a+1$ is odd, take $h=1$ and $s=0$, since $1$ is recurrent modulo
+$A$. If $A$ is a power of two, take $h=s=1$, since $0$ is recurrent
+modulo $A$. Both choices pass the lower-fringe test.
+\end{proof}
+
+For example the abstract spectrum $S=\{3,6,7\}$ has no avoiding ring
+using only added edges. Its extreme weights $4$ and $8$ already give
+cycles of lengths $4r,4r+4,\ldots,8r$, which include a power of two.
+Using one identification instead does avoid all powers when $r$ is a
+large power of two. The range is then $[4r-1,8r-1]$, and the unique
+power $4r$ is one above its lower endpoint, a missing length. This
+example is arithmetic and does not assert that an eligible $H$ realizes
+that spectrum.
+
+\section{Uniform two-edge subdivisions}
+
+\begin{theorem}\label{subdivision-obstruction:thm}
+Fix integers $r\ge0$ and $g\ge3$. There are arbitrarily large simple
+cubic graphs of girth greater than $g$ that contain no subgraph
+obtained by replacing every edge of a nonempty graph $K$ by a
+two-edge path, when $K$ satisfies $2\le d_K(v)\le3$ for all $v$ and
+at most $r$ vertices of $K$ have degree two. The graphs can be chosen
+with any prescribed lower bound on cyclic edge connectivity.
+In fact this holds with probability tending to one for uniformly
+random labelled cubic graphs conditioned on girth greater than
+$\max(g,2r)$.
+There is also an absolute $\eta>0$ such that a uniformly random
+labelled cubic graph, with probability tending to one, has no such
+subdivision with at most $\eta|V(K)|$ degree-two vertices in $K$.
+\end{theorem}
+
+\begin{proof}
+Take the cubic pairing model on $n$ vertices, with $n$ even.
+Let $s$ be the number of branch vertices of a subdivision and $d\le r$
+the number of them with degree two. There are $t=(3s-d)/2$ internal
+vertices. A prospective embedding of the unordered vertex sets
+and used stubs is described by choosing $s$ branch vertices, the
+$d$ exceptions, and $t$ other vertices. At each exception and each
+internal vertex choose two of its three stubs. Every used branch
+stub must be paired with a used internal stub. The expected number
+of these selections is
+\[
+ E_{s,d}=
+ \binom{n}{s}\binom{s}{d}\binom{n-s}{t} 3^{d+t}
+ \frac{(2t)!(3n-4t-1)!!}{(3n-1)!!}.
+ \tag{1}\label{subdivision-obstruction:eq:count}
+\]
+Use zero for inadmissible indices and $(-1)!!=1$. Counting all such
+selections also allows some multigraph kernels, which is harmless
+for the upper bound.
+
+First take $s/n\ge\varepsilon$, with $\varepsilon>0$ fixed. Put
+$a=\min(s/n,2/5)$. Stirling's formula in \eqref{subdivision-obstruction:eq:count} gives
+$\log E_{s,d}=nF(a)+O_r(\log n)$ uniformly for admissible $s,d$,
+where
+\[
+ F(a)=\frac a2\log a+\frac{3a}{2}\log2
+       -\left(1-\frac{5a}{2}\right)\log\left(1-\frac{5a}{2}\right)
+       +\frac32(1-2a)\log(1-2a).
+\]
+Here $0\log0=0$. To see the uniformity at the endpoints, use
+$\log k!=k\log k-k+O(\log(n+2))$ for every factorial argument
+$k\le3n$ and convert the double factorials by
+$(2j-1)!!=(2j)!/(2^j j!)$. Replacing $t$ by $3s/2$ and clipping
+$s/n$ at $2/5$ changes each normalized argument by $O_r(1/n)$.
+The functions $x\log x$ therefore change the exponent by at most
+$O_r(\log n)$. The order-$n\log n$ terms cancel.
+
+We check that $F(a)<0$ for $0<a\le2/5$. With
+$u=a/[2(1-2a)]$ one has
+\[
+ F'(a)=\tfrac12\log(16u(1-u)^5).
+\]
+The expression inside the logarithm increases to its maximum at
+$u=1/6$, then decreases. It is above one at $u=1/5$ and below one
+at $u=1/4$. The only interior local maximum of $F$ is therefore
+between $a=2/9$ and $a=1/4$. Direct substitution gives
+\[
+ \exp(18F(2/9))=\frac{5^{15}}{2^8 9^9}<\tfrac12 .
+\]
+Also $16(1/6)(5/6)^5<2$, so $F'(a)<\tfrac12\log2$. Over the
+interval $[2/9,1/4]$ this gives an increment of at most
+$\log2/72$. The local maximum is strictly negative. Together
+with $F(0)=0$, the sign changes of the derivative give the desired
+strict inequality on the whole positive interval. Hence the sum
+of \eqref{subdivision-obstruction:eq:count} for $s\ge\varepsilon n$ decays exponentially.
+
+For $s\le\varepsilon n$ choose $\varepsilon\le1/4$. Since
+$t\ge s$ and $2t\le3s$, the binomial bounds and the pairing factor
+give
+\[
+ \begin{split}
+ \binom{n}{s}&\le(en/s)^s,\\
+ \binom{n-s}{t}3^t&\le(3en/s)^t,\\
+ \frac{(2t)!(3n-4t-1)!!}{(3n-1)!!}
+     &\le \left(\frac{2t}{3n-4t}\right)^{2t}
+      \le (2s/n)^{2t}.
+ \end{split}
+\]
+Using $\binom{s}{d}3^d\le6^s$ and $t-s=(s-d)/2$ gives
+$E_{s,d}\le C^s(s/n)^{(s-d)/2}$ for an absolute constant $C$.
+Choose $\varepsilon$ smaller so that $C\sqrt{\varepsilon}\le1/2$.
+For $s\ge(2r+10)\log n$, the latter bound is at most
+$n^{r/2}2^{-s}$, whose sum is $o(1)$. For
+$r<s<(2r+10)\log n$, rewrite it as
+$C^r(C\sqrt{s/n})^{s-r}$ and sum a geometric upper bound, again
+giving $o(1)$. Thus with probability tending to one the pairing
+has no such subdivision with more than $r$ branch vertices.
+
+The event of being simple with girth greater than
+$\max(g,2r)$ has probability bounded away from zero by the joint
+short-cycle Poisson limit for the pairing model~\cite[Theorem 2.6]{subdivision-obstruction:wormald}.
+Conditional on this event the graphs are uniform. A nonempty
+graph $K$ of minimum degree two on $s\le r$ vertices has a cycle
+of length at most $r$, which would give a cycle of length at most
+$2r$ in the cubic graph. This excludes the remaining sizes.
+
+For the proportional claim let $b=t/n$ and $c=d/n$. With
+$a=s/n$, the exponent $n^{-1}\log E_{s,d}$ differs by
+$O(\log n/n)$ from
+\[
+ \begin{split}
+ \Phi(a,c)={}&-a\log a-b\log b-(1-a-b)\log(1-a-b)\\
+     &+a\mathcal H(c/a)+(c+b)\log3+2b\log(2b)\\
+     &+\tfrac12(3-4b)\log(3-4b)-\tfrac32\log3 ,
+ \end{split}
+\]
+where $b=(3a-c)/2$ and $\mathcal H(x)=-x\log x-(1-x)\log(1-x)$.
+This follows from the same factorial calculation, now keeping $d$
+in the exponent. For $a\ge\varepsilon$ this function is continuous
+on the compact feasible region, including zero terms by continuity.
+Since $\Phi(a,0)=F(a)<0$, compactness gives an
+$\eta\in(0,1/2]$ so that $\Phi$ is bounded away from zero on the
+negative side throughout the feasible region with $c\le\eta a$.
+Here $\varepsilon$ can be fixed first so that
+$C\varepsilon^{1/4}\le1/2$.
+
+For $s\le\varepsilon n$ and $d\le\eta s$ the bound above becomes
+$E_{s,d}\le(C(s/n)^{1/4})^s$. Sum this with at most $s+1$ choices
+of $d$. Up to $s\le10\log n$ the base is at most
+$C(10\log n/n)^{1/4}=o(1)$. Beyond that point and up to
+$\varepsilon n$ it is at most $1/2$. Both sums tend to zero.
+Conditioning the pairing model on simplicity preserves the
+conclusion, since simplicity has probability bounded away from zero.
+
+To require cyclic edge connectivity at least $k$, take
+$k>\max(g,2r)$. For fixed $k$ the probability of cyclic edge
+connectivity at least $k$ in the simple model has a positive limit
+by \cite[Theorem 2.12]{subdivision-obstruction:wormald}. Such cubic graphs on $n>2k$ have
+girth at least $k$. In fact the vertex set of a shorter cycle of
+length $j$ has at most $j$ edges leaving it, and its complement has
+at least $(3(n-j)-j)/2>n-j-1$ edges, so contains a cycle.
+The absence of the subdivisions already holds with conditional
+probability tending to one in the girth range $>\max(g,2r)$.
+\end{proof}
+
+\begin{corollary}
+For any fixed length cutoff, forbidding power-of-two cycles up to
+that cutoff cannot force a nonzero binary vector of independent
+support whose image under the adjacency matrix has weight at
+most one in a cubic graph.
+\end{corollary}
+\begin{proof}
+For such a support take all edges incident to it. Every outside
+vertex has zero or two selected incidences, except for at most
+one vertex with one or three. Drop one incidence at that vertex
+and suppress every remaining vertex with two selected incidences.
+The result has all degrees three except possibly one degree-two
+vertex. Girth greater than four makes the suppressed graph simple.
+Apply Theorem~\ref{subdivision-obstruction:thm} with $r=1$ and with girth larger than the
+cutoff and four.
+\end{proof}
+
+For comparison, the pairing count changes at the next dyadic scale.
+For $s$ cubic branch vertices write $m=3s/2$. A subdivision using
+paths of length $L$ needs $t=(L-1)m$ internal vertices. After
+choosing the two used stubs at each internal vertex, pair the $3s$
+branch stubs into $m$ abstract edges, then distribute the $t$ internal
+vertices in ordered positions on those edges. Each internal vertex
+has two choices of orientation. The resulting expected number of
+such selections in the pairing model is
+\[
+ \binom ns\binom{n-s}{t}3^t
+ \frac{(3s-1)!!\,t!\,2^t(3n-3s-2t-1)!!}{(3n-1)!!}.
+\]
+This counts pairings with a possibly nonsimple kernel. If $a=s/n$
+and $b=t/n$, the normalized logarithm tends to
+\[
+ \frac a2\log a+b\log2 -(1-a-b)\log(1-a-b)
+   +\frac{3-3a-2b}{2}\log(1-a-2b/3).
+\]
+For $L=4$ and $a=1/10$, the exponential of twenty times this limit
+is $2^{26}/5^{10}>1$. Thus the first moment used for $L=2$ has
+positive exponential rate at $L=4$ for a fixed positive branch
+density. Existence at that scale requires a different argument.
+\section*{Research disclosure and materials}
+The work was developed with AI assistance in MathLab under the direction
+of Chengyi Fang. Proofs, source and any computational materials used in
+the results are associated with the versioned MathLab release.
+
+\begingroup\small\begin{thebibliography}{99}
+\bibitem{problem} T. F. Bloom (ed.), \emph{Erd\H{o}s Problem \#64}.
+\url{https://www.erdosproblems.com/64}.
+\bibitem{liu-montgomery} H. Liu and R. Montgomery, \emph{A solution to
+Erd\H{o}s and Hajnal's odd cycle problem}, J. Amer. Math. Soc. 36 (2023),
+1191--1234. \href{https://arxiv.org/abs/2010.15802}{arXiv:2010.15802}.
+\bibitem{carr} M. Carr, \emph{Every minimal counterexample to the
+Erd\H{o}s--Gy\'arf\'as conjecture is predominantly cubic}, preprint, 2026.
+\href{https://arxiv.org/abs/2605.22844}{arXiv:2605.22844}.
+\bibitem{petersen-covers:exoo} G. Exoo, \emph{Voltage graphs, group presentations and
+cages}, Electron. J. Combin. \textbf{11} (2004), Note 2.
+\href{https://www.combinatorics.org/ojs/index.php/eljc/article/view/v11i1n2}{Journal article}.
+\bibitem{petersen-covers:kelley} C. A. Kelley and J. L. Walker, \emph{LDPC codes from
+voltage graphs}, 2008 IEEE International Symposium on Information Theory,
+792--796. \href{https://doi.org/10.1109/ISIT.2008.4595095}{DOI}.
+\bibitem{pathwidth-three:bachtler}
+O. Bachtler and I. Heinrich,
+\emph{Automated testing and interactive construction of unavoidable sets
+for graph classes of small path-width},
+\href{https://doi.org/10.1002/jgt.22964}{J. Graph Theory,
+doi:10.1002/jgt.22964}. \href{https://arxiv.org/abs/2010.08373}{arXiv:2010.08373}.
+\bibitem{two-defect-suppression:dd}
+G. Ducoffe and B. Dumitru,
+\href{https://arxiv.org/abs/2609.28594}{Towards a more structured search for
+Erd\H{o}s--Gy\'arf\'as counter-examples}, arXiv:2609.28594, 2026.
+\bibitem{two-defect-suppression:olsen}
+M. Olsen, \href{https://github.com/mcolsen/erdos-gyarfas/blob/main/REPORT.md}
+{Erd\H{o}s--Gy\'arf\'as counterexample campaign}, \S2g, 2026.
+\bibitem{binary-suppression:dd}
+G. Ducoffe and B. Dumitru, \emph{Towards a more structured search for
+Erd\H{o}s--Gy\'arf\'as counter-examples},
+\href{https://arxiv.org/html/2609.28594v1}{arXiv:2609.28594} (2026).
+\bibitem{binary-suppression:olsen}
+\emph{The block program}, companion note to the
+\href{https://github.com/mcolsen/erdos-gyarfas/blob/main/notes/block-program.md}
+{Erd\H{o}s--Gy\'arf\'as computational campaign} (2026).
+\bibitem{binary-suppression:lehman}
+D. Mayhew, I. Pivotto and G. F. Royle,
+\emph{Structure of cubic Lehman matrices},
+\href{https://arxiv.org/abs/1805.07576}{arXiv:1805.07576}.
+\bibitem{binary-suppression:exoo}
+G. Exoo, \emph{Three graphs and the Erd\H{o}s--Gy\'arf\'as conjecture},
+\href{https://arxiv.org/abs/1403.5636}{arXiv:1403.5636} (2014).
+\bibitem{binary-suppression:austegard}
+O. Austegard, \emph{Erd\H{o}s--Gy\'arf\'as notes},
+\href{https://github.com/oaustegard/experiments/blob/main/erdos-gyarfas/note.html}
+{order-24 graph6 table}.
+\bibitem{nonbacktracking-bounds:olsen}
+M. Olsen, \href{https://github.com/mcolsen/erdos-gyarfas/blob/main/notes/trace-moore-bound.md}
+{A Moore-type bound for point-holes in the non-backtracking walk spectrum},
+research note, 2026.
+\bibitem{pentagon-support:robertson}
+N. Robertson, \href{https://doi.org/10.4153/CJM-1971-004-0}
+{Pentagon-generated trivalent graphs with girth 5}, Canadian Journal of
+Mathematics 23 (1971), 36--47.
+\bibitem{two-terminal-rings:pathreformulation}
+\href{https://isitsolved.com/journal/2612.00582/a-lean-formalization-of-iis-2611-00573-and-a-path-length}
+{A Lean formalization of iis:2611.00573 and a path-length reformulation of Erd\H{o}s problem 64},
+iis:2612.00582, 2026.
+\bibitem{subdivision-obstruction:wormald}
+N. C. Wormald, \emph{Models of random regular graphs},
+Surveys in Combinatorics (1999), pp. 239--298.
+\href{https://users.monash.edu/~nwormald/papers/regsurvey.pdf}{Author version}.
+\end{thebibliography}\endgroup
+\end{document}

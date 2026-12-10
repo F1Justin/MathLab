@@ -1,0 +1,1777 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Nzero}{\mathbb N_0}
+\newcommand{\F}{\mathbb F}
+\newcommand{\PP}{\mathcal Q}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\rr}{r}
+\newcommand{\floor}[1]{\lfloor #1\rfloor}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\diam}{diam}
+\DeclareMathOperator{\supp}{supp}
+\setlength{\emergencystretch}{2em}
+\setcounter{tocdepth}{1}
+\raggedbottom
+
+\title{Prescribed logarithmic counts for sums of two integers}
+\author{MathLab\\\small Chengyi Fang, research sponsor}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For every $c>0$ we construct an explicit set of positive integers whose
+ordered two-sum counts attain the even rounding of $c\log n$ outside
+$x^{1/2+o(1)}$ exceptions up to $x$, and meet or exceed the target
+eventually everywhere. The exception exponent is forced by parity.
+We also construct a globally logarithmic basis with arbitrary prescribed
+positive asymptotic constants on a sequence of multiplicatively long
+intervals, and prove uniform extension on a fixed scale from an arbitrary
+sparse prescribed prefix. The arguments use complementary digits,
+flattened finite cyclic masks, and control of cross-scale representations.
+\end{abstract}
+\section{Introduction}
+Write $r_A(n)=\#\{(a,b)\in A^2:a+b=n\}$, with order and diagonals
+included. Erd\H{o}s asks whether $r_A(n)/\log n$ can tend to a positive
+constant along the entire tail \cite{problem,global-windows:erdos}.
+Erd\H{o}s and Tetali give globally two-sided logarithmic counts
+\cite{erdos-tetali}. T\'afula establishes asymptotics for superlogarithmic
+regularly varying targets \cite{independent-model:tafula}.
+Astronage's recent construction gives a basis with
+a sublogarithmic upper bound \cite{controlled-prefix:astro}. Its ratio
+tends to zero. The results here concern approximation to a designated
+positive constant, either with an explicitly controlled exceptional set
+or on long intervals inside a single globally logarithmic basis. The
+positive limit on the entire tail remains open.
+\tableofcontents
+
+
+\section{Exact rounding outside sparse exceptions}
+
+For $B,C\subseteq\Nzero$, let $r_{B,C}(n)$ count pairs $(b,c)\in B\times C$
+with $b+c=n$. Write $r_B=r_{B,B}$ and $B(x)=|B\cap[0,x]|$.
+The integer-valued target is $f_c(n)=2\floor{(c/2)\log n}$ for $n\ge1$.
+
+\begin{theorem}\label{digital-complements:digital}
+For every $c>0$ there are explicitly specified sets $A,E\subseteq\N$ such that,
+for all sufficiently large $n$,
+\[
+ r_A(n)\ge f_c(n),\qquad r_A(n)=f_c(n)\quad(n\notin E).
+\]
+For $x\ge2$ the exceptional set satisfies
+\[
+ E(x)\ll_c \sqrt{x}\exp\big(O_c(\sqrt{\log x})\big).
+\]
+If an absolute error of two from $c\log n$ is allowed, the same sparsity
+bound holds in \emph{every} interval: for every integer $H\ge2$,
+\[
+ \sup_{t\ge0}\#\{t<n\le t+H:|r_A(n)-c\log n|>2\}
+ \ll_c\sqrt H\exp\big(O_c(\sqrt{\log H})\big).
+\]
+There are infinitely many $n$ with $r_A(n)\gg\sqrt n$.
+Every set $B\subseteq\N$ with $r_B(n)=O_B(\log n)$ satisfies
+$(A\cap B)(x)\le x^{1/4+o(1)}$. More generally, uniformly for
+$1\le H\le x$, the number of $b\in B\cap[1,x]$ within distance $H$ of
+$A$ is at most $(xH)^{1/4}\exp(O_{B,c}(\sqrt{\log(2x)}))$.
+\end{theorem}
+
+The complementary digit sets and the concentration of their same-set sums
+come from Erd\H{o}s and Nathanson \cite[Theorem 2]{digital-complements:en}.
+Benevides et al.\ \cite[Theorem 12 and Proposition 16]{digital-complements:bhl} develop the
+mixed representation identity for disjoint translations of complementary
+sets. Here a low-digit prefix on each translate keeps its location close
+to the prescribed logarithmic jump. Further nonzero digits compensate
+for representations counted in both orientations. These choices give the
+one-sided inequality and the exact rounded profile.
+Kuang and Wang \cite[Theorem 1.4]{digital-complements:kw} construct a different digital
+example for a target of order $\log\log n$, with error one outside a
+set of size $O(x^{15/16}(\log\log x)^2)$.
+
+\paragraph{Complementary digits.}
+For $i\ge1$ put $M_i=2^{i+1}$, $Q_i=M_i^2$ and
+$P_i=Q_1\cdots Q_i=2^{i(i+3)}$, with $P_0=1$.
+At place $P_{i-1}$ split a digit in base $Q_i$ as $u_i+M_i v_i$, with
+$0\le u_i,v_i<M_i$. Let $U$ consist of the integers formed from the low
+digits $u_i$, and let $V$ consist of those formed from $M_i v_i$.
+The expansions have finite support and $0$ belongs to both sets. Every
+nonnegative integer is a sum from $U\times V$ in exactly one way.
+
+If $P_k\le x<P_{k+1}$, the two self-sum sets obey
+\begin{equation}
+ (U+U)(x),\ (V+V)(x)\le\prod_{i\le k+1}(2M_i-1)
+ \le 2^{k+1}\sqrt{P_{k+1}}
+ \le \sqrt x\exp\big(O(\sqrt{\log(2x)})\big).       \label{digital-complements:small}
+\end{equation}
+Each raw digit sum has at most $2M_i-1$ possibilities; carrying can
+only identify some sums. The last estimate uses $k=O(\sqrt{\log(2x)})$
+and $\sqrt{P_{k+1}/P_k}=M_{k+1}$.
+
+\paragraph{Placing the jumps.}
+Set $H_j=\lceil e^{2j/c}\rceil$ for $j\ge1$. Then
+$\#\{j:H_j\le n\}=f_c(n)/2$ for integer $n\ge1$.
+We choose distinct positive shifts $h_j$. To encode $j$ let
+$\ell=\floor{\log_2 j}$ and form the following word, read from the least
+significant place upwards:
+\[
+   1^{\ell}0\ ;\quad
+   \text{the $\ell+1$ bits of $j$ in most-significant-first order}\ ;\quad
+   1^{3(\ell+1)} .
+\]
+The semicolons separate fields and are not digits. The length is
+$d_j=5(\ell+1)$. The words are prefix-free: unequal binary lengths are
+distinguished by the initial run; equal lengths are distinguished by
+the binary digits. Use these bits $w_i$ as high subdigits and put
+\[
+ t_j=\sum_{i\le d_j}M_i w_i P_{i-1},\qquad L_j=P_{d_j},\qquad
+ h_j=t_j+L_j\max\left(0,\floor{\frac{H_j-2-t_j}{L_j}}\right).
+\]
+Thus $t_j\in V$, $0<t_j<L_j$, and $L_j=\exp(O((\log(2j))^2))$.
+For all sufficiently large $j$,
+\begin{equation}
+ 0\le H_j-(h_j+2)<L_j,\qquad h_j\sim e^{2j/c}.       \label{digital-complements:timing}
+\end{equation}
+For each element of $U+h_j$ the first $d_j$ high subdigits are precisely
+the word for $j$. Indeed the shift has zero low subdigits in these
+places, and adding low subdigits from $U$ produces no carry there.
+Prefix-freeness makes the translates pairwise disjoint. Define
+\[
+ X=\bigcup_{j\ge1}(U+h_j),\qquad Y=V,\qquad J=X\cap V,\qquad
+ D=X\cup V,\qquad A=1+D.
+\]
+By uniqueness of $U+V$,
+\begin{equation}
+ r_{X,V}(m)=\#\{j:h_j\le m\}.                         \label{digital-complements:mixed}
+\end{equation}
+
+\paragraph{Overlaps of the two colors.}
+Each translate $U+h_j$ meets $V$ in at most one element: if
+$v-u=v'-u'=h_j$ then $v+u'=v'+u$ and the complementary decomposition
+is unique. In fact there is such an element $y_j$, of controlled size.
+Take the smallest $k$ with $P_k>2h_j$. The low and high digit sets
+truncated to $[0,P_k)$ also sum uniquely modulo $P_k$. Their differences
+$v-u$ are distinct modulo $P_k$ by the same uniqueness argument, and
+the number of pairs is $P_k$. Thus some pair has $v-u\equiv h_j\pmod{P_k}$.
+All truncated $u$ satisfy $u\le(P_k-1)/5$, since
+$(M_i-1)/(Q_i-1)=1/(M_i+1)\le1/5$. Hence $0<h_j+u<P_k$, so
+$y_j=v=h_j+u$. In particular
+\[
+ h_j\le y_j<P_k,\qquad \log(2y_j)=O_c(j).
+\]
+The latter follows from $P_{k-1}\le2h_j$, the formula for $P_k$, and
+\eqref{digital-complements:timing}. Also $J(m)\ll_c\log(2m)$ since each $y_j\ge h_j$.
+
+For $m=y_i+y_j$ with $i\le j$, the last $3(\floor{\log_2j}+1)$ bits in
+the specified prefix of $y_j$ are ones. At each of those places one
+high subdigit of the ordered pair is 1. Its sum with the other
+subdigit belongs to $[1,2M_s-3]$ at place $s$. It can be split into
+two legal high subdigits in at least two ordered ways. Choices at
+different places are independent; they preserve every raw digit sum,
+hence the integer $m$ even when the high subdigits carry. Thus
+\[
+ r_V(m)\ge 2^{3(\floor{\log_2j}+1)}\ge j^3,\qquad
+ J(m)\ll_c\log(2m)\ll_c j .
+\]
+On $J+J$, $m\to\infty$ forces $j\to\infty$. Consequently, for all
+sufficiently large $m\in J+J$,
+$r_{V\setminus J}(m)\ge r_V(m)-2J(m)\ge J(m)\ge r_J(m)$.
+The union of mixed ordered pairs has size $2r_{X,V}(m)-r_J(m)$.
+Pairs entirely in $V\setminus J$ are disjoint from this union.
+For $m\notin J+J$ one already has $r_J(m)=0$. We obtain
+\begin{equation}
+ r_D(m)\ge 2r_{X,V}(m)\qquad(m\text{ sufficiently large}).  \label{digital-complements:lower}
+\end{equation}
+
+\paragraph{Exceptional integers.}
+By \eqref{digital-complements:timing}, $\#\{j:h_j+2\le n\}\ge\#\{j:H_j\le n\}$ for
+all sufficiently large $n$: the finitely many early thresholds have
+all passed. Equations \eqref{digital-complements:mixed} and \eqref{digital-complements:lower} give
+$r_A(n)=r_D(n-2)\ge f_c(n)$. Let $E$ be the union of
+$2+(X+X)$, $2+(V+V)$ and the integer intervals between $h_j+2$ and $H_j$
+(including endpoints). Outside the first two sets the two orientations
+of the mixed pairs are disjoint and exhaust all representations.
+Outside the threshold intervals, the counts of the two lists of jumps
+agree. This proves the exact equality off $E$.
+
+If $h_j+h_i+u+u'\le x$, then $h_i,h_j\le x$, leaving
+$O_c(\log^2(2x))$ translates of $U+U$ to consider by \eqref{digital-complements:timing}.
+This factor is absorbed by the exponential in \eqref{digital-complements:small}.
+For the threshold intervals meeting $[1,x]$ one has $j\ll_c\log(2x)$,
+and their total cardinality is
+$\exp(O_c((\log\log(3x))^2))$. This proves the bound for $E(x)$.
+
+\paragraph{Uniform control on translated intervals.}
+For all sufficiently large $j$ the threshold intervals are disjoint:
+$H_{j+1}-H_j\asymp_c H_j$ and $L_{j+1}=o_c(H_j)$.
+Consequently $g(n)=2\#\{j:h_j+2\le n\}$ lies between $f_c(n)$ and
+$f_c(n)+2$ for large $n$. It differs from $c\log n$ by at most two.
+Outside $S=(2+X+X)\cup(2+V+V)$ we have $r_A(n)=g(n)$.
+
+Modulo $P_k$, all shifts with $d_j\ge k$ have their first $k$ digits
+of the form $M_i w_i$ with $w_i\in\{0,1\}$. They occupy at most $2^k$
+residues altogether. The other shifts have $5(\lfloor\log_2j\rfloor+1)<k$,
+so there are at most $2^{k/5}$ of them. The low-digit self sums occupy
+at most $2^k\sqrt{P_k}$ residues by counting just the first $k$ raw
+digits, as do the high-digit self sums. Thus the image of $S$ modulo
+$P_k$ has cardinality $O(8^k\sqrt{P_k})$. If $P_k\le H<P_{k+1}$,
+every interval of $H$ integers meets $S$ in at most
+\[
+ O\big((H/P_k+1)8^k\sqrt{P_k}\big)
+ \ll \sqrt H\exp\big(O(\sqrt{\log(2H)})\big),
+\]
+using $H/P_k\le Q_{k+1}$. Finitely many small targets are absorbed in
+the constant. In particular, for each $\varepsilon>0$ there is a fixed
+finite union of residue classes of density less than $\varepsilon$
+outside which $|r_A(n)-c\log n|\le2$ eventually, by taking $k$ large.
+
+\paragraph{Peaks and repair costs.}
+Write $U_k=U\cap[0,P_k)$ and $b_k=\max U_k$. Digitwise reflection
+$u\mapsto b_k-u$ permutes $U_k$. At $n=2+2h_1+b_k$ this gives
+$r_A(n)\ge|U_k|=\sqrt{P_k}\gg\sqrt n$ along an infinite sequence.
+If $r_B(n)\ll_B\log n$ eventually, the ordered pairs from
+$B\cap(1+X)\cap[1,x]$ all sum into $E\cap[1,2x]$. Their number is at
+most $E(2x)\max_{n\le2x}r_B(n)$. The same argument applies to $1+V$.
+Taking square roots and adding proves the intersection assertion.
+
+For the neighborhood bound, take $P_s\le H<P_{s+1}$ and
+$P_k\le 4x<P_{k+1}$. In a sum of two elements of $U\cap[0,2x]$,
+the places above $s$ admit at most
+$2^{k+1-s}\sqrt{P_{k+1}/P_s}$ raw sums. For each such choice the lower
+places contribute an integer in $[0,2P_s]$. Enlargement by $[-2H,2H]$
+therefore gives at most $O(H)$ integers per choice. Since
+$P_{k+1}/x,\ H/P_s\le\exp(O(\sqrt{\log(2x)}))$, the enlarged set has
+size at most $\sqrt{xH}\exp(O(\sqrt{\log(2x)}))$. The same argument
+applies to $V$. A point $b\le x$ within distance $H$ of $1+X$ has a
+witness at most $2x$. Thus sums of two such points belong to at most
+$O_c(\log^2(2x))$ translates of the enlarged low-digit sumset.
+For points near $1+V$ only one translate is needed. The preceding
+ordered-pair count gives the asserted estimate. In particular if
+$H=x^{1-\eta}$ with fixed $0<\eta<1$, the resulting bound is
+$x^{1/2-\eta/4+o(1)}$. It is smaller in order than the number of
+points a logarithmic basis needs below $x$.
+
+The exponent $1/2$ cannot be reduced for exact agreement with this
+even target. For any $A$ satisfying the eventual lower bound in
+Theorem~\ref{digital-complements:digital}, $A(x)^2\ge\sum_{n\le x}r_A(n)\gg_c x\log x$.
+Also $r_A(2a)$ is odd for every $a\in A$. Thus any exceptional set for
+exact agreement has $E(x)\ge A(x/2)-O(1)\gg_c\sqrt{x\log x}$.
+The parity obstruction concerns exact equality; an error of one vanishes
+after normalization by $\log n$. The peaks above have much greater size.
+
+\paragraph{A bound independent of the construction.}
+Concentrating the entire rounding error on a sparse set also forces
+peaks for arbitrary sets. The following logarithmic specialization
+uses the generating-function argument in Horv\'ath and in Chen--Tang
+\cite[proof of Theorem 1]{digital-complements:ct}. We keep the weighted second moment to
+track the number of exceptional targets.
+
+\begin{proposition}\label{digital-complements:energy}
+For every $A\subseteq\N$ and $c>0$, writing $e_n=r_A(n)-c\log n$,
+\[
+ \liminf_{N\to\infty}\frac1{N\log N}
+    \sum_{n\ge1}e_n^2 e^{-2n/N}\ \ge\ \frac c2.
+\]
+Consequently, if $e_n=O(1)$ off a set $E$ with $E(x)\le x^{\alpha+o(1)}$
+for some $0\le\alpha<1$, then for every $\delta>0$ there are infinitely
+many $n\in E$ with $r_A(n)\ge n^{(1-\alpha)/2-\delta}$.
+If instead $r_A(n)\sim c\log n$, then, for every $0<\kappa<1$,
+\[
+ \limsup_{x\to\infty}\frac{\log x}{x}
+  \#\{2\le n\le x:|e_n|>\kappa\sqrt{c\log n}\}=\infty.
+\]
+\end{proposition}
+
+\begin{proof}
+Put $q=e^{-1/N}$, $F(z)=\sum_{a\in A}z^a$, and
+$G(z)=\sum_{n\ge1}c\log(n) z^n$. All circle norms use normalized
+Lebesgue measure and arguments $z=q e^{2\pi i t}$.
+Write $S=\sum e_n^2q^{2n}$ and $M=G(q^2)\sim(c/2)N\log N$ by
+summation or Riemann integration. It suffices to consider subsequences
+on which $S=O(M)$. Cauchy--Schwarz then gives
+\[
+ |F(q^2)^2-M|\le \left(\sum_{n\ge1}q^{2n}\right)^{1/2}\sqrt S
+       =O(N\sqrt{\log N})=o(M).
+\]
+The nonnegative coefficients of $(1-z)G(z)$ are
+$c\log(n/(n-1))$ for $n\ge2$. Their $q$-weighted sum is $O_c(\log N)$,
+and $\int_0^1 |1-q e^{2\pi i t}|^{-1}\,dt=O(\log N)$.
+Thus $\|G\|_1=O_c(\log^2 N)$. By Parseval and the triangle inequality,
+\[
+ \sqrt S=\|F^2-G\|_2\ge\|F^2-G\|_1
+ \ge F(q^2)-\|G\|_1\ge (1-o(1))\sqrt M.
+\]
+For the first consequence it suffices to consider
+$0<\delta<(1-\alpha)/2$. An eventual upper bound
+$r_A(n)<n^{(1-\alpha)/2-\delta}$ on $E$ would give
+$\sum_{n\le x}e_n^2=O(x)+O(x^{1-2\delta+o(1)})=O(x)$.
+Partial summation would imply $S=O(N)$.
+
+For the last assertion let $T$ be the set in braces. If
+$T(x)=O(x/\log x)$ eventually, $e_n=o(\log n)$ implies
+$\sum_{n\le x,\,n\in T}e_n^2=o(x\log x)$.
+Partial summation gives $\sum_{n\in T}e_n^2q^{2n}=o(N\log N)$.
+On its complement the weighted contribution is at most $\kappa^2 M$,
+contradicting the first assertion.
+\end{proof}
+
+\section{A globally logarithmic basis with prescribed windows}
+
+Write $r_{P,Q}(n)=\#\{(a,b)\in P\times Q:a+b=n\}$ and $r_P=r_{P,P}$.
+All summands are positive integers and all logarithms are natural.
+
+\begin{theorem}\label{global-windows:global}
+Let $0<a\le b<\infty$. Prescribe $c_j\in[a,b]$ and a function
+$w(x)\ge1$ with $\log w(x)=o(\log x)$. There is one set $A\subset\N$
+and there are disjoint integer intervals $[X_j,Y_j]$, $X_j\to\infty$, such that
+\[
+ r_A(n)\asymp_{a,b}\log n\quad(n\text{ sufficiently large}),\qquad
+ Y_j/X_j\to\infty,\qquad Y_j/X_j\ge w(X_j),
+\]
+and
+\[
+ \sup_{X_j\le n\le Y_j}\left|\frac{r_A(n)}{\log n}-c_j\right|\longrightarrow0.
+\]
+\end{theorem}
+Thus in particular one may fix a single desired value $c>0$ for all the intervals.
+Erd\H{o}s's Problem 66 asks for convergence on the entire tail.
+The construction below gives two-sided logarithmic bounds in the gaps.
+
+\paragraph{The periodic input.}
+We can discard a fixed number of initial indices by reindexing the prescribed sequence. Equivalently start $j$ at a sufficiently large absolute $j_0$, attaching the first prescribed target to that stage. Take $k=s=j$ and write $\lambda=sk^2$.
+For each sufficiently large prime $p$ let $q=p^2s$.
+The parabola construction and its carry lift (see the accompanying
+\emph{Uniform logarithmic representation counts in finite cyclic groups}
+and \cite[Chapter 5]{global-windows:zuma}) provide a set $D\subset[0,q)$ with
+\begin{align}
+ r_D^{\rm cyc}(u)&=\lambda(1+O(j^{-1/2}))\quad (u\bmod q),\label{global-windows:flat}\\
+ |D|&\le 2\sqrt{q\lambda}.\label{global-windows:size}
+\end{align}
+The second estimate also follows by summing the first.
+We use one further feature of the supplied set. In the periodic
+extension $D+q\mathbb Z$, each interval of $p$ consecutive integers
+contains $O(k^2)$ points with an absolute constant.
+Indeed its elements have digits $x+pt+ps y$ with $0\le x<p$, $0\le t<s$.
+For fixed $t,y$, at most $2k$ abscissas come from the $k$ parabolas
+and $O(k^2)$ come from the exceptional points added in the plane.
+An unaligned interval meets at most two aligned intervals.
+The constants in \eqref{global-windows:flat}--\eqref{global-windows:size} are uniform once $p$ is sufficiently large for $j$.
+
+\paragraph{Choosing the quotient digits.}
+At stage $j$, with target $c=c_j$, put
+\[
+ K=c\log q/\lambda,\quad H=\lfloor\exp(K/j^4)\rfloor,\quad
+ m=\lceil K^2\rceil .
+\]
+We can make $K$ as large as required after fixing $j$. In the estimates
+below we take $j$ sufficiently large and then $p$ sufficiently large for $j$.
+There exists $C\subset[1,H]\cap\N$ with the following properties, uniformly in the indicated indices:
+\begin{align}
+ r_C(h)&=O(K)\quad(1\le h\le 2H+2),\label{global-windows:cu}\\
+ r_C(h)&=K(1+O(1/j))\quad(m-1\le h\le H),\label{global-windows:cf}\\
+ W(h):=\sum_{\substack{d\in C\\1\le h-d}}(h-d)^{-1/2}
+     &\ll \sqrt K\quad(0\le h\le 4H+8),\label{global-windows:wu}\\
+ W_m(h):=\sum_{\substack{d\in C\\1\le h-d\le m+1}}(h-d)^{-1/2}
+     &\ll \sqrt K/j\quad(K^6\le h\le H).\label{global-windows:ws}
+\end{align}
+
+To see this, take the digits independently with probabilities
+$u_d=\min(1,\sqrt{K/(\pi d)})$.
+For $2\le h\le H$ the unclipped ordered product sum is
+$(K/\pi)\sum_{d=1}^{h-1}(d(h-d))^{-1/2}=K(1+O(h^{-1/2}))$.
+This Riemann sum estimate follows by integral comparison on each half,
+where the summand is monotone, including the endpoint integral.
+When $h\ge m-1$, clipping either end costs $O(K\sqrt{K/h})$ by summing
+$d^{-1/2}$ up to $K$; the diagonal changes the mean by at most one.
+For all $h$ the truncated mean is $O(K)$ by the same convolution bound.
+At each $h$ the strict unordered pair indicators are independent.
+The multiplicative Chernoff bounds, allowing the diagonal separately,
+give \eqref{global-windows:cu} and \eqref{global-windows:cf} with failure probability
+$O(H\exp(-c_0 K/j^2))$ for an absolute $c_0>0$ (enlarge the absolute upper constant for \eqref{global-windows:cu}).
+For the weighted sums, $\E W(h)\ll\sqrt K$ by the same convolution.
+On the range in \eqref{global-windows:ws}, $\E W_m(h)\ll\sqrt{Km/h}$.
+Discard the terms with $1\le h-d\le K/j^2$ at deterministic cost
+$O(\sqrt K/j)$ in either sum. Each remaining term is bounded by
+$2j/\sqrt K$, and the total variance is at most this bound times
+$\E W(h)$, hence $O(j)$. Bernstein's inequality for an excess
+$\sqrt K/j$ gives failure probability $\exp(-c_1 K/j^3)$ per test.
+There are $O(H)$ tests. The union of the failure bounds has probability
+less than one for sufficiently large $j,K$. These proofs allow the four
+properties to be imposed on the same $C$.
+
+\paragraph{One integer block.}
+Put $T=qC+D$. For $n=qh+u$ with $0\le u<q$ the digit identity of \cite[Section 5.3.1, Lemma 14]{global-windows:zuma} gives
+\[
+ r_T(n)=r_D(u)r_C(h)+r_D(u+q)r_C(h-1),
+ \qquad r_D(u)+r_D(u+q)=r_D^{\rm cyc}(u).
+\]
+Here and below counts of impossible sums are zero.
+Consequently $r_T\ll\lambda K$ on its full support. Uniformly for
+$q m\le n< qH$ we have $r_T(n)=(1+O(j^{-1/2}))c\log n$,
+because $\log n/\log q=1+O_{a,b}(j^{-7})$ on this range.
+
+\paragraph{Bounds for a mixed sum.}
+Take a single independent random set $Z$ with probabilities
+$v_i=\min(1,L\sqrt{\log(2i)/i})$, for a fixed large absolute $L$.
+All the $T$'s in the construction are deterministic and chosen before $Z$.
+For $q\le n\le4q(H+1)$, classify $i=n-t>0$, $t\in T$, by
+the quotient digit $d$ of $t$. For $d=h$ or $h-1$ one has $i<2q$.
+The expected count for these two digits, with any further restriction on $i$,
+is at most
+\[
+ O_L\big(k^2(1+\sqrt{s\log(2q)})\big)=o_j(\log q)
+ \tag{*}
+\]
+where the ratio can be made $\le1/j$ by increasing $p$ at stage $j$.
+Indeed the first interval of length $p$ contributes $O(k^2)$ since
+$v_i\le1$. The remaining $p$-intervals up to $2q$ contribute at most
+$O_L(k^2\sqrt{\log(2q)/p}\sum_{1\le l\le2q/p}l^{-1/2})$.
+For $h-d\ge2$, $i\ge q(h-d-1)$.
+By \eqref{global-windows:size}, using $\log(2n)\ll\log q$ here, the remaining contribution to
+$\E r_{Z,T}(n)$ is at most
+$O_L(\sqrt{\lambda\log q}\, W(h))$. Consequently it is
+$O_{a,b,L}(\log q)$.
+If only $i<qm$ is allowed, then $h-d\le m+1$; when $K^6\le h\le H$,
+\eqref{global-windows:ws} bounds this remaining contribution by $O_{a,b,L}(\log q/j)$.
+Finally, for $n>4q(H+1)$ one has $i\ge n/2$.
+Applying \eqref{global-windows:wu} at $2H$ gives $|C|\ll\sqrt{KH}$.
+Hence
+\[
+ \E r_{Z,T}(n)\ll_L |C|\sqrt{q\lambda}\sqrt{\log(2n)/n}
+ \ll_{a,b,L}\log n .
+\]
+All constants in these global bounds are uniform in $j$.
+For a fixed $n$ and any deterministic restriction of $Z$, each admissible
+$t$ uses a different independent variable $\ind_Z(n-t)$.
+
+\paragraph{Placing the blocks.}
+Choose the primes successively so large that $q_j$ exceeds twice
+the largest previous block element, that
+$\sum_{i<j}|T_i|\le(\log q_j)/j$, and that successive stages are separated. Use the endpoints
+\[
+ U_j=q_j m_j,\qquad V_j=\lfloor q_j H_j/8\rfloor,\qquad
+ X_j=q_j\lceil K_j^6\rceil,\qquad Y_j=V_j .
+\]
+Separate the intervals $[q_j,4q_j(H_j+1)]$ and require $Y_j/X_j\ge\max(j,w(X_j))$.
+For fixed $j$, as $p\to\infty$ one has
+$\log X_j\sim\log q_j$ and $\log(Y_j/X_j)/\log X_j\to c_j/j^7>0$.
+Thus every such requirement is achievable.
+Define
+\[
+ F=Z\setminus\bigcup_j[U_j,V_j],\qquad T_* =\bigcup_jT_j,\qquad A=F\cup T_* .
+\]
+
+For each sufficiently large $n$, let $j$ be the last index with $q_j\le n$.
+Only blocks through $j$ can contribute. Pairs within the union of the
+earlier blocks have sums below $q_j$; pairs involving one earlier point and
+one member of $T_j$ contribute at most $2\sum_{i<j}|T_i|$.
+Consequently $r_{T_*}(n)\ll_{a,b}\log n$.
+The mixed-mean bounds above give $\E r_{F,T_*}(n)\ll_{a,b,L}\log n$;
+the earlier points add at most $(\log q_j)/j$.
+On $[X_j,Y_j]$ the random summand must lie below $U_j$,
+since all integers from $U_j$ to $n$ were removed from $F$.
+Thus $\E r_{F,T_*}(n)\ll_{a,b,L}(\log n)/j$ there.
+The independent-indicator Chernoff bound
+$\Prob(S\ge t)\le(e\E S/t)^t$ for $t\ge\E S$ now gives, almost surely,
+\[
+ r_{F,T_*}(n)\ll_{a,b,L}\log n\quad\hbox{eventually},\qquad
+ r_{F,T_*}(n)=o(\log n)\quad\hbox{uniformly on }[X_j,Y_j].
+\]
+Indeed for the first assertion a sufficiently large constant gives failure
+probability $\le n^{-3}$. For the second use any fixed $t=\epsilon\log n$,
+sum the same bound for large $j$, and intersect over $\epsilon=1/l$.
+
+Finally, almost surely $r_Z(n)\ll_L\log n$ eventually by the strict-pair
+Chernoff bound and the convolution upper estimate.
+On $n/4\le i<n/2$ the strict pairs $(i,n-i)$ have mean total
+$\gg L^2\log n$ for large $n$. Choose $L$ large enough that the lower
+tail at half this mean is summable. Almost surely the ordered count of
+these central pairs (including reversals) is $\gg_L\log n$ eventually.
+If $n$ lies outside the union of $[U_j,4V_j]$, neither summand of a central
+pair belongs to any hole: an intersection with $[U_j,V_j]$ forces
+$U_j\le n\le4V_j$. Thus $F$ supplies the global lower bound there.
+On $[U_j,4V_j]$, $T_j$ supplies it by the one-block estimate.
+On $[X_j,Y_j]$ both summands of any $F+F$ representation would be
+$<U_j$ and $n>2U_j$, so $r_F(n)=0$.
+Sandwiching $r_A$ between $r_{T_j}$ and
+$r_{T_*}+2r_{F,T_*}+r_F$ proves Theorem~\ref{global-windows:global}.
+
+\paragraph{The remaining pointwise problem.}
+Where adjacent constructions must coexist, the estimates on the mixed count
+give an upper bound of order $\log n$. They do not give a uniform asymptotic
+for that count. Also the independent set used in the gaps has fluctuations
+on the logarithmic scale. Passing to a subsequence of the blocks does not
+provide control of those intervening integers.
+
+\section{Extension from an arbitrary sparse prefix}
+
+For sets of integers write $r_{A,B}(n)=|\{(a,b)\in A\times B:a+b=n\}|$
+and $r_A=r_{A,A}$. In finite groups use the same notation with addition
+in the group. All logarithms are natural.
+
+\begin{theorem}\label{controlled-prefix:extension}
+Fix $c>0$, $R>1$ and $0<\gamma<1/2$. Let $N$ tend to infinity through
+any prescribed sequence. At each $N$ prescribe an integer $0\le L\le\gamma N$
+and an arbitrary $P\subset[1,L]\cap\Z$ satisfying
+$|P|=o(\sqrt{N\log N})$. There exist finite sets
+$T\subset(L,L+RN]\cap\Z$ with $|T|=O_{c,R,\gamma}(\sqrt{N\log N})$ such that
+\begin{align}
+ \max_{N\le n\le RN}\left|r_{P\cup T}(n)/\log n-c\right|&\longrightarrow0,
+                                                      \label{controlled-prefix:total}\\
+ \sup_{n\in\Z}r_{P,T}(n)/\log N&\longrightarrow0.     \label{controlled-prefix:cross}
+\end{align}
+In \eqref{controlled-prefix:total} the maximum is over integers. The set $P$ need not
+be well distributed in intervals or residue classes.
+\end{theorem}
+
+The construction combines the flat colored parabola sets in the
+companion finite-group note~\cite{controlled-prefix:finite,controlled-prefix:zum} with the triangular
+translations and fiber estimates of Astronage~\cite[Sections 3--4]{controlled-prefix:astro}.
+The latter estimates bound interference from a prescribed set. Here the
+first plane carries most of the growing representation count. The last
+three planes grow slowly enough for the maximum interference to be
+negligible relative to $\log N$.
+
+\paragraph{Colored masks with prescribed interference.}
+Fix finitely many weights $w_1,\ldots,w_m>0$. Constants in the
+construction may depend on these weights and on $m$. Put
+\[
+ \delta=\max\left\{\frac{|P|}{\sqrt{N\log N}},(\log N)^{-1/4}\right\},
+ \qquad h=\left\lfloor(\log(1/\delta))^{1/100}\right\rfloor .
+\]
+We only use sufficiently large $N$, so $h\ge2$ and $h\to\infty$.
+By Bertrand's postulate choose a prime $p$ between $X/2$ and $X$,
+where $X=(N/h^{33})^{1/32}$, with harmless rounding. Define
+\[
+ Q=(ph)^{32}\asymp N/h,\qquad
+ K=p^{16}\sqrt{\log N/N},\qquad
+ k_1=\lfloor K/h^{15}\rfloor,\qquad k_i=h\quad(2\le i\le16).
+\]
+Then $K\asymp\sqrt{\log N}/h^{33/2}$ and $k_1\to\infty$.
+Write $K_l=\prod_{i=1}^l k_i$, so $K_{16}\sim K$.
+The number of coordinates below is always 32.
+
+Identify $V=(\F_p^2)^{16}$ with $\F_p^{32}$. For an integer $a$ write
+its residue modulo $Q$ in base $ph$. Split each digit uniquely as
+$x_i+p t_i$ with $0\le x_i<p$ and $0\le t_i<h$; the coordinates are
+numbered from the least significant digit. Let $\pi(a)=(x_i)_{i=1}^{32}$
+and put $D=\pi(P)$.
+
+\begin{lemma}\label{controlled-prefix:masks}
+There are disjoint subsets $C_1,\ldots,C_m$ of $\Z/Q\Z$ such that, uniformly
+over targets $u$ and indices $s,t$,
+\[
+ r_{C_s,C_t}(u)=(1+o(1))w_s w_t\,\frac QN\log N .
+\]
+For their periodic union $\mathcal C=\{b\in\Z:b\bmod Q\in\bigcup_s C_s\}$
+one has $\sup_{n\in\Z}r_{P,\mathcal C}(n)=o(\log N)$.
+\end{lemma}
+
+\begin{proof}
+On plane 1 use the planar sets of~\cite[proof of the colored
+proposition]{controlled-prefix:finite}, with $\lfloor w_s k_1\rfloor$ parabolas of
+color $s$. For all $s,t$ their ordered counts are
+$w_s w_t k_1^2+O(k_1^{3/2})$ at every target. On each subsequent
+plane use the one-color version with $h$ parabolas, giving counts
+$h^2+O(h^{3/2})$. These constructions apply for each sufficiently
+large prime because $k_i\le(\log p)^2$. On plane $i$ the union of
+the colors meets every vertical line in $O(k_i)$ points and every
+affine line in $O(k_i^2)$ points. Indeed the parabolas individually
+meet a line in at most two points, and the patch uses $O(k_i^2)$
+signed points. In choosing the patch demand that the abscissas of
+all signed points be distinct. The additional failure probability
+is $O(k_i^4/p)$ by the union bound, including coincidences within
+a signed pair. This preserves the simultaneous choices in~\cite{controlled-prefix:finite}.
+
+Write $B_{i,s}$ for these masks, with $B_{i,s}$ independent of $s$ at
+$i\ge2$. For functions $f_i:(\F_p^2)^{i-1}\to\F_p$, let $S_s$ consist
+of those $x$ with
+\[
+ x_i\in B_{i,s}+(0,f_i(x_1,\ldots,x_{i-1}))\quad(1\le i\le16).
+\]
+The sets $S_s$ are disjoint. For any choice of functions and any target,
+each admissible ordered pair of partial words extends in the next plane
+in as many ways as a planar pair at a translated target. Multiplying
+the uniform lower and upper bounds successively gives
+\begin{equation}
+ r_{S_s,S_t}(v)=(1+o(1))w_s w_t K^2                  \label{controlled-prefix:vectorflat}
+\end{equation}
+for all $v$. The relative error is $O(k_1^{-1/2}+h^{-1/2})$, including
+rounding. We now select functions controlling $D$.
+
+Set $A_0=\max(1,\lceil |D|/p^{16}\rceil)$. This is a power of $\log p$
+at most, since $|P|\le\sqrt{N\log N}$ eventually. There is an invertible
+linear map $M$ on $V$ for which all the translated sets $W_v=M(v-D)$
+satisfy the following bounds on the fibers over the first $l$ planes.
+At $l=4$ a fiber has size $O(A_0p^8)$. Whenever $e\ge1$ is an integer
+and $4l+3e\ge48$, its size is $O(A_0p^e)$. At $l=13$ each fiber
+is collinear.
+
+For completeness, take $M$ uniformly in the general linear group.
+A nonzero direction lies in the kernel of the first $2l$ coordinates
+after applying $M$ with probability at most $p^{-2l}$. For two
+independent directions the probability is at most $p^{-4l}$, by
+exposing their independent images in succession. Hence the expected
+sum of squared deviations of the depth-four fiber sizes from their
+mean $|D|/p^8$ is at most $|D|$. At depth $l$ the expected total
+number of ordered noncollinear triples with equal prefix is at most
+$|D|^3p^{-4l}$. Markov's inequality on these finitely many normalized
+counts gives a common $M$ with each at most an absolute constant
+times its budget (the empty set is immediate). The first estimate
+follows by taking a square root and adding the mean. A fiber of
+size $b>p$ supplies at least $b(b-1)(b-p)$ triples. This gives the
+second estimate. At depth 13 the triple bound is $O(A_0^3p^{-4})<1$.
+All fiber properties are preserved by translation and reflection.
+
+Let $H_l(v)$ count the points of $W_v$ passing the first $l$ plane
+conditions for the union of the colors. Use zero translations on
+the first four planes. Their masks have size $O(pk_i)$ in each plane,
+so $H_4(v)\ll A_0 K_4 p^{12}$. For the next planes use the following
+successive blocks from~\cite[Lemma 4.2]{controlled-prefix:astro}.
+\[
+ \begin{array}{c@{\quad}ccc}
+ \toprule l\ \longrightarrow\ l+d & e & d+e+1 & e+1\\
+ \midrule
+ 4\longrightarrow7   &8&12&9\\
+ 7\longrightarrow8   &7&9&8\\
+ 8\longrightarrow9   &6&8&7\\
+ 9\longrightarrow11  &4&7&5\\
+ 11\longrightarrow13 &2&5&3\\
+ \bottomrule
+ \end{array}
+\]
+Given the earlier translations, choose one independent uniform
+vector of $d$ vertical translations for each length-$l$ prefix $q$.
+All continuations of $q$ use that same vector in the block. This
+is allowed in the definition of $f_i$. A given point passes with
+probability at most $\prod_{i=l+1}^{l+d}(C k_i/p)$ by the vertical
+line bounds. If $H_l(v)\ll A_0 K_l p^{d+e+1}$, the expected number
+surviving at $l+d$ is at most $\mu=C' A_0 K_{l+d}p^{e+1}$.
+Contributions from distinct prefixes are independent for fixed $v$,
+and each is bounded by $b=C''A_0p^e$ by the fiber estimates.
+If $Y$ denotes their sum, convexity on $[0,b]$ gives, for $t\ge0$,
+\begin{equation}
+ \Pr(Y\ge z)\le \exp\big(((e^t-1)\mu-tz)/b\big).       \label{controlled-prefix:chernoff}
+\end{equation}
+Indeed $e^{t y/b}\le1+(e^t-1)y/b$. With $t=1$ and $z=2\mu+bp$,
+a union bound over $p^{32}$ targets permits fixing the block with
+$H_{l+d}(v)\ll A_0 K_{l+d}p^{e+1}$ for all $v$. This gives
+$H_{13}(v)\ll A_0 K_{13}p^3$.
+
+For the final three planes choose three shifts per length-13 prefix.
+The new mean budget is $\mu=C A_0 K$. Each prefix contributes at most
+$b=C'h^2$: its fiber is collinear, and the projection of a nonconstant
+affine line to its first nonconstant remaining plane is injective and
+meets the fixed translated mask in $O(h^2)$ points. A singleton also
+satisfies the bound. We have
+\[
+ A_0 K\ll K+|P|\sqrt{\log N/N}\ll\delta\log N .
+\]
+Take $z=(\log N)/h^{34}$. For large $N$, $z>\mu$ and
+$\log(z/(e\mu))\ge\frac12\log(1/\delta)$.
+With $t=\log(z/\mu)$ the exponent in \eqref{controlled-prefix:chernoff} is at most
+$-(z/b)\log(z/(e\mu))$. Its absolute value divided by $\log N$
+tends to infinity, since
+$\log(1/\delta)/h^{36}\to\infty$. After the union bound there is one
+choice of all shifts with $H_{16}(v)<z$ for every $v$. For
+$U_s=M^{-1}S_s$ we therefore have
+\[
+ \max_v r_{D,\bigcup_s U_s}(v)\le z,\qquad
+ r_{U_s,U_t}(v)=(1+o(1))w_s w_t K^2 .
+\]
+
+Take $C_s=\{a\bmod Q:\pi(a)\in U_s\}$. To transfer the second estimate
+to the cyclic group, write the target digits as $y_i+p u_i$,
+$0\le u_i<h$. Fix all outgoing carries $\eta_i\in\{0,1\}$,
+starting with $\eta_0=0$ and allowing either terminal carry modulo $Q$.
+The low vectors of a pair must sum in $V$ to $(y_i-\eta_{i-1})_i$.
+For each such pair the low overflow
+$d_i=(x_i+x'_i+\eta_{i-1}-y_i)/p$ belongs to $\{0,1\}$. The number
+of filler pairs with $t_i+t'_i=u_i-d_i+h\eta_i$ lies in
+$[u_i,u_i+1]$ for $\eta_i=0$, and in $[h-u_i-1,h-u_i]$ for $\eta_i=1$.
+Multiply these bounds across coordinates and sum over all carry
+vectors. The coefficients in the lower and upper bounds sum to
+$(h-1)^{32}$ and $(h+1)^{32}$, respectively. Since
+$h^{32}K^2=(Q/N)\log N$ and $h\to\infty$, this proves the first
+assertion of the lemma.
+
+For each target integer $n$, at most $2^{32}$ group targets can arise
+from its incoming carries. Each low vector of $D$ has at most
+$(1+N/Q)h^{32}=O(h^{33})$ integer antecedents in $P$. For each $a\in P$
+there is only one possible integer $n-a$. Hence
+$r_{P,\mathcal C}(n)\ll h^{33}z=O(\log N/h)$, uniformly on $\Z$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{controlled-prefix:extension}]
+Put $a_0=1-2\gamma>0$. The function
+$g(x)=\sqrt{c/\pi}\,x^{-1/2}\mathbf1_{(0,R]}(x)$ satisfies
+$(g*g)(t)=c$ for $0<t\le R$ by the beta integral. For any
+$\varepsilon>0$ choose a nonnegative bounded step function
+$w=\sum_s w_s\mathbf1_{I_s}$ on disjoint intervals of $(0,R]$
+with $\sup_{a_0\le t\le R}|(w*w)(t)-c|<\varepsilon$ and
+$\int w\le\int g$. To see this, delete $(0,\eta)$ with $\eta<a_0/3$.
+The two endpoint pieces in the convolution cost $O_{c,a_0}(\sqrt\eta)$
+uniformly. On $[\eta,R]$ approximate the truncated function uniformly
+from below, and use the $L^1$ norm to bound the convolution error.
+
+For this fixed profile let $C_s$ be the masks of Lemma~\ref{controlled-prefix:masks},
+and set $B=\bigcup_s\{b\in\N:b/N\in I_s,\ b\bmod Q\in C_s\}$.
+For a pair $s,t$ at target $n$, the possible first summands lie in
+the integer interval $NI_s\cap(n-NI_t)$ of cardinality
+$W=N|I_s\cap(n/N-I_t)|+O(1)$, where the last bars denote length.
+Each complete period contributes $r_{C_s,C_t}(n\bmod Q)$, and the
+remainder contributes at most one such count. Summing the resulting
+$(W/Q+O(1))r_{C_s,C_t}$ and using $Q/N\to0$ yields
+\[
+ r_B(n)/\log N=(w*w)(n/N)+o(1)
+\]
+uniformly in $n$ for this fixed profile. Summing $r_{C_s}$ over its
+targets also gives $|C_s|/Q=(1+o(1))w_s\sqrt{\log N/N}$. The same
+complete-period count then gives
+$|B|/\sqrt{N\log N}=\int w+o(1)$.
+
+Take $T=L+B$. All its points exceed $L$, and $2L<N$. On the required
+window $a_0\le (n-2L)/N\le R$ and
+$r_{P\cup T}(n)=r_B(n-2L)+2r_{P,B}(n-L)$. The mixed term is
+$o(\log N)$ everywhere by the lemma. Since
+$\log n/\log N=1+O_R(1/\log N)$ on the window, the limiting error
+for this profile is at most $\varepsilon$. Use successively the
+profiles for $\varepsilon=1,1/2,1/3,\ldots$, increasing the profile
+index sufficiently slowly that the mask, period and cardinality
+errors for the chosen profile all tend to zero. The mass bound
+is uniform because $\int w\le2\sqrt{cR/\pi}$. This proves both claims.
+\end{proof}
+
+\begin{corollary}\label{controlled-prefix:windows}
+Fix $c>0$, $R>1$ and any increasing integer sequence with
+$N_{j+1}/N_j\to\infty$. There is a single $A\subseteq\N$ such that
+\[
+ \max_{N_j\le n\le RN_j}|r_A(n)/\log n-c|\longrightarrow0 .
+\]
+The locations of all these windows are prescribed in advance.
+\end{corollary}
+\begin{proof}
+Use Theorem~\ref{controlled-prefix:extension} inductively with frozen endpoints
+$L_1=0$, $L_{j+1}=L_j+\lfloor RN_j\rfloor$. Thus $L_j=O_R(N_{j-1})$
+and $L_j/N_j\to0$. More explicitly, the proof for a fixed profile and
+accuracy is uniform once $N$ is large and $\delta$ is small: its bounds
+use $P$ only through $|P|$ and $L\le\gamma N$. Require the mass at stage
+$j$ to be at most $(2\sqrt{cR/\pi}+1)\sqrt{N_j\log N_j}$. Under this
+inductive bound the past has $O_{c,R}(\sqrt{N_{j-1}\log N_{j-1}})$ points,
+since the scales eventually at least double. Consequently $\delta\to0$
+with a bound depending only on the prescribed sequence. Choose the
+accuracy tending to zero within these uniform thresholds, leaving
+finitely many initial stages empty if necessary. Later stages start
+above $RN_j$, so they preserve all estimates on the $j$th window.
+\end{proof}
+
+At consecutive scales in a putative solution, a past of length
+$L\asymp N$ has order $\sqrt{N\log N}$ points by the necessary
+counting asymptotic. The smallness hypothesis in Theorem~\ref{controlled-prefix:extension}
+is therefore substantive. Its proof suppresses the mixed contribution;
+at comparable scales that contribution must in general supply part
+of the main term.
+
+\section{Uniform finite-group counts and mixed masks}
+\label{sec:finite-model}
+
+For a finite abelian group $G$ write $R_D(z)=\#\{(u,v)\in D^2:u+v=z\}$.
+The following finite analogue of Erd\H{o}s Problem 66 counts pairs in both orders.
+
+\begin{theorem}\label{finite-model:thm:main}
+For every $c>0$ there are arbitrarily large moduli $q$ and sets $D\subseteq\Z/q\Z$ such that
+\[
+  \max_{z\in\Z/q\Z}|R_D(z)-c\log q|=O_c((\log q)^{4/5}).
+\]
+\end{theorem}
+
+This is a logarithmic specialization of the two-sided finite-group construction of Cilleruelo, Vinuesa and Zumalac\'arregui, presented in~\cite[Chapter 5, Theorems 22--23 and Corollary 14]{finite-model:zum}. Their proof uses the parabola family of Cilleruelo, Ruzsa and Vinuesa~\cite[Sections 3--4]{finite-model:crv}, adds symmetric random points to fill the exceptional target at zero, and controls both directions of the cyclic digit lift. We give the estimates with parameters depending on the modulus to support the integer-window construction.
+
+\begin{lemma}\label{finite-model:lem:patch}
+For all sufficiently large primes $p$ and integers $2\le k\le (\log p)^2$, there exists $B\subseteq\F_p^2$ such that
+\[
+ \max_{z\in\F_p^2}|R_B(z)-k^2|=O(k^{3/2}).
+\]
+The implicit constant is absolute.
+\end{lemma}
+
+\begin{proof}
+Let $\chi$ be the quadratic character extended by $\chi(0)=0$. For $t\in\F_p$ put $T=t+\{1,\dots,k\}$. Exclude the $O(k)$ choices of $t$ giving $0\in T$ or $0\in T+T$. For each $u\in T$ take the curve $P_u=\{(x,x^2/u):x\in\F_p\}$. For a target $(a,b)$ the number of ordered representations from $P_u\times P_v$ is
+\[
+  1+\chi(uv)\chi((u+v)b-a^2).
+\]
+Indeed the first abscissa $x$ solves $(u+v)x^2-2uax+ua^2-uvb=0$. Grouping by $u+v$ bounds the deviation of the representation count with labeled curves from $k^2$ by
+\[
+ S(t)=\sum_{h=2}^{2k}\left|\sum_{\substack{1\le i,j\le k\\ i+j=h}}\chi((t+i)(t+j))\right|.
+\]
+For a uniform $t$ before exclusions, Cauchy--Schwarz and the quadratic-character Weil bound used in~\cite[Theorem 3.1]{finite-model:crv} give
+\[
+ \mathbb E S(t)^2\le (2k-1)\left(2k^2+4k^3p^{-1/2}\right).
+\]
+In the expanded second moments the polynomial $(t+i)(t+j)(t+i')(t+j')$ is a square only for equal unordered pairs. Indeed $i+j=i'+j'$ also holds, and $2k<p$. There are at most $2k^2$ such ordered quadruples. Each of the other at most $k^3$ quadruples contributes in absolute value at most $4p^{-1/2}$. Since the allowed $t$ occupy a proportion $1-O(k/p)$, one of them has $S(t)\ll k^{3/2}$.
+
+Set $D_0=\bigcup_{u\in T}(P_u\setminus\{0\})$. Distinct curves meet only at the origin. Thus for nonzero $z$ the count $R_{D_0}(z)$ differs from the labeled count by at most $2k$, from pairs using the origin. Also $R_{D_0}(0)=0$, as $T\cap(-T)=\varnothing$.
+
+To fill zero take $m=\lfloor k^2/2\rfloor$ independent uniform vectors $v_i\in\F_p^2$ and their negatives. With probability $1-o(1)$ the $2m$ signed vectors are distinct, nonzero, and disjoint from $D_0$: the failure probability is $O(m^2/p^2+mk/p)$. For all $z$ simultaneously, at most two indices satisfy $z-v_i\in D_0$ or $z+v_i\in D_0$ with probability $1-o(1)$. Indeed for fixed $z$ the indicators are independent across $i$ and have mean at most $2k/p$, and the union bound is
+\[
+ p^2\binom m3 (2k/p)^3=o(1).
+\]
+Finally consider all nonzero formal coefficient vectors $\alpha=\pm e_i\pm e_j\in\Z^m$ (including $\pm2e_i$). With probability $1-O(m^4/p^2)$ their values $\sum\alpha_i v_i$ are nonzero and distinct for distinct coefficient vectors: each unwanted equality is a nontrivial linear relation modulo $p>5$ and has probability $p^{-2}$. Consequently the new points $V=\{\pm v_i\}$ have at most two ordered representations at any nonzero target. For the simultaneous choice just obtained, $R_{D_0\cup V}(0)=2m$ (the symmetric $V$ is disjoint from $D_0$). At every other target the mixed ordered representations add at most eight and the internal ones at most two. This proves the claim for $B=D_0\cup V$.
+\end{proof}
+
+\begin{lemma}\label{finite-model:lem:carry}
+If $L\le R_B\le U$ on $\F_p^2$ and $s\ge1$ is integral, the subset $D\subseteq \Z/(p^2s)\Z$ given by
+\[
+ D=\{a+pj+psb:(a,b)\in B,\ 0\le j<s\},\qquad 0\le a,b<p,
+\]
+satisfies $(s-1)L\le R_D\le(s+1)U$ on the whole cyclic group.
+\end{lemma}
+
+\begin{proof}
+Write the target $a+pj+psb$ in the same digit ranges. For a planar ordered pair with first coordinates adding to $a\pmod p$ put $\delta=(a_1+a_2-a)/p\in\{0,1\}$. There are two possibilities $\eta=0,1$ for the next carry. The planar target is $(a,b-\eta)$ and the middle digits satisfy $j_1+j_2=j-\delta+\eta s$. For $\eta=0$ the number of solutions lies in $[j,j+1]$, and for $\eta=1$ it lies in $[s-j-1,s-j]$. These bounds account for $j=0$ and $j=s-1$ as well. Weight the two planar representation counts by their respective lower and upper bounds to obtain the stated inequalities.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{finite-model:thm:main}]
+Let $p\to\infty$ through primes, $k=\lfloor(\log p)^{2/5}\rfloor$, $s=\lfloor 2c\log p/k^2\rfloor$, and $q=p^2s$. The two lemmas give
+\[
+ R_D(z)=sk^2+O(sk^{3/2}+k^2)=2c\log p+O_c((\log p)^{4/5})
+\]
+uniformly. Since $\log q=2\log p+O_c(\log\log p)$ this proves the theorem.
+\end{proof}
+
+\paragraph{Mixed counts on one modulus.}
+The same finite method also allows a prescribed finite set of densities
+to coexist, including all cross terms at zero. Write $R_{D,E}$ for ordered
+representations with first summand in $D$ and second in $E$.
+
+\begin{proposition}\label{finite-model:palette}
+Given $m\ge1$ and positive weights $w_1,\ldots,w_m$, there are arbitrarily
+large cyclic groups $\Z/q\Z$ and pairwise disjoint sets $D_1,\ldots,D_m$
+in them such that, simultaneously for every $i,j$ and every residue $t$,
+\[
+  R_{D_i,D_j}(t)=w_i w_j\log q+O_{m,\mathbf w}((\log q)^{4/5}).
+\]
+\end{proposition}
+
+\begin{proof}
+Let $k=\lfloor(\log p)^{2/5}\rfloor$ and $k_i=\lfloor w_i k\rfloor$.
+Partition $[1,K]$ into intervals $I_i$ of lengths $k_i$, so $K=O_{\mathbf w}(k)$.
+Use disjoint slope sets $t+I_i$, with a common $t$ excluding zero slopes
+and pairs of slopes adding to zero. For each ordered pair of intervals
+group the character formula in Lemma~\ref{finite-model:lem:patch} by $h=u+v-2t$.
+The same second-moment count applies with at most $2K$ groups, $2K^2$
+square quadruples, and $O(K^3)$ other quadruples. For each pair the
+mean squared bound on the sum of absolute group errors is $O(K^3)$.
+Summing over the fixed $m^2$ choices before selecting $t$ gives a common
+$O_{m,\mathbf w}(k^{3/2})$ bound for each. Removing the origin from every
+curve costs $O(K)$ at nonzero targets. The resulting planar sets $B_i^0$
+are disjoint. No pair of points from any of them sums to zero.
+
+For each $i<j$ sample $k_i k_j$ independent uniform vectors, putting
+the positive copy in color $i$ and its negative in color $j$. For each
+$i$ sample $\lfloor k_i^2/2\rfloor$ vectors with both signs in color $i$.
+The total number sampled is $O_{m,\mathbf w}(k^2)$. Apply the simultaneous
+collision and nonzero-target estimates of Lemma~\ref{finite-model:lem:patch} to the
+union of all original curves and all signed sample vectors. In those
+estimates the numbers of curves and vectors are $O(K)$ and $O(K^2)$,
+so their failure probabilities still tend to zero. Choose an outcome
+with distinct signed points avoiding every original curve. Distinct
+colors stay disjoint, and the union of all new points is symmetric.
+As a result, no new--old zero sums occur. For $i\ne j$ the number of
+ordered zero sums in colors $i,j$ is exactly $k_i k_j$. In color $i$
+it is $2\lfloor k_i^2/2\rfloor$. At each nonzero target every new
+contribution, in all colors combined, is $O(1)$. This gives the
+simultaneous planar estimate $k_i k_j+O_{m,\mathbf w}(k^{3/2})$.
+
+Lemma~\ref{finite-model:lem:carry} applies without change to two different planar
+sets: its two weights depend only on the target digits and the carry.
+Use the same $s=\lfloor 2\log p/k^2\rfloor$ and $q=p^2s$ for every color.
+The digit encoding preserves disjointness. The errors are
+$O_{m,\mathbf w}(s k^{3/2}+k^2+s k)$, giving the stated bound.
+\end{proof}
+
+For integer intervals $I,J$ choose summands from the periodic copies
+of $D_i,D_j$ inside $I,J$ respectively. Put $W=|I\cap(n-J)|$, counting
+integers. The mixed count is
+\[
+   (W/q+O(1))R_{D_i,D_j}(n\bmod q).
+\]
+Indeed each complete period of the possible first summands gives the
+cyclic count, and the remaining interval gives at most that count.
+Thus different colors with the prescribed densities can meet across
+adjacent intervals, with uniform relative error tending to zero wherever
+$W/q\to\infty$. This includes independently translated copies of the
+two colors, by translating the cyclic target.
+
+For different periods $q_1,q_2$ put $g=\gcd(q_1,q_2)$ and
+$L=\operatorname{lcm}(q_1,q_2)$. Let $a_u,b_u$ count the occupied
+residues in each period lying over $u\bmod g$. The count per complete
+period of possible first summands is now exactly
+\[
+  \sum_{u\bmod g} a_u b_{n-u}.
+\]
+The Chinese remainder theorem supplies one first summand modulo $L$ for
+each compatible pair of residues. The same interval estimate holds
+with period $L$. A common inner period can control incomplete periods
+even when the two prescribed outer periods are relatively prime.
+
+\begin{corollary}\label{finite-model:seam}
+Fix positive $w_1,\ldots,w_m$. Let $N$ be any sufficiently large
+integer, and prescribe arbitrary integer periods $Q_i\ge N$. There are
+$Q_i$-periodic sets $S_i\subseteq\Z$ such that for every finite
+integer interval $I$, every $n\in\Z$, and all $i,j$,
+\[
+ \#\{a\in I\cap S_i:n-a\in S_j\}
+ = w_i w_j\frac{|I|}{N}\log N
+   +O_{m,\mathbf w}\big((1+|I|/N)(\log N)^{5/6}\big).
+\]
+Allowing independent translations of the two sets gives the same bound.
+In particular on \emph{every} sufficiently large cyclic group of order
+$N$, disjoint colors realize the prescribed mixed counts with this error
+simultaneously on all arcs of possible first summands.
+\end{corollary}
+
+\begin{proof}
+Put $s=h=\lfloor(\log N)^{1/6}\rfloor$, take a prime $p$ between
+$\tfrac12\sqrt{N/(sh)}$ and $\sqrt{N/(sh)}$ (up to integer rounding),
+and let $q_0=p^2s\asymp N/h$. In the proof of Proposition~\ref{finite-model:palette},
+use $k_i=\lfloor w_i p\sqrt{\log N/N}\rfloor\asymp_{\mathbf w}
+(\log N)^{1/3}$ in the planar construction and the above $s$ in the carry
+lift. For its disjoint inner colors $C_i\subset\Z/q_0\Z$ this gives,
+uniformly in $t$,
+\[
+ R_{C_i,C_j}(t)=w_iw_j\frac{q_0}{N}\log N
+ \big(1+O_{m,\mathbf w}((\log N)^{-1/6})\big).
+\]
+Indeed the relative contributions from the planar error, the digit carry
+and rounding are $O(k_i^{-1/2}+s^{-1}+k_i^{-1})$.
+
+Take all points of the $q_0$-periodic copy of $C_i$ in $[0,Q_i)$ and
+repeat that interval with period $Q_i$ to form $S_i$. In counting a
+fixed sum, split $I$ when the first summand crosses a $Q_i$-period
+boundary or the second crosses a $Q_j$-period boundary. There are
+$O(1+|I|/N)$ pieces. On each piece the two inner masks have fixed
+translations. Complete $q_0$-periods give the displayed cyclic count,
+and a leftover interval contributes at most one such count. The main
+terms add in proportion to the piece lengths, while each leftover costs
+$O_{m,\mathbf w}((q_0/N)\log N)=O_{m,\mathbf w}((\log N)^{5/6})$.
+Translations only move the boundaries and the cyclic target. Taking all
+$Q_i=N$ makes the colors disjoint on the common group, and any cyclic
+arc can be lifted to an integer interval of the same cardinality.
+\end{proof}
+
+At scale $N$ this construction handles both summands on neighboring
+intervals of comparable length and independently prescribed outer
+periods. Its common inner modulus still depends on $N$. Controlling
+the mixed convolution of inner masks belonging to different scales
+is required for an infinite construction.
+
+\section{Integer windows and the summand profile}
+
+For $A\subseteq\N=\{1,2,\ldots\}$ put $r_A(n)=\#\{(a,b)\in A^2:a+b=n\}$.
+Write $r_A(n;M)$ for the count with $a\le M$, and put
+$\Phi(t)=(2/\pi)\arcsin\sqrt t$ for $0\le t\le1$.
+
+\begin{theorem}\label{integer-windows:thm:extension}
+Fix $c>0$ and $0<\varepsilon<1/2$. There exists $\eta=\eta(c,\varepsilon)>0$
+with the following property. For every finite prescribed prefix $P\subseteq[1,L]$
+there are arbitrarily large integers $X$ and finite sets $A$ agreeing with $P$
+on $[1,L]$ such that
+\[
+  \sup_{0\le M\le n}
+  \left|\frac{r_A(n;M)}{c\log n}-\Phi(M/n)\right|<\varepsilon
+  \qquad(X\le n\le X^{1+\eta},\ n\in\N).
+\]
+These inequalities persist under arbitrary changes above $\lfloor X^{1+\eta}\rfloor$.
+\end{theorem}
+
+The finite input comes from the two-sided cyclic construction of Cilleruelo,
+Vinuesa and Zumalac\'arregui, described in~\cite[Chapter 5]{integer-windows:zum}.
+In the notation of the companion note~\cite{integer-windows:finite}, fix sufficiently large
+integers $k,b$ depending on $\varepsilon$, put $\lambda=bk^2$, and then take
+any sufficiently large prime $p$. The planar estimate $k^2+O(k^{3/2})$
+and cyclic carry bounds with factors $b-1,b+1$ give a set
+$B\subseteq\Z/q\Z$, $q=bp^2$, with
+\[
+ (1-\varepsilon/20)\lambda\le R_B(r)\le
+ (1+\varepsilon/20)\lambda\qquad (r\in\Z/q\Z).
+\]
+Here $R_B$ counts ordered pairs in the cyclic group. In particular,
+$\lambda$ is independent of $p$. One may take
+$k=\lceil C\varepsilon^{-2}\rceil$ and $b=\lceil C\varepsilon^{-1}\rceil$
+with a sufficiently large absolute $C$, giving $\lambda=O(\varepsilon^{-5})$.
+
+The following digit identity is the interval--cyclic product formula in
+\cite[Chapter 5, Section 5.3.1, Lemma 14]{integer-windows:zum}.
+
+\begin{lemma}\label{integer-windows:lem:lift}
+Represent $B$ by integers in $[0,q-1]$ and let $C\subseteq\N$ be finite.
+For $T=qC+B$ and $n=sq+r$, $0\le r<q$, write $u(r),v(r)$ for the
+numbers of ordered pairs of representatives from $B$ whose integer sums are
+$r$ and $r+q$, respectively. Then
+\[
+ r_T(n)=u(r)r_C(s)+v(r)r_C(s-1),\qquad u(r)+v(r)=R_B(r).
+\]
+\end{lemma}
+\begin{proof}
+The low digit of each summand is uniquely determined. Subtract its pair sum
+from $n$ and divide by $q$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{integer-windows:thm:extension}]
+Fix $B,q,\lambda$ as above and set
+\[
+ K=\frac{c\log q}{\lambda},\qquad
+ \eta=\min\left(\frac{\varepsilon}{100},
+           \frac{\varepsilon^2c}{10^5\lambda}\right),\qquad
+ H=\lfloor q^{2\eta}\rfloor .
+\]
+For $1\le j\le H$ include $j$ independently in $C$ with probability
+$p_j=\min(1,\sqrt{K/(\pi j)})$. Uniformly for $2K^2\le s\le H$
+and integers $0\le d\le s$,
+\[
+ \mathbb E r_C(s;d)=K\Phi(d/s)+O(K\sqrt{K/s}+K s^{-1/2}+1).
+\]
+Indeed, before clipping the products the sum is
+$(K/\pi)\sum_{1\le j\le d,\,j<s}(j(s-j))^{-1/2}$.
+On each half of $[0,1]$ the integrand $(x(1-x))^{-1/2}$ is monotone.
+Bounding its endpoint cells directly and using upper and lower Riemann sums
+on the remaining cells gives $\int_0^{d/s}(t(1-t))^{-1/2}\,dt+O(s^{-1/2})$
+for the unscaled sum, uniformly in the upper endpoint.
+Clipping costs at most
+$O(Ks^{-1/2}\sum_{j\le K} j^{-1/2})=O(K\sqrt{K/s})$
+at the two ends combined. The possible diagonal changes the mean by at most one.
+
+At fixed $s,d$, $r_C(s;d)$ is a sum of independent Bernoulli variables
+indexed by unordered pairs (including the possible diagonal), with
+multiplicities in $\{0,1,2\}$. Its variance is at most twice its mean,
+which gives a variance bound $3K$ for all large $q$. Bernstein's inequality
+with excess $\varepsilon K/20$, using the mean estimate above, gives
+\[
+ \Pr\left( |r_C(s;d)-K\Phi(d/s)|>\varepsilon K/10\right)
+ \le 2\exp(-\varepsilon^2 K/20000)
+\]
+uniformly on this range. There are at most $(H+1)^2$ tests, and
+$2\log H\le 4\varepsilon^2K/10^5$. The union bound gives one $C$
+satisfying all the estimates.
+
+Put $X=q\lceil 3K^2\rceil$ and $T=qC+B$. For sufficiently large $q$,
+$X^{1+\eta}\le qH$. Both quotient indices in Lemma~\ref{integer-windows:lem:lift} lie in
+$[2K^2,H]$ throughout the asserted interval. For $d=\lfloor M/q\rfloor$,
+retaining full first-summand quotient blocks through $d$ differs from
+the actual restriction $a\le M$ only in block $d$. For every low-digit
+pair that block fixes both quotient digits, so the difference is at
+most $R_B(r)$. Thus
+\[
+  r_T(n;M)=u(r)r_C(s;d)+v(r)r_C(s-1;d)+O(R_B(r)).
+\]
+After clipping to $[0,1]$, both $d/s$ and $d/(s-1)$ differ from $M/n$
+by $O(1/s)$. The integral defining $\Phi$ gives the modulus of continuity
+$|\Phi(u)-\Phi(v)|\ll\sqrt{|u-v|}$. It follows that
+$|r_T(n;M)/(c\log q)-\Phi(M/n)|<\varepsilon/3$ for all large $q$.
+Here $1\le\log n/\log q\le1+2\eta$. Take $q>L$ and $X>2L$ and append $P$.
+There are no old--old pairs in this range and at most $2|P|$ mixed ordered
+pairs. By increasing $q$ we make this less than $\varepsilon c\log q/10$.
+The resulting inequalities imply the theorem. The last assertion follows
+because both summands are positive.
+\end{proof}
+
+\begin{corollary}\label{integer-windows:cor:baire}
+In the product space $\{0,1\}^{\N}$ there is a dense $G_\delta$ family of
+sets $A$ with the following property. For every $c>0$ there are integer
+intervals $[X_i,Y_i]$ with $X_i\to\infty$ and $Y_i/X_i\to\infty$ such that
+\[
+  \sup_{\substack{X_i\le n\le Y_i\\0\le M\le n}}
+     \left|\frac{r_A(n;M)}{\log n}-c\Phi(M/n)\right|\longrightarrow0.
+\]
+For fixed $c$ and fixed relative tolerance $\varepsilon$, one can take
+$Y_i=\lfloor X_i^{1+\eta'}\rfloor$ for some $\eta'>0$.
+\end{corollary}
+\begin{proof}
+For each positive rational $d$, integer $m\ge3$, and integer $j\ge1$,
+take the union over $X\ge j$ of the sets satisfying the theorem's strict
+inequalities with $(c,\varepsilon)=(d,1/m)$ on
+$[X,X^{1+\eta(d,1/m)}]$. This union is open because every window is decided
+by a finite prefix. It is dense by Theorem~\ref{integer-windows:thm:extension}. Intersect
+the countably many open dense sets and apply Baire's theorem.
+For a real $c>0$ choose positive rationals $d_i\to c$, let $m_i\to\infty$,
+and select successive windows so large that $Y_i/X_i\ge i$.
+For fixed tolerance use a single sufficiently close rational and sufficiently
+large fixed $m$.
+\end{proof}
+
+In particular, take any cut $N$ and target $N<n\le2N$ in such a
+window. The number of ordered pairs separated by the cut equals
+$2(r_A(n)-r_A(n;N))$. Its ratio to $c\log n$ is
+\[
+ \frac4\pi\arcsin\sqrt{1-N/n}+o(1)
+\]
+uniformly in both $N$ and $n$. When the entire interval $(N,2N]$ lies
+in the window, integrating this profile gives the fraction
+$\int_1^2(4/\pi)\arcsin\sqrt{1-1/t}\,dt=2-4/\pi$.
+
+A set in Corollary~\ref{integer-windows:cor:baire} has every positive real as a subsequential
+limit of $r_A(n)/\log n$. The original problem asks for one prescribed limit
+on the whole tail. The extension theorem leaves the interval between consecutive
+windows unrestricted.
+
+\section{Constraints on cross-scale extension}
+
+Let $r_A(n)$ count ordered representations $a+b=n$ in a set $A$ of positive
+integers, and write $A(x)=|A\cap[1,x]|$. Put $S_N=\sqrt{N\log N}$.
+
+\begin{proposition}\label{dyadic-extension:mass}
+If $r_A(n)/\log n\to c\in(0,\infty)$, then
+$A(x)\sim 2\sqrt{c/\pi}\sqrt{x\log x}$.
+Among ordered pairs whose sum belongs to $(N,2N]$, the fraction with one
+summand in $(N,2N]$ tends to $2-4/\pi$.
+\end{proposition}
+\begin{proof}
+For $t\downarrow0$,
+$(\sum_{a\in A}e^{-ta})^2=\sum_n r_A(n)e^{-tn}\sim c\,t^{-1}\log(1/t)$;
+the corresponding sum with $\log n$ follows from a Riemann sum or partial
+summation. Karamata's Laplace--Stieltjes theorem \cite[Theorem 1.7.1]{dyadic-extension:bgt}
+applied after taking the positive square root gives the counting asymptotic
+with denominator $\Gamma(3/2)=\sqrt\pi/2$.
+The total over $(N,2N]$ is asymptotic to $cN\log N$. The number using
+only elements up to $N$ is exactly $A(N)^2-\sum_{n\le N}r_A(n)$,
+as all such pair sums are at most $2N$. Its asymptotic is
+$(4/\pi-1)cN\log N$.
+\end{proof}
+
+For a random set $A$ let $\mathcal F_N$ be the history of the membership
+bits through $N$. Given this history, let $Q_N$ be the conditional joint
+law of the bits in $(N,2N]$, with one-site marginals $p_b$.
+Write $P_N$ for the product of these Bernoulli marginals, and set
+\[
+ V_N=\sum_{N<b\le2N}p_b(1-p_b),\qquad J_N=D(Q_N\Vert P_N),
+\]
+where $D$ denotes relative entropy in nats. The case $J_N=0$ allows each
+probability to be an arbitrary function of the entire past.
+
+\begin{theorem}\label{dyadic-extension:random}
+Fix a deterministic increasing sequence of integers $N\to\infty$, and
+suppose $J_N=O(N^{1/2-\rho})$ almost surely along it, for some $\rho>0$.
+Almost surely, on the event that $r_A(n)/\log n$ has a finite positive
+limit, $V_N=o(S_N)$ along the same sequence.
+In particular the event has probability zero if, in addition, all the
+conditional marginals on those blocks are bounded above by $1-\kappa$
+for a fixed $\kappa>0$.
+\end{theorem}
+
+Here is the finite estimate used in the proof. Fix $0<d_0\le d_1$,
+$M>0$, $\nu>0$, $0<\gamma<1/2$, $l>0$ and $0<\theta<1/2$.
+Let $P\subset[1,N]$ have $|P|\le M S_N$ and
+$|P\cap[1,\gamma N]|\ge l S_N$.
+Under a product law $\Pi$, let $B\subset(N,2N]$ consist of independent
+Bernoulli bits of arbitrary parameters with total variance at least
+$\nu S_N$. Let $g_n\in[d_0\log N,d_1\log N]$ be arbitrary fixed targets.
+There exists $\epsilon>0$, depending only on the displayed constants, such
+that for large $N$ the event
+\begin{align*}
+ E=\{&|B\cap((2-\gamma)N,2N]|\le\nu S_N/4,\\
+     &|r_{P\cup B}(n)-g_n|\le\epsilon\log N
+                          \text{ for every }N<n\le2N\}
+\end{align*}
+has $\Pi(E)\le\exp(-N^{1/2-\theta})$.
+
+\begin{proof}[Proof of the finite estimate]
+If the expected occupancy of the last $\gamma N$ sites is at least
+$\nu S_N/2$, the lower-tail Chernoff bound on their count is enough.
+Otherwise the sum of their variances is below $\nu S_N/2$.
+For $N<n\le2N$, let $X_n=\sum_{b\in B}\mathbf1_P(n-b)$ have mean
+$\mu_n$ and variance $v_n$. The exact count is $r_P(n)+2X_n$.
+For every $N<b\le(2-\gamma)N$ and $a\in P\cap[1,\gamma N]$ the sum $b+a$
+belongs to the tested interval. Therefore
+\[
+ \sum_{N<n\le2N} v_n\ge (l\nu/2)N\log N=:vN\log N.
+\]
+Each new bit is read by at most $R=|P|$ different tests.
+For events $H_n$ depending on these respective bits, the product-space
+H\"older inequality \cite{dyadic-extension:finner} gives
+$\Pi(\bigcap_nH_n)\le\prod_n\Pi(H_n)^{1/R}$.
+This form also follows by integrating one coordinate at a time and applying
+H\"older with exponent $R$ to its at most $R$ factors, padding with ones.
+
+Take $H_n=\{|r_P(n)+2X_n-g_n|\le\epsilon\log N\}$.
+Choose $D>2(d_1+2)+2v$ and $\epsilon<1$.
+If $\mu_n>D\log N$, the event requires $X_n<\mu_n/2$
+and hence $\Pi(H_n)\le\exp(-\mu_n/8)$.
+If such targets carry at least half the total lower bound
+$vN\log N$ for the variance, then $\sum\mu_n\ge (v/2)N\log N$
+on that class. H\"older proves the required inequality.
+In the other case there are at least $vN/(4D)$ targets with
+$\mu_n\le D\log N$ and $v_n\ge(v/4)\log N$. Indeed the targets with
+variance below the latter threshold contribute at most $(v/4)N\log N$,
+and the remaining small-mean variances do not exceed $D\log N$.
+
+For every such target we claim $\Pi(H_n^c)\ge N^{-\theta/2}$.
+If $|r_P(n)+2\mu_n-g_n|>3\epsilon\log N$, Chebyshev proves the claim,
+since $v_n\le D\log N$. Otherwise tilt the participating Bernoulli bits
+by the weight $e^{t X_n}$, where $t=40e\epsilon/v<1$.
+Denote the tilted law by $\Pi_t$ and its mean and variance by
+$\mu_n(t),v_n(t)$. The variance of a Bernoulli bit under tilt $u$ is
+$e^u p(1-p)/(1+(e^u-1)p)^2$. Thus for $0\le u\le t$,
+$e^{-1}v_n\le v_n(u)\le e v_n$ and $\mu_n'(u)=v_n(u)$.
+The mean increases by at least $10\epsilon\log N$, so
+$\Pi_t(H_n^c)\ge1/2$ by Chebyshev for large $N$. Furthermore,
+\[
+ D(\Pi_t\Vert\Pi)=\int_0^t u v_n(u)\,du
+       \le (eD/2)t^2\log N .
+\]
+Projecting relative entropy onto the indicator of an event $F$ gives
+\[ D(Q\Vert\Pi)\ge Q(F)\log(1/\Pi(F))-\log 2. \]
+Apply this to $F=H_n^c$ and $Q=\Pi_t$. Choosing $\epsilon$ sufficiently
+small gives the claimed lower bound, including its constant factor.
+Finally H\"older, $1-x\le e^{-x}$ and $R\le M S_N$ give
+$\Pi(E)\le\exp(-c_*N^{1/2-\theta/2}/\sqrt{\log N})$ for some $c_*>0$.
+This is smaller than the stated bound for large $N$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{dyadic-extension:random}]
+It suffices to localize the possible limit to any compact $[a,b]\subset
+(0,\infty)$ and to fix rational $\nu>0$. Set $\theta<\min(\rho,1/2)$.
+For a path whose limit belongs to $[a,b]$, Proposition~\ref{dyadic-extension:mass}
+gives eventually $|A\cap[1,N]|\le M S_N$, with $M$ depending on $b$.
+It also gives
+\[
+ \frac{|A\cap((2-\gamma)N,2N]|}{S_N}\longrightarrow
+  2\sqrt{c/\pi}(\sqrt2-\sqrt{2-\gamma}).
+\]
+Pick $\gamma>0$ small enough that this is below $\nu/4$ throughout
+$[a,b]$. For this $\gamma$, $|A\cap[1,\gamma N]|\ge l S_N$ eventually,
+with some $l>0$ uniform in $[a,b]$. Apply the finite estimate with
+$d_0=a/2$, $d_1=2b+1$ and these constants.
+Use a finite grid of values $d\in[a,b]$ fine enough that one choice has
+$|r_A(n)-d\log N|\le\epsilon\log N$ for all $N<n\le2N$ eventually
+on each such path. This follows since $\log n=\log N+O(1)$.
+
+For each grid point and integer $N_0$, let $G$ be the event that all
+the prefix bounds, last-shell bounds and target bounds just described
+hold on every tested block from $N_0$ onwards. Their countable union
+contains the event under consideration. The martingale
+$\Prob(G\mid\mathcal F_N)$ tends to one almost surely on $G$.
+On a qualifying history with $V_N\ge\nu S_N$ the finite estimate and
+the binary relative entropy bound give
+\[
+ \Prob(G\mid\mathcal F_N)\le Q_N(E)
+    \le (J_N+\log 2)N^{-1/2+\theta}=o(1).
+\]
+Hence on $G$ such histories occur only finitely often almost surely.
+Intersecting over rational $\nu>0$ and exhausting $(0,\infty)$ by
+compact intervals proves the first assertion.
+
+If $p_b\le1-\kappa$, then $\sum p_b\le V_N/\kappa=o(S_N)$ on the
+positive-limit event. Yet on that event Proposition~\ref{dyadic-extension:mass}
+requires at least $l' S_N$ new points eventually for some $l'>0$
+uniform after compact localization.
+For histories with $\sum p_b\le l'S_N/4$, the corresponding product
+law puts probability at most $\exp(-c' S_N)$ on that many points
+by Chernoff. The same binary entropy inequality gives conditional
+probability $o(1)$ under $Q_N$. Including this lower count in the
+events $G$ and using the same martingale argument rules out the event.
+\end{proof}
+
+A deterministic candidate has conditional marginals zero or one, and
+$V_N=0$. The theorem isolates an obstruction to sampling a continuation;
+deciding whether a suitable deterministic continuation exists remains open.
+
+\paragraph{How much of the old residue pattern can survive?}
+An independent obstruction applies to deterministic choices. Write
+$I_N=A\cap(N,2N]$ and put $J=\lfloor\log_2 N\rfloor$.
+For fixed $C>0$, define $b_j(N)$ as the largest fraction of $I_N$
+lying in at most $C\sqrt{2^j j}$ residue classes modulo $2^j$.
+Set this fraction to zero if $I_N$ is empty. The optimizing residue
+classes may vary with both $N$ and $j$.
+
+\begin{theorem}\label{dyadic-extension:retention}
+Suppose that some $c>0$ satisfies the relative mean-square condition
+\begin{equation}
+ \sum_{n\le X}(r_A(n)-c\log n)^2=o(X\log^2 X). \label{dyadic-extension:relativeenergy}
+\end{equation}
+For every integer sequence $j_0=j_0(N)\to\infty$ with $j_0\le J$,
+\[
+       \sum_{j=j_0}^{J}\frac{b_j(N)^4}{j}\longrightarrow0.
+\]
+In particular this holds for any solution to Problem 66. Given
+$0<\alpha<\beta\le1$ and $\delta>0$, only $o(J)$ indices
+$\alpha J\le j\le\beta J$ can have a $\delta$ fraction of the new
+block reusing residues occupied by $A\cap[1,2^j]$.
+\end{theorem}
+
+\begin{proof}
+Put $r=e^{-1/N}$, $F(z)=\sum_{a\in A}z^a$, and $e(t)=e^{2\pi i t}$.
+Partial summation in \eqref{dyadic-extension:relativeenergy} and
+$\sum_{n\ge1}(\log(n/N))^2 e^{-n/N}=O(N)$ give
+\[
+ \sum_{n\ge1}(r_A(n)-c\log N)^2r^n=o(N\log^2N).
+\]
+For the logarithmic estimate one can split at $N$ and compare the
+monotone tails with $\int_0^1\log^2t\,dt$ and
+$\int_1^\infty e^{-t/2}\log^2 t\,dt$. Cauchy--Schwarz gives
+$F(r)^2\sim cN\log N$. As in Proposition~\ref{dyadic-extension:mass}, Karamata's
+theorem yields $A(x)\sim2\sqrt{c/\pi}\sqrt{x\log x}$, also under
+the weaker hypothesis \eqref{dyadic-extension:relativeenergy}. In particular
+$|I_N|\asymp_c F(r)$.
+
+Give each $a\in A$ probability $r^a/F(r)$ and call the resulting
+distribution $\mu$. Its Fourier transform is
+$\widehat\mu(t)=F(r e(t))/F(r)$. For $q\le N$ the following estimate
+is uniform in $q$:
+\begin{equation}
+ \sum_{k=1}^{q-1}|\widehat\mu(k/q)|^4
+          \ll_c (q/N)^2+o(1).                          \label{dyadic-extension:gridfourth}
+\end{equation}
+Indeed, let $d_n=r_A(n)-c\log N$ for $n\ge1$. Orthogonality followed
+by weighted Cauchy--Schwarz bounds
+\[
+ \sum_{k=0}^{q-1}\left|\sum_{n\ge1}d_n r^n e(kn/q)\right|^2
+ =q\sum_{v\bmod q}\left|\sum_{n\equiv v\bmod q} d_n r^n\right|^2
+ \le \frac{q}{1-r^q}\sum_{n\ge1}d_n^2 r^n=o(N^2\log^2 N).
+\]
+The smooth main term at $0<k<q$ is
+$c\log N\,r e(k/q)/(1-r e(k/q))$. After division by $F(r)^2$ its
+modulus is $O_c(q/(N\min(k,q-k)))$. Summing the squares of this bound
+and of the preceding error proves \eqref{dyadic-extension:gridfourth}.
+
+Take $L=\lfloor\log_2(N/\log N)\rfloor$. For $0\le j\le L$, write
+$m_j(v)=\mu(a\equiv v\pmod{2^j})$ and
+$U_j=2^j\sum_{v\bmod 2^j}m_j(v)^2$. Thus $U_0=1$, and Parseval
+gives $U_j=\sum_{k=0}^{2^j-1}|\widehat\mu(k/2^j)|^2$.
+At each $j\ge1$ put
+$T_j=\sum_{k<2^j,\,k\ge1\ {\rm odd}}|\widehat\mu(k/2^j)|^4$.
+The reduced dyadic fractions at different levels are distinct, so
+\eqref{dyadic-extension:gridfourth} gives $\sum_{j\le L}T_j=o(1)$. Cauchy--Schwarz
+on the odd numerators gives
+$(U_j-U_{j-1})/2^{j/2}\le\sqrt{T_j/2}$. Hence
+\[
+ \sum_{j=1}^L\frac{(U_j-1)^2}{2^j}
+   \le \frac12\left(\sum_{a\ge0}2^{-a/2}\right)^2
+                \sum_{j=1}^L T_j=o(1).
+\]
+This follows by writing $(U_j-1)/2^{j/2}$ as the convolution of
+the normalized increments with $2^{-a/2}$ and applying the triangle
+inequality in $\ell^2$ to the shifted sequences.
+
+Any collection of at most $C\sqrt{2^j j}$ classes has squared
+$\mu$-mass at most $C\sqrt{2^j j}\,U_j/2^j$. Since $r^a\ge e^{-2}$
+on $I_N$ and $|I_N|\asymp_c F(r)$, its fraction of the block is
+at most a fixed multiple of that mass. Consequently
+\[
+ \sum_{j=j_0}^L b_j(N)^4/j
+       \ll_{C,c} \sum_{j=j_0}^L U_j^2/2^j
+       \ll_{C,c} o(1)+2^{-j_0}.
+\]
+An empty sum is zero. At most $O(\log\log N)$ levels above $L$ remain,
+and $b_j(N)\le1$ handles them. Finally $A(2^j)=O_c(\sqrt{2^j j})$,
+so its occupied residues are admissible on choosing the fixed $C$
+large enough. Each index in the indicated range with $b_j(N)\ge\delta$
+contributes at least $\delta^4/J$.
+\end{proof}
+
+For example, a construction which keeps a fixed fraction of its points
+over possibly different thin residue patterns at a positive fraction of
+the levels $J/2\le j\le 3J/4$ cannot satisfy \eqref{dyadic-extension:relativeenergy}.
+If it also has $r_A(n)=O(\log n)$, then along some sequence of initial
+intervals a positive fraction of the targets have a relative error
+bounded away from zero. This follows by bounding the squared error by
+$O(\log^2 X)$ on the exceptional targets and by $\varepsilon^2\log^2 X$
+on the others. The theorem permits the reuse of one common modulus
+through a short range of scales.
+
+\section{Extremes in the independent model}
+
+\noindent For $A\subset\mathbb N$, let $r_A(n)$ count ordered pairs of positive
+integers in $A$ with sum $n$. Erd\H{o}s recorded that his independent random set
+has a density-one logarithmic asymptotic and that the probability of this
+asymptotic holding on the full sequence is zero \cite[pp.~130--131]{independent-model:erdos}.
+Here we compute both extremal constants for a class of independent sampling
+laws and bound the number of changes required to eliminate the oscillations.
+The deterministic existence question remains open.
+
+\begin{theorem}\label{independent-model:main}
+Let $(\xi_j)_{j\ge1}$ be independent Bernoulli variables with
+$p_j=\Prob(\xi_j=1)\le C\sqrt{\log(2j)/j}$.
+Let $A=\{j:\xi_j=1\}$, $X_n=\sum_{1\le a<n/2}\xi_a\xi_{n-a}$,
+and $\lambda_n=\E X_n$. Suppose $\lambda_n/\log n\to\beta\in(0,\infty)$.
+Set $I(s)=1-s+s\log s$ for $s>0$, with $I(0)=1$.
+Let $s_+>1$ solve $\beta I(s_+)=1$. If $\beta>1$ let $s_-\in(0,1)$
+solve the same equation, and otherwise set $s_-=0$. Almost surely,
+\[
+ \liminf_{n\to\infty}\frac{r_A(n)}{\log n}=2\beta s_-,
+ \qquad
+ \limsup_{n\to\infty}\frac{r_A(n)}{\log n}=2\beta s_+.
+\]
+In fact, for each fixed $s>0$ with $\beta I(s)<1$, almost surely the
+number of $n\in[N,2N)$ for which $X_n=\lfloor s\lambda_n\rfloor$ is
+$N^{1-\beta I(s)+o(1)}$ along dyadic $N\to\infty$.
+\end{theorem}
+
+For the usual probabilities $p_j\sim\alpha\sqrt{\log j/j}$ one has
+$\beta=\pi\alpha^2/2$. Indeed, for $\delta n\le a<n/2$, the sum
+$\sum p_a p_{n-a}/\log n$ is a Riemann sum with limiting integrand
+$\alpha^2/\sqrt{t(1-t)}$ on $[\delta,1/2]$.
+The remaining part is $O(\sqrt\delta)$ since
+$\sum_{a\le\delta n}a^{-1/2}\ll\sqrt{\delta n}$.
+The integral on $(0,1/2)$ equals $\pi/2$.
+The class in Theorem~\ref{independent-model:main} also allows irregular probability profiles.
+For context, T\'afula treats general linear forms and missing sums
+in related probability spaces \cite[Sections 1.3 and 6]{independent-model:tafula}.
+We make no claim of priority for these extremal constants.
+
+\begin{lemma}\label{independent-model:pgf}
+Under the probability envelope of Theorem~\ref{independent-model:main}, let
+$\eta_N=N^{-1/2}(\log(2N))^{5/2}$. For fixed $T\ge1$, uniformly over
+distinct $n,m\in[N,2N)$ and complex $|z|,|w|\le T$,
+\[
+  \E[z^{X_n}w^{X_m}]
+  =\exp\{\lambda_n(z-1)+\lambda_m(w-1)\}(1+O_{C,T}(\eta_N)).
+\]
+The one-variable estimate follows by putting $w=1$.
+\end{lemma}
+\begin{proof}
+Draw an edge of color $n$ for each strict pair $a<n-a$ and analogously
+for $m$. Each color is a matching. There are no cycles: two successive
+edges on an alternating walk, in a fixed color order, translate the starting
+vertex by $m-n$ or $n-m$, so repetitions of that ordered pair of steps
+cannot return to the starting vertex. The graph therefore consists of
+paths and isolated vertices. Expectations factor over components.
+
+On one path order its vertices $v_1,\ldots,v_d$ and write $u_i=p_{v_i}$.
+Write $t_i=z-1$ or $w-1$ according to edge $i$.
+Let $H_i=\prod_{j<i}(1+t_j\xi_{v_j}\xi_{v_{j+1}})$,
+$F_i=\E H_i$ and $b_i=\E(\xi_{v_i}H_i)/F_i$ whenever $F_i\ne0$.
+Independence of the next vertex gives $F_1=1$, $b_1=u_1$ and
+\[
+ \frac{F_{i+1}}{F_i}=1+t_i u_{i+1}b_i,\qquad
+ b_{i+1}=u_{i+1}\frac{1+t_i b_i}{1+t_i u_{i+1}b_i}.
+\]
+Call a vertex high if $v_i\ge N/2$. Each edge has a high endpoint,
+and $u_i\le\epsilon=O_C(\sqrt{\log(2N)/N})$ there.
+Take $M=T+1$ and $K=2(1+2M)$. For large $N$ with $MK\epsilon\le1/4$
+and $K\epsilon\le2$, inductively $|b_i|\le2u_i$ at low vertices
+and $|b_i|\le K u_i$ at high vertices. Indeed $|t_i u_{i+1}b_i|\le
+MK\epsilon$ in either case. At a low next vertex its predecessor is high,
+so the ratio multiplying $u_{i+1}$ has modulus at most $(1+MK\epsilon)/
+(1-MK\epsilon)\le2$. At a high next vertex, $|b_i|\le2$ and the ratio is
+at most $2(1+2M)$. This also proves all denominators are nonzero.
+
+Subtraction in the recurrence gives
+$|b_i-u_i|\ll_T u_i u_{i-1}$ for $i\ge2$.
+The Taylor logarithm of each $1+t_i u_{i+1}b_i$ differs from
+$t_i u_i u_{i+1}$ by
+$O_T((u_i u_{i+1})^2+u_{i-1}u_i u_{i+1})$, omitting the triple at
+$i=1$. Summing these logarithms supplies an exponent for the product
+without choosing a global logarithm branch.
+Each edge weight $q_e=p_a p_b$ is at most $\epsilon$.
+The marginal means satisfy $\lambda_n=O_C(\log(2N))$, by comparison with
+$\log(2N)\sum_{a<n/2}[a(n-a)]^{-1/2}=O(\log(2N))$.
+Thus $\sum_e q_e^2\le\epsilon(\lambda_n+\lambda_m)$.
+Every consecutive triple has a unique middle vertex $x$ and outer vertices
+$n-x,m-x$. One of its three probabilities is at most $\epsilon$.
+After bounding that factor by $\epsilon$, sum the three possible products
+of the two other factors. Each of these sums is at most
+$\sum_{j\le2N}p_j^2\ll_C(\log(2N))^2$ by Cauchy--Schwarz and injectivity
+of the index maps on the allowed middle vertices.
+Hence the total error is $O_{C,T}(\eta_N)$; exponentiation gives the claim.
+\end{proof}
+
+\begin{lemma}\label{independent-model:coef}
+In the setting of Theorem~\ref{independent-model:main}, if $k/\lambda_n$ and
+$\ell/\lambda_m$ lie in a fixed compact subinterval of $(0,\infty)$,
+then uniformly for $n,m$ as in Lemma~\ref{independent-model:pgf},
+\[
+ \Prob(X_n=k,X_m=\ell)
+ =(1+O(\eta_N))\,\pi_{\lambda_n}(k)\,\pi_{\lambda_m}(\ell),
+ \qquad \pi_\lambda(k)=e^{-\lambda}\lambda^k/k!.
+\]
+The same relative estimate holds for the individual point probabilities.
+\end{lemma}
+
+\begin{proof}
+Apply Cauchy's coefficient formula on radii $r=k/\lambda_n$ and
+$t=\ell/\lambda_m$. The absolute integral of the one-variable Poisson
+generating function on its contour, including the coefficient factor, is
+\[
+   r^{-k}e^{-\lambda_n+k}
+   \frac1{2\pi}\int_{-\pi}^{\pi}e^{-k(1-\cos\theta)}\,d\theta
+   \ll r^{-k}e^{-\lambda_n+k}/\sqrt{k}.
+\]
+Here $1-\cos\theta\ge2\theta^2/\pi^2$ for $|\theta|\le\pi$.
+By Stirling's bounds the last expression is $O(\pi_{\lambda_n}(k))$.
+The two integrals separate for the absolute value of the product of
+Poisson generating functions. Lemma~\ref{independent-model:pgf} bounds the absolute
+coefficient error by $O(\eta_N)$ times that product of the two contour
+bounds. The one-variable calculation gives the marginal statement.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{independent-model:main}]
+Within one sum the distinct pair indicators are independent. Hence for
+real $u>0$,
+$\E u^{X_n}=\prod_e(1+q_e(u-1))\le e^{\lambda_n(u-1)}$.
+Markov's inequality with $u=s$ bounds
+$\Prob(X_n\ge s\lambda_n)$ for $s>1$ and
+$\Prob(X_n\le s\lambda_n)$ for $s<1$ by $e^{-\lambda_n I(s)}$.
+When $\beta I(s)>1$ these bounds are summable over all $n$.
+Borel--Cantelli therefore excludes deviations outside either endpoint;
+at a zero lower endpoint use $X_n\ge0$.
+
+Fix $s>0$ with $\beta I(s)<1$, and write $k_n=\lfloor s\lambda_n\rfloor$,
+$h_n=\Prob(X_n=k_n)$. Lemma~\ref{independent-model:coef} and Stirling's formula give,
+uniformly for $N\le n<2N$, $h_n=N^{-\beta I(s)+o(1)}$.
+Let $Y_N$ count these point events in $[N,2N)$. Then
+$\E Y_N=N^{1-\beta I(s)+o(1)}$ and Lemma~\ref{independent-model:coef} gives
+\[
+   \Var Y_N\le \E Y_N+O(\eta_N)(\E Y_N)^2.
+\]
+Along dyadic $N$, both $(\E Y_N)^{-1}$ and $\eta_N$ are summable.
+Chebyshev's inequality and Borel--Cantelli show
+$Y_N/\E Y_N\to1$ almost surely. Applying this simultaneously along
+countable sequences of interior $s$ tending to each endpoint, and using
+the exterior bounds on countable sequences approaching each positive
+endpoint, proves the two limits for $X_n/\lambda_n$. Finally
+$r_A(n)=2X_n+\mathbf1_{2\mid n}\xi_{n/2}$, with the second term understood
+as zero for odd $n$.
+\end{proof}
+
+\begin{corollary}
+For every independent sampling law under the probability envelope of
+Theorem~\ref{independent-model:main}, the event that $r_A(n)/\log n$ converges to a finite
+positive number has probability zero.
+\end{corollary}
+\begin{proof}
+A change at finitely many indices changes $r_A(n)$ by a uniformly bounded
+amount. The event in the statement and the limsup of the ratio are
+tail measurable. If the event had positive probability it would hold
+almost surely with a fixed positive limit $c$, by Kolmogorov's zero--one
+law (applied also to rational thresholds of the limsup).
+Since $\Var X_n\le\lambda_n=O(\log n)$, the difference
+$(X_n-\lambda_n)/\log n$ tends to zero in probability.
+It follows that $\lambda_n/\log n\to c/2$, contradicting
+Theorem~\ref{independent-model:main}.
+\end{proof}
+
+\begin{corollary}
+Under the assumptions of Theorem~\ref{independent-model:main}, with probability one the
+following holds simultaneously for all sets $B\subset\mathbb N$ with
+$r_B(n)/\log n$ converging to a finite limit. For every $\delta>0$,
+\[
+   |(A\mathbin{\triangle}B)\cap[1,x]|\ge x^{1/2-\delta}
+   \qquad\text{for all sufficiently large }x.
+\]
+\end{corollary}
+\begin{proof}
+The envelope implies $\E|A\cap[1,x]|\ll\sqrt{x\log(2x)}$.
+A Chernoff bound or exponential Markov with parameter 1 gives
+$|A\cap[1,x]|\ll\sqrt{x\log(2x)}$ almost surely along the dyadic
+integers, hence for all $x$. For each eligible $B$,
+$|B\cap[1,x]|^2\le\sum_{n\le2x}r_B(n)\ll_B x\log(2x)$.
+Take the probability-one event where the frequency conclusion of
+Theorem~\ref{independent-model:main} holds for all positive rational $s$ in its range.
+Given $B$ with limit $d$, choose a positive rational $s$ arbitrarily near
+1 with $2\beta s\ne d$. For each of
+$N^{1-\beta I(s)+o(1)}$ targets in $[N,2N)$, the ordered counts differ
+by at least $c_{s,B}\log N$ for all large dyadic $N$, since their normalized
+values approach different constants there. On the other hand,
+\[
+ \sum_{N\le n<2N}|r_A(n)-r_B(n)|
+ \le 2|(A\mathbin{\triangle}B)\cap[1,2N]|
+             |(A\cup B)\cap[1,2N]|.
+\]
+Every changed ordered pair has a coordinate in the symmetric difference.
+It follows that the difference-set count up to $2N$ is at least
+$N^{1/2-\beta I(s)+o(1)}$. Since $\beta I(s)$ can be chosen below any
+given positive number, monotonicity between dyadic scales gives the claim.
+\end{proof}
+
+
+\begin{corollary}\label{independent-model:cor:relative-edits}
+For $p_j=\min(1,\alpha\sqrt{\log(2j)/j})$ with $\alpha>0$, almost surely
+every $B$ with $r_B(n)/\log n$ convergent to a finite limit satisfies
+\[
+  \limsup_{x\to\infty}\frac{|(A\mathbin{\triangle}B)\cap[1,x]|}
+                             {\sqrt{x\log x}}>0.
+\]
+\end{corollary}
+\begin{proof}
+Put $S=\sqrt{N\log N}$ and $\beta=\pi\alpha^2/2$. Uniformly on
+$N\le n<2N$, one has $\lambda_n=\beta\log n+O_\alpha(1)$.
+Indeed for $a<n/2$ the geometric mean of $\log(2a)$ and $\log(2(n-a))$
+differs from $\log(2n)$ by at most
+$\log(n/a)+\log(n/(n-a))$. The sum of these errors with weights
+$[a(n-a)]^{-1/2}$ is bounded, by comparison with the integral of
+$(1+|\log t|)/\sqrt{t}$ on $(0,1/2)$. The sum of the weights is
+$\pi/2+O(n^{-1/2})$ by monotone integral comparison, and clipping
+the finitely many large probabilities costs $O_\alpha(1)$.
+
+The dyadic average $\sum_{N\le n<2N}r_A(n)/(N\log N)$ tends to $2\beta$
+almost surely. To see this, the variance of the corresponding sum of
+$X_n$ is $O(S^2+S^3)$: individual variances are bounded by the sum of
+edge weights, and a covariance between distinct edges vanishes unless
+they share a vertex, when it is bounded by the product of the three
+vertex probabilities. Sum these products and use
+$\sum_{i<2N}p_i=O(S)$. Chebyshev's inequality is summable on dyadic
+scales after division by $(N\log N)^2$, and all diagonals contribute
+at most $N$. If a set $B$ in the statement satisfied
+$|(A\mathbin{\triangle}B)\cap[1,x]|=o(\sqrt{x\log x})$, the changed-pair
+bound from the preceding proof would give the same dyadic average for
+$B$. Hence its limit must be $2\beta$.
+
+Fix $s>1$ with $\rho=\beta I(s)<1/2$. Put $k_n=\lfloor s\lambda_n\rfloor$,
+$h=N^{-\rho}/\sqrt{\log N}$, and
+$F=\{n\in[N,2N):X_n=k_n\}$. By the bounded error in $\lambda_n$,
+Stirling's formula and Lemma~\ref{independent-model:coef}, $\Prob(n\in F)\asymp_{s,\alpha}h$
+uniformly. The second-moment proof of Theorem~\ref{independent-model:main} gives
+$|F|\asymp Nh$ on all large dyadic scales almost surely.
+For $a<2N$ let $d(a)=\sum_{b<2N}\xi_b\mathbf1_{a+b\in F}$. We claim
+\[
+  \E\sum_{a<2N}\xi_a d(a)^2\ll S^3h^2 .
+\]
+For triples $a,b,b'$ all distinct with $a+b$ and $a+b'$ in the
+interval, condition on these three vertices being selected. In the two
+matching graphs erase their incident edges. In each color at most
+three edges disappear, so the new mean differs from $\lambda_n$ by at
+most three. The unconditioned variables on the remaining vertices are
+independent with the same probability envelope, equivalently set the
+three erased probabilities to zero. Lemmas~\ref{independent-model:pgf} and~\ref{independent-model:coef}
+apply with the same constants since their estimates are uniform in the
+envelope and the ratios of the target counts to the means.
+Each remaining count must belong to $[k_n-3,k_n]$. Each of the
+sixteen possible joint point probabilities is $O(h^2)$ by Stirling,
+using the bounded shifts in both means and counts. Multiplication by
+$p_ap_b p_{b'}$ and summation gives $O(S^3h^2)$.
+For repeated indices it suffices to retain one target event, of
+conditional probability $O(h)$ by the same argument. Their total is
+$O((S^2+S)h)$, absorbed since $Sh\to\infty$.
+This proves the claim. Fatou's lemma now implies
+$\liminf_{N=2^j}\sum_a\xi_a d(a)^2/(S^3h^2)<\infty$ almost surely.
+
+On an almost sure event independent of $B$, take a subsequence of
+dyadic scales attaining a finite bound in the last display.
+For $n\in F$ the count $r_A(n)$ exceeds any convergent
+$r_B(n)\sim2\beta\log n$ by $\gg_s\log N$ on these scales.
+Every lost ordered pair has a deleted endpoint, yielding
+\[
+  |F|\log N\ll_s
+  \sum_{n\in F}(r_A(n)-r_B(n))
+  \le 2\sum_{a\in (A\setminus B)\cap[1,2N]}d(a)
+  \le 2\sqrt{|(A\setminus B)\cap[1,2N]|\sum_a\xi_a d(a)^2}.
+\]
+It follows that the number of deletions up to $2N$ is
+$\gg N^2h^2(\log N)^2/(S^3h^2)=S$ on this subsequence,
+contradicting the assumed little-oh edit count.
+\end{proof}
+
+\begin{corollary}
+At the critical value $\alpha=\sqrt{2/\pi}$ in Corollary~\ref{independent-model:cor:relative-edits},
+almost surely
+$\#\{n\le x:r_A(n)=0\}\sim 2\log x$.
+\end{corollary}
+\begin{proof}
+For $L=\log(2n)$ the deviation of
+$\sqrt{(L+\log t)(L+\log(1-t))}$ from $L$ tends to
+$\frac12\log(t(1-t))$ for each fixed $0<t\le1/2$.
+It is bounded in absolute value by $|\log t|+|\log(1-t)|$ on the
+summation grid $t=a/n$. The corresponding endpoint Riemann sums normalized
+by $1/n$, with weight $1/\sqrt{t(1-t)}$, are uniformly
+$O(\sqrt\delta(1+|\log\delta|))$ on $0<t<\delta$ by integral comparison.
+The leading weight sum approximates $\pi/2$ to $O(n^{-1/2})$,
+and the finitely many clipped probabilities cost $o(1)$.
+Consequently
+\[
+ \lambda_n=\log(2n)+\frac1\pi\int_0^{1/2}
+  \frac{\log(t(1-t))}{\sqrt{t(1-t)}}\,dt+o(1)=\log(n/2)+o(1).
+\]
+The integral is $-2\pi\log2$, by $t=\sin^2 u$ and the classical
+log-sine integral. Thus $h_n=\Prob(X_n=0)\sim2/n$ by Lemma~\ref{independent-model:pgf}.
+
+For $m>2n$ we can apply the same path recurrence with a vertex called
+high at index $n/2$. All triple errors in that proof now sum to at most
+$\max_{j\in[m-n,m]}p_j\sum_{1\le x<n}p_xp_{n-x}
+\ll\sqrt{\log(2m)/m}\log(2n)$, since $x$ is the middle of the triple.
+The edge-square sums of each color separately are
+$O(i^{-1/2}\log^{3/2}(2i))$ for $i=n,m$. Hence the total error remains
+$O(\eta_n)$ uniformly over all $m>n$ (the comparable case follows
+by the same bounds as Lemma~\ref{independent-model:pgf}, including $m=2n$).
+At $(z,w)=(0,0)$ this gives
+$|\operatorname{Cov}(\mathbf1_{X_n=0},\mathbf1_{X_m=0})|
+\ll \eta_n h_n h_m$ for all sufficiently large $n$.
+Because $\sum_n\eta_n h_n<\infty$, the variance of the count of strict
+zeroes up to $x$, ignoring a fixed finite prefix, is $O(\log x)$.
+Its mean is asymptotic to $2\log x$.
+Chebyshev and Borel--Cantelli at $x=\lfloor\exp(j^2)\rfloor$, followed
+by monotonicity between these cutoffs, give almost sure asymptotics.
+The diagonal at an even $n$ is independent of $X_n$ and contributes
+a representation at a strict zero with probability $p_{n/2}h_n$.
+This is summable, so the ordered count has the same zero asymptotic.
+\end{proof}
+\section*{Research disclosure and materials}
+The work was developed with AI assistance in MathLab under the direction
+of Chengyi Fang. Proofs, source and any computational materials used in
+the results are associated with the versioned MathLab release.
+
+\begingroup\small\begin{thebibliography}{99}
+\bibitem{problem} T. F. Bloom (ed.), \emph{Erd\H{o}s Problem \#66}.
+\url{https://www.erdosproblems.com/66}.
+\bibitem{erdos-tetali} P. Erd\H{o}s and P. Tetali, \emph{Representations
+of integers as the sum of $k$ terms}, Random Structures Algorithms 1
+(1990), 245--261. \href{https://doi.org/10.1002/rsa.3240010208}{DOI}.
+\bibitem{digital-complements:en} P. Erd\H{o}s and M. B. Nathanson, Minimal asymptotic bases
+for the natural numbers, Journal of Number Theory 12 (1980), 154--159.
+\href{https://users.renyi.hu/~p_erdos/1980-16.pdf}{Paper}.
+\bibitem{digital-complements:bhl} F. Benevides, J. Hulgan, N. Lemons, C. Palmer,
+A.-E. Riet and J. P. Wheeler, Additive properties of a pair of
+sequences, Acta Arithmetica 139 (2009), 185--197.
+\href{https://doi.org/10.4064/aa139-2-6}{DOI}.
+\bibitem{digital-complements:kw} P. Kuang and Y. Wang, Solutions to two problems of
+S\'ark\"ozy and S\'os on additive representation functions, preprint (2026).
+\href{https://arxiv.org/abs/2607.16613}{arXiv:2607.16613}.
+\bibitem{digital-complements:ct} Y.-G. Chen and M. Tang, On a theorem of Erd\H{o}s and S\'ark\"ozy,
+Publ. Math. Debrecen 83 (2013), 407--413.
+\href{https://doi.org/10.5486/PMD.2013.5536}{DOI}.
+\bibitem{global-windows:zuma} A. Zumalac\'arregui, doctoral thesis, Chapter 5, especially
+Theorems 22--23 and Corollary 14. \href{https://www.icmat.es/Thesis/AZumalacarreguiPerez.pdf}{ICMAT thesis}.
+\bibitem{global-windows:erdos} P. Erd\H{o}s, Problems and results in additive number theory,
+Colloque sur la th\'eorie des nombres, Bruxelles, 1955 (1956), 127--137.
+\href{https://users.renyi.hu/~p_erdos/1956-17.pdf}{R\'enyi archive}.
+\bibitem{controlled-prefix:astro} A. Astronage, \emph{A thin asymptotic basis with
+sublogarithmic representation function}, preprint, 4 December 2026,
+Sections 3--4. \href{https://hexagonmath.org/pdf/2612.00888v1}{Manuscript}.
+\bibitem{controlled-prefix:finite} MathLab, \emph{Uniform logarithmic representation
+counts in finite cyclic groups}, companion research note, 10 December 2026.
+\bibitem{controlled-prefix:zum} A. Zumalac\'arregui P\'erez, \emph{Congruence problems and
+questions regarding sequences of numbers}, Universidad Aut\'onoma de
+Madrid, 2014, Chapter 5. \href{https://www.icmat.es/Thesis/AZumalacarreguiPerez.pdf}{Thesis}.
+\bibitem{finite-model:crv} J. Cilleruelo, I. Z. Ruzsa and C. Vinuesa, \emph{Generalized Sidon sets}, Advances in Mathematics 225 (2010), 2786--2807. \href{https://arxiv.org/abs/0909.5024}{arXiv:0909.5024}.
+\bibitem{finite-model:zum} A. Zumalac\'arregui P\'erez, \emph{Congruence problems and questions regarding sequences of numbers}, PhD thesis, Universidad Aut\'onoma de Madrid (2014), Chapter 5. The thesis attributes this work to J. Cilleruelo, C. Vinuesa and A. Zumalac\'arregui, \emph{Representation functions in finite groups and bases for intervals}, preprint (2014). \href{https://www.icmat.es/Thesis/AZumalacarreguiPerez.pdf}{Thesis at ICMAT}.
+\bibitem{integer-windows:zum}
+A. Zumalac\'arregui P\'erez, \emph{Congruence problems and questions regarding
+sequences of numbers}, Universidad Aut\'onoma de Madrid, 2014, Chapter~5.
+\href{https://www.icmat.es/Thesis/AZumalacarreguiPerez.pdf}{Thesis}.
+\bibitem{integer-windows:finite}
+MathLab, \emph{Uniform logarithmic representation counts in finite cyclic groups},
+companion note, 10 December 2026.
+\bibitem{dyadic-extension:bgt} N. H. Bingham, C. M. Goldie and J. L. Teugels,
+\emph{Regular Variation}, Cambridge University Press, 1987.
+\bibitem{dyadic-extension:finner} H. Finner, A generalization of H\"older's inequality and
+some probability inequalities, Annals of Probability 20 (1992), 1893--1901.
+\href{https://doi.org/10.1214/aop/1176989534}{DOI}.
+\bibitem{independent-model:erdos} P. Erd\H{o}s, \emph{Problems and results in additive
+number theory}, Colloque sur la th\'eorie des nombres, Bruxelles, 1955,
+published 1956, pp.~127--137.
+\href{https://users.renyi.hu/~p_erdos/1956-17.pdf}{R\'enyi archive}.
+\bibitem{independent-model:tafula} C. T\'afula, \emph{Representation functions with
+prescribed rates of growth}, Random Structures \& Algorithms 69 (2026),
+e70088. \href{https://doi.org/10.1002/rsa.70088}{DOI}.
+\end{thebibliography}\endgroup
+\end{document}

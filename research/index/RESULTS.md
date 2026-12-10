@@ -4395,3 +4395,49 @@ Exoo–Ismailescu 的 426 点坐标含 2009 条单位边与 892 条长度二边�
 按三点之间的全部四种边形状分解。181 份原模型覆盖全部高邻路径和三角，41 份补充真五染覆盖剩余 398 个独立配置与 20 个单边配置。
 
 [原文](../phase-eleven/unit-distance/three-point-extension-closure.md)
+
+## [Erdős #30、#64、#66 的论文定理](../phase-eleven/成果总表.md)
+
+| 定理编号 | 证明 |
+| --- | --- |
+| [ML-ERDOS30-AVERAGED-DIFFERENCES](../../papers/editions/erdos-30/erdos-30.tex#L85) | 平衡块抽样与二阶矩。 |
+| [ML-ERDOS30-NEGATIVE-DIFFERENCE-CORRELATIONS](../../papers/editions/erdos-30/erdos-30.tex#L164) | 平移二阶矩和负相关比较。 |
+| [ML-ERDOS30-AVERAGED-SPHERE-CONSTRUCTION](../../papers/editions/erdos-30/erdos-30.tex#L222) | 无进位球层、仿射列置换、期望差值边界。 |
+| [ML-ERDOS30-MISSING-DIFFERENCE-MOMENT](../../papers/editions/erdos-30/erdos-30.tex#L360) | 帐篷核自相关、余数类方差和优化。 |
+| [ML-ERDOS30-MISSING-DIFFERENCE-EIGHTH](../../papers/editions/erdos-30/erdos-30.tex#L377) | 有限二阶矩不等式和显式选择窗口。 |
+| [ML-ERDOS30-TERNARY-RIGIDITY](../../papers/editions/erdos-30/erdos-30.tex#L563) | 近满局部差值、众数修复与相邻区间恢复。 |
+| [ML-ERDOS30-TERNARY-GAP](../../papers/editions/erdos-30/erdos-30.tex#L671) | 短差值修复及逐层延伸。 |
+| [ML-ERDOS30-MODEL-SCALE](../../papers/editions/erdos-30/erdos-30.tex#L785) | 余类 Fourier 上界与 Singer 子域嵌入。 |
+| [ML-ERDOS30-CRITICAL-WINDOW-SIXTH](../../papers/editions/erdos-30/erdos-30.tex#L892) | 帐篷相关主要化与非平凡 Fourier 系数界。 |
+| [ML-ERDOS30-FRACTIONAL-FOURIER-OBSTRUCTION](../../papers/editions/erdos-30/erdos-30.tex#L996) | 不同尺度的三角核组合。 |
+| [ML-ERDOS30-SINGER-PRIME-POWER-DISTANCE](../../papers/editions/erdos-30/erdos-30.tex#L1102) | 完美差集 Fourier 统计与相邻素幂误差。 |
+| [ML-ERDOS30-MODULAR-OVERLAP-STABILITY](../../papers/editions/erdos-30/erdos-30.tex#L1327) | 按缺失模差计数，剔除重叠严重的平移余数。 |
+| [ML-ERDOS30-MODULARIZATION-LOSS](../../papers/editions/erdos-30/erdos-30.tex#L1418) | 差的碰撞与原始端点计数。 |
+| [ML-ERDOS30-PERFECT-DIFFERENCE-GAP](../../papers/editions/erdos-30/erdos-30.tex#L1569) | 定向差计数与累积分布不等式。 |
+| [ML-ERDOS30-SINGER-FROBENIUS-PATTERNS](../../papers/editions/erdos-30/erdos-30.tex#L1844) | 公共曲线、函数域单位方程和 Frobenius。 |
+| [ML-ERDOS30-LARGE-CHARACTERISTIC-WINDOW](../../papers/editions/erdos-30/erdos-30.tex#L1948) | 复数单位方程和算术强零点定理。 |
+| [ML-ERDOS30-RUZSA-UNIFORM-WINDOW](../../papers/editions/erdos-30/erdos-30.tex#L2199) | 等和三元组的三次积和短区间分块。 |
+| [ML-ERDOS30-RUZSA-DENSITY-ONE-WINDOW](../../papers/editions/erdos-30/erdos-30.tex#L2285) | 四点模式的非零结式与素数计数。 |
+| [ML-ERDOS64-PETERSEN-FIVE-COMMUTATIONS](../../papers/editions/erdos-64/erdos-64.tex#L77) | 双行 theta 提升和固定纤维分类。 |
+| [ML-ERDOS64-PETERSEN-EXISTENCE-CLASSIFICATION](../../papers/editions/erdos-64/erdos-64.tex#L212) | 交替三对充分性，自由群覆盖及有限商必要性。 |
+| [ML-ERDOS64-PETERSEN-POINTWISE-CLASSIFICATION](../../papers/editions/erdos-64/erdos-64.tex#L283) | 根纤维上的闭步及相邻交换的反例。 |
+| [ML-ERDOS64-PATHWIDTH-THREE](../../papers/editions/erdos-64/erdos-64.tex#L352) | 光滑路径分解中逐步排除边界。 |
+| [ML-ERDOS64-CUBIC-COMPONENT-GIRTH](../../papers/editions/erdos-64/erdos-64.tex#L448) | 删除三度点分量、围长与关联计数。 |
+| [ML-ERDOS64-PATHWIDTH-DEGREE-DEFICIT](../../papers/editions/erdos-64/erdos-64.tex#L609) | 退化辅助图的割宽与分割三角扩张。 |
+| [ML-ERDOS64-BINARY-TWO-DEFECT-SUPPRESSION](../../papers/editions/erdos-64/erdos-64.tex#L741) | 二元综合、压缩和 Hamming 距离平均。 |
+| [ML-ERDOS64-TWO-DEFECT-ORDER24-IMPLICATIONS](../../papers/editions/erdos-64/erdos-64.tex#L942) | nauty 2.9.3 偶数阶枚举至 24，另用整数 Plotkin 界。 |
+| [ML-ERDOS64-NONBACKTRACKING-INTEGER-BOUND](../../papers/editions/erdos-64/erdos-64.tex#L1344) | Ihara–Bass 多项式的整数矩约束。 |
+| [ML-ERDOS64-PENTAGON-COMPONENTS](../../papers/editions/erdos-64/erdos-64.tex#L1483) | 最短奇圈交叠与局部结构。 |
+| [ML-ERDOS64-TWO-TERMINAL-RINGS](../../papers/editions/erdos-64/erdos-64.tex#L1657) | 有限加法半群的两端缺口及模倍增。 |
+| [ML-ERDOS64-TWO-EDGE-SUBDIVISION](../../papers/editions/erdos-64/erdos-64.tex#L1753) | 立方图的间距、局部圈和配置模型计数。 |
+| [ML-ERDOS66-EXACT-ROUNDED-LOG](../../papers/editions/erdos-66/erdos-66.tex#L67) | 互补数字、前缀编码及重叠补偿。 |
+| [ML-ERDOS66-LOG-EXCEPTION-ENERGY](../../papers/editions/erdos-66/erdos-66.tex#L279) | 圆上 Parseval 与对数生成函数的 L¹ 界。 |
+| [ML-ERDOS66-GLOBAL-LOG-AND-LONG-WINDOWS](../../papers/editions/erdos-66/erdos-66.tex#L333) | 平坦有限掩模、区段粘合及混合计数。 |
+| [ML-ERDOS66-CONTROLLED-SPARSE-PREFIX](../../papers/editions/erdos-66/erdos-66.tex#L522) | 多层抛物线掩模及三角平移控制干扰。 |
+| [ML-ERDOS66-FINITE-CYCLIC-LOG](../../papers/editions/erdos-66/erdos-66.tex#L791) | 有限域抛物线、零目标修补及进位。 |
+| [ML-ERDOS66-FINITE-COLOURED-MASKS](../../papers/editions/erdos-66/erdos-66.tex#L857) | 成对字符估计和零目标的分色补全。 |
+| [ML-ERDOS66-MIXED-PERIODIC-MASKS](../../papers/editions/erdos-66/erdos-66.tex#L928) | 共同内周期与不同外周期边界切分。 |
+| [ML-ERDOS66-INTEGER-WINDOW-LIFT](../../papers/editions/erdos-66/erdos-66.tex#L985) | 有限群进位提升与区间采样。 |
+| [ML-ERDOS66-RESIDUE-RETENTION](../../papers/editions/erdos-66/erdos-66.tex#L1297) | 比较 dyadic 表示数与周期剩余量。 |
+| [ML-ERDOS66-INDEPENDENT-EXTREMES](../../papers/editions/erdos-66/erdos-66.tex#L1402) | Bernoulli 配对和稀有事件联合估计。 |
+| [ML-ERDOS66-INDEPENDENT-EDIT-COST](../../papers/editions/erdos-66/erdos-66.tex#L1598) | 全局基修补下界及独立模型极值。 |

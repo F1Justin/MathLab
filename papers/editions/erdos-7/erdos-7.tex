@@ -1,0 +1,298 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\one}{\mathbf 1}
+\title{The least common multiple\\ of an odd distinct covering exceeds $10^{15}$}
+\author{MathLab\\\small Chengyi Fang, research sponsor}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We exclude distinct covering systems with odd moduli greater than one and
+least common multiple at most $10^{15}$. We retain the actual prime-power
+heights in a distortion comparison and account for the two surviving
+first ternary branches after the pure powers of three have been removed.
+The resulting divisibility and profile tests reduce the range to one
+period, $504393458443875$. Conditioning the five-adic measure on the
+ternary branch of the class modulo $15$ excludes that period. The finite
+comparisons use exact rational arithmetic and are accompanied by replayable code.
+\end{abstract}
+
+\section{Background and statement}
+A cover is a finite family of congruences whose union is $\Z$. Throughout,
+moduli are odd, pairwise distinct, and greater than one. The existence
+question is the Erd\H{o}s--Selfridge conjecture \cite{ep}.
+Balister, Bollob\'as, Morris, Sahasrabudhe and Tiba established the
+distortion method for covering systems \cite{bbmst}. The joint convex
+comparison with independently sampled exponents was used by Dai, Li, Li
+and Yi \cite{dlly}, who derive $45\mid Q$ for every hypothetical odd cover.
+Schroeder proves that $Q$ has at least nine distinct prime factors, with
+the numerical consequence $Q\ge9704539845$ \cite{schroeder}. His digit
+compression and conditional measures on small prime coordinates motivate
+the branch comparison here. Mian and Siddique give a kernel-checked
+exclusion through $10000$ \cite{ms}. A recent preprint of Eriksson
+retains an entire prime-power tower and gives a divisibility dichotomy
+for unbounded $Q$ \cite{eriksson}. The argument below proves its stated
+bounded exclusion using its own exact finite certificates.
+
+\begin{theorem}\label{thm:period}
+If the family covers $\Z$ and $Q$ is the least common multiple of its
+moduli, then $Q>10^{15}$.
+\end{theorem}
+
+We also obtain an uncovered-density estimate for the smaller interval
+$Q<168131152814625$. The existence question for unbounded $Q$ remains open.
+
+\section{Finite-height distortion}\label{sec:comparison}
+Write $Q=\prod_{i=1}^{r}p_i^{a_i}$ with increasing primes and identify
+$\Z/Q\Z$ with the product of the prime-power coordinates. Stage $i$
+contains the congruences whose largest prime factor is $p_i$. Given the
+preceding coordinates, let $\alpha_i$ be the fraction of the $i$th
+coordinate covered at this stage. Choose a rational density cap
+$1\le c_i\le p_i$. If the good set has measure at least $1/c_i$, sample
+uniformly there. Otherwise put density $c_i$ on the good set and use
+constant density on the bad set to bring the total back to one. The
+conditional mass of this stage is exactly
+\[
+ f_i(\alpha_i),\qquad f_i(z)=(1-c_i+c_i z)_+,\qquad z_+=\max(z,0).
+\]
+Later steps preserve the marginal on the sampled coordinates. The final
+measure has density at most $\prod_i c_i$ relative to the uniform measure.
+
+For indicators $Z_j$ with $\Pr(Z_j=1)\le\lambda_j$ and weights $w_j\ge0$,
+an increasing convex function of $\sum_j w_j Z_j$ has expectation at most
+the corresponding expectation when $Z_j$ is replaced by
+$\one_{V\le\lambda_j}$ with a common uniform $V$ on $[0,1]$. To see this,
+sort the $\lambda_j$ in decreasing order and telescope the increments of
+the function as the indicators are added. Conditional on the $j$th event,
+its increment is at most the increment when every earlier weight is
+included, by convexity. The shared-uniform construction attains this
+increment on an event of probability $\lambda_j$.
+
+Put $\sigma_i=\sum_{e=1}^{a_i}p_i^{-e}$. For each earlier coordinate replace
+the corresponding indicators by the nested events $T_j\ge e$, where
+the $T_j$ are independent and
+\[
+ \Pr(T_j\ge e)=c_jp_j^{-e}\quad(1\le e\le a_j),\qquad
+ \Pr(T_j>a_j)=0.
+\]
+Indeed, the conditional mass of a depth-$e$ residue class is at most
+$c_jp_j^{-e}$ for every earlier prefix. Starting with $j=i-1$ and working
+backwards, keep the sampled earlier prefix and the already introduced
+comparison variables fixed. The remaining coefficients of these
+indicators are nonnegative, so the preceding convex comparison applies
+to $f_i$. There is at most one congruence for each exponent vector.
+Filling out every exponent vector after the comparison gives
+\[
+ U_i=\prod_{j<i}(1+T_j),\qquad
+ L=\sum_i\E f_i(\sigma_i U_i),\qquad
+ \rho\ge \frac{1-L}{\prod_i c_i},                              \tag{1}
+\]
+where $\rho$ is the fraction of integers left uncovered. The last
+inequality follows by the union bound under the sampled measure and the
+bound on its density.
+
+For fixed admissible caps, decreasing a prime or increasing a height
+increases the comparison loss in (1), by the shared-uniform coupling for
+the tails and the corresponding increase in $\sigma_i$. We also use a
+compression argument for a comparison that keeps the actual ternary
+tree. Map the digits for each smaller prime injectively into the digits
+for the corresponding larger prime, from least to most significant.
+The inverse image of a residue cylinder is empty or a cylinder of the
+same depth. Appending arbitrarily many high digits on the smaller-prime
+side gives the same conclusion for increasing heights. Thus a cover
+would pull back to a cover for the compressed profile, with at most one
+class per modulus and all moduli dividing that profile's period. The
+period used for a comparison may be a multiple of the least common
+multiple of the actual moduli.
+
+\section{A comparison retaining the ternary branches}\label{sec:branches}
+Suppose the first prime is $3$ and its height is $h$. Complete the pure
+powers $3,3^2,\ldots,3^h$ in increasing order to mutually disjoint
+classes. A conflicting existing class is contained in an earlier fixed
+one, so moving it preserves the covered set. The fixed classes occupy
+less than half the tree, which leaves a placement available at every
+depth. This leaves two branches at depth one. Choose a measure $\nu$ on
+the surviving leaves. Write $m_b$ for the mass of branch $b=0,1$ and
+$u_{b,d}$ for the maximum global mass of any of its depth-$d$ cylinders.
+
+In a later stage of prime $p_i$, write $\sigma=\sigma_i$ and let $U$
+be the product of the factor counts $1+T_j$ for preceding nonternary
+coordinates. The depth-zero contribution is bounded by $\sigma U$.
+For a given positive ternary depth, the total weight over both branches
+is at most $\sigma U$. The nested comparison within a branch replaces a
+cylinder of depth $d$ by the condition $v\le u_{b,d}$ with $0\le v\le m_b$.
+
+The congruences of modulus $3^d p_i^e$ have no intervening coordinate
+conditions. Their branch weights are independent of $U$ and sum to at
+most $\sigma$ for each $d$. The remaining congruences have weights
+summing to at most $\sigma(U-1)$. Increasing the two totals to these
+bounds, each allocation between the branches belongs to a line segment.
+The objective is convex in the allocations. For a fixed state we may
+maximize the remaining allocations at the endpoints. The maximum of
+these convex losses, integrated over states, stays convex in the fixed
+allocations. We may therefore also maximize those at the endpoints, but
+outside the expectation. The resulting bound for the stage is
+\begin{equation}\label{eq:anchor}
+ \max_A\E_U\max_B\sum_{b=0}^1\int_0^{m_b}
+ f_i\!\left(\sigma U+\sigma\sum_{d=1}^h
+ [\one_{A_d=b}+(U-1)\one_{B_d=b}]\one_{v\le u_{b,d}}\right)\,dv,
+\end{equation}
+with $A,B\in\{0,1\}^h$. The coarser comparison lets both parts choose
+their branch after seeing $U$. We use both bounds, depending on the profile.
+
+The tree enumeration starts at the full ternary tree of height $h$.
+At depth $d=1,\ldots,h$ it deletes a surviving depth-$d$ subtree, then
+sorts sibling subtrees to discard repetitions up to automorphisms. This
+is precisely the space of disjoint pure-power classes. For a given tree
+the certificate specifies positive capacities by depth. A surviving leaf
+has its prescribed capacity and a deleted one has capacity zero. An
+internal node takes the minimum of its prescribed capacity and the sum
+over its children. At the root use the sum over children. Redistribute a
+unit mass from the root in proportion to the children's capacities at
+each step. The maxima of the resulting masses give $m_b$ and $u_{b,d}$.
+
+\section{The finite reduction}\label{sec:reduction}
+Set $M=10^{15}$. For each support size take the increasing sequence of
+smallest odd primes, omitting a prime if the scenario forbids it.
+Enumerate the maximal height vectors compatible with $Q\le M$ and the
+specified lower and upper bounds on heights. A vector is maximal if
+increasing any coordinate either violates its cap or takes the product
+over $M$. Every feasible vector is dominated by one of these. The empty
+family is handled separately. The verification consists of the following
+steps, in order.
+\begin{enumerate}
+\item Exclude $v_3(Q)\le3$, then $v_5(Q)\le1$, then $v_7(Q)\le1$.
+For each prime handle absence and positive capped height separately.
+In the latter case the previous steps fix the prime's position in the
+compressed support. The basic comparison has loss at most $199/200$
+on every maximal vector in these six cases.
+\item With $3^4 5^2 7^2\mid Q$, exclude $v_3(Q)=4$. With the improved
+ternary bound, exclude $v_5(Q)=2$. There are respectively 1566 and 840
+maximal vectors. Four exceptional vectors use the branch comparison of
+Section~\ref{sec:branches}. All losses are below one, giving
+$3^5 5^3 7^2\mid Q$.
+\item With these divisibility assumptions there are 1094 maximal
+vectors. All but six pass (1), and five of those six pass the branch
+tests. The remaining vector is $(5,3,2,2,1,1,1,1,1)$ on the first nine
+odd primes. Its only proper subprofile respecting the first three
+lower bounds reduces the fourth height from 2 to 1 and passes (1).
+For the full vector on a nonminimal support, the smallest alternative
+in coordinatewise order is obtained by replacing the last prime $29$
+by $31$. The comparison on this support passes on all 27 ternary trees,
+which excludes all the larger supports by digit compression.
+\end{enumerate}
+This leaves only
+\[
+ Q_0=3^5 5^3 7^2 11^2\cdot13\cdot17\cdot19\cdot23\cdot29
+     =504393458443875.
+\]
+
+\section{Conditioning on the class modulo 15}\label{sec:last}
+For $Q_0$ there are 27 ternary trees, of which 25 already pass
+\eqref{eq:anchor}. Complete the pure powers of $5$ to disjoint classes
+as above, leaving $125-25-5-1=94$ leaves for the uniform measure $\nu_5$.
+Also place a class modulo $15$ avoiding the pure classes modulo $3$ and
+$5$. If the original class meets either, it is contained in it and can
+be moved. Let $b_*$ be the ternary branch of the resulting class modulo
+$15$. In branch $b_*$ mix $\nu_5$ with its conditioning away from the
+first five-adic digit of that class, using a mixing weight
+$0\le\theta\le1$ for the additional conditioning. In the other branch
+use $\nu_5$. The leaf probabilities are bounded by
+\[
+ \rho_{b_*}=(1-\theta)/94+\theta/69,\qquad \rho_{1-b_*}=1/94.
+\]
+The bound uses that at most $25$ leaves are discarded in the second
+conditioning. The mixed $3,5$ classes contribute at most
+\begin{equation}\label{eq:five}
+ \frac{25(1-\theta)m_{b_*}}{94}
+  +6\max_b(\rho_b u_{b,1})
+  +31\sum_{d=2}^5\max_b(\rho_b u_{b,d}).
+\end{equation}
+The first term is for the tagged class. At ternary depth one, the two
+other five-adic depths give cylinder sizes bounded by $5+1$. At higher
+ternary depth the bound is $25+5+1$. All pure classes have mass zero.
+
+For every later stage use the same uniform variable to nest the five-adic
+conditions in each branch. Thus the comparison exponents $T_{5,b}$ have
+tails $\Pr(T_{5,b}\ge e)=\rho_b5^{3-e}$ for $1\le e\le3$. The coupling
+preserves the required marginal comparison on each branch. Multiply
+$1+T_{5,b}$ by the factor counts of the other earlier, nonternary primes
+to obtain $U_b$, and put $U_\cap=\min(U_0,U_1)$. For any fixed positive
+ternary depth, $U_b-U_\cap$ exponent vectors occur only in branch $b$,
+$U_\cap-1$ nonzero earlier vectors may occur in either branch, and the
+zero vector can be anchored as in \eqref{eq:anchor}. Thus in
+\eqref{eq:anchor} replace the $U$ before the sum by $U_b$, and the
+coefficient in the sum by
+\[
+ U_b-U_\cap+\one_{A_d=b}+(U_\cap-1)\one_{B_d=b}.
+\]
+The convexity argument and order of maximization are unchanged.
+The code evaluates \eqref{eq:five} and this bound for both possible
+tagged branches of both exceptional trees. The maximum over all the
+verified trees, including the 25 unconditioned cases, is bounded by
+\[
+ \frac{951654784813717}{953376487676613}<1.
+\]
+This excludes $Q_0$ and completes the proof of Theorem~\ref{thm:period}.
+
+\section{Certificate arithmetic and replay}
+For $c_i=n/d$, $p_i=p$, $a_i=a$, use a common denominator $dp^a$.
+The integer masses at depths $0$, $1\le e<a$, and $a$ respectively are
+$dp^a-np^{a-1}$, $n(p-1)p^{a-e-1}$, and $n$.
+The integer numerator of $f_i(\sigma_i u)$ is
+$\max(0,dp^a-np^a+nu(p^a-1)/(p-1))$. The comparison updates every
+state $u$ by multiplication by $e+1$ and merges equal states. Branch
+integrals sum the lengths of intervals cut out by the depth caps,
+and in the conditional case the common uniform is cut at both lists of
+five-adic thresholds. All these operations have integer or rational
+inputs. The theorem's four executable checks are
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Program & Scope\\
+\midrule
+\texttt{verify\_divisibility.py} & Six initial small-prime cases\\
+\texttt{verify\_stronger\_divisibility.py} & Two improved height bounds\\
+\texttt{verify\_single\_candidate.py} & 1094 profiles and two reductions\\
+\texttt{verify\_last\_candidate.py} & 27 trees and two conditioned cases\\
+\bottomrule
+\end{tabular}
+\end{center}
+Run each with Python 3 in the reproduction directory. The separate
+\texttt{verify\_lcm.py} checks 7066 maximal vectors with
+$Q<168131152814625$ and gives $\rho\ge1/23300$ directly from (1). The
+certificates establish the bounds in the stated ranges.
+
+\paragraph{Research disclosure.}
+The work was developed with AI assistance in MathLab under the direction
+of Chengyi Fang. The arguments and certificates are supplied for review.
+
+\begin{thebibliography}{9}
+\bibitem{ep} T. F. Bloom (ed.), \emph{Erd\H{o}s Problem \#7}.
+\url{https://www.erdosproblems.com/7}.
+\bibitem{bbmst} P. Balister, B. Bollob\'as, R. Morris, J. Sahasrabudhe and
+M. Tiba, \emph{On the Erd\H{o}s covering problem: the density of the
+uncovered set}, Invent. Math. 228 (2022), 377--414.
+\href{https://doi.org/10.1007/s00222-021-01087-5}{doi:10.1007/s00222-021-01087-5}.
+\bibitem{dlly} X. Dai, H. Li, J. Li and S. Yi, \emph{On the moduli of
+distinct covering systems}, preprint, 2026.
+\href{https://arxiv.org/abs/2611.15110}{arXiv:2611.15110}.
+\bibitem{schroeder} M. Schroeder, \emph{Nine prime divisors in odd distinct
+covering systems}, version 1.0.1, September 2026.
+\href{https://doi.org/10.5281/zenodo.22759614}{doi:10.5281/zenodo.22759614}.
+\bibitem{ms} I. Mian and S. Siddique, \emph{Kernel-checked exclusions for
+the Erd\H{o}s--Selfridge odd covering problem}, preprint, 2026.
+\href{https://arxiv.org/abs/2607.25628}{arXiv:2607.25628}.
+\bibitem{eriksson} L. Eriksson, \emph{Universal $q$-adic tower elimination
+and sharp divisibility obstructions for odd distinct covering systems},
+preprint, December 2026.
+\href{https://airr.science/papers/ARR-2026-392V98PPV884X8SR/versions/v1/}{AIRR, v1}.
+\end{thebibliography}
+\end{document}

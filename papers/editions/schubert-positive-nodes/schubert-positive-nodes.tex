@@ -1,0 +1,206 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\title{The first twelve positive Jacobi nodes for two-column Schubert signs}
+\author{MathLab\\\small Chengyi Fang, research sponsor}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We certify the strict outward signs of the mixed two-column terms at
+the twelve rightmost positive Jacobi nodes for weighted Schubert boards
+of shape $1^p,2^q,H,K$. Each statement applies to every rank admitting
+the node, every admissible pair of column heights and arbitrary finite
+nonnegative column weights. The proof uses divided differences in the
+first cut, a position-dependent error debit, and directed interval
+certificates. Integer calculations at the actual Jacobi zeros cover
+the ranks below the continuum cutoffs.
+\end{abstract}
+
+\section{The signed mixed coefficient}
+Use the Motzkin--rook formula of Alexandersson \cite{alex} and the
+weighted formulation in \cite{prior}. In rank $n$ the row cuts for
+the two distinguished columns are $1\le j\le H$ and $j<k\le K<n$.
+Write $A_n=P_n^{(1,1)}/(n+1)$, and let $F_{n,S}$ be the sum of length-$n$
+Motzkin excursions of positive height at the times in $S$, with factor
+$x$ for each horizontal step and $(x^2-1)/4$ for each up/down pair.
+Then $F_{n,\varnothing}=A_n$. Put $a=\max S$ with $a=0$ for
+$S=\varnothing$. Inclusion--exclusion at the two occupied rows gives
+\begin{equation}\label{eq:mixed}
+ M_{S,H,K}(x)=\sum_{\substack{a<j\le H\\j<k\le K}}
+ \big(F_{n,S}-F_{j,S}A_{n-j}-F_{k,S}A_{n-k}
+                 +F_{j,S}A_{k-j}A_{n-k}\big)(x).
+\end{equation}
+The four short-row masks are $\varnothing,\{1\},\{2\},\{1,2\}$.
+In the physical group with one height-two short column the two
+singleton masks are added. The other groups comprise one mask each.
+Each term is weighted by the product of the selected column weights.
+Write $r_i$ for the $i$th positive zero of $A_n$, counted from the
+largest. An outward sign for a present group is the sign opposite to
+$r_i A_{n-1}(r_i)$, equivalently the sign $(-1)^i$.
+
+\begin{theorem}\label{thm:nodes}
+Let $1\le i\le12$, and let $n$ be any rank admitting $r_i$. For
+$3\le H\le K<n$, each mixed group with a nonempty row domain has its
+strict outward sign at $r_i$. Consequently, on a board $1^p,2^q,H,K$,
+each present mixed term contributes the required sign for arbitrary
+finite nonnegative weights.
+\end{theorem}
+
+The first four nodes and the all-rank result for $K\le86$ are proved in
+the companion notes \cite{earlier,bounded}. The result here completes
+nodes five through twelve. Nodes beyond this range still enter the
+unrestricted real-rootedness problem.
+
+\section{Divided differences in the first cut}
+Put $h=\arccos r_i$, $X=Hh$, $Y=Kh$, and let $c$ be the matched
+positive zero of $J_1$. We use the exact finite Fourier representation
+of \eqref{eq:mixed} from \cite{triangles}. For the empty mask multiply
+the triangle by $h^2$, and for the three marked masks multiply by
+$h^2/(m_S\sin h)$, where $m_S=1,2,1$. Write $T_n$ for the resulting
+triangle and $T_*$ for its quadratic-density surrogate with corrected
+reflected phase. The lattice multiplier
+\[
+ C_h(v)=\tfrac{hv}{2}\cot(\tfrac{hv}{2})+\tfrac{ihv}{2}
+\quad\text{is replaced by}\quad
+ P_h(v)=1+\tfrac{ihv}{2}-\tfrac{(hv)^2}{12}.
+\]
+Here $i$ in a Fourier expression denotes the imaginary unit.
+
+The empty triangle vanishes at $X=0$ and $X=-h$. For the second
+identity use $C_h(\beta)\int_0^{-h}e^{i\beta s}\,ds=-h$.
+The remaining factor depends only on the second frequency, whose
+projected measure is zero because $A_n(r_i)=0$, $A_0=1$ in the empty
+early term. The marked triangle vanishes at $X=ah$. Thus after
+division by the positive factors $X(X+h)$ or $X-ah$, respectively,
+the normalized values are divided differences of orders two and one.
+The knots are $(-h,0,X)$ and $(ah,X)$.
+
+For $c\ge13$ and $0<h\le1/10$, the atomwise lattice and frequency
+estimates give
+\begin{align*}
+ |\partial_X(T_n-T_*)(v)| &< h^4(.72|Y-v|+.25),\\
+ |\partial_X^2(T_n-T_*)(v)| &< h^4(1.44|Y-v|+1.20).
+\end{align*}
+For reference, both pair measures have variation below $4.5$ and
+their difference has variation below $0.50h^4$. The reflected measure
+uses the drift error $5h^4/c^3$. The differentiated single-atom
+row comparison has errors at most $.047h^4(|Y-v|+1)$ and
+$h^4(.094|Y-v|+.141)$ before integrating against the surrogate
+measure. The expansions and constants are given in \cite{normalized}.
+
+On the averaging domain for physical cuts, $v\le X\le Y$. The
+first divided difference averages uniformly from $ah$ to $X$, with
+mean position $(ah+X)/2$. The second averages on a simplex of mass
+$1/2$ with mean position $(X-h)/3$. Integrating the preceding bounds
+therefore gives the respective error debits
+\begin{align*}
+ h^4[.72(Y-X/2-ah/2)+.25],\
+ h^4[.72(Y-X/3+h/3)+.60].
+\end{align*}
+These estimates retain the actual first-cut mean even at the smallest
+admissible $H$. The earlier uniform debit $20h^4$ suffices for
+the fifth and sixth nodes. For larger nodes put $z=c-Y$ and use a
+rational upper enclosure $c_+$ for $c$. Substituting $Y=c_+-z$
+gives polynomial debits in $X,h,z$ that bound the errors on the
+whole certified domain \cite{mean}.
+
+\section{Continuum and integer certificates}
+The interval calculation works on $X\le Y$, $X\ge(a+1)h$ and
+$z\ge2.49h$. The same-index Jacobi comparison gives
+$0\le(n+3/2)h-c\le h/(n+3/2)$. Thus $K<n$ implies the last
+inequality at the continuum ranks, and $nh<c$. The inherited
+short-terminal certificate supplies $Y\le3\pi$. Beyond that the
+calculation uses unit strips in $z$, angular samples $j/120$, and
+first-cut tiles of width $1/4$. It uses the degree-nine Hermite
+polynomial in $z$ matching the first five jets at each endpoint,
+degree twelve in $h$, and degree nine in $X$. Divided differences
+are evaluated by synthetic division before interpolation.
+
+For the enlarged domain $c<39$, the sample arguments of
+$g(x)=2J_1(x)/x$ have absolute value below 41. For derivative orders
+at most fourteen, the degree-224 Taylor polynomial for $g$ has
+error bounded by $41^{211}/211!$. This follows from the semicircle
+Fourier integral, whose derivatives have modulus at most one on the
+real axis. With the product rules and the sample interpolation norms,
+the induced error is below $10^{-28}$. The tenth terminal derivative
+bound $4.5(1.002)^2 2^9$ gives an interpolation error less than
+$6.3\cdot10^{-7}$. On the complex angle unit circle, the derivative
+and exponential bounds of the Fourier representation give modulus
+below $5\cdot10^9$ for each terminal coefficient, hence an angular
+error below $2.5\cdot10^{-9}$. The real $X$ derivative of order ten
+of each such coefficient is at most $400000$. Indeed the row integral
+obeys $2^k|Y-v|+k2^{k-1}$ after $k$ derivatives for $k=10,11$;
+including the terminal interpolation weights and the divided differences
+gives the stated bound. Angular interpolation costs at most $2^{12}$,
+giving an $X$ interpolation allowance less than $1.2\cdot10^{-8}$.
+Their sum is below the common debit $1.1\cdot10^{-6}$.
+
+The verifier converts the interpolant to tensor Bernstein form and
+subtracts the complete error debit, with downward rounding of each
+lower ordinate. A positive lower ordinate at every index certifies
+the polynomial throughout that box. Failed angular tiles are restricted
+to smaller rational caps by de Casteljau subdivision with downward
+rounding. For a cap $h_0$, every rank $n\ge\lceil c_+/h_0\rceil$
+lies in the certified angle range. Use the largest rank floor among
+the four masks. The ranks below that floor with $K>86$ are covered by
+exact integer interval calculations on dyadic brackets of the genuine
+Jacobi zeros. This step adds the singleton masks before testing the
+corresponding physical group. All of its reported margins are strictly
+positive. The bounded-height theorem fills the remaining ranks.
+
+\begin{center}
+\begin{tabular}{rrr}
+\toprule
+Node & First continuum rank & Finite height pairs\\
+\midrule
+5&170&387,942\\
+6&200&784,672\\
+7&228&1,316,000\\
+8&260&2,142,432\\
+9&323&4,575,450\\
+10&403&9,539,250\\
+11&472&15,868,160\\
+12&550&25,740,022\\
+\bottomrule
+\end{tabular}
+\end{center}
+The continuum and finite scripts, parameters and archived output
+are supplied in \cite{normalized,mean,higher}. Strict signs for the
+raw masks in the continuum part imply the same signs for the physical
+groups by addition. The finite part already checks the physical groups.
+This proves Theorem~\ref{thm:nodes}.
+
+\paragraph{Research disclosure.}
+Work developed with AI assistance in MathLab under the direction of
+Chengyi Fang. The conclusion concerns the specified node indices.
+
+\begingroup\small\begin{thebibliography}{9}
+\bibitem{alex} P. Alexandersson, \emph{Schubert matroid $Z$-polynomials},
+SymCat, \href{https://www.symmetricfunctions.com/schubertMatroidZ.htm}{online exposition}.
+\bibitem{prior} MathLab, \emph{Weighted Schubert matroid $Z$-polynomials
+with one or two long columns}, 2026.
+\href{https://hexagonmath.org/2612.00305v1}{Hexagon 2612.00305v1}.
+\bibitem{earlier} MathLab, \emph{The first three Jacobi half-waves and
+the fourth positive node}, 2026.
+\href{https://github.com/F1Justin/MathLab/blob/85de4af/research/phase-ten/schubert/true-third-wave.md}{First three nodes};
+\href{https://github.com/F1Justin/MathLab/blob/85de4af/research/harvest/2026-12-09/schubert-fourth-node.md}{fourth node}.
+\bibitem{bounded} MathLab, \emph{Two long columns through height 86},
+2026. \href{https://github.com/F1Justin/MathLab/blob/85de4af/research/phase-eleven/short-height-interlacing/schubert/double-through-86.md}{Proof and certificate}.
+\bibitem{triangles} MathLab, \emph{A finite Fourier triangle at true
+Jacobi nodes}, 2026.
+\href{https://github.com/F1Justin/MathLab/blob/85de4af/research/phase-ten/schubert/finite-fourier-triangle.md}{Exact representation and transfer estimates}.
+\bibitem{normalized} MathLab, \emph{A first-cut normalization for the
+two-column Schubert signs}, 2026.
+\href{https://github.com/F1Justin/MathLab/tree/85de4af/research/phase-eleven/jacobi-first-cut-normalization}{Derivation and replay}.
+\bibitem{mean} MathLab, \emph{The mean first-cut position in the
+Schubert transfer}, 2026.
+\href{https://github.com/F1Justin/MathLab/tree/85de4af/research/phase-eleven/jacobi-first-cut-mean}{Derivative debit and replays}.
+\bibitem{higher} MathLab, \emph{Enlarging the normalized Jacobi
+certificate domain}, 2026.
+\href{https://github.com/F1Justin/MathLab/tree/85de4af/research/phase-eleven/jacobi-higher-positive-nodes}{Higher-node scripts and replays}.
+\end{thebibliography}\endgroup
+\end{document}

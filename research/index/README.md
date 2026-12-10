@@ -1,6 +1,6 @@
 # MathLab theorem register
 
-[逐定理成果总表](RESULTS.md) · [Reviewed records](results.jsonl) · [Statement catalogue](source-statements.jsonl) · [December 9 audit](../harvest/2026-12-09/README.md) · [Publication records](../harvest/2026-12-09/publications.md)
+[逐定理成果总表](RESULTS.md) · [Reviewed records](results.jsonl) · [Statement catalogue](source-statements.jsonl) · [December 10 papers](../phase-eleven/closeout/publications.md) · [December 9 audit](../harvest/2026-12-09/README.md)
 
 Each reviewed result has a stable ID, exact statement, original source, proof or certificate scope, publication status, priority context and disposition. A date on a Git source identifies its earliest located file or pinned appearance. A date on an archived model answer identifies the recorded output. Both can lag the first derivation.
 

@@ -1,0 +1,2396 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Nzero}{\mathbb N_0}
+\newcommand{\F}{\mathbb F}
+\newcommand{\PP}{\mathcal Q}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\rr}{r}
+\newcommand{\floor}[1]{\lfloor #1\rfloor}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\diam}{diam}
+\DeclareMathOperator{\supp}{supp}
+\setlength{\emergencystretch}{2em}
+\setcounter{tocdepth}{1}
+\raggedbottom
+
+\title{Difference constraints, rigidity, and windows for finite Sidon sets}
+\author{MathLab\\\small Chengyi Fang, research sponsor}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let $h(N)$ be the maximum size of an integer Sidon set on $N$ consecutive
+sites. We prove a missing-difference moment bound for its upper error and
+quantify limitations of averaged difference constraints, including laws
+supported on sets without short weighted three-point configurations.
+For sets of size $(1+o(1))\sqrt N$, the number of broken ordered
+three-term sum identities is comparable to $|A|^3$ times the distance from
+an affine labelling. This gives restrictions on embeddings into finite
+perfect difference sets. We also prove a uniform $\sqrt q+O(q^{1/6})$
+bound on the number of marks on a length-$q$ progression in the classical
+cyclic finite-field constructions, with a matching exponent for a
+fractional Fourier relaxation. Further results describe how the choice
+of field parameter, short windows and the cut of a perfect difference
+set affect such constructions.
+\end{abstract}
+\section{Introduction}
+Throughout a Sidon set has distinct positive differences in the integers,
+or distinct ordered nonzero differences in a finite group. The question
+in \cite{problem} is whether $|h(N)-\sqrt N|=O_\epsilon(N^\epsilon)$ for
+every $\epsilon>0$. The general quarter-power upper error is the setting
+for the vector-valued smoothing of Hou and Zhao \cite{hou-zhao}, the
+explicit diameter and distribution estimates of Carter, O'Bryant and
+Tao \cite{difference-moments:cot}, and the formalized explicit estimate
+of Umaru \cite{umaru}. Our upper bound below concerns missing small
+differences in an individual Sidon set. The averaged obstruction concerns
+a probability law on arbitrary sets, while the progression and embedding
+theorems have the input restrictions stated locally. The general
+Erd\H{o}s problem remains open.
+\tableofcontents
+
+
+\section{Averaged differences and the upper error}
+
+For $A\subseteq[1,N]$ put $R_A(d)=\#\{a:a,a+d\in A\}$ for $d>0$.
+An integer set is Sidon precisely when $R_A(d)\le1$ for every $d$.
+Erd\H os Problem 30 asks whether its maximum size $h(N)$ satisfies
+$|h(N)-\sqrt N|=O_\varepsilon(N^\varepsilon)$ for each $\varepsilon>0$.
+Green's Problem 31 discusses improvements to the associated bounds
+\cite{difference-moments:green}. Weighted difference counts underlie the diameter estimates
+of Carter, O'Bryant and Tao \cite{difference-moments:cot} and the
+local deterministic symmetric WT approximation.
+
+Consider the largest integer $K=H(N)$ for which there exists a probability
+law on $K$-element subsets of $[1,N]$ satisfying
+\begin{equation}\label{difference-moments:eq:relax}
+     \E R_A(d)\le1\qquad (1\le d<N).
+\end{equation}
+The distinction between a pointwise constraint on each set and its
+expectation is part of this definition. Every $h(N)$-element Sidon set
+gives a point mass feasible for $H(N)$.
+
+\begin{theorem}\label{difference-moments:th:main}
+For all sufficiently large $N$,
+\[
+  \sqrt N+\tfrac12N^{1/4}-O(1)\le H(N)
+     \le \sqrt N+O(N^{1/4}).
+\]
+\end{theorem}
+In particular, for any deterministic nonnegative weights $w_d$, there
+is a set of the size on the lower-bound side with
+$\sum w_d R_A(d)\le\sum w_d$. The set may depend on the weights.
+More generally, linear inequalities valid for the difference histograms of
+\emph{all} $K$-sets pass to their convex hull, where the coordinatewise
+upper caps in \eqref{difference-moments:eq:relax} are simultaneously feasible. Any proof
+that uses additional constraints from individual Sidon sets needs a
+separate analysis.
+
+\begin{proof}
+Write
+\[
+ b=\lfloor N^{1/4}\rfloor,\quad L=\lfloor N/b\rfloor,\quad
+ M=bL,\quad K=\left\lfloor\sqrt{M-b}+\tfrac12 b\right\rfloor .
+\]
+Take $b\ge2$, so that $M\ge b^4$. Partition $[1,M]$ into $b$
+consecutive blocks of length $L$. Choose uniformly which blocks have
+$\lceil K/b\rceil$ sites, allocating the block counts $S_i$ as equally as
+possible with total $K$. Conditional on those counts, choose the sites
+uniformly and independently from block to block. Set $t=K/b$ and
+$V=\{t\}(1-\{t\})\le1/4$. The probabilities that two prescribed distinct
+sites are both selected are
+\[
+ u=\frac{t^2-t+V}{L(L-1)}\quad\text{in one block},\qquad
+ v=\frac{t^2-V/(b-1)}{L^2}\quad\text{in different blocks}.
+\]
+Indeed $\operatorname{Var}(S_i)=V$ and
+$\operatorname{Cov}(S_i,S_j)=-V/(b-1)$ for $i\ne j$, by exchangeability
+and the fixed total. Counting pairs of sites gives
+\begin{equation}\label{difference-moments:eq:rows}
+ \E R_A(d)=
+ \begin{cases}
+ b(L-d)u+(b-1)dv,&1\le d\le L,\\
+ (M-d)v,& L\le d<M,\\
+ 0,&d\ge M .
+ \end{cases}
+\end{equation}
+The first piece is affine. Its value $Mu$ extrapolated to $d=0$ is
+at most one, as
+\[
+ K^2-bK+b^2 V\le(K-b/2)^2\le M-b=b(L-1).
+\]
+Its other endpoint $(M-L)v$ is at most $(1-1/b)K^2/M\le1$.
+Indeed $\sqrt M\ge b^2$ and
+$(1-1/b)(1+1/(2b))^2<1$. The second piece is decreasing.
+Finally $0\le N-M<b$ and $b=N^{1/4}+O(1)$, proving the lower bound.
+
+For the upper bound, summing \eqref{difference-moments:eq:relax} gives
+$\binom K2\le N-1$, hence $K=O(\sqrt N)$. Put
+$J=\lceil N^{3/4}\rceil$. The counts $X_i=|A\cap[i-J+1,i]|$,
+$1\le i\le N+J-1$, sum to $JK$ in each sample. The
+second moment and Cauchy--Schwarz give
+\[
+ \frac{J^2K^2}{N+J-1}
+ \le \E\sum_iX_i^2
+ =JK+2\sum_{d=1}^{J-1}(J-d)\E R_A(d)\le JK+J(J-1).
+\]
+Thus $K^2\le N+O(N^{3/4})$, which yields the assertion.
+\end{proof}
+
+\paragraph{A short exact subfamily.}
+For any integer $m\ge2$ take $m$ blocks of length
+$L=m^2(m-1)+1$ and choose $m$ sites uniformly in each.
+Here $N=mL$, $K=m^2$ and \eqref{difference-moments:eq:rows} simplifies to
+\[
+ \E R_A(d)=1-d/L^2\quad(1\le d\le L),\qquad
+ \E R_A(d)=(N-d)m^2/L^2\quad(L\le d<N).
+\]
+The gain $K-\sqrt N=\tfrac12 m+O(1)$ follows directly.
+
+\subsection{The sharp coefficient under negative difference correlations}
+
+\begin{theorem}\label{difference-moments:thm:negative-differences}
+Let $A$ be a random $K$-element subset of $[1,N]$, let $\rho=K/N$,
+and suppose that, for $1\le d<N$,
+\[
+ \E R_A(d)\le \min\{1,(N-d)\rho^2\}.
+\]
+Then $K\le\sqrt N+\tfrac12 N^{1/4}+O(1)$.
+The coefficient $1/2$ is attained asymptotically along $N=m^4$,
+even by laws with uniform one-point marginals and nonpositively
+correlated pairs of distinct sites.
+\end{theorem}
+
+When the one-point marginals are uniform, the bound
+$\E R_A(d)\le(N-d)\rho^2$ is equivalent to
+\[
+ \sum_{a=1}^{N-d}\operatorname{Cov}
+ (\mathbf{1}_{a\in A},\mathbf{1}_{a+d\in A})\le0.
+\]
+Thus only the sum of covariances for each distance is constrained.
+The displayed hypothesis of the theorem also makes sense for
+nonuniform marginals, using $\rho^2$ as a reference value.
+
+\begin{proof}
+Write $D_d=(N-d)\rho^2-\E R_A(d)$. Fixed cardinality gives
+\[
+ \sum_{d=1}^{N-1}D_d
+ =\binom N2\rho^2-\binom K2=\frac{K(1-\rho)}{2}.
+\]
+Each $D_d$ is nonnegative and at least $(N-d)\rho^2-1$.
+It suffices to consider $K>\sqrt N$. Put $T=N-\rho^{-2}>0$.
+With $(s)_+=\max(s,0)$, the identity
+\[
+ 2\sum_{d=1}^{\infty}(T-d)_+
+ =T^2-T+\{T\}(1-\{T\})
+\]
+follows by summing through $\lfloor T\rfloor$. Hence
+$\rho^2(T^2-T)\le K(1-\rho)$. With
+$x=\rho T=K-N/K>0$, this gives
+$x^2-\rho x\le K(1-\rho)$ and in particular $x\le\sqrt K+1$.
+Put $y=K-\sqrt N$, so $x=y(1+\sqrt N/K)\ge y$.
+The bound $y\le\sqrt K+1$ first gives $K=O(\sqrt N)$,
+and then $y=O(N^{1/4})$.
+It follows that $x=2y-y^2/K=2y+O(1)$ and
+$\sqrt K=N^{1/4}+O(1)$, proving the upper bound.
+
+For sharpness use the block law of Theorem~\ref{difference-moments:th:main} with $N=m^4$,
+$b=m$ and $L=m^3$, so $M=N$. Every site has marginal $t/L=\rho$.
+The cross-block pair probability $v$ is at most $\rho^2$.
+From the formula for the same-block pair probability $u$,
+the inequality $u\le\rho^2$ is equivalent to
+$V\le t(1-t/L)$, which holds for all sufficiently large $m$
+because $V\le1/4$, $t\sim m$, and $t/L\to0$.
+The same law has $\E R_A(d)\le1$ and
+$K=m^2+\tfrac12m+O(1)$ by Theorem~\ref{difference-moments:th:main}.
+\end{proof}
+
+\subsection{Avoiding three-point configurations}
+
+\begin{theorem}\label{difference-moments:thm:three-point}
+For every sufficiently large integer $N$, there is a probability distribution
+on subsets $A\subseteq\{1,\ldots,N\}$ of a common size
+\[
+ K=\sqrt N+\tfrac12 N^{1/4}+O(N^{23/160}).
+\]
+It satisfies $\E R_A(d)\le1$ for every positive difference $d$, where
+$R_A(d)=|\{a\in A:a+d\in A\}|$. Put
+$H_N=\lfloor N^{3/400}/2\rfloor$.
+For every set in its support, every $1\le h,j\le H_N$, and every
+$x,y,z\in A$, the equality $hx+jy=(h+j)z$ implies $x=y=z$.
+More generally, for $2\le m\le 2H_N$ and $x_1,\ldots,x_m,z\in A$,
+even with repeated summands, $x_1+\cdots+x_m=mz$ implies that
+every $x_i$ equals $z$.
+\end{theorem}
+
+\begin{proof}
+Let $b=\lfloor N^{1/4}\rfloor-1$ and $X=N/b$.
+The short-interval theorem of Baker, Harman and Pintz \cite[Theorem 1]{difference-moments:bhp}
+gives a prime $p\in[X-X^{21/40},X]$ for large $N$.
+Since $N\ge(b+1)^4$, we have $X-b^3\ge4b^2$, while
+$X^{21/40}=o(b^2)$. Thus $p\ge b^3$.
+With $M=bp$ and $K=\lfloor\sqrt{M-b}+b/2\rfloor$ we have
+$0\le N-M\le bX^{21/40}=O(N^{103/160})$. The square-root difference
+is $O(N^{23/160})$, giving the asserted size. Also
+$p\sim N^{3/4}$ and $K=O(p^{2/3})$.
+
+First construct $K$ distinct column residues in $\Z/p\Z$.
+Write $H=\lfloor p^{1/100}\rfloor$, $B=\lfloor p^{1/12}\rfloor$,
+and $D=\lfloor B/(4H)\rfloor$. One layer of constant squared Euclidean
+norm among $\{0,\ldots,D-1\}^{12}$ contains at least
+\[
+ \frac{D^{12}}{12(D-1)^2+1}\gg p^{11/15}
+\]
+vectors. For large $p$ this exceeds $K$, and $H\ge H_N$.
+Encode a vector $w$ as $f(w)=\sum_{i=0}^{11}w_iB^i$.
+If $1\le h,j\le H$, every digit in each of
+$hf(w)+jf(w')$ and $(h+j)f(w'')$ is at most
+$2H(D-1)<B$. The two encoded integers lie in $[0,B^{12})\subseteq[0,p)$.
+Equality modulo $p$ therefore gives the vector equality
+$hw+jw'=(h+j)w''$. A strict convex combination of two distinct vectors
+of the same norm has smaller norm. Hence $w=w'=w''$.
+The same digit argument applies to the sum of any $m\le2H$ encoded
+vectors and $m$ copies of one encoded vector. Equality of their
+averages on a common sphere forces all the summands to coincide.
+Take any $K$ encoded vectors of the layer as the column set $C$.
+
+Use $b$ rows of $p$ columns, with cell $(i,t)$ denoting the integer
+$1+ip+t$ for $0\le i<b$ and $0\le t<p$. Assign the balanced row
+sizes $S_i\in\{\lfloor K/b\rfloor,\lceil K/b\rceil\}$ in uniformly
+random order. Independently choose a uniform affine permutation
+$t\mapsto\alpha t+\beta$ of $\Z/p\Z$ with $\alpha\ne0$, apply it to $C$,
+and randomly order its $K$ columns. Allocate the first $S_0$ columns to
+row zero, the next $S_1$ to row one, and so on. The affine permutation
+preserves $hx+jy=(h+j)z$ modulo $p$, and the cell indexing adds the same
+constant to every residue. Since each chosen column is used once, an
+integer solution in $A$ projects to three identical columns and hence to
+one point of $A$. The same projection preserves the $m$-summand
+averaging equation.
+
+Any two distinct labelled columns are sent by the affine permutation
+to a uniform ordered pair of distinct residues. With $t=K/b$ and
+$V=(t-\lfloor t\rfloor)(1-t+\lfloor t\rfloor)$, the probability that
+two specified cells in one row are both chosen is
+\[
+ u=\frac{t^2-t+V}{p(p-1)}.
+\]
+In two different rows, the probability is zero for the same column,
+and for two different columns it equals
+\[
+ w=\frac{t^2-V/(b-1)}{p(p-1)}.
+\]
+Indeed the conditional numerators are $S_i(S_i-1)$ and $S_iS_j$,
+respectively, and the fixed sum of the exchangeable row sizes yields
+$\operatorname{Cov}(S_i,S_j)=-V/(b-1)$ for $i\ne j$.
+For $1\le d<p$ it follows that
+\[
+ \E R_A(d)= b(p-d)u+(b-1)d w .
+\]
+This expression interpolates between $bp u$ and $(M-p)w$.
+For $p\le d<M$ the expectation vanishes if $p\mid d$ and otherwise
+equals $(M-d)w\le(M-p)w$. For $d\ge M$ it vanishes.
+
+To bound the first endpoint, $V\le1/4$ and
+$(K-b/2)^2\le M-b$ give
+\[
+ bp u=\frac{(K-b/2)^2/b+b(V-1/4)}{p-1}\le1.
+\]
+For the second endpoint, $p\ge b^3$ implies
+$b/(2\sqrt M)\le1/(2b)$, so
+\[
+ (M-p)w
+ \le\frac p{p-1}\left(1-\frac1b\right)\frac{K^2}{M}
+ \le\frac p{p-1}\left(1-\frac{3}{4b^2}-\frac1{4b^3}\right)
+ \le1 .
+\]
+The last inequality uses $1/p\le 1/b^3\le3/(4b^2)$ for $b\ge2$.
+\end{proof}
+
+
+\subsection*{The collision statistic omitted by the relaxation}
+Define $C(A)=\sum_{d=1}^{N-1}\binom{R_A(d)}2$. Its value is zero
+precisely for Sidon sets.
+For the law in the proof of Theorem~\ref{difference-moments:th:main},
+\begin{equation}\label{difference-moments:eq:collisions}
+                    \E C(A)=(1/6+o(1))N .
+\end{equation}
+Indeed, uniformly for each fixed number $j\le4$ of prescribed distinct
+sites in $[1,M]$, their joint inclusion probability is
+$(K/M)^j(1+O(1/b))$. Conditional on the row counts it is a product
+of ratios of falling factorials $(S_i)_{j_i}/(L)_{j_i}$,
+where $S_i=t+O(1)$ and $t\asymp b$. The number of unordered pairs
+of distinct edges of equal positive length in $[1,M]$ is
+$\sum_{d=1}^{M-1}\binom{M-d}{2}=\binom M3$. The $O(M^2)$ pairs that
+share a vertex use three sites. Their contribution is
+$O(M^2(K/M)^3)=O(\sqrt M)$. Each remaining pair uses four sites, and
+$\binom M3(K/M)^4\sim M/6$.
+
+The block law thus supplies a feasible point for the averaged
+inequalities while producing many repeated differences in expectation.
+The exact extremal question would require showing $C(A)>0$ for
+\emph{every} $A$ above the conjectured upper threshold. Equation
+\eqref{difference-moments:eq:collisions} establishes this only on average for the stated
+law. The construction gives no lower bound on $h(N)$.
+
+\subsection{How far out are the first missing differences?}
+
+The classical short-difference argument uses the overlap of two interval
+indicators, whose value at displacement $d$ is $(T-d)_+$.
+O'Bryant's exact identity, restated by Carter, Hunter and O'Bryant in
+\href{https://arxiv.org/pdf/2310.20032}{Theorem 1.1 of
+\emph{On the Diameter of Finite Sidon Sets}}, explicitly subtracts
+$\sum_{1\le d<T,\ d\notin A-A}(T-d)$, with a factor of two in the
+second-moment bound, as well as a separate variance term. Here we retain
+the missing differences after splitting into residue classes. A tent in
+place of an interval indicator gives a quadratic loss at small
+displacements.
+
+\begin{theorem}\label{difference-moments:thm:moment-holes}
+For every integer Sidon set $A\subseteq[1,N]$ of size $k\ge2$ and
+every positive integer $q$, let $h_1<h_2<\cdots$ list the positive
+integers $h$ for which $qh\notin A-A$. Set $m=\lfloor k/2\rfloor$.
+Then
+\[
+ k-\sqrt N\ \le\ \frac q{\sqrt N}
+ +\frac4{3^{3/4}}
+ \left(\frac{q^3}N\sum_{i=1}^m h_i^2\right)^{1/4}.
+\]
+In particular, for fixed $q$ and $0<\delta\le1/4$, if
+$h_m\le N^{3/4-\delta}$ then
+$k-\sqrt N=O_q(N^{1/4-\delta/2})$. For $h_m=O(\sqrt N)$ the
+upper error is $O_q(N^{1/8})$, with the constant also depending
+on the implied bound on $h_m/\sqrt N$.
+\end{theorem}
+
+\begin{theorem}\label{difference-moments:thm:missing-differences}
+Let $A\subseteq[1,N]$ be an integer Sidon set of size $k\ge1$.
+For integers $q\ge1$, $H\ge1$, put
+\[
+ \mathcal M=\{1\le h\le H:qh\notin A-A\},\qquad
+ M=|\mathcal M|,\qquad D=(k/2-M)_+ .
+\]
+If $C>0$, $H\le Ck$ and $N\ge(4q)^4$, then with
+$B_{q,C}=2q+2+16C^3$ one has
+\begin{equation}\label{difference-moments:eq:missing-eighth}
+ k-\sqrt N\le B_{q,C}\max\{N^{1/8},\sqrt D\}.
+\end{equation}
+In particular, $M\ge k/2$ gives an $O_{q,C}(N^{1/8})$ upper error.
+Conversely, if $u=k-\sqrt N>B_{q,C}N^{1/8}$, then
+\[
+ M\le k/2-(u/B_{q,C})^2.
+\]
+This holds simultaneously for each choice of $q,H,C$ meeting the stated
+hypotheses and its corresponding threshold on $u$.
+\end{theorem}
+
+\begin{proof}
+Set $n=\lceil N/q\rceil$. In each residue class $r$ modulo $q$ take
+the quotient coordinates of the points of $A$ in that class and call
+the resulting set $A_r$. It lies in an interval of at most $n$ sites.
+Let $k_r=|A_r|$ and $V_q=\sum_r(k_r-k/q)^2$.
+For every $h>0$, $\sum_r R_{A_r}(h)=R_A(qh)\le1$.
+
+For any integer $T\ge1$, define $f(j)=(1-|j|/T)_+$ on $\Z$.
+It has sum $T$, squared norm $J=(2T^2+1)/(3T)\le T$, and
+$\sum_j(f(j+1)-f(j))^2=2/T$. Its autocorrelation
+$L(h)=\sum_j f(j)f(j+h)$ is nonnegative, has sum $T^2$, and obeys
+\[
+ 0\le J-L(h)=\tfrac12\sum_j(f(j+h)-f(j))^2\le h^2/T .
+\]
+The last bound follows by writing the shift difference as $h$ first
+differences and applying the triangle inequality in $\ell^2$.
+Each convolution $1_{A_r}*f$ has sum $k_rT$ and support in at most
+$n+2T-2$ consecutive sites. Consequently
+\begin{align*}
+ \frac{T^2\sum_r k_r^2}{n+2T-2}
+ &\le \sum_r\|1_{A_r}*f\|_2^2
+  =kJ+2\sum_{h>0}R_A(qh)L(h) \\
+ &\le T^2+(k-1-2M)J+\frac{2}{T}\sum_{h\in\mathcal M}h^2 .
+\end{align*}
+Since $q\sum_r k_r^2=k^2+qV_q$ and $q(n+2T-2)\le N+2qT$,
+this proves the finite inequality
+\begin{equation}\label{difference-moments:eq:missing-finite}
+ k^2+qV_q\le (N+2qT)
+ \left(1+\frac{2D}{T}+\frac{2}{T^3}\sum_{h\in\mathcal M}h^2\right)
+\end{equation}
+for all positive $N,q,H,T$ under the Sidon hypothesis.
+
+The distinct positive differences give $\binom k2\le N-1$ and hence
+$k\le2\sqrt N$. Set $W=\max\{N^{1/8},\sqrt D\}$ and
+$T=\lceil\sqrt N W\rceil$. Then $W\le N^{1/4}$ and
+$2qT\le4qN^{3/4}\le N$. Also
+$\sum_{h\in\mathcal M}h^2\le H^3\le 8C^3N^{3/2}$.
+Using $D\le W^2$ and $W^4\ge\sqrt N$, we obtain from
+\eqref{difference-moments:eq:missing-finite}
+\[
+ k^2\le N+4q\sqrt N W+4\sqrt N W+32C^3N/W^3
+ \le N+2B_{q,C}\sqrt N W .
+\]
+For $k\ge\sqrt N$, division by $k+\sqrt N\ge2\sqrt N$ proves
+\eqref{difference-moments:eq:missing-eighth}. For smaller $k$ it holds immediately.
+The inverse assertion follows because $u>B_{q,C}N^{1/8}$ forces
+$\sqrt D\ge u/B_{q,C}>0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{difference-moments:thm:moment-holes}]
+The counting argument for \eqref{difference-moments:eq:missing-finite} works with
+any finite subset $E$ of the omitted positive indices $h$.
+Writing $S_E=\sum_{h\in E}h^2$ and $\Delta=(k-1-2|E|)_+$, it gives
+\[
+ k^2+qV_q\le (N+2qT)(1+\Delta/T+2S_E/T^3).
+\]
+Apply the arithmetic--geometric mean inequality to
+$1+2qT/N$ and $1+\Delta/T+2S_E/T^3$. For every integer $T\ge1$ this
+yields
+\begin{equation}\label{difference-moments:eq:hole-amgm}
+ \sqrt{k^2+qV_q}-\sqrt N
+ \le \frac{qT}{\sqrt N}
+       +\frac{\sqrt N\,\Delta}{2T}
+       +\frac{\sqrt N\,S_E}{T^3}.
+\end{equation}
+Take $E=\{h_1,\ldots,h_m\}$, so that $\Delta=0$ and $S_E>0$.
+The first and last terms on the right have their continuous minimum at
+$T_*=(3NS_E/q)^{1/4}$. Replacing $T_*$ by $\lceil T_*\rceil$ adds at
+most $q/\sqrt N$. This proves the result, including with
+$\sqrt{k^2+qV_q}$ on the left in place of $k$.
+Finally $m\le\sqrt N$ by the elementary bound $k\le2\sqrt N$,
+so $S_E\le\sqrt N\,h_m^2$.
+\end{proof}
+
+\begin{corollary}\label{difference-moments:cor:inverse-holes}
+Put $u=k-\sqrt N$. If $u\ge8q/\sqrt N$, then every integer
+$1\le H\le N^{1/4}u^2/(16q^{3/2})$ satisfies
+\[
+ \#\{1\le h\le H:qh\notin A-A\}
+ \le \frac{k-1}{2}-\frac{3u^2}{32q}.
+\]
+\end{corollary}
+
+\begin{proof}
+Choose at most $m=\lfloor k/2\rfloor$ of the missing indices in
+$[1,H]$, taking as many as possible, and denote them by $E$. Then
+$S_E\le\sqrt N H^2$. In \eqref{difference-moments:eq:hole-amgm} take
+$T=\lceil\sqrt N u/(4q)\rceil$. The first term is at most $3u/8$,
+the third at most $64q^3 S_E/(Nu^3)\le u/4$, and the middle term
+at most $2q\Delta/u$. Thus $\Delta\ge3u^2/(16q)>0$.
+This forces $|E|<m$, hence $E$ contains every missing index up to
+$H$. Substitution of $\Delta=k-1-2|E|$ yields the bound.
+\end{proof}
+
+For instance, take $q=2$ and $H=\lceil k/2\rceil$. If every two
+distinct elements of $A$ of the same parity differ by more than $2H$,
+then $M=H$. The eighth-root bound holds here without any restriction
+on the lengths of the odd differences. More generally,
+\eqref{difference-moments:eq:missing-eighth} allows the omitted multiples to occur at
+nonconsecutive positions anywhere within the prescribed range.
+
+\begin{corollary}\label{difference-moments:cor:missing-surplus}
+Under the hypotheses of Theorem~\ref{difference-moments:thm:missing-differences}, if
+$M\ge k/2+(6q+48C^3)N^{1/4}$, then $k\le\sqrt N$.
+\end{corollary}
+
+\begin{proof}
+Put $S=M-k/2\ge0$ and $T=\lceil N^{5/8}\rceil$. In the proof above,
+keep the negative term $-(2S+1)J$ before taking the positive part.
+Since $J\ge2T/3$ and $N+2qT\le2N$, this gives
+\[
+ k^2\le N+4qN^{5/8}-\tfrac23 S N^{3/8}
+       +32C^3N^{5/8}.
+\]
+At the stated surplus this is at most $N$.
+\end{proof}
+
+The hypothesis can be tested on a full Singer difference set. Let
+$v=s^2+s+1$ for a prime power $s$, set $N=v$, $k=s+1$, and take
+the integer representatives of a uniformly translated perfect
+difference set in $\Z/v\Z$. For $1\le d<v$, the unique directed
+modular pair of displacement $d$ crosses the cut for exactly $d$ of
+the $v$ translates. These are precisely the translates missing the
+positive integer difference $d$. Thus for $qH<v$,
+\[
+ \E M=\frac{qH(H+1)}{2v}.
+\]
+For fixed $q,C$ and $H\le Ck$ there is a translate with only
+$O_{q,C}(1)$ missing differences in this range.
+More generally, for fixed $q$ and $0<c<1$, take
+$H=\lfloor c v^{3/4}/\sqrt q\rfloor$. The mean is
+$(c^2/2+o(1))\sqrt v<\lfloor k/2\rfloor$ for large $v$, so some
+translate has $h_{\lfloor k/2\rfloor}>H$. For $H=v^{3/4-\delta}$
+(rounded down), any fixed $\delta>0$ with $H\ge1$ gives
+$\mathbb P(M\ge\lfloor k/2\rfloor)=O_q(v^{-2\delta})$ by Markov's
+inequality. The location hypothesis of Theorem~\ref{difference-moments:thm:moment-holes}
+therefore fails on most such cuts even though their size is exactly
+$s+1$.
+
+\subsection*{Three-term sums determine the affine coordinate}
+
+Let $A\subseteq[0,N-1]$ be an integer Sidon set of size $k$, and let
+$D=A-A$. Each nonzero $d\in D$ has unique endpoints $a_d,b_d\in A$
+with $a_d-b_d=d$. For a map $\phi:A\to G$ into an abelian group set
+$F(d)=\phi(a_d)-\phi(b_d)$ and $F(0)=0$. For an integer $L\ge1$ write
+\begin{align*}
+ B_L(\phi)&=\#\{(d,e):d,e,d+e\in D\cap[-L,L],\
+                            F(d)+F(e)\ne F(d+e)\},\\
+ r(\phi)&=\min_{b,g\in G}\#\{a\in A:\phi(a)\ne b+ag\}.
+\end{align*}
+Pairs in $B_L$ are ordered. For $f=d+e$ each failed test corresponds to
+the ordered integer equality
+\[
+ a_d+a_e+b_f=b_d+b_e+a_f
+\]
+whose two image sums differ. A failed test uses only nonzero
+$d,e,f$, since $F$ is odd. Conversely, any ordered equality of two
+three-term sums broken by $\phi$ determines the three differences by
+pairing the coordinates in these positions. All are nonzero: cancellation
+of a common summand would leave two equal unordered pairs by the Sidon
+property. Thus $B_{N-1}$ counts the broken ordered equalities exactly.
+Order two imposes no restrictions on $\phi$ here. For an order-two
+extension theorem on sparse random subsets of cyclic groups, see
+Conlon and Gowers \cite{difference-moments:cg-hom}.
+
+\begin{theorem}\label{difference-moments:thm:ternary-rigidity}
+Suppose $k/\sqrt N\to1$. Set $\lambda=1/4096$ and
+$\Delta=N^{3/4}+(N-k^2)_+$. There are absolute constants $c,C>0$ such
+that for all sufficiently large $N$, all integers
+$C\Delta\le L\le\lambda N$, and every $\phi:A\to G$,
+\begin{equation}\label{difference-moments:eq:ternary-rigidity}
+ cLm\min\{r(\phi),m\}\ \le\ B_L(\phi)\ \le\ CLm\,r(\phi),
+ \qquad m=L/\sqrt N.
+\end{equation}
+In particular the number of all broken ordered three-term equalities
+is comparable to $k^3r(\phi)$ with absolute constants. If $\phi$
+preserves every three-term equality tested up to $L$, then $\phi$ is
+the restriction of an affine map on $\Z$.
+\end{theorem}
+
+\begin{proof}
+\emph{Local counts.}
+For $T=\lceil N^{3/4}\rceil$ and $n=N+T-1$ let $X_j$ count the
+intervals $[a,a+T-1]$, $a\in A$, containing $j$.
+Over $0\le j<n$ their mean is $\mu=kT/n$ and
+\[
+ \sum_j(X_j-\mu)^2
+ \le T(k-1)+T^2(1-k^2/n)\ll T^2\Delta/N .
+\]
+This follows by summing the intersection lengths of the intervals of
+each positive lag, using that a given lag occurs at most once.
+For an interval $I=[u,u+s-1]\subseteq[0,N-1]$ with $s\ge T$, sum $X_j$
+over $[u+T-1,u+s-1]$ for a lower bound on $T|A\cap I|$, and over
+$[u,u+s+T-2]$ for an upper bound. Cauchy--Schwarz gives
+\[
+ \frac{k(s-T+1)}n-O\!\left(\sqrt{s\Delta/N}\right)
+ \le |A\cap I| \le
+ \frac{k(s+T-1)}n+O\!\left(\sqrt{(s+T)\Delta/N}\right).
+\]
+Hence $|A\cap I|\asymp s/\sqrt N$ for $s\ge C_1\Delta$, with an
+absolute $C_1$. For $s$ a fixed positive fraction of $N$ the count is
+$(s/N+o(1))k$, uniformly in the starting point.
+
+Apply the same variance identity with $T'=2L$. A missing positive
+lag $h\le L$ subtracts $2(T'-h)\ge 2L$ from the upper bound on the
+variance. Using nonnegativity of the variance and symmetry of $D$,
+\[
+ M:=|[-L,L]\setminus D|
+ \le 2k+4L\frac{(N-k^2)_++2L}{N}\le L/100.
+\]
+The last inequality already holds for $512k\le L\le\lambda N$
+for sufficiently large $N$, since $(N-k^2)_+=o(N)$.
+
+\emph{Repair of short differences.}
+Write $B=B_L(\phi)$, $J=[-\lfloor L/4\rfloor,\lfloor L/4\rfloor]$
+and $R=\lfloor L/16\rfloor$. For $|t|\le R$ let
+$S_t=\{x\in J:x,x+t\in D\}$. At most $2M$ points of $J$ are missing.
+On $S_t$ color $x$ by $F(x+t)-F(x)$. Among ordered pairs
+$(x,y)\in S_t^2$ with $y-x\in D$, at most $2B$ have different
+colors: one of $(x,y-x),(x+t,y-x)$ must be a failed test, and
+each of these two maps is injective for fixed $t$.
+Each pair of differently colored points has at least
+$|S_t|-2M\gg L$ common neighbors $w$ with $w-x,w-y\in D$.
+One of the two edges to $w$ also has different colors. Counting the
+triples $(x,y,w)$ using this edge gives $O(LB)$, hence there are
+$O(B)$ differently colored ordered pairs in all of $S_t^2$.
+If the color class sizes are $n_i$ and their sum is $s_t$, then
+$s_t^2-\sum_i n_i^2\ge s_t(s_t-\max_i n_i)$. Some value $g_t$
+therefore occurs at all but $O(B/L)$ bases in $S_t$.
+
+First suppose $B\le\zeta L^2$ for a sufficiently small absolute
+$\zeta>0$. Given $|s|,|t|,|s+t|\le R$, choose $x,x+s\in J$ with
+$x,x+s,x+s+t\in D$ at which the increments for $s,t,s+t$ all take
+their respective modal values. The interval overlap has size at least
+$|J|-R$ and the three domain and three color conditions cost at most
+$3M+O(B/L)$ choices. Telescoping gives $g_{s+t}=g_s+g_t$.
+In particular $g_t=tg_1$ on $[-R,R]$. Each $d\in D\cap[-R,R]$
+with $F(d)\ne dg_1$ now yields $\gg L$ failed tests $(x,d)$ because
+the modal increment occurs at $\gg L$ bases. Thus only $O(B/L)$
+short signed differences have this property.
+
+\emph{Recovery on $A$.}
+Color $a\in A$ by $\phi(a)-ag_1$. Every pair with different colors
+at distance at most $R$ has one of the exceptional differences. By
+Sidon uniqueness there are $O(B/L)$ such ordered pairs. Partition
+$[0,N-1]$ into $\lceil128N/L\rceil$ consecutive intervals with lengths
+differing by at most one. Each length is between $L/256$ and $L/100$
+for large $N$, and each interval contains $\asymp m$ points if the
+constant in $L\ge C\Delta$ was chosen large enough. Two neighbors
+together have diameter less than $R$.
+
+If any block has no strict majority color, it has $\gg m^2$ differently
+colored pairs. If strict majorities differ in two neighboring blocks,
+their cross pairs give the same bound. Otherwise all blocks share
+one majority color $b$. Every point of another color sees $\gg m$
+points of color $b$ in its own block, and there are at least
+$r(\phi)$ such exceptions. These alternatives prove the lower bound
+in \eqref{difference-moments:eq:ternary-rigidity}. In the case $B>\zeta L^2$ the same
+bound follows directly from $Lm^2=L^3/N\le L^2$.
+
+For the upper bound choose an affine map attaining $r(\phi)$. A changed
+point is incident with $O(m)$ signed differences of length at most $L$
+by the interval count, enlarging a boundary interval if necessary.
+A failed test contains one of these differences among $d,e,d+e$,
+and each occurs in $O(L)$ tests. This proves the upper bound.
+At $L=\lfloor\lambda N\rfloor$ one has $m\asymp k$ and
+$B_{N-1}\ge B_L\gg k^3r(\phi)$. Conversely a changed point in one
+of the six positions leaves $k^2$ choices for the other terms on the
+same side. The other side of that equality has at most $2k$ ordered
+representations by fixing its first term and using the Sidon property.
+Hence $B_{N-1}\le12 k^3 r(\phi)$.
+\end{proof}
+
+\begin{proposition}\label{difference-moments:prop:ternary-gap}
+Keep $k/\sqrt N\to1$, and let $512k\le L\le\lambda N$. For
+$g\in G$ write $Q_L(g)=\#\{d\in D\cap[-L,L]: F(d)\ne dg\}$.
+Then, with absolute constants,
+\[
+                 B_L(\phi)\asymp L\min_{g\in G} Q_L(g).
+\]
+Consequently $\phi$ passes all the tests up to $L$ precisely when it
+has one common slope $g$ and a possibly different intercept on each
+run of consecutive marks separated by gaps of at most $L$.
+
+Let $G_A$ be the largest gap between successive marks (excluding both
+end margins). Let $L_3(A)$ be the least positive integer range whose
+tests force every map into every abelian target to be affine on $A$.
+Then for all sufficiently large members,
+\[
+ G_A\le L_3(A)\le\max\{G_A,512k\}.
+\]
+In particular $L_3(A)=G_A$ whenever $G_A\ge512k$.
+\end{proposition}
+
+\begin{proof}
+For each $g$ a broken test contains at least one exceptional difference,
+which occurs in $O(L)$ tests. For the reverse estimate we may suppose
+$B=B_L(\phi)\le\zeta L^2$, since $Q_L(g)\le2L$ always. The repair
+argument above used only $M\le L/100$. With $g=g_1$ it gives $O(B/L)$
+exceptions in $[-R,R]$. Extend this estimate from $[-s,s]$ to
+$[-s',s']$ for $R\le s<L$ and $s'=\min(L,\lfloor3s/2\rfloor)$.
+For each $|d|\le s'$ there are at least $s/2$ choices of $x$ with
+$|x|,|d-x|\le s$. Remove at most $2M$ choices with a missing lag
+and twice the previous number of exceptions. At least $L/250$
+remain for large $L$ and sufficiently small $\zeta$, since
+$R/2\ge L/33$. If $d\in D$ and $F(d)\ne dg$, every one of these
+choices yields a failed test $(x,d-x)$. Distinct $d$ yield disjoint
+tests, so this step gives at most $250 B/L$ exceptions. A fixed number
+of steps covers $[-L,L]$, choosing $\zeta$ small enough for both the
+initial bound and the value $250$. This proves the estimate.
+
+At zero failures, every pair at distance at most $L$ has the same
+increment as the common slope; the intercept is constant on each
+connected component of this graph. Conversely every such assignment
+has $F(d)=dg$ for all tested differences. If $L<G_A$, assigning the
+two integer values $0$ and $1$ on opposite sides of a largest gap
+passes all the tests and fails to be affine, as $k\ge3$. Finally
+$G_A=o(N)$ by the fixed-fraction interval count. Taking
+$L=\max\{G_A,512k\}$ in the first assertion connects all marks.
+\end{proof}
+
+For a cyclic perfect difference set of size $k$ and period
+$v=k^2-k+1$, unwrap at a gap other than one of maximum length $G_*$
+(or at a different gap in case of a tie), keeping a maximum gap in
+the interior. If $G_*\ge512k$ then $L_3=G_*$ for this placement.
+Moving the cut to that maximum gap gives $k$ marks on $v-G_*+1$
+sites, with excess
+\[
+ \frac{k+G_*-2}{k+\sqrt{v-G_*+1}} .
+\]
+Thus in the range $G_*/k\to\infty$, the largest possible excess from
+placing all marks in one interval has order $L_3/k$. An upper bound
+on this testing radius of $O_\varepsilon(k^{1+\varepsilon})$ for every
+$\varepsilon>0$ would rule out a polynomial excess by this construction.
+
+For Ruzsa's standard representatives, the exact pairs $(p,L_3)$
+are $(11,32)$, $(13,41)$, $(31,83)$, $(61,312)$ and $(97,516)$ in
+the five examples tested, taking the least positive primitive root
+in each prime field. A largest gap gives the lower bound.
+For the upper bound start with increments $F(\pm1)=\pm g$ and
+adjoin a realized lag $u+v$ whenever both summands are known and the
+three lags are in range. This certifies the slope on every consecutive
+gap. For $p=11,13$, direct enumeration of ordered three-term sums gives
+respectively $2376$ and $5094$ nontrivial equalities. Their
+multiplicities agree with those from signed differences for every
+pair of unordered triples (\texttt{check\_ternary.py}).
+
+The saturation at $m$ in the lower bound occurs in actual integer
+Sidon sets. In the range of the theorem take
+$\phi(a)=\mathbf{1}_{\{a\ge N/2\}}\in\Z$. The two halves contain
+$(1/2+o(1))k$ points each. An integer affine function of nonzero slope
+agrees on at most two points, so $r(\phi)=(1/2+o(1))k$. A short
+difference with $F(d)\ne0$ must cross the midpoint, and its two
+endpoints lie in intervals of length $L$ with $O(m)$ marks each.
+Only $O(m^2)$ differences qualify, giving $B_L(\phi)=O(Lm^2)$
+even when $L=o(N)$.
+
+\begin{corollary}\label{difference-moments:cor:ternary-models}
+If $\phi$ injects $A$ into a Sidon set in a finite abelian group $G$,
+then it breaks at least
+\[
+ c'k^3\big(k-\sqrt{\exp(G)}-1\big)_+
+\]
+ordered three-term equalities, for an absolute $c'>0$.
+If a map between two integer Sidon sets in $[0,N-1]$ is a bijection
+and breaks $o(k^4)$ such equalities, then it agrees with $a\mapsto
+\pm a+b$ on $k-o(k)$ points. Both assertions assume $k/\sqrt N\to1$.
+\end{corollary}
+
+\begin{proof}
+The points of agreement with $b+ag$ lie in the coset of a cyclic
+subgroup of order $s\le\exp(G)$. Their distinct images give at most
+$\sqrt{s}+1$ points, by counting ordered nonzero differences there.
+Apply Theorem~\ref{difference-moments:thm:ternary-rigidity}. In the integer case
+$r(\phi)=o(k)$, and the surviving points span $(1-o(1))N$ by the
+fixed-fraction interval count. Injectivity rules out slope zero, and
+the image diameter bounds the absolute integer slope by one.
+\end{proof}
+
+In particular the integer-to-model map to a Sidon parabola in
+$(\mathbb F_p)^2$ for odd prime $p$ breaks $\gg k^4$ equalities
+whenever $k\sim p$. There are at most $2k^4$ equalities in total, by
+the representation bound in the proof. Thus a positive fraction is
+lost even if the placement in the integer interval is chosen freely.
+
+\subsection*{The size of an ambient finite model}
+
+\begin{theorem}\label{difference-moments:thm:ternary-scale}
+Let $D_0$ be a Sidon set of size $d\ge2$ in a finite abelian group of order
+$v$, with $t=v-1-d(d-1)$ missing nonzero differences. Write
+$P=\sqrt{d-1+t}$ and $\mu=Nd/v$. If an injection
+$\phi:A\to D_0$ agrees with an affine map at $k-r$ points, then
+\begin{equation}\label{difference-moments:eq:ternary-scale}
+ k-r\le \mu+P+\sqrt{2P(N-1)d/v}.
+\end{equation}
+This estimate requires only $A\subseteq[0,N-1]$. The maximum modulus of
+the nonprincipal Fourier coefficients of $1_{D_0}$ can replace $P$.
+
+Now suppose $A$ is Sidon, $k\sim\sqrt N$, $d\sim\sqrt v$, and an
+injection of $k-o(k)$ marks of $A$ into $D_0$ breaks $o(k^4)$ ordered
+three-term equalities on its domain. If $d+t=o(N)$, then $v\sim N$,
+the ambient group is cyclic, and the slope of the recovered affine
+map generates it. These conclusions apply if $v=O(N)$, or if
+$t=O(d)$ and $v=o(N^2)$.
+
+For perfect $D_0$ and fixed $0<\delta<1$, throughout
+\[
+                   (1+\delta)N\le v\le(1-\delta)N^2
+\]
+every injection from $k-o(k)$ marks of $A$ into $D_0$ breaks
+$\gg_\delta k^4$ ordered three-term equalities on its domain.
+The leading constant one at the quadratic endpoint is sharp.
+\end{theorem}
+
+\begin{proof}
+Each nonprincipal unnormalized Fourier coefficient
+of $1_{D_0}$ has modulus at most $P$: its squared modulus is
+$d-1$ minus the sum of that character over the missing differences.
+Let $g$ be the slope, $s$ its order, $j=v/s$, and $b$ the intercept.
+On $\Z/s\Z$ set $w(u)=1_{D_0}(b+ug)$. Its zero Fourier coefficient
+is $d/j+O(P)$ with error at most $P$ and every other coefficient is
+at most $P$ in modulus. Indeed, extend each character of
+$\langle g\rangle$ to the full finite abelian group and project onto
+the coset by averaging over the $j$ characters trivial on the subgroup.
+In the average for a nontrivial subgroup character all extensions are
+nonprincipal. For the trivial one exactly one term has modulus $d$
+and contributes $d/j$.
+
+The agreeing images are distinct and lie on an arc of length
+$H=\min(N,s)$ in these coordinates. For any integer $m\ge1$ put
+$u=H+m-1$. If $u\ge s$, the full coset gives the upper
+bound $d/j+P\le ud/v+P\sqrt{u/m}$. Otherwise take intervals $U,V$
+of lengths $u,m$ in $\Z/s\Z$ so that the normalized convolution
+$f=1_U*1_V/m$ equals one on the specified $H$-arc. Its mean is $u/s$,
+and nonnegativity makes it an upper bound for the arc indicator.
+Every Fourier coefficient of $w-d/v$, including the zero coefficient,
+has modulus at most $P$. Fourier inversion, Cauchy--Schwarz and
+Parseval yield
+\[
+ \sum_x w(x)f(x)\le\frac{ud}{v}
+     + \frac{P}{sm}\sum_{\xi}|\widehat{1_U}(\xi)\widehat{1_V}(\xi)|
+ \le \frac{ud}{v}+P\sqrt{u/m}.
+\]
+This gives
+\[
+ k-r\le (N+m-1)d/v+P\sqrt{1+(N-1)/m}.
+\]
+For $N\ge2$ choose
+$m=\lceil\sqrt{P(N-1)v/(2d)}\rceil$ and use
+$\sqrt{1+x}\le1+x/2$. This proves \eqref{difference-moments:eq:ternary-scale}, including
+slopes of nontrivial index. The case $N=1$ follows by taking $m=1$.
+
+On $k-o(k)$ marks, Theorem~\ref{difference-moments:thm:ternary-rigidity} recovers affine
+agreement at $k-o(k)$ points. Injectivity gives
+$d\ge k-o(k)$, hence $\liminf\sqrt{v/N}\ge1$ and $\mu=O(k)$.
+As $P=o(k)$, \eqref{difference-moments:eq:ternary-scale} gives
+$\limsup\sqrt{v/N}\le1$. The agreeing images
+are Sidon in one coset, so $s-1\ge(1-o(1))k^2=(1-o(1))v$.
+The integer index $v/s$ must eventually equal one.
+If $v=O(N)$ then $t=o(v)$ since $d\sim\sqrt v$. If $t=O(d)$ and
+$v=o(N^2)$ then $d+t=O(\sqrt v)=o(N)$ as required.
+
+For the last assertion $v=d^2-d+1$, and $P=\sqrt{d-1}$.
+After dividing \eqref{difference-moments:eq:ternary-scale} by $\sqrt N$, the mixed term
+is $O(v^{-1/8})$, uniformly in $N$. The other terms are asymptotic to
+$\sqrt{N/v}$ and $(v/N^2)^{1/4}$. For $v\le N^{3/2}$ the second is
+$o(1)$ and the first is at most $(1+\delta)^{-1/2}$. For $v>N^{3/2}$
+the first is $o(1)$ and the second is at most $(1-\delta)^{1/4}$.
+Thus every affine map disagrees with $\gg_\delta k$ labels on the
+domain of the injection. Theorem~\ref{difference-moments:thm:ternary-rigidity} gives the
+claimed number of broken equalities.
+\end{proof}
+
+The quadratic threshold is attained with no broken equation. Take a
+prime power $q$, put $N=q^2+q+1$, and put $v=q^4+q^2+1$. In the
+Singer construction over $\mathbb F_{q^2}$ the ambient group is
+$\mathbb F_{q^6}^{*}/\mathbb F_{q^2}^{*}$ of order $v$.
+Its trace-zero projective points form a perfect difference set.
+The natural map from $\mathbb F_{q^3}^{*}/\mathbb F_q^{*}$ embeds
+a cyclic subgroup of order $N$, since the two subfields intersect in
+$\mathbb F_q$. For $z\in\mathbb F_{q^3}$,
+\[
+ \operatorname{Tr}_{q^6/q^2}(z)=z+z^{q^2}+z^{q^4}
+     =z+z^{q^2}+z^q=\operatorname{Tr}_{q^3/q}(z).
+\]
+The subgroup slice is exactly the small Singer difference set. Choose
+its ordinary integer representatives $A$ in $[0,N-1]$ in the
+exponent coordinate of the small group. They give $q+1\sim\sqrt N$
+marks with an injective affine map to the large perfect set.
+Here $v/N^2\to1$ and the slope has order $N$. This example locates
+the limit of the ambient-size obstruction.
+
+\subsection*{A sixth-root error at the critical window length}
+
+\begin{theorem}\label{difference-moments:thm:critical-window}
+Let $D_0$ be a set of $d$ points in a finite abelian group of order $v$,
+and suppose $|\widehat{1_{D_0}}(\chi)|\le P$ at every nonprincipal
+character. On an arbitrary progression $b+ng$, $0\le n<N$, let $K$
+be the number of distinct points of $D_0$ encountered. With
+$\mu=Nd/v$, one has, for an absolute constant $C$,
+\[
+                         K\le P+C\big(\mu+P^{1/3}\mu^{2/3}\big).
+\]
+For the Singer, Bose--Chowla and Ruzsa Sidon constructions with field
+parameter $q$ (prime in the Ruzsa case), their periods are respectively
+$v=q^2+q+1,\ q^2-1,\ q(q-1)$. Uniformly for all such progressions,
+\[
+ K\le \sqrt q+O(q^{1/6})\qquad (N=q).
+\]
+More generally $K\le\sqrt N+O_C(q^{1/6})$ for
+$|N-q|\le Cq^{2/3}$. There is an absolute $C_0$ such that
+$K\le\sqrt N$ for every
+\[
+                   q+C_0q^{2/3}\le N\le v-C_0q^{3/2}
+\]
+and all sufficiently large $q$.
+\end{theorem}
+
+\begin{proof}
+Keep the coset coordinates $w,s$ used in Theorem~\ref{difference-moments:thm:ternary-scale}.
+Every Fourier coefficient of $w-d/v$ has modulus at most $P$.
+Write $H=\min(N,s)$. Choose an integer $T\ge2H$. When $s\le4T$ the
+coset count gives $K\le P+4Td/v$. Otherwise on $\Z/s\Z$ take
+$f(x)=(1-|x|/T)_+$ using the centered coordinate and let
+\[
+ J=\sum_x f(x)^2=\frac{2T^2+1}{3T},\qquad
+ W(x)=\frac1J\sum_y f(y)f(y+x).
+\]
+The Fourier coefficients of $W$ are nonnegative, $W(0)=1$, and
+$\sum_x W(x)=T^2/J\le3T/2$. Since
+$\sum_y |f(y+1)-f(y)|^2=2/T$, the shift inequality gives
+$1-W(x)\le x^2/(TJ)$. Center the $H$-arc at an integer midpoint.
+Throughout it $W\ge1-\alpha$ for $\alpha=3H^2/(8T^2)\le3/32$.
+Fourier inversion bounds the error on each translate of $W$ by
+$P s^{-1}\sum_\xi\widehat W(\xi)=P$. Multiplying the indicator
+bound by $w$ and summing therefore gives
+\[
+ K\le\frac{P+3Td/(2v)}{1-\alpha}
+ \le P+O\big(Td/v+P(H/T)^2\big).
+\]
+This last bound also holds in the short-coset case. Choose
+$T=\lceil 2H+(PH^2v/d)^{1/3}\rceil$ when $d>0$, obtaining the
+first assertion. The empty set is immediate.
+
+The three constructions all have $d=q+O(1)$ and $P\le\sqrt q$.
+For Singer this follows from the perfect difference property. The
+Bose--Chowla set has all nonzero differences outside the subgroup
+of size $q-1$, each exactly once. Squaring a nonprincipal coefficient
+therefore gives either $1$ or $q$ as its squared modulus. For Ruzsa
+use coordinates $(j,\gamma^j)$ in $\Z/(q-1)\times\mathbb F_q$, with
+$\gamma$ primitive. All differences with both coordinates nonzero
+occur once, since for fixed $h\ne0$ the second coordinate is
+$\gamma^j(\gamma^h-1)$. The corresponding squared moduli are
+$0,1,q$ according to which character coordinates are trivial.
+When $q/2\le N\le2q$, the mean $\mu$ is bounded. Thus
+$K\le\sqrt q+C_1q^{1/6}$ there. The asserted upper error around $q$
+and $K\le\sqrt N$ for $q+C_0q^{2/3}\le N\le2q$ follow by subtracting
+square roots.
+
+For $2q\le N\le v/2$ use \eqref{difference-moments:eq:ternary-scale}, whose proof bounds
+the count on every progression. After division by $\sqrt N$ its bound
+is at most
+\[
+ (1+O(q^{-1}))\sqrt{N/v}+\sqrt{q/N}+O(q^{-1/4}).
+\]
+Splitting at $N=q^{3/2}$, one of the first two terms is $o(1)$ and the
+other is at most $1/\sqrt2+o(1)$. For $N\ge v/2$ a proper subgroup
+meets $D_0$ in at most $d/2+P$ points in any coset, less than $\sqrt N$
+for large $q$. A generating step gives the ordinary cyclic interval
+coordinates. Write $H'=v-N$, $m=\lceil H'/4\rceil$ and $u=H'-m+1$.
+A translate of the convolution of two interval indicators of lengths
+$u,m$, divided by $m$, is at most one and supported in the complementary
+$H'$-arc. Its mean is $u/v$ and its normalized Fourier $\ell^1$ norm
+is at most $\sqrt{u/m}\le2$. The complementary arc therefore has
+at least $3H'd/(4v)-2P$ marks. Since
+\[
+ d-\sqrt N\le O(1)+\frac{H'/\sqrt v}{1+1/\sqrt2},
+\]
+this removes enough marks for $H'\ge C_0q^{3/2}$, after fixing $C_0$
+sufficiently large.
+\end{proof}
+
+In the preceding subfield example the critical window itself can hold
+all the small marks for a nongenerating step. Write $q=s^2$ for the
+large field parameter. The small cyclic set has $s+1$ marks in period
+$s^2+s+1$ and all its successive cyclic gaps are distinct. Its
+largest gap is at least $s+2$, since $s+1$ distinct lengths at most
+$s+1$ would sum to $(s+1)(s+2)/2<s^2+s+1$ for $s\ge2$.
+Cutting across that gap places all $s+1=\sqrt q+1$ marks in a
+progression of length $q$ inside the large model.
+
+For an injective, approximately three-term preserving map into one of
+these models, the number of agreeing points with its closest affine
+map is at most $K$. In particular at $N=q$, a dense integer Sidon set
+with excess $u=k-\sqrt N$ forces
+$\gg k^3(u-C_1N^{1/6})_+$ broken ordered equalities. The Fourier bound
+also applies to exact interval cuts without using the three-term theorem.
+
+\begin{proposition}\label{difference-moments:prop:critical-fourier-barrier}
+The sixth-root term is sharp using only the mean, nonnegativity and a
+cap on the nonprincipal Fourier coefficients. For every sufficiently
+large integer $q$, there are weights $w:\Z/(q^2+q+1)\Z\to[0,1]$ with
+total mass $q+1$ and $|\widehat w(\xi)|\le\sqrt q$ for $\xi\ne0$,
+and a $q$-arc of mass at least $\sqrt q+cq^{1/6}$ for an absolute
+$c>0$.
+\end{proposition}
+
+\begin{proof}
+For $2\le l<v/2$ let $K_l$ be the probability distribution of the
+difference of two independent uniform elements of $[0,l-1]$ in
+$\Z/v\Z$. Its maximum is $1/l$, its support has length $2l-1$, and
+its Fourier coefficient at $\theta=\xi/v$ is
+$|\sum_{j=0}^{l-1}e^{2\pi i j\theta}/l|^2\in[0,1]$. Uniformly in
+$l,\theta$, with $\|\theta\|$ the distance to the nearest integer,
+\[
+ 1-\widehat K_l(\theta)\asymp \min(1,l^2\|\theta\|^2).
+\]
+For $\|\theta\|\le1/(2l)$ take the expectation of
+$1-\cos(2\pi(X-Y)\theta)$ and use
+$\mathbb E(X-Y)^2=(l^2-1)/6$. On the remaining arc the coefficient
+is at most $(l\sin(\pi/(2l)))^{-2}\le1/2$ by the geometric series
+formula.
+
+Set $v=q^2+q+1$, $d=q+1$, $P=\sqrt q$, $a=\lfloor q/2\rfloor$,
+$T=\lfloor q^{7/6}\rfloor$ and $E=c_0 q^{1/6}$ for a sufficiently
+small absolute $c_0>0$. Define
+\[
+ w(x)=\frac{d-P}{v}+(P+E)K_a(x)-E K_T(x).
+\]
+Its total is $d$. It is nonnegative because $E/T\le(d-P)/v$,
+and it is at most $(d-P)/v+(P+E)/a<1$ for large $q$.
+The comparison of the two Fourier deficits gives
+$1-\widehat K_T\le C(T/a)^2(1-\widehat K_a)$.
+Since $CE(T/a)^2\le P$, at every nonzero frequency the real value
+$(P+E)\widehat K_a-E\widehat K_T$ is at most $P$ and at least
+$-E\ge-P$. Finally a $q$-arc containing the support of $K_a$ has
+mass at least $P+E-Eq/T\ge P+E/2$. The weights are fractional.
+To improve the exponent for the classical sets requires additional
+structure of their indicator functions.
+\end{proof}
+
+\section{Prime gaps and stability near a Singer model}
+
+Let $h(N)$ be the largest cardinality of a Sidon subset of $[1,N]\cap\Z$.
+Here Sidon means that all positive differences are distinct, equivalently
+that unordered two-term sums, including doubled elements, are distinct.
+Erd\H os problem 30 asks whether $|h(N)-\sqrt N|=O_\varepsilon(N^\varepsilon)$
+for every $\varepsilon>0$. We study the lower bound obtained by cutting one
+Singer perfect difference set to length $N$. The distribution estimate below
+is a specialization of the finite-group incidence principle in
+\cite[Theorem 2.1]{singer-windows:cilleruelo}.
+
+\subsection*{The lower bound for every length}
+
+Write $x=\sqrt N$, and let $\PP$ be the set of prime powers, including primes.
+For $q\in\PP$, Singer's construction \cite{singer-windows:singer} gives $k=q+1$ residues
+$D\subset\Z/v\Z$, where $v=q^2+q+1$. Every nonzero residue occurs exactly
+once among the ordered differences of $D$. Consequently, the integer
+representatives of $D$ in any single cyclic interval of at most $v$
+consecutive residues form a Sidon set after the interval is unwrapped.
+
+If $p$ is a prime with $x-1-(x-1)^\theta\le p\le x-1$, then
+$p^2+p+1\le N$ for $x\ge 1$. Unwrapping gives
+\[
+  h(N)\ge p+1\ge x-(x-1)^\theta.
+\]
+Li's November 2026 preprint \cite[Theorem 3]{singer-windows:li} gives such a prime
+for every sufficiently large $x$, with $\theta=0.52-c$ for some computable
+$c>0$. Thus this input yields $h(N)\ge\sqrt N-O(N^{0.26-c/2})$ for every
+sufficiently large $N$. The earlier exponent $0.2625$ from the
+Baker--Harman--Pintz estimate is recorded in Ruzsa's survey \cite{singer-windows:ruzsa}.
+Li's theorem is cited as a preprint and gives no numerical value for $c$
+in its statement.
+
+On a set of lengths of density one, the same construction gives a
+smaller one-sided error. Specifically, the prime estimate in
+Li's separate preprint \cite[Theorem 1.1]{singer-windows:lialmost} implies that for
+fixed $\varepsilon,B>0$,
+\[
+ h(N)\ge\sqrt N-O_\varepsilon(N^{1/48+\varepsilon})
+\]
+for all but $O_{\varepsilon,B}(X/(\log X)^B)$ integers $N\in[X,2X]$.
+Indeed put $m=\lfloor\sqrt N\rfloor-1$. Except for
+$O_{\varepsilon,B}(\sqrt X/(\log X)^B)$ values of $m$ in the
+resulting range there is a prime
+$m-m^{1/24+2\varepsilon}\le p\le m$. One may decrease $\varepsilon$
+in the input theorem when necessary. Then $p^2+p+1\le N$ and
+$p+1\ge\sqrt N-1-m^{1/24+2\varepsilon}$. Each exceptional $m$ accounts
+for at most $2m+3=O(\sqrt X)$ values of $N$.
+
+\subsection*{The range covered by cutting a single set}
+
+For each $q$, let $W_q(N)$ be the largest number of points of an affine
+image $aD+b$, with $a$ a unit modulo $v$, in an arc of $\min(N,v)$
+consecutive residues. The inequalities below hold for every choice of
+cyclic perfect difference set of these parameters. Put
+\begin{align*}
+  S(N)&=\max_{q\in\PP\cap[x/2,2x]} W_q(N),\\
+  w&=\min_{q\in\PP\cap[x/2,2x]}
+  \begin{cases}x-q,&q\le x,\\ x-x^2/q,&q\ge x.\end{cases}
+\end{align*}
+For large $N$ this range is nonempty. Deleting additional points within
+the arc can only decrease its cardinality.
+
+\begin{theorem}\label{singer-windows:thm:main}
+There is an absolute constant $C$ such that for every sufficiently large
+integer $N$,
+\[
+  x-w-1\ \le\ S(N)\ \le\ x-w+C\bigl(\sqrt x+(xw)^{1/3}\bigr).
+\]
+In particular, if a sequence of lengths has
+$d=\operatorname{dist}(x,\PP)$ with $d/\sqrt x\to\infty$, then along that sequence
+\[
+       x-S(N)=(1+o(1))d.
+\]
+\end{theorem}
+
+\begin{lemma}\label{singer-windows:lem:window}
+If $J$ consists of $H$ consecutive residues with $1\le H\le v$, and
+$r,s$ are positive integers with $r+s-1=H$, then
+\[
+ |D\cap J|\ \ge\ \frac{ks}{v}-\sqrt{\frac{qs}{r}}.
+\]
+For $q\le H\le v$ this implies the absolute estimate
+\[
+ |D\cap J|\ \ge\ \frac{kH}{v}-O\bigl(\sqrt q+H^{1/3}\bigr).
+\]
+\end{lemma}
+
+\begin{proof}
+The unnormalized Fourier transform of $\ind_D$ at every nontrivial
+character has absolute value $\sqrt{k-1}=\sqrt q$, by the perfect
+difference property and character orthogonality. Translate two arcs
+$I_r,I_s$ of lengths $r,s$ so their sum is $J$. The function
+$f=(\ind_{I_r}*\ind_{I_s})/r$, with unnormalized convolution, satisfies
+$0\le f\le\ind_J$ and $\sum f=s$. By Fourier inversion, Cauchy--Schwarz
+and Parseval,
+\[
+ \left|\sum_{z\in D}f(z)-\frac{ks}{v}\right|
+ \le \frac{\sqrt q}{rv}
+      \left(\sum_\chi |\widehat{\ind_{I_r}}(\chi)|^2\right)^{1/2}
+      \left(\sum_\chi |\widehat{\ind_{I_s}}(\chi)|^2\right)^{1/2}
+ =\sqrt{qs/r}.
+\]
+This estimate is invariant under replacing $D$ by a unit dilation and
+translation. To compare with $kH/v$, the error to minimize is at most
+$r/q+\sqrt{qH/r}$ since $k/v<1/q$. If $H\le 4q^{3/2}$, take
+$r=\lceil H/2\rceil$ to get $O(\sqrt q)$. If $H>4q^{3/2}$, take
+$r=\lceil qH^{1/3}\rceil$, which lies between $1$ and $H$, to get
+$O(H^{1/3})$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem \ref{singer-windows:thm:main}]
+For $q\le x$, either the whole set fits, or averaging the translates of
+an $N$-arc gives $W_q(N)\ge kN/v\ge kq^2/v=q-q/v>q-1$.
+Integrality gives $q\le W_q(N)\le q+1$ in both cases.
+For $q\ge x$, the mean count is $kN/v$, which lies between
+$x^2/q-1$ and $x^2/q$, since $k/v=1/q-1/(qv)$. Taking an arc
+with at least its mean proves the lower bound.
+
+For the upper bound, suppose $x\le q\le 2x$ and write
+$u=x-x^2/q\ge w$. The complementary arc has length
+$H=q^2+q+1-x^2\ge q$ and $H=O(x(u+1))$, since
+$q-x=qu/x\le2u$. Lemma \ref{singer-windows:lem:window} applied there gives
+\[
+ W_q(N)\le \frac{kN}{v}+O(\sqrt q+H^{1/3})
+ \le x-u+C_0\bigl(\sqrt x+(xu)^{1/3}\bigr)
+\]
+for an absolute $C_0$. Write $u=w+t$. Subadditivity of the cube root
+and $\sup_{t\ge0}\{-t+C_0(xt)^{1/3}\}=O(\sqrt x)$ give the stated
+bound. For $q\le x$ it follows directly from $W_q(N)\le q+1$.
+
+The first part of this note gives $d=o(x)$, so a nearest prime power is
+in the indicated range, and $w\le d$. If $q\ge x$ attains $w$, set
+$\delta=q-x$. Then $w=x\delta/q\ge\delta/2$, whence
+$\delta\le2d$ and
+$w=\delta-\delta^2/q\ge d-4d^2/x$. A minimizer below $x$ gives
+$w\ge d$. Therefore $w=d+O(d^2/x)$. Under the stated hypothesis both
+$\sqrt x$ and $(xd)^{1/3}$ are $o(d)$, proving the formula.
+\end{proof}
+
+The implication for the conjectured lower bound is restricted to these
+constructions. If $S(N)\ge x-O(N^\varepsilon)$ for every sufficiently
+large $N$ for some fixed $\varepsilon<1/4$, then
+$\operatorname{dist}(\sqrt N,\PP)=O(N^{1/4})$. Otherwise a subsequence
+would satisfy the last assertion of Theorem \ref{singer-windows:thm:main} and contradict
+this lower bound. Replacing $N$ by the nearest integer to $y^2$ gives
+$\operatorname{dist}(y,\PP)=O(\sqrt y)$ for every sufficiently large real
+$y$. The existence of a sequence with $d/\sqrt x\to\infty$ is a separate
+question. The unrestricted function $h$ also allows sets outside this
+one-window family, including ones that do not come from cyclic difference sets.
+
+\subsection*{Arbitrary integer representatives}
+
+Let $S_{\rm rep}(N)$ be the maximum size of an integer Sidon set in
+$[1,N]$ whose reduction modulo $v=q^2+q+1$ is contained in an affine
+Singer set for some $q\le N/256$. Any number of representatives of an
+allowed residue is permitted.
+
+\begin{theorem}\label{singer-windows:thm:all-lifts}
+For all sufficiently large $N$,
+\[
+ S(N)\le S_{\rm rep}(N)\le S(N)+1.
+\]
+In particular, the asymptotic $x-S_{\rm rep}(N)\sim d$ holds under
+the prime-power gap hypothesis of Theorem~\ref{singer-windows:thm:main}.
+\end{theorem}
+
+\begin{proof}
+If $K$ points occupy residues in a set of size $k=q+1$, write $n_b$
+for their multiplicities. Every same-residue pair uses a distinct
+positive multiple of $v$. With $L=\lfloor(N-1)/v\rfloor$ this gives
+\[
+ \sum_b\binom{n_b}{2}\le L,\qquad K\le k+L,\qquad
+ K^2\le k(K+2L).
+\]
+The second bound uses $n_b\le1+\binom{n_b}{2}$ and the last uses
+Cauchy--Schwarz. In particular $K\le k+\sqrt{2kN/v}$.
+For $2\le q\le\sqrt x$ this gives
+$K/x\le\sqrt{6/7}+o(1)$, using $(q+1)/v\le3/7$.
+For $\sqrt x<q<x/2$ it gives $K/x\le1/2+o(1)$.
+For $x/2\le q\le0.9x$ the bound $L\le3$ gives $K\le0.9x+4$.
+All these bounds are below $S(N)$ for large $N$, since
+$S(N)\ge x-o(x)$.
+
+If $0.9x<q\le2x$ and $N\le v$, the integer set is contained in
+a single lifted arc. If $N>v$, then $L\le1$ and the entire set of
+$k$ residues fits in one arc, giving $K\le S(N)+1$.
+For $2x<q\le N/256$ use a convolution majorant for the $N$-arc.
+Take intervals of lengths $r=\lceil N/16\rceil$ and $s=N+r-1$,
+divide their convolution by $r$, and align its length-$N$ plateau
+with the arc. As in Lemma~\ref{singer-windows:lem:window}, Cauchy--Schwarz gives
+\[
+ K\le ks/v+\sqrt{qs/r}
+ \le(17/32+\sqrt{17}/16)x<0.8x.
+\]
+The defining orders of $S(N)$ lie below $N/256$ for large $N$,
+which proves the lower inequality.
+\end{proof}
+
+For a fixed modular Sidon set of $k$ residues, the maximum over
+translations and lifts is exactly $k+1$ whenever $v<N\le2v$.
+Translate one residue to zero in $[0,v-1]$, and adjoin $v$. Reducing
+an equality of pair sums modulo $v$ identifies the unordered pair
+of residues. Only zero has two representatives, and each possible
+number of replacements of $0$ by $v$ gives a different sum. Thus
+the lifted set is Sidon and fits in $N$ sites. The inequality
+$K\le k+L$ proves optimality. In particular, along Singer parameters,
+$h(q^2+q+2)\ge q+2$ and $(q+2)-\sqrt{q^2+q+2}\to3/2$.
+
+\subsection*{Changing a dense cyclic model near the end of its period}
+
+Let $D_0\subset[0,v-1]$ be the ordinary representatives of a cyclic
+perfect difference set, with $|D_0|=k$ and $v=k^2-k+1$. An affine image
+is allowed throughout. A
+\href{https://itsdavis.com/solved-conjectures/docs/erdos-kruckeberg-research/}{research
+note on the Erd\H os--Kr\"uckeberg conjecture} gives a stronger
+in-period deletion fraction of $1/8-o(1)$ for the three classical
+finite-field constructions using character sums for the two summands.
+The following estimates use only the defining property of a cyclic
+perfect difference set, and also cover points beyond the period.
+
+\begin{theorem}\label{singer-windows:thm:overlap}
+Let $b\in[0,v-1]\setminus D_0$, and let $A$ be any integer Sidon set.
+Uniformly in $D_0$ and $b$, as $k\to\infty$,
+\begin{align*}
+ b\in A &\ \Longrightarrow\
+ |D_0\setminus A|\ge (1/20-o(1))k,\\
+ v+b\in A &\ \Longrightarrow\
+ |D_0\setminus A|\ge (1/16-b/(4v)-o(1))k .
+\end{align*}
+Consequently, along any sequence with $v\le N\le9v/8$,
+$A\subseteq[0,N-1]$, and
+$\limsup |D_0\setminus A|/k<1/32$, one has
+$|A|\le k+1\le\sqrt N+O(1)$ for all sufficiently large members.
+\end{theorem}
+
+\begin{proof}
+For each $x\in D_0$ the nonzero residue $b-x$ has a unique
+representation $y-z$ with $y,z\in D_0$. Uniformly choose $x$ and
+write $X=x/v$, $Y=y/v$, $Z=z/v$, $B=b/v$. Interchanging $x,y$
+permutes the $k$ ordered triples, so $X,Y$ have the same law.
+Any fixed $z$ occurs at most twice because the modular unordered sum
+$x+y=b+z\bmod v$ is unique. The interval discrepancy of $X$ from
+uniform measure on $[0,1]$ is $O(k^{-1/2}\log v)=o(1)$: by the
+perfect difference identity its nonprincipal Fourier coefficients
+before normalization have modulus $\sqrt{k-1}$, and the normalized
+Fourier $\ell^1$ norm of an interval indicator is $O(\log v)$ by the
+geometric series bound. All errors below are uniform in $b$.
+
+It follows that $\mathbb E X=\mathbb E Y=1/2+o(1)$ and
+$\mathbb E Z\le3/4+o(1)$, by integrating
+$\mathbb P(Z>u)\le\min(1,2(1-u)+o(1))$.
+Let $P_-,P_0,P_+$ be the probabilities that
+$X+Y-Z-B$ equals $-1,0,1$, respectively. Then
+\[
+ P_+-P_-=\mathbb E(X+Y-Z-B)\ge1/4-B-o(1).
+\]
+
+Let $\alpha=P_-$, normalizing sums over any subfamily by the full $k$.
+On the minus triples, $1-Z=B-X-Y$. Each first summand occurs at most
+once, so the mass of these triples with $X\le s$ is at most $s+o(1)$.
+Integrating the lower tail bound $\alpha-s-o(1)$ for $X>s$ over
+$0\le s\le\alpha$ shows that their normalized sum of $X$ is at least
+$\alpha^2/2-o(1)$; the same holds for $Y$. Their mass with
+$1-Z\le s$ is at most $2s+o(1)$ by the multiplicity bound on $z$.
+Thus their normalized sum of $1-Z$ is at least $\alpha^2/4-o(1)$.
+The displayed relation between coordinates gives
+\[
+ \alpha^2/4-o(1)\le B\alpha-\alpha^2+o(1),\qquad
+ P_-\le4B/5+o(1).
+\]
+The second inequality is uniform, by solving the quadratic for
+$\alpha$. Reflecting all four coordinates $X,Y,Z,B$ across $1/2$
+reverses the sign of $X+Y-Z-B$, giving $P_+\le4(1-B)/5+o(1)$.
+Subtracting from one yields $P_0\ge1/5-o(1)$.
+
+An ordered triple counted by $P_0$ satisfies $x+y=z+b$ over the
+integers; one counted by $P_+$ satisfies $x+y=z+(v+b)$. If its
+corresponding outside point is included in $A$, at least one of
+$x,y,z$ must be discarded. A discarded element destroys at most four
+ordered triples, once in each summand position and at most twice as
+$z$. This proves both deletion bounds. Under the final hypotheses an
+occupied residue outside $D_0$ would give one of these contradictions,
+since an exterior point has $b/v\le1/8$. All points thus lie above
+the $k$ permitted residues, and at most one positive difference can
+be a multiple of $v$ in $[0,N-1]$ for large $v$. This gives $|A|\le k+1$.
+\end{proof}
+
+\begin{theorem}\label{singer-windows:thm:near-modular-overlap}
+Let $D\subseteq\Z/v\Z$ be any modular Sidon set with
+$k=|D|=(1+o(1))\sqrt v$ as $v\to\infty$, and let $D_0$ be its
+representatives in $[0,v-1]$. Write $t=v-1-k(k-1)$ for its number
+of missing nonzero modular differences. Fix $0<\eta<1/32$.
+If $v\le N\le9v/8$ and an integer Sidon set $A\subseteq[0,N-1]$
+satisfies $|D_0\setminus A|\le(1/32-\eta)k$, then for all
+sufficiently large members of the sequence,
+\[
+ |A|\le k+1+\frac{2t}{\eta^2 k}
+ \le\sqrt N+O_\eta\!\left(1+(\sqrt v-k)_+\right).
+\]
+In particular, if $(\sqrt v-k)_+=O_\varepsilon(v^\varepsilon)$
+for every $\varepsilon>0$, the conjectured upper error holds for
+all integer sets satisfying these overlap and length hypotheses.
+\end{theorem}
+
+\begin{proof}
+Write $\mathcal H$ for the missing residues. For each nonprincipal
+character, the difference identity gives
+$|\widehat{1_D}(\chi)|^2=k-1-\sum_{h\in\mathcal H}\chi(h)\le k+t$.
+Since $t=o(k^2)$, the Fourier coefficients of the normalized
+empirical measure on $D_0/v$ vanish asymptotically at each fixed
+nonzero frequency. The interval discrepancy tends to zero: apply
+the Erd\H os--Tur\'an discrepancy inequality with a fixed frequency
+cutoff, then let the cutoff tend to infinity.
+
+For a residue $b\notin D$ define $m_b=|(b-D)\cap\mathcal H|$.
+There are $k-m_b$ triples $(x,y,z)$ in the preceding proof.
+Continue to normalize all sums by $k$. The estimates
+$P_-\le4B/5+o(1)$ and $P_+\le4(1-B)/5+o(1)$ still hold,
+since they use only upper bounds on the mass of each interval.
+Consequently
+\begin{equation}\label{singer-windows:eq:middle-mass}
+ P_0\ge 1/5-m_b/k-o(1).
+\end{equation}
+Suppose $m_b\le\eta k$.
+For the exterior lift, the normalized sum of $X+Y$ is at least
+$1-2\eta-o(1)$ and that of $Z$ is still at most $3/4+o(1)$.
+As $B\le1/8$ for an exterior point, this gives at least
+$(1/8-2\eta-o(1))k$ exterior triples. In both cases dividing by
+four would violate the deletion hypothesis for large $v$.
+The estimates are uniform in $b$ by interval discrepancy.
+
+It remains to count residues with $m_b>\eta k$. If $t=0$ there are
+none. Otherwise let $\mathcal B$ be their set, $s=|\mathcal B|$,
+and let $n_h$ count how many translates $b-D$, $b\in\mathcal B$,
+contain a given $h\in\mathcal H$. Two distinct translates intersect
+in at most one point by the modular Sidon property. Thus
+\[
+ \frac{s^2\eta^2 k^2}{t}
+ \le \frac{(\sum_h n_h)^2}{t}
+ \le \sum_h n_h^2
+ \le sk+s(s-1).
+\]
+Because $t=o(k^2)$ this implies $s\le 2t/(\eta^2 k)$ for large $v$.
+Every point of $A$ lies above $D\cup\mathcal B$. The entire interval
+permits only one distinct positive multiple of $v$ as a difference,
+so at most one residue can have an extra representative.
+Finally $t/k=(\sqrt v-k)(1+\sqrt v/k)+1-1/k$, and
+$k(k-1)\le v-1$ gives $k\le\sqrt v+1$. This proves both bounds.
+\end{proof}
+
+\begin{corollary}\label{singer-windows:cor:ternary-overlap}
+Suppose $v\le N=(1+o(1))v$ and $D\subseteq\Z/v\Z$ is modular Sidon
+with $d=|D|\sim\sqrt v$. Let $A\subseteq[0,N-1]$ be integer Sidon of
+size $k\sim\sqrt N$. Suppose there is a subset $A_0\subseteq A$ of
+size $k-o(k)$ and an injection $\phi:A_0\to D$ that breaks $o(k^4)$
+ordered equalities of three-term sums. Then
+\[
+ |A|\le\sqrt N+O\bigl(1+(\sqrt v-d)_+\bigr).
+\]
+For perfect $D$ the stronger bound $|A|\le d+1$ holds eventually.
+\end{corollary}
+
+\begin{proof}
+The three-term rigidity theorem of the preceding research note applies
+to $A_0$, whose size is still asymptotic to $\sqrt N$. It gives an
+affine map $b+ag$ in $\Z/v\Z$ agreeing with $\phi$ except on $o(k)$
+points. If $g$ were a nonunit, its cyclic subgroup would have order
+at most $v/2$. The agreeing images of the injection are Sidon within
+one coset and would number at most $\sqrt{v/2}+1$, a contradiction.
+Apply the inverse affine automorphism to $D$. The transformed model
+contains the residues of $k-o(k)$ points of $A$. There are $o(k)$
+points in $A\cap[v,N-1]$: their distinct positive differences give a
+bound of $1+\sqrt{2(N-v)}$ when the interval is nonempty.
+Consequently $A$ contains $d-o(d)$ standard representatives of the
+transformed model. Theorem~\ref{singer-windows:thm:near-modular-overlap} with any fixed
+$0<\eta<1/32$ proves the bound, including its perfect case.
+\end{proof}
+
+\begin{corollary}\label{singer-windows:cor:deletion-multiple}
+For an arbitrary integer Sidon set $A\subset[0,N-1]$, let $r_N(A)$ be
+the fewest elements one must delete to obtain a Sidon set modulo $N$.
+Along every sequence with $u=|A|-\sqrt N\to\infty$,
+\[
+ \liminf \frac{r_N(A)}u\ \ge\ \frac54 .
+\]
+\end{corollary}
+
+\begin{proof}
+Write $r=r_N(A)$ and choose a largest modular Sidon subset
+$D_0\subseteq A$, of size $d=|A|-r$. The modular pair bound gives
+$r\ge u-1$. It suffices to consider subsequences with $r=O(u)$.
+The classical upper bound $u=O(N^{1/4})$ then implies
+$r=o(d)$ and $d\sim\sqrt N$. In particular the discrepancy
+estimate in the preceding theorem applies to $D_0$.
+
+For every $b\in A\setminus D_0$ there is no middle triple from
+$D_0$, since $A$ is integer Sidon. Thus \eqref{singer-windows:eq:middle-mass}
+gives $m_b\ge(1/5-o(1))d$ uniformly. Write
+$\mathcal B=A\setminus D_0$, and $t=N-1-d(d-1)$ for the size of
+the symmetric set $\mathcal H$. Let
+$U=(\mathcal B-D)\cap\mathcal H$ in $\Z/N\Z$.
+Distinct translates $b-D$ intersect in at most one point, so
+$|U|\ge(1/5-o(1))dr-\binom r2$. Also $|U\cap(-U)|\le2r^2$:
+each point in this intersection gives
+$b-x=y-b'$ with $b,b'\in\mathcal B$ and $x,y\in D$.
+Given $b,b'$, the modular sum $x+y=b+b'$ has at most two ordered
+representations in $D$. Since $U\cup(-U)\subseteq\mathcal H$, this gives
+$t\ge(2/5-o(1))dr-O(r^2)$. On the other hand
+$t=2d(r-u)+(r-u)^2+d-1$. Divide by $dr$ and use
+$r\to\infty$, $r=o(d)$ and $u\le r+1$ to obtain
+$2(1-u/r)\ge2/5-o(1)$ and hence the stated ratio.
+\end{proof}
+
+\section{Cuts and gaps of cyclic perfect difference sets}
+
+Let $k\ge3$ and $v=k^2-k+1$. Take $D\subset\Z/v\Z$ such that every
+nonzero residue occurs exactly once as an ordered difference in $D-D$.
+Then $|D|=k$. Every unit multiple and translate of $D$ has the same
+property. All estimates below apply to each of these images. For $k=q+1$
+with $q$ a prime power, Singer's construction gives such a set
+\cite{cuts:singer-cut}. Write $X_L(t)=|D\cap(t+[0,L-1])|$ for $1\le L\le v$,
+and $X_0(t)=0$. Unwrap each interval at its left endpoint. Its points
+then form a Sidon set in an interval of $L$ consecutive integers,
+since equality of two positive differences implies equality modulo $v$.
+
+\subsection{Which cuts can give a positive excess?}
+
+Delete an interval of $H$ consecutive residues containing $r$ points.
+The remaining interval has length $N=v-H$ and contains $k-r$ points.
+For $N\ge1$ the exact excess is
+\[
+ k-r-\sqrt N
+ =\frac{H-2kr+r^2+k-1}{k-r+\sqrt N}.
+\]
+In particular, when $H=o(v)$ and $H/k\to\infty$, a positive excess
+requires $r\le(1/2+o(1))H/k$. Indeed
+$r<k-\sqrt{v-H}=(H+k-1)/(k+\sqrt{v-H})$.
+The mean number removed by a uniformly translated cut is $kH/v$.
+
+\begin{theorem}\label{cuts:thm:range}
+If $1024k\le N\le v-32k^{3/2}$, then $X_N(t)\le\sqrt N$ for every $t$.
+\end{theorem}
+
+\begin{proof}
+Write $G=\Z/v\Z$. With the unnormalized Fourier transform, the
+difference hypothesis gives $|\widehat{1_D}(\xi)|=\sqrt{k-1}$ at
+each nonzero frequency: the transform of $1_D*1_{-D}$ there is $k-1$.
+For intervals $U,V$ of lengths $u,m$, respectively, take
+$f=1_U*1_V/m$. Fourier inversion and Cauchy--Schwarz give
+\[
+ \left|\sum_{x\in D}f(x)-ku/v\right|
+ \le \frac{\sqrt{k-1}}{vm}
+       \sum_{\xi\in G}|\widehat{1_U}(\xi)\widehat{1_V}(\xi)|
+ \le \sqrt{k-1}\sqrt{u/m}.
+\]
+For $N\le v/2$ set $m=\lceil N/16\rceil$ and $u=N+m-1$.
+The interval convolution has a plateau of length $u-m+1=N$ on which
+$f=1$ and is nonnegative elsewhere. Translate this plateau to the given
+arc. The mean term is at most
+$(17/16)(3/\sqrt{14})\sqrt N$, since $k/\sqrt v\le3/\sqrt7$ for $k\ge3$.
+The error is at most $\sqrt{17k}\le(\sqrt{17}/32)\sqrt N$.
+The two coefficients sum to less than one.
+
+For $N\ge v/2$ put $H=v-N$, $m=\lceil H/4\rceil$ and $u=H-m+1$.
+Here $0\le f\le1$ and the support can be placed inside the deleted
+arc. Thus $r\ge 3H/(4k)-2\sqrt k$, since $u\ge3H/4$, $u/m\le4$
+and $v\le k^2$. On the other hand,
+\[
+ k-\sqrt{v-H}=\frac{H+k-1}{k+\sqrt{v-H}}
+ \le \frac{H/k+1}{1+\sqrt{7/18}} < 0.62(H/k+1).
+\]
+For $H\ge32k^{3/2}$ this is at most $3H/(4k)-2\sqrt k$.
+\end{proof}
+
+\subsection{A conditional higher-moment criterion}
+
+\begin{proposition}\label{cuts:prop:mom}
+Fix a real $p>2$. Suppose a family of such sets, with $k$ unbounded,
+satisfies for all its members and all integers $1\le L\le v/2$
+\[
+ \frac1v\sum_{t\in\Z/v\Z}|X_L(t)-kL/v|^{2p}
+       \le C_p(1+L/k)^p.
+ \tag{1}
+\]
+Uniformly for every $1\le N\le v$ and $t$, one has
+$X_N(t)-\sqrt N\ll_{p,C_p}k^{2/p}$.
+\end{proposition}
+
+\begin{proof}
+Every individual deviation on the left of (1) is bounded in absolute
+value by $B=C_p^{1/(2p)}k^{1/p}\sqrt{1+L/k}$.
+If $N=L\le v/2$, then
+$kN/v\le(3/\sqrt{14})\sqrt N$, where $3/\sqrt{14}<1$.
+The part of $B$ proportional to $\sqrt N$ has coefficient at most
+$C_p^{1/(2p)}k^{1/p-1/2}$, which tends to zero. This proves the
+stronger $O_{p,C_p}(k^{1/p})$ bound in this range.
+
+For $N>v/2$ take $L=v-N$ and put $x=L/k$. The complementary arc has
+at least $kL/v-B$ points (also valid at $L=0$). Since $kL/v\ge x$,
+\[
+ X_N(t)-\sqrt N\le 0.62-0.38 x+
+ C_p^{1/(2p)}k^{1/p}(1+\sqrt{x}).
+\]
+Maximizing the quadratic in $\sqrt{x}$ gives the asserted bound.
+\end{proof}
+
+If (1) holds at every fixed $p>2$, the positive excess of all cuts
+is $O_\epsilon(k^\epsilon)$ for every $\epsilon>0$. For a family
+with $N\ge k^\delta$ for a fixed $\delta>0$, this also gives
+$O_\epsilon(N^\epsilon)$ by changing the choice of $p$.
+For cuts with $N=k^{o(1)}$ the latter conclusion would require
+additional control at the scale $N$. The all-orders estimate (1)
+is a hypothesis. The exact second moment alone is insensitive to
+substantial changes in gap lengths. For example, $\{0,1,3,9\}$ and
+its double $\{0,2,5,6\}$ in $\Z/13\Z$ have identical difference
+counts at every residue, while their largest cyclic steps are 6 and 7.
+
+
+\subsection{A strict lower bound for the largest step}
+
+The relation between large cyclic gaps and a positive constant excess for
+Sidon sets has been discussed, for example, by Banakh and Lucia
+\cite{cuts:mo}. Cilleruelo \cite{cuts:cil} studies gaps of dense Sidon sets.
+For increasing real sequences with mean gap one and Poisson pair
+correlations, Altman and Chase \cite[Theorem~1]{cuts:ac} proved a lower
+bound strictly above $3/2+10^{-9}$ on the limsup of consecutive gaps.
+We give a direct finite-rank argument for the qualitative strict
+inequality, then transfer their explicit bound.
+
+\begin{theorem}\label{cuts:thm:gap}
+There exist absolute $\eta>0$ and $k_0$ such that the largest cyclic
+step $G(D)$ between consecutive points of every cyclic perfect
+difference set with $k\ge k_0$ satisfies $G(D)\ge(3/2+\eta)k$.
+\end{theorem}
+
+\begin{proof}
+Order the integer representatives $a_0<\cdots<a_{k-1}$ and extend by
+$a_{j+k}=a_j+v$. All the $k$ steps are distinct positive integers
+with sum $v$, so
+$G(D)\ge v/k+(k-1)/2=(3/2)k-3/2+1/k$.
+If the theorem fails, there is a sequence with $k\to\infty$ and
+$G(D)/k\to3/2$. Take a uniform random index $i$ modulo $k$.
+The vector of seven consecutive steps starting at $a_i$, divided
+by $k$, is bounded. Pass to a subsequence on which its law converges
+weakly, and write the limit vector as $(g_1,\ldots,g_7)$.
+
+Let $\nu_h$ be the law of $S_h=g_1+\cdots+g_h$ for $1\le h\le7$.
+By cyclic stationarity this is also the law of a sum of $h$
+consecutive coordinates at any admissible starting position.
+Boundedness and $\E[(a_{i+h}-a_i)/k]=hv/k^2$ give $\E S_h=h$.
+The sum of the measures $\nu_1+\cdots+\nu_7$ is dominated by
+Lebesgue measure. Indeed, the integer spans
+$a_{i+h}-a_i$ for these ranks and all $i$ are distinct when $k>7$.
+For any nonnegative continuous compactly supported test function
+$f$, the sum of the seven finite expectations is at most
+$k^{-1}\sum_{j\in\Z}f(j/k)$, which tends to $\int f$.
+
+The measure $\nu_1$ has density at most one, support in $[0,3/2]$,
+and mean one. This is the maximal possible mean: the unique maximizing
+measure is uniform on $[1/2,3/2]$, by placing all mass as far to
+the right as the density cap permits. Inductively, suppose
+$S_{h-1}$ is uniform on $[h-3/2,h-1/2]$. Since $g_h\ge1/2$
+almost surely, $S_h\ge h-1$. The preceding law saturates the
+density budget on $[h-1,h-1/2]$, so $S_h\ge h-1/2$ almost surely.
+The least mean of a probability density bounded by one on this
+half-line is $h$, attained uniquely by the uniform law on
+$[h-1/2,h+1/2]$. This determines all seven laws.
+
+Put $Y_0=0$, $Y_j=S_j-j$ and $t=3\pi$. For $0\le a<b\le7$,
+$Y_b-Y_a$ is uniform on $[-1/2,1/2]$. Hence
+\[
+ 0\le\E\left|\sum_{j=0}^7 e^{itY_j}\right|^2
+ =8+56\int_{-1/2}^{1/2}\cos(3\pi u)\,du
+ =8-\frac{112}{3\pi}<0.
+\]
+The contradiction proves the uniform strict improvement.
+\end{proof}
+
+\begin{proposition}[Integer rulers]
+There exist $\delta,\eta>0$ and $k_0$ such that every integer Sidon set
+$a_0<\cdots<a_{k-1}$ with $k\ge k_0$ and
+$|\diam(A)/k^2-1|\le\delta$ has an internal step at least
+$(3/2+\eta)k$.
+\end{proposition}
+
+\begin{proof}
+Failure gives a sequence for which $\diam(A)/k^2\to1$ and the maximum
+step $G$ satisfies $G/k\le3/2+o(1)$. Choose the starting index uniformly
+from $0,\ldots,k-8$. Every fixed rank $h\le7$ still has limiting
+normalized mean $h$: the sum of its spans is $h\diam(A)+O(G)$ because
+all but a bounded number of boundary steps occur exactly $h$ times.
+Shifting the starting index by at most seven changes each empirical law
+by $O(1/k)$ in total variation. In the limit, shifted sums of equal
+rank therefore have the same law. The positive integer differences
+are all distinct across the seven ranks, giving the same domination
+by Lebesgue measure. The density saturation argument and final
+nonnegative square in Theorem~\ref{cuts:thm:gap} now give the contradiction.
+\end{proof}
+
+\begin{proposition}[Transfer of Altman--Chase]\label{cuts:prop:ac}
+Along any sequence of cyclic perfect difference sets with $k\to\infty$,
+$\liminf G(D)/k>3/2+10^{-9}$.
+\end{proposition}
+
+\begin{proof}
+If the bound fails, take a subsequence $D_j$ with increasing sizes $k_j$
+on which $G(D_j)/k_j$ tends to a finite $c\le3/2+10^{-9}$.
+Divide each cyclic step by $k_j$ and denote the resulting word of
+$k_j$ positive steps by $W_j$. Its period length on the real line is
+$P_j=v_j/k_j\to\infty$ and its mean step is $v_j/k_j^2\to1$.
+
+For any fixed bounded interval $I\subset[0,\infty)$ and
+$P_j>\sup I$, the number of positive differences in $I$ starting at
+one of the $k_j$ points of a period of the infinite periodic extension
+is exactly $\#\{d\in\mathbb Z_{>0}:d/k_j\in I\}$. This follows from
+the perfect difference property at every $0<d<v_j$.
+Dividing by $k_j$ yields $|I|+O(1/k_j)$.
+
+Concatenate finite blocks of repeated copies of the words $W_j$. Given
+the full list of sizes, choose repetitions at stage $j-1$ so that the
+number $n_j$ of preceding steps at entry to stage $j$ satisfies
+$n_j\ge j\sum_{i\le j} k_i^2$ for $j\ge2$. Increasing partial sums
+of the concatenated steps form an infinite sequence of real numbers.
+For a prefix ending at stage $j$, compare the pair count to the sum of
+the periodic counts over its complete periods. For all sufficiently
+late stages a pair at distance in $I$ meets at most one junction and
+its endpoints are within one period of the junction on each side.
+The error there is $O((k_i+k_{i+1})^2)$, including the periodic pairs
+displaced by that junction. The final incomplete period and its two
+boundary pieces cost $O(k_j^2)$. Early stages contribute a fixed
+error depending on $I$. The total error divided by the prefix length
+is therefore $o(1)$. The mean error $O(1/k_i)$ from complete periods
+also tends to zero upon averaging, since the number of terms from any
+fixed set of initial stages is finite.
+This proves Poisson pair correlations on positive distances; reflection
+gives the negative distances as well. The same complete-period average
+proves mean gap one, with at most $k_j$ unfinished steps of uniformly
+bounded size. The limsup of gaps equals $c$, contrary to the theorem
+of Altman and Chase.
+\end{proof}
+
+With $N=v-G(D)+1$ the complementary closed arc gives $k$ points in
+$[1,N]$. Along Singer parameters $k\to\infty$, Theorem~\ref{cuts:thm:gap}
+therefore gives a subsequence with
+$k-\sqrt N\ge 5/4+\eta/2-o(1)$, since
+$k^2-N=k+G(D)-2$ and $k+\sqrt N\le2k$.
+The lower bound here has constant order.
+Independently of the gap size, adding a second integer representative
+of one residue at distance $v$ gives $k+1$ marks on $v+1$ sites,
+with positive excess tending to $3/2$ along Singer parameters.
+
+\section{Short windows of the classical finite-field sets}
+
+Let $q=p^e$ be a prime power and $v=q^2+q+1$.
+A classical Singer set consists of the exponents $n\pmod v$ for which
+$\operatorname{Tr}_{\F_{q^3}/\F_q}(\beta\theta^n)=0$, where
+$\beta\ne0$ and $\theta$ generates $\F_{q^3}^*/\F_q^*$. Replacing
+$\theta$ by a generator power and absorbing a shift into $\beta$ includes
+every unit dilation and translation. Write $W_q(N)$ for the maximum number
+of points in an interval of $N$ consecutive residues, over all these
+choices. Cutting such an interval produces an integer Sidon set.
+We bound the size supplied by Singer, Bose--Chowla and Ruzsa sets when
+$N$ is small compared to the field parameter.
+
+\subsection{Putting a pattern on a curve}
+
+Dividing the trace equation by $-\beta\theta^n$ gives
+\[
+ a x^n+b y^n=1,\qquad x=\theta^{q-1},\quad y=x^{q+1},
+ \qquad ab\ne0 .
+\]
+All of $x,y,x/y$ have order $v$. Indeed, the map
+$u\mapsto u^{q-1}$ on $\F_{q^3}^*$ has kernel $\F_q^*$ and
+$\gcd(q,v)=\gcd(q+1,v)=1$. Moreover
+$[\F_p(x):\F_p]=3e$: this degree divides $3e$, and any proper
+divisor is at most $3e/2$, whereas the order $v$ is greater than
+$p^{2e}$.
+
+\begin{lemma}\label{short-windows:lem:curve}
+Suppose $1\le N<v$, $3e>4N^2$, and a window contains at least three
+points. Subtract its first occupied exponent from the occupied indices,
+giving $0,d,n,\dots$ in $[0,N-1]$ with $0<d<n$. There is an absolutely
+irreducible plane curve over $\overline{\F}_p$ through $(x,y)$ on
+which, in the function field, every such index $j$ satisfies
+\[
+ A X^j+B Y^j=1,\qquad
+ A=\frac{1-Y^d}{X^d-Y^d},\quad B=\frac{X^d-1}{X^d-Y^d}.
+\]
+Here $A,B,X,Y$ are nonzero and $(X,Y)$ has infinite order.
+\end{lemma}
+
+\begin{proof}
+The shift changes only the two coefficients. Their values are
+determined by the equations at $0,d$ because $x^d,y^d$ are distinct
+and neither is one. For every remaining index $j$ the polynomial
+\[
+ F_j=(1-Y^d)X^j+(X^d-1)Y^j-(X^d-Y^d)
+\]
+vanishes at $(x,y)$. It is nonzero since $j>d>0$, and has degree
+at most $2N$. The isolated common zeros of this family over
+$\overline{\F}_p$ number at most $(2N)^2$. For this form of the plane
+B\'ezout bound, divide out the greatest common divisor of the family,
+and take two linear combinations of the quotients with no shared
+irreducible factor. These exist over the infinite algebraic closure:
+after choosing a nonzero combination, its finitely many factors
+exclude only finitely many proper linear subspaces of coefficients.
+A nonzero constant quotient gives no residual zeros.
+Every isolated common zero lies in the residual intersection. The isolated
+set is stable under the $p$-power map, while the orbit of $(x,y)$ has
+size $3e$. Hence this point is on a common curve. The denominators and
+numerators in the displayed formulas are nonzero at this point and thus
+in the function field. At least one coordinate is nonconstant on the
+curve, so $(X,Y)$ has infinite order.
+\end{proof}
+
+\begin{proposition}\label{short-windows:prop:kp}
+Under $3e>4N^2$,
+\[
+ W_q(N)\le 1+31\cdot19^2(2+\log_p N).
+\]
+\end{proposition}
+\begin{proof}
+On the curve of Lemma~\ref{short-windows:lem:curve} put $U=(X,Y)$ and $V=(A,B)$.
+The group $\Gamma=\langle U,V\rangle$ has rank at most two.
+By Koymans and Pagano's Theorem~2, at most $31\cdot19^2$ solutions of
+$z_1+z_2=1$ in $\Gamma$ lie outside $\Gamma^p$.
+Every nontorsion solution is a $p^j$-th power of one of those
+solutions: iterate $p$-th roots within $\Gamma$, which preserve the
+unit equation by Frobenius and terminate in the free abelian quotient.
+As $U$ has infinite order, a homomorphism
+$\ell:\Gamma\to\Z$ can be chosen with $\ell(U)\ne0$. At most one
+$VU^n$ is torsion. For a fixed initial solution $w$, the indices of its
+powers among $VU^n$ satisfy
+$\ell(V)+n\ell(U)=p^j\ell(w)$. If $\ell(w)=0$, this permits at most
+one $n$. Otherwise $n=c+c'p^j$. For ordered exponents
+$j_1<\cdots<j_t$, the first two distinct integer indices give
+$|c'|p^{j_2}\ge1$; the span of the remaining indices is at least
+$p^{t-2}-1$. An interval of length $N$ therefore meets this family at
+most $2+\log_p N$ times. Windows with at most two points already
+satisfy the asserted estimate. See
+\href{https://arxiv.org/abs/1610.08377}{Koymans and Pagano}.
+\end{proof}
+
+\subsection{Residue classes in short Singer windows}
+
+Write $q=p^e$ and $v=q^2+q+1$. A window of length $N$ consists of
+$N$ consecutive integers. We count positions in any translate or unit
+dilate of the Singer set of order $q$.
+
+\begin{lemma}\label{short-windows:lem:rainbow-triple}
+If $3e>4N^2$, a window contains at most one three-element subset whose
+positions are pairwise distinct modulo $p$.
+\end{lemma}
+
+\begin{proof}
+Let $\theta$ be the projective generator in the trace description,
+$x=\theta^{q-1}$ and $y=x^{q+1}$. Each of $x,y,x/y$ has order $v$,
+and $x$ has degree $3e$ over $\F_p$: it lies in $\F_{p^{3e}}$ and its
+order exceeds $p^{3e/2}$. The hypothesis ensures $v>N$.
+For any three marked positions $u,u+B,u+A$, where $0<B<A<N$,
+the three rows $(x^i,y^i,1)$ for $i=0,B,A$ are linearly dependent.
+Indeed shifting the trace equation to $u$ gives coefficients $a,b\ne0$
+such that $a x^i+b y^i=1$ at those three indices.
+
+Put $g=\gcd(A,B)$ and form the polynomial
+\[
+ T_{A,B}(X,Y,Z)=
+ \frac{\det\!\begin{pmatrix}X^A&Y^A&Z^A\\X^B&Y^B&Z^B\\1&1&1\end{pmatrix}}
+ {(X^g-Y^g)(Z^g-X^g)(Z^g-Y^g)}.
+\]
+For $p\nmid AB(A-B)$, the factorization proved by
+\href{https://arxiv.org/pdf/0903.3192}{Monge, proof of Proposition~4.1,
+Sections~4.2--4.5}, makes this quotient absolutely irreducible unless
+$A=2B$, when it is constant. At $(x,y,1)$ its denominator is nonzero
+by the three order conditions, so every triple with distinct residues
+gives a nonconstant $T_{A,B}(X,Y,1)$ vanishing at $(x,y)$.
+Dehomogenization preserves its irreducibility since $Z$ does not divide
+the homogeneous polynomial.
+
+The common point of two such plane curves brings along its $3e$
+distinct Frobenius conjugates. Their degrees are at most $2N$, so
+B\'ezout's theorem forces their defining polynomials to be associates.
+We show that an associate determines $A,B$. The degree in $X$ is
+$A-2g$, and the total degree is $A+B-3g$. For the latter assertion,
+the homogeneous quotient is nonzero at $Z=0$ as a polynomial in
+$X,Y$, since both the numerator and the denominator are nonzero there.
+All exponent coordinates in the dehomogenized quotient are multiples
+of $g$, by substituting $(X^g,Y^g,1)$ in $T_{A/g,B/g}$.
+If $B>g$, the coefficient of the highest power of $X$ is, up to sign,
+$(Y^B-1)/(Y^g-1)$, with consecutive exponents spaced by $g$.
+If $A-B>g$, the specialization at $Y=0$ is, up to sign,
+$X^{B-g}(X^{A-B}-1)/(X^g-1)$ and exhibits the same spacing.
+At least one case holds for a nonconstant quotient. Thus $g$ is the
+greatest common divisor of the nonzero differences between exponent
+coordinates in the same variable across all pairs of monomials.
+The two degrees now determine $A$ and $B$.
+
+Consequently the two triples are translates of $\{0,B,A\}$.
+Two distinct translates would repeat the nonzero difference $B$ in
+the Singer set, contradicting its unique-difference property. As the
+window has length below $v$, equality of their first positions modulo
+$v$ also gives equality as integers.
+\end{proof}
+
+\begin{theorem}\label{short-windows:thm:frobenius-pattern}
+If $3e>4N^2$, every length-$N$ window of an affine Singer set contains
+at most $2+\lceil\log_p N\rceil$ points, and at most
+$1+\lceil\log_2 N\rceil$ in characteristic two.
+If $N\le p$ the bound is three in every characteristic.
+\end{theorem}
+
+\begin{proof}
+In a window containing at least three marks, shift the first to zero
+and apply Lemma~\ref{short-windows:lem:curve}. On the resulting irreducible curve
+over $k=\overline{\F}_p$, write $X,Y$ for the coordinate functions and
+$K=k(X,Y)$ for its function field. The identities
+$aX^n+bY^n=1$ hold for all shifted marks, with $a,b,X,Y\in K^*$.
+Indeed $a,b$ are obtained using the marks $0,d$ by division by
+$X^d-Y^d$, and their numerators and denominator are all nonzero at
+the original finite-field point of the curve.
+
+Choose a separating transcendence element $t$ of $K/k$. The derivation
+$D=d/dt$ of $k(t)$ extends to $K$, since $K/k(t)$ is finite separable.
+At least one of $DX,DY$ is nonzero: otherwise $D$ would kill the
+generators of $K/k$ and hence also $t$. Write $L(f)=Df/f$ for $f\in K^*$.
+At every mark $n\equiv r\pmod p$, differentiation gives
+\[
+ (L(a)+r L(X))aX^n+(L(b)+r L(Y))bY^n=0.
+\]
+Two marks in one class give distinct pairs $(aX^n,bY^n)$, since a
+nonconstant coordinate cannot be a root of unity. Both pairs have
+coordinate sum one, so they are linearly
+independent. A residue $r$ occurring twice must therefore satisfy
+\[
+ L(a)+rL(X)=L(b)+rL(Y)=0.
+\]
+At least one of $L(X),L(Y)$ is nonzero, so at most one $r$ qualifies.
+
+By Lemma~\ref{short-windows:lem:rainbow-triple}, if three residue classes occur
+then each contains just one mark and no fourth class occurs. Otherwise
+there are at most two classes. In a window with at least four marks,
+all but at most one therefore belong to a single class $r$.
+The same conclusion holds in characteristic two already for three
+marks by the preceding derivative argument.
+
+The positions $i=r+pj$ in the chosen class give a new window in $j$
+of length at most $\lceil N/p\rceil$. Its trace description replaces
+$\theta$ by $\theta^p$ and multiplies the trace coefficient by
+$\theta^r$. Since $p\nmid v$, this is again an affine Singer set of
+the same order. The degree hypothesis remains valid at every step.
+With $h=\lceil\log_p N\rceil$, at most $h$ steps reduce a window to
+length one. For general $p$ an earlier terminal window of at most
+three marks contributes at most $(h-1)+3$; in characteristic two a
+terminal window of at most two contributes at most $(h-1)+2$.
+If all $h$ steps are taken, the bound is $h+1$ in either case.
+For $N\le p$ every position has a different residue, so the three-point
+bound follows from Lemma~\ref{short-windows:lem:rainbow-triple}.
+\end{proof}
+
+\begin{proposition}\label{short-windows:prop:frobenius-lower}
+For each prime power $q=p^e\ne4$, some affine Singer set has at least
+$1+\lfloor\log_p N\rfloor$ marks in $[1,N]$ for every $1\le N\le v$.
+For $p=2$, $N=2^j$ and $3e>4N^2$, its $j+1$ marks attain the upper
+bound in Theorem~\ref{short-windows:thm:frobenius-pattern}.
+For $4\le N\le p$ with $3e>4N^2$, the maximum over these affine sets
+and their windows is exactly three.
+\end{proposition}
+
+\begin{proof}
+\href{https://doi.org/10.1016/0012-365X(90)90215-4}{Cohen's
+prescribed-trace theorem} supplies an element $\theta$ of order
+$q^3-1$ in $\F_{q^3}$ with trace zero over $\F_q$ for every $q\ne4$.
+Its projective class generates the cyclic group of order $v$. The
+trace of $\theta^{p^j}$ equals the $p^j$-th power of its trace, so the
+Singer set with this generator and trace coefficient one contains
+every power of $p$ in $[1,N]$. The count follows. The powers-of-two
+example also appears in the
+\href{https://itsdavis.com/solved-conjectures/docs/erdos-kruckeberg-research/}{research
+note on the Erd\H{o}s--Kr\"uckeberg conjecture}.
+
+For the final assertion, the trace-zero primitive $\theta$ has cubic
+minimal polynomial with zero quadratic coefficient. Consequently
+$1,\theta,\theta^3$ lie in the two-dimensional space spanned by
+$1,\theta$. Choose a nonzero trace coefficient annihilating this
+space, using nondegeneracy of the trace pairing. The marks $0,1,3$
+then lie together in a length-four window, giving the lower bound of
+three. Theorem~\ref{short-windows:thm:frobenius-pattern} gives the matching upper
+bound.
+\end{proof}
+
+The existence for sufficiently large $q$ also has a character proof.
+Let $D\subseteq\Z/v\Z$ be the trace-zero Singer set in the exponent
+coordinate of a fixed projective generator, and let $U$ count its
+unit exponents. The primitive-element indicator in a cyclic group gives
+\[
+ U=\frac{\varphi(v)}v\sum_{d\mid v}\frac{\mu(d)}{\varphi(d)}
+       \sum_{\mathrm{ord}(\chi)=d}\ \sum_{i\in D}\chi(i)
+ \ \ge\ \frac{\varphi(v)}v
+       \bigl(q+1-(2^{\omega(v)}-1)\sqrt q\bigr).
+\]
+Indeed the squared modulus of each nonprincipal character sum equals
+$|D|+\sum_{h\ne0}\chi(h)=q$. There are $\varphi(d)$ characters of
+order $d$ and $2^{\omega(v)}-1$ nontrivial squarefree divisors.
+Since $2^{\omega(v)}=v^{o(1)}$, this lower bound is positive for
+sufficiently large $q$.
+
+\subsection{Short windows in large characteristic}
+
+\begin{theorem}\label{short-windows:thm:large-characteristic-window}
+Let $K$ be a field of prime characteristic $p$. Suppose that
+$x,y,x/y\in K^*$ have multiplicative orders greater than $N\ge2$,
+and that $a,b\in K^*$. If $\log p>12000 N^2$, then any interval of
+$N$ consecutive integers contains at most $61$ solutions of
+$a x^n+b y^n=1$.
+\end{theorem}
+
+\begin{proof}
+If such a window contains $62$ solutions, shift by the smallest one,
+absorbing its powers into the coefficients. Choose a set $S$ of $62$
+shifted exponents in $[0,N-1]$ containing $0$. Write its three smallest
+members in increasing order as $0,d,s$.
+For $n\in S\setminus\{0,d\}$ put
+\[
+ F_n=(1-Y^d)X^n+(X^d-1)Y^n-(X^d-Y^d)\in\mathbb Z[X,Y].
+\]
+At $(x,y)$ these polynomials vanish because the coefficients of the
+shifted equation are $(1-y^d)/(x^d-y^d)$ and
+$(x^d-1)/(x^d-y^d)$. Define
+\[
+ g=XY(X^d-1)(Y^d-1)(X^d-Y^d)(X^s-1)(X^{s-d}-1).
+\]
+Our order assumptions imply $g(x,y)\ne0$.
+
+Over $\mathbb C$, the polynomial $g$ vanishes on the common zeros of all
+$F_n$. Otherwise, evaluating at a common zero $(z,w)$ with $g(z,w)\ne0$
+would yield nonzero $\lambda,\mu$ satisfying
+$\lambda z^n+\mu w^n=1$ for each $n\in S$. When at least one of $z,w$
+has infinite order, the bound is $61$ by
+\href{https://webspace.science.uu.nl/~beuke106/s-units.pdf}{Beukers and
+Schlickewei, Theorem~1.2}. When $z,w$ are roots of unity, each
+$\lambda z^n$ belongs to the intersection of the circles with centres
+$0,1$ and radii $|\lambda|,|\mu|$, respectively. There are at most two
+such complex numbers. But the factors of $g$ make $1,z^d,z^s$ pairwise
+distinct.
+
+To control the exceptional primes, let $\mathcal A$ be the union of the
+supports of the $60$ polynomials $F_n$ and of $g$, together with
+$(0,0),(1,0),(0,1)$. Each $F_n$ has at most six monomials with sum of
+absolute coefficients at most six. For $g$, both bounds are at most $32$
+by its five binomial factors. Thus $|\mathcal A|\le395$, and every
+monomial involved has degree at most $5N$, since
+$\deg g=2+2d+2s\le5N$.
+
+The map $(X,Y)\mapsto (X^i Y^j)_{(i,j)\in\mathcal A\setminus\{(0,0)\}}$
+identifies the affine plane with a closed monomial graph $V$ in
+$\mathbb A^m$, $m\le394$: two of its coordinates are $X,Y$ themselves.
+Its degree is at most $(5N)^2$, by pulling back two general affine
+hyperplanes and applying B\'ezout in the plane. Its canonical height
+in the sense of D'Andrea, Krick and Sombra is zero. Indeed its
+projective closure is a toric variety fixed by each coordinatewise power
+map, and canonical height scales by the power on an invariant variety
+(equivalently, its torsion points are Zariski dense).
+
+On $V$, all $F_n$ and $g$ are restrictions of integral affine linear
+forms of logarithmic heights at most $\log 6$ and $\log32$, respectively.
+Apply the \href{https://doi.org/10.24033/asens.2196}{arithmetic strong
+Nullstellensatz of D'Andrea, Krick and Sombra, Theorem~0.2}, with
+dimension $r=2$, $60$ input equations, and all degrees equal to one.
+It gives $\alpha\in\mathbb Z\setminus\{0\}$, an integer $\mu\ge1$ and
+integral polynomials $H_n$ such that, after substitution of the monomial
+coordinates, $\alpha g^\mu=\sum_n H_n F_n$ identically in
+$\mathbb Z[X,Y]$. The theorem gives
+\[
+ \log|\alpha|
+ \le 2(5N)^2
+ \left(\tfrac32\log32+3\log6+29\log400+9\log58\right)
+ <12000N^2 .
+\]
+Reducing at $(x,y)$ shows that $p\mid\alpha$, contradicting the
+assumed bound on $p$.
+\end{proof}
+
+\subsubsection{A bound in terms of the residue field}
+
+\begin{lemma}\label{short-windows:lem:vertical-point-window}
+Let $P$ be a closed point of $\mathbb A^2_{\mathbb F_p}$, with residue
+degree $f$. Suppose that $P$ is a common zero of polynomials
+$F_i\in\mathbb Z[X,Y]$ of degree at most $D\ge1$ and sum of absolute
+coefficients at most $L\ge1$. Let $g\in\mathbb Z[X,Y]$ satisfy
+$g(P)\ne0$ and vanish at every complex common zero. If $P$ is isolated
+in the common zero locus in characteristic $p$, then
+\[
+ f\log p\le3D^2\log L .
+\]
+Without the isolation assumption one still has $\log p\le3D^2\log L$.
+\end{lemma}
+
+\begin{proof}
+Homogenize each $F_i$ to its own degree in $\mathbb P^2_{\mathbb Z}$.
+For an integral projective arithmetic subvariety $Z$ write $h_T(Z)$ for
+its height under the usual integral model of $\mathcal O(1)$ and the
+smooth semipositive metric with denominator
+$(\sum_{j=0}^2|z_j|^{2T})^{1/(2T)}$ in complex homogeneous coordinates,
+where $T\ge1$ is an integer.
+For vertical $Z$ in characteristic $\ell$, this height is
+$\deg_{\mathbb F_\ell}(Z)\log\ell$.
+For a homogeneous integral form $F$ of degree $d$ and coefficient sum in
+absolute value at most $L$, the arithmetic section formula gives
+\[
+ h_T(\operatorname{div}(F|_Z))
+ \le d\,h_T(Z)+\deg(Z_{\mathbb Q})\log L
+\]
+if $F$ does not vanish identically on $Z$. The divisor on the left
+includes its vertical components. Indeed the archimedean term added
+to $d\,h_T(Z)$ is the integral of $\log\|F\|_T$, bounded above by
+$\log L$ times the degree. For a vertical $Z$ the displayed formula
+is the geometric degree formula with $\deg(Z_{\mathbb Q})=0$.
+See \href{https://doi.org/10.4064/aa-73-3-215-248}{Evertse, Lemma~6,
+equations (3.4)--(3.5)} for the section formula and the vertical terms.
+
+Each effective cycle has nonnegative height under this metric. For
+horizontal cycles this follows by induction, intersecting an integral
+component with a coordinate section which does not vanish identically:
+its sup norm is at most one, and the induction ends at vertical
+closed points. The coordinatewise $T$th power map is finite of degree
+$T^2$, and its pullback of the Fubini--Study metric on $\mathcal O(1)$
+is the $T$th tensor power of the metric just used. The projection formula
+therefore gives $h_T(\mathbb P^2_{\mathbb Z})
+=h_{\rm FS}(\mathbb P^2_{\mathbb Z})/T$.
+
+Starting with $Z=\mathbb P^2_{\mathbb Z}$, choose an $F_i$ which does not
+vanish identically on $Z$, intersect, and retain one irreducible
+component containing $P$. Such a choice is always possible on a
+horizontal component through $P$: its generic fibre meets the affine
+open $g\ne0$ because the entire component is irreducible and contains
+$P$ in that open. A horizontal component on which all $F_i$ vanish
+would therefore give a complex common zero with $g\ne0$.
+If $P$ is isolated in its fibre, the choice is likewise possible on
+every positive-dimensional vertical component through $P$.
+We arrive at $P$ in three cuts. Without isolation, stop at the first
+vertical component encountered, which takes at most three cuts.
+
+After $j$ cuts the generic degree is at most $D^j$ by geometric
+B\'ezout. All summands in each divisor have nonnegative heights,
+so the height of the retained component is at most
+\[
+ D^j h_{\rm FS}(\mathbb P^2_{\mathbb Z})/T+jD^{j-1}\log L .
+\]
+Every vertical component through $P$ has height at least $\log p$,
+and $h_T(P)=f\log p$. Let $T$ tend to infinity.
+\end{proof}
+
+In the setting of Theorem~\ref{short-windows:thm:large-characteristic-window}, take
+$S$ to consist of all the solutions in the shifted window. If
+$|S|\ge62$, then $g$ and the $F_n$ have the same characteristic-zero
+vanishing property as before. Each $F_n$ has degree at most $2N$ and
+coefficient sum in absolute value at most six. Thus a closed point
+$(x,y)$ with $f\log p>12(\log6)N^2$ lies on a positive-dimensional
+component common to all the $F_n$ in characteristic $p$. For arbitrary
+$K$ the large-characteristic threshold itself can be sharpened to
+$\log p>12(\log6)N^2$: if the polynomials have a point over $K$ on
+$g\ne0$, the same nonempty open affine scheme of finite type over
+$\mathbb F_p$ also has a closed point.
+
+
+\subsection{A range that cannot supply excess points}
+
+\begin{corollary}\label{short-windows:cor:range}
+There are absolute $c>0$ and $N_0$ such that, for every prime power $q$,
+\[
+ N_0\le N\le c\log q\qquad\Longrightarrow\qquad
+ W_q(N)\le\sqrt N .
+\]
+\end{corollary}
+
+\begin{proof}
+Use natural logarithms and put
+$W=\lfloor\sqrt{\log q/(8\log 6)}\rfloor$.
+We may suppose $W\ge2$. Consider a block of length $L\le W$.
+If it has at least $62$ marks, Lemma~\ref{short-windows:lem:vertical-point-window}
+places the point $(x,y)$ on a curve common to all its equations:
+its residue degree is $3e$ and $3\log q>12(\log6)L^2$.
+On that curve the proof of Proposition~\ref{short-windows:prop:kp} covers the marks
+by at most one torsion index and $J=31\cdot19^2$ families of the form
+$c_0+c_1p^j$, with a singleton allowed. This gives $O(1+\log L)$ marks,
+including when there are at most $61$. In particular it proves the
+corollary for $N\le W$ and sufficiently large $N$.
+
+Now let $N>W$ and partition the window into $B=\lceil N/W\rceil$
+disjoint consecutive blocks of length at most $W$. If a block has at
+least $m>\max(61,3J+1)$ marks, some family has
+$r\ge(m-1)/J$ members, with exponents $j_1<\cdots<j_r$.
+The absolute difference $d$ of its first two members satisfies
+\[
+ 1\le d\le W p^{-(r-2)}\le 4W\,2^{-(m-1)/J}.
+\]
+Indeed the ratio of the full span to $d$ is at least
+$p^{j_r-j_2}\ge p^{r-2}$. The differences $d$ chosen in different
+blocks are distinct positive integers: their pairs are disjoint and
+the whole window is Sidon. Here $N<v$, as holds throughout the claimed
+range for large $N$. Consequently the number of blocks with at least
+$m$ marks is bounded by
+$\min\{B,4W\,2^{-(m-1)/J}\}$ above the stated threshold.
+Summing these counts over $m$ gives
+\[
+ W_q(N)\ll B\bigl(1+\log^+(W/B)\bigr),\qquad
+ \log^+t=\max(0,\log t).
+\]
+To see this, sum the bound $B$ up to
+$\max(3J+62,\,\lceil J\log_2^+(4W/B)\rceil+2)$ and then sum the
+geometric tail, with $\log_2^+t=\max(0,\log_2 t)$.
+Since $BW/2\le N$ and $B\le2N/W$, the ratio of this bound to
+$\sqrt N$ is $O(\sqrt{B/W}\,(1+\log^+(W/B)))$.
+It tends uniformly to zero as the upper bound on $N/W^2$ tends
+to zero. For all sufficiently large $q$ one has
+$W^2\ge\log q/(32\log6)$. Choosing $c$ small and then $N_0$ large
+proves the statement.
+\end{proof}
+
+The bound concerns the actual affine images of the classical Singer
+construction. The unrestricted extremal number $h(N)$ maximizes over
+every integer Sidon set. Even within the Singer family the corollary
+leaves windows between logarithmic and polynomial scales as well as
+cuts close to the full period. For a related obstruction to extending
+arbitrary finite Sidon patterns to perfect difference sets, see
+\href{https://arxiv.org/abs/2510.19804}{Alexeev and Mixon}.
+
+For Bose--Chowla sets the same logarithmic exclusion holds, with an
+adjustment to the absolute $c$. To see this, choose a primitive element
+$\theta$ of $\F_{q^2}$ and $\gamma\in\F_{q^2}\setminus\F_q$.
+The affine images are described by $\beta\theta^n\in\gamma+\F_q$,
+allowing any unit power as generator. After subtracting the element
+from its $q$th power, the equation has the form $ax^n+by^n=1$,
+where $x=\theta$, $y=\theta^q$, and $a,b\ne0$ since
+$\gamma^q-\gamma\ne0$. The two coordinates have order $q^2-1$,
+their ratio has order $q+1$, and $x$ has degree $2e$ over $\F_p$.
+The exponents form a modular Sidon set: equality of two sums gives
+$(\gamma+r)(\gamma+s)=(\gamma+t)(\gamma+u)$ with $r,s,t,u\in\F_q$,
+forcing $r+s=t+u$ and $rs=tu$. Apply
+Lemma~\ref{short-windows:lem:vertical-point-window} with
+$W=\lfloor\sqrt{\log q/(12\log 6)}\rfloor$. For sufficiently large
+$N$ in the asserted range all blocks have length less than $q+1$.
+The common-curve argument and the count of distinct short differences in
+the proof of Corollary~\ref{short-windows:cor:range} now apply verbatim.
+
+\subsection{The Ruzsa construction in polynomial-length intervals}
+
+For an odd prime $p$ and a primitive root $g$, Ruzsa's cyclic Sidon
+set in $\Z/(p(p-1))$ consists of the residues $z$ satisfying
+$z=g^z\bmod p$. In a unit multiple and translate, membership of the
+index $j$ means $u j+v=g^{uj+v}\bmod p$, for some unit $u$ modulo
+$p(p-1)$ and some $v$. After moving the origin to the start of a
+window and dividing by $u\bmod p$, this takes the form
+\begin{equation}\label{short-windows:eq:ruzsa-line}
+             n+t=a b^n\pmod p,\qquad 0\le n<H,\qquad ab\ne0.
+\end{equation}
+Here $b=g^u$ has order $p-1$. The local estimate below works for
+arbitrary nonzero $a,b$.
+
+\begin{theorem}\label{short-windows:thm:ruzsa-short}
+If $p>6H^5$, the number of solutions of \eqref{short-windows:eq:ruzsa-line} is
+at most $C_\eta H^{1/3+\eta}$ for every $\eta>0$, uniformly in
+$p,a,b,t$. Consequently, for every $\delta>0$, the number of marks
+in any length-$N$ window of an affine Ruzsa set is $o_\delta(\sqrt N)$
+as $N\to\infty$, uniformly for $N\le p^{4/15-\delta}$.
+\end{theorem}
+
+\begin{proof}
+Write $E$ for the marks in a block. Two triples from $E$ with the
+same integer sum $s$ have equal products $\prod_i(n_i+t)$ modulo $p$,
+since each product equals $a^3 b^s$. Let $U$ and $V$ be the
+differences of the second and third elementary symmetric functions of
+their integer coordinates. Expanding gives $Ut+V=0\bmod p$, with
+$|U|\le3H^2$ and $|V|\le H^3$. For unequal multisets, $U\ne0$:
+otherwise $p>H^3$ forces $V=0$, and the monic cubics with these
+triples as roots coincide. If there is no such unequal pair,
+$\binom{|E|+2}{3}\le 3H$, which suffices.
+
+Fix one unequal pair and its $(U,V)$. For every other equal-sum pair
+with differences $(U',V')$, the integer $UV'-VU'$ is divisible by $p$
+and has magnitude at most $6H^5<p$. It is therefore zero. Substitution
+of the rational number $-V/U$ now gives equality of the corresponding
+products over $\mathbb Q$. Thus, at each fixed sum $s$, the signed
+integer product $\prod_i(Un_i-V)$ is constant for all its triples.
+Each factor is nonzero because it equals $U(n_i+t)\bmod p$, and its
+absolute value is at most $4H^3$. An integer of magnitude at most
+$64H^9$ has $O_\eta(H^\eta)$ ordered factorizations into three
+nonzero signed integers, by the usual divisor bound, with $\eta>0$
+arbitrarily small. Each factor determines its index uniquely.
+Summing over the at most $3H$ choices of $s$ proves the local estimate.
+
+For the full window put $H=\min(N,\lfloor(p/7)^{1/5}\rfloor)$ and
+partition into at most $1+N/H$ blocks. When $H=N$ the assertion
+follows with $\eta<1/6$. Otherwise the ratio to $\sqrt N$ is
+$O_\eta(\sqrt N\,p^{-2/15+\eta/5})$. It tends to zero in the
+stated range by choosing $\eta$ sufficiently small in terms of
+$\delta$.
+\end{proof}
+
+\href{https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/193/3/113447/product-of-subsets-of-small-intervals-and-points-on-exponential-curves-modulo-a-prime}{D\'iaz,
+Garaev and Hern\'andez} study the two-variable box problem
+$x=ab^y\bmod p$. Their introduction records a cube-root bound when
+$H<p^{3/20}$. In \eqref{short-windows:eq:ruzsa-line} the index also gives the
+linear factor. Equal sums therefore cancel the quadratic coefficient
+in the difference of two cubic products. This cancellation is used
+in the range $6H^5<p$ above.
+
+\subsubsection{A larger range for almost all primes}
+
+\begin{lemma}\label{short-windows:lem:four-ruzsa}
+To each pattern $0<d<s<t<H$ there corresponds a nonzero integer $R$
+with $\log|R|\ll H\log(2H)$. Whenever $p>H$ and a translate of
+$\{0,d,s,t\}$ is contained in the solutions of \eqref{short-windows:eq:ruzsa-line}
+(with unrestricted integer exponents), one has $p\mid R$.
+\end{lemma}
+
+\begin{proof}
+Shift the first hit to zero. The new coefficient in front of $b^n$
+is nonzero, and subtraction of the equations at $0,d$ shows that
+$b^d\ne1$ modulo $p$. For $j=s,t$ one obtains $F_j(b)=0$ with
+\[
+ F_j(Z)=d(Z^j-1)-j(Z^d-1).
+\]
+We describe the common complex roots. If $z^d\ne1$, write
+$c=(z^d-1)/d$. Then $z^j=1+cj$ holds at $j=0,d,s,t$.
+The root $z=0$ is impossible because $F_s(0)=s-d$.
+For $|z|\ne1$ the real function $|z|^{2u}-|1+cu|^2$ would
+have four distinct real zeros although its third derivative never
+vanishes. For $|z|=1$ the equation reduces to a nonzero quadratic
+in $u$, also impossible. The remaining roots therefore satisfy
+$z^d=z^s=z^t=1$, or $z^g=1$ for $g=\gcd(d,s,t)$.
+At each such root $F_j'=0$ and $F_j''=dj(j-d)z^{-2}\ne0$.
+
+Consequently the integral polynomials $P_j=F_j/(Z^g-1)^2$,
+$j=s,t$, are coprime over $\mathbb Q$. Take their nonzero resultant
+for $R$. Since $b^d\ne1$, they still have the common root $b\bmod p$,
+so $p\mid R$. To bound it, expand
+$(1-Z^g)^{-2}=\sum_{i\ge0}(i+1)Z^{ig}$. The coefficients of each
+$P_j$ have magnitude at most $2H(H+1)$, because $\deg P_j<H$ and
+the coefficient sum in absolute value of $F_j$ is at most $2H$.
+The Sylvester determinant has at most $2H$ rows of Euclidean norm
+$O(H^{5/2})$. Hadamard's inequality gives the claim, also when
+one of the quotients is constant.
+\end{proof}
+
+\begin{theorem}\label{short-windows:thm:ruzsa-density}
+Fix $0<\eta\le1$ and $0<\delta<2/3$. There is $N_\eta$ such that,
+apart from $O_{\eta,\delta}(X^{1-3\delta/2})$ primes $p\in[X,2X]$,
+every affine Ruzsa window with $N_\eta\le N\le p^{2/3-\delta}$
+contains fewer than $\eta\sqrt N$ marks. The exceptional set has
+relative density zero among the primes.
+\end{theorem}
+
+\begin{proof}
+First fix a dyadic length range $Y\le N<2Y$, with $Y$ sufficiently
+large in terms of $\eta$. Write $H=\lceil16\sqrt Y/\eta\rceil$.
+In the range at issue $p>H$ for large $X$. Split a window into at
+most $1+2Y/H$ disjoint blocks of length at most $H$.
+If it has $K\ge\eta\sqrt N$ marks, the number of four-element
+subsets contained in these blocks is at least
+\[
+ K-3(1+2Y/H)\ \ge\ \tfrac12\eta\sqrt Y ,
+\]
+since a block of $j$ marks has at least $j-3$ four-element subsets.
+After subtracting the smallest member, all these patterns are
+distinct: two identical normalized patterns would repeat their first
+positive difference at two distinct pairs in the Sidon set.
+By Lemma~\ref{short-windows:lem:four-ruzsa}, each pattern so obtained contributes
+a factor $p$ to its own resultant.
+
+There are at most $H^3$ possible normalized patterns; the sum of
+the logarithms of their absolute resultants is $O(H^4\log(2H))$.
+Count each exceptional prime once for this dyadic range, choosing one
+witness window at that prime. Unique factorization now bounds their
+number by
+\[
+ O_\eta\!\left(\frac{H^4\log(2H)}{\sqrt Y\log X}\right)
+ =O_\eta(Y^{3/2}).
+\]
+Sum this geometric bound over dyadic $Y\le(2X)^{2/3-\delta}$.
+The prime number theorem gives the asserted relative density.
+\end{proof}
+
+The same counting argument gives a polynomial range for Singer and
+Bose--Chowla windows for almost all characteristics. Fix
+$0<\delta<1/31$ and $0<\eta\le1$. Apart from
+$O_{\eta,\delta}(X^{1-31\delta}/\log X)$ primes $p\in[X,2X]$, all
+windows with sufficiently large $N\le p^{1/31-\delta}$ contain
+fewer than $\eta\sqrt N$ marks, simultaneously for all powers $q=p^e$
+and all affine images of either construction. In fact each normalized
+pattern of $62$ hits in $[0,H)$ gives a nonzero integer $\alpha$ with
+$\log|\alpha|\le12000H^2$ divisible by any admissible $p$, by the
+Nullstellensatz identity in Theorem~\ref{short-windows:thm:large-characteristic-window}.
+For Bose--Chowla the ratio order $q+1$ exceeds $H$ in this range.
+There are at most $H^{61}$ patterns. Use
+$H=\lceil256\sqrt Y/\eta\rceil$ in the preceding proof; a block
+of $j$ marks gives at least $j-61$ patterns. The dyadic exceptional
+count is now $O_\eta(H^{63}/(\sqrt Y\log X))
+=O_\eta(Y^{31}/\log X)$, as asserted.
+\section*{Research disclosure and materials}
+The work was developed with AI assistance in MathLab under the direction
+of Chengyi Fang. Proofs, source and any computational materials used in
+the results are associated with the versioned MathLab release.
+
+\begingroup\small\begin{thebibliography}{99}
+\bibitem{problem} T. F. Bloom (ed.), \emph{Erd\H{o}s Problem \#30}.
+\url{https://www.erdosproblems.com/30}.
+\bibitem{hou-zhao} J. Hou and H. Zhao, \emph{An improved upper bound for
+finite Sidon sets via vector-valued smoothing}, preprint, v3, 2026.
+\href{https://arxiv.org/abs/2607.01169v3}{arXiv:2607.01169v3}.
+\bibitem{umaru} N. Umaru, \emph{An exact closed-form upper bound for finite
+Sidon sets}, Lean verification and paper, 2026.
+\href{https://doi.org/10.5281/zenodo.24852846}{doi:10.5281/zenodo.24852846}.
+\bibitem{difference-moments:green} B. Green, \emph{100 open problems}, Problems 31--32.
+\href{https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf}{Author's text}.
+\bibitem{difference-moments:cot} D. Carter, K. O'Bryant and T. Tao,
+\emph{On the diameter and distribution of Sidon sets}, 2026.
+\href{https://arxiv.org/abs/2610.36207}{arXiv:2610.36207}.
+\bibitem{difference-moments:bhp} R. C. Baker, G. Harman and J. Pintz,
+\emph{The difference between consecutive primes, II},
+Proc. London Math. Soc. 83 (2001), 532--562.
+\href{https://doi.org/10.1112/plms/83.3.532}{Published article}.
+\bibitem{difference-moments:cg-hom} D. Conlon and W. T. Gowers,
+\emph{Freiman homomorphisms on sparse random sets},
+Q. J. Math. 68 (2017), 275--300.
+\href{https://arxiv.org/abs/1603.01734}{Author's preprint}.
+\bibitem{singer-windows:singer} J. Singer, A theorem in finite projective geometry and
+some applications to number theory, \emph{Trans. Amer. Math. Soc.} 43
+(1938), 377--385. \href{https://doi.org/10.2307/1990067}{Journal article}.
+\bibitem{singer-windows:cilleruelo} J. Cilleruelo, Combinatorial problems in finite
+fields and Sidon sets. \href{https://arxiv.org/abs/1003.3576}{arXiv:1003.3576}.
+\bibitem{singer-windows:ruzsa} I. Z. Ruzsa, Sidon sets from Erd\H os and Tur\'an to
+yesterday, \emph{J. London Math. Soc.} (2026).
+\href{https://doi.org/10.1112/jlms.70702}{Journal article}.
+\bibitem{singer-windows:li} R. Li, Large value estimates for Dirichlet polynomials and
+trilinear sums over short intervals, v2, November 2026.
+\href{https://arxiv.org/html/2610.18923v2}{arXiv:2610.18923, Theorem 3}.
+\bibitem{singer-windows:lialmost} R. Li, \emph{Primes in almost all short intervals III},
+November 2026.
+\href{https://www.cambridge.org/engage/coe/article-details/6ab6dc334770e67d9232ce45}{Preprint, Theorem 1.1}.
+\bibitem{cuts:ac}
+D. Altman and Z. Chase, \emph{On the smallest gap in a sequence with
+Poisson pair correlations}, Combin. Probab. Comput. 34 (2025), 283--297.
+\href{https://doi.org/10.1017/S0963548324000361}{doi:10.1017/S0963548324000361}.
+\bibitem{cuts:singer-cut}
+J. Singer, \emph{A theorem in finite projective geometry and some applications
+to number theory}, Trans. Amer. Math. Soc. 43 (1938), 377--385.
+\href{https://doi.org/10.1090/S0002-9947-1938-1501951-4}{doi:10.1090/S0002-9947-1938-1501951-4}.
+\bibitem{cuts:cil}
+J. Cilleruelo, \emph{Gaps in dense Sidon sets}, Integers 0 (2000), A11.
+\href{https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/gap.pdf}{Author's manuscript}.
+\bibitem{cuts:mo}
+T. Banakh and Lucia, \emph{Large gaps in Singer's difference sets},
+MathOverflow (2017).
+\href{https://mathoverflow.net/questions/265085/large-gaps-in-singers-difference-sets}{Question and answer}.
+\end{thebibliography}\endgroup
+\end{document}

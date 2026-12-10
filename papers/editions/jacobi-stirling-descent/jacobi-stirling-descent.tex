@@ -1,0 +1,254 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\title{Interlacing and weighted obstructions for Jacobi--Stirling descent polynomials}
+\author{MathLab\\\small Chengyi Fang, research sponsor}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We verify the Gessel--Lin--Zeng real-rootedness conjecture and strict
+adjacent interlacing through row 25. A separate sufficient comparison
+verifies the equal-weight four-deletion column through row 47. Arbitrary
+nonnegative weights first fail in rows 31 and 16 for four and five
+deletions, respectively. We give exact algebraic brackets for all
+critical weights of the two extreme five-deletion patterns in row 16.
+We also prove two all-row adjacent strips and interlacing for alternating
+fixed deletion patterns. We describe the companion asymptotic result for
+every fixed number of retained barred letters.
+\end{abstract}
+
+\section{Insertion and adjacent interlacing}
+Let $A_{k,S}$ be the descent polynomial of the Jacobi--Stirling
+permutations after deleting $\bar s$ for $s\in S\subseteq[k]$. We count
+internal descents, so the normalization in \cite{glz} is $xA_{k,S}$.
+Put $A_{k,i}=\sum_{|S|=i}A_{k,S}$. Gessel, Lin and Zeng conjectured
+real-rootedness of every $A_{k,i}$ \cite[Conjecture 15]{glz}.
+Ma and Wang established the columns $0,1,2,3,k-2,k-1,k$ \cite{mw}.
+
+Insertion of a new maximum, either as one symbol or as a consecutive
+pair, into a length-$L$ word gives the operator
+\[
+ D_L f=(1+Lx)f+x(1-x)f'.
+\]
+For a word with $j$ descents exactly $j+1$ slots preserve the number
+and $L-j$ increase it. When the barred maximum is retained, insert it
+before inserting the unbarred pair. Thus, with $m=3k-i$ and out-of-range
+terms zero,
+\begin{equation}\label{eq:rec}
+  A_{k,i}=D_{m-2}\big(A_{k-1,i-1}+D_{m-3}A_{k-1,i}\big),
+  \qquad A_{0,0}=1.
+\end{equation}
+For $k\ge1$ the degree is $2k-i-1$ and the coefficients are positive.
+Both assertions follow by induction from
+$[x^j]D_L f=(j+1)[x^j]f+(L-j+1)[x^{j-1}]f$ and the first row
+$1+x,1$.
+
+We write $f\prec g$ when $g$ has one higher degree, both have positive
+leading coefficients and simple real roots, and the roots of $g$
+strictly bracket those of $f$. A positive constant and a linear
+polynomial with positive leading coefficient obey this convention.
+If $g$ has simple negative roots and $M>\deg g$, evaluating $D_Mg$
+at the roots of $g$, at zero and at negative infinity gives
+$g\prec D_Mg$. If $f\prec g$, the partial fractions
+$f/g=\sum_\rho c_\rho/(x-\rho)$ at the roots of $g$ have $c_\rho>0$.
+At a root $u$ of $D_Mg$,
+\[
+ \frac{D_L f(u)}{g(u)}=
+ u\sum_\rho c_\rho
+ \frac{(L-M)(u-\rho)-(1-u)}{(u-\rho)^2}.
+\]
+For $L=M$ and $L=M-1$ the numerator in the summand is respectively
+$u-1$ and $\rho-1$, so the ratio is positive. Hence
+$D_Lf\prec D_Mg$. This is the insertion comparison of Ma and Wang
+\cite[Lemma 3]{mw}.
+
+\begin{lemma}\label{lem:adjacent}
+If $D_{3r-j-2}A_{r,j+2}\prec A_{r,j}$ for $1\le r<R$ and
+$0\le j\le r-2$, then $A_{k,i+1}\prec A_{k,i}$ for all
+$1\le k\le R$ and $0\le i<k$. All nonconstant polynomials in those
+rows have simple negative roots.
+\end{lemma}
+\begin{proof}
+Use row induction with $r=k-1$ and $m=3k-i$. The terms before the outer
+insertion in \eqref{eq:rec} are $A_{r,i}$ and $D_{m-4}A_{r,i+1}$
+for the smaller polynomial, and $A_{r,i-1}$ and $D_{m-3}A_{r,i}$ for
+the larger one, discarding out-of-range terms. The four comparisons
+are respectively the adjacent induction, insertion, the hypothesis with
+$j=i-1$, and the insertion comparison applied to the adjacent induction.
+If each member of a smaller-degree family interlaces each member of a
+larger-degree family, a positive sum from the smaller family interlaces
+each larger member by their signs at the larger roots. Then their
+signs at the small sum's roots show that the two sums interlace. Apply
+$D_{m-3}$ and $D_{m-2}$ to the two sums. The first row starts the
+induction and coefficient positivity forces the roots to be negative.
+\end{proof}
+
+\begin{theorem}\label{thm:finite}
+The strict adjacent comparisons in Lemma~\ref{lem:adjacent} hold for
+$1\le k\le25$. In addition, $A_{k,4}$ has only simple negative roots
+for $4\le k\le47$.
+\end{theorem}
+\begin{proof}
+For positive-leading polynomials $g,f$ of respective degrees $d,d-1$,
+form the negative Euclidean remainder sequence starting with $g,f$.
+The sequence has decreasing degrees from $d$ to $0$ and positive leading
+coefficients exactly when $f\prec g$. This follows inductively from
+the signs at the roots of the second polynomial and the negative
+remainder relation. Each remainder may be multiplied by a positive
+scalar. The code therefore uses signed pseudo-division and divides
+by a positive common integer factor to control coefficients.
+
+Using \eqref{eq:rec}, the certificate checks the 300 hypotheses of
+Lemma~\ref{lem:adjacent} on rows through 25 and independently checks
+all 325 adjacent comparisons there. For the four-deletion column it
+checks $D_{3k-7}A_{k-1,4}\prec A_{k-2,0}$ for $5\le k\le47$.
+Ma and Wang give $A_{k-1,3}\prec A_{k-2,0}$ in this range. Their sum
+interlaces $A_{k-2,0}$ and applying $D_{3k-6}$ produces $A_{k,4}$,
+which has simple negative roots by the sign argument above. The
+unique deletion pattern at $k=4$ follows directly by insertion.
+\end{proof}
+
+\section{Weighted obstructions}
+For a fixed deletion number, the individual roots of $A_{k,S}$ are
+monotone with respect to increasing the locations of the deleted
+letters \cite{omega}. The first and last deletion patterns therefore
+bound every other root in the same position. If the two extremes
+are strictly separated in each consecutive gap, all patterns have a
+common strict interlacer. To certify that separation for extreme
+polynomials $E,T$ of the same degree and leading coefficients $e,t$,
+the program tests $eT-tE\prec E$. The ratio $T/E'$ is then positive
+at each root of $E$. It follows, using the known componentwise order
+and the same sign test, that the roots of $E,T$ alternate in the
+required order.
+
+\begin{theorem}\label{thm:weighted}
+Arbitrary nonzero nonnegative weights on the four-deletion patterns
+give real-rooted polynomials through row 30 and can fail at row 31.
+For the five-deletion patterns the corresponding rows are 15 and 16.
+At row 16 let $f=A_{16,\{1,2,3,4,5\}}$ and
+$g=A_{16,\{12,13,14,15,16\}}$. There are four critical weights
+$w_1<w_2<w_3<w_4$ in $(241,242),(272,273),(463,464),(632,633)$.
+On $(w_1,w_2)\cup(w_3,w_4)$ the polynomial $f+wg$ has a single
+conjugate pair and 24 simple negative roots. Each endpoint has one
+double negative root and 24 simple negative roots. At all other
+nonnegative weights it has 26 simple negative roots.
+\end{theorem}
+\begin{proof}
+The integer comparisons above verify the common interlacer for all
+the smaller rows, with a single pattern at $k=i$. In row 31 the two
+four-deletion extremes have respectively four and six roots to the
+left of $-1473/64$, by exact Sturm counts. Both values at this cut
+are negative because the degrees are 57, their leading coefficients
+are positive, and the cut is not a root. The latter also follows
+from the constant coefficients one and the rational-root theorem.
+A convex combination cannot cross the cut. If all the combinations
+were real-rooted, the number of roots below it would stay constant.
+Explicitly, weights $(1,900)$ and $(1,1400)$ each give 55 simple
+negative roots and a conjugate pair. For both, the Sturm variation
+counts at $-\infty,0$ are $(56,1)$ and the last term is constant.
+
+For five deletions put $H=f'g-fg'$. Its degree is 50, its Sturm
+variations at $-\infty,0$ are $(27,23)$, and it is squarefree.
+A common root of $f,g$ would be a multiple root of $H$, since
+$H'=f''g-fg''$. Hence any real double root $u$ of $f+wg$ has
+$u<0$, $H(u)=0$, $w=-f(u)/g(u)$ and second derivative $H'(u)/g(u)\ne0$.
+Conversely these conditions with $w\ge0$ give the double root.
+For an integer $b$ the sign of $(f+bg)g$ at such $u$ is the sign of
+$b-w$. The negative remainder sequence with first two entries $H$
+and $(H'(f+bg)g)\bmod H$ gives the following counts.
+\begin{center}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+$b$ & 241&242&272&273&463&464&632&633\\
+\midrule
+$V(-\infty)$ &23&24&24&25&25&26&26&27\\
+$V(0)$ &27&26&26&25&25&24&24&23\\
+\bottomrule
+\end{tabular}
+\end{center}
+At a root of $H$ the change of variations is the sign of $(f+bg)g$;
+the other changes cancel by the remainder relation. The four jumps
+of two give one critical weight in each interval and exhaust the
+four negative roots. Sample weights $0,250,300,500,650$ give
+negative-root counts $26,24,26,24,26$. Degree and sign at infinity
+stay fixed, so real root counts can change only at the stated
+critical values. Continuity from the all-real side and the nonzero
+second derivative complete the classification.
+\end{proof}
+
+\section{All-row strips and fixed retention}
+\begin{theorem}
+For every $k\ge2$, $A_{k,2}\prec A_{k,1}$ and
+$A_{k,k-1}\prec A_{k,k-2}$. For fixed deletion sets
+$T=\{t_1<\cdots<t_{i+1}\}$ and $S=\{s_1<\cdots<s_i\}$ with
+$t_j\le s_j\le t_{j+1}$, one has $A_{k,T}\prec A_{k,S}$.
+\end{theorem}
+\begin{proof}
+For the first strip apply the induction in Lemma~\ref{lem:adjacent}
+with $i=1$. Ma and Wang give the other adjacent comparison
+and $A_{r,2}\prec D_{3r-3}A_{r-1,0}$. Applying $D_{3r-2}$ to both
+sides supplies the required cross comparison. For the other strip
+take $i=r-1$. The cross comparison is
+$D_{2r}A_{r,r}=A_{r+1,r+1}\prec A_{r,r-2}$, which is also in
+\cite{mw}. The row-two comparisons follow from \eqref{eq:rec}.
+
+When $S\subset T$, the two insertions agree up to the unique extra
+deletion. The side with fewer deletions receives one more insertion
+there, producing strict interlacing. Thereafter every paired insertion
+uses lengths differing by one, so the insertion comparison preserves
+interlacing. For general alternating positions let $T_-$ drop the
+last entry and $T_+$ drop the first. The corresponding roots for $S$
+lie between those for $T_-$ and $T_+$ by coordinate monotonicity.
+Both extremes strictly interlace $A_{k,T}$ by the subset case. In
+increasing order this gives
+$\beta^S_j\le\beta^{T_-}_j<\alpha_j<\beta^{T_+}_{j+1}\le\beta^S_{j+1}$,
+where $\alpha$ lists the roots of $A_{k,T}$.
+\end{proof}
+
+The companion analytic argument compares $P_{k,m}=A_{k,k-m}$ for
+adjacent fixed values of $m$ \cite{retained}. It gives, for each fixed
+$M$, the eventual chain $P_{k,0}\prec\cdots\prec P_{k,M}$. The
+positive fixed-$m$ differences of degrees require both outer roots
+as well as interlacing in the bounded part of the negative axis. In
+the right endpoint scaling the adjacent-root separation has size
+$w_j/j$ at the $j$th root scale $w_j$. In the left endpoint scaling the
+same-index displacement tends to $-2/j$. Between those edges, if
+$\theta,\psi$ are the arguments of the conjugate Lambert singularity
+and of its derivative factor, the adjacent phase difference is
+$2\theta-\psi$. The proof in \cite{retained} controls the two moving
+transitions as the phase difference approaches $0$ and $\pi$ and
+joins them to the indexed endpoint roots. The asymptotic onset is
+allowed to depend on $M$. The Gessel--Lin--Zeng conjecture for all
+parameters remains open.
+
+\paragraph{Reproduction.}
+The finite certificates use two commands.
+\begin{verbatim}
+python3 -B verify.py
+python3 -B verify_four_deletions.py --maximum 47 --seconds 600
+\end{verbatim}
+Check that the second run reports row 47. The versioned companion includes the
+proof of the fixed-retention theorem and the root-location lemmas.
+Work developed with AI assistance in MathLab under the direction of
+Chengyi Fang.
+
+\begin{thebibliography}{9}
+\bibitem{glz} I. M. Gessel, Z. Lin and J. Zeng, \emph{Jacobi--Stirling
+polynomials and $P$-partitions}, European J. Combin. 33 (2012), 1987--2000.
+\href{https://arxiv.org/abs/1201.0622}{arXiv:1201.0622}.
+\bibitem{mw} S.-M. Ma and M.-X. Wang, \emph{Binomial expansions of
+Jacobi--Stirling numbers and real-rootedness of Jacobi--Stirling descent
+polynomials}, 2026. \href{https://arxiv.org/abs/2610.03111}{arXiv:2610.03111}.
+\bibitem{omega} The Omega Institute discussion, \emph{Jacobi--Stirling
+descent polynomials in the middle deletion range}, 2026.
+\href{https://github.com/the-omega-institute/trureturing-requests/issues/1462}{Issue 1462}.
+\bibitem{retained} MathLab, \emph{Eventual adjacent interlacing of the
+fixed-retention columns}, proof and companion lemmas, 10 December 2026.
+\href{https://github.com/F1Justin/MathLab/blob/fb3c349/research/phase-eleven/gessel-lin-zeng/retained-adjacent-interlacing.md}{Fixed proof version}.
+\end{thebibliography}
+\end{document}

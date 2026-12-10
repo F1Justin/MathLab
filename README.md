@@ -4,7 +4,7 @@
 
 Mathematical research initiated by Chengyi Fang, with AI-generated derivations, software, formal proofs and manuscripts. The [phase-three research notes](research/phase-three/README.md) give proofs, arithmetic certificates and attribution for partition roots, odd covering systems, graph domination, minimum overlap and unit-distance graphs.
 
-[Theorem register](research/index/README.md) · [December 9 releases and DOIs](research/harvest/2026-12-09/publications.md) · [Evidence and open items](research/harvest/2026-12-09/README.md)
+[Theorem register](research/index/README.md) · [December 10 results](research/phase-eleven/成果总表.md) · [December 10 releases](research/phase-eleven/closeout/publications.md) · [December 9 releases](research/harvest/2026-12-09/publications.md)
 
 [本阶段成果总表](research/phase-ten/成果总表.md) · [December release and DOI register](research/phase-ten/publications.md) · [Schubert evidence](research/phase-ten/verification/closeout-schubert.md) · [WT evidence](research/phase-ten/verification/closeout-wt.md) · [Partition evidence and literature](research/phase-ten/verification/closeout-ordered-elementary.md)
 
@@ -12,6 +12,13 @@ Mathematical research initiated by Chengyi Fang, with AI-generated derivations, 
 
 | Paper | Mathematical question |
 |---|---|
+| [Least common multiple of an odd distinct covering](papers/editions/erdos-7/erdos-7.pdf) | Erdős #7. Exclusion through period \(10^{15}\) by exact finite-height and conditional-branch certificates. |
+| [Difference constraints, rigidity, and windows for finite Sidon sets](papers/editions/erdos-30/erdos-30.pdf) | Erdős #30. Missing differences, three-term affine rigidity, and the sixth-root error for critical windows in classical cyclic constructions. |
+| [Power-of-two cycles in Petersen covers and sparse graphs](papers/editions/erdos-64/erdos-64.pdf) | Erdős #64. Adjacent commutation, pathwidth three and the two-defect search through order 24. |
+| [Prescribed logarithmic counts for sums of two integers](papers/editions/erdos-66/erdos-66.pdf) | Erdős #66. Exact rounding outside a sparse set, long intervals of prescribed asymptotics and controlled prefix extension. |
+| [Jacobi–Stirling descent polynomials](papers/editions/jacobi-stirling-descent/jacobi-stirling-descent.pdf) | Equal-weight interlacing, critical weighted obstructions and the fixed-retention companion proof. |
+| [The first twelve positive Jacobi nodes for two-column Schubert signs](papers/editions/schubert-positive-nodes/schubert-positive-nodes.pdf) | All admissible ranks and heights at the specified nodes, with directed interval and finite certificates. |
+| [Additive colourings of localized heptagon unit-distance graphs](papers/editions/heptagon-localization/heptagon-localization.pdf) | Exact colour-group orders for consecutive direction layers, a 643-point ordinary-versus-additive example, and a strict vector colouring. |
 | [Zeros of Schubert matroid Z-polynomials for arbitrary Ferrers shapes](papers/editions/schubert-general/schubert-general.pdf) | Uniform density of simple negative zeros, a fixed annulus, conformal concentration and extreme zeros on arbitrary boards. [Preprint](https://doi.org/10.5281/zenodo.24990564) |
 | [Real and nonreal zeros of large-block set-partition polynomials at growing thresholds](papers/editions/growing-blocks/growing-blocks.pdf) | Positive-power real-rootedness, logarithmic nonreal zeros and the sharp leading critical scale. The proof supplement accompanies the paper. [Preprint](https://doi.org/10.5281/zenodo.24990609) |
 | [Exact integer domination on three- and five-row strips](papers/editions/fixed-width-integer-domination/fixed-width-integer-domination.pdf) | All-width integer 3-domination and integer 2-domination formulas, with the exact full-state period certificates. [Preprint](https://doi.org/10.5281/zenodo.24990613) |
