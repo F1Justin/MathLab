@@ -137,3 +137,5 @@ D-np^{a-1},\qquad n(p-1)p^{a-e-1}\ (1\le e<a),\qquad n\ (e=a).
 无四十五倍模数时，最大素因子不超过 \(10^7\) 的三标签折叠组至少有五个。固定每种标签位置后在六种根双射中最优化，首层素数用联合补集、深层用加性修补。若纯模 \(3\) 或有效纯模 \(9\) 缺失，组数至少为 20 或 8。 [主证明](no45-five-folded-groups.md) · [纯三幂约束](folded-pure-three-shape.md) · [四组结构](no45-four-group-root-positions.md) · [精确回执](verification/no45-four-groups-kanako.log)
 
 若无四十五倍模数的覆盖恰有五个折叠组，则模 \(3,5,9,15,21,27,35\) 全部出现。模 \(9,27\) 的类位于同一活三进支，模 \(5,15\) 占用两个不同的五进首位，模 \(35\) 避开这两个首位。 [证明](no45-five-group-positions.md) · [整数回执](verification/no45-five-group-positions-kanako.log)
+
+在无十五倍模数的分支，缺模 \(5\) 强迫纯三幂并集质量至少为 \(29660450323/61841536618\)，并强迫模 \(9,27\) 类处于同一活三进支。纯五幂并集质量低于 \(593738363/92382126776\) 时，模 \(81\) 类出现且未被浅层纯三幂类覆盖。 [证明](no15-pure-mass-frontier.md) · [精确回执](verification/no15-pure-mass-frontier-kanako.log)

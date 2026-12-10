@@ -1,0 +1,9 @@
+f2611b2b723269e00c1daa6bd74045a8855aefa4df3bbd0b43dcae6dc7e7525c  check_no15_pure_mass_frontier.py
+7b2b5d5e913611e30b40c9c59d6e2cf2d2ad79b5133763a706a4f23c7f4251bb  verify_no15_split_without_five.py
+kanako_before {"available": 14934102016, "swap_free": 69632, "memory_stall_10s": 0.0, "disk_free": 3095915126784}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+No modulus 5 implies pure ternary mass >= 29660450323/61841536618
+No new modulus 81 implies pure five-adic mass >= 593738363/92382126776
+no modulus 5 and split 9/27: loss <= 991094308 / 10^9
+no modulus 5 or 25 and split 9/27: loss <= 979693493 / 10^9
+peak_bytes 51494912

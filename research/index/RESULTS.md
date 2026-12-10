@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 635 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 636 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5111,3 +5111,13 @@ For every finite simple graph G with gamma(G)=5, the product of G and the Heawoo
 证明稿
 
 [原文](../phase-eleven/vizing/heawood-rank-five.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO15-PURE-POWER-MASS-AND-BRANCH
+
+In a distinct odd cover with no modulus divisible by 15, missing modulus 5 forces pure ternary mass at least 29660450323/61841536618 and requires the disjoint effective 9 and 27 classes to share a live ternary branch. Pure five-adic mass below 593738363/92382126776 forces an effective modulus 81.
+
+证明稿与精确证书
+
+[原文](../phase-eleven/erdos-selfridge/no15-pure-mass-frontier.md)
