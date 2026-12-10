@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 703 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 704 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5741,3 +5741,13 @@ The 1693-vertex seed remains five-chromatic after adjoining four arbitrary plana
 精确复算
 
 [原文](../phase-eleven/unit-distance/connected-four-plane-attachments.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UDG-PLANAR-FOUR-POINT-FIVE-COLOURING
+
+Adjoining any set of at most four arbitrary planar points to the exact 1693-vertex seed produces a unit-distance graph of chromatic number five. A non-five-colourable extension of this seed requires at least five added vertices.
+
+精确复算
+
+[原文](../phase-eleven/unit-distance/planar-four-point-closure.md)

@@ -1,0 +1,1 @@
+{"bank": 984, "complete": ["two_edges", "path_and_isolate", "triangle_and_isolate", "edge_and_two_isolates"], "count": {"edge_and_two_isolates": 18432, "path_and_isolate": 186587, "triangle_and_isolate": 8460, "two_edges": 18432}, "gap_count": {}, "gaps": [], "status": "complete"}

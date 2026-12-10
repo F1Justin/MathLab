@@ -246,7 +246,11 @@
     "research/phase-eleven/unit-distance/connected-four-plane-attachments.md": "bba70365d0d5073b9909b5e550126259b9a9efcffc5de799873950fc79435150",
     "research/phase-eleven/unit-distance/planar-exterior/verify-local-four-connected.py": "d011805d8e725d66edf905ac1f967d492e385403650b0efe1df0a11f69b3bb20",
     "research/phase-eleven/unit-distance/verification/local-four-connected.json": "9bbe7173c5a6ec8f9737e941c98ef70015478c22c1cc79420a523d018c433c26",
-    "research/phase-eleven/unit-distance/verification/local-four-connected-kanako.log": "1e217206d36b99d81286ae97db7d633a36825add6ffb333ea28e56af3f8c61f6"
+    "research/phase-eleven/unit-distance/verification/local-four-connected-kanako.log": "1e217206d36b99d81286ae97db7d633a36825add6ffb333ea28e56af3f8c61f6",
+    "research/phase-eleven/unit-distance/planar-four-point-closure.md": "625210f946e2998ae1d184a15324c66a55f743443427f18d3c2182a15d4747f0",
+    "research/phase-eleven/unit-distance/verify-four-disconnected-edges.py": "895f249d81f0249c27ec818535cc2a5289262900db46c0ab173f671957593c53",
+    "research/phase-eleven/unit-distance/verification/four-disconnected-edges.json": "ed07c6c8b59ceaa36dba54041b7495a3715d2828afde707db1fad0c02675aac7",
+    "research/phase-eleven/unit-distance/verification/four-disconnected-edges-kanako.log": "bb8a47ab19dba33aea1c7c11deea65045a34f4a91cc30233f9c656b9eaf3769e"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -720,6 +724,12 @@
       "graph": "fixed 1693-point seed",
       "extensions": "four arbitrary plane points inducing a connected unit graph",
       "proof": "exact exhaustive star, path and cycle shapes in M3 after the low-old-degree theorem"
+    },
+    {
+      "base_commit": "7bc8f98b114ca995a58213307ceda5a5613e32b2",
+      "graph": "exact 1693-point seed",
+      "extensions": "arbitrary four planar points, no condition on the added edges",
+      "proof": "complete geometry reductions and connected, independent, and all four disconnected component cases"
     }
   ]
 }
