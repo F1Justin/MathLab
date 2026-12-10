@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 762 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 763 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6327,3 +6327,13 @@ N=n−2，任意选列规模 m≥32，实际正节点只要 sqrt(1−x²)≤m/(1
 精确带符号层的角向权总变差和五块固定 Bernstein 前缀证书。
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-fifth-selection.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-EIGHT-GROUP-ROOT-ANCHORS
+
+无 45 倍模数的奇数互异覆盖若恰八个折叠组，模 9 和 27 同活枝；若模 15 在该枝，则有效且不相交的模 81 类也同枝；模 21、35、105 全出现。
+
+利用校准素数后缀矩对两类根部匹配及五个反设进行有理排除。
+
+[原文](../phase-eleven/erdos-selfridge/no45-eight-group-anchors.md)

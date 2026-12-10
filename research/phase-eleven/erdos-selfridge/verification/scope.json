@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "b57ae2b9f97edd56c10af45b842c7aaeb76078ccae4c539c6de3f51d23a37113",
+    "research/phase-eleven/erdos-selfridge/README.md": "0c0d7aad4cd3903699bee0cf807b800658d6ec4491696e4b463457cb63c581e0",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -187,7 +187,10 @@
     "research/phase-eleven/erdos-selfridge/verify_no45_pruned_seven_roots.cpp": "5e000f9c52d040a94c15fdce73e00ae064fe6849abe9d303ac43de4f5f6f18d8",
     "research/phase-eleven/erdos-selfridge/verification/no45-eight-folded-groups-kanako.log": "d77339f02768cadf57b0d23ac76ff948d04fe842626fa8e1e4f50989ed6f5e0d",
     "research/phase-eleven/erdos-selfridge/verification/no45-joint-seven-no-average-kanako.log": "c9f26aefa6d4b36a000091020e425020808dd4ea62ad292227af994d6e102a93",
-    "research/phase-eleven/erdos-selfridge/verification/no45-pruned-seven-roots-kanako.log": "8acfdfe7ff7189e4ae90d81370c0ca99a4f3633811c3ec19bda0022a2e41af38"
+    "research/phase-eleven/erdos-selfridge/verification/no45-pruned-seven-roots-kanako.log": "8acfdfe7ff7189e4ae90d81370c0ca99a4f3633811c3ec19bda0022a2e41af38",
+    "research/phase-eleven/erdos-selfridge/no45-eight-group-anchors.md": "70627e88db2dde5f833c247dd7313d1974dcf27ca67236f5f165c0229eb267f5",
+    "research/phase-eleven/erdos-selfridge/verify_no45_eight_group_anchors.py": "25d481febe6602db7f8f6d50306953412695956534c642478c5c439fc0b882f0",
+    "research/phase-eleven/erdos-selfridge/verification/no45-eight-group-anchors-kanako.log": "0b1104056efd814175c044881a3a8207e6fd83ee831270d958b3eee371876f5e"
   },
   "subsequent_scope": [
     {
@@ -587,6 +590,11 @@
       "base_commit": "f4e19021d320d6eef86614f22f4cdbeb26272db7",
       "decision": "排尽 M=7，故无 45 倍模数时 M≥8。",
       "proof_status": "联合禁位解析归约、两次精确整数回放；早期退出 1 的原件随证明保留。"
+    },
+    {
+      "base_commit": "20b45ff9816f85b159b1d58684be72fdbb72380a",
+      "decision": "八组的分枝及两种不合法 81 状态完整排除，新的浅层锚点成立。",
+      "proof_status": "固定根匹配分布、校准后缀矩、五项有理上界守卫退出 0。"
     }
   ]
 }

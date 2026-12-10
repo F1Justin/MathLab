@@ -1,0 +1,11 @@
+kanako_before {"available": 14737620992, "swap_free": 155648, "memory_stall_10s": 0.0, "disk_free": 3094801084416}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+8ba778d5239873b45f0aa1c8bdbc9425dee7995429a901f2401c7dc6f6a3dc39  joint_suffix_moments.txt
+25d481febe6602db7f8f6d50306953412695956534c642478c5c439fc0b882f0  verify_no45_eight_group_anchors.py
+9 and 27 split: upper 281127/10^6, reserve above 290832/10^6
+15 short, no effective 81: upper 260742/10^6, reserve above 278016/10^6
+15 short, effective 81 long: upper 260141/10^6, reserve above 264593/10^6
+shallow 7 never doubles, extra in short: upper 247566/10^6, reserve above 261175/10^6
+shallow 7 never doubles, extra in long: upper 239861/10^6, reserve above 261175/10^6
+eight-group-anchors-exit-0
+peak_bytes 15601664
