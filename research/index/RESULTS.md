@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 648 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 650 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5227,6 +5227,24 @@ The minimum ordinary chromatic number among the loopless additive quotients of t
 ### ML-UNIT-DISCONNECTED-874-BASE-COLOURS
 
 Extending the 825-colouring bank by forty-nine verified base projections reduces the disconnected triple equality gaps to 5458 independent triples and 263 edge-plus-isolate triples, counted with specified old terminal pairs.
+
+无求解器整数复算
+
+[原文](../phase-eleven/unit-distance/shared-terminal-witnesses.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-TWO-ATTACHMENTS-ALL-DISTINCT-PAIRS-SEPARABLE
+
+In every localized at-most-two-point extension of the 1693-point amalgam, every distinct vertex pair can be assigned different colours in some proper five-colouring, at arbitrary terminal distance. The final nonadjacent double-attachment cases cover all 1432278 old pairs with 874 verified base colourings.
+
+证明稿与独立整数穷查
+
+[原文](../phase-eleven/unit-distance/old-pair-disconnected-double.md)
+
+### ML-UNIT-DISCONNECTED-922-BASE-COLOURS
+
+An independently checked 922-colouring bank leaves 545 independent and 49 edge-plus-isolate disconnected triple equality conditions unresolved by the bank, after all 250 sample conditions in the preceding batch obtained verified witnesses.
 
 无求解器整数复算
 

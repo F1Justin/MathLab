@@ -1,0 +1,5 @@
+kanako_before {"available": 14902812672, "swap_free": 139264, "memory_stall_10s": 0.0, "disk_free": 3095895056384}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Input 1200 samples for 81 terminal pairs. Selected 250 projection signatures across 81 pairs, {'one-edge': 28, 'independent': 222}.
+{"counts": {"NEW_BANK_VERIFIED": 163, "SAT_VERIFIED": 87}, "attempted": 250, "selected": 250, "new_base_models": 48}
+peak_bytes 124989440

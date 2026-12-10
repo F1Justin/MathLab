@@ -153,7 +153,7 @@
     "research/phase-eleven/unit-distance/augmentation-trajectories.md": "ade81f16c43a01792b5435d458a877867c50356357fb2e4c1bda28330507eb8d",
     "research/phase-eleven/unit-distance/verify-augmentation-trajectories.py": "9d921580fde96c75a661b369f5dcf3ccc90ba53a8a9a130aaaee911a1bf82f39",
     "research/phase-eleven/unit-distance/augmentation-trajectories.json.gz": "4fb114fdabde4abd0a485f85a80082bdc417102029560579a87978721b1d7686",
-    "research/phase-eleven/unit-distance/shared-terminal-witnesses.md": "e360b3eca30e242e3e24681374a0b365096dbef4f0e89100e06839376979b4a3",
+    "research/phase-eleven/unit-distance/shared-terminal-witnesses.md": "ddb35f06fc09a56ac28d6ee72d8a0f2ca27b16d824622653edd3400f868fe22c",
     "research/phase-eleven/unit-distance/disconnected-extra-colourings.json.gz": "cbddeb095255e706296bd8cf7cd45fe28a2bf7e92c23ed3acbfa52b4584a8b70",
     "research/phase-eleven/unit-distance/verification/disconnected-shared-solve-kanako.log": "52768ab6b8a0e6d8f6de134eb47b8a3a3749d340e058e3eacc11d670ed22c83d",
     "research/phase-eleven/unit-distance/verification/disconnected-825-kanako.log": "f44e1b58a08b0016300536b2dfa2a21c18c0f0b4e5cc87775044129b53118697",
@@ -161,7 +161,15 @@
     "research/phase-eleven/unit-distance/short-cycle-cayley-homomorphisms.md": "48ee5bf81c0f75740d55038ad60419a382135c0ff86bf2e6e1cf2a9ec2701878",
     "research/phase-eleven/unit-distance/disconnected-one-edge-colourings.json.gz": "492e78f9c44260fbaaefa68d4183cb6ca7ee93cba797519f10e10da3ba3a62ce",
     "research/phase-eleven/unit-distance/verification/one-edge-825-solves-kanako.log": "263a97f76c6a31a0fe568811c82c03a7e06a86a281bbfe65f5513661ac31211f",
-    "research/phase-eleven/unit-distance/verification/disconnected-874-kanako.log": "d78773a4a61f72e2c5e811d08f73c98fe7d9ec654d99a9d41e10ee18f7ab2c55"
+    "research/phase-eleven/unit-distance/verification/disconnected-874-kanako.log": "d78773a4a61f72e2c5e811d08f73c98fe7d9ec654d99a9d41e10ee18f7ab2c55",
+    "research/phase-eleven/unit-distance/old-pair-disconnected-double.md": "7e2b9ccf352c066ebe2f84ab15e8f1220c5afa2bf07beaa549abeadd1b7ca8ec",
+    "research/phase-eleven/unit-distance/double-lock-cover.cpp": "77a31aadba88b6e06afbbd1a12d68de2cec691d61dff3129cc290316f175a94a",
+    "research/phase-eleven/unit-distance/double-lock-cpp-bridge.py": "bc378d9a33cd97de91f2a6c7d67f8490a259a308de659ecf696a7f72446758bd",
+    "research/phase-eleven/unit-distance/search-disconnected-double-lock.py": "90bce2cc756593840bf60d135e6220b4f2cd619e578b253ad3311d2c85f6e585",
+    "research/phase-eleven/unit-distance/verification/disconnected-double-cpp-kanako.log": "7ebb444bd5aee29ddd773d9df39bc078ebf693bd6f5a2c1568fb1ee13794e6f2",
+    "research/phase-eleven/unit-distance/disconnected-third-colourings.json.gz": "e3e3a13ad09637384adea092f9c06003561bc64056e3aa96425931c19ec61f43",
+    "research/phase-eleven/unit-distance/verification/disconnected-874-solves-kanako.log": "6a3125e1f19e63f0192420ae809a00e01662cdbcab36330a9c66aeeddec91dba",
+    "research/phase-eleven/unit-distance/verification/disconnected-922-kanako.log": "ad93904700679eee27e2f7507847170fffafea6cf876f2bb050153f5df931eed"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -534,6 +542,11 @@
       "base_commit": "f868829f494debfdfe9d6c17325b553270c856cb",
       "coverage": "断开三点的旧长度二端点同色关系，874 份底模精确遍历，余下独立和单边构型数",
       "kanako_receipt": "research/phase-eleven/unit-distance/verification/disconnected-874-kanako.log"
+    },
+    {
+      "base_commit": "2758850d2d6b7e72a64b12057f6b29796759cecf",
+      "coverage": "1693 点拼接的所有至多两点局部化扩张，任意不同点对都可异色；另登记断开三点长度二同色的 922 模复算",
+      "kanako_receipt": "research/phase-eleven/unit-distance/verification/disconnected-double-cpp-kanako.log"
     }
   ]
 }

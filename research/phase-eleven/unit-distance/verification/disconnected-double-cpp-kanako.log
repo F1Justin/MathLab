@@ -1,0 +1,9 @@
+77a31aadba88b6e06afbbd1a12d68de2cec691d61dff3129cc290316f175a94a  double-lock-cover.cpp
+bc378d9a33cd97de91f2a6c7d67f8490a259a308de659ecf696a7f72446758bd  double-lock-cpp-bridge.py
+90bce2cc756593840bf60d135e6220b4f2cd619e578b253ad3311d2c85f6e585  search-disconnected-double-lock.py
+kanako_before {"available": 14474756096, "swap_free": 139264, "memory_stall_10s": 0.0, "disk_free": 3095892295680}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+1693 old vertices, 874 verified colour rows, 2744 sites, exclusion ceiling 800, 7 projection tables.
+Survived size 1251944, exact probes 1251944, geometric gaps 0, elapsed 49.9338 s.
+{"bank": 874, "no_bank_witness": 0, "old_pairs": 1432278, "probed_masks": 1251944, "size_passed": 1251944}
+peak_bytes 181366784

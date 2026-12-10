@@ -1,0 +1,24 @@
+e3e3a13ad09637384adea092f9c06003561bc64056e3aa96425931c19ec61f43  disconnected-874-solves/projected-colourings.json.gz
+kanako_before {"available": 14237073408, "swap_free": 139264, "memory_stall_10s": 0.0, "disk_free": 3095890485248}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+922 verified seed models, 474 distinct relation masks for 474 terminal constraints.
+25/474 relation masks, 281 gaps in 4.2s.
+50/474 relation masks, 393 gaps in 7.8s.
+75/474 relation masks, 510 gaps in 11.9s.
+100/474 relation masks, 547 gaps in 15.6s.
+125/474 relation masks, 555 gaps in 19.8s.
+150/474 relation masks, 571 gaps in 23.7s.
+175/474 relation masks, 585 gaps in 28.6s.
+200/474 relation masks, 590 gaps in 33.6s.
+225/474 relation masks, 593 gaps in 38.5s.
+250/474 relation masks, 594 gaps in 41.9s.
+275/474 relation masks, 594 gaps in 44.0s.
+300/474 relation masks, 594 gaps in 46.4s.
+325/474 relation masks, 594 gaps in 48.6s.
+350/474 relation masks, 594 gaps in 51.0s.
+375/474 relation masks, 594 gaps in 52.9s.
+400/474 relation masks, 594 gaps in 54.9s.
+425/474 relation masks, 594 gaps in 56.9s.
+450/474 relation masks, 594 gaps in 59.0s.
+{"bank": 922, "isolated_sites": 2744, "no_bank_witness": {"independent/two-old/equal": 545, "one-edge/two-old/equal": 49}, "one_edges": 18432, "relations": 474, "unique_relation_masks": 474}
+peak_bytes 129683456
