@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 743 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 744 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6139,3 +6139,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 单点遗漏支配集的平衡计数迫使所有团同时单色或全标签，循环 Fourier 分解刻画单色方案的可能性。
 
 [原文](../phase-eleven/vizing/nonuniform-blowups-of-cycle-powers.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNITDIST-BIPARTITE-TWO-LIST-SHARP-FIVE
+
+任意平面单位距离底图的固定 k 染，k≥3，若至多五个新增点组成二分图且每点至多有 k−2 个旧邻，则必可延拓。六点可以达到不延拓，唯一障碍形状及全部失败名单均已刻画。
+
+二核小图分类、两条三边路的端点排除和精确有理坐标。
+
+[原文](../phase-eleven/unit-distance/bipartite-two-list-attachments.md)
