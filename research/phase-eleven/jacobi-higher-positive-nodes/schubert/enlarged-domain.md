@@ -41,3 +41,9 @@ The upper bound on the matched Bessel zero is $29046829/1000000$. The empty mask
 ## The tenth positive node
 
 The same mixed-group theorem holds at the tenth positive Jacobi zero for all its permitted ranks, heights and nonnegative weights. The matched Bessel zero is less than $402371/12500$. The empty mask passed at angle cap $2/25$ and the three marked masks passed at $1/10$. This covers every rank from 403. All four masks use 23 terminal bands and 1955 spatial boxes. Their smallest lower ordinate is $1940738606/2^{50}$. For ranks 88 through 402, the integer checker exhausts all 9,539,250 height pairs with $K>86$. The bounded-height theorem covers the remaining height pairs. [Interval receipt](../verification/node-10-continuum.log) · [Finite-rank receipt](../verification/node-10-finite.log)
+
+## The eleventh positive node
+
+The strict mixed-group signs hold at the eleventh positive Jacobi zero for all ranks admitting it, all $3\le H\le K<n$, and arbitrary finite nonnegative weights. The upper enclosure of the matched Bessel zero is $8833077/250000$. The empty mask certifies at angle cap $3/40$, while all marked masks certify at $1/10$. This covers every rank from 472. The four masks each use 26 terminal bands and 2,392 spatial boxes. The least rounded lower ordinate is $881876244/2^{50}$.
+
+For ranks 88 through 471, integer evaluation at the genuine Jacobi nodes covers all 15,868,160 pairs with $1\le H\le K<n$ and $K>86$. Every reported mixed-group margin is positive. The bounded-height theorem covers the remaining cases. [Interval receipt](../verification/node-11-continuum.log) · [Finite-rank receipt](../verification/node-11-finite.log)

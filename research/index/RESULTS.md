@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 488 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 489 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4097,3 +4097,13 @@ Lambert W 共轭双奇点决定交错相位。用两个解析端区和 3068 个�
 用三角棱柱沿每次单位步传输模三色差，16 条短闭步将三染假设约化成三种模三矛盾。两个二元角色给出四色上界。
 
 [原文](../phase-eleven/unit-distance/direction-intervals.md)
+
+## [Schubert 第九至第十一个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-ELEVENTH-JACOBI-NODE-ALL-RANKS
+
+在从最右侧计的第十一个正 Jacobi 节点，任意合法秩及 3≤H≤K<n 的双长列 1^p,2^q,H,K 板，每个有效混合组在任意有限非负权下均有严格外向符号。
+
+四种短列掩码由归一化 Bernstein 证书覆盖秩至少 472。秩 88 至 471 时用整数前缀穷尽 15,868,160 个 K>86 的高度对，其余高度由有界高列定理覆盖。
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md)

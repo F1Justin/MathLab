@@ -101,7 +101,7 @@
     ]
   },
   "source_dependencies": {
-    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md": "434c8cc4c79968d208d8334f25ec40f9fce002ee17bea1ca21d0eb71e74ef25a",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md": "7157aaa590e8f424cc6a098f2af76ccb7b50869f232a517d2d7612711cfc8337",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_higher_nodes.py": "19f67e7832c1c8ecb0b8e2d93d73f6a2a706bb015f81a26f43f058855254e137",
     "research/phase-eleven/jacobi-first-cut-mean/schubert/check_refined_triangles.py": "c9a507fe6fd66afb4d04b62cb964f63f4534a9dc11bd05231d17034af85ad289",
     "research/phase-eleven/jacobi-first-cut-normalization/schubert/check_normalized_triangle.py": "709e1a48cb58877633411880045377bbd146a6a36dc9f4be0fce7fb2fa21868a",
@@ -211,6 +211,113 @@
           ]
         ]
       }
+    },
+    {
+      "base_commit": "fb3c349af8cc234de944f12d5a0e1d936fdc6cec",
+      "scope": "All admissible ranks, heights and finite nonnegative weights at positive node eleven.",
+      "continuum": [
+        {
+          "index": 11,
+          "mask": 0,
+          "angle_cap": "3/40",
+          "root_upper": "8833077/250000",
+          "rank_floor": 472,
+          "leaves": 2392,
+          "strips": 26,
+          "minimum": [
+            881876244,
+            104,
+            0
+          ],
+          "scale": 1125899906842624
+        },
+        {
+          "index": 11,
+          "mask": 1,
+          "angle_cap": "1/10",
+          "root_upper": "8833077/250000",
+          "rank_floor": 354,
+          "leaves": 2392,
+          "strips": 26,
+          "minimum": [
+            30457942076153,
+            41,
+            25
+          ],
+          "scale": 1125899906842624
+        },
+        {
+          "index": 11,
+          "mask": 2,
+          "angle_cap": "1/10",
+          "root_upper": "8833077/250000",
+          "rank_floor": 354,
+          "leaves": 2392,
+          "strips": 26,
+          "minimum": [
+            30151294314728,
+            41,
+            25
+          ],
+          "scale": 1125899906842624
+        },
+        {
+          "index": 11,
+          "mask": 3,
+          "angle_cap": "1/10",
+          "root_upper": "8833077/250000",
+          "rank_floor": 354,
+          "leaves": 2392,
+          "strips": 26,
+          "minimum": [
+            30177995122239,
+            41,
+            25
+          ],
+          "scale": 1125899906842624
+        }
+      ],
+      "finite_rank": {
+        "index": 11,
+        "rank_range": [
+          88,
+          471
+        ],
+        "second_heights": "87..n-1",
+        "height_pairs": 15868160,
+        "denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376",
+        "least_numerators": [
+          [
+            93101382278520686746705453009675819821524419306454527504489102145074981936337970385649664,
+            471,
+            1,
+            87
+          ],
+          [
+            92159173778643112461494264450132287842500978063305282867353668729908437320998460777251636,
+            471,
+            2,
+            87
+          ],
+          [
+            92159173778643112461494264450132287842500978063305282867353668729908437320998460777251636,
+            471,
+            2,
+            87
+          ],
+          [
+            91092974463928593713204159538992190446335642494291257577346618835343609428624449036686408,
+            471,
+            3,
+            87
+          ]
+        ]
+      },
+      "receipts": {
+        "continuum": "node-11-continuum.log",
+        "finite": "node-11-finite.log"
+      },
+      "machine": "Kanako serial guard with one CPU, 2 GiB memory and no swap"
     }
   ]
 }
