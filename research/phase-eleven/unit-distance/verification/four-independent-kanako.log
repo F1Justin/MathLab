@@ -1,0 +1,4 @@
+kanako_before {"available": 14787039232, "swap_free": 110592, "memory_stall_10s": 0.0, "disk_free": 3095312826368}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"bank": 984, "best_weight_total_and_bound": [117, 188], "gaps": 0, "max_models_blocked_by_one_site": 655, "min_blocked_sites_for_one_model": 233, "search": {"depth_0": 1, "depth_1": 233, "depth_2": 47897, "depth_3": 8346412}, "sites": 2744, "status": "complete"}
+peak_bytes 189513728

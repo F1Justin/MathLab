@@ -238,7 +238,11 @@
     "research/phase-eleven/unit-distance/local-four-star-centres.md": "497b365b1cf059e4766d2e108506f5bc38225f4995c3446f3c73c2588250c270",
     "research/phase-eleven/unit-distance/planar-exterior/verify-local-four-star-centres.py": "09fede86d1c12b932041725f4f3cfa4a62be73b012c544fbf8f94824a584299b",
     "research/phase-eleven/unit-distance/verification/local-four-star-centres.json": "6d6bc52ab2a27c6f746fa14b3b7440f78cd882af041a1cc5972cc883c79868c4",
-    "research/phase-eleven/unit-distance/verification/local-four-star-centres-kanako.log": "2f38f250cc14972db4f15ea68ec26bf15f751dc9a047354a917e4ee4271628c5"
+    "research/phase-eleven/unit-distance/verification/local-four-star-centres-kanako.log": "2f38f250cc14972db4f15ea68ec26bf15f751dc9a047354a917e4ee4271628c5",
+    "research/phase-eleven/unit-distance/independent-four-attachments.md": "98b45651b2be76d3d5b3eb7b085409edb04cdf5ddb1017a7f4c61f881b29b9bc",
+    "research/phase-eleven/unit-distance/verify-four-independent-cover.py": "ca7afc1fd62d5c4997c62d78ebf70a948d7336cb6c1c230d52d67b426140cf4d",
+    "research/phase-eleven/unit-distance/verification/four-independent.json": "be09b93e4de220942ddb6560a5bd9144a305cf8e2eaae5d0859c8a33ed912ecb",
+    "research/phase-eleven/unit-distance/verification/four-independent-kanako.log": "c0031cd3401cfd1631b3390c4269392ec9d589888bd54a1cf52f130400997ea4"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -700,6 +704,12 @@
       "graph": "fixed exact 1693-point seed",
       "extensions": "up to four arbitrary planar points with at least one addition of old degree at most two",
       "verification": "complete minimal-degree local star geometry, 984 checked base five-colourings"
+    },
+    {
+      "base_commit": "1f5ff8ec484e288abe1f1e0bd7bbab3469e436ff",
+      "graph": "fixed 1693-point seed",
+      "extensions": "up to four mutually nonadjacent arbitrary plane points",
+      "proof": "complete reverse incidence set-cover enumeration over 984 verified base colourings"
     }
   ]
 }
