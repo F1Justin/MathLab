@@ -1,0 +1,9 @@
+kanako_before {"available": 14462066688, "swap_free": 155648, "memory_stall_10s": 0.0, "disk_free": 3096144658432}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+b72b1db460ca3121d82cc7f37b2eaab224c8cd18727eae5a21bfaec9bdcc2765  check_large_node_index.py
+[3/4,15/16]: empty transfer < 0.15, marked transfer < 0.365, free margin > 0.383.
+[15/16,63/64]: empty transfer < 0.508, marked transfer < 0.475, free margin > 0.509.
+Short-first marked pairs retain a strict margin in both frequency ranges.
+All actual second-height increments are positive from k*u = 38.
+Every positive node of right-hand index at least 1021 is covered.
+peak_bytes 12275712

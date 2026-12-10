@@ -42,6 +42,8 @@
 
 若 \(n\ge118K\)，双长列在全部角区有严格混合符号，因而全行有 \(n\) 个简单负根。这把此前同一范围的秩高倍数从 256 降到 118。 [全角度比例界](jacobi-higher-positive-nodes/schubert/short-proportion-118.md)
 
+在 \(n\sin\theta\ge2650\) 的实际正 Jacobi 节点，双长列的所有有效混合组均严格外向，列高任意。于是从右数第 1021 个及其后的正节点全部闭合。 [统一节点指标界](jacobi-higher-positive-nodes/schubert/large-node-index.md)
+
 任意底板及其相邻行扩张，在每部分统一加足够多的单位权全高列后严格交错。所需宽度只依赖秩，旧列可以带任意非负权。固定原底板时，最靠近零的根有锐利首项 \(-(m-1)!q^{-(m-1)}\)。一般双长列及无宽度条件的相邻行交错仍开放。[宽板相邻行](schubert/wide-row-interlacing.md)
 
 ## Gamma 集合划分

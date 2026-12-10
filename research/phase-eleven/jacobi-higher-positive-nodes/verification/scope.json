@@ -111,7 +111,7 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md": "b985bbb2c432c8df4f6695cc8724d87258f0e81bf84fd49f678c71f00c9567dd",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_central_prefix_legendre.py": "a12368a4be6c82d864dd59c7ccaf4eee6c362549f0a618d57e97a8ef0b2e4426",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-prefix-legendre.log": "32b66b6cfe53002f785e1b01018ed4e3f13bad45a6dc8f224a2f682270133e86",
-    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "30b5b5aee1baba2085d3cc23bc4284f08a32b4e53e42c1f4c3cd6b3e840c43ed",
+    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "96296a2eff9bfc08596db9805b985bf50c29c7bcc7ab5a3072c8b272efd9191b",
     "research/phase-ten/schubert/finite-central-cutoff.md": "d1c053938ce5ba1a8630184507c50e5ec42eb61f81fa3fe790e24f6662eedb0d",
     "research/phase-ten/schubert/finite-central-convolution.md": "c9b6dfa4433c6df02d821b333bd967f5b19a73b7818ad32ea5ed4f078d3f65fe",
     "research/phase-ten/schubert/free-frequency-cutoff.md": "283909e23773e36b60b34130cdc77117959e23457175606c188235af33c1a881",
@@ -142,7 +142,10 @@
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/upper-500-and-225-kanako.log": "edfa70a25e2e633b14f20665a4a91a35af099a46a7f68ae83c96856dc9b3992c",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/short-proportion-118.md": "7269760bebd1d3ced4ab0859e4b9d11d6fa887cb8d671e6818c43034736b044f",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_proportion_118.py": "b74312c77f74950771b3277c1fcefac1b1fe99ffa6638e6cda31e06519a6a79e",
-    "research/phase-eleven/jacobi-higher-positive-nodes/verification/short-proportion-118-kanako.log": "8173476ecfb3684f0dcff54626842e78499d40b241f36ecb4d635b20b2138add"
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/short-proportion-118-kanako.log": "8173476ecfb3684f0dcff54626842e78499d40b241f36ecb4d635b20b2138add",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/large-node-index.md": "ec466a8d960a9b042023212204575bd6570125d257ae1211cc4d7d2cd8b19da7",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_large_node_index.py": "b72b1db460ca3121d82cc7f37b2eaab224c8cd18727eae5a21bfaec9bdcc2765",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/large-node-index-kanako.log": "3568f6af9ee39d1922b8717a843ffb665e07af100d7b7f619119bcac4c81ad01"
   },
   "subsequent_scope": [
     {
@@ -569,6 +572,12 @@
       "scope": "All angles and all legal weighted two-long-column parameters under n >= 118K.",
       "receipt": "short-proportion-118-kanako.log",
       "method": "Truncated weighted reverse transfer, archived free angular certificates, and Fejer-large-frequency increments."
+    },
+    {
+      "base_commit": "0346b74b1f763bc3242e5a93a0746935a7e5d3a1",
+      "scope": "All positive Jacobi nodes at n sin(theta) >= 2650, including every right-hand index at least 1021.",
+      "receipt": "large-node-index-kanako.log",
+      "method": "Spectral transfer proportional to the second frequency, combined with improved late-coordinate covariance increments."
     }
   ]
 }

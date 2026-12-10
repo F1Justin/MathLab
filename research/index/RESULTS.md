@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 623 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 624 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4997,3 +4997,13 @@ For every legal double-long-column board 1^p,2^q,H,K with n >= 118K and independ
 证明稿
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/short-proportion-118.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-DOUBLE-HIGH-NODE-INDEX
+
+For any admissible two-long-column weighted board, all present mixed quotients have the strict outward sign at every positive Jacobi node with n sin(theta) >= 2650. In particular every right-hand positive index >= 1021 is covered without a height restriction.
+
+证明稿
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/large-node-index.md)

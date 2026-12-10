@@ -24,3 +24,5 @@
 改进 Fejér 尾质量与自由首截估计后，全高度截点降至 \(K\sin\theta\ge500\)，在 \(K\le n/2\) 时降至 225。两条界都允许任意有限非负列权。 [证明](schubert/upper-500-and-225.md) · [有理复算](verification/upper-500-and-225-kanako.log)
 
 双长列的全角度秩高比例界从 \(n\ge256K\) 降至 \(n\ge118K\)。所有合法第一列高和任意独立有限非负列权都适用，全行恰有 \(n\) 个简单负根。 [证明](schubert/short-proportion-118.md) · [有理复算](verification/short-proportion-118-kanako.log)
+
+当 \(n\sin\theta\ge2650\) 时双长列在该正 Jacobi 节点的所有有效混合组严格外向，列高和有限非负权任意。从右计第 1021 个及其后的正节点因此全秩闭合。 [证明](schubert/large-node-index.md) · [有理复算](verification/large-node-index-kanako.log)
