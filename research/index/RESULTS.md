@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 756 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 757 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6267,3 +6267,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 逐边核对显式五色见证；五色下界来自固定子图。
 
 [原文](../phase-eleven/unit-distance/dense-active-1747.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-FULL-HEIGHT-DENSE-ALL-SHORT-MASKS
+
+1^p,2^q,(n−1)^h 棋盘上，含短列的指定选列集若选中至少 ceil((n−2)/2) 个满高列，则其可行物理列组剥离 gamma 严格交错空板。n≤15 可取消选列规模限制。
+
+利用相邻三秩的回返层精确归并、统一 Bernstein 前缀与下降阶乘尾控制。
+
+[原文](../phase-eleven/full-height-columns/schubert/full-height-dense-short-masks.md)
