@@ -1,0 +1,12 @@
+kanako
+guard_before not-found inactive
+d0c64f451cda0e688d7360d2d933be5bb9571997f7f8b0c085d49d244b1883c7  search-pinned-five-terminals.py
+95b765e538f566d79d9894b26730b62be87b764a4b7cae44e51734fc0d204ea1  pinned-four-shortlist.json
+b3b914047ea0cd796cf445526060e0b07bfc6c4136672f1a694c72a2e3c3cea3  pinned-four-first-colourings.json.gz
+fea1e7859376da224e9708fd857431eef160eae8a5f4d8f0ade7f92a5d5694c2  pinned-four-more-colourings.json.gz
+31fdb281142b0a1f311b034ff3e635f60b8f1108ba63ffdabdb3048fdf986132  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/prime-heights-and-closed-lists/drat-trim
+kanako_before {"available": 14857338880, "swap_free": 204800, "memory_stall_10s": 0.0, "disk_free": 3095079829504}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"eligible_sites": 2717, "initial_gaps": 0, "initial_models": 115}
+peak_bytes 190652416
+guard_exit 0

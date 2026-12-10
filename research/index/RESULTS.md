@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 721 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 722 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5915,3 +5915,13 @@ An odd distinct covering with no actual multiple-of-45 modulus must have at leas
 Complete six-group elimination. For its final template, deduct exact prefix losses from the distortion suffix budget and use exact low-product distribution before 187 double-mark root assignments are exhausted.
 
 [原文](../phase-eleven/erdos-selfridge/no45-final-deep-case.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UD-1693-PINNED-FIVE-TERMINAL-INDEPENDENT-CLOSURE
+
+The exact 1693-vertex seed with the three specified hard independent attachments still admits a five-colouring that identifies distance-two terminals 980 and 1006 after any two further mutually independent planar attachments that avoid unit adjacency to all three fixed attachments.
+
+Exact all-plane five-contact reduction, normalized and checked equal-terminal five-colouring witnesses, and independent exhaustive pair-support verification over 3,682,947 eligible pairs.
+
+[原文](../phase-eleven/unit-distance/pinned-five-terminal-closure.md)
