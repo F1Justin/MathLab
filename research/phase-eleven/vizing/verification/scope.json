@@ -13,7 +13,10 @@
     "research/phase-eleven/vizing/verification/pendant-corona-product-kanako.log": "f2d1bf663dd7918ae0f723d14ad3ada426aee852b63ac76a38bc2e12239b1abb",
     "research/phase-eleven/vizing/one-pendant-corona.md": "4859d24b85e4b561eeb2528a02472b5ce0fc639b6c5284e13b50509ca0936baf",
     "research/phase-eleven/vizing/check_one_pendant_corona.py": "13fe985675b0fa8c0c0bdc1e360f1978e2cf7310a4ade2003bf8d0d99ae1e7d1",
-    "research/phase-eleven/vizing/verification/one-pendant-corona-kanako.log": "558d795296000ace674ac917331467b695e8ac4435318a389560208e8b990178"
+    "research/phase-eleven/vizing/verification/one-pendant-corona-kanako.log": "558d795296000ace674ac917331467b695e8ac4435318a389560208e8b990178",
+    "research/phase-eleven/vizing/star-variable-corona.md": "c74ceaf66b32b5492025962bdf46cef173cb54ce9d8fa3794ad5c0ea10e4de9c",
+    "research/phase-eleven/vizing/check_star_variable_corona.py": "80074526e841aaa37edca42a19fcfb5bf86cb4ca043bfd7fcfe47b3c85b91a22",
+    "research/phase-eleven/vizing/verification/star-variable-corona-kanako.log": "4f5bda8c9349befee8d9eda0bd22cc6e226fa6e410b211ad7470fc92b24a9084"
   },
   "subsequent_scope": [
     {
@@ -48,6 +51,12 @@
       "threshold_examples": 2,
       "machine": "Kanako serial guard",
       "receipt": "one-pendant-corona-kanako.log"
+    },
+    {
+      "base_commit": "d853f6470702cfe3c350601a2bac5a83d2d3b801",
+      "scope": "Star versus arbitrary variable pendant corona, exact core formula in the controlled single-leaf regime and sharp error in general.",
+      "receipt": "star-variable-corona-kanako.log",
+      "method": "Row averaging and a matching family, plus direct closed-neighbourhood minimization on examples."
     }
   ]
 }

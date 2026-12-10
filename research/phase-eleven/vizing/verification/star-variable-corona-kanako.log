@@ -1,0 +1,13 @@
+kanako_before {"available": 16201744384, "swap_free": 53248, "memory_stall_10s": 0.0, "disk_free": 3096184741888}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+80074526e841aaa37edca42a19fcfb5bf86cb4ca043bfd7fcfe47b3c85b91a22  check_star_variable_corona.py
+95d92d2eaecb8988c383de6de543a84ce39110921e8329ecec2906dc873286db  check_pendant_corona_product.py
+Star 2, core order 1, leaf counts (1,): domination 2, core cost 2
+Star 2, core order 2, leaf counts (1, 2): domination 4, core cost 4
+Star 2, core order 3, leaf counts (2, 3, 5): domination 8, core cost 8
+Star 3, core order 3, leaf counts (2, 2, 2): domination 8, core cost 8
+Star 3, core order 3, leaf counts (1, 2, 1): domination 6, core cost 6
+Star 3, core order 3, leaf counts (2, 1, 5): domination 9, core cost 9
+Star 4, core order 2, leaf counts (2, 3): domination 7, core cost 7
+Star 2, core order 5, leaf counts (1, 1, 2, 2, 2): domination 10, core cost 11
+peak_bytes 11812864
