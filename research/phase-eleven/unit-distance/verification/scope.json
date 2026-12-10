@@ -178,7 +178,10 @@
     "research/phase-eleven/unit-distance/three-old-terminals-complete.md": "9003a7aeba1dded7958f701fe779bc8ff2f4e559b94ddfa7dd2b348e30a43a39",
     "research/phase-eleven/unit-distance/disconnected-fourth-colourings.json.gz": "5afff06733f317e4ccaf51296f5f4e0e3836cc9077c74e9d5bc53504eba935b5",
     "research/phase-eleven/unit-distance/verification/disconnected-922-final-solves-kanako.log": "0d88ef002c0a718b5b15f04198c3a3a2865db623fdf529854987ab35ef8dbcfe",
-    "research/phase-eleven/unit-distance/verification/disconnected-984-and-sqrt-three-kanako.log": "6e0ac5d0ffc26b2760a10859d3628300b9c0c6230e81606e16eb604c04f4f379"
+    "research/phase-eleven/unit-distance/verification/disconnected-984-and-sqrt-three-kanako.log": "6e0ac5d0ffc26b2760a10859d3628300b9c0c6230e81606e16eb604c04f4f379",
+    "research/phase-eleven/unit-distance/new-terminal-midpoints.md": "fea601e429b97a6bc4646d923b8e8678db4ab7cdda9df5e0997ed70d8438e433",
+    "research/phase-eleven/unit-distance/verify-new-terminal-midpoints.py": "bcec19ae156de6bdd69536bbb4f172714ff017fa017a4037b677c6714cb7a553",
+    "research/phase-eleven/unit-distance/verification/new-terminal-midpoints-kanako.log": "069371f15991abb69152953bdb770915eafe16ee19c610df7e7d2f8a722d7064"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -566,6 +569,15 @@
       "base_commit": "337ed00dc4456fb98fa6eeb5d29c10de090f4b98",
       "coverage": "任意至多三点扩张的两旧长度二端点均能实现两种色关系；任意至多一点扩张的 sqrt(3) 端点两种色关系；984 五染无求解器全量复算",
       "kanako_receipt": "research/phase-eleven/unit-distance/verification/disconnected-984-and-sqrt-three-kanako.log"
+    },
+    {
+      "base_commit": "38a54f8c05bbe87f8cf8196fb04c16353ed6a26b",
+      "distance": 2,
+      "new_terminals": 2,
+      "new_shape": "length-two midpoint path",
+      "bank": 984,
+      "coverage": "31503 paths after the proved degree and layer reductions",
+      "method": "exact cyclotomic geometry and checked base witnesses, no solver"
     }
   ]
 }

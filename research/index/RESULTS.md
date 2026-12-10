@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 656 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 657 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5303,3 +5303,13 @@ In any dominating placement in G square H, the rows supplied from neighboring co
 证明稿
 
 [原文](../phase-eleven/vizing/heawood-rank-six.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UD-THREE-POINT-LENGTH-TWO-NEW-MIDPOINT
+
+Every three-point O[1/7] extension of the 1693-vertex seed with two new distance-two terminals and their midpoint allows both endpoint colour relations in ordinary five-colourings. The residual geometry consists of 31503 paths, verified against a bank of 984 checked base colourings.
+
+证明稿
+
+[原文](../phase-eleven/unit-distance/new-terminal-midpoints.md)

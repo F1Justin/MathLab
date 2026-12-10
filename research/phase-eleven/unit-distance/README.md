@@ -61,3 +61,5 @@
 分类七边形模各分母层中全部 \(3^{m/2}\) 长度的位移，导出 \(\sqrt3\) 的 294 个精确方向，并独立复核 De Neve 等人的 33 点双距离六色图。1693 点底图的 454 对 \(\sqrt3\) 端点都可同色，故这个底图内没有强制异色组件。 [方向分类与证书](sqrt-three-directions.md)
 
 在任意至多三点局部化扩张中，所有相距二的两个旧端点都可同色，也可异色。984 份底模的无求解器全量回放为零缺口。任意单点扩张中的 \(\sqrt3\) 端点也都有同色与异色见证。 [三点完整定理](three-old-terminals-complete.md) · [根号三单点定理](sqrt-three-directions.md)
+
+长度二的两个终端和它们的中点均为新增点时，两种端点关系都能实现。度数归约后的 31503 条路径全部由经过逐边核验的底图五染覆盖。 [证明](new-terminal-midpoints.md) · [复算](verification/new-terminal-midpoints-kanako.log)
