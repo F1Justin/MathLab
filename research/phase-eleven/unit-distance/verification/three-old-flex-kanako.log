@@ -1,0 +1,11 @@
+kanako
+guard_before not-found inactive
+4959b1dd8fa460dcceee938beccf1978789214eab8db88ed5d04b97a400f5dbb  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-three-old-frontier.zs6AuNNf/research/phase-eleven/unit-distance/planar-exterior/verify-three-old-list-flexibility.py
+8e8e4834023371d885a1fd6aea793c3ee0e4bed29ea125edf6d31ae646a9d695  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-three-old-frontier.zs6AuNNf/research/phase-eleven/unit-distance/planar-exterior/verify-five-three-old-disconnected.py
+b938a5ef01f732878aaa41922fddd80f86a30735c6f61ff867c33a67c58b384c  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-three-old-frontier.zs6AuNNf/research/phase-eleven/unit-distance/new-terminal-frontier.py
+2f1e45b985042fdc63139b68b582b0523e00143ac4f48d3b1d0b0d22afb74ba2  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-three-old-frontier.zs6AuNNf/research/phase-eleven/unit-distance/verification/planar-circle-complete.json
+kanako_before {"available": 14638456832, "swap_free": 237568, "memory_stall_10s": 0.0, "disk_free": 3094840201216}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"bank": 984, "edges": [12948, 0, 2], "equal_gap_count": 0, "equal_gap_examples": 0, "exterior_centres": 14, "local_centres": 6406, "min_pair": 40, "min_single": 99, "old_nonadjacent_pairs": 1422096, "pair_gaps": 0, "single_gaps": 0}
+peak_bytes 189632512
+guard_exit 0

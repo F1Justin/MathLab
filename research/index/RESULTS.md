@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 748 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 750 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6189,3 +6189,21 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 精确带符号层、下降阶乘吸收总变差、固定 Bernstein 前缀。
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-third-selection.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNITDIST-UP-TO-THREE-OLD-LIST-FLEXIBILITY
+
+固定 1693 点种子，任意至多五个平面点的每点旧度至多三时，扩张仍恰需五色；若新增图二分，则六点也成立。
+
+全平面恰三接触几何、相邻点的共同真五染名单、五点几何图的名单扩张。
+
+[原文](../phase-eleven/unit-distance/three-old-list-flexibility.md)
+
+### ML-UNITDIST-ALL-NONADJACENT-OLD-PAIRS-CAN-AGREE
+
+1693 点种子的全部 1,422,096 个非邻点对分别都有使其同色的真五染，与已有异色自由合并给出两种关系。
+
+在 984 份逐边核验模型上逐个完整非邻旧点对核验。
+
+[原文](../phase-eleven/unit-distance/three-old-list-flexibility.md)
