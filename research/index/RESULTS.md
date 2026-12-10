@@ -6681,3 +6681,5 @@ If modulus 243 is ineffective at the eight-group boundary, 63, 175, and 525 are 
 exact-root-position-replay-and-private-point-deletion
 
 [原文](../phase-eleven/erdos-selfridge/no45-eight-group-deep-seven-position.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)

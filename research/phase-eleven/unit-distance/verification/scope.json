@@ -396,7 +396,13 @@
     "research/phase-eleven/unit-distance/verification/five-shortest-cover/artifacts.tar.xz": "f1834a10834ba38fce716d365b2afec681d7918a41df305442ed8c5d422817a9",
     "research/phase-eleven/unit-distance/verification/five-shortest-cover/independent-replay.json": "a529908018ebed78328d9a247cf292f323bd1b3bd81f6da2208486ce4cffe77e",
     "research/phase-eleven/unit-distance/verification/five-shortest-cover/kanako.log": "da29184900f15ebef45350a5dd605d88a3438ea33243a5a0a8f7e3909f96c0fa",
-    "research/phase-eleven/unit-distance/verification/five-shortest-cover/shortest-cover-result.json": "ff870c160525912a2f8d1c64c8d94ce905e973f25efc34d6113faea1b098a1cf"
+    "research/phase-eleven/unit-distance/verification/five-shortest-cover/shortest-cover-result.json": "ff870c160525912a2f8d1c64c8d94ce905e973f25efc34d6113faea1b098a1cf",
+    "research/phase-eleven/unit-distance/search-five-minimal-cover.py": "26606cb29d34843014bd0159c892fda9132dcfc698151a681bd51fe50da966e6",
+    "research/phase-eleven/unit-distance/verify-five-minimal-cover.py": "e9548ec0c8e001924b10d05b523912b7b34cdd1fd4aca49e8deabc94919cf34f",
+    "research/phase-eleven/unit-distance/verification/five-minimal-cover/artifacts.tar.xz": "97cb295c5b4b7c18bff48809d725e515d7835db6cd7286ca75afea2396a05384",
+    "research/phase-eleven/unit-distance/verification/five-minimal-cover/independent-replay.json": "d3d0e1bcca1ffe1cddb945238ab0c322021f882b3e58abfe0ff9361bf3f6a870",
+    "research/phase-eleven/unit-distance/verification/five-minimal-cover/kanako.log": "e4fe1ed7c0c52e8c5ff2eec4e9b78413ae6208a6baf466f761515902f5aaf387",
+    "research/phase-eleven/unit-distance/verification/five-minimal-cover/minimal-cover-result.json": "a72e969ecde58fa7ad9bf956ccec519bac4f82ac29f309b90972a0a954dd2dd3"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1090,6 +1096,13 @@
       "verification": "Exact geometry and witnessed ordinary five-colouring for both missing pairs, subset reduction certificate and independent direct replay over 14,718,025 pairs. Contains raw 27 selection stages and 26 graph witnesses.",
       "status": "proved-for-pair-covering",
       "open": "Bounds 3–5 hit per-stage attempt limits. Every actual added set in those stages was a triple."
+    },
+    {
+      "base_commit": "0f4d95b6fd08d84e4c0bcf78525225af29c51485",
+      "claim": "Eight actual five-point graphs satisfied the five proper-subset witness conditions; each has an independently replayed genuine five-colouring.",
+      "verification": "Archived eight exact geometry and DIMACS bundles, eight site formula replays, 32 true induced extensions, and raw bounded search receipt.",
+      "status": "verified-bounded-search",
+      "open": "Neither the five-point class nor even the additional selector constraints were exhausted. For a fixed four-site core the enlarged bank left 20 candidate sites."
     }
   ]
 }
