@@ -6097,3 +6097,5 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 精确单位圆交点、各候选的色表 Hall 条件、逐边核验的种子着色和完整局部构型遍历。
 
 [原文](../phase-eleven/unit-distance/five-point-three-old-reduction.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)

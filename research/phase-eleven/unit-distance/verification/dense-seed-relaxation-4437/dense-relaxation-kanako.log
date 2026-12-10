@@ -1,0 +1,14 @@
+kanako
+guard_before not-found inactive
+7b43f3e11112226fbb604ba02e603124f6943ed89901a4045c55a5d247db179f  continue-dense-seed-relaxation.py
+53d41842ebe9aaa1651053505c8dcf6590e6fc06bac6b5f08ac85368bae287db  search-dense-seed-attachments.py
+a19fe6c5da2fc7f813a925228c58daa23820022728a908f33eda1f930c3992f7  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-dense-seed.ealxovfT/full/geometry.json.gz
+fe950f9a0ce414a2abd4f858477dc1076dc540a77703037052c246387f544f14  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-dense-seed.ealxovfT/full/witness-6.txt
+31fdb281142b0a1f311b034ff3e635f60b8f1108ba63ffdabdb3048fdf986132  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/prime-heights-and-closed-lists/drat-trim
+kanako_before {"available": 14248980480, "swap_free": 258048, "memory_stall_10s": 0.0, "disk_free": 3094843195392}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"k": 5, "cnf_sha256": "ae3ec5b53a2643d4124870a1762c2eca85cd3ac73487b0b0294ef13721a2fab7", "starting_conflicts": 234}
+{"k": 5, "stats": {"restarts": 24712, "conflicts": 448071, "decisions": 3633947, "propagations": 467933363}, "solver_answer": null}
+{"complete_edges": 33226, "relaxed_edges": 26338, "relaxed_five": "UNKNOWN", "six": "SAT_VERIFIED", "vertices": 4437}
+peak_bytes 383725568
+guard_exit 0
