@@ -27,3 +27,5 @@
 满高 Ferrers 板的整个加权 \(Z\) 多项式已闭合。任意秩、任意列数、任意非负选列集权和空集权一，均有与秩相等的简单负根。每个非空组除去 \(y\) 后严格交错空板 Gamma 多项式。 [全参数满高定理](schubert/full-height-gamma-interlacing.md)
 
 满高板的每个 Gamma 根对每个独立列权的导数严格为正，零权处取右导数。整个 \(Z\) 的两支非中心根随增权远离 \(-1\)。固定满高选列数的贡献除去 \(y\) 后，根在每个空板间隙内随选列数严格右移。 [全秩根迁移定理](schubert/full-height-root-monotonicity.md)
+
+共同高度 \(n-2\) 的任意指定非空列集也有全秩定理。其剥离 \(y\) 的 gamma 贡献始终仅有简单负根，每个根严格落在同序空板间隙的右端左侧。Chebyshev 第一类乘子把两条互相交错的 Laguerre 符号转成整族严格交错的 gamma 贡献。 [倒数第二行指定列定理](schubert/penultimate-selected-column-gamma-roots.md)

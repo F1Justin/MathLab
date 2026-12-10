@@ -208,7 +208,8 @@
   "source_dependencies": {
     "research/phase-eleven/full-height-columns/schubert/selected-column-gamma-roots.md": "dc53bc1668bb49f71ca0bf69e6b27c91140f45bde91addd59ac8a5bb1702bedc",
     "research/phase-eleven/full-height-columns/schubert/full-height-gamma-interlacing.md": "a198ddd00694e278663b963d349b8de9026570e40c649dc301601b47cb8e08cc",
-    "research/phase-eleven/full-height-columns/schubert/full-height-root-monotonicity.md": "7678828c396ca6ea35a4a49c07790afad13436716e493c27f8aa2b5870c4e6dc"
+    "research/phase-eleven/full-height-columns/schubert/full-height-root-monotonicity.md": "7678828c396ca6ea35a4a49c07790afad13436716e493c27f8aa2b5870c4e6dc",
+    "research/phase-eleven/full-height-columns/schubert/penultimate-selected-column-gamma-roots.md": "7a8fa0aff3bafd20c13627035d5c91bba424a5b419f4aeb7abf9e2c0d438bea8"
   },
   "subsequent_scope": [
     {
@@ -229,6 +230,13 @@
       "boards": "all ranks n>=2 and arbitrary finite widths, all full-height columns",
       "weights": "independent nonnegative weights or size totals ordered by two-by-two minors",
       "proof": "strict Laguerre root movement, Chebyshev multiplier dilation and signed Wronskians"
+    },
+    {
+      "base_commit": "443f3bebab703e4cad7bd12a39229d7471ef6487",
+      "rank": "all admissible ranks",
+      "heights": "the selected columns have common height n-2",
+      "selection": "all 1 <= m <= n-2",
+      "method": "Exact last-step decomposition, a Laguerre pencil with negative residues and a first-kind Chebyshev Pólya–Schur transfer."
     }
   ]
 }
