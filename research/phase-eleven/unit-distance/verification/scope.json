@@ -366,7 +366,11 @@
     "research/phase-eleven/unit-distance/verification/dense-release-4437/final-pins.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
     "research/phase-eleven/unit-distance/verification/dense-release-4437/release-result.json": "8bea278050f52b72f935a009b35fb322200a8f9d873095e1d0146db341e7ab10",
     "research/phase-eleven/unit-distance/verification/dense-release-4437/phase-five.txt": "6ccdb421d9d09b9f86f2ec1c041c0ed0d39e59776675069cd3875eee3131000e",
-    "research/phase-eleven/unit-distance/verification/dense-release-4437/dense-release-kanako.log": "6b1effbd1b2c599bdfde222c2058e4933aa8660a8976bf8bc8cc44158c1c45a1"
+    "research/phase-eleven/unit-distance/verification/dense-release-4437/dense-release-kanako.log": "6b1effbd1b2c599bdfde222c2058e4933aa8660a8976bf8bc8cc44158c1c45a1",
+    "research/phase-eleven/unit-distance/five-point-three-old-four-neighbours.md": "54121e88713fafb8104d878be45aae2a7d5dab74b81f3e6830367f6263d48aac",
+    "research/phase-eleven/unit-distance/planar-exterior/verify-five-mixed-stars.py": "c7adc04931979e508664df61b63ff502d2b8e445884487f94157887f2b170c76",
+    "research/phase-eleven/unit-distance/verification/five-mixed-stars-three/three-four-neighbours.json": "5dd813689b9f5af734999a1e45e330e81f58fd6eff2b8584a3e97b1c1556fafd",
+    "research/phase-eleven/unit-distance/verification/five-mixed-stars-three/three-four-neighbours-kanako.log": "a03ee766dda344066202474cd4927e39a4ef48bae5e11e3fe273a19a474c4c5e"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1009,6 +1013,11 @@
       "base_commit": "fe0b3f42565add284263b1f9b646b44af6c456f2",
       "decision": "全部假设撤销后的真实 4437 图仍限时未知。",
       "proof_status": "实验原始日志、逐步解除项和空终点假设。"
+    },
+    {
+      "base_commit": "2db97e7510013073982bf9981d07d6d551ebfae9",
+      "decision": "三旧接触且新增度四的星心分支闭合。",
+      "proof_status": "精确四邻几何与逐边底图五染，守卫复算退出 0。"
     }
   ]
 }
