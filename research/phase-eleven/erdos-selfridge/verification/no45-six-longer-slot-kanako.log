@@ -1,0 +1,6 @@
+kanako_before {"available": 14384336896, "swap_free": 204800, "memory_stall_10s": 0.0, "disk_free": 3095079903232}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+755c8f75d1433cd0e348940c26790fe6e3d3be99326c77e5e2e46a0a963c4d5f  prepare_no45_absorbed_roots.py
+long extra: 252688 at scale 1000000 shapes []
+long-root-bound-exit-0
+peak_bytes 14610432

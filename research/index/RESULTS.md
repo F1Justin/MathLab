@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 716 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 717 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5867,3 +5867,13 @@ If an arbitrary planar extension by at most five points of the exact 1693-vertex
 Independent modular and exact cyclotomic reconstruction of exterior edges, monotone degree peeling, complete rooted five-point enumeration, and positive five-colouring witnesses for the seven qualifying exterior configurations.
 
 [原文](../phase-eleven/unit-distance/planar-five-point-reduction.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-SIX-FIFTEEN-LONG-BRANCH
+
+In the no-45 odd distinct covering case with exactly six folded repetition groups, the actual modulus 15 class must use the live ternary branch not containing the modulus 9 or 27 classes.
+
+Absorption of each shallow repeated prime label at its own distortion stage, a monotone tail-probability discount and joint depth-two avoidance, followed by exact rational comparison of all root matching envelopes.
+
+[原文](../phase-eleven/erdos-selfridge/no45-six-group-fifteen-long-branch.md)

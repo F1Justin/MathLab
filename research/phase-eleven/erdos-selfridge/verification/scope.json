@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "46eb0f3ecfdd433b759d01dbf90f1807c11702dd7edc2bcb37344e8d284425e3",
+    "research/phase-eleven/erdos-selfridge/README.md": "c2c320e7d2637f03cc8a37e58b3c6e456c23f3b857f5ffa31900aa8e1d8265af",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -142,7 +142,10 @@
     "research/phase-eleven/erdos-selfridge/no45-six-group-root-obstructions.md": "14faae9afd251502454e6e49bbb57077a3b5de69b639d74ab1384a5d10fd72cc",
     "research/phase-eleven/erdos-selfridge/check_no45_six_remaining_weights.py": "b3b98c2e52194e405693e8cf2a19c1564889d70879c286793bc0919e6229cc4d",
     "research/phase-eleven/erdos-selfridge/verify_no45_six_remaining_roots.cpp": "7f9d748266341158a006f50476fcb4f0992bd7537911efaa0a53a56683a00fb8",
-    "research/phase-eleven/erdos-selfridge/verification/no45-six-remaining-roots-kanako.log": "658325a9c8a7c0d0af630c7881117b4893cbbc8133f76a35fcd2d9b8911ca557"
+    "research/phase-eleven/erdos-selfridge/verification/no45-six-remaining-roots-kanako.log": "658325a9c8a7c0d0af630c7881117b4893cbbc8133f76a35fcd2d9b8911ca557",
+    "research/phase-eleven/erdos-selfridge/no45-six-group-fifteen-long-branch.md": "7c9993fba0a3850c04259640a500d9996dfd364697e9192adf8167934ce92625",
+    "research/phase-eleven/erdos-selfridge/prepare_no45_absorbed_roots.py": "755c8f75d1433cd0e348940c26790fe6e3d3be99326c77e5e2e46a0a963c4d5f",
+    "research/phase-eleven/erdos-selfridge/verification/no45-six-longer-slot-kanako.log": "72055c301068193f42a2753b5f1de1da27a418871faf0f86dcc33041fb5b6915"
   },
   "subsequent_scope": [
     {
@@ -455,6 +458,17 @@
       "result": "Moduli 9 and 27 share one live ternary root branch. Modulus 15 is present, both live in its ternary first digit and disjoint from modulus 5 in its quinary first digit.",
       "verification": "Exact rational reductions and exhaustive integer root-matching interval elimination under the Kanako guard; the remaining two possible placements of 15 are outside this certificate.",
       "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-six-remaining-roots-kanako.log"
+    },
+    {
+      "base_commit": "d5e064f554ed52f10083be451cafd3abf7632071",
+      "scope": "Six folded repetitions in an odd distinct covering with no modulus divisible by 45.",
+      "result": "The actual residue class of modulus 15 lies in the live ternary branch not containing the 9 and 27 classes.",
+      "bounds": {
+        "upper": "252688/10^6",
+        "reserve": "261175342/10^9"
+      },
+      "method": "Stage-local absorption of shallow prime labels with jointly nested ternary indicators and adaptive deletion of both heaviest deep labels.",
+      "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-six-longer-slot-kanako.log"
     }
   ]
 }
