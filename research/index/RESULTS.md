@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 427 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 429 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -3539,3 +3539,21 @@ Green 定宽脉冲修复可在所有 x≥H>u₁ 取得卷积上界 O(exp[-a(ρx+
 最优半径的有理间隔和整数差分逻辑，有限的必要点与后继约束经 Z3、cvc5 独立求得不可行。
 
 [原文](../phase-twenty-six/runner/free-roster-continuous-boxes.md)
+
+## [MathLab 第二十七轮](../phase-twenty-seven/README.md)
+
+### ML-SCHUBERT-TWO-CUT-DIVIDED-DIFFERENCE-TRANSFER
+
+正 Jacobi 节点角 h≤1/10、同编号 Bessel 根 c 在 [13,26] 时，空掩码真混合和除以 X(X+h) 与两阶 Bessel 差商之差小于 20h⁴，非空原掩码除以 X−ah 后与一阶差商之差小于 20h⁴。
+
+离散 Fourier 和在首列原点与反向一步的精确消失，拉格朗日差商公式，首列方向的一阶和二阶导数误差。
+
+[原文](../phase-twenty-seven/schubert/normalized-node-transfer.md)
+
+### ML-SCHUBERT-FIFTH-SIXTH-JACOBI-NODES-ALL-RANKS
+
+对每个第五或第六正 Jacobi 节点存在的秩 n 以及所有 3≤H≤K<n，带任意数量短列及有限非负列权的 Schubert 双长列板在该节点的每个有效混合组都有严格外向符号。
+
+首列差商归一化、三变量有向 Bernstein 证书、低秩整数 Jacobi 区间和既有小角及有界高度定理。
+
+[原文](../phase-twenty-seven/schubert/normalized-node-transfer.md)

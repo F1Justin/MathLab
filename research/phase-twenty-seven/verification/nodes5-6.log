@@ -1,0 +1,84 @@
+kanako_before {"available": 15111806976, "swap_free": 102400, "memory_stall_10s": 0.0, "disk_free": 3105812283392}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+band 5 1 0 leaves so far 66 minimum (182286379125123, 65, 0)
+band 5 1 1 leaves so far 128 minimum (177042978394995, 61, 1)
+band 5 1 2 leaves so far 186 minimum (157268525665899, 57, 2)
+band 5 1 3 leaves so far 240 minimum (140554966670663, 53, 3)
+band 5 1 4 leaves so far 290 minimum (128737934478125, 49, 4)
+band 5 1 5 leaves so far 336 minimum (113410905054895, 45, 5)
+band 5 1 6 leaves so far 378 minimum (97466223355023, 41, 6)
+band 5 1 7 leaves so far 416 minimum (85012475319182, 37, 7)
+CERTIFIED 5 1 largest cut 16470631/1000000 bands 8 positive leaves 416 minimum and location (85012475319182, 37, 7) scale 1125899906842624
+band 5 2 0 leaves so far 66 minimum (184407841691630, 65, 0)
+band 5 2 1 leaves so far 128 minimum (178049481272528, 61, 1)
+band 5 2 2 leaves so far 186 minimum (157662375497440, 57, 2)
+band 5 2 3 leaves so far 240 minimum (140942455606250, 53, 3)
+band 5 2 4 leaves so far 290 minimum (128961399404970, 49, 4)
+band 5 2 5 leaves so far 336 minimum (113353514336047, 45, 5)
+band 5 2 6 leaves so far 378 minimum (97363321695541, 41, 6)
+band 5 2 7 leaves so far 416 minimum (84834224370216, 37, 7)
+CERTIFIED 5 2 largest cut 16470631/1000000 bands 8 positive leaves 416 minimum and location (84834224370216, 37, 7) scale 1125899906842624
+band 5 3 0 leaves so far 66 minimum (182157137152363, 65, 0)
+band 5 3 1 leaves so far 128 minimum (176491907553154, 61, 1)
+band 5 3 2 leaves so far 186 minimum (156539253521203, 57, 2)
+band 5 3 3 leaves so far 240 minimum (139879076979469, 53, 3)
+band 5 3 4 leaves so far 290 minimum (128035056325425, 49, 4)
+band 5 3 5 leaves so far 336 minimum (112646948366591, 45, 5)
+band 5 3 6 leaves so far 378 minimum (96735761833015, 41, 6)
+band 5 3 7 leaves so far 416 minimum (84285631924559, 37, 7)
+CERTIFIED 5 3 largest cut 16470631/1000000 bands 8 positive leaves 416 minimum and location (84285631924559, 37, 7) scale 1125899906842624
+band 6 0 0 leaves so far 79 minimum (1220822966938, 78, 0)
+band 6 0 1 leaves so far 154 minimum (657754747602, 74, 1)
+band 6 0 2 leaves so far 225 minimum (354529068350, 70, 2)
+band 6 0 3 leaves so far 292 minimum (354529068350, 70, 2)
+band 6 0 4 leaves so far 355 minimum (354529068350, 70, 2)
+band 6 0 5 leaves so far 414 minimum (354529068350, 70, 2)
+band 6 0 6 leaves so far 469 minimum (354529068350, 70, 2)
+band 6 0 7 leaves so far 520 minimum (354529068350, 70, 2)
+band 6 0 8 leaves so far 567 minimum (354529068350, 70, 2)
+band 6 0 9 leaves so far 610 minimum (354529068350, 70, 2)
+band 6 0 10 leaves so far 649 minimum (354529068350, 70, 2)
+CERTIFIED 6 0 largest cut 19615859/1000000 bands 11 positive leaves 649 minimum and location (354529068350, 70, 2) scale 1125899906842624
+band 6 1 0 leaves so far 79 minimum (174210576706188, 78, 0)
+band 6 1 1 leaves so far 154 minimum (169568590118599, 74, 1)
+band 6 1 2 leaves so far 225 minimum (154076481788121, 70, 2)
+band 6 1 3 leaves so far 292 minimum (141317488037471, 66, 3)
+band 6 1 4 leaves so far 355 minimum (132056649571603, 62, 4)
+band 6 1 5 leaves so far 414 minimum (120149152253327, 58, 5)
+band 6 1 6 leaves so far 469 minimum (108029725391001, 54, 6)
+band 6 1 7 leaves so far 520 minimum (98233567446532, 50, 7)
+band 6 1 8 leaves so far 567 minimum (87224143602717, 46, 8)
+band 6 1 9 leaves so far 610 minimum (75268849365537, 42, 9)
+band 6 1 10 leaves so far 649 minimum (65298248057395, 38, 10)
+CERTIFIED 6 1 largest cut 19615859/1000000 bands 11 positive leaves 649 minimum and location (65298248057395, 38, 10) scale 1125899906842624
+band 6 2 0 leaves so far 79 minimum (175579950631788, 78, 0)
+band 6 2 1 leaves so far 154 minimum (170080844683834, 74, 1)
+band 6 2 2 leaves so far 225 minimum (154165316319868, 70, 2)
+band 6 2 3 leaves so far 292 minimum (141436266808490, 66, 3)
+band 6 2 4 leaves so far 355 minimum (132075162272562, 62, 4)
+band 6 2 5 leaves so far 414 minimum (119999976397015, 58, 5)
+band 6 2 6 leaves so far 469 minimum (107887304515146, 54, 6)
+band 6 2 7 leaves so far 520 minimum (98064162394650, 50, 7)
+band 6 2 8 leaves so far 567 minimum (86929234941112, 46, 8)
+band 6 2 9 leaves so far 610 minimum (74951623787119, 42, 9)
+band 6 2 10 leaves so far 649 minimum (64971790351207, 38, 10)
+CERTIFIED 6 2 largest cut 19615859/1000000 bands 11 positive leaves 649 minimum and location (64971790351207, 38, 10) scale 1125899906842624
+band 6 3 0 leaves so far 79 minimum (173987783932142, 78, 0)
+band 6 3 1 leaves so far 154 minimum (169020531057549, 74, 1)
+band 6 3 2 leaves so far 225 minimum (153402630753762, 70, 2)
+band 6 3 3 leaves so far 292 minimum (140691858096323, 66, 3)
+band 6 3 4 leaves so far 355 minimum (131417617660489, 62, 4)
+band 6 3 5 leaves so far 414 minimum (119477145178683, 58, 5)
+band 6 3 6 leaves so far 469 minimum (107394320695433, 54, 6)
+band 6 3 7 leaves so far 520 minimum (97612901511108, 50, 7)
+band 6 3 8 leaves so far 567 minimum (86582974019431, 46, 8)
+band 6 3 9 leaves so far 610 minimum (74650980182475, 42, 9)
+band 6 3 10 leaves so far 649 minimum (64698417370182, 38, 10)
+CERTIFIED 6 3 largest cut 19615859/1000000 bands 11 positive leaves 649 minimum and location (64698417370182, 38, 10) scale 1125899906842624
+completed rank 100
+completed rank 125
+completed rank 150
+completed rank 175
+{"index": 5, "rank_range": [88, 169], "second_heights": "87..n-1", "height_pairs": 387942, "denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376", "least_numerators": [[392726578354842720319317084233372828156004746101660376122724239770955554355555356073000960, 169, 1, 87], [388523018547537886126985005324654215072959516618521058347292383246938710658633485705671968, 169, 2, 87], [388523018547537886126985005324654215072959516618521058347292383246938710658633485705671968, 169, 2, 87], [383431536986228257752621290685410182596495434068210317048276263883870683506396751469380296, 169, 3, 87]]}
+{"index": 6, "rank_range": [88, 199], "second_heights": "87..n-1", "height_pairs": 784672, "denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376", "least_numerators": [[304948926354780374479959290902349171430355201034049417477088573541070747984680227516186624, 199, 1, 87], [301569822993479327790469163262129813296114098032086140583534457244761911096595110840275940, 199, 2, 87], [301569822993479327790469163262129813296114098032086140583534457244761911096595110840275940, 199, 2, 87], [297489560492645464078987555983658866653778350584452542010881564636778457633036543285916182, 199, 3, 87]]}
+peak_bytes 55222272

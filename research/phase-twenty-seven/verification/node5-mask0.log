@@ -1,0 +1,12 @@
+kanako_before {"available": 15212130304, "swap_free": 90112, "memory_stall_10s": 0.0, "disk_free": 3105812615168}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+band 5 0 0 leaves so far 66 minimum (3031844863370, 65, 0)
+band 5 0 1 leaves so far 128 minimum (2203904356818, 61, 1)
+band 5 0 2 leaves so far 186 minimum (1722300888937, 57, 2)
+band 5 0 3 leaves so far 240 minimum (1722300888937, 57, 2)
+band 5 0 4 leaves so far 290 minimum (1722300888937, 57, 2)
+band 5 0 5 leaves so far 336 minimum (1722300888937, 57, 2)
+band 5 0 6 leaves so far 378 minimum (1722300888937, 57, 2)
+band 5 0 7 leaves so far 416 minimum (1722300888937, 57, 2)
+CERTIFIED 5 0 largest cut 16470631/1000000 bands 8 positive leaves 416 minimum and location (1722300888937, 57, 2) scale 1125899906842624
+peak_bytes 61100032
