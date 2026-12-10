@@ -88,5 +88,23 @@
   },
   "archived_source_commit": "a18de13683419616201e71e167082688a463d2b1",
   "canonical_research_period": 11,
-  "archived_research_path": "research/phase-fourteen"
+  "archived_research_path": "research/phase-fourteen",
+  "source_dependencies": {
+    "research/phase-eleven/row-cones-and-runner-thresholds/runner/folded-many-replacements.md": "e3eaa0a2ce82a9e08e9de645eac3f5fd5c12c8142aead7897b8c3d087d03daea",
+    "research/phase-eleven/row-cones-and-runner-thresholds/runner/check_folded_many_replacements.mjs": "1c4193bb486856f80c2f8f89b5b68d44264cd3d941eedeae88d100376215d257",
+    "research/phase-eleven/row-cones-and-runner-thresholds/verification/runner/tight-58-to-62.json": "c1040942b15ea1ee36e95f0384918b25d56b4f30b432dd1b3629398b00620892",
+    "research/phase-eleven/row-cones-and-runner-thresholds/verification/runner/affine-folded-many-kanako.log": "25a5671ec0b1637d9b0ad9eda7671fcbaff62f56023a6fa8ccc8ca01d8cefdac"
+  },
+  "subsequent_scope": [
+    {
+      "base_commit": "e2653b00fe15f83cc9c4db64176e03443bc04d00",
+      "scope": "Unbounded pure-multiple replacements through 23 slots and a residue-aware screen of three-slot replacements.",
+      "pure_multiple_maximum_slots": 23,
+      "mixed_two_multiples_surviving_slot_sets": {
+        "58": 728,
+        "60": 413
+      },
+      "receipt": "verification/runner/affine-folded-many-kanako.log"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 576 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 578 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4551,3 +4551,21 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 实际单前缀在首半边用 Abel 变换严格下界为 0.39/u²，在另一半用完整卷积的精确反射。中间高度保留最后切片作反向段，压低空组三段项。
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md)
+
+## [Schubert 行锥与跑者临界构型](../phase-eleven/row-cones-and-runner-thresholds/README.md)
+
+### ML-RUNNER-FOLDED-MULTIPLE-SURGERY-THROUGH-23
+
+58 与 60 人的仿射临界配置中，在其余各轨分别同时调相至多 1/3835 与 1/15860 圈时，任意至多二十三槽若均改成对应的 59 或 61 的任意正整数倍速度，仍无法将覆盖半径降到 1/(n+1) 以下。新轨可取任意实相位。
+
+以带端点为时间原子，由活动轨掩码生成每组删除的残余。折叠到 p 等分商圆后，每条倍速轨的测度容量恰为 2/p。整数前缀剪枝遍历全部纯倍速删减组。
+
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/folded-many-replacements.md)
+
+### ML-RUNNER-FOLDED-TRIPLE-TWO-MULTIPLES-RESIDUAL
+
+58 与 60 人仿射临界配置的三槽替换若恰有两条倍速，折叠纤维的逆元与测度必要条件分别只留下 728/30856 和 413/34220 个删减组。
+
+对每种非倍速模逆，精确标记至少三条残余提升或两条提升距离不合的折叠区间，再与两条倍速替换的 4/p 容量比较。
+
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/folded-many-replacements.md)

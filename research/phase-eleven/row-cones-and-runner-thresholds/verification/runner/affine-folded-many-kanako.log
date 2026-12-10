@@ -1,0 +1,54 @@
+2026-12-10. Guarded exact enumeration of rational folded-time intervals.
+Command: node mathlab-folded-23.mjs tight-58-to-62.json 23
+
+1c4193bb486856f80c2f8f89b5b68d44264cd3d941eedeae88d100376215d257  mathlab-folded-23.mjs
+c1040942b15ea1ee36e95f0384918b25d56b4f30b432dd1b3629398b00620892  tight-58-to-62.json
+kanako_before {"available": 15055155200, "swap_free": 8192, "memory_stall_10s": 0.0, "disk_free": 3096712667136}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"n":58,"count":2,"multiples":2,"visited":[57,1],"passed":0,"first":null,"lowerBound":"19163816819129364272323/249735867067308974352000","budget":"4/59"}
+{"n":58,"count":3,"multiples":3,"visited":[56,1,0],"passed":0,"first":null,"lowerBound":"702024921318382360064/6808806324698634345375","budget":"6/59"}
+{"n":58,"count":4,"multiples":4,"visited":[55,42,0,0],"passed":0,"first":null,"lowerBound":"1662826653511886381/10020022118633450560","budget":"8/59"}
+{"n":58,"count":5,"multiples":5,"visited":[54,40,0,0,0],"passed":0,"first":null,"lowerBound":"165971297925925424/952756507204206705","budget":"10/59"}
+{"n":58,"count":6,"multiples":6,"visited":[53,63,0,0,0,0],"passed":0,"first":null,"lowerBound":"1808136870669423043/8605542645715415400","budget":"12/59"}
+{"n":58,"count":7,"multiples":7,"visited":[52,192,1,0,0,0,0],"passed":0,"first":null,"lowerBound":"18844426882580896555271/76531959262562427624000","budget":"14/59"}
+{"n":58,"count":8,"multiples":8,"visited":[51,291,25,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"26647316311169168/97790257337675175","budget":"16/59"}
+{"n":58,"count":9,"multiples":9,"visited":[50,359,50,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"5962145522624052068/19398308617375026625","budget":"18/59"}
+{"n":58,"count":10,"multiples":10,"visited":[49,444,130,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"92823558/272620075","budget":"20/59"}
+{"n":58,"count":11,"multiples":11,"visited":[48,506,334,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"401358746619468578/1075692830714426925","budget":"22/59"}
+{"n":58,"count":12,"multiples":12,"visited":[47,517,672,23,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"288809125012/708383792025","budget":"24/59"}
+{"n":58,"count":13,"multiples":13,"visited":[46,583,1204,63,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"38025838397104301/86055426457154154","budget":"26/59"}
+{"n":58,"count":14,"multiples":14,"visited":[45,584,1863,243,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"89188396815332257427/187208296152405528000","budget":"28/59"}
+{"n":58,"count":15,"multiples":15,"visited":[44,586,2482,825,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"24060965779072/47272811721135","budget":"30/59"}
+{"n":58,"count":16,"multiples":16,"visited":[43,600,2726,2170,19,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"24915746901715380372569/45919175557537456574400","budget":"32/59"}
+{"n":58,"count":17,"multiples":17,"visited":[42,585,3372,4491,219,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"14801229585394003/25684065020909295","budget":"34/59"}
+{"n":58,"count":18,"multiples":18,"visited":[41,656,3588,6971,1181,0,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"3565527602971962605/5843373347724808896","budget":"36/59"}
+{"n":58,"count":19,"multiples":19,"visited":[40,632,4104,9759,4204,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"10455404661623701589/16231592632568913600","budget":"38/59"}
+{"n":58,"count":20,"multiples":20,"visited":[39,661,4484,12429,10780,561,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"297279215802736133/438480969784973500","budget":"40/59"}
+{"n":58,"count":21,"multiples":21,"visited":[38,693,4933,16529,19367,4036,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"273874338165950803887787/384728227644232744272000","budget":"42/59"}
+{"n":58,"count":22,"multiples":22,"visited":[37,658,5385,19823,31377,14990,309,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"103851622084331137/139253777062750350","budget":"44/59"}
+{"n":58,"count":23,"multiples":23,"visited":[36,624,5568,24251,49108,36011,6191,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"185602270949839349/238054756813113240","budget":"46/59"}
+{"n":58,"count":3,"multiples":2,"visited":[56,1596,7812],"passed":728,"first":[2,3,9],"lowerBound":"0/1","budget":"4/59"}
+{"n":60,"count":2,"multiples":2,"visited":[59,1],"passed":0,"first":null,"lowerBound":"530315881307133/4732830056643325","budget":"4/61"}
+{"n":60,"count":3,"multiples":3,"visited":[58,0,0],"passed":0,"first":null,"lowerBound":"530315881307133/4732830056643325","budget":"6/61"}
+{"n":60,"count":4,"multiples":4,"visited":[57,69,0,0],"passed":0,"first":null,"lowerBound":"70953993825015682239674/401719573157219426377125","budget":"8/61"}
+{"n":60,"count":5,"multiples":5,"visited":[56,66,0,0,0],"passed":0,"first":null,"lowerBound":"70953993825015682239674/401719573157219426377125","budget":"10/61"}
+{"n":60,"count":6,"multiples":6,"visited":[55,96,0,0,0,0],"passed":0,"first":null,"lowerBound":"1964395059767629/9465660113286650","budget":"12/61"}
+{"n":60,"count":7,"multiples":7,"visited":[54,223,26,0,0,0,0],"passed":0,"first":null,"lowerBound":"24073745501086716587073/100558156243697327675500","budget":"14/61"}
+{"n":60,"count":8,"multiples":8,"visited":[53,221,52,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"5263826888527/20041875940450","budget":"16/61"}
+{"n":60,"count":9,"multiples":9,"visited":[52,329,100,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"149956509500704441/499786853981535120","budget":"18/61"}
+{"n":60,"count":10,"multiples":10,"visited":[51,440,227,1,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"15340414879623365887/46157001463382682600","budget":"20/61"}
+{"n":60,"count":11,"multiples":11,"visited":[50,522,314,23,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"738437505983775568037/2030908064388838034400","budget":"22/61"}
+{"n":60,"count":12,"multiples":12,"visited":[49,541,682,69,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"3483241408109/8804890744650","budget":"24/61"}
+{"n":60,"count":13,"multiples":13,"visited":[48,548,1058,191,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"6789861831822868149349/15924165504867025497000","budget":"26/61"}
+{"n":60,"count":14,"multiples":14,"visited":[47,609,1540,507,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"21007171573684481659871/45764043207680911113000","budget":"28/61"}
+{"n":60,"count":15,"multiples":15,"visited":[46,611,2281,929,60,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"459730519961114851/934631832092192000","budget":"30/61"}
+{"n":60,"count":16,"multiples":16,"visited":[45,613,2605,2039,83,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"304806241017723124447/580259446968239438400","budget":"32/61"}
+{"n":60,"count":17,"multiples":17,"visited":[44,628,3164,3368,574,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"49972147022675626257/89612320324108582000","budget":"34/61"}
+{"n":60,"count":18,"multiples":18,"visited":[43,642,3618,5574,1466,18,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"67595105829098179715127179/114526598311003647374424000","budget":"36/61"}
+{"n":60,"count":19,"multiples":19,"visited":[42,689,3924,8037,3539,117,0,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"6202905349773587149/9955431688180578600","budget":"38/61"}
+{"n":60,"count":20,"multiples":20,"visited":[41,656,4338,10922,7167,822,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"64602078678269794158421/98517503923443997741440","budget":"40/61"}
+{"n":60,"count":21,"multiples":21,"visited":[40,661,4808,14326,13385,2828,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"1344712998402506631/1952981961325472000","budget":"42/61"}
+{"n":60,"count":22,"multiples":22,"visited":[39,695,5152,17736,23527,8109,498,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"200078622717251639597/277376768605696874400","budget":"44/61"}
+{"n":60,"count":23,"multiples":23,"visited":[38,693,5612,21516,35969,19754,2310,15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],"passed":0,"first":null,"lowerBound":"6022196174828770903679/7985943575223905491200","budget":"46/61"}
+{"n":60,"count":3,"multiples":2,"visited":[58,1711,7846],"passed":413,"first":[2,3,9],"lowerBound":"0/1","budget":"4/61"}
+peak_bytes 64311296
