@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "42f5df955db8a451dc281e6772409bf99f201e8b910e8fc7c3c8ffb52bf2a805",
+    "research/phase-eleven/erdos-selfridge/README.md": "e9a577ef48f5b67b0998ea3e2db15f1ef26546e56c34186e3485d3626497674d",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -207,7 +207,10 @@
     "research/phase-eleven/erdos-selfridge/verify_no45_eight_ternary_fast.cpp": "9f2cfa3df8c91bee9a15d5c1710612d13c15fe8fc0c6fbdc98934525e00d95ee",
     "research/phase-eleven/erdos-selfridge/replay_no45_eight_ternary_fast_baselines.sh": "1ba426bb53be6f7f81e26e0f79ded693cb805f8f8d200f8637f7f65c6f714bb1",
     "research/phase-eleven/erdos-selfridge/verification/no45-eight-no243-fast-kanako.log": "640a8d0b10cc670225df2e71ce93a365c28f26606e01a7dd583df767b2ae08b0",
-    "research/phase-eleven/erdos-selfridge/verification/no45-eight-ternary-fast-baselines-kanako.log": "e6f807df189a3ecec88f3584e2045417919edbc21cf41166260e7b157cd8b092"
+    "research/phase-eleven/erdos-selfridge/verification/no45-eight-ternary-fast-baselines-kanako.log": "e6f807df189a3ecec88f3584e2045417919edbc21cf41166260e7b157cd8b092",
+    "research/phase-eleven/erdos-selfridge/no45-eight-group-missing-243.md": "bfa5d6546569ab1f7cbd7ecb577018f49a807b8f53b0c218864bd6093bc498be",
+    "research/phase-eleven/erdos-selfridge/prepare_no45_eight_243_anchors.py": "dfe6b0f77bfaf17284d822217085e4b9571351c8978fe24e45ae7f6f97691987",
+    "research/phase-eleven/erdos-selfridge/verification/no45-eight-no-deep7-kanako.log": "499a43a01245d8f31ff6107ce72531b9fef591667d946211cc0e33b7bf09b181"
   },
   "subsequent_scope": [
     {
@@ -646,6 +649,12 @@
       "verification": "Fifteen candidate type triples covered by an exact verifier. Five had feasible necessary envelopes all in one pure-root template. A two-case baseline cross-replay of each first template exited zero.",
       "status": "proved-necessary-structure",
       "open": "Five relaxations remain compatible, including (4,1,3), (4,2,2), (5,0,3), (5,1,2), and (5,2,1)."
+    },
+    {
+      "base_commit": "35d9d8ec506bef585de4d113d3a6403ab982c971",
+      "claim": "Without an effective modulus 243 at the eight-group boundary, at least two of 63, 175, and 525 occur as genuine moduli.",
+      "verification": "Removed the heaviest deep rank in the unique pure-root relation and exhausted 32,896 symmetry representatives in every one of the five shapes. Guarded exit 0.",
+      "status": "proved"
     }
   ]
 }

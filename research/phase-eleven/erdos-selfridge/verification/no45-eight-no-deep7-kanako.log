@@ -1,0 +1,21 @@
+MainPID=0
+ActiveState=inactive
+kanako_before {"available": 12917436416, "swap_free": 221184, "memory_stall_10s": 0.0, "disk_free": 3094484262912}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+8ba778d5239873b45f0aa1c8bdbc9425dee7995429a901f2401c7dc6f6a3dc39  joint_suffix_moments.txt
+9f2cfa3df8c91bee9a15d5c1710612d13c15fe8fc0c6fbdc98934525e00d95ee  verify_no45_eight_ternary_fast.cpp
+dfe6b0f77bfaf17284d822217085e4b9571351c8978fe24e45ae7f6f97691987  prepare_no45_eight_243_anchors.py
+02fad2034ab7c8d6485a4ab14b08e950c7c7c55d323f278dcef1e37e47eb5311  no-deep7.cpp
+c14602d6060824b634673fd8d25e2e8b548fc4c69d832a64d8ced7ab40f0a5f4  no-deep7.txt
+shapes 4 1 3
+32896 ordinary profiles, 1915958 nodes, none feasible
+shapes 4 2 2
+32896 ordinary profiles, 2977464 nodes, none feasible
+shapes 5 0 3
+32896 ordinary profiles, 8825274 nodes, none feasible
+shapes 5 1 2
+32896 ordinary profiles, 14320452 nodes, none feasible
+shapes 5 2 1
+32896 ordinary profiles, 15094429 nodes, none feasible
+peak_bytes 133615616
+no-deep7 exit=0
