@@ -5617,3 +5617,5 @@ For arbitrary full-height Schubert board widths and ranks at least two, each gam
 证明稿
 
 [原文](../phase-eleven/full-height-columns/schubert/full-height-root-monotonicity.md)
+
+## [MathLab 第十一期](../phase-eleven//README.md)

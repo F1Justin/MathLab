@@ -1,6 +1,6 @@
 # MathLab 第十一期
 
-本会话的研究、证明和复算均归入第十一期。本期的专题成果与各自回执如下。
+本会话的研究、证明和复算均归入第十一期。 [成果总表](成果总表.md)
 
 - [四次 Cayley 染色与全秩高度证书](quartic-colouring/README.md)
 - [宽板严格交错与二次铅笔](wide-board-interlacing/README.md)
@@ -8,7 +8,7 @@
 - [双长列的短高度交错](short-height-interlacing/README.md)
 - [线性秩界与 Gamma 实根性](linear-rank-interlacing/README.md)
 - [相邻秩端点比较](endpoint-comparison/README.md)
-- [满高双列与相邻行](full-height-columns/README.md)
+- [满高板全秩实根性与根迁移](full-height-columns/README.md)
 - [双列公共根的角度局部化](angular-localization/README.md)
 - [双列首段分离与有序实根性](first-edge-separation/README.md)
 - [双列相邻行交错](two-column-interlacing/README.md)
@@ -19,10 +19,10 @@
 - [WT 正概率平滑与连续跑者目录](wt-positive-smoothing/README.md)
 - [Jacobi 混合和的首列归一化](jacobi-first-cut-normalization/README.md)
 - [Schubert 第七、第八正 Jacobi 节点](jacobi-first-cut-mean/README.md)
-- [Schubert 中央全秩、前十二节点和高频界](jacobi-higher-positive-nodes/README.md)
+- [Schubert 中央全秩、前十三节点和高频界](jacobi-higher-positive-nodes/README.md)
 - [Erdős–Selfridge 奇数覆盖的最小公倍数下界](erdos-selfridge/README.md)
-- [反射七边形模的单位距离提升](unit-distance/README.md)
-- [复制独立点后的笛卡尔积支配数](vizing/README.md)
+- [单位距离图与平面三点扩张](unit-distance/README.md)
+- [Heawood 全搭档与笛卡尔积支配](vizing/README.md)
 - [Gessel–Lin–Zeng 增长删除数与固定保留数的全根交错](gessel-lin-zeng/README.md)
 
 
@@ -38,7 +38,9 @@
 
 ## Schubert 拟阵
 
-双长列 \(1^p,2^q,H,K\) 在 \(K\le86\) 时全秩实根，在 \(n\le512\) 时覆盖全部合法列高。所有秩的中央正节点 \(0<r\le1/2\)、从最右侧起的前十二个正节点，以及 \(K\sin\theta\ge500\) 的正节点均已有严格混合符号，允许任意独立有限非负列权。[全秩短高度](short-height-interlacing/schubert/double-through-86.md) · [秩 512 内全节点](jacobi-higher-positive-nodes/schubert/finite-all-angular.md) · [中央全秩](jacobi-higher-positive-nodes/schubert/central-mid-ranks.md) · [全高度 500 与半秩 225 界](jacobi-higher-positive-nodes/schubert/upper-500-and-225.md)
+双长列 \(1^p,2^q,H,K\) 在 \(K\le86\) 时全秩实根，在 \(n\le544\) 时覆盖全部合法列高。所有秩的中央正节点 \(0<r\le1/2\)、从最右侧起的前十三个正节点，以及 \(K\sin\theta\ge500\) 的正节点均已有严格混合符号，允许任意独立有限非负列权。[全秩短高度](short-height-interlacing/schubert/double-through-86.md) · [秩 544 内全节点](jacobi-higher-positive-nodes/schubert/finite-all-angular.md) · [第十三节点](jacobi-higher-positive-nodes/schubert/further-positive-nodes.md) · [中央全秩](jacobi-higher-positive-nodes/schubert/central-mid-ranks.md) · [全高度 500 与半秩 225 界](jacobi-higher-positive-nodes/schubert/upper-500-and-225.md)
+
+满高板允许任意秩、任意列数和任意非负选列集权，整个 \(Z\) 有与秩相等的简单负根。独立列权增加时，每个 Gamma 根严格右移，\(Z\) 的非中心根远离 \(-1\)。[满高实根性](full-height-columns/schubert/full-height-gamma-interlacing.md) · [严格根迁移](full-height-columns/schubert/full-height-root-monotonicity.md)
 
 若 \(n\ge118K\)，双长列在全部角区有严格混合符号，因而全行有 \(n\) 个简单负根。这把此前同一范围的秩高倍数从 256 降到 118。 [全角度比例界](jacobi-higher-positive-nodes/schubert/short-proportion-118.md)
 
