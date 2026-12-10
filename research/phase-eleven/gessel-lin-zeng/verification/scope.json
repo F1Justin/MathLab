@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "99765abc2b1623b9872d25d8f2f042fb5c70dd7ce95916caa9330799f24a5609",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "68610c6b52890115153c76442d40f874358153a4d8e78ddb68516d2d025402e8",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -59,7 +59,8 @@
     "research/phase-eleven/gessel-lin-zeng/four-deletion-left-end.md": "4ef79be433e2f959dc8d7d1f2870bc63809206689245ed0843c10e1deb8b39a2",
     "research/phase-eleven/gessel-lin-zeng/check_left_reversal.py": "ce71df001ce5d6e058eaca294b2b90fcb16e3a21f513418c73e24fb6f3cdfb06",
     "research/phase-eleven/gessel-lin-zeng/verification/left-reversal-kanako.log": "e0415030628e073792070fdc85254b20aa5dd0f80c9851303ee0459c7db46fa8",
-    "research/phase-eleven/gessel-lin-zeng/fixed-deletion-adjacent-interlacing.md": "ad3731851e7d2f3520bf34118b5d4f9e341342b8f4243da92cf9a65bc7319e24"
+    "research/phase-eleven/gessel-lin-zeng/fixed-deletion-adjacent-interlacing.md": "ad3731851e7d2f3520bf34118b5d4f9e341342b8f4243da92cf9a65bc7319e24",
+    "research/phase-eleven/gessel-lin-zeng/growing-deletion-interlacing.md": "1571eda573ff71fa8f7d3483f833504b3de84537c5e59940eba0ccac4d840321"
   },
   "subsequent_scope": [
     {
@@ -176,6 +177,11 @@
       "starting_rank": "depends on fixed M and is existential",
       "weighted_scope": "equal coefficients among deletion sets",
       "proof": "Gamma–Bessel reciprocal left end, signed characteristic-cone weight, and the general marked-triple-product right-end ordering."
+    },
+    {
+      "base_commit": "b545ee3ee0e1825256132fabeb844944bacf9299",
+      "scope": "Moving deletion ceilings M with M log(M+2) ≤ c log log k for sufficiently large k, with absolute but nonnumerical constants.",
+      "method": "Quantified marked-wave constants and uniform theta and reversed Gamma end transfers."
     }
   ]
 }

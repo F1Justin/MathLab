@@ -148,3 +148,5 @@ python3 -B verify.py
 等权四删列已证明最终全阶实根。对所有充分大的 \(r\)，\(D_{3r-1}A_{r+1,4}\prec A_{r,0}\)，故充分大的 \(k\) 下 \(A_{k,4}\) 恰有 \(2k-5\) 个简单负根。起始阶为存在性常数。任意固定删除数的相邻交错也覆盖了全部左端。 [全比较证明](four-deletion-left-end.md) · [倒数恒等式复算](verification/left-reversal-kanako.log)
 
 任意固定删除数上限 \(M\) 的等权列已全部接通。存在 \(k_0(M)\)，对每个 \(k\ge k_0(M)\)，\(A_{k,i}\) 有 \(2k-i-1\) 个简单负根，且 \(A_{k,i+1}\prec A_{k,i}\) 对 \(0\le i<M\) 成立。 [任意固定删除数的全根交错](fixed-deletion-adjacent-interlacing.md)
+
+删除数现在允许随秩增长。存在绝对 \(c>0\)，充分大秩时只要 \(M\log(M+2)\le c\log\log k\)，等权列 \(A_{k,0},\ldots,A_{k,M}\) 全为简单负根，相邻严格交错。起始秩和 \(c\) 尚未量化。 [统一增长界](growing-deletion-interlacing.md)

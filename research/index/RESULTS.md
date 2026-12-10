@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 626 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 627 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5025,3 +5025,13 @@ Without a modulus divisible by 45, at least 26 active three-digit prefixes and 2
 证明稿与精确证书
 
 [原文](../phase-eleven/erdos-selfridge/shifted-five-no45.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-ADJACENT-INTERLACING-GROWING-DELETION
+
+There exist absolute c>0 and k0 such that whenever k>=k0 and M log(M+2)<=c log log k, every equal-weight A_{k,i} for 0<=i<=M has 2k-i-1 simple negative zeros and every adjacent pair strictly interlaces.
+
+证明稿
+
+[原文](../phase-eleven/gessel-lin-zeng/growing-deletion-interlacing.md)
