@@ -43,3 +43,5 @@
 当两个新增点相距一时，1693 点拼接的任意端点对均能异色，端点距离不限。700 份真五染覆盖 18,432 条需要检查的附件边。 [证明与补充见证](adjacent-attachment-inequality.md) · [精确复验](verification/adjacent-attachment-inequality-kanako.log)
 
 三点扩张的任一新增长度二端点若总度至多一，两端均可同色或异色。证书核对了 9052 个第二分母层楔，排除全部低度分支。 [证明](low-degree-terminal-wedges.md) · [精确复验](verification/low-degree-terminal-wedges-kanako.log)
+
+三点扩张中，若新增长度二端点恰有两个单位邻点且两邻点均旧，则它与另一端点可同色也可异色。因而剩余的度二分支必含新增点之间的单位边。 [证明](two-old-neighbour-wedges.md) · [精确复验](verification/two-old-neighbour-wedges-kanako.log)

@@ -1,0 +1,7 @@
+kanako_before {"available": 14839590912, "swap_free": 53248, "memory_stall_10s": 0.0, "disk_free": 3096184741888}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+d2c6b9604d57e7e1a5d35c160e6a0510cd77e126772532e27ad97c9a5232a708  verify-two-old-neighbour-wedges.py
+All 4,596 old-terminal wedges are compatible with every relevant pair of attachments.
+New terminals checked in 284,398 adjacent attachment cases and 44,498 nonadjacent-attachment endpoint pairs.
+Finished in 15.93s.
+peak_bytes 323502080
