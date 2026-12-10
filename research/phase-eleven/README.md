@@ -34,9 +34,11 @@
 
 对 58、62、81、84、94 人做了连续相位改良、换速、删减和精确覆盖复查。62、81、94 人各有一组有理配置恰达到临界半径，并由各自的两人瓶颈环证明，在固定速度的小相位邻域内无法改成严格反例。58 和 84 人的两组近失排除了任意单人换速换相，量词仅限于各自其余跑者固定。严格的剩余规模尚未攻克。[试验与复算](runner/search.md) · [公开基线](https://www.munimtech.com/research/shifted-lonely-runner-82-83)
 
+58 与 60 人另有一套仿射临界构型。在各自的连续相位盒内，两槽允许任意整数换速换相仍无法改进。若所有新速度均为对应的 59 或 61 的正整数倍，则排除至二十三槽。[临界配置](row-cones-and-runner-thresholds/runner/truncated-affine-threshold.md) · [多槽折叠证明](row-cones-and-runner-thresholds/runner/folded-many-replacements.md)
+
 ## Schubert 拟阵
 
-双长列 \(1^p,2^q,H,K\) 在 \(K\le86\) 时全秩实根。从最右侧起的前十二个正 Jacobi 节点已覆盖全部合法列高。中央正节点 \(0<r\le1/2\) 的四组符号覆盖 \(n\ge4500\) 或 \(K\ge1500\)，空组在 \(n\ge1501\) 的全部列高成立。[全秩短高度](short-height-interlacing/schubert/double-through-86.md) · [前十二节点](jacobi-higher-positive-nodes/schubert/enlarged-domain.md) · [中央节点](jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md)
+双长列 \(1^p,2^q,H,K\) 在 \(K\le86\) 时全秩实根。从最右侧起的前十二个正 Jacobi 节点已覆盖全部合法列高。中央正节点 \(0<r\le1/2\) 的所有有效混合组在 \(n\ge1501\) 时均有严格外向符号，覆盖全部合法列高和非负权。[全秩短高度](short-height-interlacing/schubert/double-through-86.md) · [前十二节点](jacobi-higher-positive-nodes/schubert/enlarged-domain.md) · [中央节点](jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md)
 
 任意底板及其相邻行扩张，在每部分统一加足够多的单位权全高列后严格交错。所需宽度只依赖秩，旧列可以带任意非负权。固定原底板时，最靠近零的根有锐利首项 \(-(m-1)!q^{-(m-1)}\)。一般双长列及无宽度条件的相邻行交错仍开放。[宽板相邻行](schubert/wide-row-interlacing.md)
 

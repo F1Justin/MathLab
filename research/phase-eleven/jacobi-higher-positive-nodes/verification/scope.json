@@ -108,17 +108,19 @@
     "research/phase-eleven/jacobi-first-cut-normalization/schubert/check_lower_ranks.py": "4d9e4413434b2371099010ceae4b2250d3464d4c1abff144f670187c9f3dc52d",
     "research/phase-eleven/short-height-interlacing/schubert/double-through-86.md": "5b8efa5f7537347c150b4ed8b606a381159c8ed3ed05369b72f7ae2858f98394",
     "research/phase-ten/schubert/true-third-wave.md": "59f6354a53f4bccb094f4a78a8cbdf9df50a7f8e44f6e40a98e37f9189dba6c1",
-    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md": "6ef35ed98a7b7fb34c5853c3b15c76bc98255312b22128fec9be015c40bd6fa9",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md": "b985bbb2c432c8df4f6695cc8724d87258f0e81bf84fd49f678c71f00c9567dd",
     "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_central_prefix_legendre.py": "a12368a4be6c82d864dd59c7ccaf4eee6c362549f0a618d57e97a8ef0b2e4426",
     "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-prefix-legendre.log": "32b66b6cfe53002f785e1b01018ed4e3f13bad45a6dc8f224a2f682270133e86",
-    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "3725e0edc3b834287d7c4407cbf01c9c1f3f70bb8e5f7de8670a886ec6f2063e",
+    "research/phase-eleven/jacobi-higher-positive-nodes/README.md": "2501b2d80adc290691f285c043e47f4b1530061ae48d7c06b1c9d8e45c50129f",
     "research/phase-ten/schubert/finite-central-cutoff.md": "d1c053938ce5ba1a8630184507c50e5ec42eb61f81fa3fe790e24f6662eedb0d",
     "research/phase-ten/schubert/finite-central-convolution.md": "c9b6dfa4433c6df02d821b333bd967f5b19a73b7818ad32ea5ed4f078d3f65fe",
     "research/phase-ten/schubert/free-frequency-cutoff.md": "283909e23773e36b60b34130cdc77117959e23457175606c188235af33c1a881",
     "research/phase-ten/verification/free-central-all.json": "5751279dc74a9d6f972c467377414a62cd1e8eabdc71814859b390b159df9882",
     "research/phase-nine/schubert/central-all-ranks.md": "e13dacb04eef8c29907b40f8d3c502195ef0a4dc74465fd1d09834510b7ce441",
     "research/phase-nine/schubert/short-prefix.md": "fec682424503216ef5f83d73999eeef029d8dbe8d262a26d2f9225730bf6937a",
-    "research/phase-nine/schubert/two-flag-theorem.md": "76c907c82c0a38202d27a64632fdec994b3eb6a25f0767606daa3f759c1112bb"
+    "research/phase-nine/schubert/two-flag-theorem.md": "76c907c82c0a38202d27a64632fdec994b3eb6a25f0767606daa3f759c1112bb",
+    "research/phase-eleven/jacobi-higher-positive-nodes/schubert/check_central_transfer_by_height.py": "b6f2bf3d5843c29dc8f517e412231948925c5399c875e48f94d5df2d6e05df0e",
+    "research/phase-eleven/jacobi-higher-positive-nodes/verification/central-transfer-by-height-kanako.log": "2ff33b0c61c88a5c2985aa24efeddc331285a4fe4e433cd2cdf75aa13a0cf304"
   },
   "subsequent_scope": [
     {
@@ -452,6 +454,19 @@
       },
       "legendre_free_deficit_bound": "5.4/sqrt(D+1)",
       "rational_replay": "verification/central-prefix-legendre.log"
+    },
+    {
+      "base_commit": "842a1777d914cecb2d195199576808e2c54a1c31",
+      "scope": "All physical groups of the two-long-column board on the central positive Jacobi interval for every rank at least 1501.",
+      "rank_floor": 1501,
+      "checked_nontrivial_height_pairs": 1116270,
+      "least_directed_lower_bound": "5425055431731/1000000000000",
+      "least_pair": {
+        "H": 4,
+        "K": 87
+      },
+      "machine": "Kanako serial guard",
+      "replay": "verification/central-transfer-by-height-kanako.log"
     }
   ]
 }

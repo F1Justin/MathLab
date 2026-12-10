@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 578 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 579 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4569,3 +4569,13 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 对每种非倍速模逆，精确标记至少三条残余提升或两条提升距离不合的折叠区间，再与两条倍速替换的 4/p 容量比较。
 
 [原文](../phase-eleven/row-cones-and-runner-thresholds/runner/folded-many-replacements.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-CENTRAL-MIXED-ALL-HEIGHTS-1501
+
+对双长列 1ᵖ,2ᑫ,H,K，在每个 n≥1501、每对合法列高及任意独立有限非负列权下，所有出现的混合组在每个中央正 Jacobi 节点 0<r≤1/2 都有严格外向符号。
+
+用短高度的精确 Bernstein 首段下界，比较真实三项式直接下界和自由模型迁移下界。对 1116270 对高度统一有理取整，最小有向下界为 5425055431731/10¹²。
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/central-prefix-legendre.md)

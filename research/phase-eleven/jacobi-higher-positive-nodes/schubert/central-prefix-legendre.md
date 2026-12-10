@@ -1,6 +1,6 @@
 # Legendre bounds for central Jacobi prefixes
 
-Every present mixed group of the board \(1^p,2^q,H,K\) has its strict outward sign at every positive Jacobi node \(0<r\le1/2\) if \(n\ge4500\) or \(K\ge1500\), for all admissible \(1\le H\le K<n\). The empty group already has the sign for all heights when \(n\ge1501\). The assertion allows all \(p,q\) and independent finite nonnegative column weights. These are signs at the stated nodes.
+Every present mixed group of the board \(1^p,2^q,H,K\) has its strict outward sign at every positive Jacobi node \(0<r\le1/2\) for every \(n\ge1501\) and all admissible \(1\le H\le K<n\). The assertion allows all \(p,q\) and independent finite nonnegative column weights. The Legendre estimates below prove the whole-height conclusion from \(n=4500\) directly, and the final directed height comparison proves the sharper rank floor.
 
 ## The free prefix
 
@@ -227,4 +227,50 @@ Here \(HK=8R+2060+63H-H^2\) and \(63H-H^2\le992.25\).
 
 If \(R<0\), then \(K\le749\), since \(H\ge3\). The [free central certificate](../../../phase-ten/schubert/finite-central-cutoff.md#L57-L71) gives \(Q^*>K/4\) throughout this range. For \(H\le11\) use \(c=1.89\), valid through \(K/n\le1/6\). Equation (14) is bounded by \((66H+148)K/4500<K/4\). For \(12\le H\le17\), \(R<0\) implies \(K<223\). Use \(c=1.61\) through \(K/n\le1/20\) to obtain \((56H+127)K/4500<K/4\). For \(H=18\) we have \(K<160\). Use \(c=1.58\) through \(K/n\le1/25\) to obtain \((55H+124)K/4500<K/4\).
 
-If \(R<0\) and \(H\ge19\), the same \(K<160\) and \(c=1.58\) apply. Compare \((55H+124)K/4500\) with (15). Their difference in the order lower bound minus error bound is positive at \(H=19,\ K=87\). It is increasing in both variables on \(H\ge19,\ K\ge87\), as seen from its derivatives. Thus it stays positive throughout the remaining range. This completes the central signs for every \(n\ge4500\).
+If \(R<0\) and \(H\ge19\), the same \(K<160\) and \(c=1.58\) apply. Compare \((55H+124)K/4500\) with (15). Their difference in the order lower bound minus error bound is positive at \(H=19,\ K=87\). It is increasing in both variables on \(H\ge19,\ K\ge87\), as seen from its derivatives. Thus it stays positive throughout the remaining range.
+
+## Directed height comparison from rank 1501
+
+Put \(N=1501\) and retain \(87\le K\le1499\). The proofs above supply the empty group, \(K\ge1500\), \(K\le86\), and the endpoint cases in \(H\). The remaining \(3\le H<K\) require just a finite comparison uniform over all \(n\ge N\).
+
+For the three decorated free first-cut terms use a common lower bound \(b_H\). For \(3\le H\le16\) take the minimum Bernstein coefficient of their three even polynomials on \(0\le r^2\le1/4\). The smallest two relevant for the transfer are \(b_3=5/8\) and \(b_4=1\), and \(b_8=49/16\). For \(H\ge17\) take \(b_H=(H-10)/2\). In fact the first single-mark drift is \(H-1\), the two-mark drift is at least \((H-2)/2\), and their free corrections are at least \(-4\). In the combined group the free value is
+\[
+(H-2)(1+2b)+C_1^*+Q_0^*-bD^*,
+\qquad C_1^*\ge-4,\quad Q_0^*\ge0,\quad 0\le D^*\le 20/3 .
+\]
+Here \(b=1-5u^2/4\), as before. For \(b\le0\) use \(1+2b\ge1/2\). For \(b>0\) use \(2(H-2)\ge20/3\). The same free correction estimates show \(C_G^*\ge-11/2\) in each group. Indeed the combined correction is \(C_1^*+Q_0^*-1-bD^*\), and \(b\le1/16\). [Free single-column formulas and partial sums](../../../phase-nine/schubert/central-all-ranks.md#L27-L48)
+
+At a proposed rank floor \(M\ge N\), define
+\[
+g_D(M)=\left(\frac M{M-D+1}\right)^{3/2},\qquad
+L_D(M)=
+\begin{cases}
+13,&2D\le M+28,\\
+36,&2D>M+28 .
+\end{cases}
+\]
+For \(3D\le2M+6\), (5) and (6) bound all ranks \(n\ge M\), because \(g_D(n)\) decreases in \(n\) and the short recurrence range only expands. Define the single and triple change bounds
+\[
+\begin{split}
+ e_D(M)&=17(g_D(M)-1)+14L_D(M)g_D(M)\sqrt D/M^2,\\
+ t_D(M)&=77.4(g_D(M)-1)+\tfrac{11}{4}L_D(M)g_D(M)(33\sqrt D+29)/M^2.
+\end{split}
+\]
+The first follows from Abel summation against the range \([-7,10]\) and the bound \(7j^{-3/2}\) for \(F_j\). The second keeps the last piece as the reversed factor and uses (10) and the sum of first moments through \(D\).
+
+For the actual decorated first cut at \(H\), use \(M=\max(N,2H)\). The bound for \(n\ge M\) is \(b_H-e_H(M)-H/M\). If \(N<2H\), also take the minimum with \(0.49(H-2)-55\), which covers \(N\le n<2H\). Call the resulting lower bound \(b_{H,n}^{\rm low}\). Each true second correction is at least \(-55\), improved to \(-11/2-e_K(N)\) when \(3K\le2N+6\). Let \(S_K\) be the smaller upper bound on its absolute negative part. Let \(T_{H,K}\) be the smallest applicable three-piece bound among \(1255\), \(64+120(H-3)\) for \(H\le14\), and \(77.4+t_K(N)\) for \(3K\le2N+6\). The direct lower estimate is
+\[
+(K-H-1)b_{H,n}^{\rm low}+\frac{(H-2)(H-1)}5-HS_K-T_{H,K}.
+\]
+
+For \(3K\le2N+6\) one can also transfer a lower bound for \(Q^*\). Use
+\[
+(K-H-1)b_H+\frac{(H-2)(H-1)}4-\frac{11}2H-77.4
+\]
+or \(K/4\) when \(R<0\), whichever is larger. Subtract
+\[
+(K-H-1)e_H(N)+(H-1)e_K(N)+HK/N+t_K(N).
+\]
+This accounts for the two single corrections, the drift and the triple difference separately. The possible extra first-mask correction in the combined group is included in the coefficient \(H-1\).
+
+The checker takes the larger of the direct and available transfer bounds. It uses integer square roots to round \(g_D(M)\), \(\sqrt D\) and the upper envelope values upward to multiples of \(10^{-12}\). Free Bernstein lower bounds are rounded downward. The minimum through all \(1{,}116{,}270\) height pairs is \(5425055431731/10^{12}\), at \(H=4,K=87\). This closes every remaining central height for \(n\ge1501\). The same proof leaves the noncentral nodes and the lower ranks outside the inherited certificates as separate obligations. [Directed checker](check_central_transfer_by_height.py) · [Kanako receipt](../verification/central-transfer-by-height-kanako.log)

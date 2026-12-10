@@ -1,0 +1,10 @@
+2026-12-10. Exact directed integer replay on Kanako.
+Command: python3 -B -u check_central_transfer_by_height.py
+
+a12368a4be6c82d864dd59c7ccaf4eee6c362549f0a618d57e97a8ef0b2e4426  check_central_prefix_legendre.py
+b6f2bf3d5843c29dc8f517e412231948925c5399c875e48f94d5df2d6e05df0e  check_central_transfer_by_height.py
+kanako_before {"available": 15148978176, "swap_free": 36864, "memory_stall_10s": 0.0, "disk_free": 3096710635520}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Free first-cut lower bounds, H=3 through 16: 5/8, 1, 217/128, 65/32, 2069/768, 49/16, 7541/2048, 1047/256, 95569/20480, 1309/256, 277675/49152, 50245/8192, 1521145/229376, 14645/2048
+rank >= 1501: 1116270 height pairs; least directed lower bound 5425055431731/1000000000000 at H=4, K=87.
+peak_bytes 13045760
