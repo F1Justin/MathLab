@@ -164,3 +164,5 @@ python3 -B verify.py
 对任一内部紧删除比例 \(i/k\)，固定序号的最左根具有线性尺度、邻列严格交错与显式根差常数。写 \(a\log(1+1/a)=i/k\)，第 \(j\) 根满足 \(x_{k,i,j}=-k(1+a)/(ja)+o(k)\)，邻列同序差等于 \(1/[ja^2(\log(1+1/a)-1/(1+a))]+o(1)\)。 [线性删除的左端](interior-deletion-leftmost-roots.md)
 
 任一内部紧删除比例的左端严格交错现覆盖 \(j\le\lfloor k^\eta\rfloor\)、任意固定 \(\eta<1/3\)。相邻列同序根差保留统一的 \(1/[ja^2(\log(1+1/a)-1/(1+a))]\) 精确首项。 [幂尺度左端交错](interior-deletion-growing-left-roots.md)
+
+任意内部紧删除比例的左端交错现适用于 \(J_k(\log k)^2/\sqrt{k}\to0\) 的全部前 \(J_k\) 个根隙，并保持一致的锐利根差常数。可取 \(J_k=\lfloor\sqrt{k}/(\log k)^3\rfloor\)。 [平方根对数尺度左端](interior-deletion-square-root-left-roots.md)

@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "7da6104559020ea505fd0506fb73cd16d4596f14c1ae71a6047f067d10b2adf1",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "b54939e55dadacda8999ad7d218b87b9af2bf92bfa4d55db68ade350f4a591f3",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -67,7 +67,8 @@
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-all-ratios.md": "b17352a5ef55e287fb839cbf3f87fa2e614d8d8b34ca868622c653b716cded3b",
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-right-half-interval.md": "d869ecbdcdcf92aa6222588c59e01967df274aa5b9baf7fbad570873340a9cbd",
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-leftmost-roots.md": "d8e5f70f22a810ed3054f27313d3ff5a5c7bbae69e68576a04ac02e9a0e2c052",
-    "research/phase-eleven/gessel-lin-zeng/interior-deletion-growing-left-roots.md": "09f47d96c77ebf586a87995695db47b0392d31814d3000d478d6f9324b3c1426"
+    "research/phase-eleven/gessel-lin-zeng/interior-deletion-growing-left-roots.md": "09f47d96c77ebf586a87995695db47b0392d31814d3000d478d6f9324b3c1426",
+    "research/phase-eleven/gessel-lin-zeng/interior-deletion-square-root-left-roots.md": "c7dfaab49adb9e0a69fd11896b2a268ebe4992fce0b2cda8ae4a781fa98cb8e6"
   },
   "subsequent_scope": [
     {
@@ -229,6 +230,11 @@
       "base_commit": "ea4adc004b7f991453e165aabf424122de57fe4c",
       "decision": "由固定左端序号扩至任意小于三分之一次的幂尺度。",
       "proof_status": "复 Gamma 振幅的统一归一、带状 Rouché 根序和同圆协方差。"
+    },
+    {
+      "base_commit": "f3dc072a0b446f4e923fff17b44e5d74f138e598",
+      "decision": "左端覆盖由严格小于三分之一次幂推进至平方根除以对数幂。",
+      "proof_status": "Gamma 振幅的复角上界、局部高斯抑制和保留根差主项的同圆协方差。"
     }
   ]
 }

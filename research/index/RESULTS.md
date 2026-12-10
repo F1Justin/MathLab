@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 772 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 773 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6429,3 +6429,13 @@ N=n−2，任意选列规模 m≥32，实际正节点只要 sqrt(1−x²)≤m/(1
 连同四邻与双叶分支，单共享叶的 3798814 个实际构型均有真五染。
 
 [原文](../phase-eleven/unit-distance/five-point-three-old-one-shared.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-JS-LINEAR-DELETION-SQUARE-ROOT-LEFT-ROOTS
+
+在任意内部紧线性删除比例上，若 J_k(log k)²/sqrt(k)→0 且 J_k→∞，则前 J_k 个固定左端序根隙均有邻列严格交错，锐利同序根差统一为 (1+o(1))/(j a²[log(1+1/a)−1/(1+a)])。
+
+独立控制复角的 Γ 振幅和相位，去掉粗弧限制，沿统一高斯同圆提取根差。
+
+[原文](../phase-eleven/gessel-lin-zeng/interior-deletion-square-root-left-roots.md)
