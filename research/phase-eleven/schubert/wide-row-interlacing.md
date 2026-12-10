@@ -4,7 +4,8 @@
 
 For any fixed original weighted board of rank \(m\ge2\), its negative root closest to zero after this extension satisfies
 \[
-                        t_{m near}(q)\sim -(m-1)!\,q^{-(m-1)}.       \tag{1}
+                        t_{
+m near}(q)\sim -(m-1)!\,q^{-(m-1)}.       \tag{1}
 \]
 The single-row real-rootedness of wide boards is known, with a quantitative quadratic width bound. The comparison here concerns the actual two adjacent rows, including the order of their extreme roots. [Previous horizontal-extension theorem](../../priority-frontier/schubert/horizontal_extension.md) · [Alexandersson's question](https://www.symmetricfunctions.com/schubertMatroidZ.htm#adding-a-row-and-real-rootedness)
 

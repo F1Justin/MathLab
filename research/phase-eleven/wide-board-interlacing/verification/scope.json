@@ -1,0 +1,45 @@
+{
+  "base_commit": "bec8d19a26beec861a52a7a86ad6c521d55bfae8",
+  "new_reviewed_records": 10,
+  "source_statement_texts": 10,
+  "identical_statement_texts_in_git_history": 0,
+  "checked_relative_links": 55,
+  "terminal_deficit_bound": 10,
+  "new_terminal_pairs": 49,
+  "new_mixed_sign_groups": 196,
+  "ordered_integer_rows": 8118,
+  "runner_exact_exclusions": 9,
+  "runner_changed_speed_scout_inputs": 32,
+  "history_inventory": {
+    "repositories": {
+      "mathlab": {
+        "commits": 253,
+        "trees": 253,
+        "file_versions": 2359,
+        "commits_outside_refs_and_reflogs": []
+      }
+    },
+    "file_versions": 2359,
+    "statement_texts": 2489,
+    "statement_texts_absent_from_checkout": 114
+  },
+  "model_response_inventory": {
+    "runs": 87,
+    "response_status_counts": {
+      "completed": 78,
+      "incomplete": 5,
+      "failed": 4
+    },
+    "answer_copy_counts": {
+      "matches": 83,
+      "no-visible-answer": 4
+    },
+    "visible_outputs": 82,
+    "identical_visible_outputs": 0,
+    "statement_candidates": 35,
+    "candidate_texts_repeated_across_runs": 0
+  },
+  "archived_source_commit": "a18de13683419616201e71e167082688a463d2b1",
+  "canonical_research_period": 11,
+  "archived_research_path": "research/phase-thirteen"
+}

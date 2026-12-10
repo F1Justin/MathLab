@@ -1,0 +1,66 @@
+{
+  "research/phase-twelve": {
+    "current": "research/phase-eleven/quartic-colouring",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-thirteen": {
+    "current": "research/phase-eleven/wide-board-interlacing",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-fourteen": {
+    "current": "research/phase-eleven/row-cones-and-runner-thresholds",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-fifteen": {
+    "current": "research/phase-eleven/short-height-interlacing",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-sixteen": {
+    "current": "research/phase-eleven/linear-rank-interlacing",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-seventeen": {
+    "current": "research/phase-eleven/endpoint-comparison",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-eighteen": {
+    "current": "research/phase-eleven/full-height-columns",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-nineteen": {
+    "current": "research/phase-eleven/angular-localization",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-twenty": {
+    "current": "research/phase-eleven/first-edge-separation",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-twenty-one": {
+    "current": "research/phase-eleven/two-column-interlacing",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-twenty-two": {
+    "current": "research/phase-eleven/three-columns-and-moment-mesh",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-twenty-three": {
+    "current": "research/phase-eleven/fixed-columns-and-octic-colouring",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-twenty-four": {
+    "current": "research/phase-eleven/central-interlacing-and-incidence",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-twenty-five": {
+    "current": "research/phase-eleven/gamma-phase-diagram",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-twenty-six": {
+    "current": "research/phase-eleven/wt-positive-smoothing",
+    "archived_commit": "a18de13683419616201e71e167082688a463d2b1"
+  },
+  "research/phase-twenty-seven": {
+    "current": "research/phase-eleven/jacobi-first-cut-normalization",
+    "archived_commit": "641153ebdf4d1d8eceeafec75d811df5fd6b58c6"
+  }
+}

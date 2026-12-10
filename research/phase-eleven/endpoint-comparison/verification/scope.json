@@ -1,0 +1,168 @@
+{
+  "base_commit": "bec8d19a26beec861a52a7a86ad6c521d55bfae8",
+  "reviewed_results": 9,
+  "indexed_source_statements": 6,
+  "existing_identical_source_statements": 0,
+  "validated_relative_links": 39,
+  "validated_relative_anchors": 13,
+  "schubert": {
+    "sharp_finite_rank_floor": 21,
+    "limiting_signed_endpoint_angle": [
+      "2.299910330",
+      "2.299910331"
+    ],
+    "exhaustive_small_mask_and_first_up_checks": 4072,
+    "proportional_window": "M_eta existential, K <= (1-eta)n",
+    "fixed_board_bound": "m-h-1 >= 40(h+1)D/M with disk-zero-free H"
+  },
+  "runner": {
+    "strict_new_sizes": [],
+    "seed_sha256": {
+      "research/phase-sixteen/verification/runner-58-60-thresholds.json": "208ca28c8880f4f1f793f8e4004a9c4f2f2b2a9d1618c91a585622393691be19",
+      "research/phase-sixteen/verification/public-80.txt": "2b005ab4542224bc3d0b54d5b21c3532039c512d1bdead00a04ac0818c2eb97f",
+      "research/phase-eleven/verification/exact-polished-62.json": "62c0b8671d9e54312d44a6cbcce3e5cf50a9d91421d1aae025d8a703dcfd7406",
+      "research/phase-eleven/verification/exact-polished-81.json": "0562b0c96d72101fce16f0df726447eb80f65a1f110a56adb65262cb128c18fb",
+      "research/phase-eleven/verification/exact-polished-94.json": "aa63dba4a5be3a4ab31bac24e6eb73adb4918996f32ceda4b6061d06909baa60"
+    },
+    "exposed_pair_all_speed_exclusions": [
+      {
+        "n": 58,
+        "removed": [
+          2,
+          116
+        ],
+        "threshold": "1/59",
+        "positive_intervals": 38,
+        "isolated": 122,
+        "required_endpoints": 198,
+        "slow_cap": 21,
+        "fast_cap": 327,
+        "erosion": "27235/263443968",
+        "phase_cell_pairs": 0,
+        "endpoint_masks": 72686,
+        "status": "excluded"
+      },
+      {
+        "n": 60,
+        "removed": [
+          42,
+          80
+        ],
+        "threshold": "1/61",
+        "positive_intervals": 70,
+        "isolated": 132,
+        "required_endpoints": 272,
+        "slow_cap": 148,
+        "fast_cap": 277,
+        "erosion": "143/1209264",
+        "phase_cell_pairs": 0,
+        "endpoint_masks": 84636,
+        "status": "excluded"
+      },
+      {
+        "n": 62,
+        "removed": [
+          86,
+          40
+        ],
+        "threshold": "1/63",
+        "positive_intervals": 89,
+        "isolated": 89,
+        "required_endpoints": 267,
+        "slow_cap": 124,
+        "fast_cap": 233,
+        "erosion": "1/7360",
+        "phase_cell_pairs": 0,
+        "endpoint_masks": 71234,
+        "status": "excluded"
+      },
+      {
+        "n": 81,
+        "removed": [
+          86,
+          160
+        ],
+        "threshold": "1/82",
+        "positive_intervals": 135,
+        "isolated": 0,
+        "required_endpoints": 270,
+        "slow_cap": 133,
+        "fast_cap": 507,
+        "erosion": "28994703330287/603520000000000000",
+        "phase_cell_pairs": 1,
+        "endpoint_masks": 170740,
+        "status": "excluded"
+      },
+      {
+        "n": 94,
+        "removed": [
+          136,
+          54
+        ],
+        "threshold": "1/95",
+        "positive_intervals": 121,
+        "isolated": 72,
+        "required_endpoints": 314,
+        "slow_cap": 168,
+        "fast_cap": 322,
+        "erosion": "8229063796493/126198000000000000",
+        "phase_cell_pairs": 0,
+        "endpoint_masks": 110188,
+        "status": "excluded"
+      }
+    ],
+    "known_size_positive_control": {
+      "n": 80,
+      "radius": "511/41472",
+      "independently_merged": true
+    },
+    "floating_point_detour_search": {
+      "complete_to_search_limits": 16,
+      "timed_out": 4
+    }
+  },
+  "wt": {
+    "support_to_core_radius_ratio": "39271/20000",
+    "arb_precision_bits": 144,
+    "accepted_source_intervals": 2917,
+    "constructive_exponential_rate": "20000 rho / 39271"
+  },
+  "cayley": {
+    "degree_parameter": "5 <= r <= d, characteristic > d+1",
+    "essential_norm_rank": "r",
+    "local_zero_free_attainment": "all 5 <= r < d",
+    "non_norm_class_projected_directions": "at least r-1 in a spanning set outside the general-position class"
+  },
+  "history_inventory": {
+    "repositories": {
+      "mathlab": {
+        "commits": 253,
+        "trees": 253,
+        "file_versions": 2359,
+        "commits_outside_refs_and_reflogs": []
+      }
+    },
+    "file_versions": 2359,
+    "statement_texts": 2489,
+    "statement_texts_absent_from_checkout": 114
+  },
+  "model_response_inventory": {
+    "runs": 87,
+    "response_status_counts": {
+      "completed": 78,
+      "incomplete": 5,
+      "failed": 4
+    },
+    "answer_copy_counts": {
+      "matches": 83,
+      "no-visible-answer": 4
+    },
+    "visible_outputs": 82,
+    "identical_visible_outputs": 0,
+    "statement_candidates": 35,
+    "candidate_texts_repeated_across_runs": 0
+  },
+  "archived_source_commit": "a18de13683419616201e71e167082688a463d2b1",
+  "canonical_research_period": 11,
+  "archived_research_path": "research/phase-seventeen"
+}

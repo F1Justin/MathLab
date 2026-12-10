@@ -1208,7 +1208,7 @@ Verified the two-case positive Wronskian and the successive regimes \(T^2/n\to\i
 
 原证比较有界车数的传递项及高列惩罚。
 
-[原文](https://github.com/F1Justin/MathLab/blob/41156372c9a6b36cf5b1f85c70bd603544e45ebe/research/priority-frontier/schubert/bounded_rook_density.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:34:36+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/41156372c9a6b36cf5b1f85c70bd603544e45ebe/research/priority-frontier/schubert/bounded_rook_density.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:34:36+08:00
 
 ### ML-SCHUBERT-CENTRAL-UNRELATED-ROWS
 
@@ -1216,7 +1216,7 @@ Verified the two-case positive Wronskian and the successive regimes \(T^2/n\to\i
 
 共同相位窗口统一分离连续秩，有限小秩用闭单纯形紧性和秩奇偶性。
 
-[审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 最早找到的工作区版本，见来源交叉表
+[审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 最早找到的工作区版本，见来源交叉表
 
 ### ML-SCHUBERT-CENTRAL-EXTENSION-QUOTIENT
 
@@ -1224,7 +1224,7 @@ Verified the two-case positive Wronskian and the successive regimes \(T^2/n\to\i
 
 用必须在最后旧时刻正高的 Motzkin 掩码表示 \(tQ\)，转移统一相位和根数估计。
 
-[审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 最早找到的工作区版本，见来源交叉表
+[审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 最早找到的工作区版本，见来源交叉表
 
 ### ML-SCHUBERT-LARGE-GAMMA-ROOTS
 
@@ -1232,7 +1232,7 @@ Verified the two-case positive Wronskian and the successive regimes \(T^2/n\to\i
 
 中心根的奇偶相位格经 Gamma 变量变换。近 \(-1\) 的根在新变量中变成大模。
 
-[审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 最早找到的工作区版本，见来源交叉表
+[审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 最早找到的工作区版本，见来源交叉表
 
 ### ML-SCHUBERT-EXTREME-ROW-MOTION
 
@@ -1240,7 +1240,7 @@ Verified the two-case positive Wronskian and the successive regimes \(T^2/n\to\i
 
 高首 Gamma 系数区域用系数控制，矮棋盘区域比较 Bessel 极限的扰动符号。
 
-[原文](https://github.com/F1Justin/MathLab/blob/edc988fa1396bf400a5e8da12692665ff33508ae/research/priority-frontier/schubert/extreme_row_extension.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:21:32+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/edc988fa1396bf400a5e8da12692665ff33508ae/research/priority-frontier/schubert/extreme_row_extension.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:21:32+08:00
 
 ### ML-SCHUBERT-SHALLOW-EXTREME-INTERLACING
 
@@ -1248,7 +1248,7 @@ Verified the two-case positive Wronskian and the successive regimes \(T^2/n\to\i
 
 同一 \(n^2u\) 标度下的一阶位移及负根 Bessel 乘积比较。
 
-[原文](https://github.com/F1Justin/MathLab/blob/edc988fa1396bf400a5e8da12692665ff33508ae/research/priority-frontier/schubert/extreme_row_extension.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:21:32+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/edc988fa1396bf400a5e8da12692665ff33508ae/research/priority-frontier/schubert/extreme_row_extension.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:21:32+08:00
 
 ### ML-SCHUBERT-SINGLE-COLUMN-ROW-TRANSFER
 
@@ -1256,7 +1256,7 @@ Verified the two-case positive Wronskian and the successive regimes \(T^2/n\to\i
 
 原离散切割比较以 Jacobi 共同符号传递严格行间间隔。
 
-[原文](https://github.com/F1Justin/MathLab/blob/d26b6b49da026c2fb203f2cf4199834ef8e7d382/research/priority-frontier/schubert/discrete_cut_interlacing.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T00:16:19+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/d26b6b49da026c2fb203f2cf4199834ef8e7d382/research/priority-frontier/schubert/discrete_cut_interlacing.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T00:16:19+08:00
 
 ### ML-SCHUBERT-TWO-ROW-EXTENSION
 
@@ -1264,7 +1264,7 @@ Verified the two-case positive Wronskian and the successive regimes \(T^2/n\to\i
 
 Jacobi 的两行掩码传递。
 
-[原文](https://github.com/F1Justin/MathLab/blob/87b42ae07ebbf6b93bec8e3e01c53f81d64553ef/research/priority-frontier/schubert/two_row_extension.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-28T23:17:57+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/87b42ae07ebbf6b93bec8e3e01c53f81d64553ef/research/priority-frontier/schubert/two_row_extension.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-28T23:17:57+08:00
 
 ### ML-SCHUBERT-FIXED-BOARD-WINDING
 
@@ -1272,7 +1272,7 @@ Jacobi 的两行掩码传递。
 
 有限边界多项式的辐角计算和尾部近似。
 
-[原文](https://github.com/F1Justin/MathLab/blob/6040df4f950797344950becaba09d930d424fac8/research/priority-frontier/schubert/rook_jacobi.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-28T23:17:30+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/6040df4f950797344950becaba09d930d424fac8/research/priority-frontier/schubert/rook_jacobi.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-28T23:17:30+08:00
 
 ### ML-SCHUBERT-THREE-ROW-PLACEMENT-WEIGHTS
 
@@ -1280,7 +1280,7 @@ Jacobi 的两行掩码传递。
 
 逐行掩码的精确 Jacobi 节点符号。
 
-[原文](https://github.com/F1Justin/MathLab/blob/6040df4f950797344950becaba09d930d424fac8/research/priority-frontier/schubert/rook_jacobi.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-28T23:17:30+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/6040df4f950797344950becaba09d930d424fac8/research/priority-frontier/schubert/rook_jacobi.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-28T23:17:30+08:00
 
 ### ML-SCHUBERT-HORIZONTAL-FULL-EXTENSION
 
@@ -1288,7 +1288,7 @@ Jacobi 的两行掩码传递。
 
 全高掩码支配遗漏掩码的几何和。
 
-[原文](https://github.com/F1Justin/MathLab/blob/4ed64eee02c4b5731055c5d30b4256ebb3a05585/research/priority-frontier/schubert/horizontal_extension.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-28T23:17:36+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/4ed64eee02c4b5731055c5d30b4256ebb3a05585/research/priority-frontier/schubert/horizontal_extension.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-28T23:17:36+08:00
 
 ### ML-SCHUBERT-WIDTH-LINEAR-IN-HEIGHT
 
@@ -1296,7 +1296,7 @@ Jacobi 的两行掩码传递。
 
 Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书。
 
-[原文](https://github.com/F1Justin/MathLab/blob/4416c8288de4d544175798a08ccadfedb9b5cce5/research/priority-frontier/schubert/wide_ferrers_prefix.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:27:18+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/4416c8288de4d544175798a08ccadfedb9b5cce5/research/priority-frontier/schubert/wide_ferrers_prefix.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:27:18+08:00
 
 ### ML-SCHUBERT-RECTANGULAR-UNIT-WEIGHTS
 
@@ -1304,7 +1304,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 按固定顶板和增长高板两个区段使用边界及卷积。
 
-[原文](https://github.com/F1Justin/MathLab/blob/d398e4a99edb5d82c8a289d82fe40a300b73b4e5/research/priority-frontier/schubert/proportional_rectangles.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:57:31+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/d398e4a99edb5d82c8a289d82fe40a300b73b4e5/research/priority-frontier/schubert/proportional_rectangles.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-11-29T01:57:31+08:00
 
 ### ML-SCHUBERT-ONE-THIRD-CELL-ACTIVITY
 
@@ -1312,7 +1312,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 占据行阶乘矩、精确节点能量与严格余量。
 
-[原文](https://github.com/F1Justin/MathLab/blob/147900d87aa95879d253a3e1337dff97a76e4d26/research/phase-ten/schubert/one-third-cell-activity.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T20:42:25+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/147900d87aa95879d253a3e1337dff97a76e4d26/research/phase-ten/schubert/one-third-cell-activity.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T20:42:25+08:00
 
 ### ML-SCHUBERT-ONE-TENTH-ADJACENT-ACTIVITY
 
@@ -1320,7 +1320,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 逐实际根位置的扰动与交错计数。
 
-[原文](https://github.com/F1Justin/MathLab/blob/147900d87aa95879d253a3e1337dff97a76e4d26/research/phase-ten/schubert/one-tenth-adjacent-activity.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T20:42:25+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/147900d87aa95879d253a3e1337dff97a76e4d26/research/phase-ten/schubert/one-tenth-adjacent-activity.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T20:42:25+08:00
 
 ### ML-SCHUBERT-UNRESTRICTED-LAST-CELL-ROW
 
@@ -1328,7 +1328,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 新末行单独处理，旧行小扰动保持严格序。
 
-[原文](https://github.com/F1Justin/MathLab/blob/147900d87aa95879d253a3e1337dff97a76e4d26/research/phase-ten/schubert/unrestricted-last-cell-activity.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T20:42:25+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/147900d87aa95879d253a3e1337dff97a76e4d26/research/phase-ten/schubert/unrestricted-last-cell-activity.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T20:42:25+08:00
 
 ### ML-SCHUBERT-DISTANCE-WEIGHTED-STRONG-FAMILY
 
@@ -1336,7 +1336,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 按强族一阶项与族外误差的真实节点比较。
 
-[原文](https://github.com/F1Justin/MathLab/blob/a986fcfc9cc1a35eb948e07150fb340167322c34/research/phase-ten/schubert/distance-weighted-strong-column.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T22:20:48+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/a986fcfc9cc1a35eb948e07150fb340167322c34/research/phase-ten/schubert/distance-weighted-strong-column.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T22:20:48+08:00
 
 ### ML-SCHUBERT-MACROSCOPIC-FLAGS
 
@@ -1344,7 +1344,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 所有高列标记组的正 Bessel 系数与真实节点界。
 
-[原文](https://github.com/F1Justin/MathLab/blob/eb9060d1789b3971308350b7feae35c765a4c946/research/phase-ten/schubert/many-flags.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-01T22:39:43+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/eb9060d1789b3971308350b7feae35c765a4c946/research/phase-ten/schubert/many-flags.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-01T22:39:43+08:00
 
 ### ML-SCHUBERT-ONE-SHORT-MANY-NEAR-FULL
 
@@ -1352,7 +1352,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 分离小列与近满列的复合符号。
 
-[原文](https://github.com/F1Justin/MathLab/blob/eb9060d1789b3971308350b7feae35c765a4c946/research/phase-ten/schubert/one-short-many-full.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-01T22:39:43+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/eb9060d1789b3971308350b7feae35c765a4c946/research/phase-ten/schubert/one-short-many-full.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-01T22:39:43+08:00
 
 ### ML-SCHUBERT-THREE-SEPARATED-HEIGHTS
 
@@ -1360,7 +1360,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 有限临界和高频区段分别比较，覆盖三高但高度可相等。
 
-[原文](https://github.com/F1Justin/MathLab/blob/3215ad45f85b4c04329c3175be6bc2d8a7e7599f/research/phase-ten/schubert/three-separated-heights.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-01T22:39:43+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/3215ad45f85b4c04329c3175be6bc2d8a7e7599f/research/phase-ten/schubert/three-separated-heights.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-01T22:39:43+08:00
 
 ### ML-SCHUBERT-TOP-NINE-TERMINAL-HEIGHTS
 
@@ -1368,7 +1368,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 可行嵌套终端容量的有限枚举，与大秩转移相接。
 
-[原文](https://github.com/F1Justin/MathLab/blob/6170e78496ed14933f163bcbd93762c28312ea2c/research/phase-ten/schubert/terminal-cardinality-certificate.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T15:12:21+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/6170e78496ed14933f163bcbd93762c28312ea2c/research/phase-ten/schubert/terminal-cardinality-certificate.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T15:12:21+08:00
 
 ### ML-SCHUBERT-TWO-FIXED-TERMINAL-HEIGHTS
 
@@ -1376,7 +1376,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 全基数复圆盘符号与固定亏损端点转移。
 
-[原文](https://github.com/F1Justin/MathLab/blob/7a9b6b4559d0f29f47f9e89436bc91dbb67aadd0/research/phase-ten/schubert/all-cardinality-disk.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T18:59:40+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/7a9b6b4559d0f29f47f9e89436bc91dbb67aadd0/research/phase-ten/schubert/all-cardinality-disk.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T18:59:40+08:00
 
 ### ML-SCHUBERT-ONE-TERMINAL-EXCEPTION
 
@@ -1384,7 +1384,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 终端异常高度三角的严格转移。
 
-[原文](https://github.com/F1Justin/MathLab/blob/e6c1f0c8ab67dd7e6c004779508e94c3e748690e/research/phase-ten/schubert/arbitrary-exceptional-height.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T16:54:40+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/e6c1f0c8ab67dd7e6c004779508e94c3e748690e/research/phase-ten/schubert/arbitrary-exceptional-height.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T16:54:40+08:00
 
 ### ML-SCHUBERT-CLUSTERED-TERMINAL-EXCEPTIONS
 
@@ -1392,7 +1392,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 在固定异常数下的端点聚簇正性。
 
-[原文](https://github.com/F1Justin/MathLab/blob/7d11076993ba2834aaa851d858cf9e41473abd24/research/phase-ten/schubert/clustered-exceptional-heights.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T17:59:25+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/7d11076993ba2834aaa851d858cf9e41473abd24/research/phase-ten/schubert/clustered-exceptional-heights.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T17:59:25+08:00
 
 ### ML-SCHUBERT-FOURTH-NODE-ALL-RANKS
 
@@ -1400,7 +1400,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 低秩整数区间、三半波、短原点与有限 Fourier 四掩码有向插值合并，核对 \(n\ge134\) 的全部物理格片。
 
-[原文](https://github.com/F1Justin/MathLab/blob/147900d87aa95879d253a3e1337dff97a76e4d26/research/phase-ten/schubert/finite-fourier-triangle.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-fourth-node.md) · 2026-12-02T19:51:14+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/147900d87aa95879d253a3e1337dff97a76e4d26/research/phase-ten/schubert/finite-fourier-triangle.md) · [审计与证明定位](../harvest/2026-12-09/schubert-fourth-node.md) · 2026-12-02T19:51:14+08:00
 
 ### ML-SCHUBERT-MOTZKIN-SECOND-LARGEST
 
@@ -1408,7 +1408,7 @@ Jacobi 截断卷积的节点正性，Bessel 有限部分另有严格区间证书
 
 Lagrange 反演提取 Motzkin 递推的正内点系数。
 
-[原文](https://github.com/F1Justin/MathLab/blob/755db431ed8faec41423c9e3eb5a50ea873308d8/research/phase-ten/schubert/full-columns-total-positivity.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T01:19:00+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/755db431ed8faec41423c9e3eb5a50ea873308d8/research/phase-ten/schubert/full-columns-total-positivity.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T01:19:00+08:00
 
 ### ML-SCHUBERT-FULL-COLUMN-TOTAL-POSITIVITY
 
@@ -1416,7 +1416,7 @@ Lagrange 反演提取 Motzkin 递推的正内点系数。
 
 第二大元分布和严格正的组合矩阵乘积。
 
-[原文](https://github.com/F1Justin/MathLab/blob/755db431ed8faec41423c9e3eb5a50ea873308d8/research/phase-ten/schubert/full-columns-total-positivity.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T01:19:00+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/755db431ed8faec41423c9e3eb5a50ea873308d8/research/phase-ten/schubert/full-columns-total-positivity.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T01:19:00+08:00
 
 ### ML-SCHUBERT-MOTZKIN-POSITIVE-RUNS
 
@@ -1424,7 +1424,7 @@ Lagrange 反演提取 Motzkin 递推的正内点系数。
 
 正游程与零隙组合数，Vandermonde 归一化。
 
-[原文](https://github.com/F1Justin/MathLab/blob/0704a564a2e25128ae70dee3d2b2a36e9a2e57d1/research/phase-ten/schubert/two-prefix-occupation.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T14:09:37+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/0704a564a2e25128ae70dee3d2b2a36e9a2e57d1/research/phase-ten/schubert/two-prefix-occupation.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T14:09:37+08:00
 
 ### ML-SCHUBERT-GEGENBAUER-PRODUCT-MINORS
 
@@ -1432,7 +1432,7 @@ Lagrange 反演提取 Motzkin 递推的正内点系数。
 
 因式分解的行列式和符号判别。
 
-[原文](https://github.com/F1Justin/MathLab/blob/c64df122de2545c8c511a83a8949eb53a0fa20d8/research/phase-ten/schubert/gegenbauer-consecutive-minors.md) · [审计与证明定位](../../research/harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T17:59:25+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/c64df122de2545c8c511a83a8949eb53a0fa20d8/research/phase-ten/schubert/gegenbauer-consecutive-minors.md) · [审计与证明定位](../harvest/2026-12-09/schubert-gap-audit.md) · 2026-12-02T17:59:25+08:00
 
 ## 恢复的集合划分定理
 
@@ -1442,7 +1442,7 @@ Lagrange 反演提取 Motzkin 递推的正内点系数。
 
 Schubr 处理 \(j\le4\)，原解析符号处理 \(j\ge32\)，准确整数 Sturm 处理其余。
 
-[原文](https://github.com/F1Justin/MathLab/blob/5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8/research/phase-ten/ordered/ordered-quintics.md) · [审计与证明定位](../../research/harvest/2026-12-09/ordered-quintics.md) · 2026-12-03T19:23:40+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8/research/phase-ten/ordered/ordered-quintics.md) · [审计与证明定位](../harvest/2026-12-09/ordered-quintics.md) · 2026-12-03T19:23:40+08:00
 
 ### ML-PART-DEGREE-FIVE-SHAPE-INTERVAL
 
@@ -1450,7 +1450,7 @@ Schubr 处理 \(j\le4\)，原解析符号处理 \(j\ge32\)，准确整数 Sturm 
 
 大秩由 \(j\ge n/6\) 的全形状定理处理。剩余有限行在形状一处简单，连续性保留各负根隔离区间。
 
-[原文](https://github.com/F1Justin/MathLab/blob/eb9060d1789b3971308350b7feae35c765a4c946/research/phase-ten/ordered/all-shapes-proportional.md) · [审计与证明定位](../../research/harvest/2026-12-09/ordered-quintics.md) · 2026-12-01T22:39:43+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/eb9060d1789b3971308350b7feae35c765a4c946/research/phase-ten/ordered/all-shapes-proportional.md) · [审计与证明定位](../harvest/2026-12-09/ordered-quintics.md) · 2026-12-01T22:39:43+08:00
 
 ### ML-PART-THRESHOLD-FOUR-INNER-BOUND
 
@@ -1458,7 +1458,7 @@ Schubr 处理 \(j\le4\)，原解析符号处理 \(j\ge32\)，准确整数 Sturm 
 
 改折等高围线的实积分由分片区间控制，接原包络与尾积分界。
 
-[审计与证明定位](../../research/harvest/2026-12-09/threshold-audit.md) · 2026-11-28 22:22 +08:00（原工作区时间）
+[审计与证明定位](../harvest/2026-12-09/threshold-audit.md) · 2026-11-28 22:22 +08:00（原工作区时间）
 
 ### ML-PART-GAMMA-GROWING-EXTERIOR-SHIFTS
 
@@ -1466,7 +1466,7 @@ Schubr 处理 \(j\le4\)，原解析符号处理 \(j\ge32\)，准确整数 Sturm 
 
 有界相位段的指数截面与增长段的统一两项转移。
 
-[原文](https://github.com/F1Justin/MathLab/blob/6170e78496ed14933f163bcbd93762c28312ea2c/research/phase-ten/ordered/root-dependent-exterior-interlacing.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T15:12:21+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/6170e78496ed14933f163bcbd93762c28312ea2c/research/phase-ten/ordered/root-dependent-exterior-interlacing.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T15:12:21+08:00
 
 ### ML-PART-ROD-INDEPENDENT-EXPONENT
 
@@ -1474,7 +1474,7 @@ Schubr 处理 \(j\le4\)，原解析符号处理 \(j\ge32\)，准确整数 Sturm 
 
 杆模型扰动、有限秩和一致最终行界。
 
-[原文](https://github.com/F1Justin/MathLab/blob/e6c1f0c8ab67dd7e6c004779508e94c3e748690e/research/phase-ten/ordered/rod-exponent-strip.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T17:13:20+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/e6c1f0c8ab67dd7e6c004779508e94c3e748690e/research/phase-ten/ordered/rod-exponent-strip.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T17:13:20+08:00
 
 ### ML-PART-GAMMA-QUADRATIC-ALGEBRAIC-BOUNDARY
 
@@ -1482,7 +1482,7 @@ Schubr 处理 \(j\le4\)，原解析符号处理 \(j\ge32\)，准确整数 Sturm 
 
 一致最终行界把边界限制在有限判别式及结式；形状一单独检查。
 
-[原文](https://github.com/F1Justin/MathLab/blob/7d11076993ba2834aaa851d858cf9e41473abd24/research/phase-ten/ordered/quadratic-shape-boundaries.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T17:59:25+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/7d11076993ba2834aaa851d858cf9e41473abd24/research/phase-ten/ordered/quadratic-shape-boundaries.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T17:59:25+08:00
 
 ### ML-PART-GAMMA-QUADRATIC-BULK
 
@@ -1490,7 +1490,7 @@ Schubr 处理 \(j\le4\)，原解析符号处理 \(j\ge32\)，准确整数 Sturm 
 
 固定参数矩形上的叠加相位和严格计数。
 
-[原文](https://github.com/F1Justin/MathLab/blob/618c1436286434b1f692823e6122261afa6525b6/research/phase-ten/ordered/quadratic-bulk-law.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T14:47:04+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/618c1436286434b1f692823e6122261afa6525b6/research/phase-ten/ordered/quadratic-bulk-law.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T14:47:04+08:00
 
 ### ML-PART-INVERSE-TRUNCATED-EXPONENTIAL
 
@@ -1498,7 +1498,7 @@ Schubr 处理 \(j\le4\)，原解析符号处理 \(j\ge32\)，准确整数 Sturm 
 
 主逆的复几何与钥孔路径给对数表示。
 
-[原文](https://github.com/F1Justin/MathLab/blob/de2d33227cfddfde652c76516f4763d3d902df03/research/phase-ten/ordered/inverse-truncated-exponential.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T21:33:18+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/de2d33227cfddfde652c76516f4763d3d902df03/research/phase-ten/ordered/inverse-truncated-exponential.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T21:33:18+08:00
 
 ### ML-PART-INVERSE-MELLIN-TAILS
 
@@ -1506,7 +1506,7 @@ Schubr 处理 \(j\le4\)，原解析符号处理 \(j\ge32\)，准确整数 Sturm 
 
 截断指数的 Poisson 尾及积分奇点分析。
 
-[原文](https://github.com/F1Justin/MathLab/blob/de2d33227cfddfde652c76516f4763d3d902df03/research/phase-ten/ordered/inverse-mellin-and-tails.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T21:33:18+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/de2d33227cfddfde652c76516f4763d3d902df03/research/phase-ten/ordered/inverse-mellin-and-tails.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T21:33:18+08:00
 
 ### ML-PART-GAMMA-COMPLEX-LOG-VARIANCE
 
@@ -1514,7 +1514,7 @@ Schubr 处理 \(j\le4\)，原解析符号处理 \(j\ge32\)，准确整数 Sturm 
 
 在扇区上延拓收敛的 Mellin 差，取对数二阶导数。
 
-[原文](https://github.com/F1Justin/MathLab/blob/4885fca0b3030e308652657ebe9e31b2977c051c/research/phase-ten/ordered/complex-logarithmic-spread.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T17:28:08+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/4885fca0b3030e308652657ebe9e31b2977c051c/research/phase-ten/ordered/complex-logarithmic-spread.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T17:28:08+08:00
 
 ### ML-PART-GAMMA-LOG-DEPTH
 
@@ -1522,7 +1522,7 @@ Schubr 处理 \(j\le4\)，原解析符号处理 \(j\ge32\)，准确整数 Sturm 
 
 Jensen 及割线读出尺度变化。
 
-[原文](https://github.com/F1Justin/MathLab/blob/d33d88a4fe92bbd5f9c659cbb0c17dcb4f11da1c/research/phase-ten/ordered/all-cutoff-large-shape-scales.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T18:28:49+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/d33d88a4fe92bbd5f9c659cbb0c17dcb4f11da1c/research/phase-ten/ordered/all-cutoff-large-shape-scales.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T18:28:49+08:00
 
 ### ML-PART-GAMMA-SMALL-ACTIVITY-HIGH-DEGREE
 
@@ -1530,7 +1530,7 @@ Jensen 及割线读出尺度变化。
 
 系数集中与强分离根准则。
 
-[原文](https://github.com/F1Justin/MathLab/blob/eb9060d1789b3971308350b7feae35c765a4c946/research/phase-ten/ordered/growing-degrees.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-01T22:39:43+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/eb9060d1789b3971308350b7feae35c765a4c946/research/phase-ten/ordered/growing-degrees.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-01T22:39:43+08:00
 
 ### ML-PART-HETEROGENEOUS-SINGLETON-DELETION
 
@@ -1538,7 +1538,7 @@ Jensen 及割线读出尺度变化。
 
 精确标签插入与各单删除的共同归纳。
 
-[原文](https://github.com/F1Justin/MathLab/blob/a0d370934f8e4dcbe7cf8bf36b767ae2c0d73d9c/research/phase-ten/elementary/weighted-singleton-interlacing.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T00:32:11+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/a0d370934f8e4dcbe7cf8bf36b767ae2c0d73d9c/research/phase-ten/elementary/weighted-singleton-interlacing.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T00:32:11+08:00
 
 ### ML-PART-DENSE-FIXED-DEFICIT-SMALL-ACTIVITY
 
@@ -1546,7 +1546,7 @@ Jensen 及割线读出尺度变化。
 
 两幂鞍与固定亏损的精确截面导数。
 
-[原文](https://github.com/F1Justin/MathLab/blob/7d11076993ba2834aaa851d858cf9e41473abd24/research/phase-ten/elementary/fixed-ineligible-two-powers.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T17:59:25+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/7d11076993ba2834aaa851d858cf9e41473abd24/research/phase-ten/elementary/fixed-ineligible-two-powers.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T17:59:25+08:00
 
 ### ML-PART-TAGGED-AIRY-MOTION
 
@@ -1554,7 +1554,7 @@ Jensen 及割线读出尺度变化。
 
 带标记鞍点在活度趋零时仍一致。
 
-[原文](https://github.com/F1Justin/MathLab/blob/d33d88a4fe92bbd5f9c659cbb0c17dcb4f11da1c/research/phase-ten/elementary/airy-root-velocity.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T18:28:49+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/d33d88a4fe92bbd5f9c659cbb0c17dcb4f11da1c/research/phase-ten/elementary/airy-root-velocity.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T18:28:49+08:00
 
 ### ML-PART-TAGGED-ZERO-CROSSINGS
 
@@ -1562,7 +1562,7 @@ Jensen 及割线读出尺度变化。
 
 零标记的匹配多项式极限和两个行多项式的线性组合。
 
-[原文](https://github.com/F1Justin/MathLab/blob/755db431ed8faec41423c9e3eb5a50ea873308d8/research/phase-ten/elementary/positive-mark-crossings.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T01:19:00+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/755db431ed8faec41423c9e3eb5a50ea873308d8/research/phase-ten/elementary/positive-mark-crossings.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-02T01:19:00+08:00
 
 ### ML-PART-SAMPLED-MOVING-POSITIVE-FRACTION
 
@@ -1570,7 +1570,7 @@ Jensen 及割线读出尺度变化。
 
 尖锐外端比较和全强度位置控制。
 
-[原文](https://github.com/F1Justin/MathLab/blob/d26de8113f17fb9dec1f26eafa6ba3633f131fcb/research/phase-nine/elementary/positive-density-anchors.md) · [审计与证明定位](../../research/harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-01T20:46:40+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/d26de8113f17fb9dec1f26eafa6ba3633f131fcb/research/phase-nine/elementary/positive-density-anchors.md) · [审计与证明定位](../harvest/2026-12-09/late-partition-archive-audit.md) · 2026-12-01T20:46:40+08:00
 
 ### ML-PART-FINITE-COMPLEX-MASS
 
@@ -1578,7 +1578,7 @@ Jensen 及割线读出尺度变化。
 
 角窗与余项的有限 Arb 验收，参数固定。
 
-[原文](https://github.com/F1Justin/MathLab/blob/f6c5297508f1a84b2c9c8647d4eaffce9cac6ed7/research/priority-frontier/partitions/finite_alias_certificate.md) · [审计与证明定位](../../research/harvest/2026-12-09/threshold-audit.md) · 2026-11-29T01:02:32+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/f6c5297508f1a84b2c9c8647d4eaffce9cac6ed7/research/priority-frontier/partitions/finite_alias_certificate.md) · [审计与证明定位](../harvest/2026-12-09/threshold-audit.md) · 2026-11-29T01:02:32+08:00
 
 ### ML-PART-OUTER-TWELVE-ALL-AGES
 
@@ -1586,7 +1586,7 @@ Jensen 及割线读出尺度变化。
 
 倒数系数紧化、组合界及有限区间覆盖。
 
-[原文](https://github.com/F1Justin/MathLab/blob/58dbff7ba3472659f5f2219bfdba138a192a0ac1/research/phase-three/outer_roots.md) · [审计与证明定位](../../research/harvest/2026-12-09/threshold-audit.md) · 2026-11-29T11:28:11+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/58dbff7ba3472659f5f2219bfdba138a192a0ac1/research/phase-three/outer_roots.md) · [审计与证明定位](../harvest/2026-12-09/threshold-audit.md) · 2026-11-29T11:28:11+08:00
 
 ## 恢复的 Wiener–Turán 定理
 
@@ -1596,7 +1596,7 @@ Jensen 及割线读出尺度变化。
 
 去卷积边缘在 \(-2\) 处有逆平方根分支。外部系数测试下界允许非网格窗表，截断和均值零扰动给同阶上界。
 
-[审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-30 18:16 +08:00（归档回执）
+[审计与证明定位](../harvest/2026-12-09/wt-archive-audit.md) · 2026-11-30 18:16 +08:00（归档回执）
 
 ### ML-WT-QUADRATIC-SAMPLED-DEFECT
 
@@ -1604,7 +1604,7 @@ Jensen 及割线读出尺度变化。
 
 正的平滑连续平方减去平滑误差的平方，逐系数控制。
 
-[审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-30 20:01 +08:00（归档回执）
+[审计与证明定位](../harvest/2026-12-09/wt-archive-audit.md) · 2026-11-30 20:01 +08:00（归档回执）
 
 ### ML-WT-FIXED-IRRATIONAL-BOX-TABLE
 
@@ -1612,7 +1612,7 @@ Jensen 及割线读出尺度变化。
 
 正 Fourier 分支强 \(L^2\) 极限，常覆盖要求的局部反射与非零环面平均冲突。
 
-[审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-30 19:40 +08:00（归档回执）
+[审计与证明定位](../harvest/2026-12-09/wt-archive-audit.md) · 2026-11-30 19:40 +08:00（归档回执）
 
 ### ML-WT-GRID-ARBITRARY-BOUNDED-TABLE
 
@@ -1620,7 +1620,7 @@ Jensen 及割线读出尺度变化。
 
 奇重零或不可去边缘零给 Rouché 界，解析滤波和紧修补给反向界。
 
-[原文](../harvest/2026-12-09/proof-sources/wt-joint-grid-dichotomy.md) · [审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-29 15:44:17 +08:00（7275694 原网格定理）
+[原文](../harvest/2026-12-09/proof-sources/wt-joint-grid-dichotomy.md) · [审计与证明定位](../harvest/2026-12-09/wt-archive-audit.md) · 2026-11-29 15:44:17 +08:00（7275694 原网格定理）
 
 ### ML-WT-GENERAL-JOINT-PROBABILITY-LAWS
 
@@ -1628,7 +1628,7 @@ Jensen 及割线读出尺度变化。
 
 在 Hilbert 空间延拓有限律论证，经向量解析零的可除性和双线性期望。
 
-[原文](https://github.com/F1Justin/MathLab/blob/a7aedd01cbca6d766f775da11a2a7201f2e81dbc/research/priority-frontier/wt/general_joint_laws.md) · [审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-29T00:26:01+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/a7aedd01cbca6d766f775da11a2a7201f2e81dbc/research/priority-frontier/wt/general_joint_laws.md) · [审计与证明定位](../harvest/2026-12-09/wt-archive-audit.md) · 2026-11-29T00:26:01+08:00
 
 ### ML-WT-UNIT-CELL-MINIMAX
 
@@ -1636,7 +1636,7 @@ Jensen 及割线读出尺度变化。
 
 逐系数正性修补在网格内完成，常数对靠近单位圆的符号零点一致。
 
-[原文](https://github.com/F1Justin/MathLab/blob/7ae73d565820b608ea4c826f029eda30227ae05a/research/priority-frontier/wt/finite_grid_minimax.md) · [审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-29T00:07:34+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/7ae73d565820b608ea4c826f029eda30227ae05a/research/priority-frontier/wt/finite_grid_minimax.md) · [审计与证明定位](../harvest/2026-12-09/wt-archive-audit.md) · 2026-11-29T00:07:34+08:00
 
 ### ML-WT-ANCHORED-MONOTONE-SEPARATION
 
@@ -1644,7 +1644,7 @@ Jensen 及割线读出尺度变化。
 
 距端点的正自相关迫出符号，Gram 对偶给表的任意性。原有理结点与导数重新核对。
 
-[审计与证明定位](../../research/harvest/2026-12-09/wt-archive-audit.md) · 2026-11-28 22:00 +08:00（原工作区时间）
+[审计与证明定位](../harvest/2026-12-09/wt-archive-audit.md) · 2026-11-28 22:00 +08:00（原工作区时间）
 
 ## 恢复的 Eulerian 定理
 
@@ -1654,7 +1654,7 @@ Jensen 及割线读出尺度变化。
 
 行多重和与共轭主极点，技术稿重写任意固定矩阵幂的证明。
 
-[源](../../research/harvest/2026-12-09/eulerian/sources/density_one.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+[源](../harvest/2026-12-09/eulerian/sources/density_one.md) · [审计与证明定位](../harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
 
 ### ML-EULERIAN-FACTORIAL-WEIGHTED-ROWS
 
@@ -1662,7 +1662,7 @@ Jensen 及割线读出尺度变化。
 
 稳定符号的两端导数和有限差分证明。
 
-[源](../../research/harvest/2026-12-09/eulerian/sources/factorial_symbol.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+[源](../harvest/2026-12-09/eulerian/sources/factorial_symbol.md) · [审计与证明定位](../harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
 
 ### ML-EULERIAN-TWO-SIDED-FACTORIAL-ROWS
 
@@ -1670,7 +1670,7 @@ Jensen 及割线读出尺度变化。
 
 双侧升阶乘的稳定符号和归一化 Eulerian 端点。
 
-[源](../../research/harvest/2026-12-09/eulerian/sources/factorial_symbol.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+[源](../harvest/2026-12-09/eulerian/sources/factorial_symbol.md) · [审计与证明定位](../harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
 
 ### ML-EULERIAN-COMPACT-PHASE-SPACING
 
@@ -1678,7 +1678,7 @@ Jensen 及割线读出尺度变化。
 
 复主极点归一化后在相位根附近解析扰动。
 
-[源](../../research/harvest/2026-12-09/eulerian/sources/factorial_symbol.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+[源](../harvest/2026-12-09/eulerian/sources/factorial_symbol.md) · [审计与证明定位](../harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
 
 ### ML-EULERIAN-INNER-SQUARE-ROOT-RANKS
 
@@ -1686,7 +1686,7 @@ Jensen 及割线读出尺度变化。
 
 内侧两指数项边缘比较以及可计算误差界。
 
-[源](../../research/harvest/2026-12-09/eulerian/sources/paired_edge.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+[源](../harvest/2026-12-09/eulerian/sources/paired_edge.md) · [审计与证明定位](../harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
 
 ### ML-EULERIAN-FIXED-OUTER-CLUSTERS
 
@@ -1695,7 +1695,7 @@ Jensen 及割线读出尺度变化。
 固定外端极限与严格 \(
 ho\) 分离。
 
-[源](../../research/harvest/2026-12-09/eulerian/sources/paired_edge.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+[源](../harvest/2026-12-09/eulerian/sources/paired_edge.md) · [审计与证明定位](../harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
 
 ### ML-EULERIAN-GROWING-OUTER-RANKS
 
@@ -1703,7 +1703,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 显式外端双指标比较，旧整数有限证书跨接。
 
-[源](../../research/harvest/2026-12-09/eulerian/sources/effective_outer_ranks.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+[源](../harvest/2026-12-09/eulerian/sources/effective_outer_ranks.md) · [审计与证明定位](../harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
 
 ### ML-EULERIAN-FIXED-LAGS-BULK
 
@@ -1711,7 +1711,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 相位推进的有限滞后公式，剔除整数共振。
 
-[源](../../research/harvest/2026-12-09/eulerian/sources/bulk_row_interlacing.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+[源](../harvest/2026-12-09/eulerian/sources/bulk_row_interlacing.md) · [审计与证明定位](../harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
 
 ### ML-EULERIAN-EVENTUAL-FULL-ADJACENT-INTERLACING
 
@@ -1719,7 +1719,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 连接固定外端、内外过渡与中域相位；保存旧存在性证明。
 
-[源](../../research/harvest/2026-12-09/eulerian/sources/eventual_row_interlacing.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+[源](../harvest/2026-12-09/eulerian/sources/eventual_row_interlacing.md) · [审计与证明定位](../harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
 
 ### ML-EULERIAN-RECIPROCAL-TRANSFORM-OBSTRUCTION
 
@@ -1727,7 +1727,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 精确反例与符号搜索分开存放，原回执给整数参数和完整根数。
 
-[源](../../research/harvest/2026-12-09/eulerian/sources/reciprocal_obstruction.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+[源](../harvest/2026-12-09/eulerian/sources/reciprocal_obstruction.md) · [审计与证明定位](../harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
 
 ### ML-EULERIAN-LONG-INSERTION-OBSTRUCTION
 
@@ -1735,7 +1735,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 可沿插入传递的保形构造和有限例子。
 
-[源](../../research/harvest/2026-12-09/eulerian/sources/long_insertion_obstruction.md) · [审计与证明定位](../../research/harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
+[源](../harvest/2026-12-09/eulerian/sources/long_insertion_obstruction.md) · [审计与证明定位](../harvest/2026-12-09/eulerian/eulerian-audit.md) · 版本与日期见本行审计原始来源
 
 ## 早期资料中的定理与障碍
 
@@ -1745,7 +1745,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 大整数卷积和独立 FLINT 比较，格点间由线性插值控制。
 
-[原文](https://github.com/F1Justin/MathLab/blob/bca79d83a7adcc2219ec02b63188f632b6a92cc0/research/phase-three/overlap.md) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 2026-11-29T11:37:26+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/bca79d83a7adcc2219ec02b63188f632b6a92cc0/research/phase-three/overlap.md) · [审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-29T11:37:26+08:00
 
 ### ML-PART-HALFPLANE-FAILURE-18682
 
@@ -1753,7 +1753,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 上半平面实根对数导数符号，加上 262144 点 160-bit Arb Fourier 证书。
 
-[原文](https://github.com/F1Justin/MathLab/blob/58dbff7ba3472659f5f2219bfdba138a192a0ac1/research/phase-three/counterexamples.md) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 2026-11-29T11:36:29+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/58dbff7ba3472659f5f2219bfdba138a192a0ac1/research/phase-three/counterexamples.md) · [审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-29T11:36:29+08:00
 
 ### ML-UNIT-DISTANCE-RANK-TWO-QUOTIENT
 
@@ -1761,7 +1761,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 差集与映射 \((x,y)\mapsto x+2y\) 的单射。等号时唯一铺砌与 Fourier 共轭给矛盾。
 
-[原文](https://github.com/F1Justin/MathLab/blob/90309dd786545f5b0d934173ea2f2debfc5db8e1/research/phase-three/heptagon_quotients.md) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 2026-11-29T12:04:20+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/90309dd786545f5b0d934173ea2f2debfc5db8e1/research/phase-three/heptagon_quotients.md) · [审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-29T12:04:20+08:00
 
 ### ML-UNIT-DISTANCE-THREE-DIMENSIONAL-CHARACTER
 
@@ -1769,7 +1769,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 极小阻塞集、Bruen–Thas 和 Hoffman 界。
 
-[原文](https://github.com/F1Justin/MathLab/blob/90309dd786545f5b0d934173ea2f2debfc5db8e1/research/phase-three/heptagon_quotients.md) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 2026-11-29T12:04:20+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/90309dd786545f5b0d934173ea2f2debfc5db8e1/research/phase-three/heptagon_quotients.md) · [审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-29T12:04:20+08:00
 
 ### ML-UNIT-DISTANCE-49-TRANSLATE-OBSTRUCTION
 
@@ -1777,7 +1777,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 相邻层迫使比例类一致，以两轴离散势归结为有限掩码。
 
-[原文](https://github.com/F1Justin/MathLab/blob/90309dd786545f5b0d934173ea2f2debfc5db8e1/research/phase-three/heptagon_quotients.md) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 2026-11-29T12:04:20+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/90309dd786545f5b0d934173ea2f2debfc5db8e1/research/phase-three/heptagon_quotients.md) · [审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-29T12:04:20+08:00
 
 ### ML-UNIT-DISTANCE-SIX-FIBRE-OBSTRUCTION
 
@@ -1785,7 +1785,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 纤维连通强迫共同斜率，枚举六特征的对称轨道与查表。
 
-[原文](https://github.com/F1Justin/MathLab/blob/90309dd786545f5b0d934173ea2f2debfc5db8e1/research/phase-three/heptagon_quotients.md) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 2026-11-29T12:04:20+08:00
+[原文](https://github.com/F1Justin/MathLab/blob/90309dd786545f5b0d934173ea2f2debfc5db8e1/research/phase-three/heptagon_quotients.md) · [审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 2026-11-29T12:04:20+08:00
 
 ### ML-WT-SIDON-FINITE-13689
 
@@ -1793,7 +1793,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 三份精确系数有理包络代入原完整有限公式。
 
-[源](../../papers/editions/even-windows/single-even-window.tex) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 8bdd3a320 · 2026-11-29T12:18:46+08:00
+[源](../../papers/editions/even-windows/single-even-window.tex) · [审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 冷归档 8bdd3a320 · 2026-11-29T12:18:46+08:00
 
 ### ML-WT-GRID-CARDINALITY-LOWER
 
@@ -1801,7 +1801,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 原去卷积尾的有向下界和明确有限能量到基数常数。
 
-[源](../../papers/editions/even-windows/single-even-window.tex) · [审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 6c8c93175 · 2026-11-29T12:47:54+08:00
+[源](../../papers/editions/even-windows/single-even-window.tex) · [审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 冷归档 6c8c93175 · 2026-11-29T12:47:54+08:00
 
 ### ML-DELANNOY-FORMAL-SHARP-ENDPOINT
 
@@ -1809,7 +1809,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
 
-[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 6ad3da1f0 · 2026-11-29T11:53:12+08:00
+[审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 冷归档 6ad3da1f0 · 2026-11-29T11:53:12+08:00
 
 ### ML-DELANNOY-FORMAL-BRANCH-DOMINANCE
 
@@ -1817,7 +1817,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
 
-[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 6ad3da1f0 · 2026-11-29T11:53:12+08:00
+[审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 冷归档 6ad3da1f0 · 2026-11-29T11:53:12+08:00
 
 ### ML-CYLINDER-FORMAL-COMMUTING-SHIFT
 
@@ -1825,7 +1825,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
 
-[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 6ad3da1f0 · 2026-11-29T11:53:12+08:00
+[审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 冷归档 6ad3da1f0 · 2026-11-29T11:53:12+08:00
 
 ### ML-CYLINDER-FORMAL-SUMMED-DEFECT
 
@@ -1833,7 +1833,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
 
-[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 6ad3da1f0 · 2026-11-29T11:53:12+08:00
+[审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 冷归档 6ad3da1f0 · 2026-11-29T11:53:12+08:00
 
 ### ML-PART-FORMAL-NEAR-ARC-LOSS
 
@@ -1841,7 +1841,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
 
-[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 457a94233 · 2026-11-29T12:45:29+08:00
+[审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 冷归档 457a94233 · 2026-11-29T12:45:29+08:00
 
 ### ML-PART-FORMAL-CLOSING-ARC-LOSS
 
@@ -1849,7 +1849,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
 
-[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 457a94233 · 2026-11-29T12:45:29+08:00
+[审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 冷归档 457a94233 · 2026-11-29T12:45:29+08:00
 
 ### ML-PART-FORMAL-ALL-SIMPLE-NEGATIVE
 
@@ -1857,7 +1857,7 @@ Eulerian 平方对充分大 \(n\) 有至少 \(c\sqrt{n/\log n}\) 个所述外端
 
 冷 bundle 的原 Lean 源码已按提交恢复并登记 SHA-256。
 
-[审计与证明定位](../../research/harvest/2026-12-09/historical-supplements.md) · 冷归档 457a94233 · 2026-11-29T12:45:29+08:00
+[审计与证明定位](../harvest/2026-12-09/historical-supplements.md) · 冷归档 457a94233 · 2026-11-29T12:45:29+08:00
 
 ## 早期通讯推导的补录
 
@@ -2360,7 +2360,7 @@ Eulerian 矩阵平方前 1200 行除共同零外全为简单负根，余式的�
 [原文](../phase-eleven/eulerian/finite-extension.md)
 
 
-## [MathLab 第十二期](../phase-twelve/README.md)
+## [四次 Cayley 染色与全秩高度证书](../phase-eleven/quartic-colouring/README.md)
 
 ### ML-CAYLEY-QUARTIC-ALL-DIMENSIONS
 
@@ -2368,7 +2368,7 @@ Eulerian 矩阵平方前 1200 行除共同零外全为简单负根，余式的�
 
 仿射平面截面、Chevalley–Warning、范数与混合偏导；七元域单独证明及精确复算见 cayley/seven.md。
 
-[原文](../phase-twelve/cayley/quartic-linearization.md)
+[原文](../phase-eleven/quartic-colouring/cayley/quartic-linearization.md)
 
 ### ML-CAYLEY-ZERO-FREE-CUBIC-ESSENTIAL-RANK
 
@@ -2376,7 +2376,7 @@ Eulerian 矩阵平方前 1200 行除共同零外全为简单负根，余式的�
 
 平面截面；七元域的切超平面因子与非平凡奇点矛盾。
 
-[原文](../phase-twelve/cayley/seven.md)
+[原文](../phase-eleven/quartic-colouring/cayley/seven.md)
 
 ### ML-CAYLEY-QUARTIC-DIFFERENCES
 
@@ -2384,7 +2384,7 @@ q≥4096 的奇特征域上，无零四次差分为两个无零二次式的积�
 
 绝对不可约点界、Frobenius 因子轨道、Gauss 和与限制秩界。
 
-[原文](../phase-twelve/cayley/higher-differences.md)
+[原文](../phase-eleven/quartic-colouring/cayley/higher-differences.md)
 
 ### ML-SCHUBERT-TWO-LONG-HEIGHT-80
 
@@ -2392,7 +2392,7 @@ q≥4096 的奇特征域上，无零四次差分为两个无零二次式的积�
 
 沿用有理 Newton–Bernstein 与 Jacobi 真节点卷积，65–80 的每个 K 以 2K 切分秩范围。
 
-[原文](../phase-twelve/schubert/double-through-80.md)
+[原文](../phase-eleven/quartic-colouring/schubert/double-through-80.md)
 
 ### ML-SCHUBERT-WIDE-ADJACENT-QUADRATIC
 
@@ -2400,7 +2400,7 @@ q≥4096 的奇特征域上，无零四次差分为两个无零二次式的积�
 
 按实际回零分解 Motzkin 路径；单长段用 Jacobi 递推吸收误差，双长段保留一个角度因子。
 
-[原文](../phase-twelve/schubert/quadratic-row-extension.md)
+[原文](../phase-eleven/quartic-colouring/schubert/quadratic-row-extension.md)
 
 ### ML-RUNNER-TWO-OUT-ONE-IN
 
@@ -2408,7 +2408,7 @@ q≥4096 的奇特征域上，无零四次差分为两个无零二次式的积�
 
 开放带的精确支持扫掠、有限速度界与严格有理相位区间交。
 
-[原文](../phase-twelve/runner/search.md)
+[原文](../phase-eleven/quartic-colouring/runner/search.md)
 
 ### ML-RUNNER-FINITE-PROBE-PHASE-MASKS
 
@@ -2416,7 +2416,7 @@ q≥4096 的奇特征域上，无零四次差分为两个无零二次式的积�
 
 相位圆的事件剖分、异速集合覆盖与逐次补入未覆盖点。
 
-[原文](../phase-twelve/runner/search.md)
+[原文](../phase-eleven/quartic-colouring/runner/search.md)
 
 ### ML-WT-PROFILE-QUARTER-SHARP
 
@@ -2424,7 +2424,7 @@ q≥4096 的奇特征域上，无零四次差分为两个无零二次式的积�
 
 高频偶实变号因子、条带 Fourier 控制、正自相关修复和矩成本双覆盖。
 
-[原文](../phase-twelve/wt/sharp-profile-stability.md)
+[原文](../phase-eleven/quartic-colouring/wt/sharp-profile-stability.md)
 
 ### ML-GAMMA-ORDERED-SEPTICS
 
@@ -2432,7 +2432,7 @@ q≥4096 的奇特征域上，无零四次差分为两个无零二次式的积�
 
 精确极点系数包络、五个固定探针、一个高次系数探针、4,550 行整数 Sturm 补集。
 
-[原文](../phase-twelve/ordered/septics.md)
+[原文](../phase-eleven/quartic-colouring/ordered/septics.md)
 
 ### ML-GROWING-BLOCK-CRITICAL-FRACTIONAL-PHASE
 
@@ -2440,10 +2440,10 @@ j/W(n)^{3/2}→b 且极限相位距整数 β 时，b²<β(1−β) 充分保证�
 
 Lambert 高度比较、固定大振幅打破首交点并列、半整数相位的导数分离。
 
-[原文](../phase-twelve/threshold/critical-phase.md)
+[原文](../phase-eleven/quartic-colouring/threshold/critical-phase.md)
 
 
-## [MathLab 第十三期](../phase-thirteen/README.md)
+## [宽板严格交错与二次铅笔](../phase-eleven/wide-board-interlacing/README.md)
 
 ### ML-SCHUBERT-WIDE-ADJACENT-LINEAR
 
@@ -2451,7 +2451,7 @@ Lambert 高度比较、固定大振幅打破首交点并列、半整数相位的
 
 对空置行插入单位权全高列得到指定回零集的几何界。按最长本原段和其余长度的可和乘积控制 Jacobi 根的扰动与外根次序。
 
-[原文](../phase-thirteen/schubert/linear-row-extension.md)
+[原文](../phase-eleven/wide-board-interlacing/schubert/linear-row-extension.md)
 
 ### ML-SCHUBERT-TEN-TERMINAL-HEIGHTS
 
@@ -2459,7 +2459,7 @@ Lambert 高度比较、固定大振幅打破首交点并列、半整数相位的
 
 小秩用先前 K≤80。大秩用精确混合前缀、Jacobi 两带、四分相对谱段与有理多项式系数符号。
 
-[原文](../phase-thirteen/schubert/ten-terminal-heights.md)
+[原文](../phase-eleven/wide-board-interlacing/schubert/ten-terminal-heights.md)
 
 ### ML-CAYLEY-QUADRATIC-PENCIL-FIVE-SHARP
 
@@ -2467,7 +2467,7 @@ Lambert 高度比较、固定大振幅打破首交点并列、半整数相位的
 
 Gauss 和迫出低秩成员，以纤维的仿射张成控制共同变量。五坐标正规形另用 Hasse 界与四次多项式的逐射线平方判别。
 
-[原文](../phase-thirteen/cayley/five-coordinate-pencil.md)
+[原文](../phase-eleven/wide-board-interlacing/cayley/five-coordinate-pencil.md)
 
 ### ML-CAYLEY-MAXIMAL-NORM-STEP-COMPATIBILITY
 
@@ -2475,7 +2475,7 @@ Gauss 和迫出低秩成员，以纤维的仿射张成控制共同变量。五�
 
 中心差分的三角求逆、二次几何因子满秩、混合偏导等式与两个几何超平面上的不可约二次限制。
 
-[原文](../phase-thirteen/cayley/five-coordinate-pencil.md)
+[原文](../phase-eleven/wide-board-interlacing/cayley/five-coordinate-pencil.md)
 
 ### ML-RUNNER-INTEGER-JOINT-PHASE-BOXES
 
@@ -2483,7 +2483,7 @@ Gauss 和迫出低秩成员，以纤维的仿射张成控制共同变量。五�
 
 公共核分解、覆盖弧链、整数缩放与负环检测。已覆盖四组精确输入盒，另外记录了更宽的浮点探索。
 
-[原文](../phase-thirteen/runner/phase-boxes.md)
+[原文](../phase-eleven/wide-board-interlacing/runner/phase-boxes.md)
 
 ### ML-GAMMA-ORDERED-OCTICS
 
@@ -2491,7 +2491,7 @@ Gauss 和迫出低秩成员，以纤维的仿射张成控制共同变量。五�
 
 六个固定有理 Bernstein 探针、一个边系数探针、分式形式级数、整数 Sturm 及连续形状的统一比例阈值定理。
 
-[原文](../phase-thirteen/ordered/octics.md)
+[原文](../phase-eleven/wide-board-interlacing/ordered/octics.md)
 
 ### ML-WT-RADIUS-4913-2500
 
@@ -2499,7 +2499,7 @@ Gauss 和迫出低秩成员，以纤维的仿射张成控制共同变量。五�
 
 仿射 Green 源密度，直接对凹势取切线并用有理数包络验证全部物理与 Gaussian 不等式。
 
-[原文](../phase-thirteen/wt/affine-repair-radius.md)
+[原文](../phase-eleven/wide-board-interlacing/wt/affine-repair-radius.md)
 
 ### ML-EULERIAN-XIE-V1-SEAM-AUDIT
 
@@ -2507,7 +2507,7 @@ Zenodo 24630779 v1 的 Eulerian 矩阵平方证明中，Lem. 6.2 的低端接缝
 
 Eulerian 极点与 Bonferroni 给出接缝渐近，n=2500 用精确整数比复查。中段误差正项与调和级数同阶。
 
-[原文](../phase-thirteen/eulerian/xie-audit.md)
+[原文](../phase-eleven/wide-board-interlacing/eulerian/xie-audit.md)
 
 ### ML-GROWING-BLOCK-HALF-INTEGER-COUNT
 
@@ -2515,7 +2515,7 @@ Eulerian 极点与 Bonferroni 给出接缝渐近，n=2500 用精确整数比复�
 
 将导数鞍点移动到固定距离，利用可独立于位移常数控制的归一化误差分离次鞍点。
 
-[原文](../phase-thirteen/threshold/half-integer-count.md)
+[原文](../phase-eleven/wide-board-interlacing/threshold/half-integer-count.md)
 
 ### ML-OVERLAP-ALL-ACTIVE-PLATEAU-AVERAGES
 
@@ -2523,10 +2523,10 @@ Eulerian 极点与 Bonferroni 给出接缝渐近，n=2500 用精确整数比复�
 
 平台积分的反对称原函数形式，等分波形上的非退化反对称配对和共有核方向，实现全部相容平台降幅。
 
-[原文](../phase-thirteen/overlap/all-plateau-averages.md)
+[原文](../phase-eleven/wide-board-interlacing/overlap/all-plateau-averages.md)
 
 
-## [MathLab 第十四期](../phase-fourteen/README.md)
+## [Schubert 行锥与跑者临界构型](../phase-eleven/row-cones-and-runner-thresholds/README.md)
 
 ### ML-SCHUBERT-FIVE-INDEPENDENT-MASK-ROW-EXTENSION
 
@@ -2534,7 +2534,7 @@ Eulerian 极点与 Bonferroni 给出接缝渐近，n=2500 用精确整数比复�
 
 Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补集用整数 Bernstein 分离。
 
-[原文](../phase-fourteen/schubert/five-row-interlacing.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/schubert/five-row-interlacing.md)
 
 ### ML-SCHUBERT-SIX-MASK-SHARED-ROOT
 
@@ -2542,7 +2542,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 有理二乘二消元，两个非空掩码权严格为正。
 
-[原文](../phase-fourteen/schubert/five-row-interlacing.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/schubert/five-row-interlacing.md)
 
 ### ML-SCHUBERT-SIX-FERRERS-ROW-EXTENSION
 
@@ -2550,7 +2550,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 按可行行集的分量序主理想分组。有限秩整数 Bernstein 分离，大秩用原掩码行列式。
 
-[原文](../phase-fourteen/schubert/six-ferrers-rows.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/schubert/six-ferrers-rows.md)
 
 ### ML-CAYLEY-MAXIMAL-NORM-DERIVATIVE-RANK-FIVE
 
@@ -2558,7 +2558,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 考察两个双曲变量的二次项，再用满秩二次因子的互素性和 Gauss 引理。
 
-[原文](../phase-fourteen/cayley/maximal-step-interactions.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/cayley/maximal-step-interactions.md)
 
 ### ML-CAYLEY-MAXIMAL-NORM-SIX-COORDINATE-INTERACTION
 
@@ -2566,7 +2566,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 混合偏导对称。区分当另一步有无零一元铅笔成员时的三次支撑，显式中心反差分构造六坐标例。
 
-[原文](../phase-fourteen/cayley/maximal-step-interactions.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/cayley/maximal-step-interactions.md)
 
 ### ML-RUNNER-MULTISLOT-INTEGER-DIFFERENCE-BOX
 
@@ -2574,7 +2574,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 重叠覆盖链的整数潜势，按缺口加入必要的固定时刻与续接子句。
 
-[原文](../phase-fourteen/runner/joint-replacements.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/joint-replacements.md)
 
 ### ML-RUNNER-ALL-SPEED-SINGLE-SLOT-SURGERY
 
@@ -2582,7 +2582,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 其余轨的扩大覆盖留下必要缺口，最长缺口给有限速度上界，相位区间交集和整数差分逻辑闭合全部剩余选项。
 
-[原文](../phase-fourteen/runner/joint-replacements.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/joint-replacements.md)
 
 ### ML-RUNNER-69-EXACT-THRESHOLD-PHASE-LOCAL-MINIMUM
 
@@ -2590,7 +2590,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 有理弧覆盖复算并在两个接点逐轨核对距离。
 
-[原文](../phase-fourteen/runner/joint-replacements.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/joint-replacements.md)
 
 ### ML-GROWING-BLOCK-STRICT-REAL-PHASE
 
@@ -2598,7 +2598,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 内层 Lambert 与 Airy 计数沿用统一鞍点差。外层分解系数的有限角周期，保留次周期线性相位，并在复系数指标上用留数轮廓比较 Fourier 峰。
 
-[原文](../phase-fourteen/threshold/strict-real-region.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/threshold/strict-real-region.md)
 
 ### ML-GROWING-BLOCK-LOG-BOUNDARY-SHIFT
 
@@ -2606,7 +2606,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 外层相位漂移和 H 因子抑制在 s=r−(3/2)log r 平衡。上侧保留正角损与有效曲率，下侧用两层复鞍点交叉和 Rouché。
 
-[原文](../phase-fourteen/threshold/first-half-boundary.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/threshold/first-half-boundary.md)
 
 ### ML-GROWING-BLOCK-SECOND-HALF-LOG-BOUNDARY
 
@@ -2614,7 +2614,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 相位向半圆外漂移使次周期弱化。非实侧取 s=r−1，在相反方向的次周期做两项复鞍点计数。
 
-[原文](../phase-fourteen/threshold/first-half-boundary.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/threshold/first-half-boundary.md)
 
 ### ML-WT-RADIUS-98241-50000
 
@@ -2622,7 +2622,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 用更紧分支高度包络延长第一道割口，重新选择仿射 Green 源密度，逐项验证两条切线和 Gaussian 严格余量。
 
-[原文](../phase-fourteen/wt/longer-slit-repair.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/wt/longer-slit-repair.md)
 
 ### ML-EULERIAN-FINITE-FULL-ROWS-1500
 
@@ -2630,7 +2630,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 从 1200 至 1500 重复 Graeffe 平方和向外舍入对数根模比较，与前一有限证书首尾相接。
 
-[原文](../phase-fourteen/eulerian/finite-1500.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/eulerian/finite-1500.md)
 
 ### ML-OVERLAP-TRISECTION-LINEAR-STRESS-SUFFICIENT
 
@@ -2638,7 +2638,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 以相反反射奇偶的两种三等分波形分离主交叉项，活动差排除单支平方，应用两个反射节点的二阶对偶判据。
 
-[原文](../phase-fourteen/overlap/linear-trisection.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/overlap/linear-trisection.md)
 
 ### ML-GAMMA-ORDERED-THIRD-POLE-COEFFICIENT
 
@@ -2646,7 +2646,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 对极点和式中最后三个长度展开，Taylor 余项与几何移位给出上下系数包络。
 
-[原文](../phase-fourteen/ordered/higher-strips.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/ordered/higher-strips.md)
 
 ### ML-GAMMA-ORDERED-NINE-TEN-LARGE-CUTOFF
 
@@ -2654,7 +2654,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 极点前三项的确定性系数包络，六张小区间有理 Bernstein 符号图与极端根符号。
 
-[原文](../phase-fourteen/ordered/higher-strips.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/ordered/higher-strips.md)
 
 ### ML-GAMMA-ORDERED-NINE-TEN-FULL-STRIPS
 
@@ -2662,7 +2662,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 精确居中极点多项式、两矩平移界、67 张有理 Bernstein 符号图与极端探针处理 j≥65。首块整数递推和 Sturm 覆盖 j=5..64，阈值 2..4 继承 Schubr。
 
-[原文](../phase-fourteen/ordered/full-nine-ten.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/ordered/full-nine-ten.md)
 
 ### ML-SCHUBERT-DOUBLE-FLAG-TERMINAL-THROUGH-ELEVEN
 
@@ -2670,7 +2670,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 原切分公式的四个混合商在 Jacobi 谱区间上用清分母后的有理符号图。低秩和亏量至多十继承此前定理。
 
-[原文](../phase-fourteen/schubert/eleven-terminal-heights.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/schubert/eleven-terminal-heights.md)
 
 ### ML-GROWING-BLOCK-HALF-INTEGER-LOG-BOUNDARY
 
@@ -2678,7 +2678,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 在两个对数尺度以下的外层鞍点选择离半整数较远者。次周期共轭在实际 Fourier 鞍点上消去相同误差，分离两峰。
 
-[原文](../phase-fourteen/threshold/first-half-boundary.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/threshold/first-half-boundary.md)
 
 ### ML-GROWING-BLOCK-FIRST-HALF-BOUNDARY-CONSTANT
 
@@ -2686,7 +2686,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 保留次周期在复系数指标下的线性相位修正，结合 H 因子的精确实损，优化 e^c−ac+a。
 
-[原文](../phase-fourteen/threshold/first-half-boundary-constant.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/threshold/first-half-boundary-constant.md)
 
 ### ML-CAYLEY-TWO-GUARDED-SIX-COORDINATE-STEPS
 
@@ -2694,7 +2694,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 六坐标四次型的非零方向三次导数只有一、五、六种支撑维数，按混合偏导等式与二次因子唯一性分类。
 
-[原文](../phase-fourteen/cayley/maximal-step-interactions.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/cayley/maximal-step-interactions.md)
 
 ### ML-SCHUBERT-SEVEN-MASK-ROW-LARGE-RANK
 
@@ -2702,7 +2702,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 清除 Jacobi 回推分母后，在 1−x²=1/147 两侧逐系数验证行列式和首个共根的端点裕量。
 
-[原文](../phase-fourteen/schubert/seven-rank-chart.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/schubert/seven-rank-chart.md)
 
 ### ML-GROWING-BLOCK-SECOND-HALF-BOUNDARY-CONSTANT
 
@@ -2710,7 +2710,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 保留阶乘曲率与复次周期的线性修正，在有界正 v 上优化 av+b/(e^v−1)−a。
 
-[原文](../phase-fourteen/threshold/first-half-boundary-constant.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/threshold/first-half-boundary-constant.md)
 
 ### ML-GROWING-BLOCK-UPPER-ENVELOPE-SHARP-THREE-EIGHTHS
 
@@ -2718,7 +2718,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 在外层鞍点调节半整数相位到 A/√W(n)，利用次周期共轭消去相同误差，在实方向旁分离两个最强 Fourier 项并作 Rouché 计数。
 
-[原文](../phase-fourteen/threshold/sharp-upper-envelope.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/threshold/sharp-upper-envelope.md)
 
 ### ML-CAYLEY-SEXTIC-RANK-FOUR-PROJECTION-OBSTRUCTION
 
@@ -2726,7 +2726,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 五个共轭线性因子的一阶极化保留原空间。通过十个非有理奇点恢复其超平面，再以混合偏导等式迫使投影共线。
 
-[原文](../phase-fourteen/cayley/sextic-norm-blocks.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/cayley/sextic-norm-blocks.md)
 
 ### ML-CAYLEY-SEXTIC-ESSENTIAL-SPACE-SPLITTING
 
@@ -2734,7 +2734,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 在最高混合导数丢掉坐标的分支，改用完整的中心混合差分恢复支持；然后逐次对齐中心差分的齐次项。
 
-[原文](../phase-fourteen/cayley/sextic-norm-blocks.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/cayley/sextic-norm-blocks.md)
 
 ### ML-CAYLEY-FULL-LINEAR-NORM-POLAR-RIGIDITY
 
@@ -2742,7 +2742,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 从极化奇点的正维分支恢复所有共轭超平面。用维数排除因式分解。
 
-[原文](../phase-fourteen/cayley/higher-norm-polars.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/cayley/higher-norm-polars.md)
 
 ### ML-GROWING-BLOCK-UPPER-ENVELOPE-NEXT-CONSTANT
 
@@ -2750,7 +2750,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 带阶乘校正的双鞍点联合驻相保留 1/r 项。对半整数相位和偏移鞍点优化，并对两侧分别应用圈计数和 Rouché。
 
-[原文](../phase-fourteen/threshold/upper-envelope-next-constant.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/threshold/upper-envelope-next-constant.md)
 
 ### ML-RUNNER-FIXED-PUBLIC-DELETION-58-THRESHOLD
 
@@ -2758,7 +2758,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 精确有理区间扫描找到成对不相交的覆盖者集合，并找出同基数子覆盖。
 
-[原文](../phase-fourteen/runner/joint-replacements.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/joint-replacements.md)
 
 ### ML-GROWING-BLOCK-HALF-INTEGER-ENVELOPE-PHASE
 
@@ -2766,7 +2766,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 在联合驻相公式中保留半整数相位的中心化参数，对外层位移作严格凸优化，再以窄角度 Rouché 计数闭合下侧。
 
-[原文](../phase-fourteen/threshold/upper-envelope-next-constant.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/threshold/upper-envelope-next-constant.md)
 
 ### ML-RUNNER-AFFINE-TIGHT-CONFIGURATIONS-58-62
 
@@ -2774,7 +2774,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 截断 Poliakova 规则，用额外的速度 128 接续速度 64 的负半窗，再逐轨核对临界见证。
 
-[原文](../phase-fourteen/runner/truncated-affine-threshold.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/truncated-affine-threshold.md)
 
 ### ML-RUNNER-TIGHT-AFFINE-DISJOINT-CYCLES-SURGERY
 
@@ -2782,7 +2782,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 从每个循环选取一个可移动的网格见证，按替换速度奇偶给覆盖容量，再以扩大后残缺区间限制所有剩余速度与相位。
 
-[原文](../phase-fourteen/runner/truncated-affine-threshold.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/truncated-affine-threshold.md)
 
 ### ML-SCHUBERT-SEVEN-FERRERS-EMPTY-ROW-EXTENSION
 
@@ -2790,7 +2790,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 有限秩用分量序主理想向量的精确整数 Bernstein 分离，大秩用独立掩码行列式。
 
-[原文](../phase-fourteen/schubert/seven-rank-chart.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/schubert/seven-rank-chart.md)
 
 ### ML-RUNNER-PUBLIC-SEED-SIX-REPHASE-MENUS
 
@@ -2798,7 +2798,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 有限菜单整数差分逻辑，逐个覆盖缺口和选定续接约束。
 
-[原文](../phase-fourteen/runner/joint-replacements.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/joint-replacements.md)
 
 ### ML-RUNNER-TWO-SLOT-FOLDED-MULTIPLES-58-60
 
@@ -2806,7 +2806,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 将扩张后残缺区间折叠到 p 等分商圈。倍速共用覆盖纤维，非倍速每纤维最多命中两个且受模逆间距限制。
 
-[原文](../phase-fourteen/runner/truncated-affine-threshold.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/truncated-affine-threshold.md)
 
 ### ML-RUNNER-COMPLETE-TWO-SLOT-SURGERY-58-60
 
@@ -2814,10 +2814,10 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 连续缺口的长带分解限制快轨速度，逐个相反接点的相位容量排除两条非倍速，折叠残余与有理端点和中点排除混合倍速。
 
-[原文](../phase-fourteen/runner/truncated-affine-threshold.md)
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/truncated-affine-threshold.md)
 
 
-## [第十五轮研究](../phase-fifteen/README.md)
+## [双长列的短高度交错](../phase-eleven/short-height-interlacing/README.md)
 
 ### ML-SCHUBERT-ADJACENT-DOUBLE-POLYNOMIAL-RANK
 
@@ -2825,7 +2825,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 相邻 Jacobi 秩精确相位、首个共根的端点对数导数界，以及首个掩码位置控制的传递误差和按角尺度的自由组振幅。
 
-[原文](../phase-fifteen/schubert/short-height-interlacing.md)
+[原文](../phase-eleven/short-height-interlacing/schubert/short-height-interlacing.md)
 
 ### ML-SCHUBERT-POSITIVE-FREE-GROUPS-ADJACENT
 
@@ -2833,7 +2833,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 固定有限组的紧致下界与与权重无关的端点估计。
 
-[原文](../phase-fifteen/schubert/short-height-interlacing.md)
+[原文](../phase-eleven/short-height-interlacing/schubert/short-height-interlacing.md)
 
 ### ML-SCHUBERT-DOUBLE-COLUMN-ALL-RANK-THROUGH-86
 
@@ -2841,7 +2841,7 @@ Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补�
 
 K≤80 使用已有证书。其余六个 K 使用真 Jacobi 节点有理分离和大秩 Newton–Bernstein 证书。
 
-[原文](../phase-fifteen/schubert/double-through-86.md)
+[原文](../phase-eleven/short-height-interlacing/schubert/double-through-86.md)
 
 ### ML-RUNNER-AFFINE-ONE-AFTER-TWO-58-61
 
@@ -2849,7 +2849,7 @@ K≤80 使用已有证书。其余六个 K 使用真 Jacobi 节点有理分离�
 
 穷尽删除对，精确提取固定开带的残余区间和孤立点，利用最长区间限制速度并求相位交集。
 
-[原文](../phase-fifteen/runner/affine-shrinking.md)
+[原文](../phase-eleven/short-height-interlacing/runner/affine-shrinking.md)
 
 ### ML-RUNNER-84-FROZEN-ADD-83-PHASE-BOX
 
@@ -2857,7 +2857,7 @@ K≤80 使用已有证书。其余六个 K 使用真 Jacobi 节点有理分离�
 
 用放大的旧轨迹带给出有理残余间隙，精确排除每个可用新增速度的所有相位。
 
-[原文](../phase-fifteen/runner/frozen-addition-84.md)
+[原文](../phase-eleven/short-height-interlacing/runner/frozen-addition-84.md)
 
 ### ML-RUNNER-84-85-86-EXPOSED-CHAIN-RADII
 
@@ -2865,7 +2865,7 @@ K≤80 使用已有证书。其余六个 K 使用真 Jacobi 节点有理分离�
 
 闭覆盖达到该半径。两处相反方向且由两条弧独占的接触给出局部下界。
 
-[原文](../phase-fifteen/runner/contact-cycles.md)
+[原文](../phase-eleven/short-height-interlacing/runner/contact-cycles.md)
 
 ### ML-CAYLEY-QUINTIC-MIXED-CUBIC-POLAR-RECOVERY
 
@@ -2873,7 +2873,7 @@ K≤80 使用已有证书。其余六个 K 使用真 Jacobi 节点有理分离�
 
 超平面上的秩下降、奇异点计算与 Taylor 二次式的最大公因式。
 
-[原文](../phase-fifteen/cayley/quintic-five-forms.md)
+[原文](../phase-eleven/short-height-interlacing/cayley/quintic-five-forms.md)
 
 ### ML-CAYLEY-SPANNING-QUINTIC-FIVE-FORMS
 
@@ -2881,7 +2881,7 @@ q≥4096 且特征大于五时，合法步长张成空间的五次有限域 Cayl
 
 混合三次式的奇异结构、同参数步骤之间的对称性及下一齐次层的混合导数。
 
-[原文](../phase-fifteen/cayley/quintic-five-forms.md)
+[原文](../phase-eleven/short-height-interlacing/cayley/quintic-five-forms.md)
 
 ### ML-CAYLEY-QUINTIC-MAXIMAL-PENCIL-BLOCK
 
@@ -2889,10 +2889,10 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 五坐标模型混合三次式排除其他形式，随后利用完整差分逐阶排除混合单项式。
 
-[原文](../phase-fifteen/cayley/quintic-five-forms.md)
+[原文](../phase-eleven/short-height-interlacing/cayley/quintic-five-forms.md)
 
 
-## [第十六轮研究](../phase-sixteen/README.md)
+## [线性秩界与 Gamma 实根性](../phase-eleven/linear-rank-interlacing/README.md)
 
 ### ML-SCHUBERT-DOUBLE-ADJACENT-LINEAR-RANK
 
@@ -2900,7 +2900,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 按切点长度估计端点转移，并对各列组的自由振幅给出相对传递误差。
 
-[原文](../phase-sixteen/schubert/linear-rank-interlacing.md)
+[原文](../phase-eleven/linear-rank-interlacing/schubert/linear-rank-interlacing.md)
 
 ### ML-GAMMA-EARLIER-ROOTS-LOW-SHAPE-ONSET
 
@@ -2908,7 +2908,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 早半单位的硬杆倒数根作分隔点，同号延迟积分给出分隔值下界，再用有限系数转移。
 
-[原文](../phase-sixteen/ordered/earlier-root-separators.md)
+[原文](../phase-eleven/linear-rank-interlacing/ordered/earlier-root-separators.md)
 
 ### ML-GAMMA-EARLIER-ROOTS-MODERATE-SHAPE-ONSET
 
@@ -2916,7 +2916,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 积分下界和系数转移均保留对形状与次数的线性指数。
 
-[原文](../phase-sixteen/ordered/earlier-root-separators.md)
+[原文](../phase-eleven/linear-rank-interlacing/ordered/earlier-root-separators.md)
 
 ### ML-GAMMA-EARLIER-ROOTS-ALL-SHAPES-GROWING
 
@@ -2924,7 +2924,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 早根分隔值绝对下界的指数对形状线性，中等形状用有限系数转移，大形状用集中估计。
 
-[原文](../phase-sixteen/ordered/earlier-root-separators.md)
+[原文](../phase-eleven/linear-rank-interlacing/ordered/earlier-root-separators.md)
 
 ### ML-RUNNER-57-TO-58-ONE-OUT-TWO-IN-CONTINUOUS
 
@@ -2932,7 +2932,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 放大旧带提取剩余间隙，用测度和间隙内部的相位限制求双速度上限，再对有理端点穷尽单轨容量。
 
-[原文](../phase-sixteen/runner/one-to-two-public.md)
+[原文](../phase-eleven/linear-rank-interlacing/runner/one-to-two-public.md)
 
 ### ML-RUNNER-80-TO-81-ONE-OUT-TWO-IN-FIXED
 
@@ -2940,7 +2940,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 精确双速度上限和有理端点最大覆盖容量。
 
-[原文](../phase-sixteen/runner/one-to-two-public.md)
+[原文](../phase-eleven/linear-rank-interlacing/runner/one-to-two-public.md)
 
 ### ML-RUNNER-63-TRANSFER-58-60-LOCAL-THRESHOLDS
 
@@ -2948,7 +2948,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 周期重叠链的有理差分约束，加独立闭区间合并和相反接触核验。
 
-[原文](../phase-sixteen/runner/one-to-two-public.md)
+[原文](../phase-eleven/linear-rank-interlacing/runner/one-to-two-public.md)
 
 ### ML-CAYLEY-SPANNING-QUINTIC-NONGUARDED-FOUR-FORMS
 
@@ -2956,7 +2956,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 用混合三次式唯一秩二切锥恢复两个线性因子，以混合导数相等排除五坐标铅笔。
 
-[原文](../phase-sixteen/cayley/no-five-coordinate-pencil-block.md)
+[原文](../phase-eleven/linear-rank-interlacing/cayley/no-five-coordinate-pencil-block.md)
 
 ### ML-CAYLEY-SPANNING-QUINTIC-CONSTANT-GUARD-FOUR-FORMS
 
@@ -2964,10 +2964,10 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 比较满秩四的可约混合三次式与下一齐次层，排除补二次式在根基上的线性项。
 
-[原文](../phase-sixteen/cayley/no-five-coordinate-pencil-block.md)
+[原文](../phase-eleven/linear-rank-interlacing/cayley/no-five-coordinate-pencil-block.md)
 
 
-## [MathLab 第十七轮](../phase-seventeen/README.md)
+## [相邻秩端点比较](../phase-eleven/endpoint-comparison/README.md)
 
 ### ML-SCHUBERT-UNIFORM-ENDPOINT-REGION-MASKS
 
@@ -2975,7 +2975,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 终步向下的 Motzkin 路径可删除非最外配对或两原始段交界处的一降一升，给出连续系数比。
 
-[原文](../phase-seventeen/schubert/endpoint-and-proportional-interlacing.md)
+[原文](../phase-eleven/endpoint-comparison/schubert/endpoint-and-proportional-interlacing.md)
 
 ### ML-SCHUBERT-SHARP-ENDPOINT-ANGLE
 
@@ -2983,7 +2983,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 固定第一步上升位置后比较缺失路径数。三配对与二配对由端点间距的条件分布控制，其余由路径删除控制。Kanako 整数核对和有理交替级数给出极限括号。
 
-[原文](../phase-seventeen/schubert/sharp-endpoint-comparison.md)
+[原文](../phase-eleven/endpoint-comparison/schubert/sharp-endpoint-comparison.md)
 
 ### ML-SCHUBERT-DOUBLE-PROPORTIONAL-COLLISION-WINDOW
 
@@ -2991,7 +2991,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 在共同 Jacobi 基中直接估计 V−e^{iθ}C 的额外 sin θ 因子。按列组聚合 Jacobi 包络，在中间角区保持严格正行列式。
 
-[原文](../phase-seventeen/schubert/endpoint-and-proportional-interlacing.md)
+[原文](../phase-eleven/endpoint-comparison/schubert/endpoint-and-proportional-interlacing.md)
 
 ### ML-SCHUBERT-FIXED-BOARD-EFFECTIVE-LINEAR
 
@@ -2999,7 +2999,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 从转移向量的第二坐标直接得到相邻反向振幅的 sin θ 因子，再用绕数与行列式定号。
 
-[原文](../phase-seventeen/schubert/endpoint-and-proportional-interlacing.md)
+[原文](../phase-eleven/endpoint-comparison/schubert/endpoint-and-proportional-interlacing.md)
 
 ### ML-RUNNER-TWO-FREE-HELPERS-OPEN-PHASE-CELLS
 
@@ -3007,7 +3007,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 慢轨之间的距离超过快带宽，每个连通分支至多用一条慢带。覆盖每个剩余间隔等价于单带、双带或一慢带桥接两条快带给出的相对时移条件。
 
-[原文](../phase-seventeen/runner/strict-two-slot.md)
+[原文](../phase-eleven/endpoint-comparison/runner/strict-two-slot.md)
 
 ### ML-RUNNER-EXPOSED-PAIR-DOUBLE-REPLACEMENTS-EXACT
 
@@ -3015,7 +3015,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 开放残余含孤立端点，使用完备速度上界和连续相位单元。81 人唯一端点可行单元对未通过剩余连续区间。
 
-[原文](../phase-seventeen/runner/strict-two-slot.md)
+[原文](../phase-eleven/endpoint-comparison/runner/strict-two-slot.md)
 
 ### ML-WT-RADIUS-39271-20000
 
@@ -3023,7 +3023,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 24 段常密度 Green 源，连续源区间的逐段对数原函数上界，144 位 Arb 严格核验及既有 Gaussian 和两覆盖转移。
 
-[原文](../phase-seventeen/wt/step-density-repair-radius.md)
+[原文](../phase-eleven/endpoint-comparison/wt/step-density-repair-radius.md)
 
 ### ML-CAYLEY-GENERAL-POSITION-LINEAR-NORM-POLAR
 
@@ -3031,7 +3031,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 两两交点在各超平面上的分支分配与三重交点的秩三切锥推出绝对不可约。利用极化奇点线性子空间和关联次数还原超平面。
 
-[原文](../phase-seventeen/cayley/generic-linear-norm-polars.md)
+[原文](../phase-eleven/endpoint-comparison/cayley/generic-linear-norm-polars.md)
 
 ### ML-CAYLEY-SPANNING-NORM-ALTERNATIVE-DIRECTIONS
 
@@ -3039,10 +3039,10 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 用共同混合导数进行范数恢复和投影共线比较。重复几何因子必整除极化导数，与绝对不可约矛盾。
 
-[原文](../phase-seventeen/cayley/generic-linear-norm-polars.md)
+[原文](../phase-eleven/endpoint-comparison/cayley/generic-linear-norm-polars.md)
 
 
-## [MathLab 第十八轮](../phase-eighteen/README.md)
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
 
 ### ML-SCHUBERT-FULL-PAIR-ALL-ROW-EXTENSIONS
 
@@ -3050,7 +3050,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 全列掩码的 Motzkin 幂卷积化为 Jacobi 组合。主角区的同基行列式作六组非负整数系数检查。端点区用二元 Arb 区间及严格尾和，覆盖有限小秩与全部较大秩。
 
-[原文](../phase-eighteen/schubert/two-full-columns-row-extension.md)
+[原文](../phase-eleven/full-height-columns/schubert/two-full-columns-row-extension.md)
 
 ### ML-SCHUBERT-NEAR-FULL-PAIR-PROPORTIONAL-INTERLACING
 
@@ -3058,7 +3058,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 在相邻行的共同 Jacobi 基中配对截去的单切与双切贡献，得到含额外 sinθ 因子的相对误差。近端有限角尺度用 Bessel 乘积与正行列式。
 
-[原文](../phase-eighteen/schubert/near-full-two-column-interlacing.md)
+[原文](../phase-eleven/full-height-columns/schubert/near-full-two-column-interlacing.md)
 
 ### ML-RUNNER-THREE-HELPERS-OPEN-CELLS
 
@@ -3066,7 +3066,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 用区间占有率和两次侵蚀推出速度必要条件。有限个开放相位盒中穷尽所有简单带路径。差分图无非正周期等价于可行。
 
-[原文](../phase-eighteen/runner/three-slot-strict-tests.md)
+[原文](../phase-eleven/full-height-columns/runner/three-slot-strict-tests.md)
 
 ### ML-RUNNER-58-81-ALL-SPEED-THREE-REPLACEMENTS
 
@@ -3074,7 +3074,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 逐实例推导三个速度上界。58 人全部已由开放相位单元的端点掩码排除。81 人穷尽 135 个满足端点的相位单元三元组并用差分约束逐一排除。
 
-[原文](../phase-eighteen/runner/three-slot-strict-tests.md)
+[原文](../phase-eleven/full-height-columns/runner/three-slot-strict-tests.md)
 
 ### ML-CAYLEY-RANK4-GENERIC-POLAR-RECOVERY
 
@@ -3082,7 +3082,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 三重交点重建结合对偶投影计数。对归一极化由全一向量作投影，将失败条件降到倒数坐标的两个方程，用切空间维数排除一般子空间。
 
-[原文](../phase-eighteen/cayley/rank-four-norm-polars.md)
+[原文](../phase-eleven/full-height-columns/cayley/rank-four-norm-polars.md)
 
 ### ML-CAYLEY-QUINTIC-NORM-EXCEPTIONAL-COUNT
 
@@ -3090,7 +3090,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 由迹零超平面的平方映射将例外方向与非退化四维迹二次型的射影零点一一对应。二次特征和计数，再按平面系数的等值类分类奇点关联。
 
-[原文](../phase-eighteen/cayley/rank-four-norm-polars.md)
+[原文](../phase-eleven/full-height-columns/cayley/rank-four-norm-polars.md)
 
 ### ML-EULERIAN-FINITE-FULL-ROWS-1800
 
@@ -3098,10 +3098,10 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 逐块流式构造精确整数矩阵平方行，向外舍入 Graeffe 根模证书从第 1500 行接续旧证书并保留块边界的相邻比较。
 
-[原文](../phase-eighteen/eulerian/finite-1800.md)
+[原文](../phase-eleven/full-height-columns/eulerian/finite-1800.md)
 
 
-## [MathLab 第十九轮](../phase-nineteen/README.md)
+## [双列公共根的角度局部化](../phase-eleven/angular-localization/README.md)
 
 ### ML-SCHUBERT-DOUBLE-ALL-HEIGHTS-EDGE-LOCALIZATION
 
@@ -3109,7 +3109,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 在每个切段乘积中转移最长的 Jacobi 因子。短列角尺度有界时以一切点主项和两切点协方差分开估计，控制相邻振幅的相对旋转。
 
-[原文](../phase-nineteen/schubert/mixed-extreme-interlacing.md)
+[原文](../phase-eleven/angular-localization/schubert/mixed-extreme-interlacing.md)
 
 ### ML-SCHUBERT-MIXED-SHORT-NEAR-FULL-PAIR
 
@@ -3117,7 +3117,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 端点短列按首阶切点权归一，长列的全区间 Bessel 卷积给出四个显式向量。先用 Bessel 乘积与交替级数处理 T<4，再对 T≥4 的行列式配平方。
 
-[原文](../phase-nineteen/schubert/mixed-extreme-interlacing.md)
+[原文](../phase-eleven/angular-localization/schubert/mixed-extreme-interlacing.md)
 
 ### ML-SCHUBERT-FIXED-MACROSCOPIC-COLUMNS-EDGE-LOCALIZATION
 
@@ -3125,7 +3125,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 每个切分选取最长段在共同 Jacobi 基中传递。固定任一非最长段长度后仍可自由选至多 q−1 个切点，与第 q 组的 Θ(n^q) 可放置数比较。
 
-[原文](../phase-nineteen/schubert/mixed-extreme-interlacing.md)
+[原文](../phase-eleven/angular-localization/schubert/mixed-extreme-interlacing.md)
 
 ### ML-SCHUBERT-PROPORTIONAL-EDGE-CONVEX-HULL
 
@@ -3133,7 +3133,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 对各组切点的包含排除核取有限维黎曼和，方向导数只增加最后一段长度。四个连续向量的严格内部条件对摄动稳定。
 
-[原文](../phase-nineteen/schubert/mixed-extreme-interlacing.md)
+[原文](../phase-eleven/angular-localization/schubert/mixed-extreme-interlacing.md)
 
 ### ML-RUNNER-EVEN-CORE-TWO-ODD-COMPLETION
 
@@ -3141,7 +3141,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 每条奇轨迹只能覆盖一个半圈副本。给定新速度时，道次恒定区间的相位交集只有唯一一组兼容提升。奇偶向量相等当且仅当其中一条整体半圈平移后能覆盖互补副本。
 
-[原文](../phase-nineteen/runner/folded-odd-pair.md)
+[原文](../phase-eleven/angular-localization/runner/folded-odd-pair.md)
 
 ### ML-RUNNER-58-60-TWO-ODD-REPHASING-SHARP-RADIUS
 
@@ -3149,7 +3149,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 扩大偶带得到必要缺口，折叠筛选所有合法奇数速度及相位区间。两个原始接触点都按较快轨迹的时间延迟平移，得到联合排除。原截断仿射轨迹达到阈值且有理区间合并验证。
 
-[原文](../phase-nineteen/runner/folded-odd-pair.md)
+[原文](../phase-eleven/angular-localization/runner/folded-odd-pair.md)
 
 ### ML-RUNNER-94-TWO-ODD-ALL-FOUR-EVEN-DELETIONS
 
@@ -3157,10 +3157,10 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 按可删除支撑单调剪枝，独立测试每条潜在奇轨迹对折叠剩余区间的相位交集，再匹配奇偶向量。
 
-[原文](../phase-nineteen/runner/folded-odd-pair.md)
+[原文](../phase-eleven/angular-localization/runner/folded-odd-pair.md)
 
 
-## [MathLab 第二十轮](../phase-twenty/README.md)
+## [双列首段分离与有序实根性](../phase-eleven/first-edge-separation/README.md)
 
 ### ML-SCHUBERT-DOUBLE-ALL-HEIGHTS-TWELVE-EDGE
 
@@ -3168,7 +3168,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 按最短标记的一阶尺度归一，使用 Bessel 核的有理 Bernstein 半平面证书和统一 Jacobi 差分转移。
 
-[原文](../phase-twenty/schubert/first-edge-separation.md)
+[原文](../phase-eleven/first-edge-separation/schubert/first-edge-separation.md)
 
 ### ML-GAMMA-ORDERED-ALL-ROWS-DEGREE-THIRTEEN
 
@@ -3176,7 +3176,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 11 至 13 次各用两个有理参数盒给出交替符号，最外两根由中心化系数界分离。有限补集用整数递推和 Sturm 序列；Gamma 区间用全形状比例定理和有限行连续性。
 
-[原文](../phase-twenty/ordered/full-next-strips.md)
+[原文](../phase-eleven/first-edge-separation/ordered/full-next-strips.md)
 
 ### ML-CAYLEY-CODIMENSION-TWO-NORM-POLAR-EXCEPTIONS
 
@@ -3184,7 +3184,7 @@ q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅
 
 两条共轭坐标关系给出双次数 (2,1) 的两个方程。方向映射有限，通过射影交数同时控制像次数和纤维长度。
 
-[原文](../phase-twenty/cayley/codimension-two-norms.md)
+[原文](../phase-eleven/first-edge-separation/cayley/codimension-two-norms.md)
 
 ### ML-CAYLEY-RANK-FOUR-SEXTIC-DIFFERENCE-IRREDUCIBILITY
 
@@ -3192,10 +3192,10 @@ q≥16384 且特征大于 7 时，次数至多七的染色若有满足所述独�
 
 四维极化的奇点有限且均为二重点，约束任何竞争的线性排列。混合偏导排除可约差分，曲面之外使用范数超平面恢复。
 
-[原文](../phase-twenty/cayley/codimension-two-norms.md)
+[原文](../phase-eleven/first-edge-separation/cayley/codimension-two-norms.md)
 
 
-## [MathLab 第二十一轮](../phase-twenty-one/README.md)
+## [双列相邻行交错](../phase-eleven/two-column-interlacing/README.md)
 
 ### ML-SCHUBERT-TWO-COLUMN-ALL-HEIGHTS-EVENTUAL-ADJACENT
 
@@ -3203,7 +3203,7 @@ q≥16384 且特征大于 7 时，次数至多七的染色若有满足所述独�
 
 将任意高度的极限行值与差分分到共同严格半平面。近角用有理 Bernstein，20 到 192 用 Arb 验证反射分段点态界，外部用逆 Bessel 传递。最后作统一有限秩转移和权重连续变形。
 
-[原文](../phase-twenty-one/schubert/two-column-interlacing.md)
+[原文](../phase-eleven/two-column-interlacing/schubert/two-column-interlacing.md)
 
 ### ML-SCHUBERT-TWO-COLUMN-EXPLICIT-OUTER-ANGLE-192
 
@@ -3211,7 +3211,7 @@ q≥16384 且特征大于 7 时，次数至多七的染色若有满足所述独�
 
 利用旋转逆转移和 Bessel 能量包络控制短切点，在反射半区用单卷积与三卷积加权积分界。自由振子输入只有固定小三角形。
 
-[原文](../phase-twenty-one/schubert/outer-angle-separation.md)
+[原文](../phase-eleven/two-column-interlacing/schubert/outer-angle-separation.md)
 
 ### ML-CAYLEY-RANK-FOUR-REGULAR-QUADRATIC-NORM-RIGIDITY
 
@@ -3219,7 +3219,7 @@ q≥16384 且特征大于 7 时，次数至多七的染色若有满足所述独�
 
 混合极化把三二次式的共同零点限制成八个横截三重结点。Cayley–Bacharach 和 Frobenius 轨道强制对置配对，再在一条对置线上用二次有理映射与偏导等式排除非配对因子。
 
-[原文](../phase-twenty-one/cayley/three-quadratic-factors.md)
+[原文](../phase-eleven/two-column-interlacing/cayley/three-quadratic-factors.md)
 
 ### ML-RUNNER-RATIONAL-PHASE-BOX-RADIUS-SPACING
 
@@ -3227,7 +3227,7 @@ q≥16384 且特征大于 7 时，次数至多七的染色若有满足所述独�
 
 固定覆盖链后对平移变量取差分约束。每个简单回路在任一速度上累计至多两次倒速度，取回路斜率给出每条链的临界半径。
 
-[原文](../phase-twenty-one/runner/critical-radius-spacing.md)
+[原文](../phase-eleven/two-column-interlacing/runner/critical-radius-spacing.md)
 
 ### ML-RUNNER-58-60-RETAIN-EXTRA-MULTIPLE-FIXED-EXCLUSION
 
@@ -3235,10 +3235,10 @@ q≥16384 且特征大于 7 时，次数至多七的染色若有满足所述独�
 
 半圈折叠的缺口要求两条奇速都覆盖残余并有匹配的奇偶向量。完整母集已排除，两尺寸各三个额外相位的删速后代都继承排除。
 
-[原文](../phase-twenty-one/runner/critical-radius-spacing.md)
+[原文](../phase-eleven/two-column-interlacing/runner/critical-radius-spacing.md)
 
 
-## [MathLab 第二十二轮](../phase-twenty-two/README.md)
+## [近满高三列与保矩细分](../phase-eleven/three-columns-and-moment-mesh/README.md)
 
 ### ML-SCHUBERT-THREE-NEAR-FULL-EVENTUAL-ADJACENT
 
@@ -3246,7 +3246,7 @@ q≥16384 且特征大于 7 时，次数至多七的染色若有满足所述独�
 
 近满高组极限化为 Bessel 有限差分。前角用 Bessel 方程及正积分，中间六段用有理 Bernstein，外角用二元确定式的正系数。共享权重连续变形与有限秩定位给出严格交错。
 
-[原文](../phase-twenty-two/schubert/three-near-full-rows.md)
+[原文](../phase-eleven/three-columns-and-moment-mesh/schubert/three-near-full-rows.md)
 
 ### ML-CAYLEY-SEXTIC-CUBIC-PAIR-CONTACT-OBSTRUCTION
 
@@ -3254,7 +3254,7 @@ q≥16384 且特征大于 7 时，次数至多七的染色若有满足所述独�
 
 沿 s 积分并消去五次项。三次因子对迫使四次式存在平方限制线，并在五次式的零点出现切触。三元结式给出必要条件，612×406 的精确乘法矩阵给非零特化。
 
-[原文](../phase-twenty-two/cayley/cubic-pair-obstruction.md)
+[原文](../phase-eleven/three-columns-and-moment-mesh/cayley/cubic-pair-obstruction.md)
 
 ### ML-CAYLEY-DEGREE-SEVEN-GENERIC-RANK-FOUR-EXCEPTIONAL-DIRECTIONS
 
@@ -3262,7 +3262,7 @@ q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿�
 
 合并度 32 极化例外集及度 1440 三次因子排除式。剩余分支按已有范数重构处理。射影零点界通过仿射限制和点面关联计数得到。
 
-[原文](../phase-twenty-two/cayley/cubic-pair-obstruction.md)
+[原文](../phase-eleven/three-columns-and-moment-mesh/cayley/cubic-pair-obstruction.md)
 
 ### ML-RUNNER-58-60-THREE-ODD-FREE-EXTRA-MULTIPLE
 
@@ -3270,7 +3270,7 @@ q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿�
 
 折叠余集需要双覆盖，给前两条奇速速度界。有理内缩点给第三条解析上界，再枚举严格相位胞端点掩码。额外偶速以覆盖整圈的连续有理相位盒松弛。
 
-[原文](../phase-twenty-two/runner/three-odd-all-extra-phases.md)
+[原文](../phase-eleven/three-columns-and-moment-mesh/runner/three-odd-all-extra-phases.md)
 
 ### ML-OVERLAP-SHARP-MOMENT-MESH-ALL-PLATEAU-AVERAGES
 
@@ -3278,7 +3278,7 @@ q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿�
 
 较小网格的可用波形空间至多一维，反对称配对消失。两条错位有限差分波形给非零配对，指数空间系数统一所有相邻活动差的正降幅。
 
-[原文](../phase-twenty-two/overlap/sharp-moment-mesh.md)
+[原文](../phase-eleven/three-columns-and-moment-mesh/overlap/sharp-moment-mesh.md)
 
 ### ML-WT-GREEN-SLIT-SHARP-GAIN-LOSS-RATIO
 
@@ -3286,7 +3286,7 @@ q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿�
 
 显式反平方根电荷给区间上的常数势，最大值原理给比值上界，截断电荷使有界密度的比值趋于上界。
 
-[原文](../phase-twenty-two/wt/sharp-green-envelope.md)
+[原文](../phase-eleven/three-columns-and-moment-mesh/wt/sharp-green-envelope.md)
 
 ### ML-WT-ONE-SLIT-GREEN-RADIUS-1957
 
@@ -3294,10 +3294,10 @@ q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿�
 
 用锐利 Green 势上界并放宽源端物理预算、实际分支高度、Gaussian 比较。对两个剩余参数用向外取整的椭圆积分级数证书排除。
 
-[原文](../phase-twenty-two/wt/sharp-green-envelope.md)
+[原文](../phase-eleven/three-columns-and-moment-mesh/wt/sharp-green-envelope.md)
 
 
-## [MathLab 第二十三轮](../phase-twenty-three/README.md)
+## [固定列数交错与八次范数](../phase-eleven/fixed-columns-and-octic-colouring/README.md)
 
 ### ML-SCHUBERT-FIXED-D-NEAR-FULL-EVENTUAL-ADJACENT
 
@@ -3305,7 +3305,7 @@ q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿�
 
 近满高角域的所有选列数共享 Bessel 分离方向。引用已证定位与近满高极限，再沿权重射线排除首次公共根。
 
-[原文](../phase-twenty-three/schubert/arbitrary-fixed-near-full.md)
+[原文](../phase-eleven/fixed-columns-and-octic-colouring/schubert/arbitrary-fixed-near-full.md)
 
 ### ML-SCHUBERT-BESSEL-ALL-COUNT-ADJACENT-SEPARATOR
 
@@ -3313,7 +3313,7 @@ q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿�
 
 径向 Dirichlet 展开给 F_k/g 正谱系数和极点间严格递减。乘 T^k 后的二阶非齐次方程，其比较系数严格递增，阻止局部极小接局部极大并排除驻点。
 
-[原文](../phase-twenty-three/schubert/arbitrary-fixed-near-full.md)
+[原文](../phase-eleven/fixed-columns-and-octic-colouring/schubert/arbitrary-fixed-near-full.md)
 
 ### ML-SCHUBERT-BESSEL-TILTED-MIXTURE-EXACT-POSITIVE-ZEROS
 
@@ -3321,7 +3321,7 @@ q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿�
 
 统一严格导数符号、各极点两侧发散以及原点极限。
 
-[原文](../phase-twenty-three/schubert/arbitrary-fixed-near-full.md)
+[原文](../phase-eleven/fixed-columns-and-octic-colouring/schubert/arbitrary-fixed-near-full.md)
 
 ### ML-CAYLEY-SHARP-QUADRIC-TRIPLE-SECTION-INCIDENCE
 
@@ -3329,7 +3329,7 @@ q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿�
 
 去除对角项将包含关系等价为底图的三顶点覆盖。不为星图必须含两条不交边或三角形。分别计数并给不交边等号见证。
 
-[原文](../phase-twenty-three/cayley/even-quadratic-rigidity.md)
+[原文](../phase-eleven/fixed-columns-and-octic-colouring/cayley/even-quadratic-rigidity.md)
 
 ### ML-CAYLEY-MAXIMAL-RANK-EVEN-NORM-QUADRATIC-PRODUCT-RIGIDITY
 
@@ -3337,7 +3337,7 @@ q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿�
 
 任三竞争二次式的共同零集必须是八个不重复的三重坐标截面。故每个二次式包含至少 8C(m−1,2) 个截面，高于无坐标因子上界，迫使分裂。再由三重截面恢复全部线性因子。
 
-[原文](../phase-twenty-three/cayley/even-quadratic-rigidity.md)
+[原文](../phase-eleven/fixed-columns-and-octic-colouring/cayley/even-quadratic-rigidity.md)
 
 ### ML-CAYLEY-GENERIC-RANK-SEVEN-OCTIC-EXCEPTIONAL-DIRECTIONS
 
@@ -3345,7 +3345,7 @@ q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿�
 
 二次因子由一般偶次数刚性定理处理。四次因子对迫使一个五次曲面带可约超平面切片。判别式去除中心化带来的幂因子，给出次数 3840。解析特化与模 101 满秩证书核实非零。
 
-[原文](../phase-twenty-three/cayley/octic-norm-directions.md)
+[原文](../phase-eleven/fixed-columns-and-octic-colouring/cayley/octic-norm-directions.md)
 
 ### ML-RUNNER-58-60-INDEPENDENT-EVEN-REPHASE-THREE-ODD
 
@@ -3353,10 +3353,10 @@ q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿�
 
 扩大偶速相位盒并穷尽整圈，折叠后对所有可能的奇速及相位区域用完备速度界筛选；恢复同轨共享约束后四组速度在严格临界半径处均被两种求解器排除。
 
-[原文](../phase-twenty-three/runner/independent-even-retiming.md)
+[原文](../phase-eleven/fixed-columns-and-octic-colouring/runner/independent-even-retiming.md)
 
 
-## [MathLab 第二十四轮](../phase-twenty-four/README.md)
+## [中央交错与锐利三重关联界](../phase-eleven/central-interlacing-and-incidence/README.md)
 
 ### ML-SCHUBERT-ARBITRARY-MASK-CENTRAL-ADJACENT
 
@@ -3364,7 +3364,7 @@ q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿�
 
 首次回返总幅度的统一扇区、两端点振荡式和局部 Rouché 零点计数。
 
-[原文](../phase-twenty-four/schubert/arbitrary-mask-central-interlacing.md)
+[原文](../phase-eleven/central-interlacing-and-incidence/schubert/arbitrary-mask-central-interlacing.md)
 
 ### ML-CAYLEY-SHARP-TRIPLE-INCIDENCE-DEGREE
 
@@ -3372,7 +3372,7 @@ e≥2、d≥2e+1 时，和零超平面上无坐标因子的 e 次方程最多包
 
 消元后计数三元横截集。分别处理有多仿射代表与每个代表均出现低支撑单项式的情形，最后由两组不交的坐标乘积之和取等。
 
-[原文](../phase-twenty-four/cayley/three-or-more-factors.md)
+[原文](../phase-eleven/central-interlacing-and-incidence/cayley/three-or-more-factors.md)
 
 ### ML-CAYLEY-MAXRANK-AT-LEAST-THREE-POLAR-RIGIDITY
 
@@ -3380,7 +3380,7 @@ e≥2、d≥2e+1 时，和零超平面上无坐标因子的 e 次方程最多包
 
 三重因子交构成横截完全交，四个以上因子的情况用锐利截面计数。三个等次因子的情况提升到坐标单项式理想，再比较分块极化。
 
-[原文](../phase-twenty-four/cayley/three-or-more-factors.md)
+[原文](../phase-eleven/central-interlacing-and-incidence/cayley/three-or-more-factors.md)
 
 ### ML-CAYLEY-MAXRANK-REDUCTION-TO-TWO-FACTORS
 
@@ -3388,7 +3388,7 @@ e≥2、d≥2e+1 时，和零超平面上无坐标因子的 e 次方程最多包
 
 用有限域点数界排除绝对不可约的无零点仿射因子，再按 Frobenius 轨道和极化因子刚性归约。
 
-[原文](../phase-twenty-four/cayley/three-or-more-factors.md)
+[原文](../phase-eleven/central-interlacing-and-incidence/cayley/three-or-more-factors.md)
 
 ### ML-CAYLEY-CODIM-TWO-THREE-EQUAL-FACTOR-RIGIDITY
 
@@ -3396,7 +3396,7 @@ e≥2、d≥2e+1 时，和零超平面上无坐标因子的 e 次方程最多包
 
 三重截面正维奇异分支、两条线性关系的坐标理想提升、分块双次数比较。
 
-[原文](../phase-twenty-four/cayley/codimension-two-triples.md)
+[原文](../phase-eleven/central-interlacing-and-incidence/cayley/codimension-two-triples.md)
 
 ### ML-CAYLEY-EVEN-PAIR-FORMAL-ROOT-OBSTRUCTION
 
@@ -3404,7 +3404,7 @@ e≥2、d≥2e+1 时，和零超平面上无坐标因子的 e 次方程最多包
 
 形式平方根在 e+1 次处的系数组成齐次判据，竞争两因子强迫出现奇异点。由判别式剔除居中带来的公共因子。
 
-[原文](../phase-twenty-four/cayley/decic-directions.md)
+[原文](../phase-eleven/central-interlacing-and-incidence/cayley/decic-directions.md)
 
 ### ML-CAYLEY-DECIC-375001-DIRECTION-HYPERSURFACE
 
@@ -3412,7 +3412,7 @@ e≥2、d≥2e+1 时，和零超平面上无坐标因子的 e 次方程最多包
 
 无重因子的两因子归约、形式平方根判别式和九坐标迹零对称六次式。18 种重数分配的有理非零证书排除特征大于十一的全部例外。
 
-[原文](../phase-twenty-four/cayley/decic-directions.md)
+[原文](../phase-eleven/central-interlacing-and-incidence/cayley/decic-directions.md)
 
 ### ML-RUNNER-MA-64-66-INDEPENDENT-RATIONAL-REPLAY
 
@@ -3420,7 +3420,7 @@ e≥2、d≥2e+1 时，和零超平面上无坐标因子的 e 次方程最多包
 
 来自 Zenodo 的原始 JSON，独立的闭区间覆盖与有理时刻逐轨距离核对。
 
-[原文](../phase-twenty-four/runner/ma-seed-extensions.md)
+[原文](../phase-eleven/central-interlacing-and-incidence/runner/ma-seed-extensions.md)
 
 ### ML-RUNNER-MA-FROZEN-CORE-ADDITIONS
 
@@ -3428,7 +3428,7 @@ Ma 的 64 或 66 人构型保持所有旧轨迹时，任加一条正整数互异
 
 残余闭弧给出有限速度上界，再有理相位圆弧求交，含孤立接点。
 
-[原文](../phase-twenty-four/runner/ma-seed-extensions.md)
+[原文](../phase-eleven/central-interlacing-and-incidence/runner/ma-seed-extensions.md)
 
 ### ML-RUNNER-MA-INDEPENDENT-PHASE-BOXES
 
@@ -3436,10 +3436,10 @@ Ma 相位的 58、65、67 人指定速度组在幸存轨迹独立调相 1/200 �
 
 临界半径间距、整数偏移、点覆盖和弧延伸的必要条件，14 个精确公式由 Z3 和 cvc5 双复算。
 
-[原文](../phase-twenty-four/runner/ma-seed-extensions.md)
+[原文](../phase-eleven/central-interlacing-and-incidence/runner/ma-seed-extensions.md)
 
 
-## [MathLab 第二十五轮](../phase-twenty-five/README.md)
+## [Gamma 连续形状相图](../phase-eleven/gamma-phase-diagram/README.md)
 
 ### ML-GAMMA-BOUNDED-SADDLE-VARIANCE-REAL-ROOTS
 
@@ -3447,7 +3447,7 @@ Ma 相位的 58、65、67 人指定速度组在幸存轨迹独立调相 1/200 �
 
 共用鞍点的负二项与 Poisson 混合局部极限、内部 theta 交错符号、小指标变形指数边缘的统一拼接。
 
-[原文](../phase-twenty-five/ordered/bounded-variance-gamma.md)
+[原文](../phase-eleven/gamma-phase-diagram/ordered/bounded-variance-gamma.md)
 
 ### ML-GAMMA-BOUNDED-VARIANCE-THETA-DEFORMED-EDGE
 
@@ -3455,7 +3455,7 @@ Ma 相位的 58、65、67 人指定速度组在幸存轨迹独立调相 1/200 �
 
 同一共用鞍点的固定指数概率比、相邻系数比的全局下界、Jacobi 乘积与局部 Rouché。
 
-[原文](../phase-twenty-five/ordered/bounded-variance-gamma.md)
+[原文](../phase-eleven/gamma-phase-diagram/ordered/bounded-variance-gamma.md)
 
 ### ML-GAMMA-LOG-SQRT-CUTOFF-LAMBERT-POTENTIAL
 
@@ -3463,7 +3463,7 @@ Ma 相位的 58、65、67 人指定速度组在幸存轨迹独立调相 1/200 �
 
 分母根局部 Lambert 展开、候选根的有界条带定位、局部一致势收敛及总质量计算。
 
-[原文](../phase-twenty-five/ordered/log-shape-phase-diagram.md)
+[原文](../phase-eleven/gamma-phase-diagram/ordered/log-shape-phase-diagram.md)
 
 ### ML-GAMMA-LOG-SQRT-CUTOFF-REAL-PHASE-THRESHOLD
 
@@ -3471,7 +3471,7 @@ Ma 相位的 58、65、67 人指定速度组在幸存轨迹独立调相 1/200 �
 
 Lambert 逆在每个径向上的精确比较，最大值出现在单位半径；严格抢占用调和唯一延拓推出非实质量为正。
 
-[原文](../phase-twenty-five/ordered/log-shape-phase-diagram.md)
+[原文](../phase-eleven/gamma-phase-diagram/ordered/log-shape-phase-diagram.md)
 
 ### ML-GAMMA-LOG-SQRT-CUTOFF-ANTIPHASE-MASS
 
@@ -3479,7 +3479,7 @@ Lambert 逆在每个径向上的精确比较，最大值出现在单位半径；
 
 仅比较主分支和相位反向分支，实轴尾部的 Lambert 参数密度直接给质量。
 
-[原文](../phase-twenty-five/ordered/log-shape-phase-diagram.md)
+[原文](../phase-eleven/gamma-phase-diagram/ordered/log-shape-phase-diagram.md)
 
 ### ML-GAMMA-CUTOFF-SIX-EXPLICIT-FOLD-PREEMPTION
 
@@ -3487,7 +3487,7 @@ Lambert 逆在每个径向上的精确比较，最大值出现在单位半径；
 
 Arb 有理折点夹逼及竞争根的定向 Rouché 证书；有限形状折点抢占与势的调和延拓。
 
-[原文](../phase-twenty-five/ordered/log-shape-phase-diagram.md)
+[原文](../phase-eleven/gamma-phase-diagram/ordered/log-shape-phase-diagram.md)
 
 ### ML-RUNNER-FREE-ROSTER-CATALOGUE-CELL-EXCLUSIONS
 
@@ -3495,7 +3495,7 @@ Arb 有理折点夹逼及竞争根的定向 Rouché 证书；有限形状折点�
 
 有理开单元完全覆盖等价、相邻支撑子集剪枝、自由速度选择的有限集合覆盖和 Z3 不可行回执。
 
-[原文](../phase-twenty-five/runner/free-roster-catalogues.md)
+[原文](../phase-eleven/gamma-phase-diagram/runner/free-roster-catalogues.md)
 
 ### ML-RUNNER-FREE-ROSTER-SCOUT-THRESHOLD-PHASE-BOXES
 
@@ -3503,10 +3503,10 @@ Arb 有理折点夹逼及竞争根的定向 Rouché 证书；有限形状折点�
 
 对每个固定速度集使用临界半径间距与整数差分几何约束，Z3 回执。
 
-[原文](../phase-twenty-five/runner/free-roster-catalogues.md)
+[原文](../phase-eleven/gamma-phase-diagram/runner/free-roster-catalogues.md)
 
 
-## [MathLab 第二十六轮](../phase-twenty-six/README.md)
+## [WT 正概率平滑与连续跑者目录](../phase-eleven/wt-positive-smoothing/README.md)
 
 ### ML-WT-GREEN-LAG-DEPENDENT-CUT-ERROR
 
@@ -3514,7 +3514,7 @@ Green 定宽脉冲修复可在所有 x≥H>u₁ 取得卷积上界 O(exp[-a(ρx+
 
 有界解析插值的增长包络、遗留尾部的直接界和逐节点的高位 Laplace 成本。
 
-[原文](../phase-twenty-six/wt/positive-smoothing-and-lag-bounds.md)
+[原文](../phase-eleven/wt-positive-smoothing/wt/positive-smoothing-and-lag-bounds.md)
 
 ### ML-WT-POSITIVE-DISCRETE-GAUSSIAN-SLIT-SADDLE
 
@@ -3522,7 +3522,7 @@ Green 定宽脉冲修复可在所有 x≥H>u₁ 取得卷积上界 O(exp[-a(ρx+
 
 正概率核的实倾累积量和 Fourier 模界，固定切口的指数差随物理位置单调，余项用统一高斯鞍点或固定矩形控制。
 
-[原文](../phase-twenty-six/wt/positive-smoothing-and-lag-bounds.md)
+[原文](../phase-eleven/wt-positive-smoothing/wt/positive-smoothing-and-lag-bounds.md)
 
 ### ML-WT-RADIUS-1P9545-SHARP-CUTOFF-ORDER
 
@@ -3530,7 +3530,7 @@ Green 定宽脉冲修复可在所有 x≥H>u₁ 取得卷积上界 O(exp[-a(ρx+
 
 逐滞后 Green 切口上界、正离散概率肩部、支撑边端的凸性比较、精确归一化及两覆盖的代价定理。48 段有理密度的所有不等式经 Arb 有向舍入验证。
 
-[原文](../phase-twenty-six/wt/positive-smoothing-and-lag-bounds.md)
+[原文](../phase-eleven/wt-positive-smoothing/wt/positive-smoothing-and-lag-bounds.md)
 
 ### ML-RUNNER-65-FREE-ROSTER-CONTINUOUS-BOX-CATALOGUE
 
@@ -3538,9 +3538,9 @@ Green 定宽脉冲修复可在所有 x≥H>u₁ 取得卷积上界 O(exp[-a(ρx+
 
 最优半径的有理间隔和整数差分逻辑，有限的必要点与后继约束经 Z3、cvc5 独立求得不可行。
 
-[原文](../phase-twenty-six/runner/free-roster-continuous-boxes.md)
+[原文](../phase-eleven/wt-positive-smoothing/runner/free-roster-continuous-boxes.md)
 
-## [MathLab 第二十七轮](../phase-twenty-seven/README.md)
+## [Jacobi 混合和的首列归一化](../phase-eleven/jacobi-first-cut-normalization/README.md)
 
 ### ML-SCHUBERT-TWO-CUT-DIVIDED-DIFFERENCE-TRANSFER
 
@@ -3548,7 +3548,7 @@ Green 定宽脉冲修复可在所有 x≥H>u₁ 取得卷积上界 O(exp[-a(ρx+
 
 离散 Fourier 和在首列原点与反向一步的精确消失，拉格朗日差商公式，首列方向的一阶和二阶导数误差。
 
-[原文](../phase-twenty-seven/schubert/normalized-node-transfer.md)
+[原文](../phase-eleven/jacobi-first-cut-normalization/schubert/normalized-node-transfer.md)
 
 ### ML-SCHUBERT-FIFTH-SIXTH-JACOBI-NODES-ALL-RANKS
 
@@ -3556,4 +3556,4 @@ Green 定宽脉冲修复可在所有 x≥H>u₁ 取得卷积上界 O(exp[-a(ρx+
 
 首列差商归一化、三变量有向 Bernstein 证书、低秩整数 Jacobi 区间和既有小角及有界高度定理。
 
-[原文](../phase-twenty-seven/schubert/normalized-node-transfer.md)
+[原文](../phase-eleven/jacobi-first-cut-normalization/schubert/normalized-node-transfer.md)

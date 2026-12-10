@@ -1,0 +1,222 @@
+{
+  "base_commit": "bec8d19a26beec861a52a7a86ad6c521d55bfae8",
+  "reviewed_results": 4,
+  "indexed_source_statements": 5,
+  "existing_identical_source_statements": 0,
+  "validated_relative_links": 26,
+  "validated_relative_anchors": 3,
+  "schubert": {
+    "scaling": "n theta, theta = arccos |(1+t)/(1-t)|",
+    "universal_exclusion_through": 12,
+    "first_edge": [
+      {
+        "group": "empty",
+        "degree": [
+          16
+        ],
+        "leaves": 1,
+        "depth": 0,
+        "directed_lower_bound": "71508628460998611299848405621/316912650057057350374175801344"
+      },
+      {
+        "group": "one-cut",
+        "degree": [
+          16,
+          23
+        ],
+        "leaves": 1,
+        "depth": 0,
+        "directed_lower_bound": "14583898724012389559234586547/158456325028528675187087900672"
+      },
+      {
+        "group": "two-cut",
+        "degree": [
+          16,
+          23,
+          24
+        ],
+        "leaves": 1,
+        "depth": 0,
+        "directed_lower_bound": "38889551496966220005024566323/1267650600228229401496703205376"
+      }
+    ],
+    "radius_eight": [
+      {
+        "group": 0,
+        "radius": 8,
+        "Taylor_order": 20,
+        "tiles": 32,
+        "leaves": 32,
+        "depth": 0,
+        "directed_lower_bound": "9382425202136104067145510323/316912650057057350374175801344"
+      },
+      {
+        "group": 1,
+        "radius": 8,
+        "Taylor_order": 20,
+        "tiles": 32,
+        "leaves": 32,
+        "depth": 0,
+        "directed_lower_bound": "83345587850026508675120209143/1267650600228229401496703205376"
+      },
+      {
+        "group": 2,
+        "radius": 8,
+        "Taylor_order": 20,
+        "tiles": 32,
+        "leaves": 32,
+        "depth": 0,
+        "directed_lower_bound": "43387149355143221174841198117/1267650600228229401496703205376"
+      }
+    ],
+    "radius_twelve": [
+      {
+        "group": 0,
+        "radius": 12,
+        "Taylor_order": 25,
+        "tiles": 64,
+        "leaves": 64,
+        "depth": 0,
+        "directed_lower_bound": "5977190022749887332965375993/316912650057057350374175801344"
+      },
+      {
+        "group": 1,
+        "radius": 12,
+        "Taylor_order": 25,
+        "tiles": 64,
+        "leaves": 64,
+        "depth": 0,
+        "directed_lower_bound": "22142809610916133196808269765/633825300114114700748351602688"
+      },
+      {
+        "group": 2,
+        "radius": 12,
+        "Taylor_order": 25,
+        "tiles": 64,
+        "leaves": 64,
+        "depth": 0,
+        "directed_lower_bound": "12995108083287252564127203957/633825300114114700748351602688"
+      }
+    ],
+    "rank_floor": "existential",
+    "remaining_bound": "absolute and existential from phase nineteen"
+  },
+  "ordered_gamma": {
+    "ordered_degrees_added": [
+      11,
+      12,
+      13
+    ],
+    "all_thresholds": true,
+    "common_shape_interval": "open, contains 1, existential width",
+    "analytic_boxes": {
+      "11": 2,
+      "12": 2,
+      "13": 2
+    },
+    "finite_ranges": [
+      {
+        "degree": 11,
+        "cutoffs": [
+          5,
+          47
+        ],
+        "rows": 1118,
+        "maximum_rank": 563
+      },
+      {
+        "degree": 12,
+        "cutoffs": [
+          5,
+          47
+        ],
+        "rows": 1118,
+        "maximum_rank": 610
+      },
+      {
+        "degree": 13,
+        "cutoffs": [
+          5,
+          64
+        ],
+        "rows": 2070,
+        "maximum_rank": 895
+      }
+    ],
+    "degree_thirteen_replay_split": [
+      [
+        5,
+        47
+      ],
+      [
+        48,
+        64
+      ]
+    ],
+    "finite_rows_total": 4306
+  },
+  "cayley": {
+    "norm_rank": "r=d-2, every r conjugate forms independent",
+    "exceptional_degree_and_fiber_upper_bound": "r*2^(r-1)",
+    "degree_six_rank_four_bound": 32,
+    "degree_bound_attainment": "open",
+    "classification_field_floor": 16384,
+    "characteristic": "greater than d+1"
+  },
+  "runner": {
+    "strict_new_sizes": []
+  },
+  "resource_limits": {
+    "memory.max": "2147483648",
+    "memory.high": "1610612736",
+    "memory.swap.max": "0",
+    "cpu.max": "100000 100000",
+    "pids.max": "32"
+  },
+  "guarded_peak_bytes": {
+    "initial": 143384576,
+    "continuation": 282812416
+  },
+  "external_source_dependencies": {
+    "research/phase-ten/ordered/check_small_ordered_quartics.py": "1975d63d6e5a649e9a92464d5f38af2dd00fa1affbdc9dbd9fa3c0844e43d2f0",
+    "research/phase-nine/run_on_kanako.py": "283e358c85365310f7421cfb70ffe736ac8ad4c98f0d5b984f878a3010c2e0e4",
+    "research/phase-nine/compute_guard.py": "08c8d15add6ccc18095a6ee18d34e62c6019eecfe429faabab8608840c4c5688"
+  },
+  "history_inventory": {
+    "repositories": {
+      "mathlab": {
+        "commits": 253,
+        "trees": 253,
+        "file_versions": 2359,
+        "commits_outside_refs_and_reflogs": []
+      }
+    },
+    "file_versions": 2359,
+    "statement_texts": 2489,
+    "statement_texts_absent_from_checkout": 114
+  },
+  "model_response_inventory": {
+    "runs": 87,
+    "response_status_counts": {
+      "completed": 78,
+      "incomplete": 5,
+      "failed": 4
+    },
+    "answer_copy_counts": {
+      "matches": 83,
+      "no-visible-answer": 4
+    },
+    "visible_outputs": 82,
+    "identical_visible_outputs": 0,
+    "statement_candidates": 35,
+    "candidate_texts_repeated_across_runs": 0
+  },
+  "archived_source_commit": "a18de13683419616201e71e167082688a463d2b1",
+  "canonical_research_period": 11,
+  "archived_research_path": "research/phase-twenty",
+  "archived_external_source_dependencies": {
+    "research/phase-ten/ordered/check_small_ordered_quartics.py": "1975d63d6e5a649e9a92464d5f38af2dd00fa1affbdc9dbd9fa3c0844e43d2f0",
+    "research/phase-nine/run_on_kanako.py": "283e358c85365310f7421cfb70ffe736ac8ad4c98f0d5b984f878a3010c2e0e4",
+    "research/phase-nine/compute_guard.py": "08c8d15add6ccc18095a6ee18d34e62c6019eecfe429faabab8608840c4c5688"
+  }
+}

@@ -1,7 +1,0 @@
-# Two long Schubert columns through second height 80
-
-**Theorem.** For every \(1\le H\le K\le80\), \(n>K\), and every board \(1^p,2^q,H,K\) with independent finite nonnegative column weights, the \(Z\)-polynomial has exactly \(n\) simple negative roots. There is no bound on the numbers \(p,q\) of short columns.
-
-For \(K\le64\) use the [previous all-rank theorem](../../phase-eleven/schubert/double-through-64.md). For each \(65\le K\le80\), the same [rational checker](../../phase-ten/schubert/check_bounded_convolution.py) certifies all the mixed coefficients. Below rank \(2K\) use disjoint rational brackets of each actual positive Jacobi node and the integer convolution of the original four mixed groups. At and above \(2K\) use the binomial-basis rank identity after clearing the denominators, with a positive Bernstein range certificate for each Newton coefficient. This covers every integer rank \(n>K\), since the two pieces meet at the same floor \(2K\). The inherited single-column signs, parity and endpoint root count then give the claimed conclusion, including zero weights.
-
-The second Kanako receipt records all sixteen separate runs and their rational minimum margins. The finite piece contains 62,172 positive nodes and 17,679,040 desired mixed signs. The infinite piece has 328,480 Newton coefficients, with Bernstein depth at most five. Those checks cover the displayed height interval, with the previously proved analytic rank and height ranges still available above it. [Run receipt and command](../verification/kanako-second.log)

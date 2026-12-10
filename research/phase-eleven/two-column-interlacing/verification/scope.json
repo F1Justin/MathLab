@@ -1,0 +1,156 @@
+{
+  "base_commit": "bec8d19a26beec861a52a7a86ad6c521d55bfae8",
+  "reviewed_results": 5,
+  "indexed_source_statements": 7,
+  "existing_identical_source_statements": 0,
+  "validated_relative_links": 29,
+  "validated_relative_anchors": 5,
+  "schubert": {
+    "all_two_column_heights": true,
+    "all_allowed_adjacent_extensions": true,
+    "nonempty_shared_set_weights": "arbitrary finite nonnegative",
+    "rank_floor": "absolute and existential",
+    "scaled_angular_coverage": [
+      [
+        0,
+        20
+      ],
+      [
+        20,
+        192
+      ],
+      [
+        192,
+        null
+      ]
+    ],
+    "radius_twenty": [
+      {
+        "group": 0,
+        "radius": 20,
+        "Taylor_order": 37,
+        "tiles": 128,
+        "leaves": 128,
+        "depth": 0,
+        "directed_lower_bound": "11284459045413952652225414579/1267650600228229401496703205376"
+      },
+      {
+        "group": 1,
+        "radius": 20,
+        "Taylor_order": 37,
+        "tiles": 128,
+        "leaves": 128,
+        "depth": 0,
+        "directed_lower_bound": "19987879280532031924122939191/1267650600228229401496703205376"
+      },
+      {
+        "group": 2,
+        "radius": 20,
+        "Taylor_order": 37,
+        "tiles": 128,
+        "leaves": 154,
+        "depth": 5,
+        "directed_lower_bound": "5769355615879578974356831771/633825300114114700748351602688"
+      }
+    ],
+    "middle_initial_strips": 43,
+    "middle_front_boxes": 4311735,
+    "middle_reflected_boxes": 821305,
+    "middle_depth": 28,
+    "outer_rotation_certificate": {
+      "domain": "1 <= s <= t <= 10",
+      "precision_bits": 100,
+      "positive_boxes": 951,
+      "outside_triangle": 104,
+      "maximum_depth": 13,
+      "lower_bound": "[0.90001936829701308265743414993 +/- 8.42e-31]"
+    }
+  },
+  "cayley": {
+    "source": "rank-four regular sextic linear norm polar",
+    "quadric_orbit": "opposite pair products",
+    "compatible_off_line_nonlinear_factor_degrees": [
+      3
+    ],
+    "cubic_branch_classified": false
+  },
+  "runner": {
+    "strict_new_sizes": [],
+    "fixed_rosters_per_added_phase": {
+      "58": 455126,
+      "60": 521855
+    },
+    "fixed_added_phases": [
+      "0",
+      "1/(2(n+1))",
+      "-1/(2(n+1))"
+    ],
+    "relaxed_boxes_tested": 72,
+    "relaxed_boxes_excluded": 72,
+    "positive_control_size": 95,
+    "box_solver": "Z3 4.15.4"
+  },
+  "resource_limits": {
+    "memory.max": "2147483648",
+    "memory.high": "1610612736",
+    "memory.swap.max": "0",
+    "cpu.max": "100000 100000",
+    "pids.max": "32"
+  },
+  "guarded_peak_bytes": {
+    "initial": 1029967872,
+    "middle": 145932288,
+    "restored": 74190848,
+    "all_candidates": 51220480
+  },
+  "external_source_dependencies": {
+    "research/phase-eleven/first-edge-separation/schubert/check_first_edge.py": "225f67c08d894c1f2dd7ed3c1ff9fd61d0b79c0e8f695bf3bb4e93631a4c88a6",
+    "research/phase-eleven/first-edge-separation/schubert/check_second_edge.py": "e2709d0e670ac940084c529736e6948366f7c011e1767ce3ebbd3d62d8970596",
+    "research/phase-eleven/angular-localization/runner/folded_odd_pair.py": "d53d7b76f96eeea536f662efb646df0a250775c656df33a6410fe1f7e8bbe67c",
+    "research/phase-eleven/runner/verify_cover.py": "3d7c2b7daaa2c5e6673a034c0efa337d3a297b52920e3d94529f22487c47501e",
+    "research/phase-eleven/row-cones-and-runner-thresholds/runner/phase_sat.py": "dd0b29b2f3c02df9ca3977c90a70dbd895edcdd3658354f1da807bf32bb70ed3",
+    "research/phase-eleven/wide-board-interlacing/runner/change_speed.py": "24570df03eaa8bdef009d12ed0dce4a0cf0431396f2563cad07d7a293d8f8b87",
+    "research/phase-nine/run_on_kanako.py": "283e358c85365310f7421cfb70ffe736ac8ad4c98f0d5b984f878a3010c2e0e4"
+  },
+  "history_inventory": {
+    "repositories": {
+      "mathlab": {
+        "commits": 253,
+        "trees": 253,
+        "file_versions": 2359,
+        "commits_outside_refs_and_reflogs": []
+      }
+    },
+    "file_versions": 2359,
+    "statement_texts": 2489,
+    "statement_texts_absent_from_checkout": 114
+  },
+  "model_response_inventory": {
+    "runs": 87,
+    "response_status_counts": {
+      "completed": 78,
+      "incomplete": 5,
+      "failed": 4
+    },
+    "answer_copy_counts": {
+      "matches": 83,
+      "no-visible-answer": 4
+    },
+    "visible_outputs": 82,
+    "identical_visible_outputs": 0,
+    "statement_candidates": 35,
+    "candidate_texts_repeated_across_runs": 0
+  },
+  "archived_source_commit": "a18de13683419616201e71e167082688a463d2b1",
+  "canonical_research_period": 11,
+  "archived_research_path": "research/phase-twenty-one",
+  "archived_external_source_dependencies": {
+    "research/phase-twenty/schubert/check_first_edge.py": "225f67c08d894c1f2dd7ed3c1ff9fd61d0b79c0e8f695bf3bb4e93631a4c88a6",
+    "research/phase-twenty/schubert/check_second_edge.py": "e2709d0e670ac940084c529736e6948366f7c011e1767ce3ebbd3d62d8970596",
+    "research/phase-nineteen/runner/folded_odd_pair.py": "c99272ffbf7a57f0f6adfbb3afd705c7e4a9036050ce3dea440bd1ced90b7ef8",
+    "research/phase-eleven/runner/verify_cover.py": "3d7c2b7daaa2c5e6673a034c0efa337d3a297b52920e3d94529f22487c47501e",
+    "research/phase-fourteen/runner/phase_sat.py": "6ec0a7d6a8b9a676f569b621843291d456ddebc31da220b64ff0842e3b134afe",
+    "research/phase-thirteen/runner/change_speed.py": "675894d2beaadecf4765384423f7e69d280c6c64e916db5a4d2da50aaacfda32",
+    "research/phase-nine/run_on_kanako.py": "283e358c85365310f7421cfb70ffe736ac8ad4c98f0d5b984f878a3010c2e0e4"
+  }
+}

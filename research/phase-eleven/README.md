@@ -1,5 +1,25 @@
 # MathLab 第十一期
 
+本会话的研究、证明和复算均归入第十一期。本期的专题成果与各自回执如下。
+
+- [四次 Cayley 染色与全秩高度证书](quartic-colouring/README.md)
+- [宽板严格交错与二次铅笔](wide-board-interlacing/README.md)
+- [Schubert 行锥与跑者临界构型](row-cones-and-runner-thresholds/README.md)
+- [双长列的短高度交错](short-height-interlacing/README.md)
+- [线性秩界与 Gamma 实根性](linear-rank-interlacing/README.md)
+- [相邻秩端点比较](endpoint-comparison/README.md)
+- [满高双列与相邻行](full-height-columns/README.md)
+- [双列公共根的角度局部化](angular-localization/README.md)
+- [双列首段分离与有序实根性](first-edge-separation/README.md)
+- [双列相邻行交错](two-column-interlacing/README.md)
+- [近满高三列与保矩细分](three-columns-and-moment-mesh/README.md)
+- [固定列数交错与八次范数](fixed-columns-and-octic-colouring/README.md)
+- [中央交错与锐利三重关联界](central-interlacing-and-incidence/README.md)
+- [Gamma 连续形状相图](gamma-phase-diagram/README.md)
+- [WT 正概率平滑与连续跑者目录](wt-positive-smoothing/README.md)
+- [Jacobi 混合和的首列归一化](jacobi-first-cut-normalization/README.md)
+
+
 2026 年 12 月 9 日。本轮得到有限域平面 Cayley 染色的最小障碍次数全分类，闭合增长阈值在 \(j/W(n)\to1\) 的非实根缺口，并推进 Schubert 相邻行、Gamma 有序六次条带、WT 窗口近似和多平台最小重叠。证明及计算材料为本地研究稿，外部审查尚未进行。
 
 ## 移位孤独跑者
@@ -38,4 +58,4 @@
 
 ## 证据
 
-[Kanako 原始回执与近失数据](verification/) · [逐项证据与来源](verification/results.jsonl) · [本轮文件摘要](verification/SHA256SUMS)
+[Kanako 原始回执与近失数据](verification) · [逐项证据与来源](verification/results.jsonl) · [本轮文件摘要](verification/SHA256SUMS)
