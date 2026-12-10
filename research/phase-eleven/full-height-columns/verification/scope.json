@@ -214,7 +214,8 @@
     "research/phase-eleven/full-height-columns/schubert/penultimate-near-maximal-selection.md": "fe14b3e8132b7e3cc87bf98251aad6c1694c8f34643279fbb092352107de7018",
     "research/phase-eleven/full-height-columns/schubert/penultimate-three-four-node-signs.md": "09a075f7846999393130839eb26d2d081ac200706fcfd49dafcf6d0d090b001b",
     "research/phase-eleven/full-height-columns/schubert/check_penultimate_three_four.py": "5f14ddd049f0f3329452a3cb7e61fc2db3689be5ad76cc70dae00f6d9cb70da5",
-    "research/phase-eleven/full-height-columns/verification/penultimate-three-four-kanako.log": "f182ad07151e6133129feb9d9240b936ea5d13aaae475c245ec63234837088bf"
+    "research/phase-eleven/full-height-columns/verification/penultimate-three-four-kanako.log": "f182ad07151e6133129feb9d9240b936ea5d13aaae475c245ec63234837088bf",
+    "research/phase-eleven/full-height-columns/schubert/penultimate-effective-density.md": "f1b0b0eaba0213c2e4bb96393f3ff123524549ff640655112cd59134097d7ac7"
   },
   "subsequent_scope": [
     {
@@ -262,6 +263,12 @@
       "selection": "m=3 or 4 pure penultimate-height selection, with arbitrary weighted mixtures from the other established sizes",
       "proof": "Exact transformed Jacobi node polynomials in two certified angular intervals and signed Euclidean remainders for the finite first ranks.",
       "receipt": "research/phase-eleven/full-height-columns/verification/penultimate-three-four-kanako.log"
+    },
+    {
+      "base_commit": "c4c164332672f2dc71a978617ec4fc557f592010",
+      "rank_condition": "m^5 >= 16000 (n-2)^4",
+      "weighted_scope": "Selected sets entirely at height n-2 with admissible densities; sets including full-height columns unrestricted.",
+      "method": "Conjugated binomial transition limit and explicit finite node error."
     }
   ]
 }

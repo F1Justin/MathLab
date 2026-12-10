@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 730 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 731 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6005,3 +6005,13 @@ In an odd distinct covering with no actual multiple-of-45 modulus and neither ac
 Exact average of 20 permissible quinary placements and multi-state distortion reductions certifies all four ternary shapes at budget fourteen.
 
 [原文](../phase-eleven/erdos-selfridge/no45-without-five-fifteen-fifteen-groups.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-EFFECTIVE-DENSITY
+
+For N=n-2 and m selected columns of common height n-2, the stripped gamma polynomial strictly interlaces the empty board whenever m^5 >= 16000 N^4. For any fixed density floor delta>0, the explicit rank floor 2+ceil(16000 delta^(-5)) covers all m>=delta N.
+
+Finite Gegenbauer transfer and binomial coupling, together with a uniform zero-return tail at actual Jacobi nodes.
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-effective-density.md)
