@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 708 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 709 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5787,3 +5787,13 @@ For the recorded independent triple on the 1693-vertex seed and length-two old t
 精确复算
 
 [原文](../phase-eleven/unit-distance/pinned-four-terminal-closure.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-ALL-INTERIOR-RATIOS-FIXED-INTERVAL
+
+For every compact interval of deletion ratios i/k inside (0,1), all equiweighted columns have Theta(k) simple negative roots on a fixed negative interval, uniformly for large k. Every full gap of a base column in the interval contains exactly one simple zero of the next column.
+
+Exact time-wave representation and hyperbolic-coordinate rectangular marking contour, with uniform exponential losses off the conjugate saddle neighborhoods and Cauchy control of the normalized derivative error.
+
+[原文](../phase-eleven/gessel-lin-zeng/interior-deletion-all-ratios.md)
