@@ -215,7 +215,10 @@
     "research/phase-eleven/full-height-columns/schubert/penultimate-three-four-node-signs.md": "09a075f7846999393130839eb26d2d081ac200706fcfd49dafcf6d0d090b001b",
     "research/phase-eleven/full-height-columns/schubert/check_penultimate_three_four.py": "5f14ddd049f0f3329452a3cb7e61fc2db3689be5ad76cc70dae00f6d9cb70da5",
     "research/phase-eleven/full-height-columns/verification/penultimate-three-four-kanako.log": "f182ad07151e6133129feb9d9240b936ea5d13aaae475c245ec63234837088bf",
-    "research/phase-eleven/full-height-columns/schubert/penultimate-effective-density.md": "f1b0b0eaba0213c2e4bb96393f3ff123524549ff640655112cd59134097d7ac7"
+    "research/phase-eleven/full-height-columns/schubert/penultimate-effective-density.md": "f1b0b0eaba0213c2e4bb96393f3ff123524549ff640655112cd59134097d7ac7",
+    "research/phase-eleven/full-height-columns/schubert/penultimate-five-six-node-signs.md": "b514b869dc2f21cdf7eb6f9094e68d253c0a7b4cbc5f76f2f4f381f832bcecbb",
+    "research/phase-eleven/full-height-columns/schubert/check_penultimate_five_six.py": "a2c746d29835d8569634afd4c5fb6807d7a046adb54e6868f8658deba22b2c6c",
+    "research/phase-eleven/full-height-columns/verification/penultimate-five-six-kanako.log": "dbfc54ae413b33d6c645b10349adde8947ad023ffe6d8fc4ce587236f4a6f858"
   },
   "subsequent_scope": [
     {
@@ -269,6 +272,13 @@
       "rank_condition": "m^5 >= 16000 (n-2)^4",
       "weighted_scope": "Selected sets entirely at height n-2 with admissible densities; sets including full-height columns unrestricted.",
       "method": "Conjugated binomial transition limit and explicit finite node error."
+    },
+    {
+      "base_commit": "178ae5b3efb503e02c36b4cb67b3092fd935ea31",
+      "rank": "Every admissible rank",
+      "selection": "m=5 or 6 pure n-2 height, extending combined range 1..6.",
+      "certificate": "Exact Bessel and Jacobi node bands starting at N=94 and 177 earlier rational Cauchy index checks.",
+      "receipt": "research/phase-eleven/full-height-columns/verification/penultimate-five-six-kanako.log"
     }
   ]
 }

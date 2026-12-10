@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 731 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 732 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6015,3 +6015,13 @@ For N=n-2 and m selected columns of common height n-2, the stripped gamma polyno
 Finite Gegenbauer transfer and binomial coupling, together with a uniform zero-return tail at actual Jacobi nodes.
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-effective-density.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-FIVE-AND-SIX-ALL-RANK
+
+For either selection cardinality m=5 or 6 and every feasible rank, the stripped gamma contribution of m specified penultimate-height columns strictly interlaces the empty board. Consequently arbitrary full-height width with at most six penultimate-height columns gives n simple negative weighted Z-roots.
+
+A narrow explicit first-node Bessel interval, positive exact angular coefficient bands and finite exact Sturm–Cauchy comparison.
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-five-six-node-signs.md)

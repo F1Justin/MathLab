@@ -1,0 +1,9 @@
+5f14ddd049f0f3329452a3cb7e61fc2db3689be5ad76cc70dae00f6d9cb70da5  check_penultimate_three_four.py
+a2c746d29835d8569634afd4c5fb6807d7a046adb54e6868f8658deba22b2c6c  check_penultimate_five_six.py
+kanako_before {"available": 15287549952, "swap_free": 241664, "memory_stall_10s": 0.0, "disk_free": 3095079370752}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+m=5: first band minimum 3234287263597677123601/312500000000000000; other band minima [Fraction(4, 1)]
+m=6: first band minimum 122584580332246297782293462271/1250000000000000000000000; other band minima [Fraction(4, 1), Fraction(270147600, 1)]
+Exact signed-remainder check: 177 finite cases.
+peak_bytes 14622720
+guard_exit 0

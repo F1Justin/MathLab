@@ -37,3 +37,5 @@
 纯 \(n-2\) 高选列规模为三列或四列时，也已在所有秩证明剥离 gamma 严格交错空板。任意多满高列加至多四列 \(n-2\) 高列，在任意非负选列集权下因此全部实根。 [三列与四列节点证明](schubert/penultimate-three-four-node-signs.md)
 
 写 \(N=n-2\)。只要纯 \(n-2\) 高选列规模 \(m^5\ge16000N^4\)，剥离贡献即严格交错空板。固定密度下这是一个显式有限秩条件，可与已证明的全秩近满区并用。 [有效秩界](schubert/penultimate-effective-density.md)
+
+纯 \(n-2\) 高选列规模为五列或六列时，也已证明任意秩下剥离 gamma 严格交错空板。任意多满高列与至多六列 \(n-2\) 高列因此可按任意非负选列集权混排。 [五列与六列全秩结果](schubert/penultimate-five-six-node-signs.md)
