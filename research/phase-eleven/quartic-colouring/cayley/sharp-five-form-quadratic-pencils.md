@@ -7,7 +7,7 @@
 \tag{1}
 \]
 
-The bound applies to the two components of a quartic norm difference in [the local classification](higher-differences.md). The equality example itself gives an irreducible zero-free quartic and occurs as a genuine centered difference of a quintic colouring.
+The [earlier five-coordinate theorem](../../wide-board-interlacing/cayley/five-coordinate-pencil.md) proved sharpness over every odd field and classified equality for \(q\ge7\). The isotropic-line argument below extends the classification to \(\mathbb F_3,\mathbb F_5\) and replaces the Hasse-bound argument. The bound applies to the two components of a quartic norm difference in [the local classification](higher-differences.md).
 
 ## Compressing the pencil along one member
 
@@ -43,7 +43,9 @@ Write \(F(u,z)=a_2z^2+z(\ell(u)+k)+T(u)\), with \(\ell\) homogeneous linear, and
 \]
 For fixed nonzero \(v\), \(B_C(x,v)\) takes every value of \(K\). The identity gives \(a_2=\ell(v)=0\) since \(q\ge3\). The isotropic directions span \(U\) by the three-vector argument above at \(e=0\), so \(\ell=0\). Along all these directions \(R\) is constant, hence it takes one nonsquare value \(e\) on \(K^3\). Now \(R=T-kC\) has degree at most two and equals \(e\) as a polynomial. It follows that \(F=e+kP\), and \(Q+bkP=b(y'^2-e)\) is zero-free. This contradicts the pencil hypothesis and leaves exactly (1).
 
-## An irreducible quartic difference with five essential variables
+## Minimal dimension for a five-variable norm difference
+
+**Theorem.** The equality pencil is realized by a genuine quartic centered difference of a quintic on five variables in odd characteristic different from three, and on six variables in characteristic three. These dimensions are minimal. In characteristic three, every step realizing a quartic norm from the equality pencil annihilates its five essential coordinates, even if the underlying colouring is an arbitrary function.
 
 For a quadratic extension \(E/K\) and \(\tau\in E\setminus K\), take
 \[
@@ -51,5 +53,20 @@ For a quadratic extension \(E/K\) and \(\tau\in E\setminus K\), take
  f(x,t)=tD(x),
 \]
 with \(P,Q\) as in (1). The two geometric quadratic factors are absolutely irreducible. Their homogeneous parts have rank five, since the \(u,w\) block has an invertible off-diagonal block and the \(y^2\) coefficient is nonzero. The factors are distinct and interchanged by Frobenius, so \(D\) is irreducible over \(K\). It is zero-free because \(P,Q\) have no common zero. A formal directional derivative of \(D\) can vanish only if the directional derivatives of both factors vanish, by coprimality and degree. Their homogeneous rank forces that direction to be zero. Thus \(D\) uses five essential variables as a polynomial. The centered difference of \(f\) in the new coordinate direction is \(D\).
+
+For characteristic different from three a realization on five variables follows by using \(w=w_1\) as the increment coordinate. Write \(D=d_2w^2+d_1w+d_0\), with \(\deg d_i\le4-i\) in the other four variables. The centered unit difference of \(w^3\) is \(3w^2+1/4\), that of \(w^2\) is \(2w\) and that of \(w\) is one. Thus
+\[
+ f=\frac{d_2}{3}w^3+\frac{d_1}{2}w^2+
+                  \left(d_0-\frac{d_2}{12}\right)w
+\]
+has degree at most five and the required difference. This includes characteristic five.
+
+In characteristic three, the sum of any centered difference \(D\) on a three-point translation orbit of its step \(s\) is zero, by telescoping. For a quartic polynomial \(D\) the sum equals
+\[
+ \sum_{j\in\mathbb F_3}D(x+js)=-[T^2]D(x+Ts)-[T^4]D(x+Ts).
+\]
+The right side has degree at most two, so if it vanishes pointwise over \(K\) it is zero as a polynomial, including for \(K=\mathbb F_3\). In particular \([T^2]D_4(x+Ts)=0\) for the degree-four part \(D_4\).
+
+Write \(A=u_1^2-du_2^2\) and \(B=y^2+u_1w_1+u_2w_2\). After putting the pencil in its normal form, \(D_4=\alpha A^2+\lambda AB+\beta B^2\) for a binary anisotropic norm form, with \(\beta\ne0\). Write the projection of \(s\) in these coordinates as \((a_1,a_2,c,b_1,b_2)\). In \([T^2]D_4(x+Ts)\), the coefficient of \(w_i^2\) is \(\beta a_i^2\), since it comes only from \((\partial_s B)^2\). Thus \(a_1=a_2=0\). The coefficient of \(u_1w_1\) is then \(2\beta c^2\), from \(2\beta B(x)B(s)\), forcing \(c=0\). The remaining quadratic is \(\beta(b_1u_1+b_2u_2)^2\), so \(b_1=b_2=0\). Hence a nonzero realizing step requires an extra dimension in characteristic three, and \(f(x,t)=tD(x)\) attains the bound.
 
 In the quartic norm test one can use the five-form compression or avoid enumerating \(K^5\). After the pencil and rank tests, the fibers over \(u\in S\) require only a test for a linear term on the radical and a single univariate quadratic equation. The rank-three member gives at most \(q^3\) candidates to check. With a radical linear coordinate, that coordinate is recovered by the graph equation. ∎

@@ -5514,7 +5514,7 @@ The thirteenth positive Jacobi node has strict outward signs for every present m
 
 ### ML-CAYLEY-QUADRATIC-PENCIL-FIVE-BOUND
 
-A pair of affine quadratics over any odd finite field with no common zero and no zero-free pencil member has joint essential dimension at most five. This is sharp and the five-variable case is unique up to affine coordinates and pencil basis change, after discarding unused coordinates.
+The sharp five-coordinate pencil normal form extends from odd fields of size at least seven to every odd field, including F_3 and F_5. The rank-three exclusion follows from an elementary argument on isotropic lines.
 
 证明稿
 
@@ -5522,7 +5522,7 @@ A pair of affine quadratics over any odd finite field with no common zero and no
 
 ### ML-CAYLEY-QUINTIC-IRREDUCIBLE-FIVE-VARIABLE-DIFFERENCE
 
-Over every odd finite field, the sharp pencil gives a five-essential-variable irreducible zero-free quartic norm realized as the centered difference of a quintic polynomial.
+For a quartic norm of the sharp five-coordinate pencil, the minimum ambient dimension of a genuine centered difference is six in characteristic three and five in all other odd characteristics. In characteristic three a realizing step necessarily annihilates the five essential forms, even for an arbitrary colouring.
 
 证明稿
 
@@ -5571,3 +5571,5 @@ Exactly fourteen centers outside M_3 have at least three contacts with the 1693-
 精确复算
 
 [原文](../phase-eleven/unit-distance/planar-three-point-closure.md)
+
+## [四次 Cayley 染色与全秩高度证书](../phase-eleven/quartic-colouring/README.md)

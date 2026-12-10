@@ -18,7 +18,7 @@
   "canonical_research_period": 11,
   "archived_research_path": "research/phase-twelve",
   "source_dependencies": {
-    "research/phase-eleven/quartic-colouring/cayley/sharp-five-form-quadratic-pencils.md": "e921bbf15f4823d12a000f976e006e391a792df4f145dba21bf2477210862924",
+    "research/phase-eleven/quartic-colouring/cayley/sharp-five-form-quadratic-pencils.md": "01132603fe5a79881b7335c507483ceb56b364023cf29669c8f38404eb4b0ad5",
     "research/phase-eleven/quartic-colouring/cayley/higher-differences.md": "b238c930b9248ccf8fbeb182a0950f1c05f3efe6f4e12786117b4020e652977a"
   },
   "subsequent_scope": [
@@ -27,6 +27,11 @@
       "fields": "all odd finite fields",
       "degree": "affine quadratic pencils, irreducible quartic norms and genuine quintic differences",
       "proof": "character sum rank reduction, affine spans, elementary isotropic line elimination"
+    },
+    {
+      "base_commit": "4addc485ca93f3dd94c5a5a3d2761ed63e4ebd5e",
+      "new_followup": "equality normal form for q=3,5, and sharp ambient dimension by characteristic",
+      "prior_result": "ML-CAYLEY-QUADRATIC-PENCIL-FIVE-SHARP"
     }
   ]
 }
