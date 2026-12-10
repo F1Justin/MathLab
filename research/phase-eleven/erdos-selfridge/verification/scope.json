@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "c14e7c74594ebb020cc45660cdf761db94890aa3f812a2c96f28a6d734da3633",
+    "research/phase-eleven/erdos-selfridge/README.md": "7b765815f04aed242a97b3a597c99fb8105b026f7e8a2621bcd7510d8eeae896",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -174,7 +174,12 @@
     "research/phase-eleven/erdos-selfridge/no45-seven-groups-forces-81.md": "08fa515e93175a508f2f9a43f810038a2695ae48c74d8bdd72dc0e7a0c85aa84",
     "research/phase-eleven/erdos-selfridge/prepare_no45_seven_root_profiles.py": "2effb59d40e5d67da8634f2cc4a4705a6f2bce8ad4055f41cddf3d6bfa573354",
     "research/phase-eleven/erdos-selfridge/verify_no45_seven_root_profiles.cpp": "a6d848fc0d0b6c1751e00f777332bbd36782aa201a1559f6ad7417283a86e831",
-    "research/phase-eleven/erdos-selfridge/verification/no45-seven-root-profiles-kanako.log": "359853447eefdccfd43124be2564db4b50dac5db89c86680111767f0cc9c1aea"
+    "research/phase-eleven/erdos-selfridge/verification/no45-seven-root-profiles-kanako.log": "359853447eefdccfd43124be2564db4b50dac5db89c86680111767f0cc9c1aea",
+    "research/phase-eleven/erdos-selfridge/no45-seven-group-saturated-deep.md": "7b2714a7fcb899b01c1789e22a3ff5d4c17e19a3e80ea97a027b1fdd03c7e3b4",
+    "research/phase-eleven/erdos-selfridge/make_no45_suffix_moments.py": "36f15cfddfd2afe8d89f97f1f31faf9c0b49746d16dd03e87e72dcc49721558a",
+    "research/phase-eleven/erdos-selfridge/prepare_no45_calibrated_roots.py": "93cb437368887f6546bbe282a5e2f443ac9669b98e025ea6a579c4a021b4ff17",
+    "research/phase-eleven/erdos-selfridge/verification/no45-suffix-moments-kanako.log": "9c3a34782dda048f400669f414f075e4b2f4368e23d8e1237c0fc677371acc71",
+    "research/phase-eleven/erdos-selfridge/verification/no45-seven-calibrated-roots-kanako.log": "721e769e37aebe527ce0ad8c993bacd18f29556a11739b6b719d0d39ed202349"
   },
   "subsequent_scope": [
     {
@@ -564,6 +569,11 @@
       "base_commit": "56e0436caa82eb7fd2a5f577db8b25c67ba15b08",
       "decision": "恰七组的全浅配置及缺有效模 81 配置均已排除。",
       "proof_status": "有理根匹配包络、整数位置剪枝与两项 Kanako 原始回执。"
+    },
+    {
+      "base_commit": "8601a1cf2402275772926410039158c770ba6ee9",
+      "decision": "一深组或模 81 在长枝的情形完全排除。一般表仅三型保留，按原样记录未闭合包络。",
+      "proof_status": "后缀矩向上舍入、根部整数剪枝，两专门表均退出 0，一般表退出 1。"
     }
   ]
 }

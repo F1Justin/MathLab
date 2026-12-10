@@ -1,0 +1,7 @@
+kanako_before {"available": 14495825920, "swap_free": 266240, "memory_stall_10s": 0.0, "disk_free": 3094840385536}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+36f15cfddfd2afe8d89f97f1f31faf9c0b49746d16dd03e87e72dcc49721558a  make_no45_suffix_moments.py
+a7aa877100acaa658b93ec490d4ad790517522d4cf83abe4dea174de54a8b9c8  suffix_moments.txt
+242 suffix_moments.txt
+suffix-moments-exit-0
+peak_bytes 51339264

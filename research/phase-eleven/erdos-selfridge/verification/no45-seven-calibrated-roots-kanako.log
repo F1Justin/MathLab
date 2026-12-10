@@ -1,0 +1,71 @@
+kanako_before {"available": 14762352640, "swap_free": 266240, "memory_stall_10s": 0.0, "disk_free": 3094840373248}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+a7aa877100acaa658b93ec490d4ad790517522d4cf83abe4dea174de54a8b9c8  suffix_moments.txt
+93cb437368887f6546bbe282a5e2f443ac9669b98e025ea6a579c4a021b4ff17  prepare_no45_calibrated_roots.py
+a6d848fc0d0b6c1751e00f777332bbd36782aa201a1559f6ad7417283a86e831  verify_no45_seven_root_profiles.cpp
+one-deep types [(3, 3, 1), (4, 2, 1), (5, 1, 1), (6, 0, 1)] reserve 130587671/500000000
+81-long types [(3, 0, 4), (3, 1, 3), (3, 2, 2), (4, 0, 3), (4, 1, 2), (4, 2, 1), (5, 0, 2), (5, 1, 1)] reserve 141173567190682143401037195126948950170671880893295880056640147060495549664862482588005442392031677387217353190315940536695208641748015106089726103931792436230688027604193715521/533549776485282256241826231983561354175518420267590523919875408401338691374239858300427068906322163050472241671202675117131419051980276249769334852270675545015435199488000000000
+general types [(3, 0, 4), (3, 1, 3), (3, 2, 2), (3, 3, 1), (4, 0, 3), (4, 1, 2), (4, 2, 1), (5, 0, 2), (5, 1, 1), (6, 0, 1)] reserve 130587671/500000000
+mode one-deep
+a35e6f5fdc022de3569814b95b66085323a7d96ffff3b271db142077d98ef6bc  one-deep.txt
+P=3, C=3, D=1, one ordinary deeper label: 2795 ordinary profiles, 46202 search nodes, none feasible
+P=3, C=3, D=1, two at one marked deeper cell: 715 ordinary profiles, 81033 search nodes, none feasible
+P=4, C=2, D=1, one ordinary deeper label: 2795 ordinary profiles, 196793 search nodes, none feasible
+P=4, C=2, D=1, two at one marked deeper cell: 715 ordinary profiles, 414961 search nodes, none feasible
+P=5, C=1, D=1, one ordinary deeper label: 2795 ordinary profiles, 628553 search nodes, none feasible
+P=5, C=1, D=1, two at one marked deeper cell: 715 ordinary profiles, 1264957 search nodes, none feasible
+P=6, C=0, D=1, one ordinary deeper label: 2795 ordinary profiles, 1189876 search nodes, none feasible
+P=6, C=0, D=1, two at one marked deeper cell: 715 ordinary profiles, 2499603 search nodes, none feasible
+one-deep exit=0
+mode 81-long
+e45a5fc996c041a418d1361f18e8c9217a0054b9d48d3852c13b8f9182bc6a46  81-long.txt
+P=3, C=0, D=4, one ordinary deeper label: 2795 ordinary profiles, 69680 search nodes, none feasible
+P=3, C=0, D=4, two at one marked deeper cell: 715 ordinary profiles, 112400 search nodes, none feasible
+P=3, C=1, D=3, one ordinary deeper label: 2795 ordinary profiles, 80915 search nodes, none feasible
+P=3, C=1, D=3, two at one marked deeper cell: 715 ordinary profiles, 135997 search nodes, none feasible
+P=3, C=2, D=2, one ordinary deeper label: 2795 ordinary profiles, 64731 search nodes, none feasible
+P=3, C=2, D=2, two at one marked deeper cell: 715 ordinary profiles, 103412 search nodes, none feasible
+P=4, C=0, D=3, one ordinary deeper label: 2795 ordinary profiles, 258568 search nodes, none feasible
+P=4, C=0, D=3, two at one marked deeper cell: 715 ordinary profiles, 550327 search nodes, none feasible
+P=4, C=1, D=2, one ordinary deeper label: 2795 ordinary profiles, 224737 search nodes, none feasible
+P=4, C=1, D=2, two at one marked deeper cell: 715 ordinary profiles, 472935 search nodes, none feasible
+P=4, C=2, D=1, one ordinary deeper label: 2795 ordinary profiles, 140058 search nodes, none feasible
+P=4, C=2, D=1, two at one marked deeper cell: 715 ordinary profiles, 277250 search nodes, none feasible
+P=5, C=0, D=2, one ordinary deeper label: 2795 ordinary profiles, 656455 search nodes, none feasible
+P=5, C=0, D=2, two at one marked deeper cell: 715 ordinary profiles, 1302309 search nodes, none feasible
+P=5, C=1, D=1, one ordinary deeper label: 2795 ordinary profiles, 433834 search nodes, none feasible
+P=5, C=1, D=1, two at one marked deeper cell: 715 ordinary profiles, 866517 search nodes, none feasible
+81-long exit=0
+mode general
+2593536875376a0052bb2cf9f0ebf2090a62ad9085c074d8d5ae3c40faf82202  general.txt
+P=3, C=0, D=4, one ordinary deeper label: 2795 ordinary profiles, 96917 search nodes, none feasible
+P=3, C=0, D=4, two at one marked deeper cell: 715 ordinary profiles, 179936 search nodes, none feasible
+P=3, C=1, D=3, one ordinary deeper label: 2795 ordinary profiles, 108705 search nodes, none feasible
+P=3, C=1, D=3, two at one marked deeper cell: 715 ordinary profiles, 213137 search nodes, none feasible
+P=3, C=2, D=2, one ordinary deeper label: 2795 ordinary profiles, 91338 search nodes, none feasible
+P=3, C=2, D=2, two at one marked deeper cell: 715 ordinary profiles, 163717 search nodes, none feasible
+P=3, C=3, D=1, one ordinary deeper label: 2795 ordinary profiles, 46202 search nodes, none feasible
+P=3, C=3, D=1, two at one marked deeper cell: 715 ordinary profiles, 81033 search nodes, none feasible
+P=4, C=0, D=3, one ordinary deeper label: 2795 ordinary profiles, 377743 search nodes, none feasible
+P=4, C=0, D=3, two at one marked deeper cell: ordinary 1 6 104 0
+marked 0 0 0 0 104 6 1
+double cell 3, normalised interval 0/1 through 4033/7934
+243 ordinary profiles, 278048 search nodes, profile remains
+P=4, C=1, D=2, one ordinary deeper label: 2795 ordinary profiles, 333895 search nodes, none feasible
+P=4, C=1, D=2, two at one marked deeper cell: ordinary 1 6 88 0
+marked 0 0 0 0 88 6 1
+double cell 3, normalised interval 0/1 through 457/7934
+243 ordinary profiles, 252015 search nodes, profile remains
+P=4, C=2, D=1, one ordinary deeper label: 2795 ordinary profiles, 196793 search nodes, none feasible
+P=4, C=2, D=1, two at one marked deeper cell: 715 ordinary profiles, 414961 search nodes, none feasible
+P=5, C=0, D=2, one ordinary deeper label: 2795 ordinary profiles, 967759 search nodes, none feasible
+P=5, C=0, D=2, two at one marked deeper cell: ordinary 1 6 88 0
+marked 0 0 0 72 0 6 17
+double cell 4, normalised interval 0/1 through 6/8030
+243 ordinary profiles, 689873 search nodes, profile remains
+P=5, C=1, D=1, one ordinary deeper label: 2795 ordinary profiles, 628553 search nodes, none feasible
+P=5, C=1, D=1, two at one marked deeper cell: 715 ordinary profiles, 1264957 search nodes, none feasible
+P=6, C=0, D=1, one ordinary deeper label: 2795 ordinary profiles, 1189876 search nodes, none feasible
+P=6, C=0, D=1, two at one marked deeper cell: 715 ordinary profiles, 2499603 search nodes, none feasible
+general exit=1
+peak_bytes 113766400

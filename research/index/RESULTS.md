@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 750 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 751 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6207,3 +6207,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 在 984 份逐边核验模型上逐个完整非邻旧点对核验。
 
 [原文](../phase-eleven/unit-distance/three-old-list-flexibility.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-SEVEN-TWO-DEEP-81-SHORT-25-75
+
+无四十五倍模数且恰七个折叠组时，模 81 与模 9、27 同活枝，至少两组深度大于等于二。浅素数、浅合数、深层计数只能是 (4,0,3)、(4,1,2)、(5,0,2)，并强制模 25、75 同父，五进第二位相异。
+
+直接构造素数后缀的正矩上界，重新核验所有根匹配并排除低深度与不同枝。
+
+[原文](../phase-eleven/erdos-selfridge/no45-seven-group-saturated-deep.md)
