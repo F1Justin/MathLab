@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 733 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 734 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6037,3 +6037,13 @@ For the exact 1693-vertex seed, a planar extension by at most five vertices has 
 Minimum-degree and module reduction followed by an exact census of 111306 four-point components and verified five-colour support against all 2744 possible isolated blockers.
 
 [原文](../phase-eleven/unit-distance/five-point-disconnected-two-old-closure.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-SEVEN-EIGHT-ROOT-GEOMETRY
+
+With no modulus divisible by 45 and at most eight folded repetition groups, actual moduli 3,5,9,15,27 exist, the three pure ternary classes are disjoint, moduli 5 and 15 have distinct quinary first digits and 15 lies in a live ternary branch. At seven groups 9 and 27 share a branch and 15 lies on the other. At eight groups a split of 9 and 27 places 15 with 27.
+
+Exact endpoint root geometry for 7 and 8 groups with the multi-count distortion discount and pure ternary caps.
+
+[原文](../phase-eleven/erdos-selfridge/no45-seven-eight-root-shapes.md)

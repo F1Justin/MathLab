@@ -1,0 +1,33 @@
+kanako_before {"available": 14745669632, "swap_free": 241664, "memory_stall_10s": 0.0, "disk_free": 3095079354368}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+2f24b6029a1d91bf18e12eb3b55567e23024f7480fa64b5cd538c1c4a4fc3a78  verify_no45_ten_without_five.py
+409230a73012a2f3d56dfa81e969872d5996226c8dd4f1bc48dbb558f3050f11  verify_no45_fourteen_without_five_fifteen.py
+bfdb6059a0dd6cd423a77b25f4a8bc6b775489820d3155f80b52662bf265928d  verify_no45_seven_group_shape.py
+group budget 7
+missing effective 9, short: upper 263591/10^6, reserve above 388257/10^6
+missing effective 9, long: upper 262013/10^6, reserve above 388257/10^6
+missing effective 9, both: upper 219633/10^6, reserve above 388257/10^6
+missing effective 27, short: upper 278539/10^6, reserve above 309378/10^6
+missing effective 27, long: upper 251600/10^6, reserve above 309378/10^6
+missing effective 27, both: upper 235217/10^6, reserve above 309378/10^6
+9 and 27 split, short: upper 275716/10^6, reserve above 290832/10^6
+9 and 27 split, long: upper 252081/10^6, reserve above 290832/10^6
+9 and 27 split, both: upper 231897/10^6, reserve above 290832/10^6
+9 and 27 in the same branch, short: upper 293976/10^6, reserve above 261175/10^6
+9 and 27 in the same branch, long: upper 259705/10^6, reserve above 261175/10^6
+9 and 27 in the same branch, both: upper 244741/10^6, reserve above 261175/10^6
+group budget 8
+missing effective 9, short: upper 279178/10^6, reserve above 388257/10^6
+missing effective 9, long: upper 277682/10^6, reserve above 388257/10^6
+missing effective 9, both: upper 232842/10^6, reserve above 388257/10^6
+missing effective 27, short: upper 294693/10^6, reserve above 309378/10^6
+missing effective 27, long: upper 266533/10^6, reserve above 309378/10^6
+missing effective 27, both: upper 249069/10^6, reserve above 309378/10^6
+9 and 27 split, short: upper 291657/10^6, reserve above 290832/10^6
+9 and 27 split, long: upper 266959/10^6, reserve above 290832/10^6
+9 and 27 split, both: upper 245509/10^6, reserve above 290832/10^6
+9 and 27 in the same branch, short: upper 310471/10^6, reserve above 261175/10^6
+9 and 27 in the same branch, long: upper 274899/10^6, reserve above 261175/10^6
+9 and 27 in the same branch, both: upper 258986/10^6, reserve above 261175/10^6
+seven-eight-root-shapes-exit-0
+peak_bytes 19574784
