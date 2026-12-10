@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 736 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 737 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6067,3 +6067,13 @@ The exact 4437-vertex induced unit-distance graph obtained from the 1693-point s
 Exact norm geometry, a saved six-colour witness and per-edge positive verification.
 
 [原文](../phase-eleven/unit-distance/dense-seed-4437.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-NINE-AND-TEN-ALL-RANK
+
+For every feasible rank and selected column-set size m=9 or 10, the stripped gamma contribution of specified penultimate-height columns strictly interlaces the empty board. Every finite nonnegative selection-set weighting with arbitrarily many full-height columns and at most ten penultimate columns therefore has n simple negative Z-roots.
+
+Third-order real Jacobi-node enclosures from explicit series with positive Bernstein coefficients, and finite exact Cauchy indices.
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-nine-ten-node-signs.md)

@@ -1,0 +1,10 @@
+5f14ddd049f0f3329452a3cb7e61fc2db3689be5ad76cc70dae00f6d9cb70da5  check_penultimate_three_four.py
+961a90e7ffc2e6a38aea1e5521b02d8228a4dd5db6dc495829f99bc980066633  check_penultimate_seven_eight.py
+c42903e0399e74cabbdbda6f58083c98ead955080292045fd6b7610df83b5363  check_penultimate_nine_ten.py
+kanako_before {"available": 14247014400, "swap_free": 258048, "memory_stall_10s": 0.0, "disk_free": 3094358798336}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+m=9: floors of three Bernstein minima [110913603, 17408746057547, 4]
+m=10: floors of three Bernstein minima [1232470525, 661919721447982, 4]
+Exact signed-remainder check: 61 finite cases.
+peak_bytes 15273984
+guard_exit 0

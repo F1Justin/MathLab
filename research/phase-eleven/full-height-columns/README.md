@@ -41,3 +41,5 @@
 纯 \(n-2\) 高选列规模为五列或六列时，也已证明任意秩下剥离 gamma 严格交错空板。任意多满高列与至多六列 \(n-2\) 高列因此可按任意非负选列集权混排。 [五列与六列全秩结果](schubert/penultimate-five-six-node-signs.md)
 
 任意秩的纯 \(n-2\) 高选列规模七、八已闭合，任意多满高列加至多八列 \(n-2\) 高列皆有全实根。首节点证明另给出真实 Jacobi 节点的二阶有理窄带。 [七八列全秩定理](schubert/penultimate-seven-eight-node-signs.md)
+
+纯 \(n-2\) 高选列规模九、十在全部秩的严格交错已证明。任意非负选列集权、至多十列倒数第二行高度与任意多满高列可以混用。首、次节点的全秩三阶有理窄带给出大秩证明。 [九十列定理](schubert/penultimate-nine-ten-node-signs.md)
