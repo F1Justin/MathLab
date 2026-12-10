@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "a1f4c7b051335c00d93fbddc4b7d13a5e5c2e4e1f24bebb5f990a1a39afb32fe",
+    "research/phase-eleven/erdos-selfridge/README.md": "1260fade98def288b80a7a4af7edb532b6d9db9f6ec891cc07027b09e29d10a1",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -44,7 +44,7 @@
     "research/phase-eleven/erdos-selfridge/three-multiples-of-nine.md": "489a7c2f395fe27295cfb7fc1f35550469a4aa42411edec3f411c51ec520131b",
     "research/phase-eleven/erdos-selfridge/verify_three_multiples_of_nine.py": "788748bdecf8c01b1d576d9f969961ceb47fcc5665268387588d8684361105a0",
     "research/phase-eleven/erdos-selfridge/bounded-modulus.md": "efc125dfe6b3b40a210f4efbda28d1c6d384b64e8506b9d8327e7e6620832168",
-    "research/phase-eleven/erdos-selfridge/folded-prime-pairs.md": "6e6db1864774bb115e9245e98c8f252fa262e44267c495c4113d299868733e5f",
+    "research/phase-eleven/erdos-selfridge/folded-prime-pairs.md": "9389a43d5d6e5512b8df35767be98d799fe44e60789d80f05a33ac68e78ef858",
     "research/phase-eleven/erdos-selfridge/verify_modulus_window.py": "ffe03c8b966a12b42279e654121f79a7b7e485de9a7cd97de26b9ec5d864102b",
     "research/phase-eleven/verification/modulus-window-and-fibre-kanako.log": "3cdc38f12bdf7a3d13f91538763c59e1b856171c9002af8b7e83b3adbb4949dd",
     "research/phase-eleven/erdos-selfridge/prefix-tree-extremum.md": "94cfcf9dd46e1d86f20020606581be789897edc08ca68c6cfde2252d1f0b9d5c",
@@ -84,7 +84,12 @@
     "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-mixed-support-sets-kanako.log": "feb86fa707b5713528242da17cc7ddd937c464fafbb65b6168bcd2df4e01d147",
     "research/phase-eleven/erdos-selfridge/five-rich-seven-free.md": "c9fddb31c4fc8093c03d5fb5cc3aeaf86df3d55ef249757279445f4718235555",
     "research/phase-eleven/erdos-selfridge/verify_five_rich_seven_free.py": "6271680d7eb57f49e907224db9cece71be9417cf91f548b477fc2c8aa1441afc",
-    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-rich-seven-free-kanako.log": "df700f453c5f06321bbeaf55e780049c1ef1c20642dcd4aeedd0f24304020498"
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-rich-seven-free-kanako.log": "df700f453c5f06321bbeaf55e780049c1ef1c20642dcd4aeedd0f24304020498",
+    "research/phase-eleven/erdos-selfridge/folded-distinct-cofactors.md": "eb9f194516adaabb50c46908176dd754275cbd4fbd807323b7a546d4f932e46e",
+    "research/phase-eleven/erdos-selfridge/verify_folded_distinct_cofactors.py": "66da3f9f2614b46ed96a77e1fda0d0c09f4fe9d70c4322602c3030f199246567",
+    "research/phase-eleven/erdos-selfridge/verification/folded-distinct-cofactors-kanako.log": "07edef28a1843c04ba41359d56acabd04bafef59e13e34b756c0f36bdce3461a",
+    "research/phase-eleven/erdos-selfridge/verify_folded_weights.py": "c9dd47925dd3ac11fb9845f44eaec8d119e3d9638d78a15a215c9adcbb7d3a5f",
+    "research/phase-eleven/erdos-selfridge/verification/folded-weights-kanako.log": "645f9045f18ea9d420d632a0d5bd5ff932326ee8f0f2c57f86d8a73fbaa164f7"
   },
   "subsequent_scope": [
     {
@@ -318,6 +323,12 @@
         "odd-cover-five-mixed-support-sets-kanako.log",
         "odd-cover-five-rich-seven-free-kanako.log"
       ]
+    },
+    {
+      "base_commit": "c5249d8c10976fcf5ec469dc7421cc909caf6cfd",
+      "scope": "Nine distinct folded cofactors without a modulus divisible by 15, and four groups with at least two labels without a modulus divisible by 45.",
+      "receipt": "folded-distinct-cofactors-kanako.log",
+      "method": "Exact first-digit partitions and cofactor weight bounds for the folded residue-class comparison."
     }
   ]
 }

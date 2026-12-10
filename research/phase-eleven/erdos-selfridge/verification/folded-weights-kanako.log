@@ -1,0 +1,7 @@
+kanako_before {"available": 12938342400, "swap_free": 45056, "memory_stall_10s": 0.0, "disk_free": 3096191197184}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+c9dd47925dd3ac11fb9845f44eaec8d119e3d9638d78a15a215c9adcbb7d3a5f  verify_folded_weights.py
+six further supports <= 326337013/1327116560
+fourteen further pairs <= 40157755802956966981/154952225212299835320
+three triple-label groups <= 13415/54054
+peak_bytes 13242368

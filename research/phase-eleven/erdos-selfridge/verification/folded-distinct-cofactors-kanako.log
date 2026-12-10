@@ -1,0 +1,6 @@
+kanako_before {"available": 14907867136, "swap_free": 45056, "memory_stall_10s": 0.0, "disk_free": 3096190873600}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+66da3f9f2614b46ed96a77e1fda0d0c09f4fe9d70c4322602c3030f199246567  verify_folded_distinct_cofactors.py
+at most eight cofactors: mass <= 1477855400423/5688624810960, attained by the bound with 8 prime weights
+at most nine cofactors, of which at most six are prime: mass <= 276301853/1070845776, attained by the bound with 6 prime weights
+peak_bytes 13438976
