@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 709 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 710 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5797,3 +5797,13 @@ For every compact interval of deletion ratios i/k inside (0,1), all equiweighted
 Exact time-wave representation and hyperbolic-coordinate rectangular marking contour, with uniform exponential losses off the conjugate saddle neighborhoods and Cauchy control of the normalized derivative error.
 
 [原文](../phase-eleven/gessel-lin-zeng/interior-deletion-all-ratios.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-INTERIOR-RATIOS-ORIGIN-SIDE-INTERLACING
+
+For every compact interval for i/k in (0,1), there is a fixed interval [-exp(-V0),0) containing Theta(k) simple negative roots and no multiple roots, with every adjacent-column gap wholly inside the interval strictly interlacing. The phase count is -N Im(Psi_plus(V0))/pi+O(1), with the overlap anchored by phase -pi(j+1/2)+o(1) at the j-th root from zero.
+
+Uniform moving-window beta and conjugate saddle transfer, a quantitative gap to secondary time poles, and exact agreement of the saddle shift and theta normalization constants.
+
+[原文](../phase-eleven/gessel-lin-zeng/interior-deletion-right-half-interval.md)
