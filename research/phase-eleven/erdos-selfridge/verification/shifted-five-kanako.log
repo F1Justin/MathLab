@@ -1,0 +1,13 @@
+kanako_before {"available": 14178713600, "swap_free": 155648, "memory_stall_10s": 0.0, "disk_free": 3096144658432}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+2cb31f4a68babfd55a6db7b4db642d2f3be913e21e4950754439671d6ffcf841  verify_shifted_five_repeats.py
+6851aca456c3c3aac9320e50ee8db9a5686aeb9600a37e6e47e5d0a2c0fa939d  check_shifted_five_structures.py
+P+ <= 125000: W <= 11618222756/10^9, H <= 1678586/10^9
+P+ <= 1000000: W <= 14663252871/10^9, H <= 110147/10^9
+P+ <= 10000000: W <= 18274704652/10^9, H <= 9000/10^9
+Depth two: P+ <= 125000, shallow mass > 469/10000.
+Depth three: P+ <= 1000000, at least six distinct cofactors.
+Depth four: P+ <= 1000000, repetitions in at least 449 live prefixes.
+Each live first digit has a depth-four repetition with P+ <= 125000.
+Every live prefix of depth b <= 23 has a shallow collision within b+3 digits.
+peak_bytes 51089408

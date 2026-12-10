@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "a67baa93eb73434cd9069b9ed3ff82bcf86f88658ca5f9f385dabae927c2055e",
+    "research/phase-eleven/erdos-selfridge/README.md": "df1047d13be41f8ad176c3220d8422a13764b1a13cce9b01893c3871b2cb00ad",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -100,7 +100,14 @@
     "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-pareto-kanako.log": "5b8899a50c691ebab5a6b54040891885b63822258babf00e7341444f69b0bd93",
     "research/phase-eleven/erdos-selfridge/folded-no45-structure.md": "f2d36d9f431cabf79155655311c92579befc1bb85dacf69289265774f8d9ad12",
     "research/phase-eleven/erdos-selfridge/verify_folded_no45_structure.py": "3736cf1495481cc2f36f91788d72f1d46a6fc9f6af590b4de2d46224b77d2bfa",
-    "research/phase-eleven/erdos-selfridge/verification/folded-no45-structure-kanako.log": "4bd8c2395a31c689070dca4529fb5eaa68d5026aace42472d98d537c8841d31a"
+    "research/phase-eleven/erdos-selfridge/verification/folded-no45-structure-kanako.log": "4bd8c2395a31c689070dca4529fb5eaa68d5026aace42472d98d537c8841d31a",
+    "research/phase-eleven/erdos-selfridge/shifted-five-repeats.md": "cb3972abb46d6c0603cb6239893b84d863881e3321be8f3a71573b3227dd425e",
+    "research/phase-eleven/erdos-selfridge/verify_shifted_five_repeats.py": "2cb31f4a68babfd55a6db7b4db642d2f3be913e21e4950754439671d6ffcf841",
+    "research/phase-eleven/erdos-selfridge/check_shifted_five_structures.py": "6851aca456c3c3aac9320e50ee8db9a5686aeb9600a37e6e47e5d0a2c0fa939d",
+    "research/phase-eleven/erdos-selfridge/shifted-five-no45.md": "2a256a80d449f994f847c5db076f818acc387fd5bfd437afa05a41176b35d13e",
+    "research/phase-eleven/erdos-selfridge/check_shifted_no45_structures.py": "8165294cf22b87a47f052e22109961b7f16e8ad3634d78b543ea66f1c0bf9187",
+    "research/phase-eleven/erdos-selfridge/verification/shifted-five-kanako.log": "611afce117f2f4c603dfe32cc49ab8c6db191fb0e61053c686f974baa8f5bde4",
+    "research/phase-eleven/erdos-selfridge/verification/shifted-five-no45-kanako.log": "170c7c0eb3d3737f3f670742d7e5a5aa9b0a4bf65cafa18378e381f5b7f55b85"
   },
   "subsequent_scope": [
     {
@@ -356,6 +363,15 @@
       "scope": "Full three-label groups and six forced moduli when no modulus is divisible by 45.",
       "receipt": "folded-no45-structure-kanako.log",
       "method": "Exact folded weight ordering and the jointly hit first-digit prime union bound."
+    },
+    {
+      "base_commit": "00f4e5c7ba8358031b547166f4597eb654dc9339",
+      "scope": "Shallow unequal residues sharing a cofactor throughout specified finite five-adic prefixes, for distinct odd covers in the no-15 and no-45 branches.",
+      "receipts": [
+        "shifted-five-kanako.log",
+        "shifted-five-no45-kanako.log"
+      ],
+      "method": "Shifted ternary-to-five-adic lifting, loss after coalescing identical projected classes, and exact cubic tails."
     }
   ]
 }

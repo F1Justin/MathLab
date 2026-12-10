@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 624 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 626 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5007,3 +5007,21 @@ For any admissible two-long-column weighted board, all present mixed quotients h
 证明稿
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/large-node-index.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO15-SHIFTED-FIVE-COFACTOR-RESIDUES
+
+Without a modulus divisible by 15, there are shallow five-adic repetitions on six distinct admissible cofactors through depth three, or at least 449 active prefixes through depth four, with greatest cofactor prime at most 10^6. Each active prefix of depth at most 23 has a descendant three levels down with a shallow repetition with cofactor primes at most 10^7.
+
+证明稿与精确证书
+
+[原文](../phase-eleven/erdos-selfridge/shifted-five-repeats.md)
+
+### ML-ES-NO45-SHIFTED-FIVE-COFACTOR-RESIDUES
+
+Without a modulus divisible by 45, at least 26 active three-digit prefixes and 274 active four-digit prefixes of the five-adic tree have unequal projected residues at a shared modulus d or 3d with greatest prime factor of d at most 10^6. At depth four at least two distinct d occur.
+
+证明稿与精确证书
+
+[原文](../phase-eleven/erdos-selfridge/shifted-five-no45.md)

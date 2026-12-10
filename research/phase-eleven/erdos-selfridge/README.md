@@ -131,3 +131,5 @@ D-np^{a-1},\qquad n(p-1)p^{a-e-1}\ (1\le e<a),\qquad n\ (e=a).
 若无十五倍模数，周期必须含每个不超过 31 的奇素数。无条件的五倍模数窗口也缩到 \(m\le1{,}367{,}219\) 且 \(P^+(m)\le127\)，还有三组更严格的最大素因子窗。 [十个小奇素数](no15-small-prime-divisibility.md) · [四个新窗口](five-window-refinements.md)
 
 无四十五倍模数时，若只有四个组出现至少两个标签，则至少三个组出现全部标签，并强迫六个具体模数 21、35、105、33、55、165。五组时至少两组全有，六至八组时至少一组全有。 [证明](folded-no45-structure.md) · [精确复算](verification/folded-no45-structure-kanako.log)
+
+移位五进嵌入强迫原覆盖出现同一余因子、不同剩余的浅层标签。无 15 倍模数时，深度二已有例，深度三至少涉及六种余因子。无 45 倍模数时，至少 274 个深度四前缀有冲突。两种假设下还得到逐前缀约束。 [无 15 证明](shifted-five-repeats.md) · [无 45 证明](shifted-five-no45.md)

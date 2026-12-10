@@ -1,0 +1,8 @@
+kanako_before {"available": 14746443776, "swap_free": 155648, "memory_stall_10s": 0.0, "disk_free": 3096144547840}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+8165294cf22b87a47f052e22109961b7f16e8ad3634d78b543ea66f1c0bf9187  check_shifted_no45_structures.py
+Depth three: P+ <= 1000000, at least 26 live prefixes with conflicts.
+Depth four: at least 274 live prefixes with conflicts on at least two cofactors.
+Each live first digit has a depth-four repetition with P+ <= 1000000.
+Each live prefix of depth b <= 15 has a conflict within b+3 digits.
+peak_bytes 13438976
