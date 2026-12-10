@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 604 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 605 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4811,3 +4811,13 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 Gamma–Bessel 倒数核在移动左端有一致相位差 arg(log(1/λ)+iπ/2)。固定最左根共用 sin(πh)/(πh) 而一阶删除修正严格排序。
 
 [原文](../phase-eleven/gessel-lin-zeng/four-deletion-left-end.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UDG-MOSER-THIRTEEN-ANCHORS-EXACT-640
+
+存在 20 点单位距离图，Moser 七点各连两个单位圆终端，共 13 个不同终端。13 个终端的五标签预染恰有 640 种不可延拓，等价于七对终端各使用同一双颜色中的两种颜色。
+
+两三角菱形的名单分析给出七点的唯一三名单障碍，精确根式放置与有理区间固定全部边和端点。
+
+[原文](../phase-eleven/unit-distance/moser-sector-anchors.md)

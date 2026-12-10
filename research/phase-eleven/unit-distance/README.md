@@ -33,3 +33,5 @@
 有限轮转检验无法替代全代数旋转的谱刚性。任意给定有限旋转表和位移表，都存在野生旋转不变谱使这些位移的相关恰为一。在七边形模有限谱类中，单位步系数的最小值是 \(-13/63\)，另有一份真八染在连续投影后产生单位边正相关。 [谱障碍](finite-rotation-rigidity.md) · [整数复核](verification/finite-rotation-rigidity-kanako.log)
 
 定常真染色能实现固定数域的整条负谱壳层。若一种颜色的密度为 \(m\)，在单位步上连续项为 \(m^2\)，非连续项恰为 \(-m^2\)。高斯有理平面的真二染分别取得 \(1/4\) 与 \(-1/4\)。 [定常染色构造](residue-colouring-stationary-law.md)
+
+已把三环 Moser 名单步骤化为 20 点装置。13 个单位圆端点的五标签预染恰有 640 种不可延拓，且可完整刻画。普通五染仍须由额外单位边强迫出现这种预染。 [坐标和完整名单判据](moser-sector-anchors.md) · [整数区间复算](verification/moser-sector-anchors-kanako.log)

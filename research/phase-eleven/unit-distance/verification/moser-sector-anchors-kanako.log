@@ -1,0 +1,7 @@
+kanako_before {"available": 14392922112, "swap_free": 0, "memory_stall_10s": 0.0, "disk_free": 3095712772096}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+421a923a42d842c1ea513b659afb0a1f20cb793c6083454300b47e098e97e3da  research/phase-eleven/unit-distance/verify-moser-sector-anchors.py
+20-point sector gadget: 7 spindle vertices, 13 distinct unit anchors, opposite signs with margin > 1/40.
+With the centre: 21 distinct vertices and 38 true unit edges. Four-colouring checked.
+Each pair of labels gives 64 forbidden anchor assignments, 640 total.
+peak_bytes 15224832
