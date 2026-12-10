@@ -22,7 +22,8 @@
     "research/phase-eleven/vizing/heawood-rank-six.md": "c5a100b52a284e35526574e902fccb4a7a3904830026e5240463d8765abca8ac",
     "research/phase-eleven/vizing/heawood-all-partners.md": "27643419bb2d8d8495bac0a21d353338dde070e5b87692f6c2dd6602d972259e",
     "research/phase-eleven/vizing/neighbourhood-edge-cover-projections.md": "8007660d99885e4f57e3b7112c6a6e7c09b60d61fcaa062e3dfa2325a12670f3",
-    "research/phase-eleven/vizing/connected-fair-reception-separation.md": "ea45519f38cb41cdc9569dce69dcdfd03d3e64a37a4c17b418627490dd4af87a"
+    "research/phase-eleven/vizing/connected-fair-reception-separation.md": "ea45519f38cb41cdc9569dce69dcdfd03d3e64a37a4c17b418627490dd4af87a",
+    "research/phase-eleven/vizing/fixed-row-projections-and-clique-blowups.md": "1780e8c2e5b5e296fe5e7a82a9b6f8f4239324f1f730b4f84f1e6905bcaac229"
   },
   "subsequent_scope": [
     {
@@ -98,6 +99,13 @@
       "graphs": "connected 11+2t family, all t>=0",
       "parameters": "domination, fair reception, independence-domination and 2-packing",
       "previous_classes": "excludes all equal-domination Type X spanning supergraphs"
+    },
+    {
+      "base_commit": "a7f305ec62ffde9d230d3aff6f26d7a274efb2a7",
+      "scope": "Integral projections under arbitrary nonnegative column costs; exact fixed-row-label rule and its universal clique blow-up multiplicity.",
+      "sharp_family": "For all k>=3, C_(3k-2)[K_r] fails the fixed-row label rule for all r<k, while r=k works for every base graph of domination number k.",
+      "rank_two": "Any prescribed minimum dominating pair anchors the two projections, with no blow-up.",
+      "method": "A two-level star necessity witness, a cyclic near-dominating set incidence count, and a pinned complement cut."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 717 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 719 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5877,3 +5877,21 @@ In the no-45 odd distinct covering case with exactly six folded repetition group
 Absorption of each shallow repeated prime label at its own distortion stage, a monotone tail-probability discount and joint depth-two avoidance, followed by exact rational comparison of all root matching envelopes.
 
 [原文](../phase-eleven/erdos-selfridge/no45-six-group-fifteen-long-branch.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-FIXED-ROW-PROJECTION-SHARP-CLIQUE-BLOWUP
+
+For the rule fixing one label per row and displaying all labels in any column of capacity at least k, universal integral k-projection is equivalent to no colour class being externally dominable by fewer than k vertices. For all base graphs of domination number k>=3 the sharp universal clique-blowup multiplicity for this rule is k, with C_(3k-2) as the lower witness.
+
+Direct support of missing labels, a converse using depth-two stars, and a sharp exact cycle-incidence argument.
+
+[原文](../phase-eleven/vizing/fixed-row-projections-and-clique-blowups.md)
+
+### ML-VIZING-ALL-RANK-TWO-PRESCRIBED-DOMINATING-PAIR
+
+Every graph F of domination number two admits an integral two-projection for every Cartesian partner and dominating placement, with both anchors prescribed as any minimum dominating pair, and with the capacity inequality in each individual column.
+
+Pin two opposite vertices in a cut of the complement so that every vertex has an opposite neighbour and apply the fixed-row criterion.
+
+[原文](../phase-eleven/vizing/fixed-row-projections-and-clique-blowups.md)
