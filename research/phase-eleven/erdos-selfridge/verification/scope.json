@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "26631a5d41dcbc6af6148baf854d137df40ab868d8a00aceff4951c55a35484a",
+    "research/phase-eleven/erdos-selfridge/README.md": "e2c236e6fd0e16ba1e89f1315fbc8aa4c0c630278596f11f651425b1f98844f8",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -52,7 +52,27 @@
     "research/phase-eleven/erdos-selfridge/verify_unbounded_heights.py": "16bd9d401fc53bda90df3feae17d1c13bfabded8328cab40073570fbd0a6ad14",
     "research/phase-eleven/erdos-selfridge/five-window.md": "a288efe50f1a020a5e3ae8aac3bd38a1a04c7889c190d08db9994d2599ef59d4",
     "research/phase-eleven/erdos-selfridge/verify_five_window.py": "f2b6e9dc41c12884b34e3c4b40b83488c17d88eb646cf6a04041110da726b02e",
-    "research/phase-eleven/verification/prime-heights-and-closed-lists-kanako.log": "982d55536e6ff7eed3993ed11eb766775bd563cb8271f123802c9f912d8fb5fc"
+    "research/phase-eleven/verification/prime-heights-and-closed-lists-kanako.log": "982d55536e6ff7eed3993ed11eb766775bd563cb8271f123802c9f912d8fb5fc",
+    "research/phase-eleven/erdos-selfridge/mixed-fifteen.md": "6392fab60d5ff989de9fa716a4462e6d408f5c1ddfb4d372edc9e69b2314d799",
+    "research/phase-eleven/erdos-selfridge/verify_mixed_fifteen.py": "ef961c7e7b6e9d3ef94ad65b1212679ad67b5471178d91c39c7802215be4fabe",
+    "research/phase-eleven/erdos-selfridge/fifteen-height-tradeoff.md": "ad3c18749b1203e6b6597ff72e78ca004962d9cd245bc6161f4d6aa92a03318f",
+    "research/phase-eleven/erdos-selfridge/verify_fifteen_height_tradeoff.py": "3be8175c39ff32f4a1f6bb54b8ceb22307688be1c15c15672f79c1d96e423227",
+    "research/phase-eleven/erdos-selfridge/folded-by-depth.md": "16d42dbc0f8cff733e34c07a92882f054a673f2fe04b11e856fe1f7765a5707d",
+    "research/phase-eleven/erdos-selfridge/verify_folded_by_depth.py": "31bb96f5bfd9307bb28cc6b1c3a752fc6a6cee738284dcaaac93c2c49d95b6be",
+    "research/phase-eleven/erdos-selfridge/folded-prime-unions.md": "592acdea30961e5e4a622711bdc9e984bcf41339bd78f360369040190e490ef6",
+    "research/phase-eleven/erdos-selfridge/verify_folded_prime_unions.py": "fe2f69e79aca941322885188fb0dbadde857179a2a2d445238c65e80f1d84057",
+    "research/phase-eleven/erdos-selfridge/folded-prime-cutoffs.md": "731c83ff8a6a9aa81af701722a5a91c3dc696351572bc7c6d6a8a52f8bc9f6fb",
+    "research/phase-eleven/erdos-selfridge/verify_folded_prime_cutoffs.py": "00fab570f7b345155d2711c43698c0a2de442ec7a8b968001077821ecfdd2095",
+    "research/phase-eleven/erdos-selfridge/five-count-without-three.md": "ddd6448bf984057c2440899529f25070a9d966b671ed14960baf398b242af3df",
+    "research/phase-eleven/erdos-selfridge/verify_five_count_without_three.py": "bb6618cbea33472d96b18fc1b0cd7ba5642d4157f7ec66d4f6bb6a55045e1a80",
+    "research/phase-eleven/erdos-selfridge/five-fibre-intersections.md": "3ba7bf928a7e2c77b6d2490865b5e7919ae9cb59f24f26ab644cfe9dea5923c0",
+    "research/phase-eleven/erdos-selfridge/verify_five_groups.py": "7c6d93aa8605fec527c04fa15e54fd8febdd2b61a7e6235da364fd349bffc71c",
+    "research/phase-eleven/erdos-selfridge/five-fibre-next.md": "6ed33f451df3deec3286ea715ad6471dffdfa776ca1f65c6a4987f592c580b4f",
+    "research/phase-eleven/erdos-selfridge/verify_five_groups_next.py": "512b6d906ad7c12ed1dde14d07ea7b696948687e6da27154d574ada3d6683f86",
+    "research/phase-eleven/erdos-selfridge/five-fibre-depth-fourteen.md": "742f2c092b7bd0fe82ecd46a794cce1f80816b31425e3aebd6b2172ac6bd334b",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-mixed-fifteen.log": "ad71439047692f0a7c6ce784ad04d135ac6237533d3c09023fc5a054362bf4c9",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-groups-ten.log": "c841794d8dd8422496f7a9b1d4062e9cc4ed11c8d574cf6abe5c360dc604dc14",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-advanced-kanako.log": "fbed0a78971df09357cc57d646d3025973de0a946269403ed90d0cdfd6ee24f0"
   },
   "subsequent_scope": [
     {
@@ -214,6 +234,21 @@
         "14": 156,
         "28_joint": 145
       }
+    },
+    {
+      "base_commit": "f674c7b90b737832da98318d48fcbdb7bf261e8d",
+      "scope": "Small-prime heights, mixed-modulus windows, folded pair counts, and five-adic fibre intersections.",
+      "machine": "Kanako serial guard",
+      "replay_receipt": "odd-cover-advanced-kanako.log",
+      "unconditional_multiples_of_five": 13,
+      "no_fifteen": {
+        "first_two_pure_ternary_classes_disjoint": true,
+        "v3_min": 4,
+        "v5_min": 2,
+        "v3_min_if_higher_pure_3_redundant": 5,
+        "folded_pairs": 19
+      },
+      "height_four_exact_loss_upper_bound": "993582350/1000000000"
     }
   ]
 }

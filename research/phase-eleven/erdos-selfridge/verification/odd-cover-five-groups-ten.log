@@ -1,0 +1,4 @@
+START five_groups
+5 groups, 10 cofactors: 5891 divisor-closed sets; 69024 partitions reach every separate group bound; all intersections < 250000000/1000000000
+STATUS five_groups 0
+peak_bytes 51757056

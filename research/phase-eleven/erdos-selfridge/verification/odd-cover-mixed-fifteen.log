@@ -1,0 +1,17 @@
+kanako_before {"available": 15281426432, "swap_free": 466944, "memory_stall_10s": 0.0, "disk_free": 3096746246144}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+ef961c7e7b6e9d3ef94ad65b1212679ad67b5471178d91c39c7802215be4fabe  research/phase-eleven/erdos-selfridge/verify_mixed_fifteen.py
+START mixed_fifteen
+no-five loss <= 738582927 / 10^9
+no-five loss plus 27 high-prime tails <= 738824658 / 10^9
+arbitrary pure 3- and 5-power families: upper bound 1111721819 / 10^9
+missing 3 loss <= 757259179 / 10^9; multiples of 15 >= 10
+of these, at least 10 obey P+ <= 10^7 and m <= 10^51
+missing 9 loss <= 950602437 / 10^9; multiples of 15 >= 1
+missing 3 and 5 loss <= 694417986 / 10^9; multiples of 15 >= 67
+of these, at least 67 obey P+ <= 10^7 and m <= 10^56
+3-height <= 2 loss <= 833521902 / 10^9
+3-height <= 3, shortened branch with two depth-two nodes loss <= 999275106 / 10^9
+3-height <= 3, shortened branch with three depth-two nodes loss <= 956046741 / 10^9
+3-height <= 4, only 3 and 9 pure classes need removing loss <= 993582350 / 10^9
+STATUS mixed_fifteen 0

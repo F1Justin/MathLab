@@ -24,3 +24,15 @@ python3.13 continue-strip-list-search.py verify /path/to/inputs /path/to/run \
 ## Kanako 搜索回执
 
 取 3402 点部分五染的 1124 个中层标签，补出其余 30 位以形成软相位。这份相位在中层有 22 条同色边，求解时没有把任何相位写成硬子句。CaDiCaL 3.0.0 在串行守卫内搜索了 483.026 秒，累计 3,360,102 次冲突。首个中层候选仍未找到，复验状态为未知。没有生成外层割核或静态不可满足证书。[部分五染](strip-partial-five.md) · [软相位](verification/closed-list-middle-from-partial.txt) · [原始回执](verification/closed-list-cadical300-480-kanako.log)
+
+## 按空点邻域释放旧颜色
+
+在 3402 点真五染基础上，将条带中无色点到顶点的图距离作为释放顺序。直接对 3462 点及其 22306 条单位边编码。半径一、二、三分别固定 2443、419、14 个旧点，半径四全释放。三角形及剩余两色的首次出现只用于全局颜色对称化。
+
+240 秒的搜索在半径一返回条件不可满足，在全释放阶段以累计 2400141 次冲突结束，状态为 `UNKNOWN`。半径一的判断仅为求解器回执，未导出不可满足证书。完整条带的五染仍待判定。[驱动](search-strip-fixed-neighbourhoods.py) · [Kanako 回执](verification/strip-neighbourhood-repair-kanako.log)
+
+在仓库根目录准备 `verify-seed-amalgams.py` 指定的精确坐标输入以及带 CaDiCaL 3.0.0 的 PySAT，再运行
+
+```sh
+PYTHONPATH=research/phase-eleven/unit-distance python3 -B research/phase-eleven/unit-distance/search-strip-fixed-neighbourhoods.py research/phase-eleven/unit-distance INPUT_COORDINATES OUTPUT_COLOURS
+```

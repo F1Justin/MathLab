@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 522 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 571 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4441,3 +4441,69 @@ Exoo–Ismailescu 的 426 点坐标含 2009 条单位边与 892 条长度二边�
 | [ML-ERDOS66-RESIDUE-RETENTION](../../papers/editions/erdos-66/erdos-66.tex#L1297) | 比较 dyadic 表示数与周期剩余量。 |
 | [ML-ERDOS66-INDEPENDENT-EXTREMES](../../papers/editions/erdos-66/erdos-66.tex#L1402) | Bernoulli 配对和稀有事件联合估计。 |
 | [ML-ERDOS66-INDEPENDENT-EDIT-COST](../../papers/editions/erdos-66/erdos-66.tex#L1598) | 全局基修补下界及独立模型极值。 |
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ODD-COVER-FIFTEEN-WINDOWS-WITHOUT-THREE
+
+若奇数互异覆盖缺模数 3，则至少十个十五倍模数满足 m≤10⁵¹、P⁺(m)≤10⁷。若模数 3 和 5 同时缺失，则至少六十七个十五倍模数满足 m≤10⁵⁶、P⁺(m)≤10⁷。
+
+分别条件化在避开纯三幂、纯五幂的坐标，联合扭曲比较留下正质量；按前九或前六十六个类的相对权重减去极大修补量，再用三阶矩尾与 Rankin 界截断窗口。
+
+[原文](../phase-eleven/erdos-selfridge/mixed-fifteen.md)
+
+### ML-ODD-COVER-NO-FIFTEEN-TERNARY-HEIGHT
+
+奇数互异覆盖若没有十五倍模数，则模数 3、9 都出现且对应类不交，81∣Q。若所有其他纯三幂类均由这两个类覆盖，则 243∣Q。
+
+以三个可能短树的逐深度帽控制最高三进指数；在纯三幂冗余分支精确检查四层尾帽，比较损失至多 993582350/10⁹。
+
+[原文](../phase-eleven/erdos-selfridge/mixed-fifteen.md)
+
+### ML-ODD-COVER-NO-FIFTEEN-FIVE-HEIGHT-TRADEOFF
+
+无十五倍模数时 25∣Q。若其余纯三幂类都由模 3、9 的类覆盖，则 125∣Q 且模 5、25 的类都出现并且不交。若 v₃(Q)=4、v₅(Q)=2，则模 27 类必须出现且与模 9 类在同一模 3 分支内不交。
+
+枚举受约束的三进、五进树并以逐层最大柱质量作为尾帽，复用完整的联合损失递推和三阶尾界。
+
+[原文](../phase-eleven/erdos-selfridge/fifteen-height-tradeoff.md)
+
+### ML-ODD-COVER-FOLDED-PRIME-UNION-PAIR-COUNTS
+
+无十五倍模数的奇数互异覆盖中，符合 d>1、(d,30)=1、P⁺(d)≤10⁷ 且 3ʲd、5ʲd 都出现的数对 (d,j) 至少十九个。另缺模数 5、另缺模数 25、两者都缺时，下界分别为二十七、二十一、三十一。
+
+三叉树嵌入五叉树，按深度选择禁止前缀。对同前缀的素数余因子用补集乘积控制并集，再用有理递推核验所有预算。
+
+[原文](../phase-eleven/erdos-selfridge/folded-prime-unions.md)
+
+### ML-ODD-COVER-FOLDED-PAIR-COFACTOR-PRIME-CUTOFFS
+
+无十五倍模数时，至少一个规定配对的余因子满足 P⁺(d)≤10433，且至少十七对同时满足 P⁺(d)≤265841。另缺模数 5、另缺模数 25、两者都缺时，分别有二十五对、十九对、二十八对满足 389621、550169、300953 的相应素因子上限。
+
+只去掉最大素因子在指定截止内的重标签；更大素数统一容许两份标签，用三阶矩尾与精确分层预算同时控制。
+
+[原文](../phase-eleven/erdos-selfridge/folded-prime-cutoffs.md)
+
+### ML-ODD-COVER-FIVE-COUNT-WITHOUT-THREE
+
+缺模数 3 的奇数互异覆盖若模数 5 确实出现，则还必须有至少二十八个五倍模数；若模数 5 也缺失，则至少六十七个十五倍模数。
+
+用无五因子扭曲比较留出空点，并控制纯模数 5 和随后最大权重的各个五倍模数的合计补充概率。
+
+[原文](../phase-eleven/erdos-selfridge/five-count-without-three.md)
+
+### ML-ODD-COVER-FIVE-UNCONDITIONAL-THIRTEEN
+
+每个有限奇数互异覆盖至少有十三个模数被 5 整除。
+
+至多十二类时五个首位组都能删去深层类。约数压缩后独立核验 101127 个规范约数闭集的四组联合交集，均小于删后空点质量。
+
+[原文](../phase-eleven/erdos-selfridge/five-fibre-next.md)
+
+### ML-ODD-COVER-FIVE-DEPTH-FOURTEEN-REDUCTION
+
+奇数互异覆盖若至多有十四个五倍模数，则可同时删去全部二十五倍模数。由此 ω(Q)≤11 时 n₅≥15，ω(Q)≤27 时 n₉≥5 或 n₅≥15。
+
+按坏首位组直接类与第二位孩子计数，利用互异余因子的最小公倍数约束逐分支排除；删减后复用有界素因子数的精确高度比较。
+
+[原文](../phase-eleven/erdos-selfridge/five-fibre-depth-fourteen.md)

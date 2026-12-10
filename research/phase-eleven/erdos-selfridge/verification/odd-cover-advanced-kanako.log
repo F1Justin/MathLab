@@ -1,0 +1,80 @@
+2026-12-10, independent Kanako integer replays.
+The first guarded run includes the five additional checks transcribed below. The mixed verifier in that run completed the pure-height-two and pure-height-three cases; its separate conditional height-five comparison exceeded one. The corrected verifier uses all required tails through height four.
+
+# Additional commands from the first guarded run
+run es-fifteen-heights "$cover/verify_fifteen_height_tradeoff.py"
+run es-fold-unions "$cover/verify_folded_prime_unions.py"
+run es-fold-cutoffs "$cover/verify_folded_prime_cutoffs.py"
+run es-without-three "$cover/verify_five_count_without_three.py"
+run es-five-groups-twelve "$cover/verify_five_groups_next.py" 12
+
+# Input SHA-256 from the first guarded run
+3be8175c39ff32f4a1f6bb54b8ceb22307688be1c15c15672f79c1d96e423227  research/phase-eleven/erdos-selfridge/verify_fifteen_height_tradeoff.py
+bb6618cbea33472d96b18fc1b0cd7ba5642d4157f7ec66d4f6bb6a55045e1a80  research/phase-eleven/erdos-selfridge/verify_five_count_without_three.py
+7c6d93aa8605fec527c04fa15e54fd8febdd2b61a7e6235da364fd349bffc71c  research/phase-eleven/erdos-selfridge/verify_five_groups.py
+512b6d906ad7c12ed1dde14d07ea7b696948687e6da27154d574ada3d6683f86  research/phase-eleven/erdos-selfridge/verify_five_groups_next.py
+31bb96f5bfd9307bb28cc6b1c3a752fc6a6cee738284dcaaac93c2c49d95b6be  research/phase-eleven/erdos-selfridge/verify_folded_by_depth.py
+00fab570f7b345155d2711c43698c0a2de442ec7a8b968001077821ecfdd2095  research/phase-eleven/erdos-selfridge/verify_folded_prime_cutoffs.py
+fe2f69e79aca941322885188fb0dbadde857179a2a2d445238c65e80f1d84057  research/phase-eleven/erdos-selfridge/verify_folded_prime_unions.py
+ffe03c8b966a12b42279e654121f79a7b7e485de9a7cd97de26b9ec5d864102b  research/phase-eleven/erdos-selfridge/verify_modulus_window.py
+dceb076eb263187ff29cc7307cd42273c41fba26e5fe4605d8fa259a7dbc6eea  research/phase-eleven/erdos-selfridge/verify_smooth_support.py
+
+# Completed additional comparisons
+START es-fifteen-heights
+STATUS es-fifteen-heights 0
+v5(Q) <= 1 loss <= 980607329 / 10^9
+higher pure 3 covered; 5 or 25 missing or nested loss <= 999017478 / 10^9
+higher pure 3 covered; v5(Q) <= 2 loss <= 986499500 / 10^9
+v3(Q) = 4, v5(Q) = 2, 27 removed in the larger branch loss <= 990685614 / 10^9
+START es-fold-unions
+STATUS es-fold-unions 0
+missing pure exponents () pair budget 18 mass <= 108704185994630072267/417012057000000000000
+missing pure exponents (1,) pair budget 26 mass <= 105307357814984182197729217/405728857520736750000000000
+missing pure exponents (2,) pair budget 20 mass <= 970867582893176756057/3753108513000000000000
+missing pure exponents (1, 2) pair budget 30 mass <= 123931458344714887754102238371/476866650539372593500000000000
+START es-fold-cutoffs
+STATUS es-fold-cutoffs 0
+missing pure exponents () pairs >= 1 P+ <= 10433 margin >= 12793650292369735223/62500000000000000000000
+missing pure exponents () pairs >= 17 P+ <= 265841 margin >= 102574492165660428487354856728496881/357649987904529445125000000000000000000000
+missing pure exponents (1,) pairs >= 25 P+ <= 389621 margin >= 2075435606143446895420183188711971250343/17521153690780262673525375000000000000000000000
+missing pure exponents (2,) pairs >= 19 P+ <= 550169 margin >= 1014455990883558346974701005866153058951/89065864594799668590420656250000000000000000000
+missing pure exponents (1, 2) pairs >= 28 P+ <= 300953 margin >= 332331984778030869194334703992844168993523/4215784257487184313279911062500000000000000000000
+START es-without-three
+STATUS es-without-three 0
+modulus 5 present: True additional classes >= 28 gap >= 2482896959988112337/922334673882737115000
+modulus 5 present: False additional classes >= 57 gap >= 222288956245267776521127094172909034875951/107931705880163526777179347374115162782945000
+START es-five-groups-twelve
+STATUS es-five-groups-twelve 0
+cofactors 12 divisor-closed sets 101127 every four-group intersection below 261400000 / 1000000000
+peak_bytes 168755200
+
+# Repeat after correcting the conditional height
+kanako_before {"available": 15281426432, "swap_free": 466944, "memory_stall_10s": 0.0, "disk_free": 3096746246144}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+ef961c7e7b6e9d3ef94ad65b1212679ad67b5471178d91c39c7802215be4fabe  research/phase-eleven/erdos-selfridge/verify_mixed_fifteen.py
+START mixed_fifteen
+no-five loss <= 738582927 / 10^9
+no-five loss plus 27 high-prime tails <= 738824658 / 10^9
+arbitrary pure 3- and 5-power families: upper bound 1111721819 / 10^9
+missing 3 loss <= 757259179 / 10^9; multiples of 15 >= 10
+of these, at least 10 obey P+ <= 10^7 and m <= 10^51
+missing 9 loss <= 950602437 / 10^9; multiples of 15 >= 1
+missing 3 and 5 loss <= 694417986 / 10^9; multiples of 15 >= 67
+of these, at least 67 obey P+ <= 10^7 and m <= 10^56
+3-height <= 2 loss <= 833521902 / 10^9
+3-height <= 3, shortened branch with two depth-two nodes loss <= 999275106 / 10^9
+3-height <= 3, shortened branch with three depth-two nodes loss <= 956046741 / 10^9
+3-height <= 4, only 3 and 9 pure classes need removing loss <= 993582350 / 10^9
+STATUS mixed_fifteen 0
+31bb96f5bfd9307bb28cc6b1c3a752fc6a6cee738284dcaaac93c2c49d95b6be  research/phase-eleven/erdos-selfridge/verify_folded_by_depth.py
+START folded_by_depth
+missing pure exponents () pair budget 16 mass <= 29338597189555709227/114447996129449422440
+missing pure exponents (1,) pair budget 24 mass <= 3621268946647180693610089/14016922952624210138820300
+missing pure exponents (2,) pair budget 18 mass <= 118325034292825429675072981/456017226725374303182953760
+missing pure exponents (1, 2) pair budget 27 mass <= 1734242498636061574190146981/6745254811979494901247857700
+STATUS folded_by_depth 0
+7c6d93aa8605fec527c04fa15e54fd8febdd2b61a7e6235da364fd349bffc71c  research/phase-eleven/erdos-selfridge/verify_five_groups.py
+START five_groups
+5 groups, 10 cofactors: 5891 divisor-closed sets; 69024 partitions reach every separate group bound; all intersections < 250000000/1000000000
+STATUS five_groups 0
+peak_bytes 51757056

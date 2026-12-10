@@ -1,0 +1,9 @@
+kanako_before {"available": 15276486656, "swap_free": 430080, "memory_stall_10s": 0.0, "disk_free": 3096769318912}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+c 3462 vertices, 22306 true edges, 163462 clauses.
+c radius 1, 2443 fixed vertices, result False, {'restarts': 0, 'conflicts': 6, 'decisions': 0, 'propagations': 23854}
+c radius 2, 419 fixed vertices, result None, {'restarts': 11977, 'conflicts': 120014, 'decisions': 602714, 'propagations': 68570293}
+c radius 3, 14 fixed vertices, result None, {'restarts': 12669, 'conflicts': 260021, 'decisions': 870544, 'propagations': 141764877}
+c radius 4, 0 fixed vertices, result None, {'restarts': 46901, 'conflicts': 2400141, 'decisions': 7846511, 'propagations': 1319291463}
+s UNKNOWN
+peak_bytes 163995648

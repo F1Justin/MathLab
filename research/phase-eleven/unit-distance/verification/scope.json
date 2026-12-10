@@ -59,7 +59,7 @@
     "research/phase-eleven/unit-distance/strip-list-propagation.md": "bc03ed8e129427c1d5a9a54d7b773ab47e7b3b3fda4f54f0daf97a0fac309f2b",
     "research/phase-eleven/unit-distance/strip-core-supports.json": "31e4e2e66114d78c37df7b2cc046bb632f2eaa5426c3c3908342bcb2a4461cbf",
     "research/phase-eleven/unit-distance/verify-strip-list-propagation.py": "6225ef6e999576b1e73fc0c72614b6235bd18bb3ae660636f7de279a780fe221",
-    "research/phase-eleven/unit-distance/strip-certified-search.md": "05ca5a0c6581100755580431d19904f4b1807e4198bce4c30a205327e9c52d56",
+    "research/phase-eleven/unit-distance/strip-certified-search.md": "52080e74af77617faba02c59413f9553243d5cdad673b98581023b616d59692b",
     "research/phase-eleven/unit-distance/continue-strip-list-search.py": "204210edad7eb38605bd74638b8ff1f8c0f3bed5f0e3ad7c28676494a8f88bab",
     "research/phase-eleven/verification/prime-heights-and-closed-lists-kanako.log": "982d55536e6ff7eed3993ed11eb766775bd563cb8271f123802c9f912d8fb5fc",
     "research/phase-eleven/unit-distance/added-point-terminal-colourings.json.gz": "a9427bc764fa3d1cc7ab0373dca2363b96eff339fb87f7aa851c0ed6827d6ec8",
@@ -96,7 +96,9 @@
     "research/phase-eleven/unit-distance/verify-two-point-extensions.py": "6a3ca2a78f7247fd42c6a6730230fe43939d1b3c686af0095e86857f57019799",
     "research/phase-eleven/unit-distance/verification/closed-list-middle-from-partial.txt": "90e4eda665892cb7f6f7cdc8d3ede6c370ebc11b087e15d33567bfe4bb0cf6d0",
     "research/phase-eleven/unit-distance/verification/closed-list-cadical300-480-kanako.log": "a9fad16353b1e74f63bf6f78166adf41d40a91c9449a7e519b4d9628ee12289e",
-    "research/phase-eleven/unit-distance/verification/advanced-unit-distance-kanako.log": "1a5aff023a2dd7ea30468ceeb7752a4c492119df16524c1b4b57246aeef31c8b"
+    "research/phase-eleven/unit-distance/verification/advanced-unit-distance-kanako.log": "1a5aff023a2dd7ea30468ceeb7752a4c492119df16524c1b4b57246aeef31c8b",
+    "research/phase-eleven/unit-distance/search-strip-fixed-neighbourhoods.py": "04ffa3969e9098ab3738c276db7328c679513782e992e77c1c1e508d5a38e400",
+    "research/phase-eleven/unit-distance/verification/strip-neighbourhood-repair-kanako.log": "c02512249fec117169dbe46a7c4cc9279e698daa37e0f00c004e2926d861923e"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -323,7 +325,20 @@
           "verification/closed-list-cadical300-480-kanako.log"
         ]
       },
-      "verification_receipt": "verification/advanced-unit-distance-kanako.log"
+      "verification_receipt": "verification/advanced-unit-distance-kanako.log",
+      "neighbourhood_repair": {
+        "status": "UNKNOWN",
+        "seconds_budget": 240,
+        "conflicts": 2400141,
+        "peak_bytes": 163995648,
+        "receipt": "verification/strip-neighbourhood-repair-kanako.log",
+        "fixed_vertices_by_radius": [
+          2443,
+          419,
+          14,
+          0
+        ]
+      }
     }
   ]
 }
