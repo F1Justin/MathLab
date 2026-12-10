@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "7128ea88d0e91089a1229aafd94469f2209f6fbea227142d091f7f7e1bce9f87",
+    "research/phase-eleven/erdos-selfridge/README.md": "e909682b10ae4299f559ce38db6e5a3417fa5224fe0dbb9b184952c1ee880aa3",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -33,14 +33,16 @@
     "research/phase-eleven/erdos-selfridge/verify_divisibility.py": "e047e02c30d8ffe1779894e3a91c9ab15d25e3e12a3e24f395dea62d62a37fd4",
     "research/phase-eleven/erdos-selfridge/stronger-divisibility.md": "326969fccb808b75d4c29c84ad0f8f3dab551527445e393d6f237d2399416af1",
     "research/phase-eleven/erdos-selfridge/verify_stronger_divisibility.py": "d02a3a71f65f486ff16ed7e7e484f8a789182293528363becb057af4820c56a1",
-    "research/phase-eleven/erdos-selfridge/single-candidate.md": "b95385f2473de7b376d741afe32890cabe049208956a4783475a5098e9daf2db",
+    "research/phase-eleven/erdos-selfridge/single-candidate.md": "8bd97cbce584b3ffb54c3527279e551ca2504a6f255e9785452b816ee3a80ba6",
     "research/phase-eleven/erdos-selfridge/verify_single_candidate.py": "a14f4a55d704bc5d270dd05d583aec3d397ffff7d060e2877ae5752621a1d2c9",
     "research/phase-eleven/erdos-selfridge/last-candidate.md": "6ad57b577aecda2067d56c3517d608102ce4f623c9266703206a48fe1f17b2e2",
     "research/phase-eleven/erdos-selfridge/verify_last_candidate.py": "301e3141c0ea5c0bcd196648f68a82e33d61028f842157db15e08fca2806ed7b",
     "research/phase-eleven/erdos-selfridge/smooth-support.md": "e1bbc2caf6c8eecd67c40cf39ea8784c23eb857d879675b0395066e09ff8a1c1",
     "research/phase-eleven/erdos-selfridge/verify_smooth_support.py": "da8d72d2981205554e0509268287bcb0c295c7521c87171a6958a02e10be521b",
     "research/phase-eleven/erdos-selfridge/sibling-fibres.md": "592ad299e60d876fc1f40ddae354c2342089900c78a19d7ba71001055891ff7b",
-    "research/phase-eleven/erdos-selfridge/nine-multiples-of-five.md": "6cf353d1bdb186515b0104b0b7e0c8a3831afd37c35395af159a6d15a0da44b2"
+    "research/phase-eleven/erdos-selfridge/nine-multiples-of-five.md": "6cf353d1bdb186515b0104b0b7e0c8a3831afd37c35395af159a6d15a0da44b2",
+    "research/phase-eleven/erdos-selfridge/three-multiples-of-nine.md": "47f17e65d65b1e7e71c5620bd9da396dc35cae31d3dec2309ce9a16c1b702c11",
+    "research/phase-eleven/erdos-selfridge/verify_three_multiples_of_nine.py": "012cdcdcbdf09f4ebe17d7e3bd92155fc1b8e781055210324094e0cac926a2cc"
   },
   "subsequent_scope": [
     {
@@ -150,6 +152,17 @@
         "Dai–Li–Li–Yi, arXiv:2611.15110v1, Theorem 1.1 and Section 4.3",
         "Schroeder, Three Prime Divisors, original table and distortion certificate; Zenodo 22760638"
       ]
+    },
+    {
+      "base_commit": "fb8d06f19bc333902ec8e098e0b719567ebae8b1",
+      "scope": "Conditional equality structure and finite cofactor range when exactly three moduli are divisible by nine.",
+      "cofactor_lcm_count": 347,
+      "max_prime_support": 3,
+      "largest_cofactor_lcm": 2639,
+      "largest_multiple_of_nine": 23751,
+      "joint_equalities_cofactor_lcm_count": 197,
+      "joint_equalities_largest_cofactor_lcm": 2219,
+      "joint_equalities_largest_multiple_of_nine": 19971
     }
   ]
 }

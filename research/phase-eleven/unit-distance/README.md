@@ -10,4 +10,6 @@
 
 反射七边形局部化模的可加色数恰为八。沿单位方向复制得到每层 1154 点的精确条带，两层已证五色，三层有逐边核验的六染。[可加极值](localized-additive-eight.md) · [条带与精确转移](line-strip.md)
 
+第二分母层的最小可加色群阶也是八，已有 643 点普通恰五色而可加恰八色的有限例子。1693 点拼接在整个局部化模内添加任意一个点后仍需且只需五色。[第二层极值](second-layer-additive-minimum.md) · [逐点扩张](one-point-extension.md)
+
 [逐项结果](verification/results.jsonl) · [整数局部证书](verification/unit-distance-exact.log)

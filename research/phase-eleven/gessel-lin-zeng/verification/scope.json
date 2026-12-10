@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "e07356ec520e473cd5c658e982267e361ad86fdf43d4514225ab1523392460b1",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "73d30934e2ae95401416fd22c1c0d3dbcc663ecfbf1444d31ccbe7d8c599698e",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -47,7 +47,8 @@
     "research/phase-eleven/gessel-lin-zeng/retained-theta-log-band.md": "8546829c300f1880a653c3e0d04f8f082225a7b2ca4ab286489b07f09a0c353f",
     "research/phase-eleven/gessel-lin-zeng/retained-theta-log-constant.md": "7437d577b143640e1918ba8a79d3d22ffe6d620bbdb37638fc44222fe536d172",
     "research/phase-eleven/gessel-lin-zeng/retained-six-phase.md": "6963b36f2559815e1e2f445968a7284c4b3ceacafeef6872b473c13f399989da",
-    "research/phase-eleven/gessel-lin-zeng/verify_six_phase.py": "850e6ddcb7c26f358649c59be289b6d284298f8c9435bbafd7fe069f4cca61a5"
+    "research/phase-eleven/gessel-lin-zeng/verify_six_phase.py": "850e6ddcb7c26f358649c59be289b6d284298f8c9435bbafd7fe069f4cca61a5",
+    "research/phase-eleven/gessel-lin-zeng/retained-moving-right.md": "6384e1f340ff29f53e6e904f56acfc08dd360b8ee46437e3f393f42d372a6373"
   },
   "subsequent_scope": [
     {
@@ -96,6 +97,12 @@
       "phase_intervals": 3068,
       "phase_minimum_lower": "9356236421/2^40",
       "right_end_band": "floor(sqrt(k log k / D)) for any fixed D > pi^2"
+    },
+    {
+      "base_commit": "fb8d06f19bc333902ec8e098e0b719567ebae8b1",
+      "scope": "Every comparator gap in a fixed right half-line [-B,0) for retained counts up to six, at sufficiently large order.",
+      "uniform_transition": "V_m <= v <= sqrt((11 pi^2/10) k/log k) with v=x-log(-x)-1, for fixed m>=2",
+      "validated_by": "Independent verification of the characteristic coordinate, branch choice, contour attenuation and sign calculation."
     }
   ]
 }

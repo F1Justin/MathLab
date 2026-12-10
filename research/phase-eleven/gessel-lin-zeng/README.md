@@ -121,6 +121,8 @@ Ma–Wang 的备注 1 将 $A_{k,4}$ 的实根性归约为 $D_{3k-7}A_{k-1,4}\pre
 
 固定负实区间的交错覆盖保留一至六字母，同一比较多项式从七字母起有障碍。右端已扩展到任意 $D>\pi^2$ 的 $\lfloor\sqrt{k\log k/D}\rfloor$ 个间隙。[中段与阈值](retained-six-phase.md) · [右端对数增益](retained-theta-log-constant.md)
 
+统一转移已补齐通往原点的迁移区间。保留一至六字母时，对任意固定 $B>0$，$[-B,0)$ 内的所有相邻比较间隙在充分大阶上均严格交错。[右端整段证明](retained-moving-right.md)
+
 ## 复算
 
 用 Python 标准库运行下列命令，核验全部整数证书。

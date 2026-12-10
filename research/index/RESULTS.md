@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 476 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 483 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -3988,3 +3988,67 @@ Lambert W 共轭双奇点决定交错相位。用两个解析端区和 3068 个�
 从有限尺度的系数重数展开得到一致 Jacobi 三重积剖面。利用三重积分解给零点附近导数的相对误差，再经 Rouché 标记根序号及逐隙定号。
 
 [原文](../phase-eleven/gessel-lin-zeng/retained-theta-log-constant.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ODD-COVER-EXACTLY-THREE-NINES-347-COFACTORS
+
+若奇数互异覆盖恰有三个模数被 9 整除，则 v₃(Q)=2，三模数为 9dᵢ，三余因子的最小公倍数落在 347 个必要候选内且至多 2639，故三模数至多 23751。
+
+利用三进同胞的取等结构缩小唯一未覆盖首枝，再以 Dai 等的两枝平均损失和精确素数密度帽枚举允许的余因子最小公倍数。
+
+[原文](../phase-eleven/erdos-selfridge/three-multiples-of-nine.md)
+
+### ML-ODD-COVER-JOINT-FIVE-NINE-EQUALITY-197-COFACTORS
+
+若假设存在的奇数互异覆盖恰有三个九倍模数和九个五倍模数，则三个九倍模数的余因子最小公倍数 L 与 5 互素且有至多五个因子，有限范围只剩 197 个必要 L 候选，最大为 2219。
+
+用五倍模数取等结构和五进单类补全不等式约束 L 的 5 进指数与因子数，再精确重算候选。
+
+[原文](../phase-eleven/erdos-selfridge/three-multiples-of-nine.md)
+
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-HEPTAGON-M2-EXACT-ADDITIVE-EIGHT
+
+第二分母层 M₂ 的单位距离图最小可加色群阶恰为八。
+
+在模七的两个六维局部因子上，把 42 次单位根的条件化为两值的二次剩余符号。精确枚举 19609 个归一化角色，排除阶七，并结合已证阶六排除和三条二元角色。
+
+[原文](../phase-eleven/unit-distance/second-layer-additive-minimum.md)
+
+### ML-UNIT-643-FINITE-ORDINARY-FIVE-ADDITIVE-EIGHT
+
+补齐五色种子在原点的 210 个第二层单位邻点，得到一个 643 点、2633 边的有限诱导单位距离图。普通色数恰为五，点差生成群上的可加色数恰为八。
+
+精确重建全部单位边并核对五染，且单位方向在代数整数模中生成完整第二分母层。
+
+[原文](../phase-eleven/unit-distance/second-layer-additive-minimum.md)
+
+### ML-UNIT-1693-SEED-ALL-ONE-POINT-EXTENSIONS-FIVE
+
+1693 点已证五色拼接，在整个反射七边形局部化模 O[1/7] 内添加任意一个点后仍恰需五色。
+
+高于第三分母层的点至多有一个旧邻点。其余点由全部 294 个第三层单位步生成候选，十份精确见证覆盖每个可能新增点。
+
+[原文](../phase-eleven/unit-distance/one-point-extension.md)
+
+### ML-UNIT-3462-STRIP-MIDDLE-LIST-DECOMPOSITION
+
+三层七边形模单位条带可五染，当且仅当存在一份中层五染使左右两层对各自诱导列表均可染。任何外层不可染列表核心都诱导中层一条必要约束。
+
+两外层之间不存在单位边。按中层邻点颜色删除左右列表，逐个禁色把不可染子系统作用到中层公式。
+
+[原文](../phase-eleven/unit-distance/line-strip-search.md)
+
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-RETAINED-ONE-TO-SIX-ALL-GAPS-FIXED-RIGHT-HALF-LINE
+
+固定保留数 1≤m≤6。对任意固定 B>0，k 充分大时，Eₖ₊ₘ₋₁ 在 [−B,0) 内的每对相邻根之间，恰有 Aₖ,ₖ₋ₘ 的一个简单负根。
+
+由固定负实区间与右端对数带夹住移动尺度。对 Lambert W 双奇点使用统一钥匙孔轮廓，将各次主项的相位误差压为 o(1/v)，再以相邻 k 的导数恒等式定向穿越。
+
+[原文](../phase-eleven/gessel-lin-zeng/retained-moving-right.md)

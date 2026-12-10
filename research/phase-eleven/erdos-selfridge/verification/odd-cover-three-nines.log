@@ -1,0 +1,3 @@
+347 possible cofactor LCMs; counts by prime support: [12, 293, 42, 0]
+Cofactor LCM <= 2639. All three multiples of 9 are <= 23751.
+With exactly nine multiples of 5: 197 LCMs <= 2219; the three multiples of 9 are <= 19971.
