@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "c93baa4022133038ef4e34d6ce797622d6eb0e63a00f2a63c5df824d6e01b8dc",
+    "research/phase-eleven/erdos-selfridge/README.md": "42f5df955db8a451dc281e6772409bf99f201e8b910e8fc7c3c8ffb52bf2a805",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -202,7 +202,12 @@
     "research/phase-eleven/erdos-selfridge/verify_no45_eight_ternary_tail.cpp": "5c0dba1a6cd9e332793494dd2351e95956376ea623037e3a0d3f261f9f124b2e",
     "research/phase-eleven/erdos-selfridge/verification/no45-eight-no81-kanako.log": "e17a5b4fc8f0f5a6d92e601cdbd3a2964a6e47206f9474aa1585e22ca25a30d4",
     "research/phase-eleven/erdos-selfridge/no45-eight-group-ternary-depth.md": "2ea4663135d8788e99a6c98c7c4a8697455dfc96210cd866fa5d071b41582a77",
-    "research/phase-eleven/erdos-selfridge/verification/no45-eight-81-long-kanako.log": "26bd44ed42a0e676f11a129adc4957c7e15fd0019ef9503e641c0e00cf50b6f8"
+    "research/phase-eleven/erdos-selfridge/verification/no45-eight-81-long-kanako.log": "26bd44ed42a0e676f11a129adc4957c7e15fd0019ef9503e641c0e00cf50b6f8",
+    "research/phase-eleven/erdos-selfridge/prepare_no45_eight_243.py": "6bff3783595e5864364c79ecb3c0c2f2e7ed71d03ec3b9e80b7e338fab2a29c3",
+    "research/phase-eleven/erdos-selfridge/verify_no45_eight_ternary_fast.cpp": "9f2cfa3df8c91bee9a15d5c1710612d13c15fe8fc0c6fbdc98934525e00d95ee",
+    "research/phase-eleven/erdos-selfridge/replay_no45_eight_ternary_fast_baselines.sh": "1ba426bb53be6f7f81e26e0f79ded693cb805f8f8d200f8637f7f65c6f714bb1",
+    "research/phase-eleven/erdos-selfridge/verification/no45-eight-no243-fast-kanako.log": "640a8d0b10cc670225df2e71ce93a365c28f26606e01a7dd583df767b2ae08b0",
+    "research/phase-eleven/erdos-selfridge/verification/no45-eight-ternary-fast-baselines-kanako.log": "e6f807df189a3ecec88f3584e2045417919edbc21cf41166260e7b157cd8b092"
   },
   "subsequent_scope": [
     {
@@ -634,6 +639,13 @@
       "claim": "At the no-multiple-of-45 eight-group boundary, the effective modulus 81 has to be in the live ternary branch with moduli 9 and 27 and away from the modulus 15 class.",
       "verification": "Thirteen residual type triples exhausted at 306,603 representatives per triple, using exact branch-mass interpolation and the shared integer verifier. Guarded Kanako exit 0.",
       "status": "proved"
+    },
+    {
+      "base_commit": "b8e89bedd677bb754c40793a1074a2952b6f1c72",
+      "claim": "If the effective modulus 243 class is missing at the eight-group boundary, genuine moduli 25 and 75 occupy the same ordinary quinary root digit, distinct second digits, and modulus 75 lies in the long ternary branch. Five group triples survive.",
+      "verification": "Fifteen candidate type triples covered by an exact verifier. Five had feasible necessary envelopes all in one pure-root template. A two-case baseline cross-replay of each first template exited zero.",
+      "status": "proved-necessary-structure",
+      "open": "Five relaxations remain compatible, including (4,1,3), (4,2,2), (5,0,3), (5,1,2), and (5,2,1)."
     }
   ]
 }

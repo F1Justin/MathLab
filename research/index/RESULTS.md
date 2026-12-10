@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 790 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 791 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6603,3 +6603,13 @@ Exactly 14,718,023 of the 14,718,025 unordered pairs of distinct sites in the hi
 induced-colour-support-intersections-and-direct-pair-enumeration
 
 [原文](../phase-eleven/unit-distance/five-induced-cover-pair-frontier.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ERDOS-SELFRIDGE-NO45-EIGHT-NO243-ROOT-STRUCTURE
+
+Without an effective modulus 243, a hypothetical distinct odd cover avoiding multiples of 45 and having eight folded groups requires genuine modulus 25 and 75 classes with the same ordinary base-five root digit and different second digits, modulus 75 in the long ternary branch, and one of five specified group triples.
+
+exact-root-relaxation-exhaustion-with-conditional-reserve
+
+[原文](../phase-eleven/erdos-selfridge/no45-eight-group-missing-243.md)
