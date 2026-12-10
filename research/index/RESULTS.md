@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 792 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 793 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6623,3 +6623,13 @@ Every compact interior deletion-ratio interval has a common fixed left half-line
 uniform-three-variable-saddle-and-adjacent-phase-count
 
 [原文](../phase-eleven/gessel-lin-zeng/interior-deletion-left-half-interval.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNITDIST-HIGH-CONTACT-66-COVERS-ALL-PAIRS
+
+There exist 66 true five-coloured induced subgraphs of the 7,119-vertex geometric pool such that every one of the 14,718,025 pairs of high-contact positions occurs together in at least one witness that also contains the 1,693-vertex seed.
+
+exact-geometry-induced-colour-witnesses-and-complete-pair-check
+
+[原文](../phase-eleven/unit-distance/five-shortest-cover.md)

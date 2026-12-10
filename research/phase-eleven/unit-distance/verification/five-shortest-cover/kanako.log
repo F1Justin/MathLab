@@ -1,0 +1,96 @@
+kanako
+guard_before not-found inactive
+9c26b53866298b46f3c79d0ff560a23cd6ad02ab766fa90d29c8f6eb42890221  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-shortest-cover.eQG0HQWG/research/phase-eleven/unit-distance/search-five-shortest-cover.py
+73e3501b019c2b8503dcea55a15a4242eb13fa224cde95b609d9cf45a8ab870d  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-shortest-cover.eQG0HQWG/research/phase-eleven/unit-distance/verify-five-shortest-cover.py
+d68e6b12c6fe09f87161484e5b065606c21a0f9c5e668932798677a9c7d2f733  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-induced-cover-pilot.jj14ZI8u/result/true-coloured-coverings.json.gz
+31fdb281142b0a1f311b034ff3e635f60b8f1108ba63ffdabdb3048fdf986132  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/prime-heights-and-closed-lists/drat-trim
+kanako_before {"available": 14295453696, "swap_free": 221184, "memory_stall_10s": 0.0, "disk_free": 3094542966784}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"bound": 2, "kind": "CANDIDATE", "method": "exact_pair_scan", "query": 1, "sites": [14, 250]}
+{"k": 5, "cnf_sha256": "b28831f15966f434291e3ac84af58100d5d4a434e9e7f10daa20e99ff0a8265f", "starting_conflicts": 0}
+{"bound": 2, "ordinary_five": "SAT_VERIFIED", "query": 1}
+{"bound": 2, "kind": "CANDIDATE", "method": "exact_pair_scan", "query": 2, "sites": [96, 402]}
+{"k": 5, "cnf_sha256": "111dc252fb91f4f4e0476d8b6abd6e2ce5fc882b1bbf6c81bd1ee87bbe1c0696", "starting_conflicts": 0}
+{"bound": 2, "ordinary_five": "SAT_VERIFIED", "query": 2}
+{"bound": 2, "kind": "PAIR_CLOSED", "method": "exact_pair_scan", "query": 3}
+{"bound": 3, "kind": "CANDIDATE", "method": "low_support", "query": 4, "sites": [1, 2, 30]}
+{"k": 5, "cnf_sha256": "413ad79e63cc2b341be7982a7ac9baed99d5e8ea3d0ed7aa3d91aeddfe7fec49", "starting_conflicts": 0}
+{"bound": 3, "ordinary_five": "SAT_VERIFIED", "query": 4}
+{"bound": 3, "kind": "CANDIDATE", "method": "low_support", "query": 5, "sites": [0, 4, 6]}
+{"k": 5, "cnf_sha256": "496cca265521085581c1201d5c732d98d761a6b265e544c545114ac80ee6c1e2", "starting_conflicts": 0}
+{"bound": 3, "ordinary_five": "SAT_VERIFIED", "query": 5}
+{"bound": 3, "kind": "CANDIDATE", "method": "low_support", "query": 6, "sites": [0, 3, 105]}
+{"k": 5, "cnf_sha256": "5300c2c508180f5cf8139a524c125f7eae234b5e8d326e482374bc4b00d14e5c", "starting_conflicts": 0}
+{"bound": 3, "ordinary_five": "SAT_VERIFIED", "query": 6}
+{"bound": 3, "kind": "CANDIDATE", "method": "low_support", "query": 7, "sites": [0, 11, 64]}
+{"k": 5, "cnf_sha256": "43d4d05e7537e73b50871cd0d32f15ef63d6d527cc2e2628a6b0926a1d5a5cc9", "starting_conflicts": 0}
+{"bound": 3, "ordinary_five": "SAT_VERIFIED", "query": 7}
+{"bound": 3, "kind": "CANDIDATE", "method": "low_support", "query": 8, "sites": [0, 11, 30]}
+{"k": 5, "cnf_sha256": "335ee5a78b7949f5daadc05e46b0ebf8c8441c49f5c501c85f0916f09d98e734", "starting_conflicts": 0}
+{"bound": 3, "ordinary_five": "SAT_VERIFIED", "query": 8}
+{"bound": 3, "kind": "CANDIDATE", "method": "low_support", "query": 9, "sites": [3, 79, 105]}
+{"k": 5, "cnf_sha256": "fd18b225bdd7364762ad134c722c260f22bf92d992629d829e0f061f1e30697b", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 1, "conflicts": 68, "decisions": 1856, "propagations": 69111}, "solver_answer": true}
+{"bound": 3, "ordinary_five": "SAT_VERIFIED", "query": 9}
+{"bound": 3, "kind": "CANDIDATE", "method": "low_support", "query": 10, "sites": [1, 6, 22]}
+{"k": 5, "cnf_sha256": "75c258c1818f75c09725d0a2400ea2dc32cc160d18ba38e0044f62d3e83a127f", "starting_conflicts": 0}
+{"bound": 3, "ordinary_five": "SAT_VERIFIED", "query": 10}
+{"bound": 3, "kind": "CANDIDATE", "method": "low_support", "query": 11, "sites": [0, 10, 105]}
+{"k": 5, "cnf_sha256": "747c2d968b59d80ae747b958f11dd3facb25070035c12d61b0060440844189f6", "starting_conflicts": 0}
+{"bound": 3, "ordinary_five": "SAT_VERIFIED", "query": 11}
+{"bound": 4, "kind": "CANDIDATE", "method": "low_support", "query": 12, "sites": [0, 82, 167]}
+{"k": 5, "cnf_sha256": "e12c19157d81b967300825b5313fb10a3a130947c79f241759bd6a2176396b0c", "starting_conflicts": 0}
+{"bound": 4, "ordinary_five": "SAT_VERIFIED", "query": 12}
+{"bound": 4, "kind": "CANDIDATE", "method": "low_support", "query": 13, "sites": [2, 6, 30]}
+{"k": 5, "cnf_sha256": "82b9726ffa16f884c53a02b9dc0b9a649fdcce27a60eb7da0929e7ade8941bc9", "starting_conflicts": 0}
+{"bound": 4, "ordinary_five": "SAT_VERIFIED", "query": 13}
+{"bound": 4, "kind": "CANDIDATE", "method": "low_support", "query": 14, "sites": [5, 12, 94]}
+{"k": 5, "cnf_sha256": "1d137095624a67c42e158df185bb27cd596a486c89053eb921a73a50ae803c4d", "starting_conflicts": 0}
+{"bound": 4, "ordinary_five": "SAT_VERIFIED", "query": 14}
+{"bound": 4, "kind": "CANDIDATE", "method": "low_support", "query": 15, "sites": [0, 11, 105]}
+{"k": 5, "cnf_sha256": "00841fa25b6913ffbf160b81bb91ab3855fbaf7d72c1cc5888bba54151e93bc1", "starting_conflicts": 0}
+{"bound": 4, "ordinary_five": "SAT_VERIFIED", "query": 15}
+{"bound": 4, "kind": "CANDIDATE", "method": "low_support", "query": 16, "sites": [1, 2, 167]}
+{"k": 5, "cnf_sha256": "0a96d30889f26d580df8d789d276df78b0cd0d938d1882427453d4131464fb07", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 2, "conflicts": 64, "decisions": 2355, "propagations": 57282}, "solver_answer": true}
+{"bound": 4, "ordinary_five": "SAT_VERIFIED", "query": 16}
+{"bound": 4, "kind": "CANDIDATE", "method": "low_support", "query": 17, "sites": [4, 6, 41]}
+{"k": 5, "cnf_sha256": "5ec504d5df47a0568861704fb13a7f6caf4c136b0b0d9de8b77c6e296c1f0fc1", "starting_conflicts": 0}
+{"bound": 4, "ordinary_five": "SAT_VERIFIED", "query": 17}
+{"bound": 4, "kind": "CANDIDATE", "method": "low_support", "query": 18, "sites": [1, 14, 79]}
+{"k": 5, "cnf_sha256": "26ae750eafc5afd17093421065c3ed3c5f9fba3f7962ea90cb0d5dfd9cd4548f", "starting_conflicts": 0}
+{"bound": 4, "ordinary_five": "SAT_VERIFIED", "query": 18}
+{"bound": 4, "kind": "CANDIDATE", "method": "low_support", "query": 19, "sites": [5, 79, 105]}
+{"k": 5, "cnf_sha256": "a6098930cc97c0785ad7e68aae0a790202ffc46dddf65d1b85dc8e87deb1632e", "starting_conflicts": 0}
+{"bound": 4, "ordinary_five": "SAT_VERIFIED", "query": 19}
+{"bound": 5, "kind": "CANDIDATE", "method": "low_support", "query": 20, "sites": [2, 6, 46]}
+{"k": 5, "cnf_sha256": "3e8ede1c4efdcfc7718cf4a03008bcc1f215a162d089e8c525e3e63b6589c8de", "starting_conflicts": 0}
+{"bound": 5, "ordinary_five": "SAT_VERIFIED", "query": 20}
+{"bound": 5, "kind": "CANDIDATE", "method": "low_support", "query": 21, "sites": [0, 14, 143]}
+{"k": 5, "cnf_sha256": "d7e23e0d20edb6a3146faa55e76916e743eeb7543ec835d8c070073a16c84fa8", "starting_conflicts": 0}
+{"bound": 5, "ordinary_five": "SAT_VERIFIED", "query": 21}
+{"bound": 5, "kind": "CANDIDATE", "method": "low_support", "query": 22, "sites": [1, 43, 219]}
+{"k": 5, "cnf_sha256": "c31dfcf42d800faccfc1f145600c108fbcfd3363acc0144dd709f21abbccd6a4", "starting_conflicts": 0}
+{"bound": 5, "ordinary_five": "SAT_VERIFIED", "query": 22}
+{"bound": 5, "kind": "CANDIDATE", "method": "low_support", "query": 23, "sites": [6, 46, 84]}
+{"k": 5, "cnf_sha256": "a40e84d7b7dcb37a27e5983894eb2b1c51c9c2cdc173a2bca41401d57ced1029", "starting_conflicts": 0}
+{"bound": 5, "ordinary_five": "SAT_VERIFIED", "query": 23}
+{"bound": 5, "kind": "CANDIDATE", "method": "low_support", "query": 24, "sites": [6, 16, 94]}
+{"k": 5, "cnf_sha256": "dc0f9440ddd7ec0538097dd8580a23e175f6296c46420d97230bc559b7676767", "starting_conflicts": 0}
+{"bound": 5, "ordinary_five": "SAT_VERIFIED", "query": 24}
+{"bound": 5, "kind": "CANDIDATE", "method": "low_support", "query": 25, "sites": [0, 30, 185]}
+{"k": 5, "cnf_sha256": "8ca7ed1d65fb8117b5ee0b9f0d3a885b787703baad7e83b94afed8d2cbf67942", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 0, "conflicts": 0, "decisions": 1240, "propagations": 24941}, "solver_answer": true}
+{"bound": 5, "ordinary_five": "SAT_VERIFIED", "query": 25}
+{"bound": 5, "kind": "CANDIDATE", "method": "low_support", "query": 26, "sites": [1, 26, 82]}
+{"k": 5, "cnf_sha256": "1f628ba0e824597406434aef95b145296d761050289b731fc9761340a17ae99b", "starting_conflicts": 0}
+{"bound": 5, "ordinary_five": "SAT_VERIFIED", "query": 26}
+{"bound": 5, "kind": "CANDIDATE", "method": "low_support", "query": 27, "sites": [3, 11, 84]}
+{"k": 5, "cnf_sha256": "42a5a54b524d6559050c2f6cf5b6ccbeddf2164236319ccf66ab455ba44afee8", "starting_conflicts": 0}
+{"bound": 5, "ordinary_five": "SAT_VERIFIED", "query": 27}
+{"actual_tests": {"SAT_VERIFIED": 26}, "coverings": 90, "queries": 27, "stages": {"2": "PAIR_CLOSED", "3": "QUERY_LIMIT", "4": "QUERY_LIMIT", "5": "QUERY_LIMIT"}, "status": "BOUNDED_SEARCH_FINISHED"}
+search_exit 0
+{"candidates": {"001": {"augmented_covering_index": 64, "chromatic_six": false, "edges": 10200, "order": 1695, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [14, 250]}, "002": {"augmented_covering_index": 65, "chromatic_six": false, "edges": 10198, "order": 1695, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [96, 402]}, "004": {"augmented_covering_index": 66, "chromatic_six": false, "edges": 10216, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [1, 2, 30]}, "005": {"augmented_covering_index": 67, "chromatic_six": false, "edges": 10218, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [0, 4, 6]}, "006": {"augmented_covering_index": 68, "chromatic_six": false, "edges": 10216, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [0, 3, 105]}, "007": {"augmented_covering_index": 69, "chromatic_six": false, "edges": 10215, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [0, 11, 64]}, "008": {"augmented_covering_index": 70, "chromatic_six": false, "edges": 10216, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [0, 11, 30]}, "009": {"augmented_covering_index": 71, "chromatic_six": false, "edges": 10211, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [3, 79, 105]}, "010": {"augmented_covering_index": 72, "chromatic_six": false, "edges": 10215, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [1, 6, 22]}, "011": {"augmented_covering_index": 73, "chromatic_six": false, "edges": 10215, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [0, 10, 105]}, "012": {"augmented_covering_index": 74, "chromatic_six": false, "edges": 10213, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [0, 82, 167]}, "013": {"augmented_covering_index": 75, "chromatic_six": false, "edges": 10215, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [2, 6, 30]}, "014": {"augmented_covering_index": 76, "chromatic_six": false, "edges": 10212, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [5, 12, 94]}, "015": {"augmented_covering_index": 77, "chromatic_six": false, "edges": 10215, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [0, 11, 105]}, "016": {"augmented_covering_index": 78, "chromatic_six": false, "edges": 10214, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [1, 2, 167]}, "017": {"augmented_covering_index": 79, "chromatic_six": false, "edges": 10213, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [4, 6, 41]}, "018": {"augmented_covering_index": 80, "chromatic_six": false, "edges": 10213, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [1, 14, 79]}, "019": {"augmented_covering_index": 81, "chromatic_six": false, "edges": 10211, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [5, 79, 105]}, "020": {"augmented_covering_index": 82, "chromatic_six": false, "edges": 10214, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [2, 6, 46]}, "021": {"augmented_covering_index": 83, "chromatic_six": false, "edges": 10214, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [0, 14, 143]}, "022": {"augmented_covering_index": 84, "chromatic_six": false, "edges": 10211, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [1, 43, 219]}, "023": {"augmented_covering_index": 85, "chromatic_six": false, "edges": 10211, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [6, 46, 84]}, "024": {"augmented_covering_index": 86, "chromatic_six": false, "edges": 10212, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [6, 16, 94]}, "025": {"augmented_covering_index": 87, "chromatic_six": false, "edges": 10214, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [0, 30, 185]}, "026": {"augmented_covering_index": 88, "chromatic_six": false, "edges": 10213, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [1, 26, 82]}, "027": {"augmented_covering_index": 89, "chromatic_six": false, "edges": 10212, "order": 1696, "ordinary": {"5": "SAT_VERIFIED"}, "sites": [3, 11, 84]}}, "checked_coverings": 90, "checked_through_size": 2, "edges": 55498, "five_point_closure": false, "queries": {"001": {"bound": 2, "cover_count": 64, "representatives": 1925, "selection": "CANDIDATE"}, "002": {"bound": 2, "cover_count": 65, "representatives": 1944, "selection": "CANDIDATE"}, "003": {"bound": 2, "cover_count": 66, "representatives": 1974, "selection": "PAIR_CLOSED_VERIFIED"}, "004": {"bound": 3, "cover_count": 66, "representatives": 1974, "selection": "CANDIDATE"}, "005": {"bound": 3, "cover_count": 67, "representatives": 2016, "selection": "CANDIDATE"}, "006": {"bound": 3, "cover_count": 68, "representatives": 2028, "selection": "CANDIDATE"}, "007": {"bound": 3, "cover_count": 69, "representatives": 2071, "selection": "CANDIDATE"}, "008": {"bound": 3, "cover_count": 70, "representatives": 2089, "selection": "CANDIDATE"}, "009": {"bound": 3, "cover_count": 71, "representatives": 2116, "selection": "CANDIDATE"}, "010": {"bound": 3, "cover_count": 72, "representatives": 2162, "selection": "CANDIDATE"}, "011": {"bound": 3, "cover_count": 73, "representatives": 2189, "selection": "CANDIDATE"}, "012": {"bound": 4, "cover_count": 74, "representatives": 2211, "selection": "CANDIDATE"}, "013": {"bound": 4, "cover_count": 75, "representatives": 2227, "selection": "CANDIDATE"}, "014": {"bound": 4, "cover_count": 76, "representatives": 2251, "selection": "CANDIDATE"}, "015": {"bound": 4, "cover_count": 77, "representatives": 2278, "selection": "CANDIDATE"}, "016": {"bound": 4, "cover_count": 78, "representatives": 2292, "selection": "CANDIDATE"}, "017": {"bound": 4, "cover_count": 79, "representatives": 2315, "selection": "CANDIDATE"}, "018": {"bound": 4, "cover_count": 80, "representatives": 2325, "selection": "CANDIDATE"}, "019": {"bound": 4, "cover_count": 81, "representatives": 2357, "selection": "CANDIDATE"}, "020": {"bound": 5, "cover_count": 82, "representatives": 2372, "selection": "CANDIDATE"}, "021": {"bound": 5, "cover_count": 83, "representatives": 2395, "selection": "CANDIDATE"}, "022": {"bound": 5, "cover_count": 84, "representatives": 2418, "selection": "CANDIDATE"}, "023": {"bound": 5, "cover_count": 85, "representatives": 2433, "selection": "CANDIDATE"}, "024": {"bound": 5, "cover_count": 86, "representatives": 2456, "selection": "CANDIDATE"}, "025": {"bound": 5, "cover_count": 87, "representatives": 2479, "selection": "CANDIDATE"}, "026": {"bound": 5, "cover_count": 88, "representatives": 2508, "selection": "CANDIDATE"}, "027": {"bound": 5, "cover_count": 89, "representatives": 2536, "selection": "CANDIDATE"}}, "site_count": 5426, "whole_pool_five": false}
+replay_exit 0
+peak_bytes 276086784
+guard_exit 0

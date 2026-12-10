@@ -1,0 +1,1 @@
+{"actual_tests": {"SAT_VERIFIED": 26}, "coverings": 90, "queries": 27, "stages": {"2": "PAIR_CLOSED", "3": "QUERY_LIMIT", "4": "QUERY_LIMIT", "5": "QUERY_LIMIT"}, "status": "BOUNDED_SEARCH_FINISHED"}
