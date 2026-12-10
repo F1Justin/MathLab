@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 744 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 745 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6149,3 +6149,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 二核小图分类、两条三边路的端点排除和精确有理坐标。
 
 [原文](../phase-eleven/unit-distance/bipartite-two-list-attachments.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNITDIST-ODD-INERT-LOCAL-NORM-ROTATION-SPECTRUM
+
+奇剩余域未分歧二次扩张的局部范数一谱在导子一为显式归一负 Kloosterman 和，导子 m≥2 时绝对值至多 2/[(q+1)q^(floor(m/2)−1)]；在显式 CM 数域族的有限地方混合部分，统一下界可趋零。
+
+迹-范数计数、同余层正交性、局部范数方程与弱逼近。
+
+[原文](../phase-eleven/unit-distance/local-norm-rotation-spectrum.md)

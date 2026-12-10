@@ -316,7 +316,8 @@
     "research/phase-eleven/unit-distance/continue-dense-seed-relaxation.py": "7b43f3e11112226fbb604ba02e603124f6943ed89901a4045c55a5d247db179f",
     "research/phase-eleven/unit-distance/verification/dense-seed-relaxation-4437/dense-relaxation-kanako.log": "60b120ca7d51d41cebef2ca5104055a36c92f6e57a49e52b22099d63b425d4b2",
     "research/phase-eleven/unit-distance/verification/dense-seed-relaxation-4437/search-result.json": "f20ff6dffdbc1a636eb80fea7f0f4869cc3a24be2284de88480fcbd6da32dedd",
-    "research/phase-eleven/unit-distance/bipartite-two-list-attachments.md": "94a0e71922bbf6a844a687b50042c8ef15401f023fc08a8eba3f7553f161c973"
+    "research/phase-eleven/unit-distance/bipartite-two-list-attachments.md": "94a0e71922bbf6a844a687b50042c8ef15401f023fc08a8eba3f7553f161c973",
+    "research/phase-eleven/unit-distance/local-norm-rotation-spectrum.md": "8b8469a699111e73174913f32768b79642d9c65bd3ed5f021a010f80fdd5d917"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -914,6 +915,11 @@
       "base_commit": "d87c603dc98590c8ef02a3ddcacb4eff6413bf44",
       "decision": "固定底染下二分附件的锐利上限为五；精确刻画六点失败名单。",
       "proof_status": "二核与有限路径名单分析，明确有理单位距离取等例。"
+    },
+    {
+      "base_commit": "27bb0435b54772f668cdcc805e9a5a0eea9d5ca2",
+      "decision": "局部奇未分歧谱界与限定谱支撑的转移成立。",
+      "proof_status": "单位范数同余群、Weyl/Weil 有限 Kloosterman 界及弱逼近。"
     }
   ]
 }
