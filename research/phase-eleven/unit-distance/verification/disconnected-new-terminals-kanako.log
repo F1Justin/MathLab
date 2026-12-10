@@ -1,0 +1,15 @@
+kanako_before {"available": 14854721536, "swap_free": 12288, "memory_stall_10s": 0.0, "disk_free": 3095656132608}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Checking old-independent.
+old-independent checked in 5.71s.
+Checking new-independent.
+new-independent checked in 6.22s.
+Checking old-isolated.
+old-isolated checked in 6.91s.
+Checking old-attached.
+old-attached checked in 7.34s.
+Checking new-attached.
+new-attached checked in 9.94s.
+{"bank": 984, "gaps": {}, "tests": {"new-attached": 260718, "new-independent-terminal-pairs": 8984, "old-attached-terminal-edge-choices": 48764, "old-independent-terminal-pairs": 2932, "old-isolated-terminal-pairs": 2932}}
+Exact check took 9.94 seconds.
+peak_bytes 249655296

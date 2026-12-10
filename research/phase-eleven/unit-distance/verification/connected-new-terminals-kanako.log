@@ -1,0 +1,11 @@
+kanako_before {"available": 14867722240, "swap_free": 12288, "memory_stall_10s": 0.0, "disk_free": 3095655575552}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Checking terminal-center.
+terminal-center checked in 3.48s.
+Checking terminal-leaf.
+terminal-leaf checked in 5.98s.
+Checking terminal-triangle.
+terminal-triangle checked in 6.50s.
+{"bank": 984, "gaps": {}, "tests": {"terminal-center": 95652, "terminal-leaf": 514147, "terminal-triangle": 19149}}
+Exact check took 6.50 seconds.
+peak_bytes 712138752

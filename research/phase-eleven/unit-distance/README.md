@@ -63,3 +63,5 @@
 在任意至多三点局部化扩张中，所有相距二的两个旧端点都可同色，也可异色。984 份底模的无求解器全量回放为零缺口。任意单点扩张中的 \(\sqrt3\) 端点也都有同色与异色见证。 [三点完整定理](three-old-terminals-complete.md) · [根号三单点定理](sqrt-three-directions.md)
 
 长度二的两个终端和它们的中点均为新增点时，两种端点关系都能实现。度数归约后的 31503 条路径全部由经过逐边核验的底图五染覆盖。 [证明](new-terminal-midpoints.md) · [复算](verification/new-terminal-midpoints-kanako.log)
+
+1693 点底图的任意至多三点局部化模扩张中，每个相距 2 的点对在普通五染中均可同色、也可异色。新增终端的九类剩余几何位置至此闭合。在这个底图及局部化模中，长度二强制组件至少需要四个新增点。 [全三点定理](three-point-terminal-closure.md) · [断开核验](verification/disconnected-new-terminals-kanako.log) · [连通核验](verification/connected-new-terminals-kanako.log)

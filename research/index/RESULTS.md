@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 662 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 663 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5357,3 +5357,13 @@ In the same setting, if the (11,1) folded group is absent, moduli 63, 175 and 52
 证明稿
 
 [原文](../phase-eleven/erdos-selfridge/no45-five-group-forced-mixed-labels.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UD-THREE-POINT-LENGTH-TWO-ALL-TERMINALS
+
+In every O[1/7] extension of the 1693-vertex seed by at most three points, every pair at distance two admits both ordinary five-colour terminal relations. Thus any forced distance-two relation in this seed extension family requires at least four new points.
+
+证明稿
+
+[原文](../phase-eleven/unit-distance/three-point-terminal-closure.md)
