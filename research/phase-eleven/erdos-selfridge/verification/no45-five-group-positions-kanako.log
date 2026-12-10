@@ -1,0 +1,13 @@
+/data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/advanced-fibre-and-cover/G449.k21
+/data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/advanced-fibre-and-cover/connected-augmented.json
+/data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/advanced-fibre-and-cover/research/phase-eleven/unit-distance/verify-reduced-terminal-distances.py
+/data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/prime-heights-and-closed-lists/G449.k21
+/data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/prime-heights-and-closed-lists/drat-trim
+/data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/strip-structure-reviewed/G449.k21
+502f9568458fbc86be11c98676c52f5a1773ee54343b485a12c42b9acee0d69f  verify_no45_five_groups_ternary.py
+kanako_before {"available": 14870011904, "swap_free": 65536, "memory_stall_10s": 0.0, "disk_free": 3095915257856}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+five first-digit groups: exact repair bounds 486357/1704794, 1343141/4761666
+one deeper group: exact repair bounds 4645/15834, 1415/4914
+two deeper groups: exact repair bounds 15265/54054
+peak_bytes 14696448

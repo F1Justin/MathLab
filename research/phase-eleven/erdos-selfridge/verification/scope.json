@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "b0992e3c7d18431e3faf443f84e02664b033326baedcdf0c99a3ea13d195bb94",
+    "research/phase-eleven/erdos-selfridge/README.md": "f8df667c43685b9428b001762bf74b315173f80502f85efd9a9dcc73ec0e8423",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -118,7 +118,10 @@
     "research/phase-eleven/erdos-selfridge/verification/folded-pure-three-shape-kanako.log": "1a06b5c3b32fa493e4b2d188d733d9b0d89d7f39db8b49b2908b8ae647b2a41c",
     "research/phase-eleven/erdos-selfridge/verification/no45-root-positions-kanako.log": "2c718751abdcfe81797a97e785ef4bbdac848e088e95a0a04939d110c685fa1f",
     "research/phase-eleven/erdos-selfridge/verification/no45-split-ternary-kanako.log": "6364af6d2e7cdf4d583369fc84d405d0a58c83640b2c999187d5ac299655b331",
-    "research/phase-eleven/erdos-selfridge/verification/no45-four-groups-kanako.log": "823e88d314e1bf2eeafeefd01faeb4a08413dea323f2fcc0ef2b67fbbbc8bf7a"
+    "research/phase-eleven/erdos-selfridge/verification/no45-four-groups-kanako.log": "823e88d314e1bf2eeafeefd01faeb4a08413dea323f2fcc0ef2b67fbbbc8bf7a",
+    "research/phase-eleven/erdos-selfridge/no45-five-group-positions.md": "206eb201317dda1fa57e054bd6ef5a26a06640975a06f7cee90c3346329526b5",
+    "research/phase-eleven/erdos-selfridge/verify_no45_five_groups_ternary.py": "502f9568458fbc86be11c98676c52f5a1773ee54343b485a12c42b9acee0d69f",
+    "research/phase-eleven/erdos-selfridge/verification/no45-five-group-positions-kanako.log": "3ac456082257c7c1433ee21c9cceb9068e76099029d30fdccab09508c1549e08"
   },
   "subsequent_scope": [
     {
@@ -388,6 +391,11 @@
       "base_commit": "37a735090f76729b6181430fbf79f49c191b58f1",
       "coverage": "无四十五倍模数的奇数互异覆盖至少有五个具备两个以上标签的 (3^j d, 5^j d, 3·5^j d) 组，d 的素因子不超过 10^7；给出纯三幂缺失时的必要门槛",
       "kanako_receipt": "research/phase-eleven/erdos-selfridge/verification/no45-four-groups-kanako.log"
+    },
+    {
+      "base_commit": "3d2dd857d81d1b36eee781b047c974c331db5e0c",
+      "coverage": "无四十五倍数的奇数互异覆盖仅有五个折叠组时，七个模数的出现及其三进五进首位位置",
+      "kanako_receipt": "research/phase-eleven/erdos-selfridge/verification/no45-five-group-positions-kanako.log"
     }
   ]
 }

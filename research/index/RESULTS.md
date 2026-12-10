@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 633 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 634 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5091,3 +5091,13 @@ Vizing's inequality holds for all G with gamma(G)=4 against every connected cubi
 证明稿
 
 [原文](../phase-eleven/vizing/tight-neighborhood-projection.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-FIVE-GROUPS-FORCED-ROOT-POSITIONS
+
+A distinct odd cover with no modulus divisible by 45 and exactly five folded groups uses the seven moduli 3, 5, 9, 15, 21, 27, 35. The classes modulo 3, 9, 27 are pairwise disjoint, 9 and 27 lie in the same live ternary branch, and the five-adic first digits of 5 and 15 differ and exclude the digit of 35.
+
+证明稿与精确证书
+
+[原文](../phase-eleven/erdos-selfridge/no45-five-group-positions.md)
