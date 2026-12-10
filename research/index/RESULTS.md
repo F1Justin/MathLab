@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 732 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 733 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6027,3 +6027,13 @@ A narrow explicit first-node Bessel interval, positive exact angular coefficient
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-five-six-node-signs.md)
 
 ## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UD-1693-FIVE-DISCONNECTED-TWO-OLD-CLOSURE
+
+For the exact 1693-vertex seed, a planar extension by at most five vertices has chromatic number five whenever its induced new graph is disconnected and some added point has at most two seed neighbours.
+
+Minimum-degree and module reduction followed by an exact census of 111306 four-point components and verified five-colour support against all 2744 possible isolated blockers.
+
+[原文](../phase-eleven/unit-distance/five-point-disconnected-two-old-closure.md)

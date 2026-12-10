@@ -1,0 +1,9 @@
+kanako
+guard_before not-found inactive
+a050235004b6b4a9e5e13365e5bde9ba27bd5d26bedcbd0842c3e3b1d18d7493  verify-five-two-old-isolate.py
+b938a5ef01f732878aaa41922fddd80f86a30735c6f61ff867c33a67c58b384c  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/advanced-next-attachments/paired-circle/exterior-colouring-source/research/phase-eleven/unit-distance/new-terminal-frontier.py
+kanako_before {"available": 14812499968, "swap_free": 241664, "memory_stall_10s": 0.0, "disk_free": 3095079358464}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"bank": 984, "complete": true, "counts": {"leaf_edges_0": 73289, "leaf_edges_1": 37932, "leaf_edges_2": 85}, "failures": 0}
+peak_bytes 190353408
+guard_exit 0

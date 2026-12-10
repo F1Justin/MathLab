@@ -295,7 +295,11 @@
     "research/phase-eleven/unit-distance/grow-five-independent-lazy.py": "b155ab82e2266c2320661f6dc65d2e7a4b6b5ad763eb80fbecc94d92639760ca",
     "research/phase-eleven/unit-distance/verification/independent-five-lazy-kanako.log": "575851678d6ea608aa6f222b0f267ef7c1aee5a268bc03e34c0b4285af2ad37e",
     "research/phase-eleven/unit-distance/verification/independent-five-lazy-result.json": "e78e3d22130fcf82144d874e371e1a9b88bbc3ab32df3048437b91516d8552c4",
-    "research/phase-eleven/unit-distance/verification/independent-five-lazy-clauses.json.gz": "9c54f96427f2be9bf9f803b2ad32167fef7d9d34716ca0f9a73fa5baa9aa9810"
+    "research/phase-eleven/unit-distance/verification/independent-five-lazy-clauses.json.gz": "9c54f96427f2be9bf9f803b2ad32167fef7d9d34716ca0f9a73fa5baa9aa9810",
+    "research/phase-eleven/unit-distance/five-point-disconnected-two-old-closure.md": "9f1a642274f87419a5b7d2e68f978ddc4ff690648b399e96580bf788b69a159f",
+    "research/phase-eleven/unit-distance/planar-exterior/verify-five-two-old-isolate.py": "a050235004b6b4a9e5e13365e5bde9ba27bd5d26bedcbd0842c3e3b1d18d7493",
+    "research/phase-eleven/unit-distance/verification/five-two-old-isolate-kanako.log": "5002e896fc3c696b4411933c36b9e8b327a6503bdc0168c64d51df766d0afecb",
+    "research/phase-eleven/unit-distance/verification/five-two-old-isolate.json": "cdebee2d07b7532da644efdabb722fba6ed0e25d54a881f4efd87586ac2a2034"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -863,6 +867,13 @@
       "active_rows": 108,
       "eligible_sites": 2744,
       "receipt": "research/phase-eleven/unit-distance/verification/independent-five-lazy-kanako.log"
+    },
+    {
+      "base_commit": "327bb1b78dafe6d14cd9c09a217e27fb568790e5",
+      "scope": "All planar extensions of the 1693-point seed by at most five vertices whose induced new graph is disconnected and some added vertex has at most two seed neighbours.",
+      "four_point_components": 111306,
+      "qualified_isolates": 2744,
+      "receipt": "research/phase-eleven/unit-distance/verification/five-two-old-isolate-kanako.log"
     }
   ]
 }
