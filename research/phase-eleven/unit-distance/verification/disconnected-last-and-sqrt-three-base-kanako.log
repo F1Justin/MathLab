@@ -1,0 +1,10 @@
+50c1f84d41b654afc3d8d3594c8e512bf53488aca6522a5a4a0e0f74d48fad18  prepare-terminal-candidate.py
+20723d69ed708926b753dff403028c66b66338737cc7e5498949f3c11bfbb92d  solve-terminal-shortlist.py
+9216c9729222e11b8660059afe30a3e8dd9e2a05ebd48c648d843407c2f8b99e  search-sqrt-three-lock.py
+kanako_before {"available": 14091292672, "swap_free": 233472, "memory_stall_10s": 0.0, "disk_free": 3095888683008}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Prepared 1696 exact points with 10214 unit edges. Testing equal on the length-two terminals 980,1006. The supplied witness initializes soft phases.
+Verified ordinary five-colouring of all 10214 unit edges, with terminals equal.
+{"candidate": 0, "cnf_sha256": "4e33aeb87ff85cfe6dda90f96595bf167a0476d5061b71f00a48cb2b20b8fdc9", "endpoints": [980, 1006], "known_opposite_models": 71, "seconds": 0.265859492123127, "solver": "cadical300", "statistics": {"conflicts": 485, "decisions": 5769, "propagations": 228834, "restarts": 15}, "status": "SAT_VERIFIED", "tested_relation": "equal"}
+{"bank": 922, "constraints": {"base": 454}, "missing": {}, "rarest_base_pairs": [[58, 138, 1563], [63, 318, 1669], [69, 914, 1068], [73, 62, 1344], [77, 628, 1478], [78, 197, 686], [82, 232, 1000], [83, 481, 1358], [84, 51, 1088], [91, 870, 1042], [94, 732, 1539], [97, 123, 690]]}
+peak_bytes 57389056

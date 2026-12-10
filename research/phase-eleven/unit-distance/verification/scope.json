@@ -169,7 +169,12 @@
     "research/phase-eleven/unit-distance/verification/disconnected-double-cpp-kanako.log": "7ebb444bd5aee29ddd773d9df39bc078ebf693bd6f5a2c1568fb1ee13794e6f2",
     "research/phase-eleven/unit-distance/disconnected-third-colourings.json.gz": "e3e3a13ad09637384adea092f9c06003561bc64056e3aa96425931c19ec61f43",
     "research/phase-eleven/unit-distance/verification/disconnected-874-solves-kanako.log": "6a3125e1f19e63f0192420ae809a00e01662cdbcab36330a9c66aeeddec91dba",
-    "research/phase-eleven/unit-distance/verification/disconnected-922-kanako.log": "ad93904700679eee27e2f7507847170fffafea6cf876f2bb050153f5df931eed"
+    "research/phase-eleven/unit-distance/verification/disconnected-922-kanako.log": "ad93904700679eee27e2f7507847170fffafea6cf876f2bb050153f5df931eed",
+    "research/phase-eleven/unit-distance/sqrt-three-directions.md": "563042fc9ba17a69f4fdcf749e8f5c847714854d7fe245aa6d3307f4e92d01d0",
+    "research/phase-eleven/unit-distance/verify-sqrt-three-witness.py": "2561b2691aed651ebd5df5c98d7ef7cc8ccd9112ce5fe217addca3b1a7a238b1",
+    "research/phase-eleven/unit-distance/search-sqrt-three-lock.py": "9216c9729222e11b8660059afe30a3e8dd9e2a05ebd48c648d843407c2f8b99e",
+    "research/phase-eleven/unit-distance/verification/sqrt-three-and-disconnected-983-kanako.log": "1d5fdea06f9fdb3438dc2e71f70811963ec12491250cf13a46c086586149dafd",
+    "research/phase-eleven/unit-distance/verification/disconnected-last-and-sqrt-three-base-kanako.log": "9575f0b2d59389dde597644cd2500f6fd2c2770c82f618c9368d967d0f2c0a6e"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -547,6 +552,11 @@
       "base_commit": "2758850d2d6b7e72a64b12057f6b29796759cecf",
       "coverage": "1693 点拼接的所有至多两点局部化扩张，任意不同点对都可异色；另登记断开三点长度二同色的 922 模复算",
       "kanako_receipt": "research/phase-eleven/unit-distance/verification/disconnected-double-cpp-kanako.log"
+    },
+    {
+      "base_commit": "258d71a76ee0cc2f247afea7619be3e7edf25935",
+      "coverage": "七边形模各层的 3^(m/2) 位移分类与根号三几何；33 点双距离文献结果的独立整数复算；1693 底图全部根号三端点相等",
+      "kanako_receipt": "research/phase-eleven/unit-distance/verification/sqrt-three-and-disconnected-983-kanako.log"
     }
   ]
 }

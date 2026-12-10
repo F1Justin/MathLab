@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 650 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 652 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5249,3 +5249,21 @@ An independently checked 922-colouring bank leaves 545 independent and 49 edge-p
 无求解器整数复算
 
 [原文](../phase-eleven/unit-distance/shared-terminal-witnesses.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-HEPTAGON-THREE-POWER-DIRECTIONS
+
+For every denominator layer M_h of the heptagon localization and integer m>=0, the displacements of length 3^(m/2) are exactly (sqrt(-3))^m times the unit steps of that layer. The 294 sqrt(3) directions at M3 and both common unit neighbours are explicit.
+
+数域估值证明
+
+[原文](../phase-eleven/unit-distance/sqrt-three-directions.md)
+
+### ML-UNIT-SQRT-THREE-BASE-EQUALITY-AND-PUBLISHED-WITNESS-REPLAY
+
+All 454 sqrt(3)-pairs of the 1693-point amalgam have verified equal-colour five-colourings in the 922-model bank. An independent exact replay confirms the published 33-vertex {1,sqrt(3)} witness with 81 unit edges, 32 longer edges and chromatic number exactly six.
+
+新底图穷查与发表见证复算
+
+[原文](../phase-eleven/unit-distance/sqrt-three-directions.md)

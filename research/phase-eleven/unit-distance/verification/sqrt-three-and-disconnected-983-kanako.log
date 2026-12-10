@@ -1,0 +1,28 @@
+2561b2691aed651ebd5df5c98d7ef7cc8ccd9112ce5fe217addca3b1a7a238b1  research/phase-eleven/unit-distance/verify-sqrt-three-witness.py
+a7037d9bab9eab7469ae42dad6813db3a21d550e95611ce1108423c89ff672f7  disconnected-922-final-solves/projected-colourings.json.gz
+kanako_before {"available": 14755000320, "swap_free": 233472, "memory_stall_10s": 0.0, "disk_free": 3095888736256}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+33 distinct vertices, 81 unit edges and 32 edges of length sqrt(3).
+No five-colouring after an exhaustive 662147-node search.
+Verified six-colouring after 34 nodes: 132121320002014233521142133434455.
+983 verified seed models, 474 distinct relation masks for 474 terminal constraints.
+25/474 relation masks, 1 gaps in 3.6s.
+50/474 relation masks, 1 gaps in 6.6s.
+75/474 relation masks, 1 gaps in 9.8s.
+100/474 relation masks, 1 gaps in 13.2s.
+125/474 relation masks, 1 gaps in 16.8s.
+150/474 relation masks, 1 gaps in 20.2s.
+175/474 relation masks, 1 gaps in 24.6s.
+200/474 relation masks, 1 gaps in 29.3s.
+225/474 relation masks, 1 gaps in 34.0s.
+250/474 relation masks, 1 gaps in 37.2s.
+275/474 relation masks, 1 gaps in 38.9s.
+300/474 relation masks, 1 gaps in 40.8s.
+325/474 relation masks, 1 gaps in 42.8s.
+350/474 relation masks, 1 gaps in 44.7s.
+375/474 relation masks, 1 gaps in 46.4s.
+400/474 relation masks, 1 gaps in 48.1s.
+425/474 relation masks, 1 gaps in 49.8s.
+450/474 relation masks, 1 gaps in 51.5s.
+{"bank": 983, "isolated_sites": 2744, "no_bank_witness": {"independent/two-old/equal": 1}, "one_edges": 18432, "relations": 474, "unique_relation_masks": 474}
+peak_bytes 128851968
