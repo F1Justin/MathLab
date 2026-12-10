@@ -1,0 +1,29 @@
+{
+  "canonical_research_period": 11,
+  "base_commit": "8934db61f346470e0629f8455a5bb342a499fd1c",
+  "scope": "Families of pairwise distinct odd moduli greater than one, with least common multiple below the certified threshold.",
+  "strict_lcm_threshold": 168131152814625,
+  "minimum_uncovered_density": "1/23300",
+  "maximal_profiles_by_support": [
+    1,
+    19,
+    142,
+    522,
+    1203,
+    1749,
+    1737,
+    1129,
+    445,
+    105,
+    13,
+    1
+  ],
+  "replay": {
+    "command": "python3 verify_lcm.py",
+    "log": "odd-coverings-exact.log"
+  },
+  "source_dependencies": {
+    "research/phase-eleven/erdos-selfridge/README.md": "9769c3492e3754f84445af01069a950cdd372382bf4e1fd33eed474957e43b25",
+    "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2"
+  }
+}

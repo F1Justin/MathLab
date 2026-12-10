@@ -18,6 +18,10 @@
 - [Gamma 连续形状相图](gamma-phase-diagram/README.md)
 - [WT 正概率平滑与连续跑者目录](wt-positive-smoothing/README.md)
 - [Jacobi 混合和的首列归一化](jacobi-first-cut-normalization/README.md)
+- [Schubert 第七、第八正 Jacobi 节点](jacobi-first-cut-mean/README.md)
+- [Erdős–Selfridge 奇数覆盖的最小公倍数下界](erdos-selfridge/README.md)
+- [反射七边形模的单位距离提升](unit-distance/README.md)
+- [复制独立点后的笛卡尔积支配数](vizing/README.md)
 
 
 2026 年 12 月 9 日。本轮得到有限域平面 Cayley 染色的最小障碍次数全分类，闭合增长阈值在 \(j/W(n)\to1\) 的非实根缺口，并推进 Schubert 相邻行、Gamma 有序六次条带、WT 窗口近似和多平台最小重叠。证明及计算材料为本地研究稿，外部审查尚未进行。

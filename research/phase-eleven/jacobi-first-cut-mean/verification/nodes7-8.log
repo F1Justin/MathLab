@@ -1,0 +1,25 @@
+kanako_before {"available": 15588495360, "swap_free": 192512, "memory_stall_10s": 0.0, "disk_free": 3105794641920}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+band 7 0 0 leaves so far 92 minimum (168804770613, 91, 0)
+band 7 0 1 leaves so far 187 minimum (1188234405, 83, 1)
+Traceback (most recent call last):
+  File "/data/justin/mathlab-runs/phase-twenty-seven-01a25b36/research/phase-twenty-seven/schubert/check_normalized_triangle.py", line 179, in <module>
+    certify(args.index,args.mask)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/justin/mathlab-runs/phase-twenty-seven-01a25b36/research/phase-twenty-seven/schubert/check_normalized_triangle.py", line 160, in certify
+    count, lower = prove(tensor,box,(1,2,3,3)[mask],upper)
+                   ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/justin/mathlab-runs/phase-twenty-seven-01a25b36/research/phase-twenty-seven/schubert/check_normalized_triangle.py", line 114, in prove
+    results.append(prove(new, child, first_row, upper, depth+1))
+                   ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/justin/mathlab-runs/phase-twenty-seven-01a25b36/research/phase-twenty-seven/schubert/check_normalized_triangle.py", line 114, in prove
+    results.append(prove(new, child, first_row, upper, depth+1))
+                   ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/justin/mathlab-runs/phase-twenty-seven-01a25b36/research/phase-twenty-seven/schubert/check_normalized_triangle.py", line 114, in prove
+    results.append(prove(new, child, first_row, upper, depth+1))
+                   ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 25 more times]
+  File "/data/justin/mathlab-runs/phase-twenty-seven-01a25b36/research/phase-twenty-seven/schubert/check_normalized_triangle.py", line 98, in prove
+    raise ArithmeticError(("uncertified", tuple(map(str,box)), floor))
+ArithmeticError: ('uncertified', ('(Fraction(77417, 4096), Fraction(38709, 2048))', '(Fraction(511, 5120), Fraction(1, 10))', '(Fraction(1535, 512), Fraction(3, 1))'), -23915057)
+peak_bytes 57671680

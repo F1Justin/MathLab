@@ -1,0 +1,16 @@
+rank  1:    1 profiles
+rank  2:   19 profiles
+rank  3:  142 profiles
+rank  4:  522 profiles
+rank  5: 1203 profiles
+rank  6: 1749 profiles
+rank  7: 1737 profiles
+rank  8: 1129 profiles
+rank  9:  445 profiles
+rank 10:  105 profiles
+rank 11:   13 profiles
+rank 12:    1 profiles
+7066 maximal profiles with comparison loss <= 997/1000 < 1
+Largest verified loss: 5265497300244996929944699308657401/5282488515014648437500000000000000
+Smallest verified density bound: 2847115237102307760808750656903026281/66335429282369578335876643285159852806600
+If LCM < 168131152814625, the uncovered density is >= 1/23300

@@ -1,0 +1,214 @@
+{
+  "canonical_research_period": 11,
+  "base_commit": "8934db61f346470e0629f8455a5bb342a499fd1c",
+  "scope": "All permitted ranks, two long heights, and nonnegative short weights at positive Jacobi nodes 7 and 8.",
+  "continuum": [
+    {
+      "index": 7,
+      "mask": 0,
+      "angle_cap": "1/10",
+      "root_upper": "4552017/200000",
+      "rank_floor": 228,
+      "leaves": 924,
+      "strips": 14,
+      "minimum": [
+        706069804322,
+        83,
+        2
+      ],
+      "scale": 1125899906842624
+    },
+    {
+      "index": 7,
+      "mask": 1,
+      "angle_cap": "1/10",
+      "root_upper": "4552017/200000",
+      "rank_floor": 228,
+      "leaves": 924,
+      "strips": 14,
+      "minimum": [
+        54038219968358,
+        39,
+        13
+      ],
+      "scale": 1125899906842624
+    },
+    {
+      "index": 7,
+      "mask": 2,
+      "angle_cap": "1/10",
+      "root_upper": "4552017/200000",
+      "rank_floor": 228,
+      "leaves": 924,
+      "strips": 14,
+      "minimum": [
+        53676335792583,
+        39,
+        13
+      ],
+      "scale": 1125899906842624
+    },
+    {
+      "index": 7,
+      "mask": 3,
+      "angle_cap": "1/10",
+      "root_upper": "4552017/200000",
+      "rank_floor": 228,
+      "leaves": 924,
+      "strips": 14,
+      "minimum": [
+        53540344925934,
+        39,
+        13
+      ],
+      "scale": 1125899906842624
+    },
+    {
+      "index": 8,
+      "mask": 0,
+      "angle_cap": "1/10",
+      "root_upper": "25903673/1000000",
+      "rank_floor": 260,
+      "leaves": 1224,
+      "strips": 17,
+      "minimum": [
+        69451160302,
+        95,
+        2
+      ],
+      "scale": 1125899906842624
+    },
+    {
+      "index": 8,
+      "mask": 1,
+      "angle_cap": "1/10",
+      "root_upper": "25903673/1000000",
+      "rank_floor": 260,
+      "leaves": 1224,
+      "strips": 17,
+      "minimum": [
+        46303108422621,
+        39,
+        16
+      ],
+      "scale": 1125899906842624
+    },
+    {
+      "index": 8,
+      "mask": 2,
+      "angle_cap": "1/10",
+      "root_upper": "25903673/1000000",
+      "rank_floor": 260,
+      "leaves": 1224,
+      "strips": 17,
+      "minimum": [
+        45945508966184,
+        39,
+        16
+      ],
+      "scale": 1125899906842624
+    },
+    {
+      "index": 8,
+      "mask": 3,
+      "angle_cap": "1/10",
+      "root_upper": "25903673/1000000",
+      "rank_floor": 260,
+      "leaves": 1224,
+      "strips": 17,
+      "minimum": [
+        45883237453310,
+        39,
+        16
+      ],
+      "scale": 1125899906842624
+    }
+  ],
+  "finite_rank": [
+    {
+      "index": 7,
+      "rank_range": [
+        88,
+        227
+      ],
+      "second_heights": "87..n-1",
+      "height_pairs": 1316000,
+      "denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376",
+      "least_numerators": [
+        [
+          247920101221946055300287417791921730321315579281179500479977461061243762987654650729070592,
+          227,
+          1,
+          87
+        ],
+        [
+          245093631313073396963186449746442196226262864887155770787378796726246822100611030277369344,
+          227,
+          2,
+          87
+        ],
+        [
+          245093631313073396963186449746442196226262864887155770787378796726246822100611030277369344,
+          227,
+          2,
+          87
+        ],
+        [
+          241680128894191958160109749292187396370280261798116174344532959915531652126908391714707144,
+          227,
+          3,
+          87
+        ]
+      ]
+    },
+    {
+      "index": 8,
+      "rank_range": [
+        88,
+        259
+      ],
+      "second_heights": "87..n-1",
+      "height_pairs": 2142432,
+      "denominator": "2037035976334486086268445688409378161051468393665936250636140449354381299763336706183397376",
+      "least_numerators": [
+        [
+          203549891763252907065811435588972212322991022073082764733337014473704454687763341634437120,
+          259,
+          1,
+          87
+        ],
+        [
+          201205603933709634973149219655535245735844845717133288956388653283063944840359502335898845,
+          259,
+          2,
+          87
+        ],
+        [
+          201205603933709634973149219655535245735844845717133288956388653283063944840359502335898845,
+          259,
+          2,
+          87
+        ],
+        [
+          198383009174925703874391118189474220913536121126913707068052627431763215562800242239152094,
+          259,
+          3,
+          87
+        ]
+      ]
+    }
+  ],
+  "bounded_height_reference": "All K at most 86 are covered by the existing all-rank theorem.",
+  "replay": {
+    "command": "python3 check_refined_triangles.py 7 0",
+    "log": "schubert-relocated.log"
+  },
+  "source_dependencies": {
+    "research/phase-eleven/jacobi-first-cut-mean/schubert/check_refined_triangles.py": "c9a507fe6fd66afb4d04b62cb964f63f4534a9dc11bd05231d17034af85ad289",
+    "research/phase-eleven/jacobi-first-cut-mean/schubert/first-cut-mean.md": "1236fa2668fbf856d73970f002e3e90c7c96898a836a986d493b86f64f1d7df2",
+    "research/phase-eleven/jacobi-first-cut-normalization/schubert/check_normalized_triangle.py": "709e1a48cb58877633411880045377bbd146a6a36dc9f4be0fce7fb2fa21868a",
+    "research/phase-eleven/jacobi-first-cut-normalization/schubert/check_lower_ranks.py": "4d9e4413434b2371099010ceae4b2250d3464d4c1abff144f670187c9f3dc52d",
+    "research/phase-eleven/short-height-interlacing/schubert/double-through-86.md": "5b8efa5f7537347c150b4ed8b606a381159c8ed3ed05369b72f7ae2858f98394",
+    "research/phase-ten/schubert/true-third-wave.md": "59f6354a53f4bccb094f4a78a8cbdf9df50a7f8e44f6e40a98e37f9189dba6c1"
+  }
+}

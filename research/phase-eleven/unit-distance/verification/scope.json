@@ -1,0 +1,17 @@
+{
+  "canonical_research_period": 11,
+  "base_commit": "8934db61f346470e0629f8455a5bb342a499fd1c",
+  "scope": "Exact winding transfer for the scalar quotient of the reflected heptagon lattice, for m at least ten and connected subgraphs of minimum degree five.",
+  "size_bound": "N < 20m/7 - 1",
+  "certificate_scope": "All 126 unit directions, their trace-difference distributions and local isolated-turn protection identities.",
+  "replay": {
+    "command": "python3 verify.py",
+    "log": "unit-distance-exact.log"
+  },
+  "source_dependencies": {
+    "research/phase-eleven/unit-distance/winding-transfer.md": "1462bfdf9d886bece390b44ced410d73b60b9894d643388ab6b5170a69fe63ed",
+    "research/phase-eleven/unit-distance/verify.py": "6d8249e5250b6b52ae78b783825eff45273720169a901fdef778251993ab7dcd",
+    "research/phase-six/notes/evidence/transfer.md": "6ff761fa3d784cedd2908c0488c389104665a54bb288a3ecf4fea98719846b5a",
+    "research/phase-three/heptagon.md": "d5fe6b2650185fe21b2be4455d1f0c8ec70bf98583f73d449531490e4b97e42f"
+  }
+}

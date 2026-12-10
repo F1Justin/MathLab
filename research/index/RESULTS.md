@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 429 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 436 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -3557,3 +3557,70 @@ Green 定宽脉冲修复可在所有 x≥H>u₁ 取得卷积上界 O(exp[-a(ρx+
 首列差商归一化、三变量有向 Bernstein 证书、低秩整数 Jacobi 区间和既有小角及有界高度定理。
 
 [原文](../phase-eleven/jacobi-first-cut-normalization/schubert/normalized-node-transfer.md)
+
+## [Jacobi 混合和的首列均值误差界](../phase-eleven/jacobi-first-cut-mean/README.md)
+
+### ML-SCHUBERT-TWO-CUT-MEAN-POSITION-DEBIT
+
+在 c≥13、h≤1/10 的实际 Jacobi 节点，归一化双切和的真值与 Bessel 差商之差，空掩码小于 h⁴[.72(Y−X/3+h/3)+.60]，原始短列掩码小于 h⁴[.72(Y−X/2−ah/2)+.25]。
+
+对一阶与二阶首列差商的导数误差分别使用线段均值和单纯形积分，将坐标均值保留在误差额度。
+
+[原文](../phase-eleven/jacobi-first-cut-mean/schubert/first-cut-mean.md)
+
+### ML-SCHUBERT-SEVENTH-EIGHTH-JACOBI-NODES-ALL-RANKS
+
+对每个第七或第八正 Jacobi 节点存在的秩 n、所有 3≤H≤K<n 及任意有限非负列权，1^p,2^q,H,K 的各有效混合组在该节点均有严格外向符号。
+
+保留首列均值的归一化迁移，八个定向 Bernstein 核验，低秩真节点及有界高度证书。
+
+[原文](../phase-eleven/jacobi-first-cut-mean/schubert/first-cut-mean.md)
+
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ODD-COVER-HEIGHT-DISTORTION
+
+两两不同的奇模数族具有显式未覆盖密度下界 (1−L)/∏cᵢ，其中 L 为按各素数的真实有限指数截断后独立比较变量的凸损失之和。
+
+在 CRT 各坐标递归限制条件密度，对有限指数阶梯使用凸函数的共单调比较。
+
+[原文](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ODD-COVER-LCM-168131152814625
+
+任意有限的两两不同奇模数大于 1 的同余类族，在其最小公倍数小于 168131152814625 时至少留出 1/23300 的未覆盖密度。
+
+将 CRT 体积单调压到最小奇素数的极大指数向量，逐一用整数概率状态验证 7066 个向量。
+
+[原文](../phase-eleven/erdos-selfridge/README.md)
+
+
+## [六色单位距离图的七边形模提升](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-HEPTAGON-20M-OVER-7-TRANSFER
+
+对任意整数 m≥10，反射七边形模商 Q_m 中顶点数 N<20m/7−1、最小度至少五的任意连通子图均可保留原单位边标签单射提升至平面。
+
+在最短非零绕行上用 126 个单位方向的精确迹差与受保护边及孤立偏步的外点计数排除该规模内的绕行。
+
+[原文](../phase-eleven/unit-distance/winding-transfer.md)
+
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-INDEPENDENT-CLONES-EXACT-RECTANGLE
+
+笛卡尔积两侧任意非空、由非孤立顶点组成的独立点集作异质假孪生复制时，支配复制点直积的最少点数等于原因子上的定向加权覆盖值 Λ(ℓ,m)，全直积的支配数介于 Λ 与 Λ+|P||Q| 之间。
+
+随机选择各复制类代表并在较低代价的一侧修补漏格，精确将异常点的成本按最大类大小折扣。
+
+[原文](../phase-eleven/vizing/clone-product.md)
+
+### ML-VIZING-COMMON-TWIN-CLONES-AFFINE-DOMINATION
+
+两个因子各指定由非孤立顶点组成的非空独立点集作 L 重假孪生复制时，L≥(2|P||Q|+max(|P|,|Q|))(λ+1)+|P||Q|+1 后，全直积支配数恰为 Lλ+d，其中 λ 是单位复制权覆盖值，d 为不随 L 变化的整数且 0≤d≤|P||Q|。
+
+最优支配中的复制点对数目有界。选可删除且不含独占见证的行列代表，通过增减代表的两个构造证明相邻整数复制数的精确差分。
+
+[原文](../phase-eleven/vizing/clone-product.md)

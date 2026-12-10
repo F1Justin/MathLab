@@ -1,0 +1,10 @@
+{
+  "canonical_research_period": 11,
+  "base_commit": "8934db61f346470e0629f8455a5bb342a499fd1c",
+  "scope": "Exact weighted domination of the cloned rectangle and eventual affine full domination for independent non-isolated cloning types.",
+  "proof_validation": "Analytic proof and independent proof reading of the representative repair and addition/deletion arguments.",
+  "source_dependencies": {
+    "research/phase-eleven/vizing/clone-product.md": "fe0fd289c16f8d27b96ebd89c48e40103a41698067222b9e81252d881028bacd",
+    "research/phase-three/vizing.md": "67ffeaeb03204fa6026424f7b2d8a8673c0249d7ddc2f80f4adbe0b64e476832"
+  }
+}
