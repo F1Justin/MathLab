@@ -6245,3 +6245,5 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 带一个三接触点的三／四组件，实际旧五染位集和完全互补的精确反向检查。
 
 [原文](../phase-eleven/unit-distance/five-point-disconnected-three-old-closure.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)

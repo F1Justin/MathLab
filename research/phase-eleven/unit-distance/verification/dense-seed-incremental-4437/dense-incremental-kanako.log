@@ -1,0 +1,19 @@
+kanako
+guard_before not-found inactive
+85422b25120f0a3178b16338cc17872169b33bdefe0d2e8332ecbd015815a6b5  continue-dense-seed-incremental.py
+53d41842ebe9aaa1651053505c8dcf6590e6fc06bac6b5f08ac85368bae287db  search-dense-seed-attachments.py
+a19fe6c5da2fc7f813a925228c58daa23820022728a908f33eda1f930c3992f7  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-dense-seed.ealxovfT/full/geometry.json.gz
+fe950f9a0ce414a2abd4f858477dc1076dc540a77703037052c246387f544f14  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-dense-seed.ealxovfT/full/witness-6.txt
+31fdb281142b0a1f311b034ff3e635f60b8f1108ba63ffdabdb3048fdf986132  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/prime-heights-and-closed-lists/drat-trim
+kanako_before {"available": 14742466560, "swap_free": 237568, "memory_stall_10s": 0.0, "disk_free": 3094834393088}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"active": 6, "all_site_blockers": 230, "solver_answer": true, "stats": {"conflicts": 6009, "decisions": 31853, "propagations": 3106349, "restarts": 160}, "step": 1}
+{"active": 14, "all_site_blockers": 285, "solver_answer": true, "stats": {"conflicts": 12590, "decisions": 87837, "propagations": 6205557, "restarts": 507}, "step": 2}
+{"active": 22, "all_site_blockers": 265, "solver_answer": true, "stats": {"conflicts": 19248, "decisions": 141811, "propagations": 9903173, "restarts": 843}, "step": 3}
+{"active": 30, "all_site_blockers": 245, "solver_answer": true, "stats": {"conflicts": 55131, "decisions": 366933, "propagations": 26726037, "restarts": 2275}, "step": 4}
+{"active": 38, "all_site_blockers": 269, "solver_answer": true, "stats": {"conflicts": 70903, "decisions": 451962, "propagations": 33995150, "restarts": 2808}, "step": 5}
+{"active": 46, "all_site_blockers": 252, "solver_answer": true, "stats": {"conflicts": 196114, "decisions": 1031695, "propagations": 89378002, "restarts": 6606}, "step": 6}
+{"active": 54, "solver_answer": null, "stats": {"conflicts": 427139, "decisions": 2018822, "propagations": 190792693, "restarts": 13077}, "step": 7}
+{"active_sites": 54, "best_full_pool_blockers": 230, "normalization_triangle": [0, 8, 28], "status": "ACTIVE_UNKNOWN"}
+peak_bytes 196722688
+guard_exit 0

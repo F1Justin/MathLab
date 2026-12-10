@@ -327,7 +327,14 @@
     "research/phase-eleven/unit-distance/verification/five-three-old-disconnected/three-old-disconnected-kanako.log": "16c25df966e5f05dd3f87bb1979bc0043aee0a0eac2cebb8811ea8f33129166d",
     "research/phase-eleven/unit-distance/verification/five-three-old-disconnected/three-and-edge.json": "2e5d61b9074deec4a42a8cabc3390b3c9f57cfa276cd4c0d1960caeeb77600f3",
     "research/phase-eleven/unit-distance/verification/five-three-old-disconnected/three-and-two-isolates.json": "7e4ec4db69ecb9379c6586617dce7efd865e2332de314acfecf9bf22299c8091",
-    "research/phase-eleven/unit-distance/verification/five-three-old-disconnected/four-and-isolate.json": "ed72c440b2ad8b7d8dcb1a946585206021d686ac6a86c45eda2a15a340b1e7d3"
+    "research/phase-eleven/unit-distance/verification/five-three-old-disconnected/four-and-isolate.json": "ed72c440b2ad8b7d8dcb1a946585206021d686ac6a86c45eda2a15a340b1e7d3",
+    "research/phase-eleven/unit-distance/dense-seed-incremental-search.md": "a4f7888eb2720a95a3dfb4a7e9f239363a717a8aabcf0bedb59c8bd88b9ae18d",
+    "research/phase-eleven/unit-distance/continue-dense-seed-incremental.py": "85422b25120f0a3178b16338cc17872169b33bdefe0d2e8332ecbd015815a6b5",
+    "research/phase-eleven/unit-distance/verification/dense-seed-incremental-4437/new-bottom-five.json.gz": "3555cd8e60e67aa362602b3f1c44c01fcb340fe634c179080a268f5997a86a00",
+    "research/phase-eleven/unit-distance/verification/dense-seed-incremental-4437/incremental-result.json": "d9433f3eeddf2854490afd6d929a9e5a862cfce14ec7488fc37559d825c0fb68",
+    "research/phase-eleven/unit-distance/verification/dense-seed-incremental-4437/active-sites.json": "b14fa5b69872d38c329f340dca0f9481019a9f5788ede16f1975ac2b99417942",
+    "research/phase-eleven/unit-distance/verification/dense-seed-incremental-4437/dense-incremental-kanako.log": "c76083c5ef80ce016720e6a8959a0e4aea0b60ef25d319ab0b1fbed0cb3afa07",
+    "research/phase-eleven/unit-distance/verification/dense-seed-incremental-4437/best-bottom-five.txt": "c297e3603d244c3aad56ecb55c93e1c6341480d383d02a1841bfb38f22d9e9ce"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -940,6 +947,11 @@
       "base_commit": "ea34acd22af62a170bc2c16ba3de90ab7172b320",
       "decision": "三旧接触的全部断开组件模式已经核验。",
       "proof_status": "精确局部几何与真五染位集，对三个断开分支守卫复算退出 0。"
+    },
+    {
+      "base_commit": "7ccfdbb3a52f49af2f2f118d6229cf7bcfbe8940",
+      "decision": "第七轮 UNKNOWN，前六轮各有真五染；无全图五染或六色下界证书。",
+      "proof_status": "实验记录和逐边回放。"
     }
   ]
 }
