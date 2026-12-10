@@ -1,0 +1,8 @@
+kanako_before {"available": 14663970816, "swap_free": 241664, "memory_stall_10s": 0.0, "disk_free": 3095079387136}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+755c8f75d1433cd0e348940c26790fe6e3d3be99326c77e5e2e46a0a963c4d5f  prepare_no45_absorbed_roots.py
+796dba0b3ee55c16f230737a688ea0b49cfb3b812600b8150e0f6d661f6589e8  verify_no45_eight_without_five.py
+2f24b6029a1d91bf18e12eb3b55567e23024f7480fa64b5cd538c1c4a4fc3a78  verify_no45_ten_without_five.py
+ten-group budget, modulus 5 missing: 258589 / 10^6 at (5, 2, 3)
+ten-group-without-five-exit-0
+peak_bytes 19525632

@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "4b090a273a402a8c558b107a21aaa108f2c1b49e1e74b9d47c863d1fb5757b06",
+    "research/phase-eleven/erdos-selfridge/README.md": "2627441bf6ef53a97b03d537ef6b82884db7e98679e49fd4c4a8fefa5f5ddfb7",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -158,7 +158,10 @@
     "research/phase-eleven/erdos-selfridge/verification/no45-without-five-kanako.log": "6eb2f3354ad713f2f42d91d819d602c29168450fc2c9e75ea8088ca1964467a1",
     "research/phase-eleven/erdos-selfridge/no45-without-five-ten-groups.md": "750d3e99256765f85921d28dcbebe8249de7ec5f31c1b5060c6ea1836a86cdb1",
     "research/phase-eleven/erdos-selfridge/verify_no45_nine_without_five.py": "64425c8c404bf145b204d8874cea961697b17d9e8fadf811f1a4a95eef706149",
-    "research/phase-eleven/erdos-selfridge/verification/no45-nine-without-five-kanako.log": "f3b94c984edd833e872f930a4b13393443ef1aa492cb71a89367e2b7ae23b5b7"
+    "research/phase-eleven/erdos-selfridge/verification/no45-nine-without-five-kanako.log": "f3b94c984edd833e872f930a4b13393443ef1aa492cb71a89367e2b7ae23b5b7",
+    "research/phase-eleven/erdos-selfridge/no45-without-five-eleven-groups.md": "89450e1a7fa2b745e1fb212e6acf0fb9e969ab4825bc64300c4d2fd9a9e53109",
+    "research/phase-eleven/erdos-selfridge/verify_no45_ten_without_five.py": "2f24b6029a1d91bf18e12eb3b55567e23024f7480fa64b5cd538c1c4a4fc3a78",
+    "research/phase-eleven/erdos-selfridge/verification/no45-ten-without-five-kanako.log": "b950dd1f5d5f19aced6f704134aa7b82820db42e13e940824b3b40b6aa3e2064"
   },
   "subsequent_scope": [
     {
@@ -514,6 +517,15 @@
       "minimum_groups": 10,
       "proof": "An additional cut at divisor count three and exact endpoint matching averages for the only nine-group geometry.",
       "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-nine-without-five-kanako.log"
+    },
+    {
+      "base_commit": "f37b546b0d880e18a3cc2d8d0cdad9774a0e2531",
+      "scope": "Odd distinct covers with no modulus divisible by 45 and no actual modulus 5.",
+      "minimum_groups": 11,
+      "maximum_repair_upper_bound": "258589/10^6",
+      "required_mass_lower_bound": "261175342/10^9",
+      "proof": "Absorbed-stage discounts at each of the states 2 through 12 from exact prefix product distributions.",
+      "receipt": "research/phase-eleven/erdos-selfridge/verification/no45-ten-without-five-kanako.log"
     }
   ]
 }
