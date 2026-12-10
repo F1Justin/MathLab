@@ -206,7 +206,8 @@
   "canonical_research_period": 11,
   "archived_research_path": "research/phase-eighteen",
   "source_dependencies": {
-    "research/phase-eleven/full-height-columns/schubert/selected-column-gamma-roots.md": "dc53bc1668bb49f71ca0bf69e6b27c91140f45bde91addd59ac8a5bb1702bedc"
+    "research/phase-eleven/full-height-columns/schubert/selected-column-gamma-roots.md": "dc53bc1668bb49f71ca0bf69e6b27c91140f45bde91addd59ac8a5bb1702bedc",
+    "research/phase-eleven/full-height-columns/schubert/full-height-gamma-interlacing.md": "a198ddd00694e278663b963d349b8de9026570e40c649dc301601b47cb8e08cc"
   },
   "subsequent_scope": [
     {
@@ -214,6 +215,13 @@
       "rank": "all admissible ranks",
       "selection": "individual nonempty full-height column sets of arbitrary cardinality and mixtures with a size polynomial rooted in [-1,0]",
       "method": "Motzkin positive-time law, Laguerre spectral multipliers and Pólya–Schur"
+    },
+    {
+      "base_commit": "e16c0f6863eaab3240a81d24d70e8a5e6599895a",
+      "rank": "all positive ranks",
+      "heights": "every column full-height n-1",
+      "weights": "arbitrary finite nonnegative weights on selected column sets, empty set weight one",
+      "method": "Laguerre root bracketing under Rodrigues differentiation and coordinatewise monotonicity of the Chebyshev coefficient multiplier"
     }
   ]
 }

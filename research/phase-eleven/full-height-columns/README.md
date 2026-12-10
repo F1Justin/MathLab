@@ -23,3 +23,5 @@
 本轮为本地证明稿与计算证书，尚无外部评阅。[成果题录](verification/results.jsonl) · [冻结范围](verification/scope.json) · [文件摘要](verification/SHA256SUMS)
 
 固定任意秩和任意非空满高选列数，其 Motzkin–rook Gamma 贡献除以必有的 \(y\) 因子后只有简单负根。Laguerre 乘子表述同时覆盖一类选列数混合，包括指定一列必选、其余列权在 \(\{0\}\cup[1,\infty)\) 的情形。固定正高度内点数的去因子 Gamma 行在任意相邻秩严格交替。 [证明](schubert/selected-column-gamma-roots.md)
+
+满高 Ferrers 板的整个加权 \(Z\) 多项式已闭合。任意秩、任意列数、任意非负选列集权和空集权一，均有与秩相等的简单负根。每个非空组除去 \(y\) 后严格交错空板 Gamma 多项式。 [全参数满高定理](schubert/full-height-gamma-interlacing.md)

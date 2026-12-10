@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 672 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 674 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5453,3 +5453,21 @@ If ordinary five-colourings of a finite unit-distance graph satisfy c(u)=c(v) im
 证明稿
 
 [原文](../phase-eleven/unit-distance/reflection-three-terminal-lemma.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-FULL-HEIGHT-ALL-RANKS-ALL-WEIGHTS
+
+At every positive rank n, any number of full-height Schubert columns with arbitrary shared finite nonnegative selected-column-set weights and empty-set weight one gives a Z-polynomial with n simple negative zeros.
+
+证明稿
+
+[原文](../phase-eleven/full-height-columns/schubert/full-height-gamma-interlacing.md)
+
+### ML-SCHUBERT-FULL-HEIGHT-COMMON-EMPTY-BOARD-INTERLACER
+
+At each rank all feasible nonempty selected full-height column gamma contributions, after division by their mandatory factor y, strictly interlace the empty-board gamma polynomial. Every nonzero nonnegative mixture retains this common strict interlacing.
+
+证明稿
+
+[原文](../phase-eleven/full-height-columns/schubert/full-height-gamma-interlacing.md)
