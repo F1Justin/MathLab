@@ -47,3 +47,5 @@
 三点扩张中，若新增长度二端点恰有两个单位邻点且两邻点均旧，则它与另一端点可同色也可异色。因而剩余的度二分支必含新增点之间的单位边。 [证明](two-old-neighbour-wedges.md) · [精确复验](verification/two-old-neighbour-wedges-kanako.log)
 
 在 1693 点拼接底图的任意三个连通新增模点中，两个旧端点相距二时，两种颜色关系均可实现。用 802 份逐边核验的底图五染，完成 186587 条路径、8460 个三角形和 237 对旧端点的无求解器复算。 [证明](connected-triple-terminals.md) · [Kanako 回执](verification/connected-triple-terminals-kanako.log)
+
+断开的三点扩张也已闭合旧端点异色。结合连通分支和删点归约，在这个 1693 点底图的任意至多三点局部扩张中，两旧端点相距二就总有使两者异色的五染。断开构型的同色关系仍有待判定的组合。 [证明](disconnected-triple-terminals.md) · [纯证书复算](verification/disconnected-unequal-kanako.log)

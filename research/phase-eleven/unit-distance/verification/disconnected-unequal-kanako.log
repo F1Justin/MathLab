@@ -1,0 +1,15 @@
+dfe78a4fa5c89c6635d63afdf7aeadb492d1f842822413ec3d2e7cbf719af72e  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/advanced-fibre-and-cover/research/phase-eleven/unit-distance/verify-disconnected-triple-terminals.py
+kanako_before {"available": 14858031104, "swap_free": 106496, "memory_stall_10s": 0.0, "disk_free": 3095912116224}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+802 verified seed models, 237 distinct relation masks for 237 terminal constraints.
+25/237 relation masks, 0 gaps in 3.7s.
+50/237 relation masks, 0 gaps in 6.7s.
+75/237 relation masks, 0 gaps in 9.6s.
+100/237 relation masks, 0 gaps in 12.7s.
+125/237 relation masks, 0 gaps in 15.6s.
+150/237 relation masks, 0 gaps in 18.3s.
+175/237 relation masks, 0 gaps in 20.9s.
+200/237 relation masks, 0 gaps in 23.5s.
+225/237 relation masks, 0 gaps in 26.1s.
+{"bank": 802, "isolated_sites": 2744, "no_bank_witness": {}, "one_edges": 18432, "relations": 237, "unique_relation_masks": 237}
+peak_bytes 129028096

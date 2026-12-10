@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 636 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 637 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5121,3 +5121,13 @@ In a distinct odd cover with no modulus divisible by 15, missing modulus 5 force
 证明稿与精确证书
 
 [原文](../phase-eleven/erdos-selfridge/no15-pure-mass-frontier.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-ALL-TRIPLE-EXTENSIONS-OLD-TERMINALS-UNEQUAL
+
+Every pair of old vertices at Euclidean distance two in any at-most-three-point localized extension of the 1693-point amalgam takes different colours in some proper five-colouring. The disconnected cases use a solver-free covering search with 802 base colourings, 2744 eligible isolated sites and 18432 eligible attachment edges.
+
+证明稿与精确证书
+
+[原文](../phase-eleven/unit-distance/disconnected-triple-terminals.md)
