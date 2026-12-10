@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 591 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 592 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4689,3 +4689,13 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 逆 Jacobi 状态、减去空组单截自由常数后的 Abel 转移、镜像与三段首频率估计。
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/upper-frequency-20000.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-FIXED-DELETION-MOVING-POWER-BAND
+
+对任意固定 M，存在 ε_M>0，使固定相邻删除数 0≤i<M 的等权 GLZ 列，在 |λ(x)|≤k^{ε_M} 的移动负实区间逐根间隙严格交错。每列有至少 2k−i−1−O_M(k^{1−ε_M}) 个简单负根。Ma–Wang 四删充分比较也覆盖同一移动区间。
+
+特征锥势积分为 O(log |λ|)，时间排序的迭代只放大固定幂，并在相邻临界值间距缩小时统一做双奇点转移。
+
+[原文](../phase-eleven/gessel-lin-zeng/fixed-deletion-moving-band.md)

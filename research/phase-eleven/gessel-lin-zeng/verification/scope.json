@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "84356ba015d83b10ed0619a7e8ba1d3d688fb5794524b8d2a2135cc6d50e5acc",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "610ace80f65e563db192a9a5dc8eefc8b0c44d4b3568281c202e5b18ffdb68f5",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -53,7 +53,8 @@
     "research/phase-eleven/gessel-lin-zeng/retained-adjacent-interlacing.md": "08189b397e32805b1ef11df7162a0e94b09db302c4d408deb3cd588f16a40262",
     "research/phase-eleven/gessel-lin-zeng/four-deletion-theta-band.md": "5bf641be368b7fd7feb042b5fd09e9c3a00033369612cc6fa4ce7317093494d0",
     "research/phase-eleven/gessel-lin-zeng/fixed-deletion-wave-reduction.md": "6e36891f5454b6e7cd1b1b9ea7aac1d6024e60ef5853a67675097e2f9db43abe",
-    "research/phase-eleven/gessel-lin-zeng/fixed-deletion-bulk.md": "f73b93483bd322a4abeebcc8b7d8672e46aa58b20f8043594bde943236b70e02"
+    "research/phase-eleven/gessel-lin-zeng/fixed-deletion-bulk.md": "f73b93483bd322a4abeebcc8b7d8672e46aa58b20f8043594bde943236b70e02",
+    "research/phase-eleven/gessel-lin-zeng/fixed-deletion-moving-band.md": "163cb068ef3d104056710bf47ecef4a79a7a35a9726885627347e3f25707adce"
   },
   "subsequent_scope": [
     {
@@ -135,6 +136,15 @@
       "missing_simple_negative_roots": "o(k)",
       "four_deletion_comparison": true,
       "proof": "Analytic wave propagation and singularity transfer with rational bounds for the phase inequalities."
+    },
+    {
+      "base_commit": "e6d4a3ba223ff1eb2e505b8d86568320845075ce",
+      "scope": "Power-scale moving strip for each fixed deletion band, for adjacent deletion columns and the Ma–Wang sufficient comparison.",
+      "coalescence_covered": true,
+      "new_bound_on_remaining_roots": "O_M(k^{1-epsilon_M})",
+      "left_edge": "-k^(2 epsilon_M)/4",
+      "right_edge": "-4 exp(-2-k^epsilon_M)",
+      "proof": "Logarithmic-characteristic-cone potential mass and uniform inverse-function transfer."
     }
   ]
 }
