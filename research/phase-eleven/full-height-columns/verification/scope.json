@@ -211,7 +211,10 @@
     "research/phase-eleven/full-height-columns/schubert/full-height-root-monotonicity.md": "7678828c396ca6ea35a4a49c07790afad13436716e493c27f8aa2b5870c4e6dc",
     "research/phase-eleven/full-height-columns/schubert/penultimate-selected-column-gamma-roots.md": "7a8fa0aff3bafd20c13627035d5c91bba424a5b419f4aeb7abf9e2c0d438bea8",
     "research/phase-eleven/full-height-columns/schubert/penultimate-two-column-node-signs.md": "d77501be64a09f6d6236b2fe84d761c3d9b46aaaec8425f9904510f1ada4bba5",
-    "research/phase-eleven/full-height-columns/schubert/penultimate-near-maximal-selection.md": "fe14b3e8132b7e3cc87bf98251aad6c1694c8f34643279fbb092352107de7018"
+    "research/phase-eleven/full-height-columns/schubert/penultimate-near-maximal-selection.md": "fe14b3e8132b7e3cc87bf98251aad6c1694c8f34643279fbb092352107de7018",
+    "research/phase-eleven/full-height-columns/schubert/penultimate-three-four-node-signs.md": "09a075f7846999393130839eb26d2d081ac200706fcfd49dafcf6d0d090b001b",
+    "research/phase-eleven/full-height-columns/schubert/check_penultimate_three_four.py": "5f14ddd049f0f3329452a3cb7e61fc2db3689be5ad76cc70dae00f6d9cb70da5",
+    "research/phase-eleven/full-height-columns/verification/penultimate-three-four-kanako.log": "f182ad07151e6133129feb9d9240b936ea5d13aaae475c245ec63234837088bf"
   },
   "subsequent_scope": [
     {
@@ -252,6 +255,13 @@
       "rank": "every admissible rank",
       "bounds": "m >= 3(n-2)/4, or m=n-3, where m selected columns all have height n-2",
       "method": "Positive-time layers, Jacobi reverse energy bounds and a two-state coefficient transfer with exact geometric tail."
+    },
+    {
+      "base_commit": "e27ff77815e141290cf83a8b9ae926ac701a03fa",
+      "rank": "every admissible rank",
+      "selection": "m=3 or 4 pure penultimate-height selection, with arbitrary weighted mixtures from the other established sizes",
+      "proof": "Exact transformed Jacobi node polynomials in two certified angular intervals and signed Euclidean remainders for the finite first ranks.",
+      "receipt": "research/phase-eleven/full-height-columns/verification/penultimate-three-four-kanako.log"
     }
   ]
 }

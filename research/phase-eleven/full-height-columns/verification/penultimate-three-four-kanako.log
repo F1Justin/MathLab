@@ -1,0 +1,8 @@
+5f14ddd049f0f3329452a3cb7e61fc2db3689be5ad76cc70dae00f6d9cb70da5  check_penultimate_three_four.py
+kanako_before {"available": 14790406144, "swap_free": 241664, "memory_stall_10s": 0.0, "disk_free": 3095079604224}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+m=3: strictly positive coefficients with minima 3627/25 and 4
+m=4: strictly positive coefficients with minima 19792/125 and 4
+Exact signed-remainder check: 73 finite (rank, selection) cases.
+peak_bytes 12541952
+guard_exit 0

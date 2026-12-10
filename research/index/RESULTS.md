@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 723 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 724 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5935,3 +5935,13 @@ For every rank n and a feasible selected column set of common height n-2, the st
 Decomposition by positive interior times and exact Jacobi node bounds through normalized falling Euler operators and descending Gegenbauer energy.
 
 [原文](../phase-eleven/full-height-columns/schubert/penultimate-near-maximal-selection.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-THREE-AND-FOUR-ALL-RANK
+
+For every rank n and either feasible selection size m=3 or m=4, the gamma contribution of a specified column set of common height n-2 divided by y strictly interlaces the empty board. Along with the one- and two-column signs this proves all-rank simple negative Z-roots for arbitrary full-height width and at most four penultimate columns, under arbitrary nonnegative selection-set weights.
+
+Exact Jacobi differential reduction, certified angular separation of the first and remaining nodes, tensor coefficient positivity and a finite Cauchy index check.
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-three-four-node-signs.md)
