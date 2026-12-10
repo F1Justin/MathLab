@@ -161,4 +161,6 @@ python3 -B verify.py
 
 双鞍区与 theta 原点端现已接通。对 \(i/k\) 的任意内部紧区间，充分大秩时同一固定区间 \([-e^{-V_0},0)\) 内的根全部简单，相邻列全段逐隙严格交错。接缝相位 \(-\pi(j+1/2)+o(1)\) 固定了从原点起的实际根序号。 [整段交错与根数公式](interior-deletion-right-half-interval.md)
 
-对任一内部紧删除比例 \(i/k\)，固定序号的最左根首次给出线性尺度、邻列严格交错与根差常数。写 \(a\log(1+1/a)=i/k\)，第 \(j\) 根满足 \(x_{k,i,j}/k\to-(1+a)/(ja)\)，邻列同序差趋于 \(1/[ja^2(\log(1+1/a)-1/(1+a))]\)。 [线性删除的左端](interior-deletion-leftmost-roots.md)
+对任一内部紧删除比例 \(i/k\)，固定序号的最左根具有线性尺度、邻列严格交错与显式根差常数。写 \(a\log(1+1/a)=i/k\)，第 \(j\) 根满足 \(x_{k,i,j}=-k(1+a)/(ja)+o(k)\)，邻列同序差等于 \(1/[ja^2(\log(1+1/a)-1/(1+a))]+o(1)\)。 [线性删除的左端](interior-deletion-leftmost-roots.md)
+
+任一内部紧删除比例的左端严格交错现覆盖 \(j\le\lfloor k^\eta\rfloor\)、任意固定 \(\eta<1/3\)。相邻列同序根差保留统一的 \(1/[ja^2(\log(1+1/a)-1/(1+a))]\) 精确首项。 [幂尺度左端交错](interior-deletion-growing-left-roots.md)

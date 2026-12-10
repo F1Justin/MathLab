@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "693a8f76409386c5582c52231356843ce60f86c9c26f740f1173d5b0687d2eb0",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "7da6104559020ea505fd0506fb73cd16d4596f14c1ae71a6047f067d10b2adf1",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -66,7 +66,8 @@
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-saddle.md": "57e983908d88e4e7984608b59616bde1a466ca5cee102474fbb2539e4f17bb97",
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-all-ratios.md": "b17352a5ef55e287fb839cbf3f87fa2e614d8d8b34ca868622c653b716cded3b",
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-right-half-interval.md": "d869ecbdcdcf92aa6222588c59e01967df274aa5b9baf7fbad570873340a9cbd",
-    "research/phase-eleven/gessel-lin-zeng/interior-deletion-leftmost-roots.md": "d8e5f70f22a810ed3054f27313d3ff5a5c7bbae69e68576a04ac02e9a0e2c052"
+    "research/phase-eleven/gessel-lin-zeng/interior-deletion-leftmost-roots.md": "d8e5f70f22a810ed3054f27313d3ff5a5c7bbae69e68576a04ac02e9a0e2c052",
+    "research/phase-eleven/gessel-lin-zeng/interior-deletion-growing-left-roots.md": "09f47d96c77ebf586a87995695db47b0392d31814d3000d478d6f9324b3c1426"
   },
   "subsequent_scope": [
     {
@@ -223,6 +224,11 @@
       "base_commit": "06249cf3c7ca05a42f152cd0484c45e9f18dfe4b",
       "decision": "任意内部线性比例的固定左端序号简单与严格交错。",
       "proof_status": "Gamma 精确积分复倾斜、相同半径的双指数提取和中心协方差。"
+    },
+    {
+      "base_commit": "ea4adc004b7f991453e165aabf424122de57fe4c",
+      "decision": "由固定左端序号扩至任意小于三分之一次的幂尺度。",
+      "proof_status": "复 Gamma 振幅的统一归一、带状 Rouché 根序和同圆协方差。"
     }
   ]
 }
