@@ -382,7 +382,9 @@
     "research/phase-eleven/unit-distance/verification/five-mixed-stars-high/at-least-four-four-neighbours-kanako.log": "943245b7373005ad50fc0afc3970f6f40461d7b1fc0537ed9ccaa15b960f6cfd",
     "research/phase-eleven/unit-distance/five-point-mixed-two-shared-closure.md": "db445af49b1e3a1fcdccdfdb7334c2e3e9288c6b098e83730974bfbfe6a6de6b",
     "research/phase-eleven/unit-distance/verification/five-mixed-stars-high/at-least-four-two-shared.json": "a4faa20584b579e7cb422b623cbf9967d37276702a4a30b175cca958e6531bcc",
-    "research/phase-eleven/unit-distance/verification/five-mixed-stars-high/at-least-four-two-shared-kanako.log": "ae3aa7fc183213aac49aebe0b27c24f027844372d795620da8d616ac12fc8588"
+    "research/phase-eleven/unit-distance/verification/five-mixed-stars-high/at-least-four-two-shared-kanako.log": "ae3aa7fc183213aac49aebe0b27c24f027844372d795620da8d616ac12fc8588",
+    "research/phase-eleven/unit-distance/verification/five-mixed-stars-high/at-least-four-one-shared.json": "323a879c18f6d3279b051e8e26ea6dadf0b93ea027d93f2d67167dd76dc3bcae",
+    "research/phase-eleven/unit-distance/verification/five-mixed-stars-high/at-least-four-one-shared-kanako.log": "67b1cbb40cc99b9143431aba743cb37756c3a6895019fc99f8ef77e72d1d4bc4"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1050,6 +1052,12 @@
       "base_commit": "311e88ae2f5e4803a28459c54790f8628903a782",
       "decision": "指定度三星心的双叶几何全部闭合。",
       "proof_status": "两旧接触分层与唯一第五点，Kanako 逐点全覆盖。"
+    },
+    {
+      "base_commit": "4654e24a8f0483a1948de25880b4c80ecb07e072",
+      "claim": "Any addition of at most five arbitrary plane points to the 1693-point base has chromatic number five when any added point has at most three old unit neighbours.",
+      "verification": "Five prior centre branches and the final exact 3,701,882 configurations were covered by 984 checked base colourings. Remaining five-point candidates are five positions out of the 5,426 with at least four old contacts.",
+      "status": "proved"
     }
   ]
 }
