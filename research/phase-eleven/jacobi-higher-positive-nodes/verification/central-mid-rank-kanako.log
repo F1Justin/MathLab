@@ -1,0 +1,9 @@
+kanako_before {"available": 13634281472, "swap_free": 1568768, "memory_stall_10s": 0.0, "disk_free": 3096432136192}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+41d14823b8d5afb76af67117cf54a1b2b8ceda491edc75053e36dda1269ec6c6  check_central_mid_ranks.py
+Height pairs: 1116270
+group 0 minimum 153/25 N,H,K 513 257 345 last factor retained False
+group 1 minimum 19412015917583/1000000000000 N,H,K 513 3 87 last factor retained True
+group 2 minimum 16026327159223/1000000000000 N,H,K 513 3 87 last factor retained True
+group 3 minimum 24490549055121/1000000000000 N,H,K 513 3 87 last factor retained True
+peak_bytes 17997824

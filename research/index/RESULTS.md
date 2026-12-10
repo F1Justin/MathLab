@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 595 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 596 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4727,3 +4727,13 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 剥去低度非终端，比较反射七边形模的精确估值，并在第四层排除三类两邻点搭接。
 
 [原文](../phase-eleven/unit-distance/triple-terminal-layer-cutoff.md)
+
+## [Schubert 第九至第十二个正 Jacobi 节点](../phase-eleven/jacobi-higher-positive-nodes/README.md)
+
+### ML-SCHUBERT-TWO-LONG-CENTRAL-ALL-RANKS
+
+任意秩的双长列 Schubert 板，在每一个中央正 Jacobi 节点 0<r≤1/2 上，全体有效混合组均有严格外向符号，对所有合法列高和独立有限非负权成立。
+
+逆状态修正、真实反射、掩码 Bernstein 下界和三个有理卷积界归约到 1,116,270 组有向高度比较，配合秩 512 以内及 1501 起的证书覆盖全秩。
+
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/central-mid-ranks.md)
