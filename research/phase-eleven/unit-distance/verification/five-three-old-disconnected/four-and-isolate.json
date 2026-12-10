@@ -1,0 +1,1 @@
+{"bank": 984, "complete": ["four-and-isolate"], "counts": [{"cases": 1100191, "component_edges": 3, "mode": "four-and-isolate"}, {"cases": 144073, "component_edges": 4, "mode": "four-and-isolate"}, {"cases": 880, "component_edges": 5, "mode": "four-and-isolate"}], "gaps": [], "old_three_sites": 6406, "status": "complete"}

@@ -321,7 +321,13 @@
     "research/phase-eleven/unit-distance/three-old-list-flexibility.md": "8a75ead19badb77c242e1f1abda12bb69238073609dc281d5f76db15aa1267a0",
     "research/phase-eleven/unit-distance/planar-exterior/verify-three-old-list-flexibility.py": "4959b1dd8fa460dcceee938beccf1978789214eab8db88ed5d04b97a400f5dbb",
     "research/phase-eleven/unit-distance/verification/three-old-flex-kanako.log": "50091b627618526be805508458ecd264774cd56a401c60ff86cd363ffc992f11",
-    "research/phase-eleven/unit-distance/verification/three-old-list-flexibility.json": "eef912b41bfc4dd398687efafc63ec5a478a9b43946fc0760bbafeb1f29b3efa"
+    "research/phase-eleven/unit-distance/verification/three-old-list-flexibility.json": "eef912b41bfc4dd398687efafc63ec5a478a9b43946fc0760bbafeb1f29b3efa",
+    "research/phase-eleven/unit-distance/five-point-disconnected-three-old-closure.md": "d4cec665b491627f530a595078f0496ffd02f4968f6369892fa10eee0a81d127",
+    "research/phase-eleven/unit-distance/planar-exterior/verify-five-three-old-disconnected.py": "8e8e4834023371d885a1fd6aea793c3ee0e4bed29ea125edf6d31ae646a9d695",
+    "research/phase-eleven/unit-distance/verification/five-three-old-disconnected/three-old-disconnected-kanako.log": "16c25df966e5f05dd3f87bb1979bc0043aee0a0eac2cebb8811ea8f33129166d",
+    "research/phase-eleven/unit-distance/verification/five-three-old-disconnected/three-and-edge.json": "2e5d61b9074deec4a42a8cabc3390b3c9f57cfa276cd4c0d1960caeeb77600f3",
+    "research/phase-eleven/unit-distance/verification/five-three-old-disconnected/three-and-two-isolates.json": "7e4ec4db69ecb9379c6586617dce7efd865e2332de314acfecf9bf22299c8091",
+    "research/phase-eleven/unit-distance/verification/five-three-old-disconnected/four-and-isolate.json": "ed72c440b2ad8b7d8dcb1a946585206021d686ac6a86c45eda2a15a340b1e7d3"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -929,6 +935,11 @@
       "base_commit": "60e23d368a590e2697e737ed618d3ec8c69fcda2",
       "decision": "三旧接触全平面小附件和所有非邻旧点同色自由已证。",
       "proof_status": "逐边底模复核、点与相邻点对的名单证书、所有非邻旧点对计数。"
+    },
+    {
+      "base_commit": "ea34acd22af62a170bc2c16ba3de90ab7172b320",
+      "decision": "三旧接触的全部断开组件模式已经核验。",
+      "proof_status": "精确局部几何与真五染位集，对三个断开分支守卫复算退出 0。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 753 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 754 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6235,3 +6235,13 @@ Motzkin 路径首回返生成式、Jacobi 节点的参数提升以及精确 Bern
 尾端正项几何展开、中心节点界和有效的双端递推边界。
 
 [原文](../phase-eleven/full-height-columns/schubert/full-height-first-short-at-all-ranks.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNITDIST-DISCONNECTED-FIVE-THREE-OLD-CONTACTS
+
+1693 点底图任意不连通的五点平面扩张，若至少一个新增点对底图至多有三条单位边，则仍恰需五色。潜在断开五点障碍仅在 5426 个四接触起的位置。
+
+带一个三接触点的三／四组件，实际旧五染位集和完全互补的精确反向检查。
+
+[原文](../phase-eleven/unit-distance/five-point-disconnected-three-old-closure.md)
