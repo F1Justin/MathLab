@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 598 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 599 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4755,3 +4755,13 @@ Beta 积分转成 Legendre 多项式及导数的精确合成；正交旋转扰�
 核心选点固定后，叶列都是团。空核心列只需要让未受邻核心列覆盖的行至少出现一次。
 
 [原文](../phase-eleven/vizing/one-pendant-corona.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-FOUR-DELETION-RIGHT-HALF-INTERVAL
+
+对任意固定 B>0，r 充分大时，G=A_{r,0} 在 [−B,0) 中的每个根间隙恰含一枚 F=D_{3r−1}A_{r+1,4} 的简单负根，且 G 的最右根严格在 F 的最右根右方。
+
+在最近转折点的斜割缝上控制波动余项，将一致奇点转移推进到略过 π² 门槛的对数带，并与右端根序证书重叠。
+
+[原文](../phase-eleven/gessel-lin-zeng/four-deletion-right-half-line.md)

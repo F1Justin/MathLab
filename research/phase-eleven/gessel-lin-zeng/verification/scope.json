@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "610ace80f65e563db192a9a5dc8eefc8b0c44d4b3568281c202e5b18ffdb68f5",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "661be2ca5b928f7f9bdb112c78fee6564279e1a63d67740adb0a4bcd1a0d3ea2",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -54,7 +54,8 @@
     "research/phase-eleven/gessel-lin-zeng/four-deletion-theta-band.md": "5bf641be368b7fd7feb042b5fd09e9c3a00033369612cc6fa4ce7317093494d0",
     "research/phase-eleven/gessel-lin-zeng/fixed-deletion-wave-reduction.md": "6e36891f5454b6e7cd1b1b9ea7aac1d6024e60ef5853a67675097e2f9db43abe",
     "research/phase-eleven/gessel-lin-zeng/fixed-deletion-bulk.md": "f73b93483bd322a4abeebcc8b7d8672e46aa58b20f8043594bde943236b70e02",
-    "research/phase-eleven/gessel-lin-zeng/fixed-deletion-moving-band.md": "163cb068ef3d104056710bf47ecef4a79a7a35a9726885627347e3f25707adce"
+    "research/phase-eleven/gessel-lin-zeng/fixed-deletion-moving-band.md": "163cb068ef3d104056710bf47ecef4a79a7a35a9726885627347e3f25707adce",
+    "research/phase-eleven/gessel-lin-zeng/four-deletion-right-half-line.md": "e4130c2f2f5d775a7dd2a9d0d45c5fcda41d4a35ccbaeb3f801bf2aa8039ab70"
   },
   "subsequent_scope": [
     {
@@ -145,6 +146,13 @@
       "left_edge": "-k^(2 epsilon_M)/4",
       "right_edge": "-4 exp(-2-k^epsilon_M)",
       "proof": "Logarithmic-characteristic-cone potential mass and uniform inverse-function transfer."
+    },
+    {
+      "base_commit": "e6526294787209109a1bc54530a7817a436a583f",
+      "scope": "For every fixed negative right half-interval [-B,0), eventual strict interlacing in the Ma–Wang four-deletion sufficient comparison, including the order of the largest roots.",
+      "right_transfer_overlap_D": "11 pi^2 / 10",
+      "remaining_gap_bound": "O(r^(1-epsilon)) on the left",
+      "proof": "Analytic slit-sector wave estimate and theta-band overlap."
     }
   ]
 }
