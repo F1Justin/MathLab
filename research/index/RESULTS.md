@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 505 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 510 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4255,3 +4255,45 @@ M₂ 中非五染的有限单位距离图，在每个单位方向的纤维交互
 外层核以单位禁色写成独立 CNF 并验证 DRAT，合并子句后的中层证明重新从静态 CNF 生成。
 
 [原文](../phase-eleven/unit-distance/strip-certified-search.md)
+
+## [有限域乘积水平集的 Cayley 染色](../phase-eleven/cayley/product-level-colouring.md)
+
+### ML-CAYLEY-QUARTIC-AXES-HYPERBOLA-ALL-FIELDS
+
+对每个有限域 F_q 和 a≠0，四次式 xy(xy−a) 的非零零集所定义的 Cayley 图在 q>2 时恰需 q 色，在 q=2 时恰需四色。q>2 时存在 F_q 线性真 q 染当且仅当特征为奇数。
+
+坐标轴给出 q 点团。奇特征用非平方斜率，偶特征用绝对迹构造加法对合 t↦t+b Tr(at)，以迹为一的二次方程控制双曲线差。
+
+[原文](../phase-eleven/cayley/product-level-colouring.md)
+
+### ML-CAYLEY-ADDITIVE-PRODUCT-LEVEL-INDEPENDENT-SUBSPACE
+
+设 F=F_(p^e)，S≤(F,+)。保留两个坐标轴以及 xy∉S 的边差。令 r 为两个坐标投影均单射、各点乘积都在 S 的最大 F_p 子空间维数，则独立数恰为 p^r、色数恰为 p^(2e−r)，且有最优加法染色。
+
+将任意独立集平移到含零，以极化控制其线性张成，再构造同时避开两个坐标轴交核的最大子空间。
+
+[原文](../phase-eleven/cayley/product-level-colouring.md)
+
+### ML-CAYLEY-ADDITIVE-PRODUCT-LEVEL-Q-COLOR-SUBFIELD-PARITY
+
+对真加法子空间 S，记 A 为绝对迹正交补，以非零 λ₀∈A 归一化。若 K 是由 A/λ₀ 生成的子域，则同一乘积水平集 Cayley 图恰需 q 色当且仅当 [F_q:K] 为偶数。此时不存在 F_q 线性真 q 染。
+
+最大满投影独立子空间的配对是非退化交替形，所有归一化迹系数的乘法均自伴。下降到所生成的子域后由非退化交替形的偶维性得到充要条件。
+
+[原文](../phase-eleven/cayley/product-level-colouring.md)
+
+### ML-CAYLEY-RELATIVE-TRACE-PRODUCT-LEVEL-EXACT-CHROMATIC
+
+令 K⊆F_q 且 S=ker(Tr_(F_q/K)(λ·))、λ≠0。保留轴差与 xy∉S 的 Cayley 图在 [F_q:K] 为偶数时恰需 q 色，在奇数时恰需 q|K| 色。
+
+在 K 上求独立子空间的精确最大维数。偶对交替形构造达到 r=2⌊[F_q:K]/2⌋，奇维满秩被交替形奇偶性排除。
+
+[原文](../phase-eleven/cayley/product-level-colouring.md)
+
+### ML-CAYLEY-SCALED-SUBFIELD-PRODUCT-LEVEL-EXACT-CHROMATIC
+
+设 S=cK，其中 K⊆F_q 为子域、c≠0，记 d=[F_q:K]。保留轴差与 xy∉S 的 Cayley 图，独立数恰为 |K|^g、色数恰为 q²/|K|^g，其中 g=gcd(d,2)。
+
+任意独立 K 子空间的首坐标相对于一个固定非零坐标的比例，在 K 上的次数至多二。K 或其二次子域上的范数图达到维数上界。
+
+[原文](../phase-eleven/cayley/product-level-colouring.md)

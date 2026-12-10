@@ -6,5 +6,35 @@
   "checked_relative_links": 58,
   "previous_sources_changed": false,
   "archived_source_commit": "a18de13683419616201e71e167082688a463d2b1",
-  "canonical_research_period": 11
+  "canonical_research_period": 11,
+  "source_dependencies": {
+    "research/phase-eleven/cayley/product-level-colouring.md": "5307594b3c8971adf662b9045a53f6dd207858963764285170ce64f0e73bb6a9"
+  },
+  "subsequent_scope": [
+    {
+      "base_commit": "6de47aa4644fd3e4b97c37f3f85ba7af6d84d9a0",
+      "scope": "All-field quartic product levels, additive-subspace independence, the exact q-colour subfield criterion, and exact relative-trace and scaled-subfield chromatic numbers.",
+      "analytic_validation": "Verified the trace transvection, mutual axis kernel avoidance, trace descent, and relative dual-basis equality case.",
+      "sample_crosscheck": {
+        "q": [
+          4,
+          8,
+          16,
+          64
+        ],
+        "quartic_colours": [
+          4,
+          8,
+          16,
+          64
+        ],
+        "absolute_trace_colours": [
+          4,
+          16,
+          16,
+          64
+        ]
+      }
+    }
+  ]
 }
