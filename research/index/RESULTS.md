@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 663 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 664 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5367,3 +5367,13 @@ In every O[1/7] extension of the 1693-vertex seed by at most three points, every
 证明稿
 
 [原文](../phase-eleven/unit-distance/three-point-terminal-closure.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-LOG-DELETIONS-LEFT-ROOT-GAP
+
+For arbitrary fixed A and j, uniformly in 0 <= i <= A log k the j-th negative root from the left is simple and x(k,i,j)/k^2 = -1/[j(j+i/log k)] + O(1/log k). The adjacent root gap is k^2/[j(j+i/log k)^2 log k] + O(k^2/log^2 k), giving strict interlacing at any fixed number of leftmost gaps.
+
+证明稿
+
+[原文](../phase-eleven/gessel-lin-zeng/logarithmic-deletions-left-roots.md)

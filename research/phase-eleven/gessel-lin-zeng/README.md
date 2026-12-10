@@ -150,3 +150,5 @@ python3 -B verify.py
 任意固定删除数上限 \(M\) 的等权列已全部接通。存在 \(k_0(M)\)，对每个 \(k\ge k_0(M)\)，\(A_{k,i}\) 有 \(2k-i-1\) 个简单负根，且 \(A_{k,i+1}\prec A_{k,i}\) 对 \(0\le i<M\) 成立。 [任意固定删除数的全根交错](fixed-deletion-adjacent-interlacing.md)
 
 删除数现在允许随秩增长。存在绝对 \(c>0\)，充分大秩时只要 \(M\log(M+2)\le c\log\log k\)，等权列 \(A_{k,0},\ldots,A_{k,M}\) 全为简单负根，相邻严格交错。起始秩和 \(c\) 尚未量化。 [统一增长界](growing-deletion-interlacing.md)
+
+固定任意 \(A>0\)，在 \(0\le i\le A\log k\) 的对数删除尺度，固定第 \(j\) 个左端根满足 \(x_{k,i,j}/k^2=-1/[j(j+i/\log k)]+O(1/\log k)\)。相邻列的同序根差主项为 \(k^2/[j(j+i/\log k)^2\log k]\)，给出左端逐隙严格交错及精确常数。 [定理与证明](logarithmic-deletions-left-roots.md)
