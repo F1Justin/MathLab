@@ -218,7 +218,10 @@
     "research/phase-eleven/full-height-columns/schubert/penultimate-effective-density.md": "f1b0b0eaba0213c2e4bb96393f3ff123524549ff640655112cd59134097d7ac7",
     "research/phase-eleven/full-height-columns/schubert/penultimate-five-six-node-signs.md": "b514b869dc2f21cdf7eb6f9094e68d253c0a7b4cbc5f76f2f4f381f832bcecbb",
     "research/phase-eleven/full-height-columns/schubert/check_penultimate_five_six.py": "a2c746d29835d8569634afd4c5fb6807d7a046adb54e6868f8658deba22b2c6c",
-    "research/phase-eleven/full-height-columns/verification/penultimate-five-six-kanako.log": "dbfc54ae413b33d6c645b10349adde8947ad023ffe6d8fc4ce587236f4a6f858"
+    "research/phase-eleven/full-height-columns/verification/penultimate-five-six-kanako.log": "dbfc54ae413b33d6c645b10349adde8947ad023ffe6d8fc4ce587236f4a6f858",
+    "research/phase-eleven/full-height-columns/schubert/penultimate-seven-eight-node-signs.md": "51b90d729abd4b179ac7ba5be172aad9d2a80f509c27aaf053c4d4d837abf746",
+    "research/phase-eleven/full-height-columns/schubert/check_penultimate_seven_eight.py": "961a90e7ffc2e6a38aea1e5521b02d8228a4dd5db6dc495829f99bc980066633",
+    "research/phase-eleven/full-height-columns/verification/penultimate-seven-eight-kanako.log": "eb5df44e74d37a350203525286ff5c0e5550f2fb411797041fc3dcb7abcd0c94"
   },
   "subsequent_scope": [
     {
@@ -279,6 +282,13 @@
       "selection": "m=5 or 6 pure n-2 height, extending combined range 1..6.",
       "certificate": "Exact Bessel and Jacobi node bands starting at N=94 and 177 earlier rational Cauchy index checks.",
       "receipt": "research/phase-eleven/full-height-columns/verification/penultimate-five-six-kanako.log"
+    },
+    {
+      "base_commit": "1131f1b08edaa9d71e3d782e7138a1de8ebcfb8f",
+      "rank": "every admissible rank",
+      "selection": "m=7 or 8 pure n-2 height, extending combined range to 1..8",
+      "certificate": "Exact second-order enclosure from the terminating Jacobi series, separated second-node and interior intervals, and 65 low-rank Cauchy checks.",
+      "receipt": "research/phase-eleven/full-height-columns/verification/penultimate-seven-eight-kanako.log"
     }
   ]
 }
