@@ -6,7 +6,8 @@
   "source_dependencies": {
     "research/phase-eleven/vizing/clone-product.md": "fe0fd289c16f8d27b96ebd89c48e40103a41698067222b9e81252d881028bacd",
     "research/phase-three/vizing.md": "67ffeaeb03204fa6026424f7b2d8a8673c0249d7ddc2f80f4adbe0b64e476832",
-    "research/phase-eleven/vizing/clone-multiplicity-regions.md": "c7041ea28cc77d1333d729fe2eb027ddfe7afa1e903685bc4053cb1951aac7e2"
+    "research/phase-eleven/vizing/clone-multiplicity-regions.md": "c7041ea28cc77d1333d729fe2eb027ddfe7afa1e903685bc4053cb1951aac7e2",
+    "research/phase-eleven/vizing/affine-onset.md": "997df068a297909a15e16476fba0d590254822230e82ce27550da452c371ca55"
   },
   "subsequent_scope": [
     {
@@ -14,6 +15,10 @@
       "scope": "Arbitrary positive integer multiplicities of the independent non-isolated cloning types.",
       "truncation": "M+1, where M=|P||Q|+max(|P|,|Q|)",
       "proof_validation": "Template compression checked by adjacency type. Exact enumeration of products of two stars with one to four leaves checks the sharpness family."
+    },
+    {
+      "base_commit": "c9fdaa403e88b31513909890f89b809280f8890a",
+      "scope": "Earlier uniform affine onset and comparator-only reduction to at most two copies per nonisolated independent type."
     }
   ]
 }

@@ -4,4 +4,6 @@
 
 各类型复制数可独立改变。一个显式截断后的有限图给出全参数的分段仿射精确公式，通用加性误差 $|P||Q|$ 对每对核心大小均可取等。[全参数公式与取等例](clone-multiplicity-regions.md)
 
+共同复制的精确仿射期从 $2|P||Q|+\max(|P|,|Q|)+1$ 开始。对固定基础因子的 Vizing 不等式，只需考虑每类一份或两份。[阈值与收缩证明](affine-onset.md)
+
 [逐项结果](verification/results.jsonl)

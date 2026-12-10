@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 448 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 453 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -3733,3 +3733,48 @@ Ma–Wang 的四删等权充分比较在 k=10 成立，把左端等权和替换�
 两个星图的乘积支配数等于 1 加较小的叶子数。取两组不交星图并使用支配数与矩形值的可加性。
 
 [原文](../phase-eleven/vizing/clone-multiplicity-regions.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-TWO-OUTER-ADJACENT-STRIPS-ALL-ORDERS
+
+对所有 k≥2，等权 Jacobi–Stirling 下降多项式满足 Aₖ,₂≺Aₖ,₁ 和 Aₖ,ₖ₋₁≺Aₖ,ₖ₋₂，两处均为严格交错。
+
+用跨两列的等权递推，把两端的比较归到 Ma–Wang 已证的插入中间式和二保留式。
+
+[原文](../phase-eleven/gessel-lin-zeng/adjacent-deletion-strips.md)
+
+### ML-GLZ-ALTERNATING-DELETION-POSITION-INTERLACING
+
+固定删除集 T=(t₁,…,tᵢ₊₁) 与 S=(s₁,…,sᵢ) 若满足 tⱼ≤sⱼ≤tⱼ₊₁，则 Aₖ,T≺Aₖ,S。若两组删法族逐交叉对满足同一条件，两组各自的非零非负加权和仍严格交错。
+
+先证明包含式删法严格交错，再用固定删除位置的逐根单调性把 S 放入 T 的两组端点之间。
+
+[原文](../phase-eleven/gessel-lin-zeng/adjacent-deletion-strips.md)
+
+### ML-GLZ-DOUBLE-INSERTION-SHARP-COMPARISON-ENDPOINT
+
+对每个 d≥1、L>d 和一对满足 f≺g、deg g=d 的简单负根多项式，0≤a≤1 时 Dₗ₊ₐDₗ f≺Dₗ₊₁Dₗ g。任意 a>1 都存在同次数的反例。
+
+在右侧多项式根处对 a 作线性插值。为证锐利性，把原两组交错根移向负无穷并比较二次极限的右根。
+
+[原文](../phase-eleven/gessel-lin-zeng/four-deletion-induction-obstruction.md)
+
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-COMMON-CLONE-ONSET-INDEPENDENT-OF-SLOPE
+
+共同复制数 L≥2|P||Q|+max(|P|,|Q|)+1 时，全笛卡尔积支配数即等于 Lλ+d，d 为固定且介于 0 与 |P||Q| 的整数。
+
+对有限模板逐一比较各仿射代价，斜率较大的模板从该阈值开始被最佳斜率 λ 的模板压住。
+
+[原文](../phase-eleven/vizing/affine-onset.md)
+
+### ML-VIZING-CLONING-REDUCTION-TO-TWO-COPIES
+
+对固定因子及独立非孤立复制类型，全部复制数的 Vizing 不等式等价于每类型只取一份或两份时的有限核验。最小潜在反例的任一因子中，同一个非空开邻域至多出现两次。
+
+用同类克隆收缩得到积图退缩。最优单因子支配通过把一份选中副本换成共有邻点来覆盖剩余副本，保证截断不改支配数。
+
+[原文](../phase-eleven/vizing/affine-onset.md)
