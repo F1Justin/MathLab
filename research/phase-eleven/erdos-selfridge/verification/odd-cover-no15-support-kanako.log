@@ -1,0 +1,8 @@
+kanako_before {"available": 12622319616, "swap_free": 45056, "memory_stall_10s": 0.0, "disk_free": 3096191197184}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+15a331db2477c3aac4833a0143dedc99045c407c00415966199ee9a7afba27a0  verify_no15_support.py
+no prime 31 loss <= 996875399 / 10^9
+no prime 37 loss <= 1020989613 / 10^9
+3-height <= 3, loss <= 997266836 / 10^9
+primes through 359 rank at most 71 loss <= 999757574 / 10^9; hence rank >= 72
+peak_bytes 51007488

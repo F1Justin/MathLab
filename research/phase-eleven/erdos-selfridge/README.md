@@ -127,3 +127,5 @@ D-np^{a-1},\qquad n(p-1)p^{a-e-1}\ (1\le e<a),\qquad n\ (e=a).
 无十五倍模数的奇数互异覆盖至少使用 110 种不同素因子，周期 \(Q>10^{251}\)。三素因子五倍模数在最大窗口中横跨至少 45 个不同素因子集合，且至少两个符合条件的模数恰含一次 5 并避开 7。 [素因子数](no15-rank.md) · [素因子集合](five-mixed-support-sets.md) · [避开 7](five-rich-seven-free.md)
 
 在无十五倍数情形，三进与五进配对至少涉及九个不同余因子。若恰为九个，其中至少七个必须是素数。在无四十五倍数的情形，至少有四组三候选标签实际出现两种以上。 [余因子证明](folded-distinct-cofactors.md) · [四组证明](folded-prime-pairs.md#提高配对数) · [精确复算](verification/folded-distinct-cofactors-kanako.log)
+
+若无十五倍模数，周期必须含每个不超过 31 的奇素数。无条件的五倍模数窗口也缩到 \(m\le1{,}367{,}219\) 且 \(P^+(m)\le127\)，还有三组更严格的最大素因子窗。 [十个小奇素数](no15-small-prime-divisibility.md) · [四个新窗口](five-window-refinements.md)

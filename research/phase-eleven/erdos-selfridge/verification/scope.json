@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "1260fade98def288b80a7a4af7edb532b6d9db9f6ec891cc07027b09e29d10a1",
+    "research/phase-eleven/erdos-selfridge/README.md": "16213ee67f4b0884f57e6542594ab4c852f414f9a2a96b0aec44fcbe4c39d720",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -89,7 +89,15 @@
     "research/phase-eleven/erdos-selfridge/verify_folded_distinct_cofactors.py": "66da3f9f2614b46ed96a77e1fda0d0c09f4fe9d70c4322602c3030f199246567",
     "research/phase-eleven/erdos-selfridge/verification/folded-distinct-cofactors-kanako.log": "07edef28a1843c04ba41359d56acabd04bafef59e13e34b756c0f36bdce3461a",
     "research/phase-eleven/erdos-selfridge/verify_folded_weights.py": "c9dd47925dd3ac11fb9845f44eaec8d119e3d9638d78a15a215c9adcbb7d3a5f",
-    "research/phase-eleven/erdos-selfridge/verification/folded-weights-kanako.log": "645f9045f18ea9d420d632a0d5bd5ff932326ee8f0f2c57f86d8a73fbaa164f7"
+    "research/phase-eleven/erdos-selfridge/verification/folded-weights-kanako.log": "645f9045f18ea9d420d632a0d5bd5ff932326ee8f0f2c57f86d8a73fbaa164f7",
+    "research/phase-eleven/erdos-selfridge/no15-small-prime-divisibility.md": "77b5fe2acc687ad52056e452bfc227a7da8b02b59303a11ea18f6883ab41546f",
+    "research/phase-eleven/erdos-selfridge/five-window-refinements.md": "8204cc76612b22445d56b780bc9997abb421762fa2e690075ba8cfc792e3478f",
+    "research/phase-eleven/erdos-selfridge/verify_no15_support.py": "15a331db2477c3aac4833a0143dedc99045c407c00415966199ee9a7afba27a0",
+    "research/phase-eleven/erdos-selfridge/verify_five_refinements.py": "12e82d2c928f7fe8d954a42819d61a17931d2cb41ba99750b7b3cc311f239249",
+    "research/phase-eleven/erdos-selfridge/verify_five_window_pareto.py": "1d7010fcf7b287692fbdbc7fa4edecbc6a354fd2b1b517aaedddeeedb640c312",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-no15-support-kanako.log": "f6b393bb709ea2a43ccde177f13d406136d5dac03cefb594ae56abd74639d134",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-refinements-kanako.log": "987ec76ca034b71d4662bc2e66d9535414c2fef70366c1b57a572e4ccfca1eff",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-pareto-kanako.log": "5b8899a50c691ebab5a6b54040891885b63822258babf00e7341444f69b0bd93"
   },
   "subsequent_scope": [
     {
@@ -329,6 +337,16 @@
       "scope": "Nine distinct folded cofactors without a modulus divisible by 15, and four groups with at least two labels without a modulus divisible by 45.",
       "receipt": "folded-distinct-cofactors-kanako.log",
       "method": "Exact first-digit partitions and cofactor weight bounds for the folded residue-class comparison."
+    },
+    {
+      "base_commit": "f04bd3c06a4082330805ba30b8612dc3c3772460",
+      "scope": "Period divisibility by every odd prime at most 31 without multiples of 15, and four unconditional five-multiple windows.",
+      "receipts": [
+        "odd-cover-no15-support-kanako.log",
+        "odd-cover-five-refinements-kanako.log",
+        "odd-cover-five-pareto-kanako.log"
+      ],
+      "method": "Rankwise prime input monotonicity and independent uniform five-coordinate insertion."
     }
   ]
 }

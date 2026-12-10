@@ -1,0 +1,8 @@
+kanako_before {"available": 14879039488, "swap_free": 49152, "memory_stall_10s": 0.0, "disk_free": 3096190861312}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+1d7010fcf7b287692fbdbc7fa4edecbc6a354fd2b1b517aaedddeeedb640c312  verify_five_window_pareto.py
+m <= 12123056, P+ <= 73: strict margin > 18136/10^9
+m <= 2401181, P+ <= 89: strict margin > 2859/10^9
+m <= 1382107, P+ <= 113: strict margin > 83305/10^9
+m <= 1367219, P+ <= 127: strict margin > 6802/10^9
+peak_bytes 13217792

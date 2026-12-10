@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 616 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 618 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -4929,3 +4929,21 @@ Any added terminal of a forced distance-two pair in a localized extension by at 
 精确证书
 
 [原文](../phase-eleven/unit-distance/low-degree-terminal-wedges.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO15-TEN-SMALL-PRIMES
+
+If a distinct odd cover contains no multiple of 15, every odd prime at most 31 divides its period Q, with 13537833083775 dividing Q after combining the independent height bounds.
+
+精确证书
+
+[原文](../phase-eleven/erdos-selfridge/no15-small-prime-divisibility.md)
+
+### ML-ES-FIVE-WINDOWS-INSERTED-COORDINATE
+
+A distinct odd cover contains a modulus divisible by 5 in each simultaneous (modulus, greatest prime factor) window (1367219,127), (1382107,113), (2401181,89), and (12123056,73).
+
+精确证书
+
+[原文](../phase-eleven/erdos-selfridge/five-window-refinements.md)

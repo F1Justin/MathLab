@@ -1,0 +1,19 @@
+kanako_before {"available": 14666280960, "swap_free": 45056, "memory_stall_10s": 0.0, "disk_free": 3096191197184}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+12e82d2c928f7fe8d954a42819d61a17931d2cb41ba99750b7b3cc311f239249  verify_five_refinements.py
+P+ <= 73 loss <= 987050751 / 10^9
+P+ <= 89 loss <= 963603059 / 10^9
+P+ <= 113 loss <= 929240776 / 10^9
+P+ <= 127 loss <= 924813879 / 10^9
+P+ <= 151 loss <= 905848493 / 10^9
+P+ <= 197 loss <= 880685380 / 10^9
+P+ <= 251 loss <= 862819887 / 10^9
+m <= 2000000 P+ <= 113 positive margin >= 9265360 / 10^9
+m <= 3000000 P+ <= 89 positive margin >= 3249752 / 10^9
+m <= 5000000 P+ <= 89 positive margin >= 9724225 / 10^9
+m <= 10000000 P+ <= 89 positive margin >= 16694875 / 10^9
+m <= 30000000 P+ <= 73 positive margin >= 4552480 / 10^9
+m <= 100000000 P+ <= 73 positive margin >= 8297219 / 10^9
+m <= 1000000000 P+ <= 73 positive margin >= 11523218 / 10^9
+m <= 10000000000 P+ <= 73 positive margin >= 12539013 / 10^9
+peak_bytes 50970624
