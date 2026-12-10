@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 711 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 712 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5817,3 +5817,13 @@ For the exact 1693-vertex heptagonal unit-distance seed, adjoining an arbitrary 
 Degree reduction and valuation/chord classification of a single-old-contact star centre, followed by complete exact checking of 57,197 independent stars against 984 verified five-colourings of the seed.
 
 [原文](../phase-eleven/unit-distance/five-point-single-old-star.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-SIX-SAME-TERNARY-BRANCH-AND-ACTUAL15
+
+If an odd distinct covering has no modulus divisible by 45 and exactly six folded repeated groups, its 9 and 27 classes lie in the same live ternary first-digit branch, and an actual modulus 15 class uses a live ternary first digit and a quinary first digit different from the modulus 5 class.
+
+Adaptive second-digit absorption of the heaviest deep label, prime-overlap bounds and exact exhaustion of four labelled root-matching templates with guarded numerical replay.
+
+[原文](../phase-eleven/erdos-selfridge/no45-six-group-root-obstructions.md)

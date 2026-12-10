@@ -1,0 +1,12 @@
+kanako_before {"available": 14774194176, "swap_free": 204800, "memory_stall_10s": 0.0, "disk_free": 3095081316352}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+b3b98c2e52194e405693e8cf2a19c1564889d70879c286793bc0919e6229cc4d  check_no45_six_remaining_weights.py
+7f9d748266341158a006f50476fcb4f0992bd7537911efaa0a53a56683a00fb8  verify_no45_six_remaining_roots.cpp
+Split roots: six prime groups or five prime groups plus one deeper group.
+Four common roots: the same two shapes.
+split branches, six primes: 715 ordinary placements, 7358 marker search nodes, no feasible profile
+split branches, five primes and one deeper group: 187 ordinary placements, 8356 marker search nodes, no feasible profile
+four unrestricted digits, six primes: 187 ordinary placements, 12299 marker search nodes, no feasible profile
+four unrestricted digits, five primes and one deeper group: 51 ordinary placements, 8563 marker search nodes, no feasible profile
+root replay exit=0
+peak_bytes 102936576
