@@ -1,0 +1,7 @@
+kanako_before {"available": 14858993664, "swap_free": 155648, "memory_stall_10s": 0.0, "disk_free": 3095915565056}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+a4ba2255f398fa96f5e5eb9b39a5fd94601e0cb8de3f9ff72e89776b4867ff2e  check_no45_root_positions.py
+Four groups force both 5 and 15 with different five-adic first digits.
+All four forced five-adic labels avoid those digits.
+Both marked trits survive modulo 3, with at least one in the longer branch.
+peak_bytes 13225984

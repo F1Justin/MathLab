@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 628 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 630 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5045,3 +5045,21 @@ At positive Jacobi nodes with r >= 63/64 and n sin(theta) >= 900, all present mi
 证明稿
 
 [原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/outer-node-index.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-FIVE-FOLDED-GROUPS
+
+Every distinct odd cover without a modulus divisible by 45 contains at least five folded groups with at least two of the moduli 3^j d, 5^j d and 3*5^j d, for d>1 coprime to 30, greatest prime factor of d at most 10^7, and j>=1.
+
+证明稿与精确证书
+
+[原文](../phase-eleven/erdos-selfridge/no45-five-folded-groups.md)
+
+### ML-ES-NO45-PURE-THREE-GROUP-THRESHOLDS
+
+Without a modulus divisible by 45, missing the pure modulus 3 forces at least twenty folded groups, and missing an effective pure modulus 9 forces at least eight.
+
+证明稿与精确证书
+
+[原文](../phase-eleven/erdos-selfridge/folded-pure-three-shape.md)

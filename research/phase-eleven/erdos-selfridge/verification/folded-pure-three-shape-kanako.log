@@ -1,0 +1,8 @@
+kanako_before {"available": 14867587072, "swap_free": 155648, "memory_stall_10s": 0.0, "disk_free": 3095915565056}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+fe3ae947d92f55fd0e33f6b763fce3c5564ad50488079be6489939b8f0246d84  verify_folded_pure_three_shape.py
+pure depth 1 missing or redundant: at least 20 groups
+pure depth 2 missing or redundant: at least 8 groups
+pure depth 3 missing or redundant: at least 5 groups
+Exactly four groups force pure ternary union mass > 12/25.
+peak_bytes 13324288

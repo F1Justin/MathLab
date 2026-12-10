@@ -1,0 +1,8 @@
+9cc144f46d2dd66593ce7f252f3feb38fe953766a291ebfa63ad0de6004d6d27  verify_no45_four_groups_impossible.py
+502f9568458fbc86be11c98676c52f5a1773ee54343b485a12c42b9acee0d69f  verify_no45_five_groups_ternary.py
+kanako_before {"available": 14698442752, "swap_free": 282624, "memory_stall_10s": 0.0, "disk_free": 3095915421696}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+four prime first-digit groups: repair <= 547/2142 < 32/125
+one composite first-digit group: repair <= 30013/126126 < 119/500
+one deeper group: repair <= 4699/18018 < 163/625
+peak_bytes 13799424

@@ -1,0 +1,6 @@
+kanako_before {"available": 15031377920, "swap_free": 155648, "memory_stall_10s": 0.0, "disk_free": 3096144187392}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+7ced757e7527c5dad918a2f58a275bebf80e41a6c4147a4fc2c79697aa9f7323  verify_no45_split_ternary.py
+no-five loss <= 708924144 / 10^9
+split-case loss including repair and tail <= 987951178 / 10^9
+peak_bytes 50831360

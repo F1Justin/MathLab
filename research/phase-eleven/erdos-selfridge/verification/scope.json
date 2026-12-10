@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "df1047d13be41f8ad176c3220d8422a13764b1a13cce9b01893c3871b2cb00ad",
+    "research/phase-eleven/erdos-selfridge/README.md": "b0992e3c7d18431e3faf443f84e02664b033326baedcdf0c99a3ea13d195bb94",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -107,7 +107,18 @@
     "research/phase-eleven/erdos-selfridge/shifted-five-no45.md": "2a256a80d449f994f847c5db076f818acc387fd5bfd437afa05a41176b35d13e",
     "research/phase-eleven/erdos-selfridge/check_shifted_no45_structures.py": "8165294cf22b87a47f052e22109961b7f16e8ad3634d78b543ea66f1c0bf9187",
     "research/phase-eleven/erdos-selfridge/verification/shifted-five-kanako.log": "611afce117f2f4c603dfe32cc49ab8c6db191fb0e61053c686f974baa8f5bde4",
-    "research/phase-eleven/erdos-selfridge/verification/shifted-five-no45-kanako.log": "170c7c0eb3d3737f3f670742d7e5a5aa9b0a4bf65cafa18378e381f5b7f55b85"
+    "research/phase-eleven/erdos-selfridge/verification/shifted-five-no45-kanako.log": "170c7c0eb3d3737f3f670742d7e5a5aa9b0a4bf65cafa18378e381f5b7f55b85",
+    "research/phase-eleven/erdos-selfridge/folded-pure-three-shape.md": "9c76154624e30229833cdc5b71dc7d704caf5c98c42db6fb9c8fea3f275fe392",
+    "research/phase-eleven/erdos-selfridge/verify_folded_pure_three_shape.py": "fe3ae947d92f55fd0e33f6b763fce3c5564ad50488079be6489939b8f0246d84",
+    "research/phase-eleven/erdos-selfridge/no45-four-group-root-positions.md": "8fe766fa16638cc1148f6f0ac09f7da666a7b776cce65cd8fe1064f491106389",
+    "research/phase-eleven/erdos-selfridge/check_no45_root_positions.py": "a4ba2255f398fa96f5e5eb9b39a5fd94601e0cb8de3f9ff72e89776b4867ff2e",
+    "research/phase-eleven/erdos-selfridge/verify_no45_split_ternary.py": "7ced757e7527c5dad918a2f58a275bebf80e41a6c4147a4fc2c79697aa9f7323",
+    "research/phase-eleven/erdos-selfridge/no45-five-folded-groups.md": "1b7868aa121c17ca4916a68e97920ddd160e65660f3cb4cf1b86842bb98d3200",
+    "research/phase-eleven/erdos-selfridge/verify_no45_four_groups_impossible.py": "9cc144f46d2dd66593ce7f252f3feb38fe953766a291ebfa63ad0de6004d6d27",
+    "research/phase-eleven/erdos-selfridge/verification/folded-pure-three-shape-kanako.log": "1a06b5c3b32fa493e4b2d188d733d9b0d89d7f39db8b49b2908b8ae647b2a41c",
+    "research/phase-eleven/erdos-selfridge/verification/no45-root-positions-kanako.log": "2c718751abdcfe81797a97e785ef4bbdac848e088e95a0a04939d110c685fa1f",
+    "research/phase-eleven/erdos-selfridge/verification/no45-split-ternary-kanako.log": "6364af6d2e7cdf4d583369fc84d405d0a58c83640b2c999187d5ac299655b331",
+    "research/phase-eleven/erdos-selfridge/verification/no45-four-groups-kanako.log": "823e88d314e1bf2eeafeefd01faeb4a08413dea323f2fcc0ef2b67fbbbc8bf7a"
   },
   "subsequent_scope": [
     {
@@ -372,6 +383,11 @@
         "shifted-five-no45-kanako.log"
       ],
       "method": "Shifted ternary-to-five-adic lifting, loss after coalescing identical projected classes, and exact cubic tails."
+    },
+    {
+      "base_commit": "37a735090f76729b6181430fbf79f49c191b58f1",
+      "coverage": "无四十五倍模数的奇数互异覆盖至少有五个具备两个以上标签的 (3^j d, 5^j d, 3·5^j d) 组，d 的素因子不超过 10^7；给出纯三幂缺失时的必要门槛",
+      "kanako_receipt": "research/phase-eleven/erdos-selfridge/verification/no45-four-groups-kanako.log"
     }
   ]
 }
