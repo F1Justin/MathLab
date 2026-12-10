@@ -230,7 +230,11 @@
     "research/phase-eleven/unit-distance/planar-exterior/k-double-contact-sieve.cpp": "32fb8bee140014272601727b76ff050eed55a74b3073d904cacade6d3f5a5be4",
     "research/phase-eleven/unit-distance/planar-exterior/verify-k-double-contacts.py": "4c78ab47c66b56964fb014c1be65c4c14ce4f30fd2e0f1342d7e34989bf63f7f",
     "research/phase-eleven/unit-distance/verification/k-double-contacts.json.gz": "052a5648b7633291ccb7b4ffcab6b5c9c18d5a1e98a559d0d034a0e4789a2c99",
-    "research/phase-eleven/unit-distance/verification/k-double-contacts-kanako.log": "83f59d41e0f526e66ade352b989bfa601b2cc08f2106ea346c36f7f80f8b7742"
+    "research/phase-eleven/unit-distance/verification/k-double-contacts-kanako.log": "83f59d41e0f526e66ade352b989bfa601b2cc08f2106ea346c36f7f80f8b7742",
+    "research/phase-eleven/unit-distance/planar-four-point-reduction.md": "f1732d0b231af861b7abb6e6689d21af19d671345f5317a451103e2a7ac1c0c2",
+    "research/phase-eleven/unit-distance/planar-exterior/verify-exterior-four-attachments.py": "7b148e97bfc1d4e622d711dbb1bc4b3cf364875a334f29a94072abe12c8ede6a",
+    "research/phase-eleven/unit-distance/verification/exterior-four-attachments.json": "9e34a624378536be2e0ec4f591845aab9e175ed408d8e2ed61c0a4b92266bd1b",
+    "research/phase-eleven/unit-distance/verification/exterior-four-attachments-kanako.log": "a49151ea4ec8a0047e9049faa3b5f73968984c9e7e77f5b534c0c7c8a3f98faa"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -680,6 +684,12 @@
       "base_commit": "b83475198accef4d2785ee6b82a0364b21510a6d",
       "field": "all of K outside M3",
       "contacts": "complete two-or-more old contact census for the fixed seed"
+    },
+    {
+      "base_commit": "94afe8610625bf860759df51e88cbbd3c8d110af",
+      "graph": "exact 1693-point seed",
+      "extensions": "at most four arbitrary points in the plane",
+      "proof": "no minimum-degree-five extension crossing M3 after the complete heptagonal-field double-contact enumeration"
     }
   ]
 }

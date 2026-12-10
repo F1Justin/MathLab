@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 699 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 700 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5701,3 +5701,13 @@ For the exact 1693-point seed, K outside M_3 has precisely 6368 points with two 
 精确复算
 
 [原文](../phase-eleven/unit-distance/double-contact-field-classification.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UDG-PLANAR-FOUR-POINT-M3-REDUCTION
+
+Any non-five-colorable extension of the 1693-point seed by at most four arbitrary planar points remains non-five-colorable when restricted to the added points in M_3. None of the 40484 exterior star choices satisfies the minimum-degree-five conditions.
+
+精确复算
+
+[原文](../phase-eleven/unit-distance/planar-four-point-reduction.md)

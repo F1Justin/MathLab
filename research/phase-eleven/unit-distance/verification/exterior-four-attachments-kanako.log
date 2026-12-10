@@ -1,0 +1,4 @@
+kanako_before {"available": 14526705664, "swap_free": 106496, "memory_stall_10s": 0.0, "disk_free": 3095312838656}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"counts": {"star_choices": 40484}, "exterior_sites": 6382, "external_edges": 6893, "failures": [], "mixed_edges": 538, "star_centres": 6643}
+peak_bytes 190500864
