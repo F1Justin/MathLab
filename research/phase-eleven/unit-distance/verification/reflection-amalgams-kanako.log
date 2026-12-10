@@ -1,0 +1,11 @@
+kanako_before {"available": 14878040064, "swap_free": 94208, "memory_stall_10s": 0.0, "disk_free": 3095374258176}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"attempts": 0, "edges": 20405, "equal_bank_support": 145, "five_conflicts": {}, "overlap": 253, "seam": 826, "terminal_constraint": [257, 1646, "two", "line"], "vertices": 3133}
+{"attempts": 0, "edges": 20385, "equal_bank_support": 179, "five_conflicts": {}, "overlap": 251, "seam": 810, "terminal_constraint": [250, 1642, "two", "line"], "vertices": 3135}
+{"attempts": 0, "edges": 20733, "equal_bank_support": 186, "five_conflicts": {}, "overlap": 219, "seam": 986, "terminal_constraint": [255, 1639, "two", "bisector"], "vertices": 3167}
+{"attempts": 0, "edges": 20704, "equal_bank_support": 173, "five_conflicts": {}, "overlap": 190, "seam": 850, "terminal_constraint": [1033, 1040, "two", "bisector"], "vertices": 3196}
+{"attempts": 0, "edges": 20712, "equal_bank_support": 154, "five_conflicts": {}, "overlap": 180, "seam": 912, "terminal_constraint": [167, 1535, "two", "half-turn"], "vertices": 3206}
+{"attempts": 0, "edges": 20736, "equal_bank_support": 431, "five_conflicts": {}, "overlap": 180, "seam": 876, "terminal_constraint": [257, 1644, "sqrt3", "line"], "vertices": 3206}
+{"attempts": 0, "edges": 20763, "equal_bank_support": 333, "five_conflicts": {}, "overlap": 171, "seam": 818, "terminal_constraint": [1614, 1617, "sqrt3", "bisector"], "vertices": 3215}
+{"attempts": 0, "edges": 20632, "equal_bank_support": 125, "five_conflicts": {}, "overlap": 169, "seam": 738, "terminal_constraint": [280, 291, "two", "line"], "vertices": 3217}
+peak_bytes 269520896

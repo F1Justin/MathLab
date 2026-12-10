@@ -1,0 +1,5 @@
+kanako_before {"available": 14785679360, "swap_free": 106496, "memory_stall_10s": 0.0, "disk_free": 3095314452480}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+001: 3133 vertices, 20405 exact unit edges, six-colouring verified.
+002: 3135 vertices, 20385 exact unit edges, six-colouring verified.
+peak_bytes 37470208

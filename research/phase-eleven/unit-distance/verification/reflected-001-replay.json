@@ -1,0 +1,1 @@
+{"equal-five": "UNKNOWN", "equal_phase_conflicts": [444, 175], "geometry_sha256": "344fb51f0c798e0ec2d779ee19247bd7593962c59b10eac8ad9ee0e6258b6545", "ordinary-five": "UNKNOWN", "ordinary-six": "SAT_VERIFIED", "ordinary_phase_conflicts": [449, 170], "target": [257, 1646, "two", "line"], "unit_edges": 20405, "vertices": 3133}
