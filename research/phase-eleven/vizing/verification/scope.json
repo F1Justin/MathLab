@@ -20,7 +20,8 @@
     "research/phase-eleven/vizing/tight-neighborhood-projection.md": "3baa8e0c8ca2d3d8cf2e51c7d6648e950e2359fbfe9a7b20ee78e55ed3acbec3",
     "research/phase-eleven/vizing/heawood-rank-five.md": "64032e8091792b1e29aaa1de0eb5abd9ff48110ac7428d2e6fcb80625e49797d",
     "research/phase-eleven/vizing/heawood-rank-six.md": "c5a100b52a284e35526574e902fccb4a7a3904830026e5240463d8765abca8ac",
-    "research/phase-eleven/vizing/heawood-all-partners.md": "27643419bb2d8d8495bac0a21d353338dde070e5b87692f6c2dd6602d972259e"
+    "research/phase-eleven/vizing/heawood-all-partners.md": "27643419bb2d8d8495bac0a21d353338dde070e5b87692f6c2dd6602d972259e",
+    "research/phase-eleven/vizing/neighbourhood-edge-cover-projections.md": "8007660d99885e4f57e3b7112c6a6e7c09b60d61fcaa062e3dfa2325a12670f3"
   },
   "subsequent_scope": [
     {
@@ -84,6 +85,12 @@
         "balanced bipartite factors of domination number four with an independent minimum dominating set",
         "arbitrary false-twin multiplicities outside a fixed Heawood anchor"
       ]
+    },
+    {
+      "base_commit": "3bd5918f10f4356d32a6a12dca08b78dc26d2fe3",
+      "graphs": "arbitrary finite minimum dominating set whose closed neighborhoods cover the edges",
+      "weights": "arbitrary nonnegative costs per partner column",
+      "comparison": "fair reception incidence family, exact two-packing and fractional domination parameters"
     }
   ]
 }

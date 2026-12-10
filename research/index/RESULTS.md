@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 690 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 692 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -5619,3 +5619,21 @@ For arbitrary full-height Schubert board widths and ranks at least two, each gam
 [原文](../phase-eleven/full-height-columns/schubert/full-height-root-monotonicity.md)
 
 ## [MathLab 第十一期](../phase-eleven//README.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-EDGE-COVERING-NEIGHBOURHOODS-INTEGER-PROJECTION
+
+If the closed neighborhoods of a minimum dominating set X cover all edges of F, then every domination placement in F square H supports |X| integral dominating projections with pointwise column capacities. With X independent, each designated anchor is retained. The weighted inequality is sharp for edgeless H.
+
+证明稿
+
+[原文](../phase-eleven/vizing/neighbourhood-edge-cover-projections.md)
+
+### ML-VIZING-MULTI-INCIDENCE-PACKING-FRACTIONAL-GAP
+
+The complete pair-incidence family with two vertices per pair has domination number k and two-packing number ceil(k/2). Adjoining one vertex adjacent to all original points preserves both and yields fractional domination number (k+1)/2 for k>=3, while retaining sharp k integral projections.
+
+证明稿
+
+[原文](../phase-eleven/vizing/neighbourhood-edge-cover-projections.md)
