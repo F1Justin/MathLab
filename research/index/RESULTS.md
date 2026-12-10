@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 785 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 786 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6555,3 +6555,13 @@ The 7,119-vertex high-contact geometric pool contains a 6,199-vertex induced sub
 exact-geometry-and-replayed-colour-certificates
 
 [原文](../phase-eleven/unit-distance/five-induced-cover-pilot.md)
+
+## [Schubert 行锥与跑者临界构型](../phase-eleven/row-cones-and-runner-thresholds/README.md)
+
+### ML-RUNNER-PRIME-GRID-NONMULTIPLE-REPLACEMENTS
+
+For the specified 58- and 60-runner threshold configurations, m replacement speeds not divisible by p and b retained phase perturbations of size up to 1/(4p) can yield strict coverage only if 2m+b is at least 48 and 50, respectively. Exactly 24 and 25 nonmultiple tracks suffice to cover all original threshold contact times, so the witness bound is sharp.
+
+integer-endpoint-sweep-and-sharp-residue-cover
+
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/prime-grid-replacement-barrier.md)
