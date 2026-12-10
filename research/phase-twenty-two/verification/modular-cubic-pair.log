@@ -1,0 +1,7 @@
+kanako_before {"available": 16120389632, "swap_free": 1028096, "memory_stall_10s": 0.0, "disk_free": 3107220869120}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"prime": 101, "direction": [2, 3, 5, 7], "leading": 75, "determinants": [1, 3, 7, 99, 96, 100, 1, 4, 5, 98, 5, 15, 10, 96, 96], "matrix": [612, 406], "rank": 406, "product_control_rank": 386, "polynomials_sha256": "8d5d0251384e778f17938a0fd71f1f69948ce9ce7c7b4998a6cf2ee195f985ff"}
+{"prime": 103, "direction": [2, 3, 5, 7], "leading": 76, "determinants": [1, 3, 7, 101, 98, 102, 1, 4, 5, 100, 5, 15, 10, 98, 98], "matrix": [612, 406], "rank": 406, "product_control_rank": 386, "polynomials_sha256": "c22ff8ead5c0484821ead7a1935d624e34ceb762cbc8ead244f61e62b75367ae"}
+{"prime": 107, "direction": [2, 3, 5, 7], "leading": 78, "determinants": [1, 3, 7, 105, 102, 106, 1, 4, 5, 104, 5, 15, 10, 102, 102], "matrix": [612, 406], "rank": 406, "product_control_rank": 386, "polynomials_sha256": "caa7e25d54d9bc0e0369ceb10ee03ae5490e20a39290f39519bba9a40577a94b"}
+{"prime": 109, "direction": [2, 3, 5, 7], "leading": 79, "determinants": [1, 3, 7, 107, 104, 108, 1, 4, 5, 106, 5, 15, 10, 104, 104], "matrix": [612, 406], "rank": 406, "product_control_rank": 386, "polynomials_sha256": "d532b195cb778d5fc7d03567fd41e912610a351e35d1bf84bb74b35c53f8ab55"}
+peak_bytes 25722880

@@ -1,0 +1,7 @@
+# Extending the Eulerian-square finite certificate through row 1200
+
+Write \(A(n,j)=\#\{\pi\in S_n:1+\operatorname{des}(\pi)=j\}\) and take the ordinary matrix square. Every row through \(n=1200\) has a simple zero at zero and \(n-1\) simple negative zeros. After dividing out the common zero, every consecutive pair strictly interlaces through this range. The new contiguous Graeffe segment covers 1040–1200, with its first row overlapping the [existing certificate through 1040](../../priority-frontier/eulerian/finite_graeffe_interlacing.md).
+
+The original checker builds the actual matrix-square coefficients from Eulerian insertion. It applies repeated Graeffe squaring with outward-rounded real balls until separated log-modulus intervals certify distinct moduli. Real conjugation and positivity force the corresponding roots to be simple and strictly negative. Disjoint intervals in the two adjacent rows establish the interlacing. The run used Python-FLINT 0.9.0 under the Kanako single-core worker. [Checker and proof of the radius enclosures](../../priority-frontier/eulerian/finite_graeffe_interlacing.md) · [Run receipt](../verification/kanako-fifth.log)
+
+Reproduce with `check_graeffe_rows.py --first 1040 --through 1200` inside the project compute guard. The remaining gap in the full-row result runs from 1201 up to the existing large-rank theorem at \(\log n\ge1200\). [Mao and Wang, Conjecture 4.1](https://arxiv.org/html/2607.01572v1#S4) · [Large-rank proof and map of certified regions](../../harvest/2026-12-09/eulerian/eulerian-audit.md)

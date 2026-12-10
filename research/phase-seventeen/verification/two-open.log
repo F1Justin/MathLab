@@ -1,0 +1,9 @@
+kanako_before {"available": 18144731136, "swap_free": 8192, "memory_stall_10s": 0.0, "disk_free": 3108753408000}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"n": 81, "removed": [86, 160], "threshold": "1/82", "positive_intervals": 135, "isolated": 0, "required_endpoints": 270, "slow_cap": 133, "fast_cap": 507, "erosion": "28994703330287/603520000000000000"}
+{"n": 81, "removed": [86, 160], "threshold": "1/82", "positive_intervals": 135, "isolated": 0, "required_endpoints": 270, "slow_cap": 133, "fast_cap": 507, "erosion": "28994703330287/603520000000000000", "phase_cell_pairs": 1, "endpoint_masks": 170740, "status": "excluded"}
+{"n": 94, "removed": [136, 54], "threshold": "1/95", "positive_intervals": 121, "isolated": 72, "required_endpoints": 314, "slow_cap": 168, "fast_cap": 322, "erosion": "8229063796493/126198000000000000"}
+{"n": 94, "removed": [136, 54], "threshold": "1/95", "positive_intervals": 121, "isolated": 72, "required_endpoints": 314, "slow_cap": 168, "fast_cap": 322, "erosion": "8229063796493/126198000000000000", "phase_cell_pairs": 0, "endpoint_masks": 110188, "status": "excluded"}
+{"n": 62, "removed": [86, 40], "threshold": "1/63", "positive_intervals": 89, "isolated": 89, "required_endpoints": 267, "slow_cap": 124, "fast_cap": 233, "erosion": "1/7360"}
+{"n": 62, "removed": [86, 40], "threshold": "1/63", "positive_intervals": 89, "isolated": 89, "required_endpoints": 267, "slow_cap": 124, "fast_cap": 233, "erosion": "1/7360", "phase_cell_pairs": 0, "endpoint_masks": 71234, "status": "excluded"}
+peak_bytes 166088704

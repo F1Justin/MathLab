@@ -1,0 +1,56 @@
+kanako_before {"available": 14364704768, "swap_free": 65536, "memory_stall_10s": 0.0, "disk_free": 3107230756864}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+71d87a6429f890e56db0932392cb568c669126f7d2774ea9aade2c8daae40ed3  research/phase-twenty-one/schubert/check_rotating_limit.py
+78312560ba23cbe68f5a3ef636952b6a8fe0f72bef6bf82ecb77e25d3c67ee28  research/phase-twenty-one/runner/retain-multiple.py
+{"domain": "1 <= s <= t <= 10", "precision_bits": 100, "positive_boxes": 951, "outside_triangle": 104, "maximum_depth": 13, "lower_bound": "[0.90001936829701308265743414993 +/- 8.42e-31]"}
+rotating_limit_exit status=0
+{"event": "start", "n": 58, "retained_speed": 118, "multiple_phase": "0", "even_halfwidth": "0", "deletion_patterns": 455126, "odd_speed_work_cap": 4000}
+{"event": "excluded", "n": 58, "multiple_phase": "0", "even_halfwidth": "0", "candidate_boxes": 0, "visited": 1, "pruned": 1, "resolved_rosters": 455126}
+extra_multiple_fixed_exit n=58 offset=0 status=0
+{"event": "start", "n": 58, "retained_speed": 118, "multiple_phase": "1/118", "even_halfwidth": "0", "deletion_patterns": 455126, "odd_speed_work_cap": 4000}
+{"event": "excluded", "n": 58, "multiple_phase": "1/118", "even_halfwidth": "0", "candidate_boxes": 0, "visited": 1, "pruned": 1, "resolved_rosters": 455126}
+extra_multiple_fixed_exit n=58 offset=1 status=0
+usage: retain-multiple.py [-h] [--multiple-phase MULTIPLE_PHASE]
+                          [--even-halfwidth EVEN_HALFWIDTH]
+                          [--speed-cap SPEED_CAP]
+                          [--candidate-limit CANDIDATE_LIMIT]
+                          {58,59,60,61,62} output
+retain-multiple.py: error: argument --multiple-phase: expected one argument
+extra_multiple_fixed_exit n=58 offset=-1 status=2
+{"event": "start", "n": 60, "retained_speed": 122, "multiple_phase": "0", "even_halfwidth": "0", "deletion_patterns": 521855, "odd_speed_work_cap": 4000}
+{"event": "excluded", "n": 60, "multiple_phase": "0", "even_halfwidth": "0", "candidate_boxes": 0, "visited": 1, "pruned": 1, "resolved_rosters": 521855}
+extra_multiple_fixed_exit n=60 offset=0 status=0
+{"event": "start", "n": 60, "retained_speed": 122, "multiple_phase": "1/122", "even_halfwidth": "0", "deletion_patterns": 521855, "odd_speed_work_cap": 4000}
+{"event": "excluded", "n": 60, "multiple_phase": "1/122", "even_halfwidth": "0", "candidate_boxes": 0, "visited": 1, "pruned": 1, "resolved_rosters": 521855}
+extra_multiple_fixed_exit n=60 offset=1 status=0
+usage: retain-multiple.py [-h] [--multiple-phase MULTIPLE_PHASE]
+                          [--even-halfwidth EVEN_HALFWIDTH]
+                          [--speed-cap SPEED_CAP]
+                          [--candidate-limit CANDIDATE_LIMIT]
+                          {58,59,60,61,62} output
+retain-multiple.py: error: argument --multiple-phase: expected one argument
+extra_multiple_fixed_exit n=60 offset=-1 status=2
+{"event": "start", "n": 58, "retained_speed": 118, "multiple_phase": "0", "even_halfwidth": "1/590", "deletion_patterns": 455126, "odd_speed_work_cap": 4000}
+{"event": "relaxed-candidates", "n": 58, "multiple_phase": "0", "even_halfwidth": "1/590", "candidate_boxes": 12, "visited": 122, "pruned": 100, "resolved_rosters": 107502, "terminal": 12, "relaxed_rosters": 12}
+extra_multiple_relaxed_exit n=58 factor=10 status=0
+{"event": "start", "n": 58, "retained_speed": 118, "multiple_phase": "0", "even_halfwidth": "1/295", "deletion_patterns": 455126, "odd_speed_work_cap": 4000}
+{"event": "relaxed-candidates", "n": 58, "multiple_phase": "0", "even_halfwidth": "1/295", "candidate_boxes": 12, "visited": 67, "pruned": 50, "resolved_rosters": 101678, "terminal": 12, "relaxed_rosters": 12}
+extra_multiple_relaxed_exit n=58 factor=5 status=0
+{"event": "start", "n": 58, "retained_speed": 118, "multiple_phase": "0", "even_halfwidth": "1/118", "deletion_patterns": 455126, "odd_speed_work_cap": 4000}
+{"event": "relaxed-candidates", "n": 58, "multiple_phase": "0", "even_halfwidth": "1/118", "candidate_boxes": 12, "visited": 42, "pruned": 26, "resolved_rosters": 100880, "terminal": 12, "relaxed_rosters": 12}
+extra_multiple_relaxed_exit n=58 factor=2 status=0
+{"event": "start", "n": 60, "retained_speed": 122, "multiple_phase": "0", "even_halfwidth": "1/610", "deletion_patterns": 521855, "odd_speed_work_cap": 4000}
+{"event": "relaxed-candidates", "n": 60, "multiple_phase": "0", "even_halfwidth": "1/610", "candidate_boxes": 12, "visited": 127, "pruned": 105, "resolved_rosters": 119050, "terminal": 12, "relaxed_rosters": 12}
+extra_multiple_relaxed_exit n=60 factor=10 status=0
+{"event": "start", "n": 60, "retained_speed": 122, "multiple_phase": "0", "even_halfwidth": "1/305", "deletion_patterns": 521855, "odd_speed_work_cap": 4000}
+{"event": "relaxed-candidates", "n": 60, "multiple_phase": "0", "even_halfwidth": "1/305", "candidate_boxes": 12, "visited": 71, "pruned": 54, "resolved_rosters": 112603, "terminal": 12, "relaxed_rosters": 12}
+extra_multiple_relaxed_exit n=60 factor=5 status=0
+{"event": "start", "n": 60, "retained_speed": 122, "multiple_phase": "0", "even_halfwidth": "1/122", "deletion_patterns": 521855, "odd_speed_work_cap": 4000}
+{"event": "relaxed-candidates", "n": 60, "multiple_phase": "0", "even_halfwidth": "1/122", "candidate_boxes": 12, "visited": 44, "pruned": 28, "resolved_rosters": 111722, "terminal": 12, "relaxed_rosters": 12}
+extra_multiple_relaxed_exit n=60 factor=2 status=0
+{"group": 0, "radius": 20, "Taylor_order": 37, "tiles": 128, "leaves": 128, "depth": 0, "directed_lower_bound": "11284459045413952652225414579/1267650600228229401496703205376"}
+{"group": 1, "radius": 20, "Taylor_order": 37, "tiles": 128, "leaves": 128, "depth": 0, "directed_lower_bound": "19987879280532031924122939191/1267650600228229401496703205376"}
+{"group": 2, "radius": 20, "Taylor_order": 37, "tiles": 128, "leaves": 154, "depth": 5, "directed_lower_bound": "5769355615879578974356831771/633825300114114700748351602688"}
+{"directions": [[-99999, -387], [-99499, 10002], [-97155, 23682], [-83869, 54461], [-29052, 95687], [5055, 99872], [36399, 93140], [76323, 64612], [93140, 36399], [97522, 22123], [98946, 14481], [99559, 9383], [99868, 5139], [99992, 1291], [99971, -2423], [99779, -6638], [99212, -12529], [97128, -23796], [82234, -56899], [33511, -94218], [13509, -99083], [4830, -99883], [-1573, -99988], [-8645, -99626], [-20294, -97919], [-49203, -87058], [-88185, -47153], [-96940, -24549], [-98888, -14872], [-99508, -9907], [-99776, -6686], [-99910, -4248], [-99977, -2137], [-100000, -142], [-99983, 1866], [-99916, 4097], [-99762, 6888], [-99397, 10961], [-98284, 18447], [-92282, 38523], [-51795, 85541], [-21201, 97727], [-11136, 99378], [-6085, 99815], [-2665, 99964], [203, 100000], [3095, 99952], [6592, 99782], [11958, 99282], [23241, 97262], [56124, 82766], [92244, 38613], [97988, 19960], [99177, 12807], [99596, 8985], [99789, 6493], [99892, 4646], [99951, 3116], [99985, 1745], [99999, 478], [99997, -769], [99978, -2079], [99937, -3553], [99857, -5353], [99696, -7788], [99327, -11581], [98192, -18932], [91872, -39491], [50564, -86274], [21489, -97664], [12114, -99264], [7628, -99709], [4834, -99883], [2761, -99962], [1018, -99995], [-619, -99998], [-2395, -99971], [-4529, -99897], [-7457, -99722], [-12269, -99244], [-22692, -97391], [-55526, -83168], [-92811, -37230], [-98155, -19119], [-99232, -12368], [-99608, -8848], [-99781, -6617], [-99874, -5017], [-99929, -3766], [-99963, -2722], [-99984, -1801], [-99995, -950], [-100000, -128], [-99998, 699], [-99988, 1568], [-99968, 2526], [-99934, 3639], [-99874, 5014], [-99765, 6854], [-99539, 9593], [-98961, 14379], [-96743, 25314], [-79374, 60826], [-33065, 94375], [-16646, 98605], [-10393, 99458], [-7069, 99750], [-4916, 99879], [-3324, 99945], [-2026, 99979], [-874, 99996], [226, 100000], [1356, 99991], [2605, 99966], [4103, 99916], [6075, 99815], [9007, 99594], [14188, 98988], [26354, 96465], [64990, 76002], [94621, 32356], [98458, 17495], [99321, 11636], [99638, 8506], [99788, 6513], [99870, 5093], [99920, 3999], [99952, 3104], [99973, 2335]], "direction_denominator": 100000}
+schubert_radius_twenty_exit status=0
+peak_bytes 1029967872

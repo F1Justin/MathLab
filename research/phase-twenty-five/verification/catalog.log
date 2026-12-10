@@ -1,0 +1,23 @@
+kanako_before {"available": 15655505920, "swap_free": 466944, "memory_stall_10s": 0.0, "disk_free": 3106423787520}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+arc events 475614, support cells 47473
+{"n": 58, "radius": "999999941/59000000000", "candidates": 3181, "speeds": 119, "unique_cells": 41626, "smallest_support": 7}
+{"round": 1, "unmet_cells": 3006}
+{"n": 58, "result": "unknown", "rounds": 2, "clauses": 3600, "best_unmet_cells": 3006, "candidates": 3181, "speeds": 119, "unique_cells": 41626, "smallest_support": 7}
+arc events 470182, support cells 40531
+{"n": 65, "radius": "499999967/33000000000", "candidates": 3275, "speeds": 119, "unique_cells": 35678, "smallest_support": 7}
+{"round": 1, "unmet_cells": 1656}
+{"round": 2, "unmet_cells": 1257}
+{"round": 3, "unmet_cells": 658}
+{"round": 4, "unmet_cells": 318}
+{"round": 5, "unmet_cells": 222}
+{"round": 6, "unmet_cells": 117}
+{"round": 8, "unmet_cells": 42}
+{"round": 10, "unmet_cells": 38}
+{"n": 65, "result": "unsat", "rounds": 12, "clauses": 5456, "best_unmet_cells": 38, "candidates": 3275, "speeds": 119, "unique_cells": 35678, "smallest_support": 7}
+arc events 403194, support cells 31614
+{"n": 94, "radius": "199999981/19000000000", "candidates": 1895, "speeds": 132, "unique_cells": 25527, "smallest_support": 7}
+{"round": 1, "unmet_cells": 672}
+{"round": 2, "unmet_cells": 298}
+{"n": 94, "result": "unsat", "rounds": 3, "clauses": 3898, "best_unmet_cells": 298, "candidates": 1895, "speeds": 132, "unique_cells": 25527, "smallest_support": 7}
+peak_bytes 182689792

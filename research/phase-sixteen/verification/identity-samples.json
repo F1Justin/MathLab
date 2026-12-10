@@ -1,0 +1,7 @@
+{
+  "scope": "Small exact arithmetic checks of analytic proof identities. The stated theorems use the proofs, not the sample sizes.",
+  "schubert_backward_endpoint_derivatives": 278,
+  "gamma_reciprocal_delay_derivatives": 300,
+  "cayley_adapted_quadratics": 32,
+  "cayley_mixed_cubic_shears": 160
+}

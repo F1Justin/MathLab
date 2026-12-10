@@ -1,0 +1,19 @@
+kanako_before {"available": 16563200000, "swap_free": 237568, "memory_stall_10s": 0.0, "disk_free": 3109928984576}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"mode": "shared root", "ranks": [7, 8], "first_mask": [1], "second_mask": [1, 6], "weights": ["78683446339/30015685333680", "100304304568003/15007842666840"], "normalized_root": "8/9", "physical_root": "-1/17"}
+obstruction-status=0
+{"mode": "large rank", "height": 3, "floor": 64, "cut": "1/30", "linear": 7, "quadratic": 28}
+height3-large-status=0
+{"mode": "finite", "height": 3, "from": 5, "through": 10, "leaves": 87, "max_depth": 7}
+{"mode": "finite", "height": 3, "from": 5, "through": 20, "leaves": 414, "max_depth": 10}
+{"mode": "finite", "height": 3, "from": 5, "through": 30, "leaves": 980, "max_depth": 11}
+{"mode": "finite", "height": 3, "from": 5, "through": 40, "leaves": 1824, "max_depth": 13}
+{"mode": "finite", "height": 3, "from": 5, "through": 50, "leaves": 2912, "max_depth": 14}
+{"mode": "finite", "height": 3, "from": 5, "through": 60, "leaves": 4235, "max_depth": 14}
+{"mode": "finite", "height": 3, "from": 5, "through": 63, "leaves": 4689, "max_depth": 15}
+height3-finite-status=0
+{"mode": "large rank", "height": 4, "floor": 128, "cut": "1/45", "linear": 15, "quadratic": 120}
+height4-large-status=0
+{"mode": "large rank", "height": 5, "floor": 160, "cut": "1/70", "linear": 31, "quadratic": 496}
+height5-large-status=0
+peak_bytes 85295104

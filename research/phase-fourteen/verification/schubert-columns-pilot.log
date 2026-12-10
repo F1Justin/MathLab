@@ -1,0 +1,23 @@
+kanako_before {"available": 17152606208, "swap_free": 307200, "memory_stall_10s": 0.0, "disk_free": 3109928726528}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"mode": "finite", "height": 4, "cone": "masks", "from": 6, "through": 6, "leaves": 16, "max_depth": 6}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 10, "leaves": 53, "max_depth": 7}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 20, "leaves": 376, "max_depth": 10}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 30, "leaves": 951, "max_depth": 11}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 10, "leaves": 38, "max_depth": 7}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 20, "leaves": 368, "max_depth": 10}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 25, "leaves": 622, "max_depth": 10}
+Traceback (most recent call last):
+  File "/data/justin/mathlab-runs/phase-fourteen-01a25b36/publication/main/research/phase-fourteen/schubert/row_cone.py", line 294, in <module>
+    main()
+    ~~~~^^
+  File "/data/justin/mathlab-runs/phase-fourteen-01a25b36/publication/main/research/phase-fourteen/schubert/row_cone.py", line 277, in main
+    large(args.height,args.floor,fmpq(args.cut))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/justin/mathlab-runs/phase-fourteen-01a25b36/publication/main/research/phase-fourteen/schubert/row_cone.py", line 257, in large
+    positive(q-s.Rational(7*first(i)*first(j),8)*den,floor,zero,cut)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/justin/mathlab-runs/phase-fourteen-01a25b36/publication/main/research/phase-fourteen/schubert/row_cone.py", line 231, in positive
+    raise ArithmeticError(("symbolic chart unresolved",rank_floor,str(lo),str(hi)))
+ArithmeticError: ('symbolic chart unresolved', 192, '0', '1/96')
+peak_bytes 76197888

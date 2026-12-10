@@ -1,0 +1,4 @@
+kanako_before {"available": 15876661248, "swap_free": 14958592, "memory_stall_10s": 0.0, "disk_free": 3106929618944}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"prime": 101, "slice_coefficients": [2, 3, 5, 7, 11], "quintic_terms": 122, "macaulay_degree": 16, "rows": 9100, "columns": 4845, "rank": 4845, "quintic_sha256": "1b697a0b291be31c928153321b4ef01219f60bbdb8184fdb99aaf4f593594b70"}
+peak_bytes 912424960

@@ -1,0 +1,13 @@
+kanako_before {"available": 16612163584, "swap_free": 6017024, "memory_stall_10s": 0.0, "disk_free": 3110215602176}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+COVER 7 7 0 81 ('relative', 4)
+COVER 8 7 0 81 ('relative', 4)
+COVER 8 8 0 81 ('relative', 4)
+COVER 9 8 0 81 ('relative', 4)
+COVER 9 9 0 81 ('relative', 4)
+COVER 10 9 0 81 ('relative', 4)
+COVER 10 10 0 81 ('relative', 4)
+COVER 10 10 1 81 (30, 48, 96, 224)
+COVER 10 10 2 81 (30, 48, 96, 224)
+COVER 10 10 12 81 (30, 60, 120)
+peak_bytes 122097664

@@ -1,0 +1,17 @@
+kanako_before {"available": 17140068352, "swap_free": 315392, "memory_stall_10s": 0.0, "disk_free": 3109906862080}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"n": 69, "radius": "1/70", "strict": false, "template_radius": "1/70", "verified_closed_cover": true}
+SURGERY 58 bounded slots, largest cap 2268 unbounded slots []
+SEARCH box-input-best-58-1947.txt 1/59 1/10 1 1 149 21992 exact boxes
+MODEL 0 0.0006442020455410836 166 0
+MODEL 1 0.00023124084902724547 156 40
+MODEL 3 0.00019962722612558662 120 120
+UNSAT round=4 
+SURGERY 65 bounded slots, largest cap 4760 unbounded slots [136, 138, 132, 134]
+SEARCH polished-69.json 99999999993/7000000000000 1/10 1 1 201 88225 exact boxes
+MODEL 0 0.0007119664562075031 172 0
+MODEL 1 0.0002935337189433954 162 40
+UNSAT round=2 
+REPLAY surgery-58-critical.json UNSAT 833
+REPLAY surgery-69-strict.json UNSAT 673
+peak_bytes 94896128

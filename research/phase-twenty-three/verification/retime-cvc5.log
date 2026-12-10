@@ -1,0 +1,11 @@
+kanako_before {"available": 15085789184, "swap_free": 14958592, "memory_stall_10s": 0.0, "disk_free": 3106954428416}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+REPLAY 58-1.json UNSAT 801
+CVC5 b'1.3.2-modified' 58-1.smt2 unsat
+REPLAY 58-2.json UNSAT 801
+CVC5 b'1.3.2-modified' 58-2.smt2 unsat
+REPLAY 60-1.json UNSAT 801
+CVC5 b'1.3.2-modified' 60-1.smt2 unsat
+REPLAY 60-2.json UNSAT 801
+CVC5 b'1.3.2-modified' 60-2.smt2 unsat
+peak_bytes 185729024

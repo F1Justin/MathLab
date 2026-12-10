@@ -1,0 +1,99 @@
+{
+  "base_commit": "bec8d19a26beec861a52a7a86ad6c521d55bfae8",
+  "reviewed_results": 9,
+  "indexed_source_statements": 5,
+  "existing_identical_source_statements": 0,
+  "validated_relative_links": 37,
+  "validated_relative_anchors": 15,
+  "schubert": {
+    "adjacent_rank_floor": "C K with absolute existential C",
+    "selected_column_set_weights": "arbitrary shared nonnegative weights",
+    "extension": "empty row"
+  },
+  "gamma": {
+    "ordered_and_low_shape_cutoff": "(d+2)^(64d)",
+    "moderate_shape_range": "1<=kappa<=d^2",
+    "moderate_shape_cutoff": "(d+2)^(C(d+kappa))",
+    "whole_shape_axis": "d^2 log(d+2)=o(log j)"
+  },
+  "runner": {
+    "strict_new_sizes": [],
+    "from_public_57": {
+      "input": "public-57.txt",
+      "input_sha256": "477b7b02f2aac0dd47f8e9b6db5258e97e03fb8a9a18808bff612fabf35b275f",
+      "radius": "1/59",
+      "phase_half_width": "1/4000",
+      "all_speed_deletions": 57,
+      "largest_speed_cap": 35151,
+      "smallest_excess_of_probe_count_over_two_capacities": 122
+    },
+    "from_public_80": {
+      "input": "public-80.txt",
+      "input_sha256": "2b005ab4542224bc3d0b54d5b21c3532039c512d1bdead00a04ac0818c2eb97f",
+      "radius": "1/82",
+      "phase_half_width": "0",
+      "all_speed_deletions": 80,
+      "largest_speed_cap": 6169,
+      "smallest_excess_of_probe_count_over_two_capacities": 44
+    },
+    "opposite_contact_replays": [
+      {
+        "n": 58,
+        "verified_radius": "1/59",
+        "opposite_contacts": 3
+      },
+      {
+        "n": 60,
+        "verified_radius": "1/61",
+        "opposite_contacts": 2
+      }
+    ],
+    "shared_phase_solver_case": {
+      "radius": "1/59",
+      "width": "1/500",
+      "free_speeds": [
+        5,
+        25
+      ],
+      "status": "UNSAT",
+      "rounds": 3,
+      "checks": 1265
+    }
+  },
+  "cayley": {
+    "field_size_floor": 4096,
+    "characteristic_strictly_greater_than": 5,
+    "nonguarded_norm_maximum_forms": 4,
+    "constant_guard_norm_maximum_forms": 4,
+    "spanning_quintic_overall_bound": 5
+  },
+  "history_inventory": {
+    "repositories": {
+      "mathlab": {
+        "commits": 253,
+        "trees": 253,
+        "file_versions": 2359,
+        "commits_outside_refs_and_reflogs": []
+      }
+    },
+    "file_versions": 2359,
+    "statement_texts": 2489,
+    "statement_texts_absent_from_checkout": 114
+  },
+  "model_response_inventory": {
+    "runs": 87,
+    "response_status_counts": {
+      "completed": 78,
+      "incomplete": 5,
+      "failed": 4
+    },
+    "answer_copy_counts": {
+      "matches": 83,
+      "no-visible-answer": 4
+    },
+    "visible_outputs": 82,
+    "identical_visible_outputs": 0,
+    "statement_candidates": 35,
+    "candidate_texts_repeated_across_runs": 0
+  }
+}

@@ -1,0 +1,474 @@
+kanako_before {"available": 16776699904, "swap_free": 5578752, "memory_stall_10s": 0.0, "disk_free": 3110303453184}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+SEED polished-84 nominal holes 5
+BOX 84 polished-84 1/100
+runners=84 radius=0.011764705872352942 width=0.00011764705872352941 components=151
+scout=no-assignment nodes=2
+BOX 84 polished-84 1/20
+runners=84 radius=0.011764705872352942 width=0.000588235293617647 components=461
+scout=no-assignment nodes=3
+BOX 84 polished-84 3/20
+runners=84 radius=0.011764705872352942 width=0.0017647058808529412 components=1522
+scout=no-assignment nodes=5
+BOX 84 polished-84 3/10
+runners=84 radius=0.011764705872352942 width=0.0035294117617058825 components=2635
+scout=no-assignment nodes=5
+BOX 84 polished-84 1/2
+runners=84 radius=0.011764705872352942 width=0.005882352936176471 components=3695
+scout=no-assignment nodes=857
+BOX 84 polished-84 7/10
+runners=84 radius=0.011764705872352942 width=0.008235294110647058 components=4324
+scout=stopped reason=branch limit
+SEED best-84-1003 nominal holes 1
+BOX 84 best-84-1003 1/100
+runners=84 radius=0.011764705872352942 width=0.00011764705872352941 components=153
+scout=no-assignment nodes=2
+BOX 84 best-84-1003 1/20
+runners=84 radius=0.011764705872352942 width=0.000588235293617647 components=463
+scout=no-assignment nodes=3
+BOX 84 best-84-1003 3/20
+runners=84 radius=0.011764705872352942 width=0.0017647058808529412 components=1520
+scout=no-assignment nodes=5
+BOX 84 best-84-1003 3/10
+runners=84 radius=0.011764705872352942 width=0.0035294117617058825 components=2637
+scout=no-assignment nodes=5
+BOX 84 best-84-1003 1/2
+runners=84 radius=0.011764705872352942 width=0.005882352936176471 components=3697
+scout=no-assignment nodes=1533
+BOX 84 best-84-1003 7/10
+runners=84 radius=0.011764705872352942 width=0.008235294110647058 components=4324
+scout=stopped reason=branch limit
+SEED best-84-3709 nominal holes 1
+BOX 84 best-84-3709 1/100
+runners=84 radius=0.011764705872352942 width=0.00011764705872352941 components=153
+scout=no-assignment nodes=2
+BOX 84 best-84-3709 1/20
+runners=84 radius=0.011764705872352942 width=0.000588235293617647 components=463
+scout=no-assignment nodes=3
+BOX 84 best-84-3709 3/20
+runners=84 radius=0.011764705872352942 width=0.0017647058808529412 components=1520
+scout=no-assignment nodes=5
+BOX 84 best-84-3709 3/10
+runners=84 radius=0.011764705872352942 width=0.0035294117617058825 components=2637
+scout=no-assignment nodes=5
+BOX 84 best-84-3709 1/2
+runners=84 radius=0.011764705872352942 width=0.005882352936176471 components=3697
+scout=no-assignment nodes=1533
+BOX 84 best-84-3709 7/10
+runners=84 radius=0.011764705872352942 width=0.008235294110647058 components=4324
+scout=stopped reason=branch limit
+SEED best-84-9803 nominal holes 1
+BOX 84 best-84-9803 1/100
+runners=84 radius=0.011764705872352942 width=0.00011764705872352941 components=153
+scout=no-assignment nodes=2
+BOX 84 best-84-9803 1/20
+runners=84 radius=0.011764705872352942 width=0.000588235293617647 components=463
+scout=no-assignment nodes=3
+BOX 84 best-84-9803 3/20
+runners=84 radius=0.011764705872352942 width=0.0017647058808529412 components=1520
+scout=no-assignment nodes=5
+BOX 84 best-84-9803 3/10
+runners=84 radius=0.011764705872352942 width=0.0035294117617058825 components=2637
+scout=no-assignment nodes=5
+BOX 84 best-84-9803 1/2
+runners=84 radius=0.011764705872352942 width=0.005882352936176471 components=3697
+scout=no-assignment nodes=1533
+BOX 84 best-84-9803 7/10
+runners=84 radius=0.011764705872352942 width=0.008235294110647058 components=4324
+scout=stopped reason=branch limit
+SEED polished-81 nominal holes 3
+BOX 81 polished-81 1/100
+runners=81 radius=0.012195121941219512 width=0.00012195121941219512 components=120
+scout=no-assignment nodes=3
+BOX 81 polished-81 1/20
+runners=81 radius=0.012195121941219512 width=0.0006097560970609756 components=536
+scout=no-assignment nodes=3
+BOX 81 polished-81 3/20
+runners=81 radius=0.012195121941219512 width=0.0018292682911829267 components=1427
+scout=no-assignment nodes=5
+BOX 81 polished-81 3/10
+runners=81 radius=0.012195121941219512 width=0.0036585365823658535 components=2459
+scout=stopped reason=branch limit
+BOX 81 polished-81 1/2
+runners=81 radius=0.012195121941219512 width=0.006097560970609756 components=3529
+scout=stopped reason=branch limit
+BOX 81 polished-81 7/10
+scout=timeout
+SEED exact-polished-81 nominal holes 3
+BOX 81 exact-polished-81 1/100
+runners=81 radius=0.012195121941219512 width=0.00012195121941219512 components=120
+scout=no-assignment nodes=3
+BOX 81 exact-polished-81 1/20
+runners=81 radius=0.012195121941219512 width=0.0006097560970609756 components=536
+scout=no-assignment nodes=3
+BOX 81 exact-polished-81 3/20
+runners=81 radius=0.012195121941219512 width=0.0018292682911829267 components=1427
+scout=no-assignment nodes=5
+BOX 81 exact-polished-81 3/10
+runners=81 radius=0.012195121941219512 width=0.0036585365823658535 components=2459
+scout=stopped reason=branch limit
+BOX 81 exact-polished-81 1/2
+runners=81 radius=0.012195121941219512 width=0.006097560970609756 components=3529
+scout=stopped reason=branch limit
+BOX 81 exact-polished-81 7/10
+scout=timeout
+SEED best-81-1800 nominal holes 21
+BOX 81 best-81-1800 1/100
+runners=81 radius=0.012195121941219512 width=0.00012195121941219512 components=182
+scout=no-assignment nodes=3
+BOX 81 best-81-1800 1/20
+runners=81 radius=0.012195121941219512 width=0.0006097560970609756 components=410
+scout=no-assignment nodes=3
+BOX 81 best-81-1800 3/20
+runners=81 radius=0.012195121941219512 width=0.0018292682911829267 components=1189
+scout=no-assignment nodes=3
+BOX 81 best-81-1800 3/10
+runners=81 radius=0.012195121941219512 width=0.0036585365823658535 components=2552
+scout=no-assignment nodes=3
+BOX 81 best-81-1800 1/2
+runners=81 radius=0.012195121941219512 width=0.006097560970609756 components=3600
+scout=no-assignment nodes=5
+BOX 81 best-81-1800 7/10
+scout=timeout
+SEED best-81-1997 nominal holes 1
+BOX 81 best-81-1997 1/100
+runners=81 radius=0.012195121941219512 width=0.00012195121941219512 components=120
+scout=no-assignment nodes=3
+BOX 81 best-81-1997 1/20
+runners=81 radius=0.012195121941219512 width=0.0006097560970609756 components=536
+scout=no-assignment nodes=3
+BOX 81 best-81-1997 3/20
+runners=81 radius=0.012195121941219512 width=0.0018292682911829267 components=1427
+scout=no-assignment nodes=7
+BOX 81 best-81-1997 3/10
+runners=81 radius=0.012195121941219512 width=0.0036585365823658535 components=2459
+scout=stopped reason=branch limit
+BOX 81 best-81-1997 1/2
+runners=81 radius=0.012195121941219512 width=0.006097560970609756 components=3529
+scout=stopped reason=branch limit
+BOX 81 best-81-1997 7/10
+runners=81 radius=0.012195121941219512 width=0.008536585358853658 components=4015
+scout=stopped reason=branch limit
+SEED best-81-4101 nominal holes 1
+BOX 81 best-81-4101 1/100
+runners=81 radius=0.012195121941219512 width=0.00012195121941219512 components=120
+scout=no-assignment nodes=3
+BOX 81 best-81-4101 1/20
+runners=81 radius=0.012195121941219512 width=0.0006097560970609756 components=536
+scout=no-assignment nodes=3
+BOX 81 best-81-4101 3/20
+runners=81 radius=0.012195121941219512 width=0.0018292682911829267 components=1427
+scout=no-assignment nodes=7
+BOX 81 best-81-4101 3/10
+runners=81 radius=0.012195121941219512 width=0.0036585365823658535 components=2459
+scout=stopped reason=branch limit
+BOX 81 best-81-4101 1/2
+runners=81 radius=0.012195121941219512 width=0.006097560970609756 components=3529
+scout=stopped reason=branch limit
+BOX 81 best-81-4101 7/10
+runners=81 radius=0.012195121941219512 width=0.008536585358853658 components=4015
+scout=stopped reason=branch limit
+SEED best-81-607 nominal holes 1
+BOX 81 best-81-607 1/100
+runners=81 radius=0.012195121941219512 width=0.00012195121941219512 components=120
+scout=no-assignment nodes=3
+BOX 81 best-81-607 1/20
+runners=81 radius=0.012195121941219512 width=0.0006097560970609756 components=536
+scout=no-assignment nodes=3
+BOX 81 best-81-607 3/20
+runners=81 radius=0.012195121941219512 width=0.0018292682911829267 components=1427
+scout=no-assignment nodes=7
+BOX 81 best-81-607 3/10
+runners=81 radius=0.012195121941219512 width=0.0036585365823658535 components=2459
+scout=stopped reason=branch limit
+BOX 81 best-81-607 1/2
+runners=81 radius=0.012195121941219512 width=0.006097560970609756 components=3529
+scout=stopped reason=branch limit
+BOX 81 best-81-607 7/10
+runners=81 radius=0.012195121941219512 width=0.008536585358853658 components=4015
+scout=stopped reason=branch limit
+SEED polished-94 nominal holes 76
+BOX 94 polished-94 1/100
+runners=94 radius=0.010526315779473685 width=0.00010526315779473684 components=188
+scout=no-assignment nodes=3
+BOX 94 polished-94 1/20
+runners=94 radius=0.010526315779473685 width=0.0005263157889736842 components=560
+scout=no-assignment nodes=3
+BOX 94 polished-94 3/20
+runners=94 radius=0.010526315779473685 width=0.0015789473669210526 components=1715
+scout=no-assignment nodes=3
+BOX 94 polished-94 3/10
+runners=94 radius=0.010526315779473685 width=0.003157894733842105 components=3436
+scout=no-assignment nodes=3
+BOX 94 polished-94 1/2
+runners=94 radius=0.010526315779473685 width=0.0052631578897368424 components=4884
+scout=no-assignment nodes=3
+BOX 94 polished-94 7/10
+runners=94 radius=0.010526315779473685 width=0.007368421045631579 components=5495
+scout=no-assignment nodes=3
+SEED exact-polished-94 nominal holes 76
+BOX 94 exact-polished-94 1/100
+runners=94 radius=0.010526315779473685 width=0.00010526315779473684 components=188
+scout=no-assignment nodes=3
+BOX 94 exact-polished-94 1/20
+runners=94 radius=0.010526315779473685 width=0.0005263157889736842 components=560
+scout=no-assignment nodes=3
+BOX 94 exact-polished-94 3/20
+runners=94 radius=0.010526315779473685 width=0.0015789473669210526 components=1715
+scout=no-assignment nodes=3
+BOX 94 exact-polished-94 3/10
+runners=94 radius=0.010526315779473685 width=0.003157894733842105 components=3436
+scout=no-assignment nodes=3
+BOX 94 exact-polished-94 1/2
+runners=94 radius=0.010526315779473685 width=0.0052631578897368424 components=4884
+scout=no-assignment nodes=3
+BOX 94 exact-polished-94 7/10
+runners=94 radius=0.010526315779473685 width=0.007368421045631579 components=5495
+scout=no-assignment nodes=3
+SEED best-94-6700 nominal holes 42
+BOX 94 best-94-6700 1/100
+runners=94 radius=0.010526315779473685 width=0.00010526315779473684 components=188
+scout=no-assignment nodes=3
+BOX 94 best-94-6700 1/20
+runners=94 radius=0.010526315779473685 width=0.0005263157889736842 components=558
+scout=no-assignment nodes=3
+BOX 94 best-94-6700 3/20
+runners=94 radius=0.010526315779473685 width=0.0015789473669210526 components=1715
+scout=no-assignment nodes=3
+BOX 94 best-94-6700 3/10
+runners=94 radius=0.010526315779473685 width=0.003157894733842105 components=3436
+scout=no-assignment nodes=3
+BOX 94 best-94-6700 1/2
+runners=94 radius=0.010526315779473685 width=0.0052631578897368424 components=4884
+scout=no-assignment nodes=3
+BOX 94 best-94-6700 7/10
+runners=94 radius=0.010526315779473685 width=0.007368421045631579 components=5495
+scout=no-assignment nodes=3
+SEED best-94-6711 nominal holes 54
+BOX 94 best-94-6711 1/100
+runners=94 radius=0.010526315779473685 width=0.00010526315779473684 components=204
+scout=no-assignment nodes=3
+BOX 94 best-94-6711 1/20
+runners=94 radius=0.010526315779473685 width=0.0005263157889736842 components=596
+scout=no-assignment nodes=3
+BOX 94 best-94-6711 3/20
+runners=94 radius=0.010526315779473685 width=0.0015789473669210526 components=1693
+scout=no-assignment nodes=3
+BOX 94 best-94-6711 3/10
+runners=94 radius=0.010526315779473685 width=0.003157894733842105 components=3551
+scout=no-assignment nodes=3
+BOX 94 best-94-6711 1/2
+runners=94 radius=0.010526315779473685 width=0.0052631578897368424 components=4987
+scout=no-assignment nodes=3
+BOX 94 best-94-6711 7/10
+runners=94 radius=0.010526315779473685 width=0.007368421045631579 components=5435
+scout=stopped reason=branch limit
+SEED polished-62 nominal holes 95
+BOX 62 polished-62 1/100
+runners=62 radius=0.01587301586301587 width=0.00015873015863015872 components=148
+scout=no-assignment nodes=33
+BOX 62 polished-62 1/20
+runners=62 radius=0.01587301586301587 width=0.0007936507931507937 components=289
+scout=no-assignment nodes=33
+BOX 62 polished-62 3/20
+runners=62 radius=0.01587301586301587 width=0.002380952379452381 components=767
+scout=no-assignment nodes=17
+BOX 62 polished-62 3/10
+runners=62 radius=0.01587301586301587 width=0.004761904758904762 components=1535
+scout=no-assignment nodes=21
+BOX 62 polished-62 1/2
+runners=62 radius=0.01587301586301587 width=0.007936507931507936 components=2163
+scout=stopped reason=branch limit
+BOX 62 polished-62 7/10
+runners=62 radius=0.01587301586301587 width=0.01111111110411111 components=2368
+scout=stopped reason=branch limit
+SEED exact-polished-62 nominal holes 95
+BOX 62 exact-polished-62 1/100
+runners=62 radius=0.01587301586301587 width=0.00015873015863015872 components=148
+scout=no-assignment nodes=33
+BOX 62 exact-polished-62 1/20
+runners=62 radius=0.01587301586301587 width=0.0007936507931507937 components=289
+scout=no-assignment nodes=33
+BOX 62 exact-polished-62 3/20
+runners=62 radius=0.01587301586301587 width=0.002380952379452381 components=767
+scout=no-assignment nodes=17
+BOX 62 exact-polished-62 3/10
+runners=62 radius=0.01587301586301587 width=0.004761904758904762 components=1535
+scout=no-assignment nodes=21
+BOX 62 exact-polished-62 1/2
+runners=62 radius=0.01587301586301587 width=0.007936507931507936 components=2163
+scout=stopped reason=branch limit
+BOX 62 exact-polished-62 7/10
+runners=62 radius=0.01587301586301587 width=0.01111111110411111 components=2368
+scout=stopped reason=branch limit
+SEED best-62-1253 nominal holes 14
+BOX 62 best-62-1253 1/100
+runners=62 radius=0.01587301586301587 width=0.00015873015863015872 components=138
+scout=no-assignment nodes=3
+BOX 62 best-62-1253 1/20
+runners=62 radius=0.01587301586301587 width=0.0007936507931507937 components=279
+scout=no-assignment nodes=3
+BOX 62 best-62-1253 3/20
+runners=62 radius=0.01587301586301587 width=0.002380952379452381 components=761
+scout=no-assignment nodes=3
+BOX 62 best-62-1253 3/10
+runners=62 radius=0.01587301586301587 width=0.004761904758904762 components=1550
+scout=no-assignment nodes=3
+BOX 62 best-62-1253 1/2
+runners=62 radius=0.01587301586301587 width=0.007936507931507936 components=2135
+scout=no-assignment nodes=3
+BOX 62 best-62-1253 7/10
+runners=62 radius=0.01587301586301587 width=0.01111111110411111 components=2379
+scout=stopped reason=branch limit
+SEED best-62-1297 nominal holes 17
+BOX 62 best-62-1297 1/100
+runners=62 radius=0.01587301586301587 width=0.00015873015863015872 components=152
+scout=no-assignment nodes=3
+BOX 62 best-62-1297 1/20
+runners=62 radius=0.01587301586301587 width=0.0007936507931507937 components=300
+scout=no-assignment nodes=3
+BOX 62 best-62-1297 3/20
+runners=62 radius=0.01587301586301587 width=0.002380952379452381 components=749
+scout=no-assignment nodes=3
+BOX 62 best-62-1297 3/10
+runners=62 radius=0.01587301586301587 width=0.004761904758904762 components=1456
+scout=no-assignment nodes=3
+BOX 62 best-62-1297 1/2
+runners=62 radius=0.01587301586301587 width=0.007936507931507936 components=1972
+scout=no-assignment nodes=11
+BOX 62 best-62-1297 7/10
+runners=62 radius=0.01587301586301587 width=0.01111111110411111 components=2227
+scout=stopped reason=branch limit
+SEED best-62-8081 nominal holes 12
+BOX 62 best-62-8081 1/100
+runners=62 radius=0.01587301586301587 width=0.00015873015863015872 components=97
+scout=no-assignment nodes=1
+BOX 62 best-62-8081 1/20
+runners=62 radius=0.01587301586301587 width=0.0007936507931507937 components=287
+scout=no-assignment nodes=1
+BOX 62 best-62-8081 3/20
+runners=62 radius=0.01587301586301587 width=0.002380952379452381 components=813
+scout=no-assignment nodes=1
+BOX 62 best-62-8081 3/10
+runners=62 radius=0.01587301586301587 width=0.004761904758904762 components=1395
+scout=no-assignment nodes=2
+BOX 62 best-62-8081 1/2
+runners=62 radius=0.01587301586301587 width=0.007936507931507936 components=1988
+scout=no-assignment nodes=22
+BOX 62 best-62-8081 7/10
+runners=62 radius=0.01587301586301587 width=0.01111111110411111 components=2403
+scout=stopped reason=branch limit
+SEED polished-58 nominal holes 149
+BOX 58 polished-58 1/100
+runners=58 radius=0.01694915253237288 width=0.00016949152532372882 components=213
+scout=no-assignment nodes=1
+BOX 58 polished-58 1/20
+runners=58 radius=0.01694915253237288 width=0.000847457626618644 components=362
+scout=no-assignment nodes=3
+BOX 58 polished-58 3/20
+runners=58 radius=0.01694915253237288 width=0.0025423728798559322 components=549
+scout=no-assignment nodes=705
+BOX 58 polished-58 3/10
+runners=58 radius=0.01694915253237288 width=0.0050847457597118645 components=886
+scout=no-assignment nodes=600
+BOX 58 polished-58 1/2
+runners=58 radius=0.01694915253237288 width=0.00847457626618644 components=1413
+scout=no-assignment nodes=93
+BOX 58 polished-58 7/10
+runners=58 radius=0.01694915253237288 width=0.011864406772661018 components=1962
+scout=stopped reason=branch limit
+SEED best-58-1907 nominal holes 19
+BOX 58 best-58-1907 1/100
+runners=58 radius=0.01694915253237288 width=0.00016949152532372882 components=282
+scout=no-assignment nodes=1
+BOX 58 best-58-1907 1/20
+runners=58 radius=0.01694915253237288 width=0.000847457626618644 components=352
+scout=no-assignment nodes=4
+BOX 58 best-58-1907 3/20
+runners=58 radius=0.01694915253237288 width=0.0025423728798559322 components=538
+scout=no-assignment nodes=173
+BOX 58 best-58-1907 3/10
+runners=58 radius=0.01694915253237288 width=0.0050847457597118645 components=862
+scout=no-assignment nodes=55
+BOX 58 best-58-1907 1/2
+runners=58 radius=0.01694915253237288 width=0.00847457626618644 components=1407
+scout=no-assignment nodes=6
+BOX 58 best-58-1907 7/10
+runners=58 radius=0.01694915253237288 width=0.011864406772661018 components=2012
+scout=no-assignment nodes=50
+SEED best-58-1947 nominal holes 10
+BOX 58 best-58-1947 1/100
+runners=58 radius=0.01694915253237288 width=0.00016949152532372882 components=295
+scout=no-assignment nodes=1
+BOX 58 best-58-1947 1/20
+runners=58 radius=0.01694915253237288 width=0.000847457626618644 components=360
+scout=no-assignment nodes=1
+BOX 58 best-58-1947 3/20
+runners=58 radius=0.01694915253237288 width=0.0025423728798559322 components=558
+scout=no-assignment nodes=3
+BOX 58 best-58-1947 3/10
+runners=58 radius=0.01694915253237288 width=0.0050847457597118645 components=908
+scout=no-assignment nodes=6
+BOX 58 best-58-1947 1/2
+runners=58 radius=0.01694915253237288 width=0.00847457626618644 components=1426
+scout=no-assignment nodes=6
+BOX 58 best-58-1947 7/10
+runners=58 radius=0.01694915253237288 width=0.011864406772661018 components=1992
+scout=no-assignment nodes=69
+SEED best-58-4583 nominal holes 10
+BOX 58 best-58-4583 1/100
+runners=58 radius=0.01694915253237288 width=0.00016949152532372882 components=297
+scout=no-assignment nodes=1
+BOX 58 best-58-4583 1/20
+runners=58 radius=0.01694915253237288 width=0.000847457626618644 components=364
+scout=no-assignment nodes=1
+BOX 58 best-58-4583 3/20
+runners=58 radius=0.01694915253237288 width=0.0025423728798559322 components=563
+scout=no-assignment nodes=3
+BOX 58 best-58-4583 3/10
+runners=58 radius=0.01694915253237288 width=0.0050847457597118645 components=910
+scout=no-assignment nodes=6
+BOX 58 best-58-4583 1/2
+runners=58 radius=0.01694915253237288 width=0.00847457626618644 components=1420
+scout=no-assignment nodes=6
+BOX 58 best-58-4583 7/10
+runners=58 radius=0.01694915253237288 width=0.011864406772661018 components=1986
+scout=no-assignment nodes=109
+SEED best-85-1703 nominal holes 2
+BOX 85 best-85-1703 1/100
+runners=85 radius=0.011627906966744187 width=0.00011627906966744186 components=202
+scout=no-assignment nodes=1
+BOX 85 best-85-1703 1/20
+runners=85 radius=0.011627906966744187 width=0.0005813953483372093 components=532
+scout=no-assignment nodes=2
+BOX 85 best-85-1703 3/20
+runners=85 radius=0.011627906966744187 width=0.0017441860450116279 components=1481
+scout=no-assignment nodes=3
+BOX 85 best-85-1703 3/10
+runners=85 radius=0.011627906966744187 width=0.0034883720900232558 components=2730
+scout=no-assignment nodes=9
+BOX 85 best-85-1703 1/2
+runners=85 radius=0.011627906966744187 width=0.005813953483372093 components=3835
+scout=stopped reason=branch limit
+BOX 85 best-85-1703 7/10
+scout=timeout
+SEED best-86-5743 nominal holes 4
+BOX 86 best-86-5743 1/100
+runners=86 radius=0.01149425286356322 width=0.00011494252863563219 components=198
+scout=no-assignment nodes=1
+BOX 86 best-86-5743 1/20
+runners=86 radius=0.01149425286356322 width=0.0005747126431781609 components=629
+scout=no-assignment nodes=2
+BOX 86 best-86-5743 3/20
+runners=86 radius=0.01149425286356322 width=0.0017241379295344827 components=1687
+scout=no-assignment nodes=3
+BOX 86 best-86-5743 3/10
+runners=86 radius=0.01149425286356322 width=0.0034482758590689655 components=2795
+scout=stopped reason=branch limit
+BOX 86 best-86-5743 1/2
+runners=86 radius=0.01149425286356322 width=0.00574712643178161 components=3871
+scout=stopped reason=branch limit
+BOX 86 best-86-5743 7/10
+scout=timeout
+elapsed 201.7
+peak_bytes 145354752

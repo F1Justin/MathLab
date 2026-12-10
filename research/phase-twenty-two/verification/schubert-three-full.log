@@ -1,0 +1,9 @@
+kanako_before {"available": 14944325632, "swap_free": 229376, "memory_stall_10s": 0.0, "disk_free": 3106984374272}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"angle": ["3.5", "3.9"], "functional": [0, -1], "groups": [0, 1, 2, 3], "order": 24, "margin_lower": "24103/5000000"}
+{"angle": ["3.9", "4.875"], "functional": [-1, 0], "groups": [0, 1, 2, 3], "order": 24, "margin_lower": "99/100000"}
+{"angle": ["4.875", "5.25"], "functional": [-2, 1], "groups": [0, 1, 2, 3], "order": 24, "margin_lower": "375819/5000000"}
+{"angle": ["5.25", "7.25"], "functional": [0, 1], "groups": [0, 1, 2, 3], "order": 24, "margin_lower": "362223/10000000"}
+{"angle": ["7.25", "8.75"], "functional": [1, 0], "groups": [0, 1, 2, 3], "order": 24, "margin_lower": "8283/10000000"}
+{"angle": ["8.75", "9"], "functional": [0, -1], "groups": [0, 1, 2, 3], "order": 24, "margin_lower": "13598/78125"}
+peak_bytes 11669504

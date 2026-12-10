@@ -1,0 +1,116 @@
+kanako_before {"available": 16898347008, "swap_free": 200704, "memory_stall_10s": 0.0, "disk_free": 3109189156864}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+ADDITION mv2-83 84 210817
+sweep=-1 uncovered=0.000179535669549
+sweep=0 uncovered=1.28958394783e-05
+sweep=1 uncovered=3.94169154085e-06
+sweep=2 uncovered=3.17565800405e-06
+sweep=104 uncovered=2.82305707934e-06
+sweep=107 uncovered=2.27938244566e-06
+sweep=108 uncovered=1.73570781279e-06
+sweep=120 uncovered=1.67406274854e-06
+sweep=121 uncovered=1.5878290015e-06
+{"n": 84, "radius": "200/17001", "gap_count": 1, "strict_counterexample": false, "uncovered_time": 1.587829007829749e-06, "longest_gap": ["629139770811300313/799047000000000000", "1070878365210732821/1360080000000000000"]}
+ADDITION mv2-83-w0 84 47713
+sweep=-1 uncovered=0.000142513901484
+sweep=0 uncovered=6.09334789674e-06
+sweep=1 uncovered=5.43969380257e-06
+sweep=2 uncovered=3.56998689573e-06
+sweep=13 uncovered=3.40381827325e-06
+sweep=14 uncovered=3.1756580048e-06
+sweep=89 uncovered=1.77268929524e-06
+sweep=90 uncovered=1.58782900577e-06
+{"n": 84, "radius": "200/17001", "gap_count": 71, "strict_counterexample": false, "uncovered_time": 1.5878294883327595e-06, "longest_gap": ["1258290649792100927/1598094000000000000", "214177563794400343/272016000000000000"]}
+ADDITION mv2-82 84 1183
+sweep=-1 uncovered=0.000572480651652
+sweep=0 uncovered=7.96912080164e-05
+sweep=1 uncovered=6.80107641188e-05
+sweep=13 uncovered=4.87362047786e-05
+sweep=14 uncovered=2.46058222342e-05
+sweep=28 uncovered=2.30279229976e-05
+sweep=29 uncovered=2.00160446051e-05
+sweep=30 uncovered=1.97423131057e-05
+sweep=32 uncovered=1.71229099446e-05
+sweep=50 uncovered=1.50909452764e-05
+sweep=51 uncovered=1.44552214792e-05
+sweep=59 uncovered=1.42724935835e-05
+sweep=60 uncovered=1.30041678626e-05
+sweep=69 uncovered=8.69109651509e-06
+{"n": 84, "radius": "200/17001", "gap_count": 43, "strict_counterexample": false, "uncovered_time": 8.6910969636253e-06, "longest_gap": ["121308755968015063/157259250000000000", "616383551639217113/799047000000000000"]}
+ADDITION mv2-83 85 8391
+sweep=-1 uncovered=0.000415180420763
+sweep=0 uncovered=5.53631498896e-05
+sweep=1 uncovered=3.00748931599e-05
+sweep=2 uncovered=2.20942231067e-05
+sweep=5 uncovered=2.14292086e-05
+sweep=8 uncovered=2.08511349488e-05
+sweep=9 uncovered=1.74022515772e-05
+sweep=10 uncovered=1.7206265452e-05
+sweep=12 uncovered=1.70399025047e-05
+sweep=26 uncovered=1.08909771474e-05
+sweep=40 uncovered=1.05635235006e-05
+sweep=55 uncovered=8.63097901377e-06
+sweep=56 uncovered=7.8987736175e-06
+sweep=94 uncovered=7.04437331358e-06
+sweep=112 uncovered=6.71821164912e-06
+{"n": 85, "radius": "200/17201", "gap_count": 31, "strict_counterexample": false, "uncovered_time": 6.718211865366959e-06, "longest_gap": ["1273080921689916837/1616894000000000000", "1083482339026925577/1376080000000000000"]}
+ADDITION mv2-83 86 52683
+sweep=-1 uncovered=0.000594794010049
+sweep=0 uncovered=5.46092532738e-05
+sweep=1 uncovered=3.63215068785e-05
+sweep=2 uncovered=2.00304578586e-05
+sweep=3 uncovered=1.83981630192e-05
+sweep=5 uncovered=1.76920258513e-05
+sweep=6 uncovered=1.76824740726e-05
+sweep=8 uncovered=1.18745417819e-05
+sweep=12 uncovered=1.10144664012e-05
+sweep=31 uncovered=1.05816702558e-05
+sweep=41 uncovered=9.99191185018e-06
+sweep=44 uncovered=9.91114218379e-06
+sweep=64 uncovered=9.60213455491e-06
+sweep=65 uncovered=9.56864643669e-06
+sweep=85 uncovered=9.34276786792e-06
+sweep=95 uncovered=8.9783255924e-06
+sweep=121 uncovered=8.93625732705e-06
+sweep=122 uncovered=8.82756581145e-06
+sweep=136 uncovered=8.6450715205e-06
+sweep=137 uncovered=8.52267213257e-06
+{"n": 86, "radius": "200/17401", "gap_count": 63, "strict_counterexample": false, "uncovered_time": 8.522672367934303e-06, "longest_gap": ["27374268760000451/243614000000000000", "312860208188967661/2784160000000000000"]}
+ADDITION mv2-83-w0 87 53933
+sweep=-1 uncovered=0.000804586752155
+sweep=0 uncovered=9.38834993416e-05
+sweep=1 uncovered=3.51219079175e-05
+sweep=2 uncovered=3.4533902777e-05
+sweep=3 uncovered=3.18959769803e-05
+sweep=5 uncovered=2.85413858463e-05
+sweep=6 uncovered=2.84248450368e-05
+sweep=8 uncovered=2.24456176992e-05
+sweep=9 uncovered=1.79298152063e-05
+sweep=11 uncovered=1.78997065914e-05
+sweep=12 uncovered=1.55195594361e-05
+sweep=18 uncovered=1.5489450822e-05
+sweep=21 uncovered=1.54593422088e-05
+sweep=24 uncovered=1.54292335952e-05
+sweep=41 uncovered=1.45907589857e-05
+sweep=42 uncovered=1.41943075281e-05
+sweep=44 uncovered=1.39758651006e-05
+sweep=45 uncovered=1.38978809944e-05
+sweep=58 uncovered=1.37020505824e-05
+sweep=59 uncovered=1.34892945974e-05
+sweep=65 uncovered=1.34374087933e-05
+sweep=66 uncovered=1.2920313277e-05
+sweep=71 uncovered=1.28732420668e-05
+sweep=94 uncovered=1.28592992108e-05
+sweep=95 uncovered=1.28206120245e-05
+sweep=112 uncovered=1.24595923151e-05
+sweep=113 uncovered=1.19344117302e-05
+sweep=119 uncovered=1.19043031136e-05
+sweep=130 uncovered=1.18848598611e-05
+sweep=132 uncovered=1.1854751248e-05
+sweep=135 uncovered=1.18396969411e-05
+sweep=137 uncovered=1.18324479303e-05
+sweep=138 uncovered=1.1825077023e-05
+sweep=140 uncovered=1.17802265961e-05
+sweep=146 uncovered=1.04868740642e-05
+{"n": 87, "radius": "200/17601", "gap_count": 93, "strict_counterexample": false, "uncovered_time": 1.0486874394670103e-05, "longest_gap": ["123308050077472903/897651000000000000", "96717130558907581/704040000000000000"]}
+peak_bytes 16850944

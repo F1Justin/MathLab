@@ -1,0 +1,26 @@
+{"multiplicities": [1, 1, 7], "possible_bad_prime_divisor": 1}
+{"multiplicities": [1, 2, 6], "possible_bad_prime_divisor": 1}
+{"multiplicities": [1, 3, 5], "possible_bad_prime_divisor": 1}
+{"multiplicities": [1, 4, 4], "possible_bad_prime_divisor": 1}
+{"multiplicities": [2, 2, 5], "possible_bad_prime_divisor": 1}
+{"multiplicities": [2, 3, 4], "possible_bad_prime_divisor": 1}
+{"multiplicities": [3, 3, 3], "possible_bad_prime_divisor": 1}
+{"multiplicities": [1, 1, 1, 6], "possible_bad_prime_divisor": 1}
+{"multiplicities": [1, 1, 2, 5], "possible_bad_prime_divisor": 1}
+{"multiplicities": [1, 1, 3, 4], "possible_bad_prime_divisor": 1}
+{"multiplicities": [1, 2, 2, 4], "possible_bad_prime_divisor": 1}
+{"multiplicities": [1, 2, 3, 3], "possible_bad_prime_divisor": 1}
+{"multiplicities": [2, 2, 2, 3], "possible_bad_prime_divisor": 1}
+{"multiplicities": [1, 1, 1, 1, 5], "possible_bad_prime_divisor": 1}
+{"multiplicities": [1, 1, 1, 2, 4], "possible_bad_prime_divisor": 1}
+{"multiplicities": [1, 1, 1, 3, 3], "possible_bad_prime_divisor": 1}
+{"multiplicities": [1, 1, 2, 2, 3], "possible_bad_prime_divisor": 1}
+{"multiplicities": [1, 2, 2, 2, 2], "possible_bad_prime_divisor": 1}
+{"prime": 13, "multiplicity_cases": {"3": 7, "4": 6, "5": 5}, "unresolved": []}
+{"prime": 17, "multiplicity_cases": {"3": 7, "4": 6, "5": 5}, "unresolved": []}
+{"prime": 19, "multiplicity_cases": {"3": 7, "4": 6, "5": 5}, "unresolved": []}
+{"prime": 23, "multiplicity_cases": {"3": 7, "4": 6, "5": 5}, "unresolved": []}
+{"prime": 29, "multiplicity_cases": {"3": 7, "4": 6, "5": 5}, "unresolved": []}
+{"prime": 101, "multiplicity_cases": {"3": 7, "4": 6, "5": 5}, "unresolved": []}
+{"prime": 103, "multiplicity_cases": {"3": 7, "4": 6, "5": 5}, "unresolved": []}
+{"prime": 107, "multiplicity_cases": {"3": 7, "4": 6, "5": 5}, "unresolved": []}

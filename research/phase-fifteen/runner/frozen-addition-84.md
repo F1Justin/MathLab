@@ -1,0 +1,7 @@
+# A retiming obstruction for extending the public 83-runner covers
+
+**Result.** Start with either of the two frozen 83-runner covers, `cover_n083.json` or `cover_n083_w0.json`. Adding a runner of arbitrary admissible positive integer speed and arbitrary phase cannot yield closed coverage at \(1/85\), even if each original runner may retime independently by up to \(21/250000\) turns. This also excludes a strict 84-runner counterexample throughout those two phase neighborhoods. [Pinned source repository](https://github.com/munimtechnologies/shifted-lonely-runner/tree/633f7f5db4bca44d3a9b5466815bdde2c41d755a)
+
+Enlarge each original band from \(d=1/85\) to \(d+21/250000\). The interiors of the listed rational witness gaps are outside the enlarged nominal bands. In each input, just one gap has enough length to cap the possible speed \(v\) of the additional runner at 101,958. It must cover each witness gap's closure at radius \(d\), hence its phase must lie in \([-va-d,-vb+d]\) modulo one for every witness \([a,b]\). The phase intersection is empty for every admissible speed. The two proofs use 12 and 16 gaps respectively, with the first eight common to both inputs.
+
+The witnesses are rational and the checker verifies each against every original speed and phase before enumerating the helper speeds. [Witness intervals](../verification/frozen-addition-84.json) · [Exact verifier](check_frozen_addition.py)

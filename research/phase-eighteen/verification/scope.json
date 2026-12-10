@@ -1,0 +1,205 @@
+{
+  "base_commit": "bec8d19a26beec861a52a7a86ad6c521d55bfae8",
+  "reviewed_results": 7,
+  "indexed_source_statements": 8,
+  "existing_identical_source_statements": 0,
+  "validated_relative_links": 36,
+  "validated_relative_anchors": 7,
+  "schubert": {
+    "full_pair": {
+      "independent_selected_column_set_weights": true,
+      "admissible_new_cells": [
+        0,
+        1,
+        2
+      ],
+      "small_ranks_elementary": [
+        1,
+        2
+      ],
+      "integer_coefficient_certificate": {
+        "bulk_positive_coefficient_counts": {
+          "0,0": [
+            24,
+            27,
+            29,
+            30,
+            33,
+            36
+          ],
+          "0,1": [
+            24,
+            27,
+            29,
+            30,
+            33,
+            36
+          ],
+          "1,0": [
+            24,
+            27,
+            29,
+            30,
+            33,
+            36
+          ],
+          "1,1": [
+            24,
+            27,
+            29,
+            30,
+            33,
+            36
+          ]
+        },
+        "rank_floor": 3
+      },
+      "finite_rank_endpoint_certificate": {
+        "finite_ranks": [
+          3,
+          23
+        ],
+        "accepted_intervals": 752
+      },
+      "continuum_endpoint_certificate": {
+        "rank_floor": 24,
+        "precision_bits": 96,
+        "accepted_boxes": 7596,
+        "max_depth": 17,
+        "margin_floor": "1/1000"
+      },
+      "peak_bytes": 16044032
+    },
+    "near_full_pair": {
+      "range": "n >= N and (1-eta)n <= H <= K < n",
+      "eta_and_N": "absolute and existential",
+      "proof": "analytic"
+    }
+  },
+  "runner": {
+    "strict_new_sizes": [],
+    "fixed_survivor_all_speed_families": [
+      {
+        "n": 58,
+        "removed_pair": [
+          2,
+          116
+        ],
+        "threshold": "1/59",
+        "excluded_third_slots": 56,
+        "phase_cell_triples_tested": 0,
+        "coordinatewise_maxima_of_certified_caps": [
+          34,
+          802,
+          869
+        ]
+      },
+      {
+        "n": 81,
+        "removed_pair": [
+          86,
+          160
+        ],
+        "threshold": "1/82",
+        "excluded_third_slots": 79,
+        "phase_cell_triples_tested": 135,
+        "coordinatewise_maxima_of_certified_caps": [
+          205,
+          1067,
+          832
+        ]
+      }
+    ],
+    "all_speed_peak_bytes": 618659840,
+    "positive_control": {
+      "n": 80,
+      "radius": "31274997412295/2533274790395904",
+      "gap_count": 0,
+      "strict_counterexample": true,
+      "uncovered_time": 0.0,
+      "removed": [
+        2,
+        160,
+        162
+      ]
+    },
+    "seed_sha256": {
+      "research/phase-sixteen/verification/runner-58-60-thresholds.json": "208ca28c8880f4f1f793f8e4004a9c4f2f2b2a9d1618c91a585622393691be19",
+      "research/phase-sixteen/verification/public-80.txt": "2b005ab4542224bc3d0b54d5b21c3532039c512d1bdead00a04ac0818c2eb97f",
+      "research/phase-eleven/verification/exact-polished-81.json": "0562b0c96d72101fce16f0df726447eb80f65a1f110a56adb65262cb128c18fb",
+      "research/phase-eleven/verification/exact-polished-94.json": "aa63dba4a5be3a4ab31bac24e6eb73adb4918996f32ceda4b6061d06909baa60"
+    }
+  },
+  "cayley": {
+    "generic_norm": "any d >= 4 and rank 4 <= r <= d, characteristic > d+1",
+    "quintic_exceptional_projective_count": "q^2+(1+chi(5))q+1",
+    "quintic_nonnorm_plane_sharp_maximum": 4,
+    "quintic_nonnorm_plane_equality_counts": {
+      "no_extra_point": 10,
+      "one_extra_point": 20
+    },
+    "quintic_small_field_square_images": [
+      {
+        "q": 7,
+        "chi_5": -1,
+        "distinct_square_images": 50
+      },
+      {
+        "q": 11,
+        "chi_5": 1,
+        "distinct_square_images": 144
+      },
+      {
+        "q": 13,
+        "chi_5": -1,
+        "distinct_square_images": 170
+      },
+      {
+        "q": 17,
+        "chi_5": -1,
+        "distinct_square_images": 290
+      }
+    ]
+  },
+  "eulerian": {
+    "contiguous_rows": [
+      1,
+      1800
+    ],
+    "new_guarded_replay": [
+      1500,
+      1800
+    ],
+    "new_replay_block_width": 48,
+    "combined_peak_bytes": 303861760
+  },
+  "history_inventory": {
+    "repositories": {
+      "mathlab": {
+        "commits": 253,
+        "trees": 253,
+        "file_versions": 2359,
+        "commits_outside_refs_and_reflogs": []
+      }
+    },
+    "file_versions": 2359,
+    "statement_texts": 2489,
+    "statement_texts_absent_from_checkout": 114
+  },
+  "model_response_inventory": {
+    "runs": 87,
+    "response_status_counts": {
+      "completed": 78,
+      "incomplete": 5,
+      "failed": 4
+    },
+    "answer_copy_counts": {
+      "matches": 83,
+      "no-visible-answer": 4
+    },
+    "visible_outputs": 82,
+    "identical_visible_outputs": 0,
+    "statement_candidates": 35,
+    "candidate_texts_repeated_across_runs": 0
+  }
+}

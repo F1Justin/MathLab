@@ -1,0 +1,105 @@
+{
+  "base_commit": "bec8d19a26beec861a52a7a86ad6c521d55bfae8",
+  "reviewed_results": 4,
+  "indexed_source_statements": 5,
+  "repeated_source_statements": 0,
+  "wt": {
+    "radius_ratio": "3909/2000",
+    "smoothing_width": "3626150567/10000000000",
+    "precision_bits": 160,
+    "source_bins": 48,
+    "accepted_source_intervals": 3519,
+    "accepted_slit_intervals": 84,
+    "margins": {
+      "smoothing_side": "[0.014073373351048513381644924784552586061181500548 +/- 2.57e-49]",
+      "smoothing_cut": "[0.00027418943960786845363210524122791428037231923608 +/- 3.64e-51]",
+      "saddle_position": "[1.3976466849674713677629256380896549671888350741e-6 +/- 3.50e-53]",
+      "trim": "[1.5182539367570537031376147751871030777692802513e-5 +/- 6.72e-54]",
+      "physical_coefficients": "[1.0774404366769931748316978497005873612888158307e-5 +/- 2.71e-52]",
+      "gain_at_B": "[1.0031737094150919510238030383558679475477254578e-5 +/- 4.02e-52]",
+      "lag_at_H": "[1.1228713027902888021417024732850079515167614727 +/- 3.52e-47]",
+      "lag_at_B": "[1.8967765631612201306618165162259855876704962338e-5 +/- 3.78e-52]",
+      "outer_endpoint_1": "[1.1528770085110683537646917833956948270497377962 +/- 1.73e-47]",
+      "outer_endpoint_2": "[1.0262850141326812152103789194291792482545133680 +/- 3.56e-48]"
+    },
+    "construction_exponent": "[1.0687353 +/- 7.36e-8]"
+  },
+  "runner": {
+    "58": {
+      "status": "UNKNOWN",
+      "options": 168,
+      "speeds": 95,
+      "necessary_rules": 1761
+    },
+    "65": {
+      "status": "UNSAT",
+      "options": 124,
+      "speeds": 75,
+      "necessary_rules": 3715
+    },
+    "94": {
+      "status": "UNKNOWN",
+      "options": 227,
+      "speeds": 112,
+      "necessary_rules": 3281
+    }
+  },
+  "runner_positive_control": "existing 95-runner seed recovered and independently merged",
+  "runner_65_replay": "Z3 and cvc5",
+  "source_dependencies": {
+    "research/phase-eleven/runner/verify_cover.py": "3d7c2b7daaa2c5e6673a034c0efa337d3a297b52920e3d94529f22487c47501e",
+    "research/phase-eleven/verification/best-58-1947.txt": "002201a276c53102c76598868cb3a4d9088a7d2dac48f2a79aecbc5dcccd44ad",
+    "research/phase-eleven/verification/exact-polished-94.json": "aa63dba4a5be3a4ab31bac24e6eb73adb4918996f32ceda4b6061d06909baa60",
+    "research/phase-fourteen/runner/phase_sat.py": "6ec0a7d6a8b9a676f569b621843291d456ddebc31da220b64ff0842e3b134afe",
+    "research/phase-fourteen/verification/runner/public63-to58-a-polished.txt": "c40edc1a45d4dc3e392c753f800a045602d33a1f26d31d91d7863cc93c2e5f67",
+    "research/phase-fourteen/verification/runner/tight-58-to-62.json": "c1040942b15ea1ee36e95f0384918b25d56b4f30b432dd1b3629398b00620892",
+    "research/phase-nine/compute_guard.py": "08c8d15add6ccc18095a6ee18d34e62c6019eecfe429faabab8608840c4c5688",
+    "research/phase-nine/run_on_kanako.py": "283e358c85365310f7421cfb70ffe736ac8ad4c98f0d5b984f878a3010c2e0e4",
+    "research/phase-nine/wt/moment-cost.md": "279d1cbeae219a34a1248d28959912bf7d38a91a7ea3c45f3a5da6d73f71c4bf",
+    "research/phase-seventeen/wt/check_step_density.py": "ea7ac5a561168c7447399df655e8a7aee1f8e8a54d06ea12c5dcefe4ba0434a8",
+    "research/phase-seventeen/wt/step-density-repair-radius.md": "54d9c8ace3d79fb5efab43130c07b26f9773e9a1756b45052f145501bfab7114",
+    "research/phase-ten/wt/gaussian-first-sign.md": "5b2e121691a66f475bc53e1cb2d43b45fd834f092df58a480b1df924e3d6d9ad",
+    "research/phase-ten/wt/half-plane-cut-radii.md": "9cae2387274e3925bb66f2a01c1f931d3760564e8dfc25ae46753b99a763c0fd",
+    "research/phase-ten/wt/positive-core-repair.md": "ca0d7b12286be634766bbaead2d37918cccd60183370d939eb4e617e0a85580e",
+    "research/phase-thirteen/runner/change_speed.py": "675894d2beaadecf4765384423f7e69d280c6c64e916db5a4d2da50aaacfda32",
+    "research/phase-thirteen/verification/best-58-4583.txt": "3f551b4c0de6ebd65ac51add15a16efe443bc5de4e610021bc4636cd7722e30f",
+    "research/phase-twelve/runner/seed-063-normal.json": "e24c59d260c232e86bdfc4ff6ecff9a25c328137ed25e8321b4ee8971b090a1b",
+    "research/phase-twelve/runner/seed-095.json": "9b000316e1e5785dceea1de8cef58973955f88046bd194c9fa7064234b8eab08",
+    "research/phase-twenty-five/runner/global_catalog.py": "90578c95e2f56bb020af8c5b992da4d98373324cf82731c2272bc6802b4aa944",
+    "research/phase-twenty-five/verification/scout-58-scouts.json": "eeddc690b31cac39d871d9944e6ec7fb1521255200b2ce65b5551f1950e15037",
+    "research/phase-twenty-five/verification/scout-65-scouts.json": "a22401720611793632515283e20fe9a50bb230f6ae2e716544a0641b32b592b7",
+    "research/phase-twenty-five/verification/scout-94-scouts.json": "61f30f378a7d6b55380ba233245125fec70d87a157f7ba4546e9c8b45e77b6e2",
+    "research/phase-twenty-four/runner/ma-certs.json": "ecf8e28e0f087c4fb5ce9ab5e8e70e63640233aa596e337dfee52334e71b8e4c",
+    "research/phase-twenty-one/runner/critical-radius-spacing.md": "3551f6f0f8052d548388c463a11777d1bb3a61d8158782b6e96d10a55817309c",
+    "research/phase-twenty-two/wt/sharp-green-envelope.md": "bb389fba7d44a93c387bd321f32a35e0186f2d756816d683c484519842da5e94"
+  },
+  "history_inventory": {
+    "repositories": {
+      "mathlab": {
+        "commits": 253,
+        "trees": 253,
+        "file_versions": 2359,
+        "commits_outside_refs_and_reflogs": []
+      }
+    },
+    "file_versions": 2359,
+    "statement_texts": 2489,
+    "statement_texts_absent_from_checkout": 114
+  },
+  "model_response_inventory": {
+    "runs": 87,
+    "response_status_counts": {
+      "completed": 78,
+      "incomplete": 5,
+      "failed": 4
+    },
+    "answer_copy_counts": {
+      "matches": 83,
+      "no-visible-answer": 4
+    },
+    "visible_outputs": 82,
+    "identical_visible_outputs": 0,
+    "statement_candidates": 35,
+    "candidate_texts_repeated_across_runs": 0
+  }
+}

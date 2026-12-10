@@ -1,0 +1,21 @@
+kanako_before {"available": 15877931008, "swap_free": 0, "memory_stall_10s": 0.0, "disk_free": 3106984853504}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"moments_through": 1, "mesh": 4, "active_integers": [-2, -1, 1, 2, 3], "plateau_decreases": {"-2": "39/32000000000", "1": "39/32000000000", "2": "123/25600000000"}, "old_peak": "11/9", "refined_peak": "3520358119/2880000000"}
+{"moments_through": 2, "mesh": 5, "active_integers": [-2, -1, 1, 2, 3], "plateau_decreases": {"-2": "39/32000000000", "1": "39/32000000000", "2": "123/25600000000"}, "old_peak": "11/9", "refined_peak": "70413596657309/57600000000000"}
+{"moments_through": 3, "mesh": 6, "active_integers": [-2, -1, 1, 2, 3], "plateau_decreases": {"-2": "39/32000000000", "1": "39/32000000000", "2": "123/25600000000"}, "old_peak": "11/9", "refined_peak": "172513185380491/141120000000000"}
+{"moments_through": 7, "mesh": 10, "active_integers": [-2, -1, 1, 2, 3], "plateau_decreases": {"-2": "39/32000000000", "1": "39/32000000000", "2": "123/25600000000"}, "old_peak": "11/9", "refined_peak": "72068780806892101/58893120000000000"}
+{"event": "start", "n": 58, "extra_phase": "0", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "0", "halfwidth": "1/118", "found": false, "max_caps": [63, 88, 763], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "1/118", "halfwidth": "0", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "1/118", "halfwidth": "0", "found": false, "max_caps": [63, 88, 763], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "-1/118", "halfwidth": "0", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "-1/118", "halfwidth": "0", "found": false, "max_caps": [63, 88, 763], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 60, "extra_phase": "0", "halfwidth": "0", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "0", "halfwidth": "0", "found": false, "max_caps": [66, 92, 1544], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "0", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "0", "halfwidth": "1/122", "found": false, "max_caps": [66, 92, 1544], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "1/122", "halfwidth": "0", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "1/122", "halfwidth": "0", "found": false, "max_caps": [64, 89, 747], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "-1/122", "halfwidth": "0", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "-1/122", "halfwidth": "0", "found": false, "max_caps": [64, 89, 747], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+peak_bytes 27168768

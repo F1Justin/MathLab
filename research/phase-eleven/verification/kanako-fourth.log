@@ -1,0 +1,19 @@
+kanako_before {"available": 16634400768, "swap_free": 28295168, "memory_stall_10s": 0.0, "disk_free": 3110959792128}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Wed Dec  9 02:55:21 PM UTC 2026
+{"n": 81, "radius": "1/82", "removed": 86, "added": 86, "found": true, "strict": false}
+{"n": 84, "radius": "1/85", "found": false, "removed_cases": 84, "excluded_speed_cases": 8082, "highest_cap": 469}
+{"n": 58, "radius": "1/59", "found": false, "removed_cases": 58, "excluded_speed_cases": 2045, "highest_cap": 216}
+RUN FORCED 84:best-84-3709:9803:2800
+sweep=-1 uncovered=1.58782900204e-06
+{"n": 84, "radius": "200/17001", "gap_count": 3, "strict_counterexample": false, "uncovered_time": 1.587829001946694e-06, "longest_gap": ["1258294933893880091/1598094000000000000", "13386143312700841/17001000000000000"]}
+RUN FORCED 81:best-81-607:1997:2800
+sweep=-1 uncovered=2.65865829352e-08
+{"n": 81, "radius": "200/16401", "gap_count": 3, "strict_counterexample": false, "uncovered_time": 2.6586582966589177e-08, "longest_gap": ["1525572994253456579/2624160000000000000", "819995521911229849/1410486000000000000"]}
+RUN FORCED 58:best-58-1947:4583:2600
+sweep=-1 uncovered=0.000211937058761
+sweep=0 uncovered=0.000211937057656
+sweep=2 uncovered=0.000211937057539
+{"n": 58, "radius": "200/11801", "gap_count": 120, "strict_counterexample": false, "uncovered_time": 0.00021193705847733315, "longest_gap": ["3445914755750831/51924400000000000", "2743261273514873/41303500000000000"]}
+Wed Dec  9 02:58:05 PM UTC 2026
+peak_bytes 140713984

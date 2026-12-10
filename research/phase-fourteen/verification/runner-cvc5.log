@@ -1,0 +1,10 @@
+kanako_before {"available": 17161707520, "swap_free": 315392, "memory_stall_10s": 0.0, "disk_free": 3109859540992}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+REPLAY surgery-58-critical.json UNSAT 833
+REPLAY surgery-69-narrow.json UNSAT 617
+CVC5 1.3.2 surgery-58-critical.smt2 unsat
+CVC5 1.3.2 surgery-69-narrow.smt2 unsat
+CVC5 1.3.2 fixed-58.smt2 unsat
+CVC5 1.3.2 changed-58.smt2 unsat
+CVC5 1.3.2 changed-84.smt2 unsat
+peak_bytes 189267968

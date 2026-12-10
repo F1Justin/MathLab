@@ -1,0 +1,70 @@
+kanako_before {"available": 17262768128, "swap_free": 286720, "memory_stall_10s": 0.0, "disk_free": 3110648057856}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Wed Dec  9 03:26:46 PM UTC 2026
+{"n": 94, "cores": 25, "last_removed": [136, 174], "last_status": "point-obstruction", "totals": {"point-obstruction": 25}}
+{"n": 94, "cores": 50, "last_removed": [9, 136], "last_status": "point-obstruction", "totals": {"point-obstruction": 50}}
+{"n": 94, "cores": 75, "last_removed": [54, 164], "last_status": "point-obstruction", "totals": {"point-obstruction": 75}}
+{"n": 94, "cores": 100, "last_removed": [46, 136], "last_status": "point-obstruction", "totals": {"point-obstruction": 100}}
+{"n": 94, "cores": 125, "last_removed": [30, 54], "last_status": "point-obstruction", "totals": {"point-obstruction": 125}}
+{"n": 94, "cores": 150, "last_removed": [18, 136], "last_status": "point-obstruction", "totals": {"point-obstruction": 150}}
+{"n": 94, "cores": 175, "last_removed": [48, 54], "last_status": "point-obstruction", "totals": {"point-obstruction": 175}}
+{"n": 94, "covered": false, "radius": "1000000/95000001", "speed_cap": 360, "cores": 185, "eligible_cores": 185, "totals": {"point-obstruction": 185}, "maximum_points": 544, "cuts": 0}
+{"n": 81, "cores": 25, "last_removed": [66, 160], "last_status": "point-obstruction", "totals": {"point-obstruction": 25}}
+{"n": 81, "cores": 50, "last_removed": [142, 160], "last_status": "point-obstruction", "totals": {"point-obstruction": 50}}
+{"n": 81, "cores": 75, "last_removed": [86, 162], "last_status": "point-obstruction", "totals": {"point-obstruction": 75}}
+{"n": 81, "cores": 100, "last_removed": [66, 86], "last_status": "point-obstruction", "totals": {"point-obstruction": 100}}
+{"n": 81, "cores": 104, "last_removed": [86, 160], "last_status": "round-limit", "totals": {"point-obstruction": 103, "round-limit": 1}}
+{"n": 81, "cores": 125, "last_removed": [86, 116], "last_status": "point-obstruction", "totals": {"point-obstruction": 124, "round-limit": 1}}
+{"n": 81, "cores": 150, "last_removed": [86, 122], "last_status": "point-obstruction", "totals": {"point-obstruction": 149, "round-limit": 1}}
+{"n": 81, "covered": false, "radius": "1000000/82000001", "speed_cap": 360, "cores": 159, "eligible_cores": 159, "totals": {"point-obstruction": 158, "round-limit": 1}, "maximum_points": 364, "cuts": 9}
+{"n": 62, "cores": 25, "last_removed": [40, 128], "last_status": "point-obstruction", "totals": {"point-obstruction": 25}}
+{"n": 62, "cores": 50, "last_removed": [40, 70], "last_status": "point-obstruction", "totals": {"point-obstruction": 50}}
+{"n": 62, "cores": 75, "last_removed": [40, 74], "last_status": "point-obstruction", "totals": {"point-obstruction": 75}}
+{"n": 62, "cores": 100, "last_removed": [48, 86], "last_status": "point-obstruction", "totals": {"point-obstruction": 100}}
+{"n": 62, "covered": false, "radius": "1000000/63000001", "speed_cap": 300, "cores": 121, "eligible_cores": 121, "totals": {"point-obstruction": 121}, "maximum_points": 458, "cuts": 0}
+{"n": 84, "cores": 25, "last_removed": [162, 164], "last_status": "point-obstruction", "totals": {"point-obstruction": 25}}
+{"n": 84, "cores": 50, "last_removed": [27, 56], "last_status": "point-obstruction", "totals": {"point-obstruction": 50}}
+{"n": 84, "cores": 75, "last_removed": [150, 156], "last_status": "point-obstruction", "totals": {"point-obstruction": 75}}
+{"n": 84, "cores": 100, "last_removed": [76, 140], "last_status": "point-obstruction", "totals": {"point-obstruction": 100}}
+{"n": 84, "cores": 125, "last_removed": [140, 148], "last_status": "point-obstruction", "totals": {"point-obstruction": 125}}
+{"n": 84, "cores": 150, "last_removed": [27, 42], "last_status": "point-obstruction", "totals": {"point-obstruction": 150}}
+{"n": 84, "covered": false, "radius": "1000000/85000001", "speed_cap": 360, "cores": 160, "eligible_cores": 3486, "totals": {"point-obstruction": 160}, "maximum_points": 348, "cuts": 1}
+{"n": 58, "cores": 25, "last_removed": [59, 216], "last_status": "point-obstruction", "totals": {"point-obstruction": 25}}
+{"n": 58, "cores": 50, "last_removed": [84, 168], "last_status": "point-obstruction", "totals": {"point-obstruction": 50}}
+{"n": 58, "cores": 75, "last_removed": [39, 168], "last_status": "point-obstruction", "totals": {"point-obstruction": 75}}
+{"n": 58, "cores": 100, "last_removed": [68, 216], "last_status": "point-obstruction", "totals": {"point-obstruction": 100}}
+{"n": 58, "cores": 125, "last_removed": [44, 68], "last_status": "point-obstruction", "totals": {"point-obstruction": 125}}
+{"n": 58, "cores": 150, "last_removed": [14, 114], "last_status": "point-obstruction", "totals": {"point-obstruction": 150}}
+{"n": 58, "covered": false, "radius": "1000000/59000001", "speed_cap": 300, "cores": 160, "eligible_cores": 1653, "totals": {"point-obstruction": 160}, "maximum_points": 130, "cuts": 0}
+{"n": 94, "cores": 25, "last_removed": [184, 186, 188], "last_status": "point-obstruction", "totals": {"point-obstruction": 25}}
+{"n": 94, "cores": 50, "last_removed": [80, 180, 190], "last_status": "point-obstruction", "totals": {"point-obstruction": 50}}
+{"n": 94, "cores": 75, "last_removed": [96, 186, 188], "last_status": "point-obstruction", "totals": {"point-obstruction": 75}}
+{"n": 94, "cores": 100, "last_removed": [36, 168, 188], "last_status": "point-obstruction", "totals": {"point-obstruction": 100}}
+{"n": 94, "cores": 125, "last_removed": [3, 184, 190], "last_status": "point-obstruction", "totals": {"point-obstruction": 125}}
+{"n": 94, "cores": 150, "last_removed": [96, 176, 190], "last_status": "point-obstruction", "totals": {"point-obstruction": 150}}
+{"n": 94, "cores": 175, "last_removed": [60, 96, 188], "last_status": "point-obstruction", "totals": {"point-obstruction": 175}}
+{"n": 94, "cores": 200, "last_removed": [96, 184, 186], "last_status": "point-obstruction", "totals": {"point-obstruction": 200}}
+{"n": 94, "cores": 225, "last_removed": [178, 188, 190], "last_status": "point-obstruction", "totals": {"point-obstruction": 225}}
+{"n": 94, "cores": 250, "last_removed": [60, 72, 190], "last_status": "point-obstruction", "totals": {"point-obstruction": 250}}
+{"n": 94, "cores": 275, "last_removed": [84, 176, 180], "last_status": "point-obstruction", "totals": {"point-obstruction": 275}}
+{"n": 94, "cores": 300, "last_removed": [44, 188, 190], "last_status": "point-obstruction", "totals": {"point-obstruction": 300}}
+{"n": 94, "cores": 325, "last_removed": [3, 60, 190], "last_status": "point-obstruction", "totals": {"point-obstruction": 325}}
+{"n": 94, "cores": 350, "last_removed": [88, 182, 190], "last_status": "point-obstruction", "totals": {"point-obstruction": 350}}
+{"n": 94, "cores": 375, "last_removed": [168, 172, 188], "last_status": "point-obstruction", "totals": {"point-obstruction": 375}}
+{"n": 94, "cores": 400, "last_removed": [56, 184, 188], "last_status": "point-obstruction", "totals": {"point-obstruction": 400}}
+{"n": 94, "covered": false, "radius": "1000000/95000001", "speed_cap": 420, "cores": 420, "eligible_cores": 138415, "totals": {"point-obstruction": 420}, "maximum_points": 704, "cuts": 0}
+{"n": 62, "cores": 25, "last_removed": [52, 124, 126], "last_status": "point-obstruction", "totals": {"point-obstruction": 25}}
+{"n": 62, "cores": 50, "last_removed": [40, 120, 126], "last_status": "point-obstruction", "totals": {"point-obstruction": 50}}
+{"n": 62, "cores": 75, "last_removed": [44, 120, 126], "last_status": "point-obstruction", "totals": {"point-obstruction": 75}}
+{"n": 62, "cores": 100, "last_removed": [36, 40, 124], "last_status": "point-obstruction", "totals": {"point-obstruction": 100}}
+{"n": 62, "cores": 125, "last_removed": [3, 56, 126], "last_status": "point-obstruction", "totals": {"point-obstruction": 125}}
+{"n": 62, "cores": 150, "last_removed": [60, 126, 128], "last_status": "point-obstruction", "totals": {"point-obstruction": 150}}
+{"n": 62, "cores": 175, "last_removed": [4, 116, 126], "last_status": "point-obstruction", "totals": {"point-obstruction": 175}}
+{"n": 62, "cores": 200, "last_removed": [36, 50, 126], "last_status": "point-obstruction", "totals": {"point-obstruction": 200}}
+{"n": 62, "cores": 225, "last_removed": [9, 56, 124], "last_status": "point-obstruction", "totals": {"point-obstruction": 225}}
+{"n": 62, "cores": 250, "last_removed": [102, 124, 126], "last_status": "point-obstruction", "totals": {"point-obstruction": 250}}
+{"n": 62, "cores": 275, "last_removed": [3, 56, 120], "last_status": "point-obstruction", "totals": {"point-obstruction": 275}}
+{"n": 62, "cores": 300, "last_removed": [36, 116, 122], "last_status": "point-obstruction", "totals": {"point-obstruction": 300}}
+{"n": 62, "covered": false, "radius": "1000000/63000001", "speed_cap": 360, "cores": 300, "eligible_cores": 39711, "totals": {"point-obstruction": 300}, "maximum_points": 418, "cuts": 0}
+Wed Dec  9 03:37:50 PM UTC 2026
+peak_bytes 297254912

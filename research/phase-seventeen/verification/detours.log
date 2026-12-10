@@ -1,0 +1,115 @@
+kanako_before {"available": 16856670208, "swap_free": 262144, "memory_stall_10s": 0.0, "disk_free": 3108968947712}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+n=58 seed=original box=0.035
+layer=0 visited=1 cycle_score=1.59993115842e-10
+no candidate visited=18732
+search_exit=0
+n=58 seed=original box=0.08
+layer=0 visited=1 cycle_score=1.59993115842e-10
+layer=3 visited=1991 cycle_score=1.3165570885e-10
+no candidate visited=31693
+search_exit=0
+n=58 seed=rotated box=0.035
+layer=0 visited=1 cycle_score=1.59993352632e-10
+layer=58 visited=23221 cycle_score=1.57518847738e-10
+no candidate visited=24137
+search_exit=0
+n=58 seed=rotated box=0.08
+layer=0 visited=1 cycle_score=1.59993352632e-10
+layer=3 visited=1977 cycle_score=1.31655921354e-10
+no candidate visited=38661
+search_exit=0
+n=60 seed=original box=0.035
+layer=0 visited=1 cycle_score=1.43088589886e-10
+layer=3 visited=1158 cycle_score=1.37033644252e-10
+layer=12 visited=6035 cycle_score=4.89090371935e-11
+no candidate visited=32877
+search_exit=0
+n=60 seed=original box=0.08
+layer=0 visited=1 cycle_score=1.43088589886e-10
+layer=3 visited=1780 cycle_score=1.37033644252e-10
+layer=12 visited=8583 cycle_score=4.89090371935e-11
+layer=42 visited=58891 cycle_score=4.84012422156e-11
+no candidate visited=82887
+search_exit=0
+n=60 seed=rotated box=0.035
+layer=0 visited=1 cycle_score=1.43088525702e-10
+layer=3 visited=1150 cycle_score=1.37033607823e-10
+layer=10 visited=4864 cycle_score=1.23533357941e-10
+layer=18 visited=10047 cycle_score=1.21807067281e-10
+no candidate visited=37653
+search_exit=0
+n=60 seed=rotated box=0.08
+layer=0 visited=1 cycle_score=1.43088525702e-10
+layer=3 visited=1765 cycle_score=1.37033607823e-10
+layer=10 visited=7049 cycle_score=1.23533357941e-10
+layer=18 visited=14914 cycle_score=1.21807067281e-10
+no candidate visited=59722
+search_exit=0
+n=62 seed=original box=0.035
+layer=0 visited=1 cycle_score=3.77624386838e-11
+layer=4 visited=2642 cycle_score=3.74212196332e-11
+layer=14 visited=12827 cycle_score=3.36121664085e-11
+no candidate visited=40643
+search_exit=0
+n=62 seed=original box=0.08
+layer=0 visited=1 cycle_score=3.77624386838e-11
+layer=4 visited=4337 cycle_score=3.74212196332e-11
+layer=14 visited=20004 cycle_score=3.36121664085e-11
+no candidate visited=67660
+search_exit=0
+n=62 seed=rotated box=0.035
+layer=0 visited=1 cycle_score=3.7762475113e-11
+layer=4 visited=2663 cycle_score=3.74212595319e-11
+layer=11 visited=9643 cycle_score=3.36122028377e-11
+no candidate visited=37341
+search_exit=0
+n=62 seed=rotated box=0.08
+layer=0 visited=1 cycle_score=3.7762475113e-11
+layer=4 visited=4341 cycle_score=3.74212595319e-11
+layer=11 visited=15410 cycle_score=3.36122028377e-11
+no candidate visited=68977
+search_exit=0
+n=81 seed=original box=0.035
+layer=0 visited=1 cycle_score=3.57577087785e-12
+no candidate visited=40816
+search_exit=0
+n=81 seed=original box=0.08
+layer=0 visited=1 cycle_score=3.57577087785e-12
+no candidate visited=58937
+search_exit=0
+n=81 seed=rotated box=0.035
+layer=0 visited=1 cycle_score=3.57557658882e-12
+no candidate visited=41408
+search_exit=0
+n=81 seed=rotated box=0.08
+layer=0 visited=1 cycle_score=3.57557658882e-12
+no candidate visited=60238
+search_exit=0
+n=94 seed=original box=0.035
+layer=0 visited=1 cycle_score=4.29928925848e-11
+layer=1 visited=69 cycle_score=4.07287548007e-11
+layer=3 visited=2366 cycle_score=3.70773447074e-11
+layer=9 visited=9116 cycle_score=3.31267402967e-11
+layer=18 visited=20683 cycle_score=2.1783590204e-11
+search_exit=124
+n=94 seed=original box=0.08
+layer=0 visited=1 cycle_score=4.29928925848e-11
+layer=1 visited=193 cycle_score=4.07287548007e-11
+layer=3 visited=5153 cycle_score=3.70773447074e-11
+layer=9 visited=20534 cycle_score=3.31267402967e-11
+search_exit=124
+n=94 seed=rotated box=0.035
+layer=0 visited=1 cycle_score=4.29929480959e-11
+layer=1 visited=69 cycle_score=4.07286437784e-11
+layer=6 visited=4963 cycle_score=3.89812007543e-11
+layer=7 visited=6294 cycle_score=2.81380937566e-11
+layer=41 visited=32193 cycle_score=2.39571174856e-11
+search_exit=124
+n=94 seed=rotated box=0.08
+layer=0 visited=1 cycle_score=4.29929480959e-11
+layer=1 visited=193 cycle_score=4.07286437784e-11
+layer=6 visited=11755 cycle_score=3.89812007543e-11
+layer=7 visited=14469 cycle_score=2.81380937566e-11
+search_exit=124
+peak_bytes 204857344

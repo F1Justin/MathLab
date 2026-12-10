@@ -1,0 +1,19 @@
+kanako_before {"available": 17387569152, "swap_free": 4096, "memory_stall_10s": 0.0, "disk_free": 3109189992448}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"n": 58, "cores": 500, "speed_cases": 7881, "largest_cap": 78}
+{"n": 58, "cores": 1000, "speed_cases": 35784, "largest_cap": 186}
+{"n": 58, "cores": 1500, "speed_cases": 65700, "largest_cap": 254}
+{"found": false, "n": 58, "radius": "1/59", "cores": 1711, "speed_cases": 81014, "largest_cap": 340}
+{"n": 59, "cores": 500, "speed_cases": 7434, "largest_cap": 74}
+{"n": 59, "cores": 1000, "speed_cases": 34488, "largest_cap": 176}
+{"n": 59, "cores": 1500, "speed_cases": 66152, "largest_cap": 256}
+{"found": false, "n": 59, "radius": "1/60", "cores": 1770, "speed_cases": 83908, "largest_cap": 330}
+{"n": 60, "cores": 500, "speed_cases": 7568, "largest_cap": 58}
+{"n": 60, "cores": 1000, "speed_cases": 34686, "largest_cap": 176}
+{"n": 60, "cores": 1500, "speed_cases": 69118, "largest_cap": 353}
+{"found": false, "n": 60, "radius": "1/61", "cores": 1830, "speed_cases": 91099, "largest_cap": 353}
+{"n": 61, "cores": 500, "speed_cases": 7431, "largest_cap": 60}
+{"n": 61, "cores": 1000, "speed_cases": 33807, "largest_cap": 167}
+{"n": 61, "cores": 1500, "speed_cases": 70655, "largest_cap": 328}
+{"found": false, "n": 61, "radius": "1/62", "cores": 1891, "speed_cases": 95511, "largest_cap": 742}
+peak_bytes 20127744

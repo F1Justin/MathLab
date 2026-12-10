@@ -1,0 +1,17 @@
+kanako_before {"available": 15805607936, "swap_free": 368640, "memory_stall_10s": 0.0, "disk_free": 3106661810176}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"receipt": "58-1.json", "cvc5_version": "1.3.2-modified", "rules": 849, "responses": ["unsat"]}
+{"receipt": "58-118.json", "cvc5_version": "1.3.2-modified", "rules": 849, "responses": ["unsat"]}
+{"receipt": "58-128.json", "cvc5_version": "1.3.2-modified", "rules": 929, "responses": ["unsat"]}
+{"receipt": "58-96.json", "cvc5_version": "1.3.2-modified", "rules": 929, "responses": ["unsat"]}
+{"receipt": "65-1.json", "cvc5_version": "1.3.2-modified", "rules": 929, "responses": ["unsat"]}
+{"receipt": "65-132.json", "cvc5_version": "1.3.2-modified", "rules": 1249, "responses": ["unsat"]}
+{"receipt": "65-138.json", "cvc5_version": "1.3.2-modified", "rules": 929, "responses": ["unsat"]}
+{"receipt": "65-264.json", "cvc5_version": "1.3.2-modified", "rules": 1635, "responses": ["unsat"]}
+{"receipt": "65-32.json", "cvc5_version": "1.3.2-modified", "rules": 1169, "responses": ["unsat"]}
+{"receipt": "65-96.json", "cvc5_version": "1.3.2-modified", "rules": 929, "responses": ["unsat"]}
+{"receipt": "67-1.json", "cvc5_version": "1.3.2-modified", "rules": 929, "responses": ["unsat"]}
+{"receipt": "67-136.json", "cvc5_version": "1.3.2-modified", "rules": 1551, "responses": ["unsat"]}
+{"receipt": "67-272.json", "cvc5_version": "1.3.2-modified", "rules": 1649, "responses": ["unsat"]}
+{"receipt": "67-96.json", "cvc5_version": "1.3.2-modified", "rules": 1089, "responses": ["unsat"]}
+peak_bytes 114065408

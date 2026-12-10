@@ -1,0 +1,15 @@
+kanako_before {"available": 16091144192, "swap_free": 69632, "memory_stall_10s": 0.0, "disk_free": 3107229016064}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+99f7f13c054edd5a79d29bd2735ec132334196b4074e4b73ffed6a3a3510c419  research/phase-twenty-one/runner/critical-boxes.py
+{"event": "start", "n": 58, "retained_speed": 118, "multiple_phase": "-1/118", "even_halfwidth": "0", "deletion_patterns": 455126, "odd_speed_work_cap": 4000}
+{"event": "excluded", "n": 58, "multiple_phase": "-1/118", "even_halfwidth": "0", "candidate_boxes": 0, "visited": 1, "pruned": 1, "resolved_rosters": 455126}
+extra_multiple_negative_exit n=58 status=0
+{"event": "start", "n": 60, "retained_speed": 122, "multiple_phase": "-1/122", "even_halfwidth": "0", "deletion_patterns": 521855, "odd_speed_work_cap": 4000}
+{"event": "excluded", "n": 60, "multiple_phase": "-1/122", "even_halfwidth": "0", "candidate_boxes": 0, "visited": 1, "pruned": 1, "resolved_rosters": 521855}
+extra_multiple_negative_exit n=60 status=0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import z3; print("z3", z3.get_version_string())
+    ^^^^^^^^^
+ModuleNotFoundError: No module named 'z3'
+peak_bytes 16502784

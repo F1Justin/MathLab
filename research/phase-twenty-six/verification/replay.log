@@ -1,0 +1,11 @@
+kanako_before {"available": 15670960128, "swap_free": 3649536, "memory_stall_10s": 0.0, "disk_free": 3105851514880}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"n": 95, "options": 95, "arcs": 9181, "speeds": 95, "required": [], "radius": "1062117476183863957072968297736702951829485/101963277713650939879004956582723483375630592"}
+MODEL 0 0.0009375 1154 0
+MODEL 1 0.0 0 40
+{"n": 95, "status": "SAT", "rounds": 1, "rules": 881}
+{"n": 95, "radius": "1062117476183863957072968297736702951829485/101963277713650939879004956582723483375630592", "gap_count": 0, "strict_counterexample": true, "uncovered_time": 0.0}
+{"n": 65, "options": 124, "arcs": 10114, "speeds": 75, "required": [], "radius": "78352213957627673315651675039495479999999999/5171246121203426438833010552606701680000000000"}
+UNSAT replay
+cvc5 ['unsat']
+peak_bytes 290791424

@@ -1,0 +1,32 @@
+kanako_before {"available": 15904415744, "swap_free": 7401472, "memory_stall_10s": 0.0, "disk_free": 3107746058240}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"degree": 11, "cutoff": 48, "exterior_start": 1400, "extreme_probe_lower_bound": 1665.5667361508424, "ratio_upper_bound": 0.07337865651529396}
+{"degree": 11, "analytic_boxes": 2, "depth": 1, "largest_fixed_probe": 255.9245578, "basis_shape": [12, 36]}
+FINITE_THROUGH_CUTOFF 11 15 rows 110
+FINITE_THROUGH_CUTOFF 11 31 rows 486
+FINITE_THROUGH_CUTOFF 11 47 rows 1118
+{"degree": 11, "finite_rows": 1118, "maximum_finite_rank": 563}
+gamma_case_exit degree=11 status=0
+{"degree": 12, "cutoff": 48, "exterior_start": 2400, "extreme_probe_lower_bound": 3019.179209017218, "ratio_upper_bound": 0.06270483325469377}
+{"degree": 12, "analytic_boxes": 2, "depth": 1, "largest_fixed_probe": 438.0973814, "basis_shape": [13, 37]}
+FINITE_THROUGH_CUTOFF 12 15 rows 110
+FINITE_THROUGH_CUTOFF 12 31 rows 486
+FINITE_THROUGH_CUTOFF 12 47 rows 1118
+{"degree": 12, "finite_rows": 1118, "maximum_finite_rank": 610}
+gamma_case_exit degree=12 status=0
+{"degree": 13, "cutoff": 65, "exterior_start": 4000, "extreme_probe_lower_bound": 7745.098142975873, "ratio_upper_bound": 0.04220572189069093}
+{"degree": 13, "analytic_boxes": 2, "depth": 1, "largest_fixed_probe": 811.8619244, "basis_shape": [14, 38]}
+FINITE_THROUGH_CUTOFF 13 15 rows 110
+FINITE_THROUGH_CUTOFF 13 31 rows 486
+FINITE_THROUGH_CUTOFF 13 47 rows 1118
+gamma_case_exit degree=13 status=124
+{"group": "empty", "degree": [16], "leaves": 1, "depth": 0, "directed_lower_bound": "71508628460998611299848405621/316912650057057350374175801344"}
+{"group": "one-cut", "degree": [16, 23], "leaves": 1, "depth": 0, "directed_lower_bound": "14583898724012389559234586547/158456325028528675187087900672"}
+{"group": "two-cut", "degree": [16, 23, 24], "leaves": 1, "depth": 0, "directed_lower_bound": "38889551496966220005024566323/1267650600228229401496703205376"}
+schubert_first_exit status=0
+{"group": 0, "radius": 8, "Taylor_order": 20, "tiles": 32, "leaves": 32, "depth": 0, "directed_lower_bound": "9382425202136104067145510323/316912650057057350374175801344"}
+{"group": 1, "radius": 8, "Taylor_order": 20, "tiles": 32, "leaves": 32, "depth": 0, "directed_lower_bound": "83345587850026508675120209143/1267650600228229401496703205376"}
+{"group": 2, "radius": 8, "Taylor_order": 20, "tiles": 32, "leaves": 32, "depth": 0, "directed_lower_bound": "43387149355143221174841198117/1267650600228229401496703205376"}
+{"directions": [[-99999, -387], [-99886, 4765], [-99499, 10002], [-98708, 16022], [-97155, 23682], [-93590, 35226], [-83869, 54461], [-58865, 80839], [-29052, 95687], [-9470, 99551], [5055, 99872], [19214, 98137], [36399, 93140], [57440, 81857], [76323, 64612], [87453, 48497], [93140, 36399], [96017, 27941], [97522, 22123], [98397, 17834], [98946, 14481], [99310, 11731], [99559, 9383], [99733, 7297], [99868, 5139], [99950, 3163], [99992, 1291], [99999, -548], [99971, -2423], [99902, -4417], [99779, -6638], [99571, -9249], [99212, -12529]], "direction_denominator": 100000}
+schubert_second_exit status=0
+peak_bytes 143384576

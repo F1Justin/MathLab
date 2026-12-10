@@ -1,0 +1,18 @@
+{
+  "rank_step_identities": 36,
+  "cut_values": 9216,
+  "free_derivatives": 511,
+  "x": [
+    "3/5",
+    "5/13",
+    "8/17",
+    "99/101"
+  ],
+  "ranks": [
+    10,
+    18
+  ],
+  "mask_cap": 8,
+  "derivative_mask_cap": 9,
+  "triangular_sine_lower_bound": {"exact_inequalities":768,"N":[2,129],"x":["3/5","5/13","8/17","99/101","1/13","7/8"]}
+}

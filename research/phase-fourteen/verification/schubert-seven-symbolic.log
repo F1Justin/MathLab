@@ -1,0 +1,3 @@
+kanako_before {"available": 16798253056, "swap_free": 28672, "memory_stall_10s": 0.0, "disk_free": 3109187395584}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"mode": "large rank", "height": 7, "floor": 224, "cut": "1/147", "linear": 127, "quadratic": 8128}

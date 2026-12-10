@@ -1,0 +1,84 @@
+kanako_before {"available": 17139347456, "swap_free": 495616, "memory_stall_10s": 0.0, "disk_free": 3106422661120}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+arc events 470182, support cells 40531
+{"n": 65, "radius": "499999967/33000000000", "candidates": 3275, "speeds": 119, "unique_cells": 35678, "smallest_support": 7}
+{"round": 1, "unmet_cells": 1656}
+{"round": 2, "unmet_cells": 1257}
+{"round": 3, "unmet_cells": 658}
+{"round": 4, "unmet_cells": 318}
+{"round": 5, "unmet_cells": 222}
+{"round": 6, "unmet_cells": 117}
+{"round": 8, "unmet_cells": 42}
+{"round": 10, "unmet_cells": 38}
+{"n": 65, "result": "unsat", "rounds": 12, "clauses": 5456, "best_unmet_cells": 38, "candidates": 3275, "speeds": 119, "unique_cells": 35678, "smallest_support": 7}
+{"event": "begin", "n": 65, "index": 1, "radius": "1134209298684394944192361286073333333333/74857813713170066316695844880840000000000", "phase_width": "1/175", "seed_gaps": 17, "seed_open_mass": "21160650504329803673/214899028344000000000000"}
+MODEL 0 0.0004703282828282828 414 0
+MODEL 2 0.00013569933435130527 223 80
+MODEL 3 0.00011166863439590712 172 120
+MODEL 6 6.493506493506494e-05 113 240
+MODEL 8 3.8968158069944385e-05 64 320
+MODEL 9 1.8914474766819648e-05 16 360
+UNSAT round=11 
+{"event": "result", "n": 65, "index": 1, "status": "UNSAT", "rounds": 11, "rules": 1633}
+{"event": "begin", "n": 65, "index": 2, "radius": "1138807003233683697454905470073333333333/75161262213423124032023761024840000000000", "phase_width": "1/175", "seed_gaps": 24, "seed_open_mass": "3299269330406126432124409/12754810161414921600000000000"}
+MODEL 0 0.0004524755754263951 380 0
+MODEL 2 0.00013355161671782764 292 80
+MODEL 3 0.00012259520808757576 249 120
+MODEL 5 0.00012216039975393716 273 200
+MODEL 6 8.681438031890962e-05 161 240
+MODEL 7 6.558940625535563e-05 129 280
+MODEL 10 2.181524867550276e-05 13 400
+UNSAT round=11 
+{"event": "result", "n": 65, "index": 2, "status": "UNSAT", "rounds": 11, "rules": 1627}
+{"event": "begin", "n": 65, "index": 3, "radius": "1142738262129828793981446182073333333333/75420725300568700402775448016840000000000", "phase_width": "1/175", "seed_gaps": 61, "seed_open_mass": "11474747744190199410706142253347/17721920134178121656995200000000000"}
+MODEL 0 0.0012267898771861471 381 0
+MODEL 1 0.0002933177933177933 364 40
+UNSAT round=2 
+{"event": "result", "n": 65, "index": 3, "status": "UNSAT", "rounds": 2, "rules": 961}
+{"event": "begin", "n": 65, "index": 4, "radius": "75986930169892172180351234147713333333333/5015137391212883363903181453749080000000000", "phase_width": "1/175", "seed_gaps": 97, "seed_open_mass": "2268830940140523931332807590473951/1773400326154233401267042400000000000"}
+MODEL 0 0.000986544549977386 409 0
+MODEL 1 0.0004712447051156729 389 40
+UNSAT round=2 
+{"event": "result", "n": 65, "index": 4, "status": "UNSAT", "rounds": 2, "rules": 961}
+{"event": "begin", "n": 65, "index": 5, "radius": "1140677775876043868964379610339999999999/75284733207818895351649054282440000000000", "phase_width": "1/175", "seed_gaps": 106, "seed_open_mass": "43725663278618639997912308374256119/15605922870157253931149973120000000000"}
+MODEL 0 0.0007115574635862254 442 0
+MODEL 1 0.00038614893878051774 366 40
+UNSAT round=2 
+{"event": "result", "n": 65, "index": 5, "status": "UNSAT", "rounds": 2, "rules": 961}
+{"event": "begin", "n": 65, "index": 6, "radius": "15055879438694128850717671327510909090909/993688042953812504147366307615720000000000", "phase_width": "1/175", "seed_gaps": 175, "seed_open_mass": "155001271271584329304376665038394030703/28383272220098505587279013612000000000000"}
+MODEL 0 0.00046199701937406855 432 0
+UNSAT round=2 
+{"event": "result", "n": 65, "index": 6, "status": "UNSAT", "rounds": 2, "rules": 961}
+{"event": "begin", "n": 65, "index": 7, "radius": "1201694288564101386652063153473333333333/79311823045230691519036168129240000000000", "phase_width": "1/175", "seed_gaps": 275, "seed_open_mass": "3219585134228215921149871117205663131/73152763453862127802265499000000000000"}
+UNSAT round=0 
+{"event": "result", "n": 65, "index": 7, "status": "UNSAT", "rounds": 0, "rules": 801}
+{"event": "begin", "n": 65, "index": 8, "radius": "112002100447362629640488544000619999999999/7392138629525933556272243904040920000000000", "phase_width": "1/175", "seed_gaps": 220, "seed_open_mass": "159598103642577422638689893623294921169/3564534655570009136546755224000000000000"}
+UNSAT round=0 
+{"event": "result", "n": 65, "index": 8, "status": "UNSAT", "rounds": 0, "rules": 801}
+arc events 403194, support cells 31614
+{"n": 94, "radius": "199999981/19000000000", "candidates": 1895, "speeds": 132, "unique_cells": 25527, "smallest_support": 7}
+{"round": 1, "unmet_cells": 672}
+{"round": 2, "unmet_cells": 298}
+{"n": 94, "result": "unsat", "rounds": 3, "clauses": 3898, "best_unmet_cells": 298, "candidates": 1895, "speeds": 132, "unique_cells": 25527, "smallest_support": 7}
+{"event": "begin", "n": 94, "index": 1, "radius": "573930109206054842339040610616698233092139999999999/54523360374575210022208858008586332143753300000000000", "phase_width": "1/175", "seed_gaps": 123, "seed_open_mass": "42362253813829089337356619317613630507194763027/27313136687928599301569945768472861187200000000000"}
+MODEL 0 0.001183508873919173 1274 0
+MODEL 1 0.00023983150647703596 1085 40
+MODEL 2 0.00014640274973886996 1076 80
+UNSAT round=4 
+{"event": "result", "n": 94, "index": 1, "status": "UNSAT", "rounds": 4, "rules": 1121}
+{"event": "begin", "n": 94, "index": 2, "radius": "732010546821039715905746754108193876562139999999999/69541001947998773011045941640278418273403300000000000", "phase_width": "1/175", "seed_gaps": 325, "seed_open_mass": "23873079289843606569474480815587950002743925077/3213310198579835211949405384526218963200000000000"}
+MODEL 0 0.0003249841471147749 1244 0
+UNSAT round=1 
+{"event": "result", "n": 94, "index": 2, "status": "UNSAT", "rounds": 1, "rules": 881}
+arc events 475614, support cells 47473
+{"n": 58, "radius": "999999941/59000000000", "candidates": 3181, "speeds": 119, "unique_cells": 41626, "smallest_support": 7}
+{"round": 1, "unmet_cells": 3006}
+{"round": 2, "unmet_cells": 2832}
+{"n": 58, "result": "unknown", "rounds": 4, "clauses": 4400, "best_unmet_cells": 2832, "candidates": 3181, "speeds": 119, "unique_cells": 41626, "smallest_support": 7}
+{"event": "begin", "n": 58, "index": 1, "radius": "26432300750715851070804079459999999999/1559505744292235213177440688140000000000", "phase_width": "1/175", "seed_gaps": 281, "seed_open_mass": "52149743189246792449732289518811003/1225182895118264293615404000000000000"}
+UNSAT round=0 
+{"event": "result", "n": 58, "index": 1, "status": "UNSAT", "rounds": 0, "rules": 801}
+{"event": "begin", "n": 58, "index": 2, "radius": "8112988516822161756647736179999999999/478666322492507543642216434620000000000", "phase_width": "1/175", "seed_gaps": 345, "seed_open_mass": "280044662713317403030641205921782937/4990716764860274325970092000000000000"}
+UNSAT round=0 
+{"event": "result", "n": 58, "index": 2, "status": "UNSAT", "rounds": 0, "rules": 801}
+peak_bytes 149241856

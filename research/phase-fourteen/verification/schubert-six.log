@@ -1,0 +1,22 @@
+kanako_before {"available": 17036595200, "swap_free": 315392, "memory_stall_10s": 0.0, "disk_free": 3109857603584}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"mode": "large rank", "height": 6, "floor": 160, "cut": "1/103", "linear": 63, "quadratic": 2016}
+symbolic-status=0
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 10, "leaves": 53, "max_depth": 7}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 20, "leaves": 376, "max_depth": 10}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 30, "leaves": 951, "max_depth": 11}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 40, "leaves": 1778, "max_depth": 13}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 50, "leaves": 2855, "max_depth": 14}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 60, "leaves": 4156, "max_depth": 14}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 70, "leaves": 5740, "max_depth": 15}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 80, "leaves": 7581, "max_depth": 16}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 90, "leaves": 9660, "max_depth": 16}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 100, "leaves": 11943, "max_depth": 17}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 110, "leaves": 14524, "max_depth": 17}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 120, "leaves": 17331, "max_depth": 17}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 130, "leaves": 20427, "max_depth": 18}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 140, "leaves": 23749, "max_depth": 18}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 150, "leaves": 27360, "max_depth": 18}
+{"mode": "finite", "height": 6, "cone": "columns", "from": 8, "through": 159, "leaves": 30841, "max_depth": 19}
+finite-status=0
+peak_bytes 76476416

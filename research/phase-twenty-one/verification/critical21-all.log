@@ -1,0 +1,219 @@
+kanako_before {"available": 16020381696, "swap_free": 77824, "memory_stall_10s": 0.0, "disk_free": 3107222749184}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+MODEL 0 0.0 0 0
+{"n": 95, "index": 0, "removed_even": [8, 32, 192], "odd": [3, 9], "even_halfwidth": "0", "status": "SAT", "rounds": 0, "radius": "1062117476183863957072968297736702951829485/101963277713650939879004956582723483375630592", "rule_checks": 641, "runners": [[2, "0"], [4, "0"], [6, "0"], [10, "0"], [12, "49/97"], [14, "0"], [16, "96/97"], [18, "0"], [20, "0"], [22, "0"], [24, "49/97"], [26, "0"], [28, "0"], [30, "0"], [34, "0"], [36, "0"], [38, "0"], [40, "0"], [42, "0"], [44, "0"], [46, "0"], [48, "49/97"], [50, "0"], [52, "0"], [54, "0"], [56, "0"], [58, "0"], [60, "0"], [62, "0"], [64, "96/97"], [66, "0"], [68, "0"], [70, "0"], [72, "0"], [74, "0"], [76, "0"], [78, "0"], [80, "0"], [82, "0"], [84, "0"], [86, "0"], [88, "0"], [90, "0"], [92, "0"], [94, "0"], [96, "49/97"], [98, "0"], [100, "0"], [102, "0"], [104, "0"], [106, "0"], [108, "0"], [110, "0"], [112, "0"], [114, "0"], [116, "0"], [118, "0"], [120, "0"], [122, "0"], [124, "0"], [126, "0"], [128, "0"], [130, "0"], [132, "0"], [134, "0"], [136, "0"], [138, "0"], [140, "0"], [142, "0"], [144, "0"], [146, "0"], [148, "0"], [150, "0"], [152, "0"], [154, "0"], [156, "0"], [158, "0"], [160, "0"], [162, "0"], [164, "0"], [166, "0"], [168, "0"], [170, "0"], [172, "0"], [174, "0"], [176, "0"], [178, "0"], [180, "0"], [182, "0"], [184, "0"], [186, "0"], [188, "0"], [190, "0"], [3, "3/4"], [9, "3/4"]]}
+MODEL 0 0.0002679725653547831 88 0
+UNSAT round=2 
+{"n": 58, "index": 0, "removed_even": [8, 32, 96, 116], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 2, "radius": "13124812767879968436265472023799/774363953304918137739662849404200", "rule_checks": 801}
+MODEL 0 0.0004060734463276836 159 0
+UNSAT round=2 
+{"n": 58, "index": 1, "removed_even": [8, 32, 96, 116], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 2, "radius": "13124812767879968436265472023799/774363953304918137739662849404200", "rule_checks": 801}
+MODEL 0 0.0002679725653547831 97 0
+UNSAT round=2 
+{"n": 58, "index": 2, "removed_even": [8, 32, 96, 112], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 2, "radius": "13123263686058554538882739903799/774272557477454717794081654324200", "rule_checks": 801}
+MODEL 0 0.0004060734463276836 175 0
+UNSAT round=2 
+{"n": 58, "index": 3, "removed_even": [8, 32, 96, 112], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 2, "radius": "13123263686058554538882739903799/774272557477454717794081654324200", "rule_checks": 801}
+MODEL 0 0.0002679725653547831 96 0
+UNSAT round=2 
+{"n": 58, "index": 4, "removed_even": [8, 32, 96, 114], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 2, "radius": "13124051815406291434042375543799/774319057108971194608500157084200", "rule_checks": 801}
+MODEL 0 0.0004060734463276836 174 0
+UNSAT round=2 
+{"n": 58, "index": 5, "removed_even": [8, 32, 96, 114], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 2, "radius": "13124051815406291434042375543799/774319057108971194608500157084200", "rule_checks": 801}
+MODEL 0 0.0002679725653547831 93 0
+UNSAT round=1 
+{"n": 58, "index": 6, "removed_even": [8, 32, 96, 108], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 1, "radius": "13121599857435554426879064663799/774174391588697711185864815164200", "rule_checks": 721}
+MODEL 0 0.0004060734463276836 175 0
+UNSAT round=2 
+{"n": 58, "index": 7, "removed_even": [8, 32, 96, 108], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 2, "radius": "13121599857435554426879064663799/774174391588697711185864815164200", "rule_checks": 801}
+MODEL 0 0.0002679725653547831 122 0
+UNSAT round=2 
+{"n": 58, "index": 8, "removed_even": [8, 32, 112, 116], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 2, "radius": "13132299996683468940282010603799/774805699804324667476638625624200", "rule_checks": 801}
+MODEL 0 0.0004060734463276836 185 0
+UNSAT round=2 
+{"n": 58, "index": 9, "removed_even": [8, 32, 96, 110], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 2, "radius": "1670129605131502967372284377719/98537646702758675074964778285480", "rule_checks": 801}
+MODEL 0 0.0002679725653547831 118 0
+UNSAT round=1 
+{"n": 58, "index": 10, "removed_even": [8, 32, 108, 116], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 1, "radius": "13130636168060468828278335363799/774707533915567660868421786464200", "rule_checks": 721}
+MODEL 0 0.0002679725653547831 119 0
+UNSAT round=2 
+{"n": 58, "index": 11, "removed_even": [8, 32, 114, 116], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 2, "radius": "13133088126031205835441646243799/774852199435841144291057128384200", "rule_checks": 801}
+MODEL 0 0.0004060734463276836 179 0
+UNSAT round=1 
+{"n": 58, "index": 12, "removed_even": [8, 32, 96, 100], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 1, "radius": "13117872881320034175990832126199/773954499997882016383459095445800", "rule_checks": 721}
+MODEL 0 0.0004060734463276836 182 0
+UNSAT round=1 
+{"n": 58, "index": 13, "removed_even": [8, 32, 96, 104], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 1, "radius": "13119808041995400460105875943799/774068674477728627146246680684200", "rule_checks": 721}
+MODEL 0 0.0002679725653547831 129 0
+UNSAT round=1 
+{"n": 58, "index": 14, "removed_even": [8, 32, 108, 112], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 1, "radius": "13129087086239054930895603243799/774616138088104240922840591384200", "rule_checks": 721}
+MODEL 0 0.0002679725653547831 135 0
+UNSAT round=1 
+{"n": 58, "index": 15, "removed_even": [8, 48, 108, 112], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 1, "radius": "13181497687863558459011373303799/777708363583949949081671024924200", "rule_checks": 721}
+MODEL 0 0.0002679725653547831 128 0
+UNSAT round=1 
+{"n": 58, "index": 16, "removed_even": [8, 32, 108, 114], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 1, "radius": "13129875215586791826055238883799/774662637719620717737259094144200", "rule_checks": 721}
+MODEL 0 0.0002679725653547831 132 0
+UNSAT round=1 
+{"n": 58, "index": 17, "removed_even": [8, 48, 108, 114], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 1, "radius": "13182285817211295354171008943799/777754863215466425896089527684200", "rule_checks": 721}
+MODEL 0 0.0002679725653547831 130 0
+UNSAT round=2 
+{"n": 58, "index": 18, "removed_even": [8, 32, 112, 114], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 2, "radius": "13131539044209791938058914123799/774760803608377724345475933304200", "rule_checks": 801}
+MODEL 0 0.0006131499569089343 409 0
+MODEL 1 0.00044785919127480215 304 40
+UNSAT round=2 
+{"n": 58, "index": 19, "removed_even": [8, 32, 36, 56], "odd": [3, 9], "even_halfwidth": "1/118", "status": "UNSAT", "rounds": 2, "radius": "519639572421201825383622332951/30658734772850907697633717644168", "rule_checks": 801}
+UNSAT round=0 
+{"n": 58, "index": 20, "removed_even": [8, 32, 36, 52], "odd": [3, 9], "even_halfwidth": "1/118", "status": "UNSAT", "rounds": 0, "radius": "519363120896149499081473216151/30642424132872820445806919752968", "rule_checks": 641}
+MODEL 0 0.0006131499569089343 343 0
+UNSAT round=1 
+{"n": 58, "index": 21, "removed_even": [8, 32, 36, 40], "odd": [3, 9], "even_halfwidth": "1/118", "status": "UNSAT", "rounds": 1, "radius": "518202024490929728612446925591/30573919444964853988134368609928", "rule_checks": 721}
+MODEL 0 0.0006131499569089343 397 0
+MODEL 1 0.0003804397278380381 341 40
+UNSAT round=2 
+{"n": 58, "index": 22, "removed_even": [8, 32, 36, 54], "odd": [3, 9], "even_halfwidth": "1/118", "status": "UNSAT", "rounds": 2, "radius": "519506466131361816423328313751/30650881501750347168976370511368", "rule_checks": 801}
+UNSAT round=0 
+{"n": 58, "index": 23, "removed_even": [8, 32, 36, 44], "odd": [3, 9], "even_halfwidth": "1/118", "status": "UNSAT", "rounds": 0, "radius": "518659426105107213948730009751/30600906140201325622975070575368", "rule_checks": 641}
+MODEL 0 0.0004060734463276836 205 0
+UNSAT round=1 
+{"n": 58, "index": 24, "removed_even": [8, 32, 100, 108], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 1, "radius": "13123696281500534568003695466199/774298080608531539512218032505800", "rule_checks": 721}
+MODEL 0 0.0006131499569089343 408 0
+MODEL 1 0.00044662094225797185 348 40
+UNSAT round=2 
+{"n": 58, "index": 25, "removed_even": [8, 32, 36, 50], "odd": [3, 9], "even_halfwidth": "1/118", "status": "UNSAT", "rounds": 2, "radius": "519208308042120196352269710743/30633290174485091584783912933896", "rule_checks": 801}
+MODEL 0 0.0006131499569089343 427 0
+MODEL 1 0.0005266469041036297 380 40
+UNSAT round=2 
+{"n": 58, "index": 26, "removed_even": [8, 32, 36, 58], "odd": [3, 9], "even_halfwidth": "1/118", "status": "UNSAT", "rounds": 2, "radius": "519763498966914937174240902551/30666046439047981293280213250568", "rule_checks": 801}
+MODEL 0 0.0004060734463276836 215 0
+UNSAT round=2 
+{"n": 58, "index": 27, "removed_even": [8, 32, 100, 110], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 2, "radius": "1670396422739773167151782843479/98553388941646616861955187765320", "rule_checks": 801}
+MODEL 0 0.0006131499569089343 392 0
+UNSAT round=1 
+{"n": 58, "index": 28, "removed_even": [8, 32, 36, 42], "odd": [3, 9], "even_halfwidth": "1/118", "status": "UNSAT", "rounds": 1, "radius": "518441615812641744740976160151/30588055332945862939717593448968", "rule_checks": 721}
+MODEL 0 0.0004060734463276836 218 0
+UNSAT round=2 
+{"n": 58, "index": 29, "removed_even": [8, 32, 96, 106], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 2, "radius": "247560770823296682623171064599/14606085478574504274767092811400", "rule_checks": 801}
+MODEL 0 0.0004060734463276836 212 0
+UNSAT round=1 
+{"n": 58, "index": 30, "removed_even": [8, 32, 100, 104], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 1, "radius": "13121904466060380601230506746199/774192363497562455472599898025800", "rule_checks": 721}
+MODEL 0 0.0006661160586038494 468 0
+UNSAT round=1 
+{"n": 58, "index": 31, "removed_even": [8, 32, 36, 80], "odd": [3, 9], "even_halfwidth": "1/118", "status": "UNSAT", "rounds": 1, "radius": "520717733368905897962003888471/30722346268765447979758229419848", "rule_checks": 721}
+MODEL 0 0.0006131499569089343 416 0
+UNSAT round=1 
+{"n": 58, "index": 32, "removed_even": [8, 32, 36, 46], "odd": [3, 9], "even_halfwidth": "1/118", "status": "UNSAT", "rounds": 1, "radius": "518858296372140903225374828951/30612639485956313290297114908168", "rule_checks": 721}
+MODEL 0 0.0006131499569089343 436 0
+MODEL 1 0.00048530344088555254 398 40
+UNSAT round=2 
+{"n": 58, "index": 33, "removed_even": [8, 32, 36, 38], "odd": [3, 9], "even_halfwidth": "1/118", "status": "UNSAT", "rounds": 2, "radius": "517937213030090131838809350551/30558295568775317778489751682568", "rule_checks": 801}
+MODEL 0 0.0004060734463276836 245 0
+UNSAT round=1 
+{"n": 58, "index": 34, "removed_even": [8, 32, 100, 106], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 1, "radius": "247600325994334043776465985399/14608419233665708582811493138600", "rule_checks": 721}
+UNSAT round=0 
+{"n": 58, "index": 35, "removed_even": [8, 32, 36, 82], "odd": [3, 9], "even_halfwidth": "1/118", "status": "UNSAT", "rounds": 0, "radius": "12701929076147006535271693271/749413815492673385581029903048", "rule_checks": 641}
+critical_all_box_exit n=58 status=0
+MODEL 0 0.0002691648750335931 56 0
+MODEL 1 0.00023747560228478768 37 40
+UNSAT round=2 
+{"n": 60, "index": 0, "removed_even": [8, 32, 96, 120], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 2, "radius": "893677859775406909494161640996359/54514349446299821479143860100777960", "rule_checks": 795}
+MODEL 0 0.0007940573770491803 181 0
+MODEL 1 0.0004610655737704918 95 40
+UNSAT round=2 
+{"n": 60, "index": 1, "removed_even": [8, 32, 96, 120], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 2, "radius": "893677859775406909494161640996359/54514349446299821479143860100777960", "rule_checks": 801}
+MODEL 0 0.0002691648750335931 84 0
+UNSAT round=1 
+{"n": 60, "index": 2, "removed_even": [8, 32, 96, 116], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 1, "radius": "893580044177340563348396735469959/54508382694817774364252200863667560", "rule_checks": 721}
+MODEL 0 0.0007940573770491803 177 0
+MODEL 1 0.00045476686374630473 124 40
+UNSAT round=2 
+{"n": 60, "index": 3, "removed_even": [8, 32, 96, 116], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 2, "radius": "893580044177340563348396735469959/54508382694817774364252200863667560", "rule_checks": 801}
+MODEL 0 0.0002691648750335931 102 0
+UNSAT round=1 
+{"n": 60, "index": 4, "removed_even": [8, 32, 116, 120], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 1, "radius": "894289207263321572905192300536359/54551641643062615947216730332717960", "rule_checks": 721}
+MODEL 0 0.0002691648750335931 82 0
+UNSAT round=1 
+{"n": 60, "index": 5, "removed_even": [8, 32, 96, 112], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 1, "radius": "893475241750840906763648622405959/54501989746801295312582565966763560", "rule_checks": 721}
+MODEL 0 0.0007940573770491803 200 0
+MODEL 1 0.00045476686374630473 123 40
+UNSAT round=2 
+{"n": 60, "index": 6, "removed_even": [8, 32, 96, 112], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 2, "radius": "893475241750840906763648622405959/54501989746801295312582565966763560", "rule_checks": 801}
+MODEL 0 0.0004610655737704918 197 0
+UNSAT round=1 
+{"n": 60, "index": 7, "removed_even": [8, 32, 96, 108], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 1, "radius": "893362676181637571913363612077959/54495123247079891886715180336755560", "rule_checks": 721}
+MODEL 0 0.0002691648750335931 107 0
+UNSAT round=2 
+{"n": 60, "index": 8, "removed_even": [8, 32, 96, 118], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 2, "radius": "13605969086145464881814610021479/829964114254873357790691211310280", "rule_checks": 801}
+MODEL 0 0.0007940573770491803 204 0
+MODEL 1 0.0004879000780640125 127 40
+UNSAT round=2 
+{"n": 60, "index": 9, "removed_even": [8, 32, 96, 118], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 2, "radius": "13605969086145464881814610021479/829964114254873357790691211310280", "rule_checks": 801}
+MODEL 0 0.0002691648750335931 100 0
+UNSAT round=1 
+{"n": 60, "index": 10, "removed_even": [8, 32, 112, 120], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 1, "radius": "894184404836821916320444187472359/54545248695046136895547095435813960", "rule_checks": 721}
+UNSAT round=0 
+{"n": 60, "index": 11, "removed_even": [8, 32, 36, 60], "odd": [3, 9], "even_halfwidth": "1/122", "status": "UNSAT", "rounds": 0, "radius": "176986303009661558325403267702151/10796164483589355057849599329831272", "rule_checks": 641}
+MODEL 0 0.0007940573770491803 189 0
+UNSAT round=1 
+{"n": 60, "index": 12, "removed_even": [8, 32, 96, 114], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 1, "radius": "893528562283621433797994153613959/54505242299300907461677643370451560", "rule_checks": 721}
+MODEL 0 0.0002691648750335931 123 0
+UNSAT round=2 
+{"n": 60, "index": 13, "removed_even": [8, 32, 118, 120], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 2, "radius": "13616766455739545176704057004679/830622753800112255778947477285480", "rule_checks": 801}
+MODEL 0 0.0007940573770491803 196 0
+UNSAT round=1 
+{"n": 60, "index": 14, "removed_even": [8, 32, 96, 104], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 1, "radius": "893241451722495518997672062493959/54487728555072226658857995812131560", "rule_checks": 721}
+MODEL 0 0.0007940573770491803 219 0
+MODEL 1 0.00045476686374630473 155 40
+UNSAT round=2 
+{"n": 60, "index": 15, "removed_even": [8, 32, 96, 110], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 2, "radius": "893419982289595633291690526426759/54498618919665333630793122112032360", "rule_checks": 801}
+UNSAT round=0 
+{"n": 60, "index": 16, "removed_even": [8, 32, 36, 56], "odd": [3, 9], "even_halfwidth": "1/122", "status": "UNSAT", "rounds": 0, "radius": "176905255799835157233198060265991/10791220603789944591225081676225512", "rule_checks": 641}
+MODEL 0 0.0002691648750335931 128 0
+UNSAT round=1 
+{"n": 60, "index": 17, "removed_even": [8, 32, 112, 116], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 1, "radius": "894086589238755570174679281945959/54539281943564089780655436198703560", "rule_checks": 721}
+MODEL 0 0.0002691648750335931 134 0
+UNSAT round=1 
+{"n": 60, "index": 18, "removed_even": [8, 48, 112, 116], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 1, "radius": "897632404668660617958657107277959/54755576684788297695478083543955560", "rule_checks": 721}
+UNSAT round=0 
+{"n": 60, "index": 19, "removed_even": [8, 32, 36, 52], "odd": [3, 9], "even_halfwidth": "1/122", "status": "UNSAT", "rounds": 0, "radius": "176811739788497002126807436301191/10785516127098317129735253614372712", "rule_checks": 641}
+MODEL 0 0.0002691648750335931 149 0
+UNSAT round=2 
+{"n": 60, "index": 20, "removed_even": [8, 32, 116, 118], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 2, "radius": "13615277163381740998098616041479/830531906966286200884015578530280", "rule_checks": 801}
+UNSAT round=0 
+{"n": 60, "index": 21, "removed_even": [8, 32, 36, 40], "odd": [3, 9], "even_halfwidth": "1/122", "status": "UNSAT", "rounds": 0, "radius": "176418972540876750679966815649031/10761557324993481791477975754590952", "rule_checks": 641}
+UNSAT round=0 
+{"n": 60, "index": 22, "removed_even": [8, 32, 36, 44], "odd": [3, 9], "even_halfwidth": "1/122", "status": "UNSAT", "rounds": 0, "radius": "176573699032363516401449484390791/10770995640974174500488418547838312", "rule_checks": 641}
+MODEL 0 0.0003785828435921229 149 0
+UNSAT round=1 
+{"n": 60, "index": 23, "removed_even": [8, 32, 112, 118], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 1, "radius": "13613681492998379378164215009479/830434571072901142068017115578280", "rule_checks": 721}
+MODEL 0 0.0002691648750335931 140 0
+UNSAT round=1 
+{"n": 60, "index": 24, "removed_even": [8, 48, 112, 114], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 1, "radius": "897580922774941488408254525421959/54752436289271430792903526050739560", "rule_checks": 721}
+UNSAT round=0 
+{"n": 60, "index": 25, "removed_even": [8, 32, 36, 54], "odd": [3, 9], "even_halfwidth": "1/122", "status": "UNSAT", "rounds": 0, "radius": "176860229572153823293084056134791/10788474003901383220878127424222312", "rule_checks": 641}
+UNSAT round=0 
+{"n": 60, "index": 26, "removed_even": [8, 32, 36, 84], "odd": [3, 9], "even_halfwidth": "1/122", "status": "UNSAT", "rounds": 0, "radius": "177310491848967162694224097446791/10815940002786996924347669944254312", "rule_checks": 641}
+UNSAT round=0 
+{"n": 60, "index": 27, "removed_even": [8, 32, 36, 50], "odd": [3, 9], "even_halfwidth": "1/122", "status": "UNSAT", "rounds": 0, "radius": "176759370822147635267228686880903/10782321620151005751300949899735144", "rule_checks": 641}
+MODEL 0 0.0007940573770491803 215 0
+UNSAT round=1 
+{"n": 60, "index": 28, "removed_even": [8, 32, 104, 112], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 1, "radius": "893747996783910525823954608969959/54518627803818542075261231147167560", "rule_checks": 721}
+UNSAT round=0 
+{"n": 60, "index": 29, "removed_even": [8, 32, 36, 58], "odd": [3, 9], "even_halfwidth": "1/122", "status": "UNSAT", "rounds": 0, "radius": "176947176770435019867097305491591/10793777782996536211892935634987112", "rule_checks": 641}
+UNSAT round=0 
+{"n": 60, "index": 30, "removed_even": [8, 32, 36, 42], "odd": [3, 9], "even_halfwidth": "1/122", "status": "UNSAT", "rounds": 0, "radius": "176500019750703151772172023085191/10766501204792892258102493408196712", "rule_checks": 641}
+MODEL 0 0.0004610655737704918 231 0
+UNSAT round=1 
+{"n": 60, "index": 31, "removed_even": [8, 32, 104, 108], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 1, "radius": "893635431214707190973669598641959/54511761304097138649393845517159560", "rule_checks": 721}
+MODEL 0 0.0007940573770491803 218 0
+UNSAT round=1 
+{"n": 60, "index": 32, "removed_even": [8, 32, 104, 114], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 1, "radius": "893801317316691052858300140177959/54521880356318154224356308550855560", "rule_checks": 721}
+UNSAT round=0 
+{"n": 60, "index": 33, "removed_even": [8, 32, 36, 46], "odd": [3, 9], "even_halfwidth": "1/122", "status": "UNSAT", "rounds": 0, "radius": "176640971419966458019485427321991/10775099256617953939188611066641512", "rule_checks": 641}
+MODEL 0 0.0007940573770491803 251 0
+UNSAT round=1 
+{"n": 60, "index": 34, "removed_even": [8, 32, 104, 110], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 1, "radius": "893692737322665252351996512990759/54515256976682580393471787292436360", "rule_checks": 721}
+UNSAT round=0 
+{"n": 60, "index": 35, "removed_even": [8, 32, 36, 86], "odd": [3, 9], "even_halfwidth": "1/122", "status": "UNSAT", "rounds": 0, "radius": "4123938140402299625080415502743/251560226564540277129905345667384", "rule_checks": 641}
+critical_all_box_exit n=60 status=0
+peak_bytes 51220480

@@ -1,0 +1,243 @@
+kanako_before {"available": 16126128128, "swap_free": 229376, "memory_stall_10s": 0.0, "disk_free": 3106984374272}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"event": "start", "n": 58, "extra_phase": "0", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "0", "halfwidth": "1/118", "found": false, "max_caps": [63, 88, 763], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "1/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "1/59", "halfwidth": "1/118", "found": false, "max_caps": [63, 88, 763], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "2/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "2/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "3/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "3/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "4/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "4/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "5/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "5/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "6/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "6/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "7/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "7/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "8/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "8/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "9/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "9/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "10/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "10/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "11/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "11/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "12/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "12/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "13/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "13/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "14/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "14/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "15/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "15/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "16/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "16/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "17/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "17/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "18/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "18/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "19/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "19/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "20/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "20/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "21/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "21/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "22/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "22/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "23/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "23/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "24/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "24/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "25/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "25/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "26/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "26/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "27/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "27/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "28/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "28/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "29/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "29/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "30/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "30/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "31/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "31/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "32/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "32/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "33/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "33/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "34/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "34/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "35/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "35/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "36/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "36/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "37/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "37/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "38/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "38/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "39/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "39/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "40/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "40/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "41/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "41/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "42/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "42/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "43/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "43/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "44/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "44/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "45/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "45/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "46/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "46/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "47/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "47/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "48/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "48/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "49/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "49/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "50/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "50/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "51/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "51/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "52/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "52/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "53/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "53/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "54/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "54/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "55/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "55/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "56/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "56/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "57/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "57/59", "halfwidth": "1/118", "found": false, "max_caps": [60, 83, 360], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 58, "extra_phase": "58/59", "halfwidth": "1/118", "eligible_rosters": 1540, "work_cap": 3000}
+{"event": "end", "n": 58, "extra_phase": "58/59", "halfwidth": "1/118", "found": false, "max_caps": [63, 88, 763], "visited": 56, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1540}
+{"event": "start", "n": 60, "extra_phase": "0", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "0", "halfwidth": "1/122", "found": false, "max_caps": [66, 92, 1544], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "1/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "1/61", "halfwidth": "1/122", "found": false, "max_caps": [64, 89, 747], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "2/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "2/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "3/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "3/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "4/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "4/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "5/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "5/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "6/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "6/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "7/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "7/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "8/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "8/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "9/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "9/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "10/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "10/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "11/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "11/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "12/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "12/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "13/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "13/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "14/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "14/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "15/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "15/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "16/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "16/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "17/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "17/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "18/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "18/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "19/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "19/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "20/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "20/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "21/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "21/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "22/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "22/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "23/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "23/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "24/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "24/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "25/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "25/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "26/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "26/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "27/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "27/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "28/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "28/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "29/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "29/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "30/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "30/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "31/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "31/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "32/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "32/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "33/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "33/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "34/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "34/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "35/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "35/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "36/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "36/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "37/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "37/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "38/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "38/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "39/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "39/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "40/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "40/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "41/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "41/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "42/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "42/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "43/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "43/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "44/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "44/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "45/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "45/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "46/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "46/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "47/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "47/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "48/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "48/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "49/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "49/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "50/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "50/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "51/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "51/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "52/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "52/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "53/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "53/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "54/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "54/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "55/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "55/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "56/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "56/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "57/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "57/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "58/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "58/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 344], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "59/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "59/61", "halfwidth": "1/122", "found": false, "max_caps": [59, 82, 688], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+{"event": "start", "n": 60, "extra_phase": "60/61", "halfwidth": "1/122", "eligible_rosters": 1653, "work_cap": 3000}
+{"event": "end", "n": 60, "extra_phase": "60/61", "halfwidth": "1/122", "found": false, "max_caps": [64, 89, 747], "visited": 58, "checked_phase_cells": 0, "caps_unproved": 1, "excluded_rosters": 1653}
+peak_bytes 28442624

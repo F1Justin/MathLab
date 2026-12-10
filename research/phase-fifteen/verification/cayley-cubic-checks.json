@@ -1,0 +1,102 @@
+{
+  "scope": "Regression checks of the projective gradient and Taylor formulas, independent of the proof and its large-field cutoff.",
+  "cubic_change_of_coordinates_samples": 729,
+  "cases": [
+    {
+      "field": 7,
+      "projective_points": 2801,
+      "five_coordinate_pencil_singular_counts": [
+        1,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "guarded": [
+        {
+          "case": "external-rank-four",
+          "section_points": 15,
+          "off_hyperplane_points": 0,
+          "taylor_cofactors_independent": true
+        },
+        {
+          "case": "internal-rank-five-rank-one-section",
+          "section_points": 8,
+          "off_hyperplane_points": 0,
+          "taylor_cofactors_independent": true
+        },
+        {
+          "case": "internal-rank-five-diagonal",
+          "section_points": 8,
+          "off_hyperplane_points": 0,
+          "taylor_cofactors_independent": true
+        }
+      ]
+    },
+    {
+      "field": 11,
+      "projective_points": 16105,
+      "five_coordinate_pencil_singular_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "guarded": [
+        {
+          "case": "external-rank-four",
+          "section_points": 23,
+          "off_hyperplane_points": 0,
+          "taylor_cofactors_independent": true
+        },
+        {
+          "case": "internal-rank-five-rank-one-section",
+          "section_points": 12,
+          "off_hyperplane_points": 0,
+          "taylor_cofactors_independent": true
+        },
+        {
+          "case": "internal-rank-five-diagonal",
+          "section_points": 12,
+          "off_hyperplane_points": 0,
+          "taylor_cofactors_independent": true
+        }
+      ]
+    },
+    {
+      "field": 13,
+      "projective_points": 30941,
+      "five_coordinate_pencil_singular_counts": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "guarded": [
+        {
+          "case": "external-rank-four",
+          "section_points": 27,
+          "off_hyperplane_points": 0,
+          "taylor_cofactors_independent": true
+        },
+        {
+          "case": "internal-rank-five-rank-one-section",
+          "section_points": 14,
+          "off_hyperplane_points": 0,
+          "taylor_cofactors_independent": true
+        },
+        {
+          "case": "internal-rank-five-diagonal",
+          "section_points": 14,
+          "off_hyperplane_points": 0,
+          "taylor_cofactors_independent": true
+        }
+      ]
+    }
+  ]
+}

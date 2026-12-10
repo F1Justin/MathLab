@@ -1,0 +1,7 @@
+kanako_before {"available": 17030963200, "swap_free": 761856, "memory_stall_10s": 0.0, "disk_free": 3109415313408}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"n": 58, "radius": "1/59", "gap_count": 0, "strict_counterexample": false, "uncovered_time": 0.0, "attained_radius": true, "attained_at": "1/118"}
+{"n": 59, "radius": "1/60", "gap_count": 0, "strict_counterexample": false, "uncovered_time": 0.0, "attained_radius": true, "attained_at": "1/120"}
+{"n": 60, "radius": "1/61", "gap_count": 0, "strict_counterexample": false, "uncovered_time": 0.0, "attained_radius": true, "attained_at": "1/122"}
+{"n": 61, "radius": "1/62", "gap_count": 0, "strict_counterexample": false, "uncovered_time": 0.0, "attained_radius": true, "attained_at": "1/124"}
+{"n": 62, "radius": "1/63", "gap_count": 0, "strict_counterexample": false, "uncovered_time": 0.0, "attained_radius": true, "attained_at": "1/126"}

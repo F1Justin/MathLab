@@ -1,0 +1,19 @@
+kanako_before {"available": 17238024192, "swap_free": 262144, "memory_stall_10s": 0.0, "disk_free": 3110720303104}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Wed Dec  9 03:11:57 PM UTC 2026
+CHAIN 81:607
+{"n": 81, "trial": 0, "verified_closed_cover": true, "radius": "12195122107/1000000000000", "strict": false}
+{"n": 81, "trial": 1, "verified_closed_cover": true, "radius": "6097561029/500000000000", "strict": false}
+CHAIN 94:6700
+{"n": 94, "trial": 0, "verified_closed_cover": true, "radius": "2105263179/200000000000", "strict": false}
+CHAIN 84:3709
+{"n": 84, "trial": 0, "verified_closed_cover": true, "radius": "5905511869/500000000000", "strict": false}
+CHAIN 62:1253
+{"n": 62, "trial": 0, "verified_closed_cover": true, "radius": "1587301603/100000000000", "strict": false}
+{"n": 62, "trial": 1, "verified_closed_cover": true, "radius": "7936508001/500000000000", "strict": false}
+{"n": 62, "trial": 2, "verified_closed_cover": true, "radius": "7936507987/500000000000", "strict": false}
+CHAIN 58:1947
+{"n": 58, "trial": 0, "verified_closed_cover": true, "radius": "8614118071/500000000000", "strict": false}
+81-runner threshold attained at 2213699973440139/6560000000000000
+Wed Dec  9 03:12:13 PM UTC 2026
+peak_bytes 19046400

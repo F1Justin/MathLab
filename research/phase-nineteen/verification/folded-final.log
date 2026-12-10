@@ -1,0 +1,50 @@
+kanako_before {"available": 16328134656, "swap_free": 2416640, "memory_stall_10s": 0.0, "disk_free": 3107763306496}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"event": "start", "n": 95, "template": "long", "delta_offset": "1", "parent": 96, "deletions": 3, "scale_bits": 143, "speed_work_cap": 4000, "even_halfwidth": "0"}
+{"event": "strict-cover", "visited": 1, "selected_odd": [3, 9]}
+{"n": 95, "radius": "127/12288", "gap_count": 0, "strict_counterexample": true, "uncovered_time": 0.0}
+{"event": "start", "n": 58, "template": "truncated", "delta_offset": "0", "parent": 59, "deletions": 3, "scale_bits": 85, "speed_work_cap": 4000, "even_halfwidth": "0"}
+{"event": "excluded", "visited": 1, "pruned_at_0": 1, "selected_odd": []}
+{"event": "start", "n": 58, "template": "truncated", "delta_offset": "1", "parent": 59, "deletions": 3, "scale_bits": 91, "speed_work_cap": 4000, "even_halfwidth": "0"}
+{"event": "excluded", "visited": 1, "pruned_at_0": 1, "selected_odd": []}
+{"event": "start", "n": 58, "template": "truncated", "delta_offset": "-1", "parent": 59, "deletions": 3, "scale_bits": 91, "speed_work_cap": 4000, "even_halfwidth": "0"}
+{"event": "excluded", "visited": 1, "pruned_at_0": 1, "selected_odd": []}
+{"event": "start", "n": 58, "template": "truncated", "delta_offset": "2", "parent": 59, "deletions": 3, "scale_bits": 90, "speed_work_cap": 4000, "even_halfwidth": "0"}
+{"event": "excluded", "visited": 1, "pruned_at_0": 1, "selected_odd": []}
+{"event": "start", "n": 58, "template": "even", "delta_offset": "0", "parent": 58, "deletions": 2, "scale_bits": 84, "speed_work_cap": 4000, "even_halfwidth": "0"}
+{"event": "excluded", "visited": 58, "pruned_at_1": 57, "selected_odd": []}
+{"event": "start", "n": 59, "template": "truncated", "delta_offset": "0", "parent": 60, "deletions": 3, "scale_bits": 91, "speed_work_cap": 4000, "even_halfwidth": "0"}
+{"event": "excluded", "visited": 1, "pruned_at_0": 1, "selected_odd": []}
+{"event": "start", "n": 60, "template": "truncated", "delta_offset": "0", "parent": 61, "deletions": 3, "scale_bits": 90, "speed_work_cap": 4000, "even_halfwidth": "0"}
+{"event": "excluded", "visited": 1, "pruned_at_0": 1, "selected_odd": []}
+{"event": "start", "n": 61, "template": "truncated", "delta_offset": "0", "parent": 62, "deletions": 3, "scale_bits": 97, "speed_work_cap": 4000, "even_halfwidth": "0"}
+{"event": "excluded", "visited": 1, "pruned_at_0": 1, "selected_odd": []}
+{"event": "start", "n": 62, "template": "truncated", "delta_offset": "0", "parent": 63, "deletions": 3, "scale_bits": 96, "speed_work_cap": 4000, "even_halfwidth": "0"}
+{"event": "excluded", "visited": 1, "pruned_at_0": 1, "selected_odd": []}
+{"event": "start", "n": 94, "template": "long", "delta_offset": "2", "parent": 96, "deletions": 4, "scale_bits": 143, "speed_work_cap": 4000, "even_halfwidth": "0"}
+{"event": "excluded", "visited": 341, "pruned_at_1": 91, "pruned_at_2": 167, "pruned_at_3": 79, "selected_odd": []}
+{"event": "start", "n": 94, "template": "long", "delta_offset": "0", "parent": 96, "deletions": 4, "scale_bits": 136, "speed_work_cap": 4000, "even_halfwidth": "0"}
+{"event": "excluded", "visited": 341, "pruned_at_1": 91, "pruned_at_2": 167, "pruned_at_3": 79, "selected_odd": []}
+{"event": "start", "n": 58, "template": "truncated", "delta_offset": "0", "parent": 59, "deletions": 3, "scale_bits": 91, "speed_work_cap": 4000, "even_halfwidth": "1/3835"}
+{"event": "excluded", "visited": 298, "pruned_at_1": 53, "pruned_at_2": 136, "pruned_at_3": 99, "rejected_odd_pair_boxes": 1, "selected_odd": []}
+{"event": "start", "n": 58, "template": "truncated", "delta_offset": "0", "parent": 59, "deletions": 3, "scale_bits": 89, "speed_work_cap": 4000, "even_halfwidth": "1/1180"}
+{"event": "excluded", "visited": 308, "pruned_at_1": 52, "pruned_at_2": 130, "pruned_at_3": 102, "rejected_odd_pair_boxes": 7, "selected_odd": []}
+{"event": "start", "n": 58, "template": "truncated", "delta_offset": "0", "parent": 59, "deletions": 3, "scale_bits": 88, "speed_work_cap": 4000, "even_halfwidth": "1/590"}
+{"event": "excluded", "visited": 359, "pruned_at_1": 50, "pruned_at_2": 121, "pruned_at_3": 109, "rejected_odd_pair_boxes": 45, "selected_odd": []}
+{"event": "start", "n": 58, "template": "truncated", "delta_offset": "0", "parent": 59, "deletions": 3, "scale_bits": 87, "speed_work_cap": 4000, "even_halfwidth": "1/354"}
+{"event": "excluded", "visited": 481, "pruned_at_1": 47, "pruned_at_2": 109, "pruned_at_3": 123, "rejected_odd_pair_boxes": 139, "selected_odd": []}
+{"event": "start", "n": 58, "template": "truncated", "delta_offset": "0", "parent": 59, "deletions": 3, "scale_bits": 87, "speed_work_cap": 4000, "even_halfwidth": "1/295"}
+{"event": "excluded", "visited": 559, "pruned_at_1": 46, "pruned_at_2": 105, "pruned_at_3": 132, "rejected_odd_pair_boxes": 200, "selected_odd": []}
+{"event": "start", "n": 58, "template": "truncated", "delta_offset": "0", "parent": 59, "deletions": 3, "scale_bits": 87, "speed_work_cap": 4000, "even_halfwidth": "1/236"}
+{"event": "excluded", "visited": 727, "pruned_at_1": 44, "pruned_at_2": 97, "pruned_at_3": 156, "rejected_odd_pair_boxes": 328, "selected_odd": []}
+{"event": "start", "n": 58, "template": "truncated", "delta_offset": "0", "parent": 59, "deletions": 3, "scale_bits": 86, "speed_work_cap": 4000, "even_halfwidth": "1/177"}
+{"event": "excluded", "visited": 965, "pruned_at_1": 42, "pruned_at_2": 91, "pruned_at_3": 181, "rejected_odd_pair_boxes": 518, "selected_odd": []}
+{"event": "start", "n": 58, "template": "truncated", "delta_offset": "0", "parent": 59, "deletions": 3, "scale_bits": 92, "speed_work_cap": 4000, "even_halfwidth": "1/150"}
+{"event": "excluded", "visited": 1686, "pruned_at_1": 38, "pruned_at_2": 124, "pruned_at_3": 445, "rejected_odd_pair_boxes": 886, "selected_odd": []}
+{"event": "start", "n": 58, "template": "truncated", "delta_offset": "0", "parent": 59, "deletions": 3, "scale_bits": 86, "speed_work_cap": 4000, "even_halfwidth": "1/118"}
+{"event": "excluded", "visited": 4747, "pruned_at_1": 28, "pruned_at_2": 215, "pruned_at_3": 1557, "rejected_odd_pair_boxes": 2561, "selected_odd": []}
+{"event": "start", "n": 59, "template": "truncated", "delta_offset": "0", "parent": 60, "deletions": 3, "scale_bits": 92, "speed_work_cap": 4000, "even_halfwidth": "1/240"}
+{"event": "excluded", "visited": 728, "pruned_at_1": 45, "pruned_at_2": 101, "pruned_at_3": 151, "rejected_odd_pair_boxes": 329, "selected_odd": []}
+{"event": "start", "n": 60, "template": "truncated", "delta_offset": "0", "parent": 61, "deletions": 3, "scale_bits": 92, "speed_work_cap": 4000, "even_halfwidth": "1/244"}
+{"event": "excluded", "visited": 843, "pruned_at_1": 45, "pruned_at_2": 102, "pruned_at_3": 176, "rejected_odd_pair_boxes": 404, "selected_odd": []}
+peak_bytes 19812352

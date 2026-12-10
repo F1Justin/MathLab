@@ -1,0 +1,89 @@
+kanako_before {"available": 15472377856, "swap_free": 348160, "memory_stall_10s": 0.0, "disk_free": 3106664157184}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"event": "begin", "n": 65, "extra_speed": 132, "ordinary_width": "1/200", "radius": "126029238175242566976051965819999/8317929719566009420419429744120000", "threshold_exact": true}
+MODEL 0 0.0011090472027972028 394 0
+MODEL 1 0.000996617192331478 278 40
+MODEL 2 0.00012690295815295815 231 80
+MODEL 3 6.357678651397864e-05 168 120
+UNSAT round=6 
+{"n": 65, "extra_speed": 132, "result": "UNSAT", "rounds": 6, "rules": 1249}
+{"event": "begin", "n": 65, "extra_speed": 96, "ordinary_width": "1/200", "radius": "126163586684799705870087347819999/8326796721196780587425764956120000", "threshold_exact": true}
+MODEL 0 0.0009864267676767677 409 0
+MODEL 1 0.0007024682410843125 292 40
+UNSAT round=2 
+{"n": 65, "extra_speed": 96, "result": "UNSAT", "rounds": 2, "rules": 929}
+{"event": "begin", "n": 65, "extra_speed": 32, "ordinary_width": "1/200", "radius": "127148809088218724426346815819999/8391821399822435812138889844120000", "threshold_exact": true}
+MODEL 0 0.0011090472027972028 390 0
+MODEL 1 0.00035867237953303525 289 40
+MODEL 2 9.066252144082333e-05 229 80
+MODEL 3 8.950109330856458e-05 121 120
+MODEL 4 8.773157220346142e-05 156 160
+UNSAT round=5 
+{"n": 65, "extra_speed": 32, "result": "UNSAT", "rounds": 5, "rules": 1169}
+{"event": "begin", "n": 65, "extra_speed": 1, "ordinary_width": "1/200", "radius": "172961650847203087292412077819999/11415468955915403761299197136120000", "threshold_exact": true}
+MODEL 0 0.0011090472027972028 391 0
+MODEL 1 0.0006475683907287681 298 40
+UNSAT round=2 
+{"n": 65, "extra_speed": 1, "result": "UNSAT", "rounds": 2, "rules": 929}
+{"event": "begin", "n": 65, "extra_speed": 138, "ordinary_width": "1/200", "radius": "126013661536453333481091341819999/8316901661405920009752028560120000", "threshold_exact": true}
+MODEL 0 0.0011090472027972028 392 0
+MODEL 1 0.0008551812240047534 297 40
+UNSAT round=2 
+{"n": 65, "extra_speed": 138, "result": "UNSAT", "rounds": 2, "rules": 929}
+{"event": "begin", "n": 65, "extra_speed": 264, "ordinary_width": "1/200", "radius": "125850106829166381784004789819999/8306107050724981197744316128120000", "threshold_exact": true}
+MODEL 0 0.0011090472027972028 397 0
+MODEL 1 0.0003775954625108397 273 40
+MODEL 2 0.00016023107009949114 235 80
+MODEL 4 9.811730666993825e-05 145 160
+MODEL 7 4.865197001066566e-05 69 280
+MODEL 8 1.9864583526606986e-05 33 320
+UNSAT round=11 
+{"n": 65, "extra_speed": 264, "result": "UNSAT", "rounds": 11, "rules": 1635}
+{"event": "begin", "n": 67, "extra_speed": 136, "ordinary_width": "1/200", "radius": "8490901907551216989193726949939999/577381329713482755265173432595920000", "threshold_exact": true}
+MODEL 0 0.0008882517559262511 446 0
+MODEL 1 0.0008806710392673311 376 40
+MODEL 2 0.0002603530783050034 248 80
+MODEL 3 9.55325311942959e-05 244 120
+MODEL 5 7.286033428456953e-05 193 200
+MODEL 6 4.376750700280112e-05 144 240
+UNSAT round=10 
+{"n": 67, "extra_speed": 136, "result": "UNSAT", "rounds": 10, "rules": 1551}
+{"event": "begin", "n": 67, "extra_speed": 96, "ordinary_width": "1/200", "radius": "8500609245937845554380401119939999/578041428723773497697867276155920000", "threshold_exact": true}
+MODEL 0 0.0009191176470588235 463 0
+MODEL 1 0.0004833705071288312 324 40
+MODEL 2 0.00013144378441031586 235 80
+UNSAT round=4 
+{"n": 67, "extra_speed": 96, "result": "UNSAT", "rounds": 4, "rules": 1089}
+{"event": "begin", "n": 67, "extra_speed": 1, "ordinary_width": "1/200", "radius": "11636079544818872109676158029939999/791253409047683303457978746035920000", "threshold_exact": true}
+MODEL 0 0.0008882517559262511 432 0
+MODEL 1 0.0006681879482562256 332 40
+UNSAT round=2 
+{"n": 67, "extra_speed": 1, "result": "UNSAT", "rounds": 2, "rules": 929}
+{"event": "begin", "n": 67, "extra_speed": 272, "ordinary_width": "1/200", "radius": "8479253101487262710969717945939999/576589210901133864345940820323920000", "threshold_exact": true}
+MODEL 0 0.0008882517559262511 452 0
+MODEL 1 0.000586460407239819 346 40
+MODEL 2 0.00023578263490947588 242 80
+MODEL 3 0.00012592431040212696 209 120
+MODEL 5 0.00012382897603485838 247 200
+MODEL 6 9.114222267584927e-05 188 240
+MODEL 7 6.179378531073446e-05 105 280
+MODEL 8 3.421940162669063e-05 58 320
+UNSAT round=11 
+{"n": 67, "extra_speed": 272, "result": "UNSAT", "rounds": 11, "rules": 1649}
+{"event": "begin", "n": 58, "extra_speed": 118, "ordinary_width": "1/200", "radius": "1011469885027825879575897059999/59676723216641726894977926540000", "threshold_exact": true}
+MODEL 0 0.0007316880925021546 267 0
+UNSAT round=1 
+{"n": 58, "extra_speed": 118, "result": "UNSAT", "rounds": 1, "rules": 849}
+{"event": "begin", "n": 58, "extra_speed": 128, "ordinary_width": "1/200", "radius": "34278415098468407049954179999/2022426490809636015947296620000", "threshold_exact": true}
+MODEL 0 0.0003546985815602837 269 0
+UNSAT round=2 
+{"n": 58, "extra_speed": 128, "result": "UNSAT", "rounds": 2, "rules": 929}
+{"event": "begin", "n": 58, "extra_speed": 96, "ordinary_width": "1/200", "radius": "17156316857434728298460339999/1012222694588648969609160060000", "threshold_exact": true}
+MODEL 0 0.0005663866160140269 260 0
+UNSAT round=2 
+{"n": 58, "extra_speed": 96, "result": "UNSAT", "rounds": 2, "rules": 929}
+{"event": "begin", "n": 58, "extra_speed": 1, "ordinary_width": "1/200", "radius": "23657853973634142222095339999/1395813384444414391103625060000", "threshold_exact": true}
+MODEL 0 0.0005663866160140269 262 0
+UNSAT round=1 
+{"n": 58, "extra_speed": 1, "result": "UNSAT", "rounds": 1, "rules": 849}
+peak_bytes 73158656

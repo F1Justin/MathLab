@@ -1,0 +1,27 @@
+kanako_before {"available": 16798253056, "swap_free": 28672, "memory_stall_10s": 0.0, "disk_free": 3109187395584}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"mode": "large rank", "height": 7, "floor": 224, "cut": "1/147", "linear": 127, "quadratic": 8128}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 10, "leaves": 38, "max_depth": 7}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 20, "leaves": 368, "max_depth": 10}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 30, "leaves": 947, "max_depth": 11}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 40, "leaves": 1780, "max_depth": 13}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 50, "leaves": 2861, "max_depth": 14}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 60, "leaves": 4162, "max_depth": 14}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 70, "leaves": 5744, "max_depth": 15}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 80, "leaves": 7594, "max_depth": 16}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 90, "leaves": 9678, "max_depth": 16}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 100, "leaves": 11969, "max_depth": 17}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 110, "leaves": 14558, "max_depth": 17}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 120, "leaves": 17382, "max_depth": 17}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 130, "leaves": 20482, "max_depth": 18}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 140, "leaves": 23805, "max_depth": 18}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 150, "leaves": 27426, "max_depth": 18}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 160, "leaves": 31335, "max_depth": 19}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 170, "leaves": 35446, "max_depth": 19}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 180, "leaves": 39814, "max_depth": 19}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 190, "leaves": 44446, "max_depth": 19}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 200, "leaves": 49328, "max_depth": 20}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 210, "leaves": 54430, "max_depth": 20}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 220, "leaves": 59835, "max_depth": 20}
+{"mode": "finite", "height": 7, "cone": "columns", "from": 9, "through": 223, "leaves": 61483, "max_depth": 20}
+peak_bytes 236318720

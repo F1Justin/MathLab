@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 271 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 427 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -2244,3 +2244,1298 @@ Kanako 复算测试积分上下界与负质量严格下界。
 Kanako 重算两个误差域的严格负质量界及原有稳定性换算。
 
 [第八期原文](https://github.com/F1Justin/MathLab/blob/5b9fb09a3f2d9bbf608beb2d251d5e54df17f7d8/research/phase-eight/wt/ramp-root.md#L266) · 2026-12-01 · [后续版本与复现](../harvest/2026-12-09/wt-archive-audit.md)
+
+## [MathLab 第十一期](../phase-eleven/README.md)
+
+### ML-CAYLEY-PLANE-FIVE-COLOURS
+
+任意 F5 平面 Cayley 图的 5 色真染色都蕴含 F5 线性真染色。
+
+五点对和共边平行四边形计数；额外精确枚举所有含原点五点集。
+
+[原文](../phase-eleven/cayley/plane-degree.md)
+
+### ML-CAYLEY-PLANE-DEGREE
+
+平面最小障碍次数对全部有限域为无穷、2、3 或 5，具体见分类表。最后一类的四次下界及五次上界均成立。
+
+零点自由三次的射影根型、二元四次偏导铅笔、五次斜率判别式和特征和。小域精确斜率及图连接集另验。
+
+[原文](../phase-eleven/cayley/plane-degree.md)
+
+### ML-CAYLEY-QUARTIC-NORM
+
+q≥729 且特征大于三时，任意维数中零点自由的三次差分当且仅当为非满秩仿射线性映射的三次域扩张范数，仿射偏移在像外。秩二时二次部分唯一确定相对固定因子的偏移。
+
+Cafure–Matera 仿射点界、Frobenius 分解及三组二次乘积独立性。
+
+[原文](../phase-eleven/cayley/higher-degrees.md)
+
+### ML-CAYLEY-ODD-MONOMIALS
+
+奇数域阶与奇数次数满足互素和显式 Weil 界时，y+x^d 给出色数恰为 q 而没有线性染色的平面图。
+
+斜率余类、偶对称原像计数、方根特征和界。
+
+[原文](../phase-eleven/cayley/higher-degrees.md)
+
+### ML-SCHUBERT-DOUBLE-64
+
+1^p,2^q,H,K 在 H≤K≤64 及 n>K 的每秩和任意独立非负列权下具有 n 个简单负根。
+
+有限真节点卷积与无限秩 Newton–Bernstein 系数证书，Kanako 复算 34–64。
+
+[原文](../phase-eleven/schubert/double-through-64.md)
+
+### ML-SCHUBERT-WIDE-ADJACENCY
+
+任意相邻 Ferrers 行统一加 q 根单位权全高列，q 超过只依赖秩的可计算阈值时，两行及旧行与差分多项式分别严格交错。固定底板的最近根首项为 -(m-1)!q^{-(m-1)}。
+
+满标记主项、组合尾界、Jacobi 内根与满摆放比共同决定外端次序。
+
+[原文](../phase-eleven/schubert/wide-row-interlacing.md)
+
+### ML-GAMMA-ORDERED-SEXTICS
+
+κ=1, j≥2, 6j≤n<7j 的有序划分行有六个简单负根。次数不超过六的各行共同覆盖 κ=1 的某开邻域。
+
+四探针 Bernstein 与高次系数界，486 行的整数 Sturm 及全形状比例阈值定理。
+
+[原文](../phase-eleven/ordered/ordered-sextics.md)
+
+### ML-WT-PROFILE-PROJECTION
+
+固定支撑半径、质量和能量下，到规范 WT 偶根的最优 L2 距离有精确公式及半径振荡的锐利首项。
+
+零均值 Hilbert 投影、分支系数平方及两条物理尾的积分。
+
+[原文](../phase-eleven/wt/profile-projection.md)
+
+### ML-PART-GROW-LOG-CENTER
+
+j/W(n)→1 且 r p_{j-1}/p→∞ 时，按 r p_{j-1}(t−1) 缩放有 Ω(n/r²) 个简单非实根，局部间距 r²/n。
+
+重定心吸收主标记项，泊松矩界与双鞍点 Rouché。
+
+[原文](../phase-eleven/threshold/poisson-center.md)
+
+### ML-PART-GROW-LOG-SLOPE-ONE
+
+任意 j/W(n)→1 的序列最终都有简单非实根；下肩 r−j≫√r 的根计数阶为 n/[r(r−j)²]。
+
+下肩条件泊松的几何亏量、统一特征函数损失及双鞍点，与中心区合并。
+
+[原文](../phase-eleven/threshold/poisson-lower-shoulder.md)
+
+### ML-RUNNER-RESIDUAL-SPEED-DICHOTOMY
+
+对任意有理残余，2dk<1 时最大速度无界当且仅当至多 k−1 人闭覆盖正长度残余。否则可有效界定所有速度并判定。
+
+单轨区间量、紧性、有理超平面分片和递归速度截断。
+
+[原文](../phase-eleven/runner/finite-extension.md)
+
+### ML-RUNNER-THRESHOLD-LOCAL
+
+给出的 62、81、94 人有理配置的精确半径依次为 1/63、1/82、1/95，均是固定本组速度的小相位邻域的局部最小。
+
+有理闭区间覆盖、达到时刻以及两处排他交接点形成强制相位环。
+
+[原文](../phase-eleven/runner/search.md)
+
+### ML-OVERLAP-MULTI-PLATEAU-DUAL
+
+任意多个活动平台上的严格二分由对齐自相关和首阶严格方向刻画；指定首阶方向后，一阶或二阶严格下降的路径由完整非负双对偶刻画。
+
+精确半格自相关恒等式与有限维严格分离，覆盖所有 W 行依赖。
+
+[原文](../phase-eleven/overlap/plateau-dual.md)
+
+### ML-EULERIAN-SQUARE-1200
+
+Eulerian 矩阵平方前 1200 行除共同零外全为简单负根，余式的连续行严格交错。
+
+既有 1–1040 证书接上 Kanako 的 1040–1200 Graeffe 有向球核验。
+
+[原文](../phase-eleven/eulerian/finite-extension.md)
+
+
+## [MathLab 第十二期](../phase-twelve/README.md)
+
+### ML-CAYLEY-QUARTIC-ALL-DIMENSIONS
+
+特征大于三、q≡1 mod 3 的有限域上，任意维数的四次 Cayley 真染色都可线性化。每个至少二维的空间中，最小障碍次数恰为五次，且达例色数恰为 q。
+
+仿射平面截面、Chevalley–Warning、范数与混合偏导；七元域单独证明及精确复算见 cayley/seven.md。
+
+[原文](../phase-twelve/cayley/quartic-linearization.md)
+
+### ML-CAYLEY-ZERO-FREE-CUBIC-ESSENTIAL-RANK
+
+特征大于三、q≥11 或 q=7 时，无零三次多项式的必需变量数至多二。秩二时 q≥11 仅有仿射线性范数，q=7 还有三条无穷远分支的显式分裂型。
+
+平面截面；七元域的切超平面因子与非平凡奇点矛盾。
+
+[原文](../phase-twelve/cayley/seven.md)
+
+### ML-CAYLEY-QUARTIC-DIFFERENCES
+
+q≥4096 的奇特征域上，无零四次差分为两个无零二次式的积、仿射线性四次范数，或无公共零的二次对的二次范数。最后一种或者铅笔有无零成员，或者二次对共同只依赖至多十四个线性形式。
+
+绝对不可约点界、Frobenius 因子轨道、Gauss 和与限制秩界。
+
+[原文](../phase-twelve/cayley/higher-differences.md)
+
+### ML-SCHUBERT-TWO-LONG-HEIGHT-80
+
+对 1≤H≤K≤80 与任意 n>K、任意短列数和独立非负列权，双长列 Schubert Z 行有 n 个简单负根。
+
+沿用有理 Newton–Bernstein 与 Jacobi 真节点卷积，65–80 的每个 K 以 2K 切分秩范围。
+
+[原文](../phase-twelve/schubert/double-through-80.md)
+
+### ML-SCHUBERT-WIDE-ADJACENT-QUADRATIC
+
+任意底板和相邻行扩张，同加 q≥Cn² 个单位权全高列即严格交错，允许独立非负旧列权。行差亦严格交错。
+
+按实际回零分解 Motzkin 路径；单长段用 Jacobi 递推吸收误差，双长段保留一个角度因子。
+
+[原文](../phase-twelve/schubert/quadratic-row-extension.md)
+
+### ML-RUNNER-TWO-OUT-ONE-IN
+
+从固定 95 人和 63 人构型删任意两轨后补一轨，均无法产生 94 人和 62 人严格反例。补轨速度任意正整数，相位任意实数。
+
+开放带的精确支持扫掠、有限速度界与严格有理相位区间交。
+
+[原文](../phase-twelve/runner/search.md)
+
+### ML-RUNNER-FINITE-PROBE-PHASE-MASKS
+
+任意有理残余和有限速度范围，有限有理点的全部连续相位覆盖掩码可由圆上开区间和事件点枚举，给出精确的多轨不可能性判定。
+
+相位圆的事件剖分、异速集合覆盖与逐次补入未覆盖点。
+
+[原文](../phase-twelve/runner/search.md)
+
+### ML-WT-PROFILE-QUARTER-SHARP
+
+完整单偶窗的轮廓稳定性最优指数为 1/4，同时适用于自相关 L¹ 和 L¹+L∞ 误差。达例距离为 4/√(πL)·(1+o(1))，误差与最佳表成本为 L⁻² 阶。
+
+高频偶实变号因子、条带 Fourier 控制、正自相关修复和矩成本双覆盖。
+
+[原文](../phase-twelve/wt/sharp-profile-stability.md)
+
+### ML-GAMMA-ORDERED-SEPTICS
+
+有序集合划分次数不超过七的全部行均有简单负根，并共享一个 κ=1 的连续形状开邻域。
+
+精确极点系数包络、五个固定探针、一个高次系数探针、4,550 行整数 Sturm 补集。
+
+[原文](../phase-twelve/ordered/septics.md)
+
+### ML-GROWING-BLOCK-CRITICAL-FRACTIONAL-PHASE
+
+j/W(n)^{3/2}→b 且极限相位距整数 β 时，b²<β(1−β) 充分保证最终每行有非实根。β<1/2 得 n/W(n)² 阶简单零，β=1/2 得 n/W(n)³ 阶非实零（重数）。
+
+Lambert 高度比较、固定大振幅打破首交点并列、半整数相位的导数分离。
+
+[原文](../phase-twelve/threshold/critical-phase.md)
+
+
+## [MathLab 第十三期](../phase-thirteen/README.md)
+
+### ML-SCHUBERT-WIDE-ADJACENT-LINEAR
+
+任意底板和相邻行扩张，同加 q≥Cn 个单位权全高列即有简单负根和严格交错。旧列可有任意有限非负权。行差亦严格交错。
+
+对空置行插入单位权全高列得到指定回零集的几何界。按最长本原段和其余长度的可和乘积控制 Jacobi 根的扰动与外根次序。
+
+[原文](../phase-thirteen/schubert/linear-row-extension.md)
+
+### ML-SCHUBERT-TEN-TERMINAL-HEIGHTS
+
+当 H,K 均属于最高十档 n−10 至 n−1 且 1≤H≤K<n 时，任意短列数及有限非负列权的双长列 Schubert Z 行有 n 个简单负根。
+
+小秩用先前 K≤80。大秩用精确混合前缀、Jacobi 两带、四分相对谱段与有理多项式系数符号。
+
+[原文](../phase-thirteen/schubert/ten-terminal-heights.md)
+
+### ML-CAYLEY-QUADRATIC-PENCIL-FIVE-SHARP
+
+奇阶有限域的两个仿射二次式无公共零而每个非零铅笔成员有零时，共同只依赖至多五个线性坐标，且界锐利。q≥7 时五坐标型在仿射换元及铅笔换基下有正规形。
+
+Gauss 和迫出低秩成员，以纤维的仿射张成控制共同变量。五坐标正规形另用 Hasse 界与四次多项式的逐射线平方判别。
+
+[原文](../phase-thirteen/cayley/five-coordinate-pencil.md)
+
+### ML-CAYLEY-MAXIMAL-NORM-STEP-COMPATIBILITY
+
+在特征大于五时，锐利五坐标无零四次二次范数可被五次染色的实际中心差分实现。该极大范数步的四次最高差分支持与另一方向的支持若交维至多二，则另一方向湮灭其五维支持。
+
+中心差分的三角求逆、二次几何因子满秩、混合偏导等式与两个几何超平面上的不可约二次限制。
+
+[原文](../phase-thirteen/cayley/five-coordinate-pencil.md)
+
+### ML-RUNNER-INTEGER-JOINT-PHASE-BOXES
+
+固定速度和有理相位盒时，跨越公共覆盖核缺口的有序弧链给出整数差分约束析取。结论可排除连续相位盒中任何联动相位。
+
+公共核分解、覆盖弧链、整数缩放与负环检测。已覆盖四组精确输入盒，另外记录了更宽的浮点探索。
+
+[原文](../phase-thirteen/runner/phase-boxes.md)
+
+### ML-GAMMA-ORDERED-OCTICS
+
+对 j≥2 的任意有序行，次数不超过八时有简单负根。这些行共享一个 κ=1 的开邻域。
+
+六个固定有理 Bernstein 探针、一个边系数探针、分式形式级数、整数 Sturm 及连续形状的统一比例阈值定理。
+
+[原文](../phase-thirteen/ordered/octics.md)
+
+### ML-WT-RADIUS-4913-2500
+
+完整单偶窗与两覆盖修复可达到物理支撑半径 (4913/2500)a+o(1)，自相关误差与最优表成本达到指数 2500ρ/4913，并分别保留 R^(−3/2) 和 R^(−1/2) 因子阶。
+
+仿射 Green 源密度，直接对凹势取切线并用有理数包络验证全部物理与 Gaussian 不等式。
+
+[原文](../phase-thirteen/wt/affine-repair-radius.md)
+
+### ML-EULERIAN-XIE-V1-SEAM-AUDIT
+
+Zenodo 24630779 v1 的 Eulerian 矩阵平方证明中，Lem. 6.2 的低端接缝渐近比为 20/11，违反其上界 1.35。Lem. 6.3 的正项误差估计级数发散。
+
+Eulerian 极点与 Bonferroni 给出接缝渐近，n=2500 用精确整数比复查。中段误差正项与调和级数同阶。
+
+[原文](../phase-thirteen/eulerian/xie-audit.md)
+
+### ML-GROWING-BLOCK-HALF-INTEGER-COUNT
+
+临界尺度 j/W(n)^(3/2)→b∈(0,1/2)、j/W(n) 的相位趋向半整数时，最终每行至少有 c_b n/W(n)^2 个非实根，按重数计。
+
+将导数鞍点移动到固定距离，利用可独立于位移常数控制的归一化误差分离次鞍点。
+
+[原文](../phase-thirteen/threshold/half-integer-count.md)
+
+### ML-OVERLAP-ALL-ACTIVE-PLATEAU-AVERAGES
+
+任意多个活动平台下，存在任意小均值保持等分，使活动整数点与所有活动平台均值严格下降，当且仅当 S⊂I−I。2 floor(|I|/2)+3 等分足够。
+
+平台积分的反对称原函数形式，等分波形上的非退化反对称配对和共有核方向，实现全部相容平台降幅。
+
+[原文](../phase-thirteen/overlap/all-plateau-averages.md)
+
+
+## [MathLab 第十四期](../phase-fourteen/README.md)
+
+### ML-SCHUBERT-FIVE-INDEPENDENT-MASK-ROW-EXTENSION
+
+相邻两秩共用任意非负掩码权，空掩码权为一，且掩码限于前五个共同内部时间时，两行有简单根并严格交错。
+
+Jacobi 回推行列式和首个共根时的端点对数导数约束。有限补集用整数 Bernstein 分离。
+
+[原文](../phase-fourteen/schubert/five-row-interlacing.md)
+
+### ML-SCHUBERT-SIX-MASK-SHARED-ROOT
+
+在秩七和八，六行独立掩码模型只给空集、{1}、{1,6} 三项正权即可得到共同负根 −1/17。
+
+有理二乘二消元，两个非空掩码权严格为正。
+
+[原文](../phase-fourteen/schubert/five-row-interlacing.md)
+
+### ML-SCHUBERT-SIX-FERRERS-ROW-EXTENSION
+
+任意六行以内的 Ferrers 板及其空行扩张在每一秩严格交错。允许列集有任意非负权，列集的各可行放置同权，空选择权为一。行差也严格交错。
+
+按可行行集的分量序主理想分组。有限秩整数 Bernstein 分离，大秩用原掩码行列式。
+
+[原文](../phase-fourteen/schubert/six-ferrers-rows.md)
+
+### ML-CAYLEY-MAXIMAL-NORM-DERIVATIVE-RANK-FIVE
+
+五次染色的五坐标极值二次范数步中，最高差分的每个非零方向导数均保留全部五个坐标；当方向不湮灭各向异性二元式时该三次式绝对不可约。
+
+考察两个双曲变量的二次项，再用满秩二次因子的互素性和 Gauss 引理。
+
+[原文](../phase-fourteen/cayley/maximal-step-interactions.md)
+
+### ML-CAYLEY-MAXIMAL-NORM-SIX-COORDINATE-INTERACTION
+
+在特征大于五、q≥4096 的域上，五坐标极值范数步和不同最高差分支持的真步若混合三次差分非零，后者的最高差分必为共用满秩二次式的平方加一个外部线性式的四次幂，支持维数恰为六。存在同一五次多项式同时实现这两步。
+
+混合偏导对称。区分当另一步有无零一元铅笔成员时的三次支撑，显式中心反差分构造六坐标例。
+
+[原文](../phase-fourteen/cayley/maximal-step-interactions.md)
+
+### ML-RUNNER-MULTISLOT-INTEGER-DIFFERENCE-BOX
+
+有理速度相位菜单的联合覆盖可归约为整数差分逻辑。在指定 58 和 84 人种子盒内，临界半径下给定 75、100 个槽选项及一至四处替换均不可能覆盖。
+
+重叠覆盖链的整数潜势，按缺口加入必要的固定时刻与续接子句。
+
+[原文](../phase-fourteen/runner/joint-replacements.md)
+
+### ML-RUNNER-ALL-SPEED-SINGLE-SLOT-SURGERY
+
+在 58 人种子附近，半宽 r/10、r=1/59 时，其余各轨可联动而任一槽的任意整数换速及实相位仍无覆盖。69 人种子在 r=1/70−10^−12、半宽 r/50 时对应结论同样成立。
+
+其余轨的扩大覆盖留下必要缺口，最长缺口给有限速度上界，相位区间交集和整数差分逻辑闭合全部剩余选项。
+
+[原文](../phase-fourteen/runner/joint-replacements.md)
+
+### ML-RUNNER-69-EXACT-THRESHOLD-PHASE-LOCAL-MINIMUM
+
+给定公有 MV2 69 人速度组，记录中的有理相位覆盖半径恰为 1/70；一条由速度 2 和 138 组成的暴露接点循环迫使它在固定速度下成为局部最小。
+
+有理弧覆盖复算并在两个接点逐轨核对距离。
+
+[原文](../phase-fourteen/runner/joint-replacements.md)
+
+### ML-GROWING-BLOCK-STRICT-REAL-PHASE
+
+令 r=W(n)，若 j/r^(3/2)→b>0、j/r 的相位趋 α，且 b²>||α||(1−||α||)，最终整行所有根均为简单负根。
+
+内层 Lambert 与 Airy 计数沿用统一鞍点差。外层分解系数的有限角周期，保留次周期线性相位，并在复系数指标上用留数轮廓比较 Fourier 峰。
+
+[原文](../phase-fourteen/threshold/strict-real-region.md)
+
+### ML-GROWING-BLOCK-LOG-BOUNDARY-SHIFT
+
+在临界曲线 b²=α(1−α)、0<α<1/2 上，(j²/r³−{j/r}(1−{j/r}))/(log r/√r) 的严格次阶分界常数为 3b(1−2α)/2；下侧最终至少有 c n log r/r^4 个简单非实根，上侧最终整行简单负根。
+
+外层相位漂移和 H 因子抑制在 s=r−(3/2)log r 平衡。上侧保留正角损与有效曲率，下侧用两层复鞍点交叉和 Rouché。
+
+[原文](../phase-fourteen/threshold/first-half-boundary.md)
+
+### ML-GROWING-BLOCK-SECOND-HALF-LOG-BOUNDARY
+
+在临界曲线 b²=α(1−α)、1/2<α<1 上，相同归一化的严格次阶分界常数为零；下侧最终至少有 c n log r/r^(5/2) 个简单非实根，上侧最终整行简单负根。
+
+相位向半圆外漂移使次周期弱化。非实侧取 s=r−1，在相反方向的次周期做两项复鞍点计数。
+
+[原文](../phase-fourteen/threshold/first-half-boundary.md)
+
+### ML-WT-RADIUS-98241-50000
+
+完整单偶窗两覆盖修复的物理支撑半径可达 (98241/50000)a+o(1)，达到指数 50000ρ/98241，并保持自相关和表成本的原有多项式因子阶。
+
+用更紧分支高度包络延长第一道割口，重新选择仿射 Green 源密度，逐项验证两条切线和 Gaussian 严格余量。
+
+[原文](../phase-fourteen/wt/longer-slit-repair.md)
+
+### ML-EULERIAN-FINITE-FULL-ROWS-1500
+
+普通 Eulerian 矩阵平方第 1 至 1500 行有简单零根和简单负实的非零根。去掉零根后，对该范围内每对相邻行严格交错。
+
+从 1200 至 1500 重复 Graeffe 平方和向外舍入对数根模比较，与前一有限证书首尾相接。
+
+[原文](../phase-fourteen/eulerian/finite-1500.md)
+
+### ML-OVERLAP-TRISECTION-LINEAR-STRESS-SUFFICIENT
+
+任意数量活动平台下，若对给定自由格支撑和基波方向的线性压力多胞体测试通过，则三等分能在任意小振幅严格下降全平移峰值。
+
+以相反反射奇偶的两种三等分波形分离主交叉项，活动差排除单支平方，应用两个反射节点的二阶对偶判据。
+
+[原文](../phase-fourteen/overlap/linear-trisection.md)
+
+### ML-GAMMA-ORDERED-THIRD-POLE-COEFFICIENT
+
+有序 Gamma 形状的极点多项式顶端第三系数相对幂近似的差为 binom(k+1,3)(1+6(log2)+(log2)^2)/4，可用于九次及十次带的更紧有理探针。
+
+对极点和式中最后三个长度展开，Taylor 余项与几何移位给出上下系数包络。
+
+[原文](../phase-fourteen/ordered/higher-strips.md)
+
+### ML-GAMMA-ORDERED-NINE-TEN-LARGE-CUTOFF
+
+有序 Gamma 形状 κ=1 的九次带在阈值 j≥160 全部有简单负根，十次带在 j≥256 全部有简单负根。
+
+极点前三项的确定性系数包络，六张小区间有理 Bernstein 符号图与极端根符号。
+
+[原文](../phase-fourteen/ordered/higher-strips.md)
+
+### ML-GAMMA-ORDERED-NINE-TEN-FULL-STRIPS
+
+所有 j≥2 且 ⌊n/j⌋=9 或 10 的有序集合划分行均只有简单负根。十次及以下的有序行共享一个包含 κ=1 的开 Gamma 形状区间。
+
+精确居中极点多项式、两矩平移界、67 张有理 Bernstein 符号图与极端探针处理 j≥65。首块整数递推和 Sturm 覆盖 j=5..64，阈值 2..4 继承 Schubr。
+
+[原文](../phase-fourteen/ordered/full-nine-ten.md)
+
+### ML-SCHUBERT-DOUBLE-FLAG-TERMINAL-THROUGH-ELEVEN
+
+对任意非负独立列权，两列长列高度 H≤K 都小于秩 n 且 n−H≤11 的 1^p,2^q,H,K 板有 n 个简单负 Z 根，适用所有秩的 66 种正亏量组合。
+
+原切分公式的四个混合商在 Jacobi 谱区间上用清分母后的有理符号图。低秩和亏量至多十继承此前定理。
+
+[原文](../phase-fourteen/schubert/eleven-terminal-heights.md)
+
+### ML-GROWING-BLOCK-HALF-INTEGER-LOG-BOUNDARY
+
+当 α→1/2、b→1/2 时，以 (log r)/√r 归一化后的临界曲线差的严格分界常数也是零。下侧最终至少有 c n/r^(5/2) 个简单非实根，上侧最终整行简单负根。
+
+在两个对数尺度以下的外层鞍点选择离半整数较远者。次周期共轭在实际 Fourier 鞍点上消去相同误差，分离两峰。
+
+[原文](../phase-fourteen/threshold/first-half-boundary.md)
+
+### ML-GROWING-BLOCK-FIRST-HALF-BOUNDARY-CONSTANT
+
+对 0<α<1/2，令 a_n=b_n(1−2α_n)、a=lim a_n>0，在主阶临界曲线上 √r δ_n−(3/2)a_n log r 的下一严格分界常数为 a log a−2a。下侧最终至少有 c n/r^4 个简单非实根，上侧最终整行简单负根。
+
+保留次周期在复系数指标下的线性相位修正，结合 H 因子的精确实损，优化 e^c−ac+a。
+
+[原文](../phase-fourteen/threshold/first-half-boundary-constant.md)
+
+### ML-CAYLEY-TWO-GUARDED-SIX-COORDINATE-STEPS
+
+两个六坐标有守卫范数步的支持空间不同时，若混合三次差分非零，则要么是共用守卫上的纯立方，要么是共用满秩二次式因子的五坐标三次式。两种情形都可由实际五次染色实现。
+
+六坐标四次型的非零方向三次导数只有一、五、六种支撑维数，按混合偏导等式与二次因子唯一性分类。
+
+[原文](../phase-fourteen/cayley/maximal-step-interactions.md)
+
+### ML-SCHUBERT-SEVEN-MASK-ROW-LARGE-RANK
+
+相邻两秩的较大秩 n≥224 时，前七行任意共同非负独立掩码权的单位部扩张严格交错；空掩码权为一。
+
+清除 Jacobi 回推分母后，在 1−x²=1/147 两侧逐系数验证行列式和首个共根的端点裕量。
+
+[原文](../phase-fourteen/schubert/seven-rank-chart.md)
+
+### ML-GROWING-BLOCK-SECOND-HALF-BOUNDARY-CONSTANT
+
+对 1/2<α<1，令 a=b(2α−1)>0、u_0>0 满足 a u_0²=b(u_0+1)，则主阶临界曲线上 √r δ_n 的下一严格分界常数为 a−a log(1+u_0)−b/u_0。上侧最终只有简单负根，下侧至少有 c n/r^(5/2) 个简单非实根。
+
+保留阶乘曲率与复次周期的线性修正，在有界正 v 上优化 av+b/(e^v−1)−a。
+
+[原文](../phase-fourteen/threshold/first-half-boundary-constant.md)
+
+### ML-GROWING-BLOCK-UPPER-ENVELOPE-SHARP-THREE-EIGHTHS
+
+令 J(n) 为存在非实根的最大块大小阈值。以 √W(n) log W(n) 归一化后，(1/2)W(n)^(3/2)−J(n) 的下极限等于 3/8。对每个 γ>3/8 有无穷多个阈值具有相应亏损 γ√W(n) log W(n)+O(1) 和至少 c_γ n log W(n)/W(n)^(7/2) 个简单非实根。
+
+在外层鞍点调节半整数相位到 A/√W(n)，利用次周期共轭消去相同误差，在实方向旁分离两个最强 Fourier 项并作 Rouché 计数。
+
+[原文](../phase-fourteen/threshold/sharp-upper-envelope.md)
+
+### ML-CAYLEY-SEXTIC-RANK-FOUR-PROJECTION-OBSTRUCTION
+
+特征大于六且 q≥16384 时，六次多项式的单个真步五次差分最多使用四个坐标且可取等。当存在四坐标情形时，所有真步在相应四维商上的投影张成至多一维。因而张成空间的真步集只有至多三坐标的五次差分。
+
+五个共轭线性因子的一阶极化保留原空间。通过十个非有理奇点恢复其超平面，再以混合偏导等式迫使投影共线。
+
+[原文](../phase-fourteen/cayley/sextic-norm-blocks.md)
+
+### ML-CAYLEY-SEXTIC-ESSENTIAL-SPACE-SPLITTING
+
+真步集张成空间的六次大域 Cayley 染色中，每个非零五次差分的必需形式空间决定独立直和块，块维数至多三。剩余多项式至多五次。两类三坐标范数与乘积分支也不能有非零最高混合导数。
+
+在最高混合导数丢掉坐标的分支，改用完整的中心混合差分恢复支持；然后逐次对齐中心差分的齐次项。
+
+[原文](../phase-fourteen/cayley/sextic-norm-blocks.md)
+
+### ML-CAYLEY-FULL-LINEAR-NORM-POLAR-RIGIDITY
+
+扩张次数 d≥6、特征大于 d+1 时，用满 d−1 个坐标的次数 d 线性范数的任意非零基域方向偏导绝对不可约，保留全空间并决定原范数到常数倍。同类真步若混合导数非零，投影必共线。
+
+从极化奇点的正维分支恢复所有共轭超平面。用维数排除因式分解。
+
+[原文](../phase-fourteen/cayley/higher-norm-polars.md)
+
+### ML-GROWING-BLOCK-UPPER-ENVELOPE-NEXT-CONSTANT
+
+令 r=W(n)。[J(n)−r^(3/2)/2+(3/8)√r log r]/√r 的上极限精确等于 π²/6−1/4+(3/4)log(3/2)。任意固定常数的严格下侧有无穷多个各含至少 c n/r^(7/2) 简单非实根的达例，严格上侧最终全有简单负根。
+
+带阶乘校正的双鞍点联合驻相保留 1/r 项。对半整数相位和偏移鞍点优化，并对两侧分别应用圈计数和 Rouché。
+
+[原文](../phase-fourteen/threshold/upper-envelope-next-constant.md)
+
+### ML-RUNNER-FIXED-PUBLIC-DELETION-58-THRESHOLD
+
+在 1/59 处，保持公开 63、79、80、82、83、83 人种子的速度相位不变，覆盖所需最少轨迹数分别为 60、63、65、64、65、65。
+
+精确有理区间扫描找到成对不相交的覆盖者集合，并找出同基数子覆盖。
+
+[原文](../phase-fourteen/runner/joint-replacements.md)
+
+### ML-GROWING-BLOCK-HALF-INTEGER-ENVELOPE-PHASE
+
+按锐利上包络中心化后，令 τ_n=√r({j/r}−1/2)+(log r)/4→τ，H_n→H。严格相界为 1/2+π²/6−min_c[3c/4+e^(−c)/2+(τ+c/2−1/2)²]；上侧最终简单负根，下侧最终至少 c n/r^(7/2) 个简单非实根。若 |τ_n|→∞ 且 H_n 有界，最终简单负根。
+
+在联合驻相公式中保留半整数相位的中心化参数，对外层位移作严格凸优化，再以窄角度 Rouché 计数闭合下侧。
+
+[原文](../phase-fourteen/threshold/upper-envelope-next-constant.md)
+
+### ML-RUNNER-AFFINE-TIGHT-CONFIGURATIONS-58-62
+
+一套共同的速度删加与仿射相位规则给出 58 至 62 人五个有理种子，每个覆盖半径恰为 1/(n+1)，各有暴露的双轨循环。
+
+截断 Poliakova 规则，用额外的速度 128 接续速度 64 的负半窗，再逐轨核对临界见证。
+
+[原文](../phase-fourteen/runner/truncated-affine-threshold.md)
+
+### ML-RUNNER-TIGHT-AFFINE-DISJOINT-CYCLES-SURGERY
+
+58 与 60 人的仿射临界配置分别有 20 与 21 个互不交叠的暴露循环。在半宽 1/3835 和 1/15860 的相位盒内，其余轨同时移动后仍无法以任意正整数速度和实相位的单槽替换得到严格反例。
+
+从每个循环选取一个可移动的网格见证，按替换速度奇偶给覆盖容量，再以扩大后残缺区间限制所有剩余速度与相位。
+
+[原文](../phase-fourteen/runner/truncated-affine-threshold.md)
+
+### ML-SCHUBERT-SEVEN-FERRERS-EMPTY-ROW-EXTENSION
+
+每个至多七行的 Ferrers 板及其空行扩张在所有秩严格交错，同选列集各可行放置可共享任意非负权。相应行差也严格交错。
+
+有限秩用分量序主理想向量的精确整数 Bernstein 分离，大秩用独立掩码行列式。
+
+[原文](../phase-fourteen/schubert/seven-rank-chart.md)
+
+### ML-RUNNER-PUBLIC-SEED-SIX-REPHASE-MENUS
+
+公开 63、82、83 人构造的六个指定删减种子，在目标规模 58、60、81 的 1/(n+1)−10^−12 处，排除了各自 4r/5 盒内和两槽菜单内的联合换相及换速。
+
+有限菜单整数差分逻辑，逐个覆盖缺口和选定续接约束。
+
+[原文](../phase-fourteen/runner/joint-replacements.md)
+
+### ML-RUNNER-TWO-SLOT-FOLDED-MULTIPLES-58-60
+
+对两个新临界配置，在同一连续相位盒内，两槽同时替换成任意 59 或 61 的倍速均无法实现严格覆盖。仅一个倍速时，模逆距离和区间约束把 58、60 人的候选删减对减到 94 与 73 对。
+
+将扩张后残缺区间折叠到 p 等分商圈。倍速共用覆盖纤维，非倍速每纤维最多命中两个且受模逆间距限制。
+
+[原文](../phase-fourteen/runner/truncated-affine-threshold.md)
+
+### ML-RUNNER-COMPLETE-TWO-SLOT-SURGERY-58-60
+
+58 与 60 人仿射临界配置中，任意两个槽均可换为任意正整数速度和实相位。其余轨迹分别在半宽 1/3835 和 1/15860 的相位盒内同时改变后，依然无法以严格小于 1/(n+1) 的半径覆盖。
+
+连续缺口的长带分解限制快轨速度，逐个相反接点的相位容量排除两条非倍速，折叠残余与有理端点和中点排除混合倍速。
+
+[原文](../phase-fourteen/runner/truncated-affine-threshold.md)
+
+
+## [第十五轮研究](../phase-fifteen/README.md)
+
+### ML-SCHUBERT-ADJACENT-DOUBLE-POLYNOMIAL-RANK
+
+存在绝对常数 C。双长列板 1^p,2^q,H,K 只要满足 1≤H≤K<n 且 n≥CK^2，就与其空行扩张严格交错，均有简单负根，行差也严格交错。覆盖任意有限非负列权。
+
+相邻 Jacobi 秩精确相位、首个共根的端点对数导数界，以及首个掩码位置控制的传递误差和按角尺度的自由组振幅。
+
+[原文](../phase-fifteen/schubert/short-height-interlacing.md)
+
+### ML-SCHUBERT-POSITIVE-FREE-GROUPS-ADJACENT
+
+对固定有限前缀中自由 Jacobi 商在 0<x<1 严格为正的固定掩码组，任意共享非负组权在足够大的秩均给出严格相邻交错。
+
+固定有限组的紧致下界与与权重无关的端点估计。
+
+[原文](../phase-fifteen/schubert/short-height-interlacing.md)
+
+### ML-SCHUBERT-DOUBLE-COLUMN-ALL-RANK-THROUGH-86
+
+对 1≤H≤K≤86、任何 n>K 及任意有限非负列权，1^p,2^q,H,K 的 Schubert Z 多项式有 n 个简单负根。
+
+K≤80 使用已有证书。其余六个 K 使用真 Jacobi 节点有理分离和大秩 Newton–Bernstein 证书。
+
+[原文](../phase-fifteen/schubert/double-through-86.md)
+
+### ML-RUNNER-AFFINE-ONE-AFTER-TWO-58-61
+
+目标人数 n=58,59,60,61 时，从对应 n+1 人仿射构型删任意两人，固定其余速度和相位，任意补一条合法整数速度与实相位的轨迹，仍不能严格覆盖到 1/(n+1) 以下。
+
+穷尽删除对，精确提取固定开带的残余区间和孤立点，利用最长区间限制速度并求相位交集。
+
+[原文](../phase-fifteen/runner/affine-shrinking.md)
+
+### ML-RUNNER-84-FROZEN-ADD-83-PHASE-BOX
+
+从两份固定版本的公开 83 人构型补一条任意合法整数速度和实相位的轨迹，即使每条旧轨迹相位独立变动至多 21/250000 圈，也无法在半径 1/85 闭覆盖。
+
+用放大的旧轨迹带给出有理残余间隙，精确排除每个可用新增速度的所有相位。
+
+[原文](../phase-fifteen/runner/frozen-addition-84.md)
+
+### ML-RUNNER-84-85-86-EXPOSED-CHAIN-RADII
+
+新的 84、85、86 人有理相位构型分别达到固定速度下的局部最优覆盖半径 3/254、3/254、1/86。
+
+闭覆盖达到该半径。两处相反方向且由两条弧独占的接触给出局部下界。
+
+[原文](../phase-fifteen/runner/contact-cycles.md)
+
+### ML-CAYLEY-QUINTIC-MIXED-CUBIC-POLAR-RECOVERY
+
+特征大于五时，aℓ^3+BJ 中 a 非零、B 秩至少四、J 属于 B 的线性形式空间且与 ℓ 独立，则三次式绝对不可约。其形式空间维数至少五时，正维奇异分支上的二阶 Taylor 项恢复 J 的线及 ℓ 模 J 的线。
+
+超平面上的秩下降、奇异点计算与 Taylor 二次式的最大公因式。
+
+[原文](../phase-fifteen/cayley/quintic-five-forms.md)
+
+### ML-CAYLEY-SPANNING-QUINTIC-FIVE-FORMS
+
+q≥4096 且特征大于五时，合法步长张成空间的五次有限域 Cayley 染色，其每个合法中心差分至多用五个线性坐标。含无零铅笔成员的二次范数分支中，补成员的二次型秩至多四。
+
+混合三次式的奇异结构、同参数步骤之间的对称性及下一齐次层的混合导数。
+
+[原文](../phase-fifteen/cayley/quintic-five-forms.md)
+
+### ML-CAYLEY-QUINTIC-MAXIMAL-PENCIL-BLOCK
+
+q≥4096、特征大于五且合法步长张成空间时，若一个五坐标铅笔的每个非零成员都有零点，相应非线性五次染色沿其五维分量与其补空间分裂。
+
+五坐标模型混合三次式排除其他形式，随后利用完整差分逐阶排除混合单项式。
+
+[原文](../phase-fifteen/cayley/quintic-five-forms.md)
+
+
+## [第十六轮研究](../phase-sixteen/README.md)
+
+### ML-SCHUBERT-DOUBLE-ADJACENT-LINEAR-RANK
+
+存在绝对常数 C。双长列板 1^p,2^q,H,K 满足 1≤H≤K<n 且 n≥CK 时，空行扩张的相邻两秩及相应行差严格交错，根为简单负根。允许每个选中列集有自己的非负权，由其可行放置共享。
+
+按切点长度估计端点转移，并对各列组的自由振幅给出相对传递误差。
+
+[原文](../phase-sixteen/schubert/linear-rank-interlacing.md)
+
+### ML-GAMMA-EARLIER-ROOTS-LOW-SHAPE-ONSET
+
+整数 d=⌊n/j⌋≥2、B=d+2，且 j≥B^{64d} 时，任意 0<κ≤1 的 Gamma 行均有 d 个简单负根，包含完整有序点。
+
+早半单位的硬杆倒数根作分隔点，同号延迟积分给出分隔值下界，再用有限系数转移。
+
+[原文](../phase-sixteen/ordered/earlier-root-separators.md)
+
+### ML-GAMMA-EARLIER-ROOTS-MODERATE-SHAPE-ONSET
+
+整数 d=⌊n/j⌋≥2、B=d+2。存在绝对 C，对 1≤κ≤d²，若 j≥B^{C(d+κ)}，则 Gamma 行有 d 个简单负根。
+
+积分下界和系数转移均保留对形状与次数的线性指数。
+
+[原文](../phase-sixteen/ordered/earlier-root-separators.md)
+
+### ML-GAMMA-EARLIER-ROOTS-ALL-SHAPES-GROWING
+
+若 n→∞、d=⌊n/j⌋ 且 d² log(d+2)=o(log j)，则最终所有正 Gamma 形状及普通划分端点同时有完整次数的简单负根。
+
+早根分隔值绝对下界的指数对形状线性，中等形状用有限系数转移，大形状用集中估计。
+
+[原文](../phase-sixteen/ordered/earlier-root-separators.md)
+
+### ML-RUNNER-57-TO-58-ONE-OUT-TWO-IN-CONTINUOUS
+
+公开 tomdif 57 人构型删任一条轨迹后，保留其余速度并允许各相位独立挪动至多 1/4000 圈，再增任意合法的两条轨迹，仍无法在 1/59 闭覆盖。
+
+放大旧带提取剩余间隙，用测度和间隙内部的相位限制求双速度上限，再对有理端点穷尽单轨容量。
+
+[原文](../phase-sixteen/runner/one-to-two-public.md)
+
+### ML-RUNNER-80-TO-81-ONE-OUT-TWO-IN-FIXED
+
+公开 80 人种子删任一条轨迹后，固定其余速度与相位，增任意合法的两条轨迹，仍无法在 1/82 闭覆盖。
+
+精确双速度上限和有理端点最大覆盖容量。
+
+[原文](../phase-sixteen/runner/one-to-two-public.md)
+
+### ML-RUNNER-63-TRANSFER-58-60-LOCAL-THRESHOLDS
+
+从 63 人种子得到的两个新速度构型在 58、60 人分别有 1/59、1/61 的精确局部最优覆盖半径。
+
+周期重叠链的有理差分约束，加独立闭区间合并和相反接触核验。
+
+[原文](../phase-sixteen/runner/one-to-two-public.md)
+
+### ML-CAYLEY-SPANNING-QUINTIC-NONGUARDED-FOUR-FORMS
+
+有限域 q≥4096、特征大于五，合法步长张成空间的五次 Cayley 染色中，若二次扩张范数铅笔的每个非零成员都有零点，其中心差分至多依赖四个线性坐标。
+
+用混合三次式唯一秩二切锥恢复两个线性因子，以混合导数相等排除五坐标铅笔。
+
+[原文](../phase-sixteen/cayley/no-five-coordinate-pencil-block.md)
+
+### ML-CAYLEY-SPANNING-QUINTIC-CONSTANT-GUARD-FOUR-FORMS
+
+在上述有限域和张成条件下，含常量无零成员的二次扩张范数差分至多依赖四个坐标。
+
+比较满秩四的可约混合三次式与下一齐次层，排除补二次式在根基上的线性项。
+
+[原文](../phase-sixteen/cayley/no-five-coordinate-pencil-block.md)
+
+
+## [MathLab 第十七轮](../phase-seventeen/README.md)
+
+### ML-SCHUBERT-UNIFORM-ENDPOINT-REGION-MASKS
+
+对任意同权旧掩码和追加行所产生的新掩码，全部权非负且空掩码权一时，标准化相邻秩 F_{n+1}(x)<xF_n(x) 在 n/√(n²+4)≤x<1 成立，允许非空的追加行。
+
+终步向下的 Motzkin 路径可删除非最外配对或两原始段交界处的一降一升，给出连续系数比。
+
+[原文](../phase-seventeen/schubert/endpoint-and-proportional-interlacing.md)
+
+### ML-SCHUBERT-SHARP-ENDPOINT-ANGLE
+
+对 n≥21，统一行比较 F_{n+1}(x)-xF_n(x)<0 的锐利端点区间为 0<n tan θ≤2√w_n，其中 x=cos θ，w_n 是 Catalan 加权多项式 P_n 在 [0,2] 的唯一零。极限 2√w_n 为 J₂(c)=cJ₃(c) 在 (2,2√2) 的唯一解。单根高度一列实现外侧变号。
+
+固定第一步上升位置后比较缺失路径数。三配对与二配对由端点间距的条件分布控制，其余由路径删除控制。Kanako 整数核对和有理交替级数给出极限括号。
+
+[原文](../phase-seventeen/schubert/sharp-endpoint-comparison.md)
+
+### ML-SCHUBERT-DOUBLE-PROPORTIONAL-COLLISION-WINDOW
+
+固定 0<η<1。双长列板 1^p,2^q,H,K 满足 H≤K≤(1−η)n 时，任意空行扩张的共同根只能在 2<n tan(min(θ,π−θ)) 且 n sin θ<M_η 的有界端点窗口内。允许任意非负列集共享权。
+
+在共同 Jacobi 基中直接估计 V−e^{iθ}C 的额外 sin θ 因子。按列组聚合 Jacobi 包络，在中间角区保持严格正行列式。
+
+[原文](../phase-seventeen/schubert/endpoint-and-proportional-interlacing.md)
+
+### ML-SCHUBERT-FIXED-BOARD-EFFECTIVE-LINEAR
+
+若固定板的边界多项式 H 在闭单位圆盘无零点，M=min_{|s|=1}|H(s)|，D=Σ_J 2^{|J|}w_J，则 m−h−1≥40(h+1)D/M 足以保证相邻秩 m−1,m 及对小秩的行差严格交错。
+
+从转移向量的第二坐标直接得到相邻反向振幅的 sin θ 因子，再用绕数与行列式定号。
+
+[原文](../phase-seventeen/schubert/endpoint-and-proportional-interlacing.md)
+
+### ML-RUNNER-TWO-FREE-HELPERS-OPEN-PHASE-CELLS
+
+对固定幸存轨迹和 r<1/4，用端点相位单元及一个相对时移的开区间相交可完整判定每对替换速度的严格覆盖。若两速度有有限完备上界，整项双替换可精确判定。
+
+慢轨之间的距离超过快带宽，每个连通分支至多用一条慢带。覆盖每个剩余间隔等价于单带、双带或一慢带桥接两条快带给出的相对时移条件。
+
+[原文](../phase-seventeen/runner/strict-two-slot.md)
+
+### ML-RUNNER-EXPOSED-PAIR-DOUBLE-REPLACEMENTS-EXACT
+
+固定其他轨迹时，指定阈值构型的暴露速度对 (2,116)、(42,80)、(86,40)、(86,160)、(136,54) 分别在 58、60、62、81、94 人规模中不能以任意合法不同正整数速度及任意实相位的双替换实现严格覆盖。
+
+开放残余含孤立端点，使用完备速度上界和连续相位单元。81 人唯一端点可行单元对未通过剩余连续区间。
+
+[原文](../phase-seventeen/runner/strict-two-slot.md)
+
+### ML-WT-RADIUS-39271-20000
+
+完整 WT 两覆盖修复的物理半径可达 (39271/20000)a+o(1)，指数为 20000ρ/39271，保持自相关误差和表成本原有的多项式因子阶。
+
+24 段常密度 Green 源，连续源区间的逐段对数原函数上界，144 位 Arb 严格核验及既有 Gaussian 和两覆盖转移。
+
+[原文](../phase-seventeen/wt/step-density-repair-radius.md)
+
+### ML-CAYLEY-GENERAL-POSITION-LINEAR-NORM-POLAR
+
+特征大于 d+1 且秩 r≥5 的次数 d 线性范数，若任意五个共轭形式独立，则任意非零基域极化导数保留全部 r 坐标，绝对不可约，并唯一重建范数超平面配置。
+
+两两交点在各超平面上的分支分配与三重交点的秩三切锥推出绝对不可约。利用极化奇点线性子空间和关联次数还原超平面。
+
+[原文](../phase-seventeen/cayley/generic-linear-norm-polars.md)
+
+### ML-CAYLEY-SPANNING-NORM-ALTERNATIVE-DIRECTIONS
+
+当真步张成且一个次数 d 最高差分属于一般位置秩 r≥5 的线性范数支，至少 r−1 个独立的投影方向来自其它差分类型。这些方向的最高差分本质秩至少 r，且几何无重因子。
+
+用共同混合导数进行范数恢复和投影共线比较。重复几何因子必整除极化导数，与绝对不可约矛盾。
+
+[原文](../phase-seventeen/cayley/generic-linear-norm-polars.md)
+
+
+## [MathLab 第十八轮](../phase-eighteen/README.md)
+
+### ML-SCHUBERT-FULL-PAIR-ALL-ROW-EXTENSIONS
+
+秩 n 的 Schubert 板恰有两列且两列同高 n−1 时，任意非负选中列集共享权及允许的追加末行均给出简单负根、严格相邻行交错和严格行差交错。双选权可独立于两个单选权指定。
+
+全列掩码的 Motzkin 幂卷积化为 Jacobi 组合。主角区的同基行列式作六组非负整数系数检查。端点区用二元 Arb 区间及严格尾和，覆盖有限小秩与全部较大秩。
+
+[原文](../phase-eighteen/schubert/two-full-columns-row-extension.md)
+
+### ML-SCHUBERT-NEAR-FULL-PAIR-PROPORTIONAL-INTERLACING
+
+存在绝对 η>0 与 N。恰有两列的 Schubert 板在 n≥N 且 (1−η)n≤H≤K<n 时，对每个允许的追加末行与任意非负选中列集共享权，相邻行有简单负根并严格交错，行差严格交错。
+
+在相邻行的共同 Jacobi 基中配对截去的单切与双切贡献，得到含额外 sinθ 因子的相对误差。近端有限角尺度用 Bessel 乘积与正行列式。
+
+[原文](../phase-eighteen/schubert/near-full-two-column-interlacing.md)
+
+### ML-RUNNER-THREE-HELPERS-OPEN-CELLS
+
+固定筛余轨迹，三条整数速度轨迹在给定速度范围内严格覆盖整个剩余时间集，可用端点开放相位单元、区间内带重叠路径和严格差分约束完全判定。三条速度上界可由正长度缺口、慢带相位交集和加宽半径的两带点检验依次证明。
+
+用区间占有率和两次侵蚀推出速度必要条件。有限个开放相位盒中穷尽所有简单带路径。差分图无非正周期等价于可行。
+
+[原文](../phase-eighteen/runner/three-slot-strict-tests.md)
+
+### ML-RUNNER-58-81-ALL-SPEED-THREE-REPLACEMENTS
+
+对冻结的 58 人轨迹，固定删除速度 2、116 和任意第三速度。对冻结的 81 人轨迹，固定删除速度 86、160 和任意第三速度。所有 56 个与 79 个替换问题中，保持其余轨迹不动时都无法用三条合法互异正整数速度和任意实相位得到严格反例。
+
+逐实例推导三个速度上界。58 人全部已由开放相位单元的端点掩码排除。81 人穷尽 135 个满足端点的相位单元三元组并用差分约束逐一排除。
+
+[原文](../phase-eighteen/runner/three-slot-strict-tests.md)
+
+### ML-CAYLEY-RANK4-GENERIC-POLAR-RECOVERY
+
+特征大于 d+1 时，任意四个共轭形式独立的秩 r≥4 线性范数，其极化若在范数超平面补集光滑，则可在所有几何线性因子乘积中唯一恢复范数至标量。该条件在任意 4≤r≤d 的像与方向对的稠密开集成立，且在 4≤r<d 和充分大有限域上可实现为处处非零的仿射范数差分。
+
+三重交点重建结合对偶投影计数。对归一极化由全一向量作投影，将失败条件降到倒数坐标的两个方程，用切空间维数排除一般子空间。
+
+[原文](../phase-eighteen/cayley/rank-four-norm-polars.md)
+
+### ML-CAYLEY-QUINTIC-NORM-EXCEPTIONAL-COUNT
+
+对五次范数的任意秩四基域非零投影方向，极化可在所有几何线性因子乘积中唯一恢复原范数至标量。范数超平面之外出现额外奇点的基域射影方向恰有 q²+(1+χ(5))q+1 个，额外奇点为唯一基域普通二重点。五个范数平面之外的平面至多含四个几何奇点，达到者在没有和有额外奇点时分别恰有十和二十个。
+
+由迹零超平面的平方映射将例外方向与非退化四维迹二次型的射影零点一一对应。二次特征和计数，再按平面系数的等值类分类奇点关联。
+
+[原文](../phase-eighteen/cayley/rank-four-norm-polars.md)
+
+### ML-EULERIAN-FINITE-FULL-ROWS-1800
+
+普通 Eulerian 矩阵平方第 1 至 1800 行有简单零根和简单负实非零根。去掉零根后，该范围内每对相邻行严格交错。
+
+逐块流式构造精确整数矩阵平方行，向外舍入 Graeffe 根模证书从第 1500 行接续旧证书并保留块边界的相邻比较。
+
+[原文](../phase-eighteen/eulerian/finite-1800.md)
+
+
+## [MathLab 第十九轮](../phase-nineteen/README.md)
+
+### ML-SCHUBERT-DOUBLE-ALL-HEIGHTS-EDGE-LOCALIZATION
+
+存在绝对 M,N。恰有两列的 Schubert 板任意高度 1≤H≤K<n、非负列集共享权及合法末行扩张，在 n≥N 时的相邻公共实根必满足 2<n tanθ 且 n sinθ<M，其中 θ=arccos|x|。
+
+在每个切段乘积中转移最长的 Jacobi 因子。短列角尺度有界时以一切点主项和两切点协方差分开估计，控制相邻振幅的相对旋转。
+
+[原文](../phase-nineteen/schubert/mixed-extreme-interlacing.md)
+
+### ML-SCHUBERT-MIXED-SHORT-NEAR-FULL-PAIR
+
+存在绝对 η>0,N。在 n≥N 且 1≤H≤ηn、(1−η)n≤K<n 时，恰有两列的 Schubert 板在任意非负列集共享权及任意合法末行下，取得简单负根、严格相邻行交错及严格行差交错。
+
+端点短列按首阶切点权归一，长列的全区间 Bessel 卷积给出四个显式向量。先用 Bessel 乘积与交替级数处理 T<4，再对 T≥4 的行列式配平方。
+
+[原文](../phase-nineteen/schubert/mixed-extreme-interlacing.md)
+
+### ML-SCHUBERT-FIXED-MACROSCOPIC-COLUMNS-EDGE-LOCALIZATION
+
+固定列数上界 D 和最低列高比例 δ>0。列高均至少 δn 的 Schubert 板，在共享非负列集权及合法末行下，相邻公共实根只可能出现在 n sinθ 有界的端点角区，界只依赖 D,δ。
+
+每个切分选取最长段在共同 Jacobi 基中传递。固定任一非最长段长度后仍可自由选至多 q−1 个切点，与第 q 组的 Θ(n^q) 可放置数比较。
+
+[原文](../phase-nineteen/schubert/mixed-extreme-interlacing.md)
+
+### ML-SCHUBERT-PROPORTIONAL-EDGE-CONVEX-HULL
+
+双列高度比例趋于 0<α≤β≤1 时，相邻行在 θ=T/n 的两个数值归一后是四个 Bessel 积分向量的凸组合。若极限凸包避开原点，则该比例与角尺度下不发生公共根；若原点严格位于凸包内，则每个充分大近似秩可选非负列集权令其出现公共根。
+
+对各组切点的包含排除核取有限维黎曼和，方向导数只增加最后一段长度。四个连续向量的严格内部条件对摄动稳定。
+
+[原文](../phase-nineteen/schubert/mixed-extreme-interlacing.md)
+
+### ML-RUNNER-EVEN-CORE-TWO-ODD-COMPLETION
+
+固定有理相位的偶整数速度核心且半径 0<r<1/8 时，两条互异奇整数速度轨迹能否严格补全，可由半圈折叠后各自的连续相位区间及匹配的奇偶向量精确判定。正长度缺口给出每条速度的有限上界；纯有理孤点用模数约减。
+
+每条奇轨迹只能覆盖一个半圈副本。给定新速度时，道次恒定区间的相位交集只有唯一一组兼容提升。奇偶向量相等当且仅当其中一条整体半圈平移后能覆盖互补副本。
+
+[原文](../phase-nineteen/runner/folded-odd-pair.md)
+
+### ML-RUNNER-58-60-TWO-ODD-REPHASING-SHARP-RADIUS
+
+在截断仿射偶数速度母配置中任删三条偶速轨迹，允许各保留偶速相位独立调节，加入任意两条不同正奇数速度及任意实相位。在58、59、60人时，相位半宽分别为1/118、1/240、1/244，最小覆盖半径恰为1/59、1/60、1/61。
+
+扩大偶带得到必要缺口，折叠筛选所有合法奇数速度及相位区间。两个原始接触点都按较快轨迹的时间延迟平移，得到联合排除。原截断仿射轨迹达到阈值且有理区间合并验证。
+
+[原文](../phase-nineteen/runner/folded-odd-pair.md)
+
+### ML-RUNNER-94-TWO-ODD-ALL-FOUR-EVEN-DELETIONS
+
+对2,4,…,192的固定偶相位母配置，采用 Poliakova 偶速相位方案的两种尺度1/95与1/97。任删四条偶速并加任意两条不同正奇数速度及实相位，在所得94人配置中无法严格覆盖半径1/95。
+
+按可删除支撑单调剪枝，独立测试每条潜在奇轨迹对折叠剩余区间的相位交集，再匹配奇偶向量。
+
+[原文](../phase-nineteen/runner/folded-odd-pair.md)
+
+
+## [MathLab 第二十轮](../phase-twenty/README.md)
+
+### ML-SCHUBERT-DOUBLE-ALL-HEIGHTS-TWELVE-EDGE
+
+存在绝对 N。恰有两列的 Schubert 板任意高度 1≤H≤K<n、共享非负列集权及合法追加行，在 n≥N 时无 nθ≤12 的相邻公共实根，其中 θ=arccos|x|、x=(1+t)/(1−t)。
+
+按最短标记的一阶尺度归一，使用 Bessel 核的有理 Bernstein 半平面证书和统一 Jacobi 差分转移。
+
+[原文](../phase-twenty/schubert/first-edge-separation.md)
+
+### ML-GAMMA-ORDERED-ALL-ROWS-DEGREE-THIRTEEN
+
+任意整数阈值 j≥2 的有序集合划分行，次数 d=⌊n/j⌋≤13 时只有简单负根。一个包含 κ=1 的正形状开区间同时适用于这些 Gamma 行。
+
+11 至 13 次各用两个有理参数盒给出交替符号，最外两根由中心化系数界分离。有限补集用整数递推和 Sturm 序列；Gamma 区间用全形状比例定理和有限行连续性。
+
+[原文](../phase-twenty/ordered/full-next-strips.md)
+
+### ML-CAYLEY-CODIMENSION-TWO-NORM-POLAR-EXCEPTIONS
+
+特征大于 d+1、d≥6 的次数 d 线性范数若秩 r=d−2 且任意 r 个共轭形式独立，则极化新增奇点方向位于基域上次数至多 r·2^(r−1) 的超曲面。每个射影方向的新增几何奇点数也至多 r·2^(r−1)，基域方向落于该曲面当且仅当存在新增几何奇点。
+
+两条共轭坐标关系给出双次数 (2,1) 的两个方程。方向映射有限，通过射影交数同时控制像次数和纤维长度。
+
+[原文](../phase-twenty/cayley/codimension-two-norms.md)
+
+### ML-CAYLEY-RANK-FOUR-SEXTIC-DIFFERENCE-IRREDUCIBILITY
+
+q≥16384 且特征大于 7 时，次数至多七的染色若有满足所述独立性的四维六次线性范数真步，则所有非零投影真步的六次差分在基域上不可约。离开例外曲面和原步投影直线的真步差分只可能是几何二次或三次因子的扩张范数，最高项几何无重、秩至少四且不完全线性分裂。
+
+四维极化的奇点有限且均为二重点，约束任何竞争的线性排列。混合偏导排除可约差分，曲面之外使用范数超平面恢复。
+
+[原文](../phase-twenty/cayley/codimension-two-norms.md)
+
+
+## [MathLab 第二十一轮](../phase-twenty-one/README.md)
+
+### ML-SCHUBERT-TWO-COLUMN-ALL-HEIGHTS-EVENTUAL-ADJACENT
+
+存在绝对 N。秩 n≥N 的双列 Schubert 板任意两列高度、任意合法末行扩张及任意共享非负非空列集权，两相邻 Z 多项式具有简单负根且严格交错，行差除以 t 严格交错于小行。
+
+将任意高度的极限行值与差分分到共同严格半平面。近角用有理 Bernstein，20 到 192 用 Arb 验证反射分段点态界，外部用逆 Bessel 传递。最后作统一有限秩转移和权重连续变形。
+
+[原文](../phase-twenty-one/schubert/two-column-interlacing.md)
+
+### ML-SCHUBERT-TWO-COLUMN-EXPLICIT-OUTER-ANGLE-192
+
+任意双列高度、共享非负列集权及合法追加行，秩充分大时在 nθ≥192 不会出现相邻公共实根。
+
+利用旋转逆转移和 Bessel 能量包络控制短切点，在反射半区用单卷积与三卷积加权积分界。自由振子输入只有固定小三角形。
+
+[原文](../phase-twenty-one/schubert/outer-angle-separation.md)
+
+### ML-CAYLEY-RANK-FOUR-REGULAR-QUADRATIC-NORM-RIGIDITY
+
+特征大于七。满足任意四个共轭形式独立的四维六次线性范数，其非零基域极化若在范数平面补集光滑，则具有同一极化的三次扩张二次范数的三个最高二次因子必为三对对置范数平面乘积，最高 sextic 与原范数成比例。大域七次染色中，例外曲面外非共线的相应真步只可能来自二次扩张的绝对不可约三次范数。
+
+混合极化把三二次式的共同零点限制成八个横截三重结点。Cayley–Bacharach 和 Frobenius 轨道强制对置配对，再在一条对置线上用二次有理映射与偏导等式排除非配对因子。
+
+[原文](../phase-twenty-one/cayley/three-quadratic-factors.md)
+
+### ML-RUNNER-RATIONAL-PHASE-BOX-RADIUS-SPACING
+
+固定整数速度和有理相位盒。设 P 为相位中心和半宽的公分母，V 为速度最小公倍数，Bmax=2∑V/v_i。最小覆盖半径可写成分母 P B 的分数，其中 1≤B≤Bmax。严格小于既约 h/q 当且仅当可闭覆盖至 h/q−1/(q P Bmax)。
+
+固定覆盖链后对平移变量取差分约束。每个简单回路在任一速度上累计至多两次倒速度，取回路斜率给出每条链的临界半径。
+
+[原文](../phase-twenty-one/runner/critical-radius-spacing.md)
+
+### ML-RUNNER-58-60-RETAIN-EXTRA-MULTIPLE-FIXED-EXCLUSION
+
+58 或 60 人的截断仿射偶速母构型中保留额外速度 2(n+1)，其相位取 0 或 ±1/[2(n+1)]，任删四条普通偶速并补任意两条互异奇速和实相位，都不能得到严格覆盖。
+
+半圈折叠的缺口要求两条奇速都覆盖残余并有匹配的奇偶向量。完整母集已排除，两尺寸各三个额外相位的删速后代都继承排除。
+
+[原文](../phase-twenty-one/runner/critical-radius-spacing.md)
+
+
+## [MathLab 第二十二轮](../phase-twenty-two/README.md)
+
+### ML-SCHUBERT-THREE-NEAR-FULL-EVENTUAL-ADJACENT
+
+存在绝对常数 η>0 和 N。若 n≥N 且最多三列均高于 (1−η)n，则任意合法追加末行在两行共享任意有限非负列集权下给出严格相邻行交错与简单负根，行差除以 t 严格交错于原行。
+
+近满高组极限化为 Bessel 有限差分。前角用 Bessel 方程及正积分，中间六段用有理 Bernstein，外角用二元确定式的正系数。共享权重连续变形与有限秩定位给出严格交错。
+
+[原文](../phase-twenty-two/schubert/three-near-full-rows.md)
+
+### ML-CAYLEY-SEXTIC-CUBIC-PAIR-CONTACT-OBSTRUCTION
+
+特征大于七的秩四六次范数，对任一非零投影 s 构造次数 1440 的齐次方向式 R。若极化 G=∂t C 满足 G(s)≠0 且 G=∂s D，D 为两几何三次式的积，则 R(t)=0。在除有限多个以外的特征中，对范数的非空 Zariski 开集 R 非零。
+
+沿 s 积分并消去五次项。三次因子对迫使四次式存在平方限制线，并在五次式的零点出现切触。三元结式给出必要条件，612×406 的精确乘法矩阵给非零特化。
+
+[原文](../phase-twenty-two/cayley/cubic-pair-obstruction.md)
+
+### ML-CAYLEY-DEGREE-SEVEN-GENERIC-RANK-FOUR-EXCEPTIONAL-DIRECTIONS
+
+q≥16384、特征大于七且有满足独立性与 R 非零条件的秩四仿射线性六次范数真步时，次数至多七的 Cayley 染色的所有非零商真步方向均落在次数至多 1472 的超曲面上，至多有 1472q²+q+1 个射影方向。
+
+合并度 32 极化例外集及度 1440 三次因子排除式。剩余分支按已有范数重构处理。射影零点界通过仿射限制和点面关联计数得到。
+
+[原文](../phase-twenty-two/cayley/cubic-pair-obstruction.md)
+
+### ML-RUNNER-58-60-THREE-ODD-FREE-EXTRA-MULTIPLE
+
+58 或 60 人截断仿射构型中，固定原有偶速相位，任删两条原有偶速，补任意相位的速度 2(n+1) 与任意三条互异奇速，不能得到小于 1/(n+1) 的覆盖半径。
+
+折叠余集需要双覆盖，给前两条奇速速度界。有理内缩点给第三条解析上界，再枚举严格相位胞端点掩码。额外偶速以覆盖整圈的连续有理相位盒松弛。
+
+[原文](../phase-twenty-two/runner/three-odd-all-extra-phases.md)
+
+### ML-OVERLAP-SHARP-MOMENT-MESH-ALL-PLATEAU-AVERAGES
+
+逐格保留 0 至 d 阶矩，d≥1。活跃整数点及各活跃平台平均能同时严格下降当且仅当每一活跃整数差有自由格对。最小等分数无平台时为 d+2，有平台时为 d+3。
+
+较小网格的可用波形空间至多一维，反对称配对消失。两条错位有限差分波形给非零配对，指数空间系数统一所有相邻活动差的正降幅。
+
+[原文](../phase-twenty-two/overlap/sharp-moment-mesh.md)
+
+### ML-WT-GREEN-SLIT-SHARP-GAIN-LOSS-RATIO
+
+固定半平面、源区间与目标点时，单切口 Green 构造的增益 g 与源区最大势 M 的最优比是对应不完全与完全第一类椭圆积分之比。
+
+显式反平方根电荷给区间上的常数势，最大值原理给比值上界，截断电荷使有界密度的比值趋于上界。
+
+[原文](../phase-twenty-two/wt/sharp-green-envelope.md)
+
+### ML-WT-ONE-SLIT-GREEN-RADIUS-1957
+
+一切满足单切口 Green 与统一 Gaussian 充分判据的参数，半径比均严格大于 1957/1000。
+
+用锐利 Green 势上界并放宽源端物理预算、实际分支高度、Gaussian 比较。对两个剩余参数用向外取整的椭圆积分级数证书排除。
+
+[原文](../phase-twenty-two/wt/sharp-green-envelope.md)
+
+
+## [MathLab 第二十三轮](../phase-twenty-three/README.md)
+
+### ML-SCHUBERT-FIXED-D-NEAR-FULL-EVENTUAL-ADJACENT
+
+对每一固定列数上界 D 存在 η_D>0 和 N_D。秩 n≥N_D、每列高度介于 (1−η_D)n 与 n−1 的至多 D 列 Schubert 板，在任意共享有限非负选列权重及合法末行扩张下，两相邻行各有简单负根并严格交错，行差除以 t 严格交错于原行。
+
+近满高角域的所有选列数共享 Bessel 分离方向。引用已证定位与近满高极限，再沿权重射线排除首次公共根。
+
+[原文](../phase-twenty-three/schubert/arbitrary-fixed-near-full.md)
+
+### ML-SCHUBERT-BESSEL-ALL-COUNT-ADJACENT-SEPARATOR
+
+对所有 k≥1 和 T>0，令 g=2J_1(T)/T、F_k=−(T²/4)∫_0^1 s^k(1−s)g(T√s) ds、Y_k=kF_k+T F'_k，则 T g' F_k−gY_k>0。
+
+径向 Dirichlet 展开给 F_k/g 正谱系数和极点间严格递减。乘 T^k 后的二阶非齐次方程，其比较系数严格递增，阻止局部极小接局部极大并排除驻点。
+
+[原文](../phase-twenty-three/schubert/arbitrary-fixed-near-full.md)
+
+### ML-SCHUBERT-BESSEL-TILTED-MIXTURE-EXACT-POSITIVE-ZEROS
+
+有限非负组合 c_0 g(T)+∑_{k≥1} c_k T^k F_k(T) 在有至少一项正的非空组选列权时，在 g 的任意相邻正零之间恰有一个简单正零，不在这些极点上取零。首极点之前有且仅有一个简单正零当且仅当 c_0>0。
+
+统一严格导数符号、各极点两侧发散以及原点极限。
+
+[原文](../phase-twenty-three/schubert/arbitrary-fixed-near-full.md)
+
+### ML-CAYLEY-SHARP-QUADRIC-TRIPLE-SECTION-INCIDENCE
+
+当 d≥8 时，在 d 个坐标的和零超平面上，无坐标线性因子的二次式所含三重坐标截面至多 4d−12 个。不可约秩四二次式 z_0z_1+z_2z_3 达到等号。
+
+去除对角项将包含关系等价为底图的三顶点覆盖。不为星图必须含两条不交边或三角形。分别计数并给不交边等号见证。
+
+[原文](../phase-twenty-three/cayley/even-quadratic-rigidity.md)
+
+### ML-CAYLEY-MAXIMAL-RANK-EVEN-NORM-QUADRATIC-PRODUCT-RIGIDITY
+
+偶次数 d=2m≥8、秩 d−1 的线性范数极化，若也为 m 个齐次二次式乘积的方向导数，且原范数各线性因子在极化方向非零，则该乘积正比于原范数，两投影方向共线。
+
+任三竞争二次式的共同零集必须是八个不重复的三重坐标截面。故每个二次式包含至少 8C(m−1,2) 个截面，高于无坐标因子上界，迫使分裂。再由三重截面恢复全部线性因子。
+
+[原文](../phase-twenty-three/cayley/even-quadratic-rigidity.md)
+
+### ML-CAYLEY-GENERIC-RANK-SEVEN-OCTIC-EXCEPTIONAL-DIRECTIONS
+
+在特征大于十一、q≥65536 的有限域上，次数至多九的染色若含秩七八次仿射线性范数真步，则其他真步的非零商方向全落在显式次数 3840 的齐次式的零集中。该式在范数映射的非空开集上非零，且各所述有限域中可实现。
+
+二次因子由一般偶次数刚性定理处理。四次因子对迫使一个五次曲面带可约超平面切片。判别式去除中心化带来的幂因子，给出次数 3840。解析特化与模 101 满秩证书核实非零。
+
+[原文](../phase-twenty-three/cayley/octic-norm-directions.md)
+
+### ML-RUNNER-58-60-INDEPENDENT-EVEN-REPHASE-THREE-ODD
+
+58 或 60 人截断仿射构型中，任删两条原有偶速并将其余原有偶相位独立变动至多阈值的 1/32，再加任意相位的速度 2(n+1) 与任意三条互异奇速，无法实现严格覆盖。
+
+扩大偶速相位盒并穷尽整圈，折叠后对所有可能的奇速及相位区域用完备速度界筛选；恢复同轨共享约束后四组速度在严格临界半径处均被两种求解器排除。
+
+[原文](../phase-twenty-three/runner/independent-even-retiming.md)
+
+
+## [MathLab 第二十四轮](../phase-twenty-four/README.md)
+
+### ML-SCHUBERT-ARBITRARY-MASK-CENTRAL-ADJACENT
+
+任意列数、列高及共享有限非负放置权重的相邻 Schubert 行，在秩充分大时，于 t<0 且 |(1+t)/(1−t)|≤1/1200 的固定区间严格交错，行差除以 t 也严格交错于较小行。
+
+首次回返总幅度的统一扇区、两端点振荡式和局部 Rouché 零点计数。
+
+[原文](../phase-twenty-four/schubert/arbitrary-mask-central-interlacing.md)
+
+### ML-CAYLEY-SHARP-TRIPLE-INCIDENCE-DEGREE
+
+e≥2、d≥2e+1 时，和零超平面上无坐标因子的 e 次方程最多包含 e²(d−e−1) 个三重坐标截面。不可约方程可取到等号。
+
+消元后计数三元横截集。分别处理有多仿射代表与每个代表均出现低支撑单项式的情形，最后由两组不交的坐标乘积之和取等。
+
+[原文](../phase-twenty-four/cayley/three-or-more-factors.md)
+
+### ML-CAYLEY-MAXRANK-AT-LEAST-THREE-POLAR-RIGIDITY
+
+特征大于 d+1 且 d≥6 时，秩 d−1 的线性范数与任何具有至少四个几何因子或三个等次几何因子的 d 次同次式若有相同的非零极化，则两者成比例。
+
+三重因子交构成横截完全交，四个以上因子的情况用锐利截面计数。三个等次因子的情况提升到坐标单项式理想，再比较分块极化。
+
+[原文](../phase-twenty-four/cayley/three-or-more-factors.md)
+
+### ML-CAYLEY-MAXRANK-REDUCTION-TO-TWO-FACTORS
+
+在点数界成立的大有限域，秩 d−1 的线性范数步存在时，非共线竞争真步只可能给出二次扩张共轭的两个 d/2 次因子且最高次部分绝对不可约。奇数 d 的真步投影全在同一直线上。
+
+用有限域点数界排除绝对不可约的无零点仿射因子，再按 Frobenius 轨道和极化因子刚性归约。
+
+[原文](../phase-twenty-four/cayley/three-or-more-factors.md)
+
+### ML-CAYLEY-CODIM-TWO-THREE-EQUAL-FACTOR-RIGIDITY
+
+若 d=3e≥12，秩 d−2 线性范数的任意 d−2 个共轭线性式独立，则三个 e 次几何因子的竞争同次式与其共有非零极化时，两式必须成比例。
+
+三重截面正维奇异分支、两条线性关系的坐标理想提升、分块双次数比较。
+
+[原文](../phase-twenty-four/cayley/codimension-two-triples.md)
+
+### ML-CAYLEY-EVEN-PAIR-FORMAL-ROOT-OBSTRUCTION
+
+偶数 d=2e≥8 的极大秩线性范数有统一的二因子方向方程。令 r=2⌊(e+1)/2⌋+1，其次数为 (e+1)(r+1)e^(r−1)/2+1_{e奇}。
+
+形式平方根在 e+1 次处的系数组成齐次判据，竞争两因子强迫出现奇异点。由判别式剔除居中带来的公共因子。
+
+[原文](../phase-twenty-four/cayley/decic-directions.md)
+
+### ML-CAYLEY-DECIC-375001-DIRECTION-HYPERSURFACE
+
+特征大于十一时，秩九的十次范数在非空开集上给出次数 375001 的非零真步方向约束。相应有限域点数条件下的真步非零投影全部落在该超曲面。
+
+无重因子的两因子归约、形式平方根判别式和九坐标迹零对称六次式。18 种重数分配的有理非零证书排除特征大于十一的全部例外。
+
+[原文](../phase-twenty-four/cayley/decic-directions.md)
+
+### ML-RUNNER-MA-64-66-INDEPENDENT-RATIONAL-REPLAY
+
+独立有理核验得到 Ma 的 64 人覆盖半径 10213/670000，66 人覆盖半径 10131/680000，两者在记录的时刻取到且均严格低于移位孤独跑者阈值。
+
+来自 Zenodo 的原始 JSON，独立的闭区间覆盖与有理时刻逐轨距离核对。
+
+[原文](../phase-twenty-four/runner/ma-seed-extensions.md)
+
+### ML-RUNNER-MA-FROZEN-CORE-ADDITIONS
+
+Ma 的 64 或 66 人构型保持所有旧轨迹时，任加一条正整数互异速度的轨迹都不能严格覆盖下一规模。从 66 人删任两轨再加一轨也不能严格覆盖 65 人。
+
+残余闭弧给出有限速度上界，再有理相位圆弧求交，含孤立接点。
+
+[原文](../phase-twenty-four/runner/ma-seed-extensions.md)
+
+### ML-RUNNER-MA-INDEPENDENT-PHASE-BOXES
+
+Ma 相位的 58、65、67 人指定速度组在幸存轨迹独立调相 1/200 圈、尾轨任意实相位下，均不能达到严格阈值。
+
+临界半径间距、整数偏移、点覆盖和弧延伸的必要条件，14 个精确公式由 Z3 和 cvc5 双复算。
+
+[原文](../phase-twenty-four/runner/ma-seed-extensions.md)
+
+
+## [MathLab 第二十五轮](../phase-twenty-five/README.md)
+
+### ML-GAMMA-BOUNDED-SADDLE-VARIANCE-REAL-ROOTS
+
+若 Gamma 行的初始鞍点标准差 S₀ 与截断 j 之比沿 n→∞ 有界，则最终全行有 d 个简单负根。特别包括 j≥c₁√(n log(2n))、κ≥c₂(n/j)² 的临界量级。
+
+共用鞍点的负二项与 Poisson 混合局部极限、内部 theta 交错符号、小指标变形指数边缘的统一拼接。
+
+[原文](../phase-twenty-five/ordered/bounded-variance-gamma.md)
+
+### ML-GAMMA-BOUNDED-VARIANCE-THETA-DEFORMED-EDGE
+
+在局部正方差极限 s 下，内部归一化行收敛到双边 theta 级数，邻分隔点比趋于 e^(1/s²)，其间根的模除以前一分隔点趋于 e^(1/(2s²))。起始指标给出变形指数极限。
+
+同一共用鞍点的固定指数概率比、相邻系数比的全局下界、Jacobi 乘积与局部 Rouché。
+
+[原文](../phase-twenty-five/ordered/bounded-variance-gamma.md)
+
+### ML-GAMMA-LOG-SQRT-CUTOFF-LAMBERT-POTENTIAL
+
+先取行数极限，再让 j→∞、ρ=log(1+κ)∼c√j 且 j/ρ 具有极限相位。适当缩放的零点测度弱收敛到按所有整数分支取最小径向 Lambert 偏移的势。
+
+分母根局部 Lambert 展开、候选根的有界条带定位、局部一致势收敛及总质量计算。
+
+[原文](../phase-twenty-five/ordered/log-shape-phase-diagram.md)
+
+### ML-GAMMA-LOG-SQRT-CUTOFF-REAL-PHASE-THRESHOLD
+
+临界缩放极限测度全实当且仅当 2π²/c²≥1−cos ν，其中 ν−sin ν 等于极限相位到整圈的最短弧距。
+
+Lambert 逆在每个径向上的精确比较，最大值出现在单位半径；严格抢占用调和唯一延拓推出非实质量为正。
+
+[原文](../phase-twenty-five/ordered/log-shape-phase-diagram.md)
+
+### ML-GAMMA-LOG-SQRT-CUTOFF-ANTIPHASE-MASS
+
+极限相位为 π 且 c>π 时，极限测度非实质量为 v/π，v∈(0,π) 由 v cot(v/2)=2π²/c² 唯一确定。
+
+仅比较主分支和相位反向分支，实轴尾部的 Lambert 参数密度直接给质量。
+
+[原文](../phase-twenty-five/ordered/log-shape-phase-diagram.md)
+
+### ML-GAMMA-CUTOFF-SIX-EXPLICIT-FOLD-PREEMPTION
+
+截断 j=6、κ=e⁶−1 及其某开邻域具有正的极限非实质量，因而在该点充分大行有正比例非实根。
+
+Arb 有理折点夹逼及竞争根的定向 Rouché 证书；有限形状折点抢占与势的调和延拓。
+
+[原文](../phase-twenty-five/ordered/log-shape-phase-diagram.md)
+
+### ML-RUNNER-FREE-ROSTER-CATALOGUE-CELL-EXCLUSIONS
+
+在半径 1/(n+1)−10⁻⁹，65 和 94 人的指定有限目录不能选出严格覆盖的速度和相位组合。58 人目录超时。
+
+有理开单元完全覆盖等价、相邻支撑子集剪枝、自由速度选择的有限集合覆盖和 Z3 不可行回执。
+
+[原文](../phase-twenty-five/runner/free-roster-catalogues.md)
+
+### ML-RUNNER-FREE-ROSTER-SCOUT-THRESHOLD-PHASE-BOXES
+
+58、65、94 人目录产生的 12 组近覆盖候选速度与相位，在每条轨迹独立调相最多 1/175 圈后仍不能严格越过阈值。
+
+对每个固定速度集使用临界半径间距与整数差分几何约束，Z3 回执。
+
+[原文](../phase-twenty-five/runner/free-roster-catalogues.md)
+
+
+## [MathLab 第二十六轮](../phase-twenty-six/README.md)
+
+### ML-WT-GREEN-LAG-DEPENDENT-CUT-ERROR
+
+Green 定宽脉冲修复可在所有 x≥H>u₁ 取得卷积上界 O(exp[-a(ρx+Q(x)−ε)])。Q(x) 是 g₀−b(s−x)₊、ρe、ρ(1+u₀)、bx−J_b 的最小值，J_b 计入每个源位置的外倾成本。
+
+有界解析插值的增长包络、遗留尾部的直接界和逐节点的高位 Laplace 成本。
+
+[原文](../phase-twenty-six/wt/positive-smoothing-and-lag-bounds.md)
+
+### ML-WT-POSITIVE-DISCRETE-GAUSSIAN-SLIT-SADDLE
+
+对高斯与有限组正三点分布的卷积核，若两条切口和矩形侧边的指数严格小于截点正鞍点，W*K_a 在整个内区有统一正下界，其外区至多有截点鞍点阶的负部。
+
+正概率核的实倾累积量和 Fourier 模界，固定切口的指数差随物理位置单调，余项用统一高斯鞍点或固定矩形控制。
+
+[原文](../phase-twenty-six/wt/positive-smoothing-and-lag-bounds.md)
+
+### ML-WT-RADIUS-1P9545-SHARP-CUTOFF-ORDER
+
+对每个充分大的 R，单个实偶窗可在支撑半径 R、单位质量、能量 4/3、平方非负的约束下，使 L¹ 自相关误差达到 R⁻³ᐟ² exp(−ρR/B) 阶，外部一阶矩和该窗的最优完整表格代价达到 R⁻¹ᐟ² exp(−ρR/B) 阶，其中 B=3909/2000。
+
+逐滞后 Green 切口上界、正离散概率肩部、支撑边端的凸性比较、精确归一化及两覆盖的代价定理。48 段有理密度的所有不等式经 Arb 有向舍入验证。
+
+[原文](../phase-twenty-six/wt/positive-smoothing-and-lag-bounds.md)
+
+### ML-RUNNER-65-FREE-ROSTER-CONTINUOUS-BOX-CATALOGUE
+
+在已归档的 75 种整数速度和 124 个有理相位盒目录内，每种速度最多选一相位且至多选 65 种速度，无法在半径严格小于 1/66 时覆盖整圆。
+
+最优半径的有理间隔和整数差分逻辑，有限的必要点与后继约束经 Z3、cvc5 独立求得不可行。
+
+[原文](../phase-twenty-six/runner/free-roster-continuous-boxes.md)

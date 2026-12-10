@@ -1,0 +1,118 @@
+{
+  "integer_scale": "10^45",
+  "normalization": "Coefficients of (1+x)^degree multiplied by each signed envelope at u=(left+right*x)/(1+x).",
+  "strips": [
+    {
+      "summary": {
+        "degree": 9,
+        "cutoff_floor": 160,
+        "cells": 2,
+        "depth": 1,
+        "top_ratio_upper": 0.04598099443785816,
+        "extreme_probe_lower": 6276.975113582694
+      },
+      "cells": [
+        {
+          "depth": 1,
+          "cell": 0,
+          "probes_over_10000": [
+            31853,
+            39681,
+            56285,
+            93905,
+            194198,
+            556998,
+            2901549
+          ],
+          "lower_coefficient_numerator_at_scale_1e45": "12127510962879494747665852134356878229608"
+        },
+        {
+          "depth": 1,
+          "cell": 1,
+          "probes_over_10000": [
+            30075,
+            38509,
+            57420,
+            102994,
+            240114,
+            862225,
+            7587815
+          ],
+          "lower_coefficient_numerator_at_scale_1e45": "311735722656791632346575282500902976373927"
+        }
+      ]
+    },
+    {
+      "summary": {
+        "degree": 10,
+        "cutoff_floor": 256,
+        "cells": 4,
+        "depth": 3,
+        "top_ratio_upper": 0.033578209257895446,
+        "extreme_probe_lower": 16614.82262704008
+      },
+      "cells": [
+        {
+          "depth": 3,
+          "cell": 0,
+          "probes_over_10000": [
+            35909,
+            42554,
+            55865,
+            82471,
+            140721,
+            293203,
+            828458,
+            4034301
+          ],
+          "lower_coefficient_numerator_at_scale_1e45": "1867564643261054727461050166213652102688"
+        },
+        {
+          "depth": 3,
+          "cell": 1,
+          "probes_over_10000": [
+            35463,
+            42237,
+            55865,
+            83507,
+            145001,
+            310534,
+            922357,
+            5013135
+          ],
+          "lower_coefficient_numerator_at_scale_1e45": "32037129212319769894719028551989924062518"
+        },
+        {
+          "depth": 2,
+          "cell": 1,
+          "probes_over_10000": [
+            34762,
+            41712,
+            55865,
+            84980,
+            151667,
+            339740,
+            1093042,
+            7093138
+          ],
+          "lower_coefficient_numerator_at_scale_1e45": "54762367955350830829127984972896472400328"
+        },
+        {
+          "depth": 1,
+          "cell": 1,
+          "probes_over_10000": [
+            33484,
+            40786,
+            56005,
+            88443,
+            167179,
+            412789,
+            1589623,
+            16008355
+          ],
+          "lower_coefficient_numerator_at_scale_1e45": "86001143826861526071360673451157894897146"
+        }
+      ]
+    }
+  ]
+}

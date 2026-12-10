@@ -1,0 +1,273 @@
+kanako_before {"available": 16401874944, "swap_free": 1404928, "memory_stall_10s": 0.0, "disk_free": 3108041895936}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"n": 58, "removed": [1, 2, 116], "cap": 6000, "probes": 205, "positive_intervals": 41, "all_speeds": true, "certified_or_imposed_caps": [34, 87, 754], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [1, 2, 116], "cap": 6000, "probes": 205, "positive_intervals": 41, "all_speeds": true, "certified_or_imposed_caps": [34, 87, 754], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 3, 116], "cap": 6000, "probes": 213, "positive_intervals": 45, "all_speeds": true, "certified_or_imposed_caps": [33, 85, 737], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 3, 116], "cap": 6000, "probes": 213, "positive_intervals": 45, "all_speeds": true, "certified_or_imposed_caps": [33, 85, 737], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 6, 116], "cap": 6000, "probes": 204, "positive_intervals": 44, "all_speeds": true, "certified_or_imposed_caps": [33, 85, 737], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 6, 116], "cap": 6000, "probes": 204, "positive_intervals": 44, "all_speeds": true, "certified_or_imposed_caps": [33, 85, 737], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 9, 116], "cap": 6000, "probes": 230, "positive_intervals": 54, "all_speeds": true, "certified_or_imposed_caps": [34, 175, 759], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 9, 116], "cap": 6000, "probes": 230, "positive_intervals": 54, "all_speeds": true, "certified_or_imposed_caps": [34, 175, 759], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 10, 116], "cap": 6000, "probes": 229, "positive_intervals": 54, "all_speeds": true, "certified_or_imposed_caps": [34, 175, 759], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 10, 116], "cap": 6000, "probes": 229, "positive_intervals": 54, "all_speeds": true, "certified_or_imposed_caps": [34, 175, 759], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 12, 116], "cap": 6000, "probes": 226, "positive_intervals": 53, "all_speeds": true, "certified_or_imposed_caps": [34, 87, 754], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 12, 116], "cap": 6000, "probes": 226, "positive_intervals": 53, "all_speeds": true, "certified_or_imposed_caps": [34, 87, 754], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 14, 116], "cap": 6000, "probes": 238, "positive_intervals": 60, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 14, 116], "cap": 6000, "probes": 238, "positive_intervals": 60, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 16, 116], "cap": 6000, "probes": 221, "positive_intervals": 53, "all_speeds": true, "certified_or_imposed_caps": [34, 175, 759], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 16, 116], "cap": 6000, "probes": 221, "positive_intervals": 53, "all_speeds": true, "certified_or_imposed_caps": [34, 175, 759], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 18, 116], "cap": 6000, "probes": 234, "positive_intervals": 58, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 18, 116], "cap": 6000, "probes": 234, "positive_intervals": 58, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 20, 116], "cap": 6000, "probes": 224, "positive_intervals": 54, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 20, 116], "cap": 6000, "probes": 224, "positive_intervals": 54, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 22, 116], "cap": 6000, "probes": 257, "positive_intervals": 69, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 22, 116], "cap": 6000, "probes": 257, "positive_intervals": 69, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 24, 116], "cap": 6000, "probes": 246, "positive_intervals": 63, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 24, 116], "cap": 6000, "probes": 246, "positive_intervals": 63, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 26, 116], "cap": 6000, "probes": 269, "positive_intervals": 75, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 26, 116], "cap": 6000, "probes": 269, "positive_intervals": 75, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 27, 116], "cap": 6000, "probes": 243, "positive_intervals": 60, "all_speeds": true, "certified_or_imposed_caps": [34, 175, 759], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 27, 116], "cap": 6000, "probes": 243, "positive_intervals": 60, "all_speeds": true, "certified_or_imposed_caps": [34, 175, 759], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 28, 116], "cap": 6000, "probes": 242, "positive_intervals": 62, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 28, 116], "cap": 6000, "probes": 242, "positive_intervals": 62, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 30, 116], "cap": 6000, "probes": 250, "positive_intervals": 65, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 30, 116], "cap": 6000, "probes": 250, "positive_intervals": 65, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 34, 116], "cap": 6000, "probes": 286, "positive_intervals": 84, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 34, 116], "cap": 6000, "probes": 286, "positive_intervals": 84, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 36, 116], "cap": 6000, "probes": 246, "positive_intervals": 63, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 36, 116], "cap": 6000, "probes": 246, "positive_intervals": 63, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 38, 116], "cap": 6000, "probes": 293, "positive_intervals": 88, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 38, 116], "cap": 6000, "probes": 293, "positive_intervals": 88, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 40, 116], "cap": 6000, "probes": 250, "positive_intervals": 66, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 40, 116], "cap": 6000, "probes": 250, "positive_intervals": 66, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 42, 116], "cap": 6000, "probes": 270, "positive_intervals": 76, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 42, 116], "cap": 6000, "probes": 270, "positive_intervals": 76, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 44, 116], "cap": 6000, "probes": 278, "positive_intervals": 78, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 44, 116], "cap": 6000, "probes": 278, "positive_intervals": 78, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 46, 116], "cap": 6000, "probes": 307, "positive_intervals": 94, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 46, 116], "cap": 6000, "probes": 307, "positive_intervals": 94, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 48, 116], "cap": 6000, "probes": 292, "positive_intervals": 87, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 48, 116], "cap": 6000, "probes": 292, "positive_intervals": 87, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 50, 116], "cap": 6000, "probes": 286, "positive_intervals": 83, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 50, 116], "cap": 6000, "probes": 286, "positive_intervals": 83, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 52, 116], "cap": 6000, "probes": 286, "positive_intervals": 84, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 52, 116], "cap": 6000, "probes": 286, "positive_intervals": 84, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 54, 116], "cap": 6000, "probes": 256, "positive_intervals": 69, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 54, 116], "cap": 6000, "probes": 256, "positive_intervals": 69, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 56, 116], "cap": 6000, "probes": 270, "positive_intervals": 76, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 56, 116], "cap": 6000, "probes": 270, "positive_intervals": 76, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 58, 116], "cap": 6000, "probes": 274, "positive_intervals": 79, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 58, 116], "cap": 6000, "probes": 274, "positive_intervals": 79, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 60, 116], "cap": 6000, "probes": 226, "positive_intervals": 54, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 60, 116], "cap": 6000, "probes": 226, "positive_intervals": 54, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 62, 116], "cap": 6000, "probes": 272, "positive_intervals": 78, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 62, 116], "cap": 6000, "probes": 272, "positive_intervals": 78, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 64, 116], "cap": 6000, "probes": 268, "positive_intervals": 90, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 64, 116], "cap": 6000, "probes": 268, "positive_intervals": 90, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 66, 116], "cap": 6000, "probes": 264, "positive_intervals": 73, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 66, 116], "cap": 6000, "probes": 264, "positive_intervals": 73, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 68, 116], "cap": 6000, "probes": 255, "positive_intervals": 69, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 68, 116], "cap": 6000, "probes": 255, "positive_intervals": 69, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 70, 116], "cap": 6000, "probes": 250, "positive_intervals": 64, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 70, 116], "cap": 6000, "probes": 250, "positive_intervals": 64, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 74, 116], "cap": 6000, "probes": 286, "positive_intervals": 83, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 74, 116], "cap": 6000, "probes": 286, "positive_intervals": 83, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 76, 116], "cap": 6000, "probes": 264, "positive_intervals": 73, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 76, 116], "cap": 6000, "probes": 264, "positive_intervals": 73, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 78, 116], "cap": 6000, "probes": 269, "positive_intervals": 75, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 78, 116], "cap": 6000, "probes": 269, "positive_intervals": 75, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 80, 116], "cap": 6000, "probes": 250, "positive_intervals": 65, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 80, 116], "cap": 6000, "probes": 250, "positive_intervals": 65, "all_speeds": true, "certified_or_imposed_caps": [34, 351, 761], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 81, 116], "cap": 6000, "probes": 233, "positive_intervals": 55, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 81, 116], "cap": 6000, "probes": 233, "positive_intervals": 55, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 82, 116], "cap": 6000, "probes": 306, "positive_intervals": 92, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 82, 116], "cap": 6000, "probes": 306, "positive_intervals": 92, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 84, 116], "cap": 6000, "probes": 240, "positive_intervals": 61, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 84, 116], "cap": 6000, "probes": 240, "positive_intervals": 61, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 86, 116], "cap": 6000, "probes": 308, "positive_intervals": 94, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 86, 116], "cap": 6000, "probes": 308, "positive_intervals": 94, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 88, 116], "cap": 6000, "probes": 260, "positive_intervals": 70, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 88, 116], "cap": 6000, "probes": 260, "positive_intervals": 70, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 90, 116], "cap": 6000, "probes": 272, "positive_intervals": 77, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 90, 116], "cap": 6000, "probes": 272, "positive_intervals": 77, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 92, 116], "cap": 6000, "probes": 266, "positive_intervals": 74, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 92, 116], "cap": 6000, "probes": 266, "positive_intervals": 74, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 94, 116], "cap": 6000, "probes": 318, "positive_intervals": 99, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 94, 116], "cap": 6000, "probes": 318, "positive_intervals": 99, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 96, 116], "cap": 6000, "probes": 223, "positive_intervals": 63, "all_speeds": true, "certified_or_imposed_caps": [19, 802, 869], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 96, 116], "cap": 6000, "probes": 223, "positive_intervals": 63, "all_speeds": true, "certified_or_imposed_caps": [19, 802, 869], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 98, 116], "cap": 6000, "probes": 298, "positive_intervals": 90, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 98, 116], "cap": 6000, "probes": 298, "positive_intervals": 90, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 100, 116], "cap": 6000, "probes": 245, "positive_intervals": 63, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 100, 116], "cap": 6000, "probes": 245, "positive_intervals": 63, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 102, 116], "cap": 6000, "probes": 290, "positive_intervals": 86, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 102, 116], "cap": 6000, "probes": 290, "positive_intervals": 86, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 104, 116], "cap": 6000, "probes": 270, "positive_intervals": 76, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 104, 116], "cap": 6000, "probes": 270, "positive_intervals": 76, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 106, 116], "cap": 6000, "probes": 335, "positive_intervals": 107, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 106, 116], "cap": 6000, "probes": 335, "positive_intervals": 107, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 110, 116], "cap": 6000, "probes": 290, "positive_intervals": 85, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 110, 116], "cap": 6000, "probes": 290, "positive_intervals": 85, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 112, 116], "cap": 6000, "probes": 273, "positive_intervals": 77, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 112, 116], "cap": 6000, "probes": 273, "positive_intervals": 77, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 114, 116], "cap": 6000, "probes": 298, "positive_intervals": 89, "all_speeds": true, "certified_or_imposed_caps": [32, 336, 728], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 114, 116], "cap": 6000, "probes": 298, "positive_intervals": 89, "all_speeds": true, "certified_or_imposed_caps": [32, 336, 728], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 81, "removed": [2, 86, 160], "cap": 6000, "probes": 282, "positive_intervals": 141, "all_speeds": true, "certified_or_imposed_caps": [20, 418, 326], "masks": 4503, "status": "checking"}
+{"n": 81, "removed": [2, 86, 160], "cap": 6000, "probes": 282, "positive_intervals": 141, "all_speeds": true, "certified_or_imposed_caps": [20, 418, 326], "masks": 4503, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [3, 86, 160], "cap": 6000, "probes": 282, "positive_intervals": 141, "all_speeds": true, "certified_or_imposed_caps": [40, 425, 331], "masks": 10628, "status": "checking"}
+{"n": 81, "removed": [3, 86, 160], "cap": 6000, "probes": 282, "positive_intervals": 141, "all_speeds": true, "certified_or_imposed_caps": [40, 425, 331], "masks": 10628, "tested": 11, "status": "excluded"}
+{"n": 81, "removed": [5, 86, 160], "cap": 6000, "probes": 292, "positive_intervals": 146, "all_speeds": true, "certified_or_imposed_caps": [49, 509, 397], "masks": 13156, "status": "checking"}
+{"n": 81, "removed": [5, 86, 160], "cap": 6000, "probes": 292, "positive_intervals": 146, "all_speeds": true, "certified_or_imposed_caps": [49, 509, 397], "masks": 13156, "tested": 5, "status": "excluded"}
+{"n": 81, "removed": [6, 86, 160], "cap": 6000, "probes": 278, "positive_intervals": 139, "all_speeds": true, "certified_or_imposed_caps": [55, 289, 451], "masks": 13857, "status": "checking"}
+{"n": 81, "removed": [6, 86, 160], "cap": 6000, "probes": 278, "positive_intervals": 139, "all_speeds": true, "certified_or_imposed_caps": [55, 289, 451], "masks": 13857, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [8, 86, 160], "cap": 6000, "probes": 282, "positive_intervals": 141, "all_speeds": true, "certified_or_imposed_caps": [68, 358, 279], "masks": 17316, "status": "checking"}
+{"n": 81, "removed": [8, 86, 160], "cap": 6000, "probes": 282, "positive_intervals": 141, "all_speeds": true, "certified_or_imposed_caps": [68, 358, 279], "masks": 17316, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [9, 86, 160], "cap": 6000, "probes": 284, "positive_intervals": 142, "all_speeds": true, "certified_or_imposed_caps": [116, 303, 288], "masks": 70596, "status": "checking"}
+{"n": 81, "removed": [9, 86, 160], "cap": 6000, "probes": 284, "positive_intervals": 142, "all_speeds": true, "certified_or_imposed_caps": [116, 303, 288], "masks": 70596, "tested": 5, "status": "excluded"}
+{"n": 81, "removed": [10, 86, 160], "cap": 6000, "probes": 302, "positive_intervals": 151, "all_speeds": true, "certified_or_imposed_caps": [97, 505, 394], "masks": 23517, "status": "checking"}
+{"n": 81, "removed": [10, 86, 160], "cap": 6000, "probes": 302, "positive_intervals": 151, "all_speeds": true, "certified_or_imposed_caps": [97, 505, 394], "masks": 23517, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [12, 86, 160], "cap": 6000, "probes": 314, "positive_intervals": 157, "all_speeds": true, "certified_or_imposed_caps": [67, 349, 272], "masks": 635, "status": "checking"}
+{"n": 81, "removed": [12, 86, 160], "cap": 6000, "probes": 314, "positive_intervals": 157, "all_speeds": true, "certified_or_imposed_caps": [67, 349, 272], "masks": 635, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [14, 86, 160], "cap": 6000, "probes": 308, "positive_intervals": 154, "all_speeds": true, "certified_or_imposed_caps": [165, 429, 408], "masks": 3610, "status": "checking"}
+{"n": 81, "removed": [14, 86, 160], "cap": 6000, "probes": 308, "positive_intervals": 154, "all_speeds": true, "certified_or_imposed_caps": [165, 429, 408], "masks": 3610, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [15, 86, 160], "cap": 6000, "probes": 306, "positive_intervals": 153, "all_speeds": true, "certified_or_imposed_caps": [152, 396, 377], "masks": 46105, "status": "checking"}
+{"n": 81, "removed": [15, 86, 160], "cap": 6000, "probes": 306, "positive_intervals": 153, "all_speeds": true, "certified_or_imposed_caps": [152, 396, 377], "masks": 46105, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [18, 86, 160], "cap": 6000, "probes": 310, "positive_intervals": 155, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 1792, "status": "checking"}
+{"n": 81, "removed": [18, 86, 160], "cap": 6000, "probes": 310, "positive_intervals": 155, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 1792, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [22, 86, 160], "cap": 6000, "probes": 344, "positive_intervals": 172, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 427, "status": "checking"}
+{"n": 81, "removed": [22, 86, 160], "cap": 6000, "probes": 344, "positive_intervals": 172, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 427, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [24, 86, 160], "cap": 6000, "probes": 354, "positive_intervals": 177, "all_speeds": true, "certified_or_imposed_caps": [135, 704, 274], "masks": 296, "status": "checking"}
+{"n": 81, "removed": [24, 86, 160], "cap": 6000, "probes": 354, "positive_intervals": 177, "all_speeds": true, "certified_or_imposed_caps": [135, 704, 274], "masks": 296, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [26, 86, 160], "cap": 6000, "probes": 358, "positive_intervals": 179, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 254, "status": "checking"}
+{"n": 81, "removed": [26, 86, 160], "cap": 6000, "probes": 358, "positive_intervals": 179, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 254, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [28, 86, 160], "cap": 6000, "probes": 318, "positive_intervals": 159, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 2047, "status": "checking"}
+{"n": 81, "removed": [28, 86, 160], "cap": 6000, "probes": 318, "positive_intervals": 159, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 2047, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [30, 86, 160], "cap": 6000, "probes": 334, "positive_intervals": 167, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 756, "status": "checking"}
+{"n": 81, "removed": [30, 86, 160], "cap": 6000, "probes": 334, "positive_intervals": 167, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 756, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [32, 86, 160], "cap": 6000, "probes": 322, "positive_intervals": 161, "all_speeds": true, "certified_or_imposed_caps": [178, 463, 440], "masks": 2768, "status": "checking"}
+{"n": 81, "removed": [32, 86, 160], "cap": 6000, "probes": 322, "positive_intervals": 161, "all_speeds": true, "certified_or_imposed_caps": [178, 463, 440], "masks": 2768, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [34, 86, 160], "cap": 6000, "probes": 378, "positive_intervals": 189, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 127, "status": "checking"}
+{"n": 81, "removed": [34, 86, 160], "cap": 6000, "probes": 378, "positive_intervals": 189, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 127, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [36, 86, 160], "cap": 6000, "probes": 294, "positive_intervals": 147, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 153611, "status": "checking"}
+{"n": 81, "removed": [36, 86, 160], "cap": 6000, "probes": 294, "positive_intervals": 147, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 153611, "tested": 7, "status": "excluded"}
+{"n": 81, "removed": [38, 86, 160], "cap": 6000, "probes": 384, "positive_intervals": 192, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 116, "status": "checking"}
+{"n": 81, "removed": [38, 86, 160], "cap": 6000, "probes": 384, "positive_intervals": 192, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 116, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [42, 86, 160], "cap": 6000, "probes": 358, "positive_intervals": 179, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 370, "status": "checking"}
+{"n": 81, "removed": [42, 86, 160], "cap": 6000, "probes": 358, "positive_intervals": 179, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 370, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [44, 86, 160], "cap": 6000, "probes": 350, "positive_intervals": 175, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 505, "status": "checking"}
+{"n": 81, "removed": [44, 86, 160], "cap": 6000, "probes": 350, "positive_intervals": 175, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 505, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [45, 86, 160], "cap": 6000, "probes": 288, "positive_intervals": 144, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 187963, "status": "checking"}
+{"n": 81, "removed": [45, 86, 160], "cap": 6000, "probes": 288, "positive_intervals": 144, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 187963, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [46, 86, 160], "cap": 6000, "probes": 408, "positive_intervals": 204, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 106, "status": "checking"}
+{"n": 81, "removed": [46, 86, 160], "cap": 6000, "probes": 408, "positive_intervals": 204, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 106, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [48, 86, 160], "cap": 6000, "probes": 360, "positive_intervals": 180, "all_speeds": true, "certified_or_imposed_caps": [191, 496, 236], "masks": 204, "status": "checking"}
+{"n": 81, "removed": [48, 86, 160], "cap": 6000, "probes": 360, "positive_intervals": 180, "all_speeds": true, "certified_or_imposed_caps": [191, 496, 236], "masks": 204, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [50, 86, 160], "cap": 6000, "probes": 408, "positive_intervals": 204, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 90, "status": "checking"}
+{"n": 81, "removed": [50, 86, 160], "cap": 6000, "probes": 408, "positive_intervals": 204, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 90, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [52, 86, 160], "cap": 6000, "probes": 366, "positive_intervals": 183, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 247, "status": "checking"}
+{"n": 81, "removed": [52, 86, 160], "cap": 6000, "probes": 366, "positive_intervals": 183, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 247, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [54, 86, 160], "cap": 6000, "probes": 404, "positive_intervals": 202, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 141, "status": "checking"}
+{"n": 81, "removed": [54, 86, 160], "cap": 6000, "probes": 404, "positive_intervals": 202, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 141, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [56, 86, 160], "cap": 6000, "probes": 360, "positive_intervals": 180, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 311, "status": "checking"}
+{"n": 81, "removed": [56, 86, 160], "cap": 6000, "probes": 360, "positive_intervals": 180, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 311, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [58, 86, 160], "cap": 6000, "probes": 440, "positive_intervals": 220, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 190, "status": "checking"}
+{"n": 81, "removed": [58, 86, 160], "cap": 6000, "probes": 440, "positive_intervals": 220, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 190, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [60, 86, 160], "cap": 6000, "probes": 362, "positive_intervals": 181, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 2141, "status": "checking"}
+{"n": 81, "removed": [60, 86, 160], "cap": 6000, "probes": 362, "positive_intervals": 181, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 2141, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [62, 86, 160], "cap": 6000, "probes": 440, "positive_intervals": 220, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 176, "status": "checking"}
+{"n": 81, "removed": [62, 86, 160], "cap": 6000, "probes": 440, "positive_intervals": 220, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 176, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [64, 86, 160], "cap": 6000, "probes": 422, "positive_intervals": 211, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 68, "status": "checking"}
+{"n": 81, "removed": [64, 86, 160], "cap": 6000, "probes": 422, "positive_intervals": 211, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 68, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [66, 86, 160], "cap": 6000, "probes": 404, "positive_intervals": 202, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 96, "status": "checking"}
+{"n": 81, "removed": [66, 86, 160], "cap": 6000, "probes": 404, "positive_intervals": 202, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 96, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [68, 86, 160], "cap": 6000, "probes": 390, "positive_intervals": 195, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 157, "status": "checking"}
+{"n": 81, "removed": [68, 86, 160], "cap": 6000, "probes": 390, "positive_intervals": 195, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 157, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [70, 86, 160], "cap": 6000, "probes": 414, "positive_intervals": 207, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 70, "status": "checking"}
+{"n": 81, "removed": [70, 86, 160], "cap": 6000, "probes": 414, "positive_intervals": 207, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 70, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [72, 86, 160], "cap": 6000, "probes": 358, "positive_intervals": 179, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 351, "status": "checking"}
+{"n": 81, "removed": [72, 86, 160], "cap": 6000, "probes": 358, "positive_intervals": 179, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 351, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [74, 86, 160], "cap": 6000, "probes": 470, "positive_intervals": 235, "all_speeds": true, "certified_or_imposed_caps": [199, 518, 246], "masks": 499, "status": "checking"}
+{"n": 81, "removed": [74, 86, 160], "cap": 6000, "probes": 470, "positive_intervals": 235, "all_speeds": true, "certified_or_imposed_caps": [199, 518, 246], "masks": 499, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [76, 86, 160], "cap": 6000, "probes": 382, "positive_intervals": 191, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 192, "status": "checking"}
+{"n": 81, "removed": [76, 86, 160], "cap": 6000, "probes": 382, "positive_intervals": 191, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 192, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [78, 86, 160], "cap": 6000, "probes": 420, "positive_intervals": 210, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 122, "status": "checking"}
+{"n": 81, "removed": [78, 86, 160], "cap": 6000, "probes": 420, "positive_intervals": 210, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 122, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [80, 86, 160], "cap": 6000, "probes": 298, "positive_intervals": 149, "all_speeds": true, "certified_or_imposed_caps": [150, 390, 742], "masks": 573, "status": "checking"}
+{"n": 81, "removed": [80, 86, 160], "cap": 6000, "probes": 298, "positive_intervals": 149, "all_speeds": true, "certified_or_imposed_caps": [150, 390, 742], "masks": 573, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [82, 86, 160], "cap": 6000, "probes": 450, "positive_intervals": 225, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 532, "status": "checking"}
+{"n": 81, "removed": [82, 86, 160], "cap": 6000, "probes": 450, "positive_intervals": 225, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 532, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [84, 86, 160], "cap": 6000, "probes": 310, "positive_intervals": 155, "all_speeds": true, "certified_or_imposed_caps": [143, 372, 354], "masks": 2530, "status": "checking"}
+{"n": 81, "removed": [84, 86, 160], "cap": 6000, "probes": 310, "positive_intervals": 155, "all_speeds": true, "certified_or_imposed_caps": [143, 372, 354], "masks": 2530, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 88, 160], "cap": 6000, "probes": 332, "positive_intervals": 166, "all_speeds": true, "certified_or_imposed_caps": [151, 393, 374], "masks": 628, "status": "checking"}
+{"n": 81, "removed": [86, 88, 160], "cap": 6000, "probes": 332, "positive_intervals": 166, "all_speeds": true, "certified_or_imposed_caps": [151, 393, 374], "masks": 628, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 90, 160], "cap": 6000, "probes": 350, "positive_intervals": 175, "all_speeds": true, "certified_or_imposed_caps": [155, 403, 383], "masks": 296, "status": "checking"}
+{"n": 81, "removed": [86, 90, 160], "cap": 6000, "probes": 350, "positive_intervals": 175, "all_speeds": true, "certified_or_imposed_caps": [155, 403, 383], "masks": 296, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 92, 160], "cap": 6000, "probes": 350, "positive_intervals": 175, "all_speeds": true, "certified_or_imposed_caps": [129, 336, 319], "masks": 263, "status": "checking"}
+{"n": 81, "removed": [86, 92, 160], "cap": 6000, "probes": 350, "positive_intervals": 175, "all_speeds": true, "certified_or_imposed_caps": [129, 336, 319], "masks": 263, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 94, 160], "cap": 6000, "probes": 398, "positive_intervals": 199, "all_speeds": true, "certified_or_imposed_caps": [195, 507, 241], "masks": 71, "status": "checking"}
+{"n": 81, "removed": [86, 94, 160], "cap": 6000, "probes": 398, "positive_intervals": 199, "all_speeds": true, "certified_or_imposed_caps": [195, 507, 241], "masks": 71, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 98, 160], "cap": 6000, "probes": 384, "positive_intervals": 192, "all_speeds": true, "certified_or_imposed_caps": [166, 433, 412], "masks": 165, "status": "checking"}
+{"n": 81, "removed": [86, 98, 160], "cap": 6000, "probes": 384, "positive_intervals": 192, "all_speeds": true, "certified_or_imposed_caps": [166, 433, 412], "masks": 165, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 100, 160], "cap": 6000, "probes": 342, "positive_intervals": 171, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 712, "status": "checking"}
+{"n": 81, "removed": [86, 100, 160], "cap": 6000, "probes": 342, "positive_intervals": 171, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 712, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 102, 160], "cap": 6000, "probes": 362, "positive_intervals": 181, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 178, "status": "checking"}
+{"n": 81, "removed": [86, 102, 160], "cap": 6000, "probes": 362, "positive_intervals": 181, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 178, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [86, 104, 160], "cap": 6000, "probes": 344, "positive_intervals": 172, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 445, "status": "checking"}
+{"n": 81, "removed": [86, 104, 160], "cap": 6000, "probes": 344, "positive_intervals": 172, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 445, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 106, 160], "cap": 6000, "probes": 416, "positive_intervals": 208, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 93, "status": "checking"}
+{"n": 81, "removed": [86, 106, 160], "cap": 6000, "probes": 416, "positive_intervals": 208, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 93, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 108, 160], "cap": 6000, "probes": 334, "positive_intervals": 167, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 788, "status": "checking"}
+{"n": 81, "removed": [86, 108, 160], "cap": 6000, "probes": 334, "positive_intervals": 167, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 788, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 110, 160], "cap": 6000, "probes": 398, "positive_intervals": 199, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 105, "status": "checking"}
+{"n": 81, "removed": [86, 110, 160], "cap": 6000, "probes": 398, "positive_intervals": 199, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 105, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 112, 160], "cap": 6000, "probes": 346, "positive_intervals": 173, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 706, "status": "checking"}
+{"n": 81, "removed": [86, 112, 160], "cap": 6000, "probes": 346, "positive_intervals": 173, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 706, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 114, 160], "cap": 6000, "probes": 374, "positive_intervals": 187, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 152, "status": "checking"}
+{"n": 81, "removed": [86, 114, 160], "cap": 6000, "probes": 374, "positive_intervals": 187, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 152, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 116, 160], "cap": 6000, "probes": 366, "positive_intervals": 183, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 216, "status": "checking"}
+{"n": 81, "removed": [86, 116, 160], "cap": 6000, "probes": 366, "positive_intervals": 183, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 216, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 118, 160], "cap": 6000, "probes": 436, "positive_intervals": 218, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 233, "status": "checking"}
+{"n": 81, "removed": [86, 118, 160], "cap": 6000, "probes": 436, "positive_intervals": 218, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 233, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [86, 122, 160], "cap": 6000, "probes": 438, "positive_intervals": 219, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 357, "status": "checking"}
+{"n": 81, "removed": [86, 122, 160], "cap": 6000, "probes": 438, "positive_intervals": 219, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 357, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 124, 160], "cap": 6000, "probes": 370, "positive_intervals": 185, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 250, "status": "checking"}
+{"n": 81, "removed": [86, 124, 160], "cap": 6000, "probes": 370, "positive_intervals": 185, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 250, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 126, 160], "cap": 6000, "probes": 368, "positive_intervals": 184, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 142, "status": "checking"}
+{"n": 81, "removed": [86, 126, 160], "cap": 6000, "probes": 368, "positive_intervals": 184, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 142, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [86, 128, 160], "cap": 6000, "probes": 372, "positive_intervals": 186, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 205, "status": "checking"}
+{"n": 81, "removed": [86, 128, 160], "cap": 6000, "probes": 372, "positive_intervals": 186, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 205, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 130, 160], "cap": 6000, "probes": 420, "positive_intervals": 210, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 94, "status": "checking"}
+{"n": 81, "removed": [86, 130, 160], "cap": 6000, "probes": 420, "positive_intervals": 210, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 94, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 132, 160], "cap": 6000, "probes": 342, "positive_intervals": 171, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 554, "status": "checking"}
+{"n": 81, "removed": [86, 132, 160], "cap": 6000, "probes": 342, "positive_intervals": 171, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 554, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 134, 160], "cap": 6000, "probes": 460, "positive_intervals": 230, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 611, "status": "checking"}
+{"n": 81, "removed": [86, 134, 160], "cap": 6000, "probes": 460, "positive_intervals": 230, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 611, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 136, 160], "cap": 6000, "probes": 374, "positive_intervals": 187, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 194, "status": "checking"}
+{"n": 81, "removed": [86, 136, 160], "cap": 6000, "probes": 374, "positive_intervals": 187, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 194, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 138, 160], "cap": 6000, "probes": 398, "positive_intervals": 199, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 121, "status": "checking"}
+{"n": 81, "removed": [86, 138, 160], "cap": 6000, "probes": 398, "positive_intervals": 199, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 253], "masks": 121, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 140, 160], "cap": 6000, "probes": 346, "positive_intervals": 173, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 677, "status": "checking"}
+{"n": 81, "removed": [86, 140, 160], "cap": 6000, "probes": 346, "positive_intervals": 173, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 677, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 142, 160], "cap": 6000, "probes": 460, "positive_intervals": 230, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 1401, "status": "checking"}
+{"n": 81, "removed": [86, 142, 160], "cap": 6000, "probes": 460, "positive_intervals": 230, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 1401, "tested": 4, "status": "excluded"}
+{"n": 81, "removed": [86, 144, 160], "cap": 6000, "probes": 354, "positive_intervals": 177, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 832], "masks": 746, "status": "checking"}
+{"n": 81, "removed": [86, 144, 160], "cap": 6000, "probes": 354, "positive_intervals": 177, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 832], "masks": 746, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 146, 160], "cap": 6000, "probes": 478, "positive_intervals": 239, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 1900, "status": "checking"}
+{"n": 81, "removed": [86, 146, 160], "cap": 6000, "probes": 478, "positive_intervals": 239, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 1900, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 148, 160], "cap": 6000, "probes": 382, "positive_intervals": 191, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 257, "status": "checking"}
+{"n": 81, "removed": [86, 148, 160], "cap": 6000, "probes": 382, "positive_intervals": 191, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 257, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 150, 160], "cap": 6000, "probes": 390, "positive_intervals": 195, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 832], "masks": 205, "status": "checking"}
+{"n": 81, "removed": [86, 150, 160], "cap": 6000, "probes": 390, "positive_intervals": 195, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 832], "masks": 205, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 152, 160], "cap": 6000, "probes": 376, "positive_intervals": 188, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 288, "status": "checking"}
+{"n": 81, "removed": [86, 152, 160], "cap": 6000, "probes": 376, "positive_intervals": 188, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 288, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 154, 160], "cap": 6000, "probes": 414, "positive_intervals": 207, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 211, "status": "checking"}
+{"n": 81, "removed": [86, 154, 160], "cap": 6000, "probes": 414, "positive_intervals": 207, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 211, "tested": 4, "status": "excluded"}
+{"n": 81, "removed": [86, 156, 160], "cap": 6000, "probes": 340, "positive_intervals": 170, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 861, "status": "checking"}
+{"n": 81, "removed": [86, 156, 160], "cap": 6000, "probes": 340, "positive_intervals": 170, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 861, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 158, 160], "cap": 6000, "probes": 476, "positive_intervals": 238, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 832], "masks": 3389, "status": "checking"}
+{"n": 81, "removed": [86, 158, 160], "cap": 6000, "probes": 476, "positive_intervals": 238, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 832], "masks": 3389, "tested": 1, "status": "excluded"}
+{"n": 81, "removed": [86, 160, 162], "cap": 6000, "probes": 386, "positive_intervals": 193, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 832], "masks": 324, "status": "checking"}
+{"n": 81, "removed": [86, 160, 162], "cap": 6000, "probes": 386, "positive_intervals": 193, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 832], "masks": 324, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [86, 160, 164], "cap": 6000, "probes": 334, "positive_intervals": 167, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 832], "masks": 1940, "status": "checking"}
+{"n": 81, "removed": [86, 160, 164], "cap": 6000, "probes": 334, "positive_intervals": 167, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 832], "masks": 1940, "tested": 10, "status": "excluded"}
+peak_bytes 618659840

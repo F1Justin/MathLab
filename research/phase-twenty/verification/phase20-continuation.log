@@ -1,0 +1,22 @@
+kanako_before {"available": 16120295424, "swap_free": 10530816, "memory_stall_10s": 0.0, "disk_free": 3107744464896}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+6178019d65facf7cb38c7e195eedde478da4c0bb31e5ab20792b824385827742  research/phase-twenty/ordered/check_next_strips.py
+225f67c08d894c1f2dd7ed3c1ff9fd61d0b79c0e8f695bf3bb4e93631a4c88a6  research/phase-twenty/schubert/check_first_edge.py
+e2709d0e670ac940084c529736e6948366f7c011e1767ce3ebbd3d62d8970596  research/phase-twenty/schubert/check_second_edge.py
+{"degree": 11, "cutoff": 48, "exterior_start": 1400, "extreme_probe_lower_bound": 1665.5667361508424, "ratio_upper_bound": 0.07337865651529396}
+{"degree": 11, "analytic_boxes": 2, "depth": 1, "largest_fixed_probe": 255.9245578, "basis_shape": [12, 36], "probe_denominator": 10000000, "boxes": [{"f": [0.0, 0.5], "Jv": [0.0, 1.0], "probe_numerators": [3992932, 4690186, 6039904, 8634922, 14052982, 27203408, 68097892, 263856403, 2559245578]}, {"f": [0.5, 1.0], "Jv": [0.0, 1.0], "probe_numerators": [3967972, 4593168, 5780520, 7992286, 12370709, 22211085, 49252645, 151955618, 874015168]}]}
+gamma_analytic_exit degree=11 status=0
+{"degree": 12, "cutoff": 48, "exterior_start": 2400, "extreme_probe_lower_bound": 3019.179209017218, "ratio_upper_bound": 0.06270483325469377}
+{"degree": 12, "analytic_boxes": 2, "depth": 1, "largest_fixed_probe": 438.0973814, "basis_shape": [13, 37], "probe_denominator": 10000000, "boxes": [{"f": [0.0, 0.5], "Jv": [0.0, 1.0], "probe_numerators": [3946679, 4513572, 5575106, 7470357, 11100446, 18739647, 37641840, 98240551, 403416913, 4380973814]}, {"f": [0.5, 1.0], "Jv": [0.0, 1.0], "probe_numerators": [3920714, 4444588, 5382256, 7055000, 10098381, 16171098, 30008837, 68936176, 223208672, 1389227546]}]}
+gamma_analytic_exit degree=12 status=0
+{"degree": 13, "cutoff": 65, "exterior_start": 4000, "extreme_probe_lower_bound": 7745.098142975873, "ratio_upper_bound": 0.04220572189069093}
+{"degree": 13, "analytic_boxes": 2, "depth": 1, "largest_fixed_probe": 811.8619244, "basis_shape": [14, 38], "probe_denominator": 10000000, "boxes": [{"f": [0.0, 0.5], "Jv": [0.0, 1.0], "probe_numerators": [3905842, 4382848, 5233843, 6712911, 9333193, 14361056, 25025777, 52318431, 143555676, 636150212, 8118619244]}, {"f": [0.5, 1.0], "Jv": [0.0, 1.0], "probe_numerators": [3887881, 4322663, 5102835, 6410533, 8689692, 12827601, 21199590, 40697123, 97696938, 335991605, 2328250425]}]}
+FINITE_THROUGH_CUTOFF 13 63 rows 888
+{"degree": 13, "finite_rows": 952, "first_cutoff": 48, "last_cutoff": 64, "maximum_finite_rank": 895}
+gamma_continuation_exit degree=13 status=0
+{"group": 0, "radius": 12, "Taylor_order": 25, "tiles": 64, "leaves": 64, "depth": 0, "directed_lower_bound": "5977190022749887332965375993/316912650057057350374175801344"}
+{"group": 1, "radius": 12, "Taylor_order": 25, "tiles": 64, "leaves": 64, "depth": 0, "directed_lower_bound": "22142809610916133196808269765/633825300114114700748351602688"}
+{"group": 2, "radius": 12, "Taylor_order": 25, "tiles": 64, "leaves": 64, "depth": 0, "directed_lower_bound": "12995108083287252564127203957/633825300114114700748351602688"}
+{"directions": [[-99999, -387], [-99791, 6465], [-99031, 13890], [-97155, 23682], [-91416, 40536], [-69090, 72296], [-29052, 95687], [-4327, 99906], [14304, 98972], [36399, 93140], [64425, 76481], [84557, 53386], [93140, 36399], [96620, 25778], [98152, 19138], [98946, 14481], [99403, 10911], [99681, 7975], [99868, 5139], [99968, 2532], [100000, 66], [99971, -2423], [99869, -5125], [99653, -8321], [99212, -12529], [98193, -18925], [95146, -30778], [82234, -56899], [47517, -87989], [24266, -97011], [13509, -99083], [7238, -99738], [2633, -99965], [-1573, -99988], [-6045, -99817], [-11696, -99314], [-20294, -97919], [-36175, -93228], [-65129, -75883], [-88185, -47153], [-95472, -29751], [-97890, -20435], [-98888, -14872], [-99361, -11289], [-99620, -8705], [-99776, -6686], [-99875, -5004], [-99938, -3532], [-99977, -2137], [-99997, -799], [-99999, 516], [-99983, 1866], [-99945, 3312], [-99878, 4942], [-99762, 6888], [-99559, 9382], [-99167, 12882], [-98284, 18447], [-95699, 29014], [-84811, 52982], [-51795, 85541], [-27522, 96138], [-16822, 98575], [-11136, 99378], [-7501, 99718]], "direction_denominator": 100000}
+schubert_radius_twelve_exit status=0
+peak_bytes 282812416

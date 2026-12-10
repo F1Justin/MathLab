@@ -1,0 +1,25 @@
+kanako_before {"available": 16525352960, "swap_free": 28594176, "memory_stall_10s": 0.0, "disk_free": 3110951075840}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Wed Dec  9 02:59:48 PM UTC 2026
+DELETIONS seed-082
+{"found": false, "n": 81, "radius": "200/16401", "best_deletion": 164, "deletion_uncovered_time": 0.0003118581940439558, "best_pair": [164, 166], "best_pair_uncovered_time": 0.0008303540379230703, "pairs_checked": 32}
+DELETIONS seed-063
+Traceback (most recent call last):
+  File "/data/justin/mathlab-runs/phase-eleven-01a25b36/publication/main/research/phase-eleven/runner/seed_deletions.py", line 92, in <module>
+    main()
+    ~~~~^^
+  File "/data/justin/mathlab-runs/phase-eleven-01a25b36/publication/main/research/phase-eleven/runner/seed_deletions.py", line 54, in main
+    tracks = load_tracks(args.input)
+  File "/data/justin/mathlab-runs/phase-eleven-01a25b36/publication/main/research/phase-eleven/runner/verify_cover.py", line 35, in load_tracks
+    for v, s in zip(data["speeds"], data["shift_num"], strict=True)]
+                                    ~~~~^^^^^^^^^^^^^
+KeyError: 'shift_num'
+SEED_CHECK_FAILED 063
+DELETIONS seed-095
+{"found": false, "n": 94, "radius": "200/19001", "best_deletion": 190, "deletion_uncovered_time": 7.048074641069416e-05, "best_pair": [188, 190], "best_pair_uncovered_time": 0.0005869221960259588, "pairs_checked": 32}
+DELETIONS seed-083
+{"found": false, "n": 82, "radius": "200/16601", "best_deletion": 168, "deletion_uncovered_time": 6.404415992943994e-05, "best_pair": [164, 168], "best_pair_uncovered_time": 0.0006459127553281748, "pairs_checked": 32}
+Verified through degree 1100.
+Verified through degree 1200.
+Wed Dec  9 03:03:13 PM UTC 2026
+peak_bytes 636129280

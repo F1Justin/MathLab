@@ -1,0 +1,15 @@
+kanako_before {"available": 15914647552, "swap_free": 159744, "memory_stall_10s": 0.0, "disk_free": 3106673537024}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"source_n": 64, "radius": "10213/670000", "attainment": "579959/1340000", "strict_margin": "1231/8710000", "validated_cover": true}
+{"addition_target": 65, "target_radius": "1/66", "speed_cap": 1231, "longest_interval": ["2640493/5362500", "65/132"], "speed_cases": 1167, "valid_strict_additions": []}
+{"source_n": 66, "radius": "10131/680000", "attainment": "629821/1360000", "strict_margin": "1223/45560000", "validated_cover": true}
+{"addition_target": 67, "target_radius": "1/68", "speed_cap": 505, "longest_interval": ["2244007/4556000", "167483/340000"], "speed_cases": 439, "valid_strict_additions": []}
+{"n": 65, "cores": 500, "speed_cases": 7736, "largest_cap": 58}
+{"n": 65, "cores": 1000, "speed_cases": 29555, "largest_cap": 168}
+{"n": 65, "cores": 1500, "speed_cases": 63753, "largest_cap": 198}
+{"n": 65, "cores": 2000, "speed_cases": 87423, "largest_cap": 226}
+{"found": false, "n": 65, "radius": "1/66", "cores": 2145, "speed_cases": 101031, "largest_cap": 562}
+{"n": 65, "radius": "10000/660001", "helpers": [1, 5, 7, 15, 27, 32, 96, 132, 134, 136, 138, 264, 268], "phase_choices": 8948, "rounds": 10, "probes": 3276, "gap_count": 295, "solver": "unknown", "certificate": null}
+{"n": 67, "radius": "10000/680001", "helpers": [1, 5, 7, 15, 27, 32, 96, 136, 138, 272, 276], "phase_choices": 8280, "rounds": 7, "probes": 3120, "gap_count": 259, "solver": "unknown", "certificate": null}
+{"n": 58, "radius": "10000/590001", "helpers": [1, 5, 7, 15, 27, 32, 96, 118, 120, 128, 130, 132, 134, 136, 138, 236, 240], "phase_choices": 8889, "rounds": 6, "probes": 1935, "gap_count": 203, "solver": "unknown", "certificate": null}
+peak_bytes 162619392

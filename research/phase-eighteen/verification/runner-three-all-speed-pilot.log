@@ -1,0 +1,15 @@
+kanako_before {"available": 16501207040, "swap_free": 1392640, "memory_stall_10s": 0.0, "disk_free": 3108041900032}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"n": 58, "removed": [2, 112, 116], "cap": 6000, "probes": 273, "positive_intervals": 77, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 112, 116], "cap": 6000, "probes": 273, "positive_intervals": 77, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 58, "removed": [2, 81, 116], "cap": 6000, "probes": 233, "positive_intervals": 55, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "status": "checking"}
+{"n": 58, "removed": [2, 81, 116], "cap": 6000, "probes": 233, "positive_intervals": 55, "all_speeds": true, "certified_or_imposed_caps": [34, 703, 762], "masks": 0, "tested": 0, "status": "excluded"}
+{"n": 81, "removed": [86, 160, 164], "cap": 6000, "probes": 334, "positive_intervals": 167, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 832], "masks": 1940, "status": "checking"}
+{"n": 81, "removed": [86, 160, 164], "cap": 6000, "probes": 334, "positive_intervals": 167, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 832], "masks": 1940, "tested": 10, "status": "excluded"}
+{"n": 81, "removed": [36, 86, 160], "cap": 6000, "probes": 294, "positive_intervals": 147, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 153611, "status": "checking"}
+{"n": 81, "removed": [36, 86, 160], "cap": 6000, "probes": 294, "positive_intervals": 147, "all_speeds": true, "certified_or_imposed_caps": [205, 1067, 416], "masks": 153611, "tested": 7, "status": "excluded"}
+{"n": 81, "removed": [45, 86, 160], "cap": 6000, "probes": 288, "positive_intervals": 144, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 187963, "status": "checking"}
+{"n": 81, "removed": [45, 86, 160], "cap": 6000, "probes": 288, "positive_intervals": 144, "all_speeds": true, "certified_or_imposed_caps": [205, 533, 507], "masks": 187963, "tested": 2, "status": "excluded"}
+{"n": 81, "removed": [9, 86, 160], "cap": 6000, "probes": 284, "positive_intervals": 142, "all_speeds": true, "certified_or_imposed_caps": [116, 303, 288], "masks": 70596, "status": "checking"}
+{"n": 81, "removed": [9, 86, 160], "cap": 6000, "probes": 284, "positive_intervals": 142, "all_speeds": true, "certified_or_imposed_caps": [116, 303, 288], "masks": 70596, "tested": 5, "status": "excluded"}
+peak_bytes 395771904

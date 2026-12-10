@@ -1,0 +1,12 @@
+kanako_before {"available": 14989111296, "swap_free": 266240, "memory_stall_10s": 0.0, "disk_free": 3106668036096}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"n": 65, "mix": "0", "width": "1/1000", "template_slack": "0", "radius": "10000/660001", "template_edges": 2427, "statuses": {"sat": 0, "unsat": 148, "unknown": 0}, "certificate": null}
+{"n": 65, "mix": "1/2", "width": "1/400", "template_slack": "0", "radius": "10000/660001", "template_edges": 2431, "statuses": {"sat": 0, "unsat": 32, "unknown": 0}, "certificate": null}
+{"n": 65, "mix": "0", "width": "1/400", "template_slack": "1/400", "radius": "10000/660001", "template_edges": 2426, "statuses": {"sat": 0, "unsat": 32, "unknown": 0}, "certificate": null}
+{"n": 67, "mix": "1", "width": "1/1000", "template_slack": "0", "radius": "10000/680001", "template_edges": 2596, "statuses": {"sat": 0, "unsat": 146, "unknown": 0}, "certificate": null}
+{"n": 67, "mix": "1/2", "width": "1/400", "template_slack": "0", "radius": "10000/680001", "template_edges": 2592, "statuses": {"sat": 0, "unsat": 32, "unknown": 0}, "certificate": null}
+{"n": 67, "mix": "1", "width": "1/400", "template_slack": "1/400", "radius": "10000/680001", "template_edges": 2596, "statuses": {"sat": 0, "unsat": 32, "unknown": 0}, "certificate": null}
+{"n": 58, "mix": "0", "width": "1/1000", "template_slack": "0", "radius": "10000/590001", "template_edges": 1886, "statuses": {"sat": 0, "unsat": 155, "unknown": 0}, "certificate": null}
+{"n": 58, "mix": "1/2", "width": "1/400", "template_slack": "0", "radius": "10000/590001", "template_edges": 1888, "statuses": {"sat": 0, "unsat": 32, "unknown": 0}, "certificate": null}
+{"n": 58, "mix": "0", "width": "1/400", "template_slack": "1/400", "radius": "10000/590001", "template_edges": 1886, "statuses": {"sat": 0, "unsat": 32, "unknown": 0}, "certificate": null}
+peak_bytes 97939456

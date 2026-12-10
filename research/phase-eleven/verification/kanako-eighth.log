@@ -1,0 +1,8 @@
+kanako_before {"available": 18442100736, "swap_free": 266240, "memory_stall_10s": 0.0, "disk_free": 3110719811584}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Wed Dec  9 03:13:20 PM UTC 2026
+{"n": 94, "radius": "1/95", "strict": false, "template_radius": "1/95", "verified_closed_cover": true}
+{"n": 62, "radius": "1/63", "strict": false, "template_radius": "1/63", "verified_closed_cover": true}
+{"n": 81, "radius": "1/82", "strict": false, "template_radius": "1/82", "verified_closed_cover": true}
+Wed Dec  9 03:13:26 PM UTC 2026
+peak_bytes 22278144

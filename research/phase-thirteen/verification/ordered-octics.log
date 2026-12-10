@@ -1,0 +1,13 @@
+kanako_before {"available": 15015534592, "swap_free": 6385664, "memory_stall_10s": 0.0, "disk_free": 3110216892416}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"probes": ["29/10", "193/50", "303/50", "12", "33", "174"], "segments": 20, "analytic_from_cutoff": 128, "top_ratio_upper": 0.060938030474868524, "extreme_probe_lower": 2410.080792929752}
+FINITE_THROUGH_CUTOFF 15 rows 110
+FINITE_THROUGH_CUTOFF 31 rows 486
+FINITE_THROUGH_CUTOFF 47 rows 1118
+FINITE_THROUGH_CUTOFF 63 rows 2006
+FINITE_THROUGH_CUTOFF 79 rows 3150
+FINITE_THROUGH_CUTOFF 95 rows 4550
+FINITE_THROUGH_CUTOFF 111 rows 6206
+FINITE_THROUGH_CUTOFF 127 rows 8118
+{"finite_rows": 8118, "maximum_rank": 1142, "simple_negative_zeros_per_row": 8}
+peak_bytes 93065216

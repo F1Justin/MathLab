@@ -1,0 +1,17 @@
+{
+  "base_commit": "bec8d19a26beec861a52a7a86ad6c521d55bfae8",
+  "new_reviewed_records": 10,
+  "source_statement_texts": 10,
+  "identical_old_statement_texts": 0,
+  "checked_relative_links": 44,
+  "previous_phase_files_unchanged": true,
+  "schubert_new_second_heights": [
+    65,
+    80
+  ],
+  "ordered_integer_rows": 4550,
+  "cayley_binary_quartic_normal_forms": 487403,
+  "runner_exact_deletion_pairs": 6418,
+  "runner_capped_cases": 1505,
+  "runner_capped_round_limits": 1
+}

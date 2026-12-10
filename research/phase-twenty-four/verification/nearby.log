@@ -1,0 +1,79 @@
+kanako_before {"available": 15573151744, "swap_free": 286720, "memory_stall_10s": 0.0, "disk_free": 3106664202240}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"event": "begin", "n": 65, "extra_speed": 132, "ordinary_width": "1/350", "radius": "10000/660001"}
+MODEL 0 0.0009705339177957875 250 0
+MODEL 1 0.00038953816880145126 202 40
+MODEL 2 4.972309909244603e-05 126 80
+MODEL 3 2.4461176933584786e-05 44 120
+MODEL 4 1.532834838404254e-05 19 160
+UNSAT round=7 
+{"n": 65, "extra_speed": 132, "result": "UNSAT", "rounds": 7, "rules": 1237}
+{"event": "begin", "n": 65, "extra_speed": 96, "ordinary_width": "1/350", "radius": "10000/660001"}
+MODEL 0 0.0007660746818410027 256 0
+MODEL 2 0.0004508542373039084 145 80
+UNSAT round=3 
+{"n": 65, "extra_speed": 96, "result": "UNSAT", "rounds": 3, "rules": 1009}
+{"event": "begin", "n": 65, "extra_speed": 32, "ordinary_width": "1/350", "radius": "10000/660001"}
+MODEL 0 0.000739626888254021 259 0
+MODEL 1 0.00038023144804814456 214 40
+MODEL 2 4.972309909244603e-05 120 80
+UNSAT round=3 
+{"n": 65, "extra_speed": 32, "result": "UNSAT", "rounds": 3, "rules": 1009}
+{"event": "begin", "n": 65, "extra_speed": 1, "ordinary_width": "1/350", "radius": "10000/660001"}
+MODEL 0 0.0010489514021326852 251 0
+MODEL 1 0.0010366041091282945 199 40
+UNSAT round=2 
+{"n": 65, "extra_speed": 1, "result": "UNSAT", "rounds": 2, "rules": 929}
+{"event": "begin", "n": 65, "extra_speed": 138, "ordinary_width": "1/350", "radius": "10000/660001"}
+MODEL 0 0.0010489514021326852 256 0
+MODEL 1 0.0010366041091282945 180 40
+UNSAT round=2 
+{"n": 65, "extra_speed": 138, "result": "UNSAT", "rounds": 2, "rules": 929}
+{"event": "begin", "n": 65, "extra_speed": 264, "ordinary_width": "1/350", "radius": "10000/660001"}
+MODEL 0 0.0009669467374526723 258 0
+MODEL 1 0.0003401636551689737 193 40
+MODEL 2 0.00017484813163153045 131 80
+MODEL 3 2.303309990924848e-05 36 120
+UNSAT round=6 
+{"n": 65, "extra_speed": 264, "result": "UNSAT", "rounds": 6, "rules": 1215}
+{"event": "begin", "n": 67, "extra_speed": 136, "ordinary_width": "1/350", "radius": "10000/680001"}
+MODEL 0 0.0007302392779898677 347 0
+MODEL 1 0.00021951240765295625 253 40
+MODEL 2 8.868121615241975e-05 147 80
+MODEL 4 4.68394757895122e-05 103 160
+UNSAT round=7 
+{"n": 67, "extra_speed": 136, "result": "UNSAT", "rounds": 7, "rules": 1329}
+{"event": "begin", "n": 67, "extra_speed": 96, "ordinary_width": "1/350", "radius": "10000/680001"}
+MODEL 0 0.0007302392779898677 344 0
+MODEL 1 0.00035555096486688663 259 40
+UNSAT round=2 
+{"n": 67, "extra_speed": 96, "result": "UNSAT", "rounds": 2, "rules": 929}
+{"event": "begin", "n": 67, "extra_speed": 1, "ordinary_width": "1/350", "radius": "10000/680001"}
+MODEL 0 0.0007302392779898677 343 0
+MODEL 1 0.00021951240765295625 244 40
+UNSAT round=2 
+{"n": 67, "extra_speed": 1, "result": "UNSAT", "rounds": 2, "rules": 929}
+{"event": "begin", "n": 67, "extra_speed": 272, "ordinary_width": "1/350", "radius": "10000/680001"}
+MODEL 0 0.0008635726512268892 349 0
+MODEL 1 0.00035555096486688663 268 40
+MODEL 2 0.00014897232790017138 136 80
+MODEL 3 5.116706780339444e-05 91 120
+UNSAT round=5 
+{"n": 67, "extra_speed": 272, "result": "UNSAT", "rounds": 5, "rules": 1169}
+{"event": "begin", "n": 58, "extra_speed": 118, "ordinary_width": "1/350", "radius": "10000/590001"}
+MODEL 0 0.0006057622330739474 154 0
+UNSAT round=1 
+{"n": 58, "extra_speed": 118, "result": "UNSAT", "rounds": 1, "rules": 849}
+{"event": "begin", "n": 58, "extra_speed": 128, "ordinary_width": "1/350", "radius": "10000/590001"}
+MODEL 0 0.0004535607449876327 137 0
+UNSAT round=2 
+{"n": 58, "extra_speed": 128, "result": "UNSAT", "rounds": 2, "rules": 929}
+{"event": "begin", "n": 58, "extra_speed": 96, "ordinary_width": "1/350", "radius": "10000/590001"}
+MODEL 0 0.0003652840584509432 165 0
+UNSAT round=2 
+{"n": 58, "extra_speed": 96, "result": "UNSAT", "rounds": 2, "rules": 929}
+{"event": "begin", "n": 58, "extra_speed": 1, "ordinary_width": "1/350", "radius": "10000/590001"}
+MODEL 0 0.0006057622330739474 153 0
+UNSAT round=1 
+{"n": 58, "extra_speed": 1, "result": "UNSAT", "rounds": 1, "rules": 849}
+peak_bytes 53235712

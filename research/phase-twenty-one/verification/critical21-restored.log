@@ -1,0 +1,114 @@
+kanako_before {"available": 16078086144, "swap_free": 77824, "memory_stall_10s": 0.0, "disk_free": 3107224948736}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+99f7f13c054edd5a79d29bd2735ec132334196b4074e4b73ffed6a3a3510c419  research/phase-twenty-one/runner/critical-boxes.py
+{"event": "start", "n": 58, "retained_speed": 118, "multiple_phase": "-1/118", "even_halfwidth": "0", "deletion_patterns": 455126, "odd_speed_work_cap": 4000}
+{"event": "excluded", "n": 58, "multiple_phase": "-1/118", "even_halfwidth": "0", "candidate_boxes": 0, "visited": 1, "pruned": 1, "resolved_rosters": 455126}
+extra_multiple_negative_exit n=58 status=0
+{"event": "start", "n": 60, "retained_speed": 122, "multiple_phase": "-1/122", "even_halfwidth": "0", "deletion_patterns": 521855, "odd_speed_work_cap": 4000}
+{"event": "excluded", "n": 60, "multiple_phase": "-1/122", "even_halfwidth": "0", "candidate_boxes": 0, "visited": 1, "pruned": 1, "resolved_rosters": 521855}
+extra_multiple_negative_exit n=60 status=0
+z3 4.15.4
+MODEL 0 0.0002679725653547831 88 0
+UNSAT round=2 
+{"n": 58, "index": 0, "removed_even": [8, 32, 96, 116], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 2, "radius": "13124812767879968436265472023799/774363953304918137739662849404200", "rule_checks": 801}
+MODEL 0 0.0004060734463276836 159 0
+UNSAT round=2 
+{"n": 58, "index": 1, "removed_even": [8, 32, 96, 116], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 2, "radius": "13124812767879968436265472023799/774363953304918137739662849404200", "rule_checks": 801}
+MODEL 0 0.0002679725653547831 97 0
+UNSAT round=2 
+{"n": 58, "index": 2, "removed_even": [8, 32, 96, 112], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 2, "radius": "13123263686058554538882739903799/774272557477454717794081654324200", "rule_checks": 801}
+MODEL 0 0.0004060734463276836 175 0
+UNSAT round=2 
+{"n": 58, "index": 3, "removed_even": [8, 32, 96, 112], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 2, "radius": "13123263686058554538882739903799/774272557477454717794081654324200", "rule_checks": 801}
+MODEL 0 0.0002679725653547831 96 0
+UNSAT round=2 
+{"n": 58, "index": 4, "removed_even": [8, 32, 96, 114], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 2, "radius": "13124051815406291434042375543799/774319057108971194608500157084200", "rule_checks": 801}
+MODEL 0 0.0004060734463276836 174 0
+UNSAT round=2 
+{"n": 58, "index": 5, "removed_even": [8, 32, 96, 114], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 2, "radius": "13124051815406291434042375543799/774319057108971194608500157084200", "rule_checks": 801}
+MODEL 0 0.0002679725653547831 93 0
+UNSAT round=1 
+{"n": 58, "index": 6, "removed_even": [8, 32, 96, 108], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 1, "radius": "13121599857435554426879064663799/774174391588697711185864815164200", "rule_checks": 721}
+MODEL 0 0.0004060734463276836 175 0
+UNSAT round=2 
+{"n": 58, "index": 7, "removed_even": [8, 32, 96, 108], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 2, "radius": "13121599857435554426879064663799/774174391588697711185864815164200", "rule_checks": 801}
+MODEL 0 0.0002679725653547831 122 0
+UNSAT round=2 
+{"n": 58, "index": 8, "removed_even": [8, 32, 112, 116], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 2, "radius": "13132299996683468940282010603799/774805699804324667476638625624200", "rule_checks": 801}
+MODEL 0 0.0004060734463276836 185 0
+UNSAT round=2 
+{"n": 58, "index": 9, "removed_even": [8, 32, 96, 110], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 2, "radius": "1670129605131502967372284377719/98537646702758675074964778285480", "rule_checks": 801}
+MODEL 0 0.0002679725653547831 118 0
+UNSAT round=1 
+{"n": 58, "index": 10, "removed_even": [8, 32, 108, 116], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 1, "radius": "13130636168060468828278335363799/774707533915567660868421786464200", "rule_checks": 721}
+MODEL 0 0.0002679725653547831 119 0
+UNSAT round=2 
+{"n": 58, "index": 11, "removed_even": [8, 32, 114, 116], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 2, "radius": "13133088126031205835441646243799/774852199435841144291057128384200", "rule_checks": 801}
+MODEL 0 0.0004060734463276836 179 0
+UNSAT round=1 
+{"n": 58, "index": 12, "removed_even": [8, 32, 96, 100], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 1, "radius": "13117872881320034175990832126199/773954499997882016383459095445800", "rule_checks": 721}
+MODEL 0 0.0004060734463276836 182 0
+UNSAT round=1 
+{"n": 58, "index": 13, "removed_even": [8, 32, 96, 104], "odd": [3, 9], "even_halfwidth": "1/295", "status": "UNSAT", "rounds": 1, "radius": "13119808041995400460105875943799/774068674477728627146246680684200", "rule_checks": 721}
+MODEL 0 0.0002679725653547831 129 0
+UNSAT round=1 
+{"n": 58, "index": 14, "removed_even": [8, 32, 108, 112], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 1, "radius": "13129087086239054930895603243799/774616138088104240922840591384200", "rule_checks": 721}
+MODEL 0 0.0002679725653547831 135 0
+UNSAT round=1 
+{"n": 58, "index": 15, "removed_even": [8, 48, 108, 112], "odd": [3, 9], "even_halfwidth": "1/590", "status": "UNSAT", "rounds": 1, "radius": "13181497687863558459011373303799/777708363583949949081671024924200", "rule_checks": 721}
+critical_box_exit n=58 status=0
+MODEL 0 0.0002691648750335931 56 0
+MODEL 1 0.00023747560228478768 37 40
+UNSAT round=2 
+{"n": 60, "index": 0, "removed_even": [8, 32, 96, 120], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 2, "radius": "893677859775406909494161640996359/54514349446299821479143860100777960", "rule_checks": 795}
+MODEL 0 0.0007940573770491803 181 0
+MODEL 1 0.0004610655737704918 95 40
+UNSAT round=2 
+{"n": 60, "index": 1, "removed_even": [8, 32, 96, 120], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 2, "radius": "893677859775406909494161640996359/54514349446299821479143860100777960", "rule_checks": 801}
+MODEL 0 0.0002691648750335931 84 0
+UNSAT round=1 
+{"n": 60, "index": 2, "removed_even": [8, 32, 96, 116], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 1, "radius": "893580044177340563348396735469959/54508382694817774364252200863667560", "rule_checks": 721}
+MODEL 0 0.0007940573770491803 177 0
+MODEL 1 0.00045476686374630473 124 40
+UNSAT round=2 
+{"n": 60, "index": 3, "removed_even": [8, 32, 96, 116], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 2, "radius": "893580044177340563348396735469959/54508382694817774364252200863667560", "rule_checks": 801}
+MODEL 0 0.0002691648750335931 102 0
+UNSAT round=1 
+{"n": 60, "index": 4, "removed_even": [8, 32, 116, 120], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 1, "radius": "894289207263321572905192300536359/54551641643062615947216730332717960", "rule_checks": 721}
+MODEL 0 0.0002691648750335931 82 0
+UNSAT round=1 
+{"n": 60, "index": 5, "removed_even": [8, 32, 96, 112], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 1, "radius": "893475241750840906763648622405959/54501989746801295312582565966763560", "rule_checks": 721}
+MODEL 0 0.0007940573770491803 200 0
+MODEL 1 0.00045476686374630473 123 40
+UNSAT round=2 
+{"n": 60, "index": 6, "removed_even": [8, 32, 96, 112], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 2, "radius": "893475241750840906763648622405959/54501989746801295312582565966763560", "rule_checks": 801}
+MODEL 0 0.0004610655737704918 197 0
+UNSAT round=1 
+{"n": 60, "index": 7, "removed_even": [8, 32, 96, 108], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 1, "radius": "893362676181637571913363612077959/54495123247079891886715180336755560", "rule_checks": 721}
+MODEL 0 0.0002691648750335931 107 0
+UNSAT round=2 
+{"n": 60, "index": 8, "removed_even": [8, 32, 96, 118], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 2, "radius": "13605969086145464881814610021479/829964114254873357790691211310280", "rule_checks": 801}
+MODEL 0 0.0007940573770491803 204 0
+MODEL 1 0.0004879000780640125 127 40
+UNSAT round=2 
+{"n": 60, "index": 9, "removed_even": [8, 32, 96, 118], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 2, "radius": "13605969086145464881814610021479/829964114254873357790691211310280", "rule_checks": 801}
+MODEL 0 0.0002691648750335931 100 0
+UNSAT round=1 
+{"n": 60, "index": 10, "removed_even": [8, 32, 112, 120], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 1, "radius": "894184404836821916320444187472359/54545248695046136895547095435813960", "rule_checks": 721}
+UNSAT round=0 
+{"n": 60, "index": 11, "removed_even": [8, 32, 36, 60], "odd": [3, 9], "even_halfwidth": "1/122", "status": "UNSAT", "rounds": 0, "radius": "176986303009661558325403267702151/10796164483589355057849599329831272", "rule_checks": 641}
+MODEL 0 0.0007940573770491803 189 0
+UNSAT round=1 
+{"n": 60, "index": 12, "removed_even": [8, 32, 96, 114], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 1, "radius": "893528562283621433797994153613959/54505242299300907461677643370451560", "rule_checks": 721}
+MODEL 0 0.0002691648750335931 123 0
+UNSAT round=2 
+{"n": 60, "index": 13, "removed_even": [8, 32, 118, 120], "odd": [3, 9], "even_halfwidth": "1/610", "status": "UNSAT", "rounds": 2, "radius": "13616766455739545176704057004679/830622753800112255778947477285480", "rule_checks": 801}
+MODEL 0 0.0007940573770491803 196 0
+UNSAT round=1 
+{"n": 60, "index": 14, "removed_even": [8, 32, 96, 104], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 1, "radius": "893241451722495518997672062493959/54487728555072226658857995812131560", "rule_checks": 721}
+MODEL 0 0.0007940573770491803 219 0
+MODEL 1 0.00045476686374630473 155 40
+UNSAT round=2 
+{"n": 60, "index": 15, "removed_even": [8, 32, 96, 110], "odd": [3, 9], "even_halfwidth": "1/305", "status": "UNSAT", "rounds": 2, "radius": "893419982289595633291690526426759/54498618919665333630793122112032360", "rule_checks": 801}
+critical_box_exit n=60 status=0
+peak_bytes 74190848

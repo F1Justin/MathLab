@@ -1,0 +1,8 @@
+kanako_before {"available": 16916840448, "swap_free": 69632, "memory_stall_10s": 0.0, "disk_free": 3108970582016}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+MODEL 0 0.00045157461715730003 185 0
+MODEL 1 0.0003023782564344005 181 40
+MODEL 2 0.0002446492332767589 129 80
+UNSAT round=3 
+{"radius": "1/59", "width": "1/500", "free_speeds": [5, 25], "status": "UNSAT", "rounds": 3, "checks": 1265}
+peak_bytes 72638464

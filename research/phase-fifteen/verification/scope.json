@@ -1,0 +1,153 @@
+{
+  "base_commit": "bec8d19a26beec861a52a7a86ad6c521d55bfae8",
+  "reviewed_results": 9,
+  "indexed_source_statements": 8,
+  "existing_identical_source_statements": 0,
+  "validated_relative_links": 35,
+  "validated_relative_anchors": 11,
+  "schubert": {
+    "adjacent_rank_floor": "C K^2 with absolute existential C",
+    "all_rank_real_rootedness_maximum_certified_second_height": 86,
+    "new_finite_and_infinite_rank_rows": [
+      {
+        "second_height": 81,
+        "infinite_rank_floor": 162
+      },
+      {
+        "second_height": 82,
+        "infinite_rank_floor": 164
+      },
+      {
+        "second_height": 83,
+        "infinite_rank_floor": 166
+      },
+      {
+        "second_height": 84,
+        "infinite_rank_floor": 168
+      },
+      {
+        "second_height": 85,
+        "infinite_rank_floor": 170
+      },
+      {
+        "second_height": 86,
+        "infinite_rank_floor": 172
+      }
+    ]
+  },
+  "runner": {
+    "strict_new_sizes": [],
+    "affine_deletion_coverage": [
+      {
+        "found": false,
+        "n": 58,
+        "radius": "1/59",
+        "cores": 1711,
+        "speed_cases": 81014,
+        "largest_cap": 340
+      },
+      {
+        "found": false,
+        "n": 59,
+        "radius": "1/60",
+        "cores": 1770,
+        "speed_cases": 83908,
+        "largest_cap": 330
+      },
+      {
+        "found": false,
+        "n": 60,
+        "radius": "1/61",
+        "cores": 1830,
+        "speed_cases": 91099,
+        "largest_cap": 353
+      },
+      {
+        "found": false,
+        "n": 61,
+        "radius": "1/62",
+        "cores": 1891,
+        "speed_cases": 95511,
+        "largest_cap": 742
+      }
+    ],
+    "affected_public_phase_boxes": [
+      {
+        "source": "cover_n083.json",
+        "gaps": 12,
+        "speed_cap": 101958,
+        "trials": 101875
+      },
+      {
+        "source": "cover_n083_w0.json",
+        "gaps": 16,
+        "speed_cap": 101958,
+        "trials": 101875
+      }
+    ],
+    "exact_contact_certificates": [
+      {
+        "case": "84-main",
+        "radius": "3/254",
+        "exposed_contacts": 3
+      },
+      {
+        "case": "84-w0",
+        "radius": "3/254",
+        "exposed_contacts": 3
+      },
+      {
+        "case": "85-main",
+        "radius": "3/254",
+        "exposed_contacts": 3
+      },
+      {
+        "case": "86-main",
+        "radius": "1/86",
+        "exposed_contacts": 3
+      }
+    ],
+    "public_additive_scout_count": 6
+  },
+  "cayley": {
+    "field_size_floor": 4096,
+    "characteristic_strictly_greater_than": 5,
+    "spanning_quintic_difference_form_bound": 5,
+    "quadratic_rank_bound_with_zero_free_pencil_member": 4,
+    "mixed_cubic_gradient_sample_fields": [
+      7,
+      11,
+      13
+    ],
+    "local_proof_status": "analytic; no outside review recorded"
+  },
+  "history_inventory": {
+    "repositories": {
+      "mathlab": {
+        "commits": 253,
+        "trees": 253,
+        "file_versions": 2359,
+        "commits_outside_refs_and_reflogs": []
+      }
+    },
+    "file_versions": 2359,
+    "statement_texts": 2489,
+    "statement_texts_absent_from_checkout": 114
+  },
+  "model_response_inventory": {
+    "runs": 87,
+    "response_status_counts": {
+      "completed": 78,
+      "incomplete": 5,
+      "failed": 4
+    },
+    "answer_copy_counts": {
+      "matches": 83,
+      "no-visible-answer": 4
+    },
+    "visible_outputs": 82,
+    "identical_visible_outputs": 0,
+    "statement_candidates": 35,
+    "candidate_texts_repeated_across_runs": 0
+  }
+}
