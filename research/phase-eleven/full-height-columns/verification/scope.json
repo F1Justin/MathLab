@@ -258,7 +258,8 @@
     "research/phase-eleven/full-height-columns/../../phase-ten/schubert/many-flags.md": "afc5cf417a6be5d69576ec2b74e25dd2dc8ae9c74961f5d04010de897d75c99c",
     "research/phase-eleven/full-height-columns/schubert/eventual-uniform-row-interlacing.md": "7c5bebb0d90b965d2023c51644f37ea21412a1391bdfb2f07c5368acfa4315ca",
     "research/phase-eleven/full-height-columns/schubert/row-difference-root-order.md": "16d77d466977da2514ef6b0d0785f45bb9c2e29e0f27bbaadc6bc83f4b77396a",
-    "research/phase-eleven/full-height-columns/schubert/all-ranks-rectangle-interlacing.md": "c987199a93aea9744d9bd8bde773ff6bacf1d71d7ea65d9dc4754ed65ebb4b23"
+    "research/phase-eleven/full-height-columns/schubert/all-ranks-rectangle-interlacing.md": "c987199a93aea9744d9bd8bde773ff6bacf1d71d7ea65d9dc4754ed65ebb4b23",
+    "research/phase-eleven/full-height-columns/schubert/all-ranks-arbitrary-row.md": "b629a75f7d2a8da2867c5ad438f77aea8cb7905b3e6937ecbc91f2b5b61f4e92"
   },
   "subsequent_scope": [
     {
@@ -449,6 +450,11 @@
       "base_commit": "aff76caf133340b2866099a63e402c15c27e455b",
       "decision": "独立核对全秩证明的公式和小秩边界。",
       "proof_status": "用整数路径计数核对同时降阶、互补公式及两种严格交错，补明秩二的直接证明。"
+    },
+    {
+      "base_commit": "94d92bab1b60872f27f22cd6a9a47cf0e9f9d2aa",
+      "decision": "确定连续参数的根序范围及两次追加后的行差公式。",
+      "proof_status": "Laguerre 连续斜率比较和末两步分解，未断言第二次追加的一般交错。"
     }
   ]
 }

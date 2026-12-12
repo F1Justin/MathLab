@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 898 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 899 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7603,3 +7603,13 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 在旧度和大分量归约后，以双底色库和平均阻断数无遗漏分枝，所得 73 个例外组由完整五染逐边补证。
 
 [原文](../phase-eleven/unit-distance/planar-six-point-closure.md)
+
+## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-TWO-TERMINAL-ORDER
+
+对 N≥2 与实数 c>N−1，分量 C(c,m+1)E_N−F_{N,m+1} 的各根随 m 严格右移至空板根，非末项也随 c 严格右移。参数边界锐利。
+
+连续改变 Laguerre 增量的斜率，在其各根判号。取 c=N 后按最后两个正内部时刻分解行差。
+
+[原文](../phase-eleven/full-height-columns/schubert/two-terminal-root-order.md)
