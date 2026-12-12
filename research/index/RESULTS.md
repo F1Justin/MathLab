@@ -7373,3 +7373,51 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 证明旧行和行差的 Jacobi 降阶具有完全相同的权变换，用正特征向量将目标权提升至任意大秩，再保持严格交错逐级下降。
 
 [原文](../phase-eleven/full-height-columns/schubert/all-ranks-rectangle-interlacing.md)
+
+### ML-GAMMA-PHASE-PHYSICAL-MASS
+
+先取行极限，再令 \(\rho=\log(1+\kappa)\sim c\sqrt j\)，相位 \(2\pi j/\rho\) 模 \(2\pi\) 收敛。非实根比例上下极限一致，等于极限测度的非实质量，所有相位均有有限分段求和公式。
+
+在各主导区间计算调和函数法向跳跃，再用实际共轭奇点的相角变化数出实根。
+
+[原文](../phase-eleven/partition-zeros/ordered/phase-mass.md) · [核验](../phase-eleven/partition-zeros/verification/phase-mass.log)
+
+### ML-GAMMA-PHASE-REAL-GAPS
+
+在同一对数尺度下，极限测度限制到实轴后的支撑只有一段或两段。两段恰在相位分数的既约分母为偶数且大于二，并满足定理 2 的严格代价界时出现。
+
+固定半径下相位优势除以角度平方严格递减。只有反相分支能产生内部缺口。
+
+[原文](../phase-eleven/partition-zeros/ordered/phase-mass.md) · [核验](../phase-eleven/partition-zeros/verification/phase-mass.log)
+
+### ML-GAMMA-PHASE-SQUARE-ROOT-OPENING
+
+固定非零绝对相位 \(\beta\)，设 \(\nu-\sin\nu=\beta,\ \epsilon=1-\cos\nu-2\pi^2/c^2\downarrow0\)。非实比例为 \(\sqrt{6\epsilon}/\pi-(3/2\pi)\cot(\nu/2)\epsilon+O_\beta(\epsilon^{3/2})\)。
+
+排除成本更高的分支，分别反演折点左右的两个切换半径。
+
+[原文](../phase-eleven/partition-zeros/ordered/phase-mass.md) · [核验](../phase-eleven/partition-zeros/verification/phase-mass.log)
+
+### ML-GAMMA-PHASE-ODD-DENOMINATOR
+
+有限代价相图的实质量随正代价和相位联合连续。令代价趋零，固定相位的极限仅在奇分母有理数 \(p/Q\) 处非零，值为 \(1/Q\)。在角误差与代价平方根同阶时由定理 4 的单变量极值积分给出过渡。
+
+在各半径上沿余数类逼近最优角，以可积的相角偏导控制积分。
+
+[原文](../phase-eleven/partition-zeros/ordered/phase-mass.md) · [核验](../phase-eleven/partition-zeros/verification/phase-mass.log)
+
+### ML-GAMMA-SUPERCRITICAL-ACTUAL-FRACTION
+
+先取行极限，再令 \(\sqrt j=o(\rho),\ \rho=o(j)\)。若 \(2\pi j/\rho\) 的极限角为无理或偶分母相位，实根比例趋零。奇分母 \(Q\) 时由角误差除以 \(\pi\sqrt{2j}/\rho\) 的极限给出 \(\mathcal P_Q(\alpha)\)，含零偏移 \(1/Q\) 与无限偏移零。
+
+按余数类连续插值，排除相邻格点在实区间上持续并列。分段计数真实零点后用弱收敛给上界。
+
+[原文](../phase-eleven/partition-zeros/ordered/fast-shape.md) · [核验](../phase-eleven/partition-zeros/verification/phase-mass.log)
+
+### ML-GAMMA-SUPERCRITICAL-COMPLEX-LAW
+
+同一尺度上，无理极限相位给出旋转不变势 \(W(|a|)\)。有理相位的复零点测度收敛当且仅当缩放后的绝对角误差在扩展非负轴收敛。有限非零偏移的极限由正面密度和等重射线组成，零偏移仅余射线部分。
+
+证明复势的局部一致极限，在光滑区域微分最优值，在角平分线上计算法向跳跃，以不同势的有界调和差区分子列。
+
+[原文](../phase-eleven/partition-zeros/ordered/fast-shape.md) · [核验](../phase-eleven/partition-zeros/verification/phase-mass.log)
