@@ -1,0 +1,21 @@
+MainPID=0
+LoadState=not-found
+ActiveState=inactive
+kanako_before {"available": 12557942784, "swap_free": 139264, "memory_stall_10s": 0.0, "disk_free": 3078410002432}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+8ba778d5239873b45f0aa1c8bdbc9425dee7995429a901f2401c7dc6f6a3dc39  tight_suffix_moments.txt
+0a480d65a4f78f23090e1023b71b2b868e34a1a9516c892dca63f894b7cd274f  verify_no45_without_modulus_seven.py
+missing effective 9, short: 280239/10^6 at (4, 2, 3), reserve above 427218/10^6
+missing effective 9, long: 278487/10^6 at (4, 2, 3), reserve above 427218/10^6
+missing effective 9, both: 233495/10^6 at (4, 2, 3), reserve above 427218/10^6
+missing effective 27, short: 296144/10^6 at (4, 2, 3), reserve above 353713/10^6
+missing effective 27, long: 267443/10^6 at (4, 2, 3), reserve above 353713/10^6
+missing effective 27, both: 250041/10^6 at (4, 2, 3), reserve above 353713/10^6
+9 and 27 split, short: 293115/10^6 at (5, 1, 3), reserve above 338451/10^6
+9 and 27 split, long: 267741/10^6 at (5, 1, 3), reserve above 338451/10^6
+9 and 27 split, both: 246415/10^6 at (4, 2, 3), reserve above 338451/10^6
+9 and 27 in the same branch, short: 308265/10^6 at (5, 1, 3), reserve above 308794/10^6
+9 and 27 in the same branch, long: 276091/10^6 at (5, 1, 3), reserve above 308794/10^6
+9 and 27 in the same branch, both: 260180/10^6 at (5, 1, 3), reserve above 308794/10^6
+no45 missing modulus 7 exit=0
+peak_bytes 15523840

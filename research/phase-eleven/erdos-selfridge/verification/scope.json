@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "ff9c4af794e360c78a2ec99e03797bd0682c0db909071886118d9a67a713e05c",
+    "research/phase-eleven/erdos-selfridge/README.md": "b21fefa5167d2ead5eaf3bb58d9b74b6615580e18dc4015fbd3d5874a0ec85bb",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -663,6 +663,11 @@
       "claim": "All three deep-seven moduli are forced and their quinary positions, two distinct pure exclusions, and five indispensable modulus classes are determined when effective 243 is absent.",
       "verification": "Separate forbidden position replay exhausts 32,896 representatives for each of the five remaining group types. A conservative relabelling handles a putative conflict of modulus 175 with modulus 75.",
       "status": "proved"
+    },
+    {
+      "base_commit": "c9a290cd8d0d17ca103a816e62193540e5c42b52",
+      "decision": "无 45 倍模数且缺字面模数 7 时排除至多九组。",
+      "proof_status": "七阶全帽段扣去 c/42，十二种条件的有理数上界均严格低于余量。"
     }
   ]
 }
