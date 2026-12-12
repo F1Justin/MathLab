@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "9b05dbd757487f81b4c0216b068b140f17cc35a628be553c0d52bf80a5e6c7a3",
+    "research/phase-eleven/erdos-selfridge/README.md": "dfc01ce7baf94526299dc71f2a3016fc0b8538b7c367785d0a65655d64815995",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -231,7 +231,8 @@
     "research/phase-eleven/erdos-selfridge/five-projected-fibres.md": "33e818de6a8ba5e75c77142f28b710bb4e85a167ffd102c593b81d0547a1a465",
     "research/phase-eleven/erdos-selfridge/prepare_projected_five.py": "272c6e1488c980896686c7d11f6206e5d76a8b8620c35fada6c3873c826c0cd9",
     "research/phase-eleven/erdos-selfridge/verify_projected_five.cpp": "39fb328465beaf77e134045a950607f2e3deec200cafbcea2b6ed2ba98b7985d",
-    "research/phase-eleven/erdos-selfridge/five-outside-prime.md": "37182e16102bd692051948fc7452a696fc489cb7695b1f10ffd51c8bb118659c"
+    "research/phase-eleven/erdos-selfridge/five-outside-prime.md": "37182e16102bd692051948fc7452a696fc489cb7695b1f10ffd51c8bb118659c",
+    "research/phase-eleven/erdos-selfridge/singleton-five.md": "86aa5d6aac8a514e01d5a287bddc556b79b6c8276c1ce787983290fa5186874a"
   },
   "subsequent_scope": [
     {
@@ -749,6 +750,11 @@
       "base_commit": "0f508ac1dc193f7026f67437dc3e3dc694de418d",
       "decision": "五外项取到现有下界时强制出现深层项。",
       "proof_status": "按三个首位之间的投影重合与余数互斥逐类作有理估计。"
+    },
+    {
+      "base_commit": "ac81df105403c1bd18b92c3bd1721fcc93933629",
+      "decision": "五倍模数无条件下界提升至十七。",
+      "proof_status": "完整四组枚举衔接素数幂余类核验，十六个残余分组按三进首位质量用有理界逐一排除。"
     }
   ]
 }

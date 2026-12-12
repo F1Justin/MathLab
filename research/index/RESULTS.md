@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 913 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 915 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7751,3 +7751,13 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 把首次延迟的奇异系数放回完整区段求和，利用前 j 个权重总和至多 2j。保留长段尾部，用阶乘界吸收前端漏项。
 
 [原文](../phase-eleven/partition-zeros/ordered/gamma-ten-thousand.md) · [核验](../phase-eleven/partition-zeros/verification/ten-thousand.log)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-FIVE-SEVENTEEN
+
+若有限组同余类覆盖整数且模数互异、全奇并大于一，则其中至少十七个模数被五整除。
+
+约数压缩和四组投影给出 12763 个候选。素数幂余类划分后仅余两型各八个分组，再分三进首位质量作有理数比较。
+
+[原文](../phase-eleven/erdos-selfridge/five-seventeen.md)

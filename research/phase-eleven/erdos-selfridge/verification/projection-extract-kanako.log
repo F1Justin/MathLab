@@ -1,0 +1,45 @@
+projection-extract.Da4d4t1P
+MainPID=0
+LoadState=not-found
+ActiveState=inactive
+kanako_before {"available": 12345729024, "swap_free": 122880, "memory_stall_10s": 0.0, "disk_free": 3077876436992}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+d316883e69569b19d7c8cf5ee309b693c1494da3382d56f5da81f0329495d3d9  verify_projection_residues.cpp
+09ea2cec15f917cca655985610a68684ee9478bd47f156b363c58e11c8e03a87  verify_mixed_fifteen.py
+0edf9fdcd7bb1abd2c9a84d04c1d1a23b8ef12eef4bd0e2fdef9e19603633d4f  extract_projection_blocks.py
+272c6e1488c980896686c7d11f6206e5d76a8b8620c35fada6c3873c826c0cd9  prepare_projected_five.py
+f53d292c550c6f53c30ecdef04dc4ae7c1a7751f6c537b42024a7cb697242194  full_suffix_moments.txt
+99e9e789d595d16b80a1663b483e6ffbc6134aafd0f1b49dba4899c9fad48ea4  extract.cpp
+2000000000 666666667 142857143
+1500000000 144984255 142857143
+1428571429 46842111 44733756
+1333333334 40454819 38016385
+1333333334 25981976 24254093
+1384615385 13505301 15615963
+1375000000 11426207 12810560
+1400000000 8051594 10344828
+1363636364 8051594 9426058
+1384615385 8051594 8019009
+1428571429 8051594 7466402
+1400000000 8051594 6976745
+1352941177 8051594 6168425
+1444444445 8051594 5840072
+1380952381 8051594 5606396
+size 16 nested threshold 261417073 pruned prefixes 103511 visited leaves 1547975 pair bound 500437 triple bound 316678 tested 7273865 emitted 12749 complete 1
+size 16 nested 5 threshold 261417073 pruned prefixes 0 visited leaves 23832 pair bound 180 triple bound 89 tested 0 emitted 0 complete 1
+size 16 nested 5 5 threshold 261417073 pruned prefixes 0 visited leaves 39 pair bound 0 triple bound 0 tested 0 emitted 0 complete 1
+size 16 nested 5 6 threshold 261417073 pruned prefixes 0 visited leaves 13 pair bound 0 triple bound 0 tested 0 emitted 0 complete 1
+size 16 nested 5 7 threshold 261417073 pruned prefixes 0 visited leaves 5 pair bound 0 triple bound 0 tested 0 emitted 0 complete 1
+size 16 nested 5 8 threshold 261417073 pruned prefixes 0 visited leaves 2 pair bound 0 triple bound 0 tested 0 emitted 0 complete 1
+size 16 nested 6 threshold 261417073 pruned prefixes 0 visited leaves 5891 pair bound 332 triple bound 267 tested 224 emitted 8 complete 1
+size 16 nested 6 6 threshold 261417073 pruned prefixes 0 visited leaves 5 pair bound 0 triple bound 0 tested 0 emitted 0 complete 1
+size 16 nested 6 7 threshold 261417073 pruned prefixes 0 visited leaves 2 pair bound 0 triple bound 0 tested 0 emitted 0 complete 1
+size 16 nested 7 threshold 261417073 pruned prefixes 0 visited leaves 1531 pair bound 61 triple bound 43 tested 2 emitted 0 complete 1
+size 16 nested 8 threshold 261417073 pruned prefixes 0 visited leaves 422 pair bound 46 triple bound 37 tested 8 emitted 6 complete 1
+size 16 nested 9 threshold 261417073 pruned prefixes 0 visited leaves 123 pair bound 12 triple bound 8 tested 0 emitted 0 complete 1
+size 16 nested 10 threshold 261417073 pruned prefixes 0 visited leaves 39 pair bound 1 triple bound 1 tested 0 emitted 0 complete 1
+ 12763 858709 candidates.txt
+b0dbb08f3131ab3ff35074475d477ed3bb9306b232ba13403ea838bdfc874b5c  candidates.txt
+71204 candidates.txt.gz
+size=16 enumeration exit=0
+peak_bytes 141635584

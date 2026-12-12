@@ -1,0 +1,47 @@
+MainPID=0
+LoadState=not-found
+ActiveState=inactive
+kanako_before {"available": 12459671552, "swap_free": 4096, "memory_stall_10s": 0.0, "disk_free": 3077884514304}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+d316883e69569b19d7c8cf5ee309b693c1494da3382d56f5da81f0329495d3d9  verify_projection_residues.cpp
+09ea2cec15f917cca655985610a68684ee9478bd47f156b363c58e11c8e03a87  verify_mixed_fifteen.py
+272c6e1488c980896686c7d11f6206e5d76a8b8620c35fada6c3873c826c0cd9  prepare_projected_five.py
+f53d292c550c6f53c30ecdef04dc4ae7c1a7751f6c537b42024a7cb697242194  full_suffix_moments.txt
+2000000000 666666667 142857143
+1500000000 144984255 142857143
+1428571429 46842111 44733756
+1333333334 40454819 38016385
+1333333334 25981976 24254093
+1384615385 13505301 15615963
+1375000000 11426207 12810560
+1400000000 8051594 10344828
+1363636364 8051594 9426058
+1384615385 8051594 8019009
+1428571429 8051594 7466402
+1400000000 8051594 6976745
+1352941177 8051594 6168425
+1444444445 8051594 5840072
+1380952381 8051594 5606396
+at 5000000 ideals, 0 tested, 0 before residue constraints, 0 after
+at 10000000 ideals, 0 tested, 0 before residue constraints, 0 after
+at 15000000 ideals, 0 tested, 0 before residue constraints, 0 after
+at 20000000 ideals, 0 tested, 0 before residue constraints, 0 after
+at 25000000 ideals, 0 tested, 0 before residue constraints, 0 after
+at 30000000 ideals, 0 tested, 0 before residue constraints, 0 after
+at 35000000 ideals, 0 tested, 0 before residue constraints, 0 after
+at 40000000 ideals, 0 tested, 0 before residue constraints, 0 after
+at 45000000 ideals, 0 tested, 0 before residue constraints, 0 after
+survives | 3 | 7 11 13 27 | 9 17 49 51 63 | 21 33 39 81 99
+survives | 3 | 11 13 21 27 | 9 17 49 51 63 | 7 33 39 81 99
+survives | 3 | 7 13 27 33 | 9 17 49 51 63 | 11 21 39 81 99
+survives | 3 | 13 21 27 33 | 9 17 49 51 63 | 7 11 39 81 99
+survives | 3 | 7 11 27 39 | 9 17 49 51 63 | 13 21 33 81 99
+survives | 3 | 11 21 27 39 | 9 17 49 51 63 | 7 13 33 81 99
+survives | 3 | 7 27 33 39 | 9 17 49 51 63 | 11 13 21 81 99
+survives | 3 | 21 27 33 39 | 9 17 49 51 63 | 7 11 13 81 99
+survives | 3 | 7 11 27 117 | 9 13 17 49 63 | 21 33 39 81 99
+survives | 3 | 7 11 27 117 | 9 17 39 49 63 | 13 21 33 81 99
+survives | 3 | 11 21 27 117 | 9 13 17 49 63 | 7 33 39 81 99
+survives | 3 | 11 21 27 117 | 9 17 39 49 63 | 7 13 33 81 99
+size 16 nested threshold 261417073 ideals 48647446 pair bound 377580 triple bound 231118 tested 3641137 initial 2743 remaining 12 complete 0
+peak_bytes 175480832

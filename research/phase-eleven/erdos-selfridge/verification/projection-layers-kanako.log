@@ -1,0 +1,44 @@
+projection-layers.3sB0cPul
+MainPID=0
+LoadState=not-found
+ActiveState=inactive
+kanako_before {"available": 13820960768, "swap_free": 184320, "memory_stall_10s": 0.0, "disk_free": 3077876088832}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+d316883e69569b19d7c8cf5ee309b693c1494da3382d56f5da81f0329495d3d9  verify_projection_residues.cpp
+4da7ce1247005d08b8a6faf30d92ac7a1001f434542f6db658be39a461a7458f  verify_projection_layers.py
+f371ee20993983af866be588903295b9ceb6b545f1a537512a36ff8ee22f6be7  projection_layers.inc
+8dcb41b168b5cd1fc4621f211aa3ad5fffd92c2abd354472698fd6b87f61089e  layers.cpp
+b0dbb08f3131ab3ff35074475d477ed3bb9306b232ba13403ea838bdfc874b5c  candidates.txt
+b70fa059617a629aebdbb122fba379b8edda09bc5b5fcdd5e84285f6c7d8e36f  price_projection_layers.py
+09ea2cec15f917cca655985610a68684ee9478bd47f156b363c58e11c8e03a87  verify_mixed_fifteen.py
+grid cost at 1 and 2 39034386429172119977428 439427955762870188913231 scale 1000000000000000000000000
+lower thresholds on grid costs 39 439 400
+survives | 3 | 7 11 27 117 | 9 13 17 49 63 | 21 33 39 81 99
+survives | 3 | 7 11 27 117 | 9 17 39 49 63 | 13 21 33 81 99
+survives | 3 | 11 21 27 117 | 9 13 17 49 63 | 7 33 39 81 99
+survives | 3 | 11 21 27 117 | 9 17 39 49 63 | 7 13 33 81 99
+survives | 3 | 7 27 33 117 | 9 13 17 49 63 | 11 21 39 81 99
+survives | 3 | 7 27 33 117 | 9 17 39 49 63 | 11 13 21 81 99
+survives | 3 | 21 27 33 117 | 9 13 17 49 63 | 7 11 39 81 99
+survives | 3 | 21 27 33 117 | 9 17 39 49 63 | 7 11 13 81 99
+survives | 3 | 7 13 27 99 | 9 11 17 49 63 | 21 33 39 81 189
+survives | 3 | 7 13 27 99 | 9 17 33 49 63 | 11 21 39 81 189
+survives | 3 | 13 21 27 99 | 9 11 17 49 63 | 7 33 39 81 189
+survives | 3 | 13 21 27 99 | 9 17 33 49 63 | 7 11 39 81 189
+all 12763 singleton 12272 before splitting 12763 tested buckets 643621 remaining 16
+mode=0 exit=1
+survives | 3 | 7 11 27 117 | 9 13 17 49 63 | 21 33 39 81 99
+survives | 3 | 7 11 27 117 | 9 17 39 49 63 | 13 21 33 81 99
+survives | 3 | 11 21 27 117 | 9 13 17 49 63 | 7 33 39 81 99
+survives | 3 | 11 21 27 117 | 9 17 39 49 63 | 7 13 33 81 99
+survives | 3 | 7 27 33 117 | 9 13 17 49 63 | 11 21 39 81 99
+survives | 3 | 7 27 33 117 | 9 17 39 49 63 | 11 13 21 81 99
+survives | 3 | 21 27 33 117 | 9 13 17 49 63 | 7 11 39 81 99
+survives | 3 | 21 27 33 117 | 9 17 39 49 63 | 7 11 13 81 99
+survives | 3 | 7 13 27 99 | 9 11 17 49 63 | 21 33 39 81 189
+survives | 3 | 7 13 27 99 | 9 17 33 49 63 | 11 21 39 81 189
+survives | 3 | 13 21 27 99 | 9 11 17 49 63 | 7 33 39 81 189
+survives | 3 | 13 21 27 99 | 9 17 33 49 63 | 7 11 39 81 189
+all 12763 singleton 12272 before splitting 10788 tested buckets 567087 remaining 16
+mode=1 exit=1
+peak_bytes 121462784

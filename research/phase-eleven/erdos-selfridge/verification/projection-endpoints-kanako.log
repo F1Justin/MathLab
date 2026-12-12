@@ -1,0 +1,39 @@
+projection-endpoints.zoGDV55x
+MainPID=0
+LoadState=not-found
+ActiveState=inactive
+kanako_before {"available": 11957813248, "swap_free": 344064, "memory_stall_10s": 0.0, "disk_free": 3077873483776}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+d316883e69569b19d7c8cf5ee309b693c1494da3382d56f5da81f0329495d3d9  verify_projection_residues.cpp
+4da7ce1247005d08b8a6faf30d92ac7a1001f434542f6db658be39a461a7458f  verify_projection_layers.py
+f371ee20993983af866be588903295b9ceb6b545f1a537512a36ff8ee22f6be7  projection_layers.inc
+45f7456dd7c0388c540455b5cfa23ad794ed7040246b21903e8eb71afe10b91d  check_projection_endpoints.py
+272c6e1488c980896686c7d11f6206e5d76a8b8620c35fada6c3873c826c0cd9  prepare_projected_five.py
+7ced757e7527c5dad918a2f58a275bebf80e41a6c4147a4fc2c79697aa9f7323  verify_no45_split_ternary.py
+f53d292c550c6f53c30ecdef04dc4ae7c1a7751f6c537b42024a7cb697242194  full_suffix_moments.txt
+cdfbdc2acefc98e7136b15de968e036c48a1ffffbd0dfbb1ead40a898c510013  layers.cpp
+no-five loss <= 708924144 / 10^9
+split-case loss including repair and tail <= 987951178 / 10^9
+b0dbb08f3131ab3ff35074475d477ed3bb9306b232ba13403ea838bdfc874b5c  candidates.txt
+survives | 3 | 7 11 27 117 | 9 13 17 49 63 | 21 33 39 81 99
+survives | 3 | 7 11 27 117 | 9 17 39 49 63 | 13 21 33 81 99
+survives | 3 | 11 21 27 117 | 9 13 17 49 63 | 7 33 39 81 99
+survives | 3 | 11 21 27 117 | 9 17 39 49 63 | 7 13 33 81 99
+survives | 3 | 7 27 33 117 | 9 13 17 49 63 | 11 21 39 81 99
+survives | 3 | 7 27 33 117 | 9 17 39 49 63 | 11 13 21 81 99
+survives | 3 | 21 27 33 117 | 9 13 17 49 63 | 7 11 39 81 99
+survives | 3 | 21 27 33 117 | 9 17 39 49 63 | 7 11 13 81 99
+survives | 3 | 7 13 27 99 | 9 11 17 49 63 | 21 33 39 81 189
+survives | 3 | 7 13 27 99 | 9 17 33 49 63 | 11 21 39 81 189
+survives | 3 | 13 21 27 99 | 9 11 17 49 63 | 7 33 39 81 189
+survives | 3 | 13 21 27 99 | 9 17 33 49 63 | 7 11 39 81 189
+survives | 3 | 7 27 39 99 | 9 11 17 49 63 | 13 21 33 81 189
+survives | 3 | 7 27 39 99 | 9 17 33 49 63 | 11 13 21 81 189
+survives | 3 | 21 27 39 99 | 9 11 17 49 63 | 7 13 33 81 189
+survives | 3 | 21 27 39 99 | 9 17 33 49 63 | 7 11 13 81 189
+all 12763 singleton 12272 before splitting 12763 tested buckets 643621 remaining 16
+q 11 r 13 short fee 15279020963/61425000000 long fee 24614801851/117000000000
+q 13 r 11 short fee 515786064433/2079000000000 long fee 2076362213/9900000000
+split threshold 366190507/1687500000 patterns {11: 8, 13: 8} remaining 0
+size=16 final check exit=0
+peak_bytes 121470976
