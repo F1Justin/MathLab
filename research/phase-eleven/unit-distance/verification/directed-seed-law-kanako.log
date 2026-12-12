@@ -1,0 +1,15 @@
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+work=/data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/directed-law-verify-By9Zd7zd
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+f84586d9a209480b4bd8b95cfc07a633bb6f10aabd6c8507c171e1cac19dd788  verify-directed-seed-law.py
+kanako
+kanako_before {"available": 12426031104, "swap_free": 376832, "memory_stall_10s": 0.0, "disk_free": 3076324503552}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+shape 7 partitions 30 weights 14605440 18256800
+shape 6 partitions 14 weights 14605440 18256800
+base weight 400 minimum short 102 maximum long 97
+eligible 2744 additive 2722 max steps 69 rescaled 22 max sweeps 24
+peak_bytes 128786432
+checked_exit=0

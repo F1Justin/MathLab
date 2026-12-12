@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1025 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1027 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8729,3 +8729,21 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 每份 Heawood 图只要求十三点，每个中心使用一片叶和该中心。分离各自的支配与容量。
 
 [原文](../phase-eleven/vizing/partial-target-fours.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-DIRECTED-SEED-LAW
+
+1693 点底图任加一个平面点后，存在五染分布，使旧的 454 个 √3 对同色概率均至少 9/40，237 个长度二对均至多 3/10。可反复剥除新增度至多四的点后再用此结论。
+
+按旧图 984 份五染及几何位置清单，对 2722 个位置用事件增权，其余 22 个位置逐项调整。整数核对全部期望。
+
+[原文](../phase-eleven/unit-distance/directed-seed-law.md)
+
+### ML-UNIT-DISTANCE-SECOND-COMMON-LAW
+
+两数域在同色概率 (9/40,3/10) 处仍有相同完整局部分布。未扩张七边形底图的指定方向旧端点约束与两域局部约束在此点和 (1/4,1/4) 间整条线段可行。
+
+两个有限商各六行的颜色字给出共同带标签概率。未扩张时用总权 400 的五染分布对两个端点同时给出松弛。
+
+[原文](../phase-eleven/unit-distance/directed-seed-law.md)
