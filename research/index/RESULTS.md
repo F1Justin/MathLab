@@ -8485,3 +8485,27 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 跟随各条开带的左右端点，枚举所有可行整数提升。用简单圈长度把严格实差分界化成整数约束，并逐个排除分支。
 
 [原文](../phase-eleven/row-cones-and-runner-thresholds/runner/moving-endpoint-boxes.md)
+
+### ML-GAMMA-VARIANCE-TAIL
+
+当 \(\kappa\to\infty,\ S_0/j=O(1)\)，所有秩包括新出现的顶秩均严格交错。同秩相邻对数位移渐近于 \(\log(r(m+1+j)/r(m+1))\)。在 \(S_k/j\to0\) 或 \(k\to\infty\) 时，最远行距的交叉秩对数间隙渐近于 \(\log(1+1/k)+\log(B(r(m+j))/B(r(m)))\)。
+
+相邻步和整步分别消去相反方向的长尾，用离散二阶差分把系数比替换到基准鞍点。
+
+[原文](../phase-eleven/partition-zeros/ordered/variance-tail.md) · [核验](../phase-eleven/partition-zeros/verification/variance-window.log)
+
+### ML-GAMMA-BOUNDED-DEGREE-GAPS
+
+任意固定 \(A,D\ge1\)，充分大阈值下，\(0<\kappa\le A,\ n\le Dj\) 与随后任意 \(1\le e\le j\) 行严格交错。同秩及交叉秩正对数间隙分别至少 \(ce/j\) 与 \(c\)，其中 \(c=c(A,D)>0\)。
+
+在连续区间模型中保留相邻差分。整数长度用 Viète 分离最远零点，单独估计形状趋零且长度趋二的退化。
+
+[原文](../phase-eleven/partition-zeros/ordered/variance-compact.md) · [核验](../phase-eleven/partition-zeros/verification/variance-window.log)
+
+### ML-GAMMA-VARIANCE-ALL-SHAPES
+
+对每个 \(B>0\)，充分大 \(j\) 下所有 \(0<\kappa\le\infty\) 只要 \(N(1+W(N))+N^2/(1+\kappa)\le B^2j^2\)，通过 \(N+j\) 的全部前缀都有全窗口。同秩与交叉秩对数间隙分别至少 \(c_B e/j\) 和 \(c_B((j-e)/j+1/i)\)，\(c_B>0\)。
+
+将所有序列分解为有界形状或发散形状。只需统一相邻同秩与整步交叉两个下界。
+
+[原文](../phase-eleven/partition-zeros/ordered/variance-window.md) · [核验](../phase-eleven/partition-zeros/verification/variance-window.log)

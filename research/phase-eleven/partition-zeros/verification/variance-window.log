@@ -1,0 +1,8 @@
+kanako
+kanako_before {"available": 12300128256, "swap_free": 81809408, "memory_stall_10s": 0.0, "disk_free": 3076578156544}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+H power ratios and exact log-concavity threshold through residual 24
+insertion monotonicities, gap products, cancellation and normalization through row 24
+corner (length,shape)=(2,0): upper bound at the finite root is -1/8
+peak_bytes 12861440
+exit_status=0

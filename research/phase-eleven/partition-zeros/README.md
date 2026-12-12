@@ -22,6 +22,7 @@
 | 记 \(N=n/j\)。固定阶导数的第 \(k=o(N)\) 个近端根、同排间距和跨行位移有一致渐近式。位置和跨行位移可展至任意阶，覆盖独立的有界非负形状和单位尺度，全阈值无相对增长限制。 | [展开](ordered/unit-edge.md) · [全阈值一致性](ordered/unit-edge-uniform.md) |
 | 同一参数域的 \(j\ge4\) 只需证明同秩根逐行右移。最远行距交错和下一行的简单负根提前成立。 | [递推](ordered/gamma-window.md) · [有理界](ordered/check_gamma_window.py) · [回执](verification/gamma-window.log) |
 | 普通划分 \(j\sim b W(n)^{3/2}\) 的整行零点有显式对数半径与方向联合分布。实根比例由负轴最小项决定。并列处，同一极限参数可以实现两个权重间的任意比例。 | [相图与证明](ordinary/bulk.md) · [精确下包络](ordinary/check_bulk.py) · [回执](verification/bulk.log) |
+| 对任何固定 \(B>0\) 与充分大 \(j\)，在 \(N(1+W(N))+N^2/(1+\kappa)\le B^2j^2\) 下，全体正形状直到普通极限都有完整严格窗口。同秩与交叉秩的对数间隙分别至少 \(c_Be/j\) 和 \(c_B((j-e)/j+1/i)\)。覆盖有界次数的所有形状。 | [统一定理](ordered/variance-window.md) · [局部方差退化](ordered/variance-tail.md) · [有界形状](ordered/variance-compact.md) · [复算](ordered/check_variance_window.py) · [回执](verification/variance-window.log) |
 | Gamma 的鞍点标准差与阈值之比有界、次数趋于无穷时，局部方差未退化的根秩有全行距严格交错和统一位移。最远行距上还得到严格间隙的首项。 | [行差证明](ordered/variance-drift.md) · [恒等式](ordered/check_variance.py) · [回执](verification/variance.log) |
 | \(\rho=\log(1+\kappa)\sim c\sqrt j\) 时，全相位实际非实根比例有有限和公式，实轴限制的支撑至多分两段。跨过边界，非实比例按平方根增长。 | [定理](ordered/phase-mass.md) · [区间复算](ordered/check_phase_mass.py) · [回执](verification/phase-mass.log) |
 | \(\sqrt j=o(\rho),\ \rho=o(j)\)时，实根比例仅在奇分母有理相位附近保留。完整复零点分布分解为射线和面积两部分。两项相图均先取行极限。 | [定理与证明](ordered/fast-shape.md) |

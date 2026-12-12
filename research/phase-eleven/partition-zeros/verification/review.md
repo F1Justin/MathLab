@@ -466,3 +466,33 @@ the passage to a statement indexed only by the integer cutoff.
 The [rational replay](../ordinary/check_resonance.py) verifies the
 algebra and examples of endpoint rounding. The [receipt](resonance.log)
 does not test convergence rates.
+
+## Uniform quantitative windows
+
+There were three independent readings. The first checked the
+[vanishing-variance proof](../ordered/variance-tail.md),
+including the cancellation of the final factor in (9), the
+harmonic lower bound, the use of two different tails, and the
+logarithmic cutoff for the full shift. It also derived the explicit
+saddle form of the latter gap. The second checked the
+[bounded-degree argument](../ordered/variance-compact.md),
+including the pole cancellation at shape zero, the sign at length
+two, and the escaping root. Both identified the compound-distribution
+criterion of Xia and Lv. The integer exponent restriction for
+convolution with the marked tail is explicit.
+
+The third reading checked the [joint theorem](../ordered/variance-window.md),
+the differentiated local limits, the explicit gap including residual
+zero, and the use of reciprocal root sums in changing coordinates.
+In particular the simplification of the one-step integral to the
+local variance formula needs the standard deviation divided by the
+cutoff to be bounded away from zero. Fixed-rank positive variance
+uses its own limiting gap. The prior bounded proportion results
+at the ordered point are cited in the bounded-degree proof.
+
+The [rational check](../ordered/check_variance_window.py) replays
+the residual recurrence, insertions, gap products and exact
+normalization. An initial version used Python division of two
+integers in a degree-zero binomial coefficient. The corrected
+version forces a rational denominator, as in the [receipt](variance-window.log).
+The general estimates are analytic.
