@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 855 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 856 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7217,3 +7217,13 @@ GLZ 固定时间对角端点的连续变形 B_n 在所有阶均满次数且只�
 在奇数步传递导数比留数，用双曲锥得到齐次稳定性，并在指定有理点计算失败的符号。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-two-step-reduction.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-SIX-LARGE-COMPONENTS
+
+固定 1693 点底图加六个平面点，若新增图连通或分量大小为 5+1、4+2，则整个扩张恰需五色。4+1+1 的 985 份底色核验有八组缺口。
+
+枚举完整大分量，在每步维护总度不足的顶点，计算真实底色支持及与其余分量的交集。
+
+[原文](../phase-eleven/unit-distance/six-large.md)

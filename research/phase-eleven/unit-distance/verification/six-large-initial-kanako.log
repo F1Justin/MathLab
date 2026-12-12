@@ -1,0 +1,48 @@
+kanako
+1d8f92661c28ffe88faf1dbe1d23c9e15c679ae945fa4f8f84abfe31c882cf5a  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-large.tYDlfrVO/research/phase-eleven/unit-distance/verify-six-large.cpp
+a9ba848883a9108bef5bed612ddfd18317309bd90df6f5662ffbbb81b5776d8e  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-large.tYDlfrVO/research/phase-eleven/unit-distance/verify-six-local.py
+d123d3edd677c250dcde945b27d3f11fe4c8b43c8a532ff23f8e39b4ca305f18  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-large.tYDlfrVO/research/phase-eleven/unit-distance/run-six-large.sh
+784b8d0b65a1e9b535a75753ac3e42c76d8dc0a8a4099c09015d0bb08aa76159  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-large.tYDlfrVO/research/phase-eleven/unit-distance/triple-prefix-extra.json.gz
+guard_before not-found inactive
+kanako_before {"available": 12485296128, "swap_free": 106496, "memory_stall_10s": 0.0, "disk_free": 3078162800640}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+ready raw5 0 full4 0 full5 0 full6 0 missing 0 elapsed_seconds 0.0563106
+roots 1 raw5 490918 full4 6982 full5 146555 full6 3106270 missing 3 elapsed_seconds 0.368815
+roots 20 raw5 4883202 full4 82392 full5 1635605 full6 33428405 missing 7 elapsed_seconds 3.79144
+roots 500 raw5 55647802 full4 1034912 full5 18171280 full6 334016334 missing 8 elapsed_seconds 30.0572
+roots 1000 raw5 83239310 full4 1576712 full5 26254873 full6 460912828 missing 8 elapsed_seconds 42.5068
+roots 1500 raw5 101794856 full4 1942302 full5 31189705 full6 530881746 missing 8 elapsed_seconds 50.684
+roots 2000 raw5 112701924 full4 2144766 full5 33552241 full6 559957982 missing 8 elapsed_seconds 55.3643
+roots 2500 raw5 121374531 full4 2300439 full5 35229061 full6 578970677 missing 8 elapsed_seconds 58.8425
+roots 3000 raw5 126517466 full4 2388487 full5 36075664 full6 587547373 missing 8 elapsed_seconds 60.7375
+roots 3500 raw5 129816752 full4 2436114 full5 36482219 full6 591220922 missing 8 elapsed_seconds 61.7546
+roots 4000 raw5 132673812 full4 2473255 full5 36781321 full6 593753233 missing 8 elapsed_seconds 62.5511
+roots 4500 raw5 134909275 full4 2500063 full5 36980061 full6 595297689 missing 8 elapsed_seconds 63.1841
+roots 5000 raw5 136858335 full4 2519325 full5 37105518 full6 596148893 missing 8 elapsed_seconds 63.6466
+roots 5500 raw5 137853142 full4 2526001 full5 37140585 full6 596342076 missing 8 elapsed_seconds 63.8294
+roots 6000 raw5 138162396 full4 2526489 full5 37141592 full6 596345340 missing 8 elapsed_seconds 63.8599
+roots 6500 raw5 138429972 full4 2526885 full5 37142376 full6 596347829 missing 8 elapsed_seconds 63.8865
+roots 7000 raw5 138624670 full4 2527202 full5 37143036 full6 596349380 missing 8 elapsed_seconds 63.906
+roots 7500 raw5 138815554 full4 2527485 full5 37143619 full6 596351056 missing 8 elapsed_seconds 63.9247
+roots 8000 raw5 138957767 full4 2527658 full5 37143873 full6 596351817 missing 8 elapsed_seconds 63.9384
+roots 8500 raw5 139071625 full4 2527836 full5 37144192 full6 596352658 missing 8 elapsed_seconds 63.9496
+roots 9000 raw5 139163722 full4 2528004 full5 37144464 full6 596353417 missing 8 elapsed_seconds 63.959
+roots 9500 raw5 139249483 full4 2528193 full5 37144662 full6 596354104 missing 8 elapsed_seconds 63.968
+roots 10000 raw5 139313759 full4 2528340 full5 37144836 full6 596354632 missing 8 elapsed_seconds 63.9748
+roots 10500 raw5 139365717 full4 2528458 full5 37144971 full6 596355031 missing 8 elapsed_seconds 63.9802
+roots 11000 raw5 139399645 full4 2528538 full5 37145021 full6 596355226 missing 8 elapsed_seconds 63.9839
+roots 11500 raw5 139419910 full4 2528634 full5 37145058 full6 596355451 missing 8 elapsed_seconds 63.9865
+complete raw5 139424016 full4 2528677 full5 37145078 full6 596355509 missing 8 elapsed_seconds 63.9873
+{"connected": 596355509, "connected_fallback": 3182, "edge_tests": 1871169, "edges": 56677, "five_full": 37145078, "four_full": 2528677, "instance_sha256": "3457a32c2a3474bf2903d3e9d2eb06be84a3416d7ea118ad00df63ad56cab3fc", "isolate_pairs": 150523415, "isolate_tests": 1046022, "missing_by_case": [0, 8, 0, 0], "missing_count": 8, "models": 985, "positions": 11832, "raw_five": 139424016, "raw_four": 8281762, "raw_three": 584764, "sites": 31677}
+Traceback (most recent call last):
+  File "/data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-large.tYDlfrVO/research/phase-eleven/unit-distance/verify-six-local.py", line 65, in <module>
+    main()
+    ~~~~^^
+  File "/data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-large.tYDlfrVO/research/phase-eleven/unit-distance/verify-six-local.py", line 61, in main
+    assert not result["missing_count"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+peak_bytes 356372480
+guard_exit 1
+LoadState=not-found
+ActiveState=inactive
