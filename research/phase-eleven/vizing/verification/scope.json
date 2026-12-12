@@ -37,7 +37,8 @@
     "research/phase-eleven/vizing/paired-roots-four-projection.md": "675b5d6df26e09aa14560212f0405272e9e434297e10577fca0cfc9f0b26adc6",
     "research/phase-eleven/vizing/four-roots-minimal-transversal.md": "c7bf2c347e3fcf38a1b07c953b751b8f8b7784725bacc851ba2eec7e321ba884",
     "research/phase-eleven/vizing/partial-target-fours.md": "9a3f695e35eca37691c288eac76ce12dd7a87b8d1d7d71de9b4a45c0195c8b0a",
-    "research/phase-eleven/vizing/four-roots-path.md": "f4bbbc70d6884a26c55bdc5eb96952e9e9fe4854c8eb32862359f58de7ed6e8f"
+    "research/phase-eleven/vizing/four-roots-path.md": "f4bbbc70d6884a26c55bdc5eb96952e9e9fe4854c8eb32862359f58de7ed6e8f",
+    "research/phase-eleven/vizing/four-roots-triangle-tail.md": "ea5e057c66c55d47620f891b7e1b36ddaed9ab2af0ac1f02ba14d2514a35f443"
   },
   "subsequent_scope": [
     {
@@ -186,6 +187,11 @@
       "base_commit": "7b9a2404715e19a4e2a02f74786b37b393bc5d95",
       "decision": "指定独立最小四元组的共邻图是路径 P4 时对任意搭档成立，结合无完美匹配与两条独立边得到全部森林。",
       "proof_status": "逐轮检查极小赋色、单向改变中间行与最后极小横截集改色的相容性。"
+    },
+    {
+      "base_commit": "40d538ae2e776c1a4cca119cd7d273ebae5c5ee0",
+      "decision": "给定独立最小四元组，共邻图为三角形加悬边，且没有顶点同时接触三锚。",
+      "proof_status": "检查两类跨行、暂定列撤回与极小横截集的相容性。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1050 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1051 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -9003,3 +9003,13 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 绕分支两端按特定顺序转动，长度五、十三、十三的三条链若分别取满则末点均与原点同色。三个末点互为单位距离，故至多一条链取满。
 
 [原文](../phase-eleven/unit-distance/sqrt-three-unequal-branches.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-FOUR-ANCHOR-TRIANGLE-TAIL
+
+给定独立最小支配四元组，若其共邻图是三角形带一条悬边且各行至多接触两个锚，则任意搭档及乘积支配集都有保留锚行的整数四投影。
+
+按两种跨行的供应分组，允许暂定组在所有跨行单列均转为永久时撤回。以永久单列数保证终止，再用极小横截集补齐每列。
+
+[原文](../phase-eleven/vizing/four-roots-triangle-tail.md)
