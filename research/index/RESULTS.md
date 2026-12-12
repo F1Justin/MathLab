@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1051 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1052 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -9013,3 +9013,13 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 按两种跨行的供应分组，允许暂定组在所有跨行单列均转为永久时撤回。以永久单列数保证终止，再用极小横截集补齐每列。
 
 [原文](../phase-eleven/vizing/four-roots-triangle-tail.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-DIAGONAL-EXPLICIT-PARAMETER-WINDOWS
+
+采用文中调和和 T_d、R_d 和 λ 对所有 d≥1，若 0<z≤λ/(16T_d) 或 z≥max{φ²R_d,2(2+√6)(d+1)h_d}，则所有 j≤2d+1 的 F_j 全实根且非零根简单，奇数步有正留数。
+
+用铺砖比较约束两侧极点，结合 A′(0) 的精确值和统一节点区域，逐步传递整个区间。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-explicit-parameter-windows.md)

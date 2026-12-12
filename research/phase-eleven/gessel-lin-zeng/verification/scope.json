@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "c9f5fd0ff1d59dc515ffb3667e50fcad4445270a7061382a38aaa29e59c646ca",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "d6b25264fc666718240333e90f416a50a5e4810dc043189bf79167fb6fa462ed",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -110,7 +110,8 @@
     "research/phase-eleven/gessel-lin-zeng/row-reciprocal-exterior.md": "8cad54f612cad880a26da509c4bb089f19164a1a7f010a5f3ddc22a0b754391d",
     "research/phase-eleven/gessel-lin-zeng/diagonal-common-node-domain.md": "d4ed49c0ce37a0ad2fa9a7ff67880b0c9ddfa60c6241baf56706f97da921bfab",
     "research/phase-eleven/gessel-lin-zeng/diagonal-imaginary-node-test.md": "2e13c644b58312783a814228b8cb56e319419a386c130a85b8f0c175a638e11c",
-    "research/phase-eleven/gessel-lin-zeng/diagonal-shifted-node-test.md": "82ce391d1d64a69d46d5d3b9223d108f3d3b7ed0407aed6078f7dd7aee14caf4"
+    "research/phase-eleven/gessel-lin-zeng/diagonal-shifted-node-test.md": "82ce391d1d64a69d46d5d3b9223d108f3d3b7ed0407aed6078f7dd7aee14caf4",
+    "research/phase-eleven/gessel-lin-zeng/diagonal-explicit-parameter-windows.md": "2f66b377e7f5170701623073f33ba0fcc2561b998bb71a162e422c1344415713"
   },
   "subsequent_scope": [
     {
@@ -456,6 +457,11 @@
       "base_commit": "080646ab8d4e5a06c2c163707aca59e3481524dc",
       "decision": "正留数归纳假设下的充分判据，仍需验证真实递推的复取值符号。",
       "proof_status": "复核移位展开、平方分解、根重数和虚轴取值系数。"
+    },
+    {
+      "base_commit": "a72d0528edc038a571a26bf9fe9c701a200d1ae5",
+      "decision": "显式正参数两端的全时间结论，仍留中间参数区间。",
+      "proof_status": "复核路径权的前缀比较、正负根下界、节点到原点的距离及奇数步归纳。"
     }
   ]
 }

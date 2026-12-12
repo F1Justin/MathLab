@@ -238,3 +238,5 @@ python3 -B verify.py
 [虚轴判据](diagonal-imaginary-node-test.md)把双步条件下界化为有理函数 $A=zf/g$ 在 $\mathrm i q$ 处的一次取值。同号极点逐项非负。
 
 [靠近实节点的复取值判据](diagonal-shifted-node-test.md)只需在相对距离不超过 $\sqrt{10/(n+3)}$ 的一点检验不等式，并给出可变复参数的统一界。
+
+[固定时间的显式正参数区间](diagonal-explicit-parameter-windows.md)覆盖同一参数下全部 $j\le2d+1$。小端界为 $\Theta(d^{-2})$，大端界为 $\Theta(d^2\log^2 d)$，两个区域均有全部实根、非零根简单及奇数步正留数。
