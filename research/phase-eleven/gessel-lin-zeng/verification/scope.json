@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "ef609d87aff16dee8de92582e5736a715be74dc7c604f13763f1877614d918b9",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "ef41b459d0d5b01d5b1fc99855209f196cf34e4a76a9d92d3af17b68833471d9",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -262,6 +262,11 @@
       "claim": "The integer phase of the three-variable left saddle is the absolute left-root index, with O(1/k) phase error and O(1) endpoint count error.",
       "verification": "Match the second-order real-saddle phase and the square-root correction; the Gamma Stirling phase caused by the complex shift is O(1/k).",
       "status": "proved"
+    },
+    {
+      "base_commit": "c00b198811e26364babd88d70550178b08d0ee45",
+      "decision": "以分别避开核极点和逆映射临界值的上下弧线延拓时间转移。",
+      "proof_status": "负实 x 与实 r≥1 任意紧集的局部复邻域，尚未对所有标记次数取系数。"
     }
   ]
 }

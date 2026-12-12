@@ -174,3 +174,5 @@ python3 -B verify.py
 [固定左半区间的线性规模交错](interior-deletion-left-half-interval.md)对任意紧内部删除比例给出一个统一固定负端半区间。该区间有 \(\Theta(k)\) 个简单根和严格同序逐隙交错，整个 \(j=o(k)\) 范围保留先前的锐根差常数。
 
 [三维左端鞍的绝对根序号](interior-deletion-left-phase-index.md)在平方根重叠区逐项匹配两套二阶相位。三维区整数节点就是实际根序号，固定左半轴的根数可用鞍相位逼近到 \(O(1)\)。
+
+[两条时间主波](interior-deletion-global-time-waves.md)现已覆盖整个负实轴的任意紧区间。对实标记 \(r\ge1\) 的紧集，包括 \(r=1\)，每支的相对误差在复邻域内一致为 \(O(N^{-1})\)。标记系数的提取另需鞍点分析。
