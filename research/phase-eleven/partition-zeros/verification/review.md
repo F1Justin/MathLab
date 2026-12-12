@@ -286,3 +286,20 @@ The [independent replay](gamma-cones.log) starts at exactly the last
 row in the corresponding prefix. We compared all local certificate
 hashes to that replay. Search tolerances and preliminary runs are
 not evidence for the theorem.
+
+## The intermediate Gamma multiplier
+
+The [interval proof](../ordered/gamma-bridge.md) was reviewed in
+isolation against its integer implementation. The reader traced
+the extremal values on the closed cells near zero, the coefficient
+loss in (5), the two cases in (9), the absorption in (12), both
+boundary terms in (13) and the signed coefficients at \(r,N\).
+We specified the transition bounds retained with the induction
+and the upper and lower values used when rounding the multiplier.
+The last step at \(N+j\) keeps only \(q_0\), so the infinite
+geometric continuation uses no lower bounds on omitted terms.
+The [full replay](gamma-bridge.log) checks every cutoff from 11
+through 199. We checked the returned indices against this integer
+range. Cutoffs 11 and 12 also have independent interval history
+certificates. At 10 the present multiplier was insufficient. The
+history proof covers 10 without using it.

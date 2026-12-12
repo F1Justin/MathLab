@@ -12,6 +12,7 @@
 | 独立尺度 \(0\le\lambda\le1\)、任意指数 \(a>0\) 的所有行有精确公共正值区间。首个正实奇点合并处给出负实根模的下确界。 | [端点定理](ordered/gamma-fold.md) · [有理界](ordered/check_gamma_fold.py) · [回执](verification/gamma-fold.log) |
 | 同一参数域的 \(j\ge4\) 只需证明同秩根逐行右移。最远行距交错和下一行的简单负根提前成立。 | [递推](ordered/gamma-window.md) · [有理界](ordered/check_gamma_window.py) · [回执](verification/gamma-window.log) |
 | 单位形状 \(0<\kappa\le1\) 在阈值 4–12 上全行全行距严格交错。 | [变系数递推](ordered/gamma-cones.md) · [整数证书](ordered/gamma) · [前缀](verification/gamma-start.log) · [归纳回执](verification/gamma-cones.log) |
+| 单位形状在阈值 11–199 上全行全行距严格交错。对每个阈值，按参数区间构造同号段的乘子。 | [定理](ordered/gamma-bridge.md) · [整数检查](ordered/check_gamma_bridge.py) · [回执](verification/gamma-bridge.log) |
 | 普通划分 \(j\sim b W(n)^{3/2}\) 的整行零点有显式对数半径与方向联合分布。实根比例由负轴最小项决定。并列处，同一极限参数可以实现两个权重间的任意比例。 | [相图与证明](ordinary/bulk.md) · [精确下包络](ordinary/check_bulk.py) · [回执](verification/bulk.log) |
 | \(\rho=\log(1+\kappa)\sim c\sqrt j\) 时，全相位实际非实根比例有有限和公式，实轴限制的支撑至多分两段。跨过边界，非实比例按平方根增长。 | [定理](ordered/phase-mass.md) · [区间复算](ordered/check_phase_mass.py) · [回执](verification/phase-mass.log) |
 | \(\sqrt j=o(\rho),\ \rho=o(j)\)时，实根比例仅在奇分母有理相位附近保留。完整复零点分布分解为射线和面积两部分。两项相图均先取行极限。 | [定理与证明](ordered/fast-shape.md) |

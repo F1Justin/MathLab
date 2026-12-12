@@ -8015,3 +8015,11 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 以旋转环中的交替有向路径推出范数限制，用成对旋转实现平移。以同余碰撞构造范数一元素，约束各素数的分母。
 
 [原文](../phase-eleven/unit-distance/odd-segment-table-classification.md)
+
+### ML-GAMMA-UNIT-ELEVEN-TO-199
+
+任意 \(11\le j\le199\)、\(0<\kappa\le1\) 和每一行，Gamma 划分的零点都简单且为负，行距 \(1,\ldots,j\) 有向严格交错。
+
+在闭形状区间上构造有限乘子。保留初段第二个延迟项，用同号增长的增量抵偿可变权重损失，对终端以首项控制几何尾。定点整数向外舍入核验整个参数段。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-bridge.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-bridge.log)
