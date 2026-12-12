@@ -1,0 +1,37 @@
+{
+  "base_commit": "8389abe06193a27e456a22e2f4b627a8374bb425",
+  "reviewed_results": 8,
+  "history_inventory": {
+    "repositories": {
+      "mathlab": {
+        "commits": 475,
+        "trees": 475,
+        "file_versions": 6252,
+        "commits_outside_refs_and_reflogs": []
+      }
+    },
+    "file_versions": 6252,
+    "statement_texts": 3180,
+    "statement_texts_absent_from_checkout": 253
+  },
+  "model_response_inventory": {
+    "runs": 87,
+    "response_status_counts": {
+      "completed": 78,
+      "incomplete": 5,
+      "failed": 4
+    },
+    "answer_copy_counts": {
+      "matches": 83,
+      "no-visible-answer": 4
+    },
+    "visible_outputs": 82,
+    "identical_visible_outputs": 0,
+    "statement_candidates": 35,
+    "candidate_texts_repeated_across_runs": 0
+  },
+  "source_dependencies": {
+    "research/phase-nine/compute_guard.py": "08c8d15add6ccc18095a6ee18d34e62c6019eecfe429faabab8608840c4c5688",
+    "research/phase-nine/run_on_kanako.py": "283e358c85365310f7421cfb70ffe736ac8ad4c98f0d5b984f878a3010c2e0e4"
+  }
+}

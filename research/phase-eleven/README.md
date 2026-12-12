@@ -15,6 +15,7 @@
 - [近满高三列与保矩细分](three-columns-and-moment-mesh/README.md)
 - [固定列数交错与八次范数](fixed-columns-and-octic-colouring/README.md)
 - [中央交错与锐利三重关联界](central-interlacing-and-incidence/README.md)
+- [集合划分零点与交错](partition-zeros/README.md)
 - [Gamma 连续形状相图](gamma-phase-diagram/README.md)
 - [WT 正概率平滑与连续跑者目录](wt-positive-smoothing/README.md)
 - [Jacobi 混合和的首列归一化](jacobi-first-cut-normalization/README.md)

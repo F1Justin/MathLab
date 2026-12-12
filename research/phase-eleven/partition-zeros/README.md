@@ -1,0 +1,35 @@
+# 集合划分零点
+
+截至 2026 年 12 月 12 日。基线取 [8389abe](https://github.com/F1Justin/MathLab/tree/8389abe06193a27e456a22e2f4b627a8374bb425)，逐定理登记见[总索引](../../index/RESULTS.md)。
+
+| 新结果 | 证据 |
+| --- | --- |
+| 阈值 \(j=2\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2 严格交错。 | [证明](ordered/two.md) · [精确复算](ordered/check_two.py) · [回执](verification/two.log) |
+| 普通划分的第一弧最大点在每个圆周、每个正倾斜量下独占上半圆最大值，当且仅当 \(2\le j\le8\)。每个 \(j\ge9\) 都有显式失效弧和至少两次并列。 | [证明](ordinary/circle-split.md) · [有理界](ordinary/check_circle_split.py) · [回执](verification/circle.log) |
+| 大块终点的多元细化恰在 \(n<2j\) 时实稳定。有序点上，间距 \(j\) 的每对可行终点都严格正相关。内部极限的该相关性有唯一形状分界。 | [证明](ordered/endpoint-correlation.md) · [独立复算](ordered/check_endpoint_correlation.py) · [回执](verification/endpoint.log) |
+
+## 起点与边界
+
+记 \(X_j(z)=\sum_{1\le m<j}z^m/m!\)，\(Y_j=e^z-1-X_j\)，
+\[
+ R_{n,j}^{(\kappa)}(t)=n![z^n](1-(X_j+tY_j)/\kappa)^{-\kappa}.
+\]
+每个有 \(b\) 块的无序划分权重为 \((\kappa)_b/\kappa^b\)。\(\kappa=1\) 排序所有块，\(\kappa=\infty\) 取指数极限。下表按量词区分基线中的论文、后续证明和证书。
+
+| 范围 | 已有结论和证据 |
+| --- | --- |
+| 普通固定阈值 | 全行实根的阈值恰为 1–8。4–8 的简单负根与全行距 \(1,\ldots,j\) 严格交错已有分段分析和计算证书。\(j=1\) 的 Touchard 行在正行号有零根。还要区分原题统一乘上的 \(t\)。[分类稿 v5](../../../papers/editions/large-blocks/large-blocks.tex) · [公开版](https://hexagonmath.org/2611.01129v4) · [前人工作](https://www.symmetricfunctions.com/realRootedSetPartitions.htm) |
+| 阈值 9 | 首败 18420，2044 个简单负根和一对非实根。前缀经带符号 Graeffe 变换和严格系数不等式核验，原行另用符号和圆盘计数。[纯 Lean 终点](../../phase-ten/lean/Row18420PureKernel.lean)在 \(-60293/125000\) 证不分裂。[形式范围](../../phase-ten/verification/row18420-review.md) · [独立整数复算](https://github.com/PerAlexandersson/RealRooted/issues/1773#issuecomment-7286964751) · [形式化发布](https://github.com/F1Justin/MathLab/releases/tag/row18420-kernel-v1.0.0) |
+| 根符号归纳 | 阈值 4 在 \(p=7,8,9\) 三个真实采样族分别有系数 \(10,35/8,14/5\) 的严格 Turán 传递。正比例标签数结论有充分大行号和密度条件。[原稿](../../../papers/partitions/eligible-triple-turan.tex) · [归纳障碍](../../phase-six/partitions/elementary.md) · [上游问题](https://github.com/PerAlexandersson/RealRooted/issues/1773) |
+| 普通增长阈值 | \(r=W(n),\,j/r^{3/2}\to b>0,\,\|j/r\|_{\mathbb R/\mathbb Z}\to\beta\)。\(b^2>\beta(1-\beta)\) 时最终全实，反向严格不等式给非实根。最大失败阈值减 \(\tfrac12r^{3/2}-\tfrac38\sqrt r\log r\) 后除以 \(\sqrt r\) 的上极限是 \(\pi^2/6-1/4+(3/4)\log(3/2)\)。[主阶稿](https://hexagonmath.org/2612.00873v1) · [两侧判据](../row-cones-and-runner-thresholds/threshold/strict-real-region.md) · [边界细化](../row-cones-and-runner-thresholds/threshold/first-half-boundary-constant.md) · [三阶上包络](../row-cones-and-runner-thresholds/threshold/upper-envelope-next-constant.md) |
+| 有序点 | [Schubr](../../phase-nine/ordered/schubr-audit.md) 给 \(j=2,3,4\) 的全行全行距和固定阈值、比例阈值的最终交错。[ProgramComputer](https://github.com/ProgramComputer/open-math-research/tree/main/topics/ordered-large-blocks) 另报全阈值统一最终相邻交错及旧行 \(n<5j\) 的结论。[Zuo](https://github.com/AlexZander-666/ordered-partition-large-blocks) 有低次及有界比例结果。MathLab [次数至 13](../first-edge-separation/ordered/full-next-strips.md) 覆盖所有阈值和包含 1 的某个共同开区间，仅断言单行。 |
+| Gamma 全行与整行 | 各固定 \(j\) 有随 \(j\) 而定的 \((0,\kappa_j]\) 全行全行距区间。次数至 3 已覆盖全阈值、全单位形状。比例阈值最终整行覆盖全部形状及普通端点。[Gamma 稿](https://hexagonmath.org/2612.00306v1) · [三次带](../../phase-ten/ordered/cubic-all-cutoffs.md) · [小形状](../../phase-ten/ordered/small-shape-all-fixed-cutoffs.md) · [增长次数](../linear-rank-interlacing/ordered/earlier-root-separators.md) · [有界方差](../gamma-phase-diagram/ordered/bounded-variance-gamma.md) |
+| 连续相图 | 阈值 9 的第 18421 行等有断开的实根集，局部碰撞可发生在整行已非实的参数内。固定 \(j\ge6\) 的充分大行有断开的实根集。先 \(n\to\infty\)，再 \(\rho=\log(1+\kappa)\sim c\sqrt j\) 且相位收敛时，极限测度有 Lambert 分支判据，反相有显式非实质量。[碰撞与证书](../../phase-nine/ordered/gamma-collisions.md) · [固定形状测度](../../phase-ten/ordered/fixed-cutoff-zero-measure.md) · [大形状比例](../../phase-ten/ordered/finite-shape-nonreal-expansion.md) · [相图](../gamma-phase-diagram/ordered/log-shape-phase-diagram.md) |
+
+[既有来源审计](../../phase-ten/verification/closeout-ordered-elementary.md)与[归档追索](../../harvest/2026-12-09/late-partition-archive-audit.md)保留历史版本。新工作沿用同一登记体系。外部论文的结论按作者记录列出。这里没有重放整套既有大规模计算。
+
+## 复算
+
+使用 Python 3 标准库，在本目录运行各项链接的程序。MathLab 的研究任务通过 [Kanako 入口](../../phase-nine/run_on_kanako.py) 串行执行。每份回执给出主机、资源限制和退出状态。[独立审查](verification/review.md) · [SHA-256](verification/SHA256SUMS)
+
+当前缺口包括一般阈值的单位形状全行定理、普通划分全行距的统一代数证明、阈值九前缀的内核证书和碰撞边界的完整刻画。

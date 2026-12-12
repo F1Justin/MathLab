@@ -1,0 +1,17 @@
+kanako
+kanako_before {"available": 12480991232, "swap_free": 24576, "memory_stall_10s": 0.0, "disk_free": 3078162128896}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+j=9  Delta > 10/1000
+j=10  Delta > 174/1000
+j=11  Delta > 320/1000
+j=12  Delta > 451/1000
+j=13  Delta > 566/1000
+j=14  Delta > 669/1000
+j=15  Delta > 760/1000
+j=16  Delta > 840/1000
+j=17  Delta > 911/1000
+j=18  Delta > 974/1000
+j=19  Delta > 1030/1000
+j=20  M2/(20 M1) < 211/1000
+peak_bytes 11804672
+exit_status=0

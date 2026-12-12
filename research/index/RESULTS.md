@@ -7049,3 +7049,67 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 以最小模外点为根，按度数差额补点，核对全部合格六点组的真实单位边和底色延拓。
 
 [原文](../phase-eleven/unit-distance/six-exterior.md)
+
+### ML-GAMMA-TWO-UNIT-INTERLACING
+
+阈值 \(j=2\)，任意 \(0<\kappa\le1\) 及每个 \(n\ge0\)，Gamma 行有 \(\lfloor n/2\rfloor\) 个简单负根，与后 1、2 行严格交错，后行最右根更靠右。常数行取空根约定。
+
+对最近共轭根对的余因子作整函数分解。以反指数构造比较矩阵的逆，统一控制两种行距。22 行起乘积界小于 29/30，初始行由整数结式覆盖。
+
+[原文](../phase-eleven/partition-zeros/ordered/two.md) · [核验](../phase-eleven/partition-zeros/verification/two.log)
+
+### ML-GAMMA-TWO-INDEPENDENT-UNIT-TAIL
+
+设 \(U(v)=2(e^v-1-v)/v^2\)。任取独立 \(0<a,\eta\le1\)，\(n\ge22\) 时 \([w^n](1-w-xw^2U(\eta w))^{-a}\) 具有简单负根并与随后两行分别严格交错。
+
+几何估计使用尾部尺度，传递估计使用指数。固定指数后从对角沿尾部尺度延拓。
+
+[原文](../phase-eleven/partition-zeros/ordered/two.md) · [核验](../phase-eleven/partition-zeros/verification/two.log)
+
+### ML-PART-FIRST-ARC-CUTOFF
+
+对普通划分的 \(j\ge2\)，任意 \(R,x>0\) 下 \(\Re(A-xB)\) 的第一弧最大点均独占上半圆最大值，恰当 \(j\le8\)。
+
+等短块实部时比较完整指数，低阈值直接比较，5–8 继承圆周证书。
+
+[原文](../phase-eleven/partition-zeros/ordinary/circle-split.md) · [核验](../phase-eleven/partition-zeros/verification/circle.log)
+
+### ML-PART-FIRST-ARC-TWO-TIES
+
+每个 \(j\ge9\) 在 \(R=6j/5\) 上有显式第一鞍点区间，远峰严格更高，鞍点行号区间含至少两个连续整数。另有至少两个不同正倾斜量使第一弧与远峰并列全局最高。
+
+错开 2π/j 比较短块权重的两个矩，有理界覆盖初值，首鞍导数给整数区间，连续性给两次并列。
+
+[原文](../phase-eleven/partition-zeros/ordinary/circle-split.md) · [核验](../phase-eleven/partition-zeros/verification/circle.log)
+
+### ML-GAMMA-ENDPOINT-STABILITY
+
+按有序块的累计长度标记每个大块终点。任意 \(\kappa>0,\ j\ge2\)，端点多元式实稳定当且仅当 \(n<2j\)。
+
+相距 j 的端点能共存，中间节点排斥两端，导致 Rayleigh 差变负。
+
+[原文](../phase-eleven/partition-zeros/ordered/endpoint-correlation.md) · [核验](../phase-eleven/partition-zeros/verification/endpoint.log)
+
+### ML-GAMMA-ENDPOINT-ORDERED-POSITIVE
+
+有序点 \(\kappa=1\) 的每个 \(j\le i\le n-j\) 上，大块终点指示量 \(I_i,I_{i+j}\) 的协方差严格为正。
+
+更新分解、概率核和统一有理上下界。
+
+[原文](../phase-eleven/partition-zeros/ordered/endpoint-correlation.md) · [核验](../phase-eleven/partition-zeros/verification/endpoint.log)
+
+### ML-GAMMA-ENDPOINT-INTERIOR-LIMIT
+
+固定正形状与 \(j\ge2\)，大块终点在固定间距的内部极限协方差随间距无穷次取两种严格符号。间距 \(j\) 的符号是 \(\operatorname{sgn}(\beta_j-\log(1+\kappa))\)，其中 \((1-e^{-\beta_j})U_j(\beta_j)=\beta_j\) 的唯一正解严格递增趋向无穷。
+
+总变差倾斜、极点扣除及 Pringsheim 定理。最短可行间距用两个独立变量之差的矩母函数。
+
+[原文](../phase-eleven/partition-zeros/ordered/endpoint-correlation.md) · [核验](../phase-eleven/partition-zeros/verification/endpoint.log)
+
+### ML-GAMMA-ENDPOINT-KERNEL-RANK
+
+对辅助权 \(\kappa^{-b}\prod_r1/m_r!\) 的大块终点核 \(K\)，每个 \(n\ge2j+1\) 有秩 \(n-2j+2>\lfloor n/j\rfloor\)，在零处有非平凡 Jordan 块。
+
+三角矩阵加秩一项，并由对角行次数计非零谱重数。
+
+[原文](../phase-eleven/partition-zeros/ordered/endpoint-correlation.md) · [核验](../phase-eleven/partition-zeros/verification/endpoint.log)
