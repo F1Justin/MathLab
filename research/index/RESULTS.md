@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 979 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 985 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8365,3 +8365,21 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 固定积分端点引入连续行参数，以中心化乘子比较两个导数，拼接 Airy 计数与相位计数，有限正极限时改用变形指数。
 
 [原文](../phase-eleven/partition-zeros/ordinary/ordinary-transition-inner.md) · [核验](../phase-eleven/partition-zeros/verification/transition.log)
+
+## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-FORCED-PREFIX-JACOBI-BOUNDS
+
+在 A_{ℓ+1} 的任一根上，Jacobi 卷积 Σ A_j A_{ℓ−j} 的每个非空真前缀与完整卷积之比严格介于零与一之间。两端全秩最优。
+
+将逆向 Jacobi 多项式展开成 Laurent 级数，利用平方根级数的奇数次卷积消去各正频，再用奇数中点的插值恒等式控制常数项。
+
+[原文](../phase-eleven/full-height-columns/schubert/forced-prefix-convolution.md)
+
+### ML-SCHUBERT-FORCED-PREFIX-EMPTY-INTERLACING
+
+强制任意初段的正时刻贡献可任意非负混合并加上权一空板，低一秩空板严格交错所得每个多项式，允许与最高三种列高项共同使用。
+
+首次回零分解给出部分卷积。全秩双边界确定各个低一秩 Jacobi 节点的方向。
+
+[原文](../phase-eleven/full-height-columns/schubert/forced-prefix-convolution.md)

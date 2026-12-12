@@ -269,7 +269,10 @@
     "research/phase-eleven/full-height-columns/schubert/check_two_terminal_comparison.py": "755e1ebf07560a13a0608ab6057a72d1e3d91825d0c688c7e196c108e34f2e87",
     "research/phase-eleven/full-height-columns/schubert/three-height-empty-interlacing.md": "266004270de9377f46c5962c55e5479b204a00e28967c7bd5c1d2a99436117f4",
     "research/phase-eleven/full-height-columns/schubert/check_three_heights.py": "7c21f8391981147e05cacf804f1cd979d09751f2f0cd234361d37a7ee6fc97c6",
-    "research/phase-eleven/full-height-columns/verification/three-heights-kanako.log": "2a6866ee847b189d9897cf3addc17242076a04bc55169802bf6da04229d4e526"
+    "research/phase-eleven/full-height-columns/verification/three-heights-kanako.log": "2a6866ee847b189d9897cf3addc17242076a04bc55169802bf6da04229d4e526",
+    "research/phase-eleven/full-height-columns/schubert/forced-prefix-convolution.md": "940ebcfeaa58ca6c8eb1da5a3888ffb794ba848c70a1760829740ba11dec8e8e",
+    "research/phase-eleven/full-height-columns/schubert/check_forced_prefix.py": "44bcab3c124cf708ad71504db3dda90ca28ffd5dc6b2bcdbe3b1c56f5b592ec2",
+    "research/phase-eleven/full-height-columns/verification/forced-prefix-kanako.log": "4259a9690e0480bf847685b38852d54c6c7646a9346ac160fe33ab202f803d6b"
   },
   "subsequent_scope": [
     {
@@ -495,6 +498,11 @@
       "base_commit": "5a5e8e9daa980fb4c2ef4722e02d499d37f0b63e",
       "decision": "三种最高列高由单位权扩到任意选列集权，并确定共同严格交错多项式。",
       "proof_status": "四类路径分解。两份独立审阅核对了末端递推和 Laguerre 分解。低秩余式链及 4 至 25 秩的整数路径计数已在 Kanako 复算。"
+    },
+    {
+      "base_commit": "808b47f9c86b9ea1eabd222a273092d9a508a4d0",
+      "decision": "全秩解析证明，包含归一化上下界的锐性。",
+      "proof_status": "交叉核查反向递推混合差分的下标、平方根卷积、常数项和中点插值。Kanako 对秩二至四十所有前缀直接计数并核对余式链。"
     }
   ]
 }
