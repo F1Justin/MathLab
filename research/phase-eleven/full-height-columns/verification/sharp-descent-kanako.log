@@ -1,0 +1,9 @@
+kanako_before {"available": 12211924992, "swap_free": 81547264, "memory_stall_10s": 0.0, "disk_free": 3076581699584}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+44bcab3c124cf708ad71504db3dda90ca28ffd5dc6b2bcdbe3b1c56f5b592ec2  check_forced_prefix.py
+3e65e90ae8409bb0cc1485b425540d426c98ce13000256ea470f876b4a8363ac  check_all_rank_rows.py
+4d90bc86edd5b596e546291810abba3bc8dfa867a4cd2961a61f4e87a4e0b1cc  check_sharp_descent.py
+Ranks 3..20: both lowering identities, sharp-endpoint strict interlacing, and the divided difference checked by exact arithmetic.
+checked_exit=0
+peak_bytes 14802944

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 985 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 989 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8399,3 +8399,21 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 移位一整阈值后先对齐残量，提取阶乘项和额外一个形状单位对应的独立卷积增量。
 
 [原文](../phase-eleven/partition-zeros/ordered/variance-drift.md) · [核验](../phase-eleven/partition-zeros/verification/variance.log)
+
+## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-SHARP-COMMON-INTERLACER-DESCENT
+
+对每个由低一秩空板严格交错的秩 n≥3 的非负 Schubert 路径行，删横步所得非空贡献在乘以 c∈[0,1/(n−2)] 时保证相邻行及行差严格交错。每条包含单对上下步项、全射线共享该交错的权重射线都以此为最佳界。
+
+在新行根处把归一化导数写作 2 加严格正的留数平方和，在最右根趋于一时趋于 2。
+
+[原文](../phase-eleven/full-height-columns/schubert/sharp-common-descent.md)
+
+### ML-SCHUBERT-PREFIX-AND-POINTED-SHARP-DILATIONS
+
+连续初段上升阶乘权 s≥0 和 W 列满高板强制非空选择含指定列两族，在对应秩 n 到 n−1 间的统一放大倍数上限精确为 (n−1+s)/(n−2) 和 (n+W)/(n−2)。
+
+首返卷积分解与满高删横步公式各自给出标量倍数，再用公共交错的尖锐降阶不等式。
+
+[原文](../phase-eleven/full-height-columns/schubert/sharp-common-descent.md)
