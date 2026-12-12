@@ -27,6 +27,7 @@
 | 对任何固定 \(B>0\) 与充分大 \(j\)，在 \(N(1+W(N))+N^2/(1+\kappa)\le B^2j^2\) 下，全体正形状直到普通极限都有完整严格窗口。同秩与交叉秩的对数间隙分别至少 \(c_Be/j\) 和 \(c_B((j-e)/j+1/i)\)。覆盖有界次数的所有形状。 | [统一定理](ordered/variance-window.md) · [局部方差退化](ordered/variance-tail.md) · [有界形状](ordered/variance-compact.md) · [复算](ordered/check_variance_window.py) · [回执](verification/variance-window.log) |
 | 固定 \(j\) 时，每个正形状的实际非实根比例都收敛。极限是有限个角度差之和的补数，随形状连续，零比例集合在整个正轴上只有有限多个连通分支。 | [比例公式](ordered/gamma-physical.md) · [分支独立性](ordered/gamma-branch-rigidity.md) · [代数核验](ordered/check_gamma_physical.py) · [回执](verification/gamma-physical.log) |
 | 指数余项在上半平面的零点，虚部相邻间距严格大于 \(2\pi\)。每个阈值至多有 \(\lfloor(j-2)/4\rfloor\) 个形状可能出现固定奇点，且只能出现在超越形状。 | [严格间距与固定奇点](ordered/gamma-fixed-exceptions.md) |
+| 大块指数级数的非零上根在各阶都有严格递增的辐角和偏移。由此得到每个整数阶超几何 \(\zeta\) 函数在显式左半平面内的单实零点、间距与首项位移。 | [Kummer 零点](ordered/gamma-kummer.md) · [级数倒数的 Mellin 变换](ordered/gamma-zeta.md) |
 | 重根按完整重数计入后，其占比在正参数紧集上一致趋零，范围覆盖整个复平面。 | [复平面重根](ordered/gamma-multiple.md) |
 | 固定 \(j\ge6\)，非实根比例在大形状端严格递减，每个充分靠后的相位半周期有两处二阶导数跳跃。换到倒数坐标后，一阶导数的连续模主阶是 \(\delta\log^3(1/\delta)\)。 | [曲率跳跃](ordered/gamma-nonanalytic.md) · [精确连续模](ordered/gamma-tail-modulus.md) · [有理核验](ordered/check_gamma_contacts.py) · [回执](verification/gamma-contacts.log) |
 | 各固定阈值的零比例集合可由负实标记下的角度覆盖判定。除有限个形状外，零比例都给出从某行起的全行距严格交错。正形状紧区间只要避开这些例外，全行性质就化为有限前缀。 | [实根区域](ordered/gamma-zero-locus.md) · [相切形状有限性](ordered/gamma-tangencies.md) |

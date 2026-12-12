@@ -9181,3 +9181,19 @@ Ax 微分定理、无穷远阶数与反射后的线性关系消元。
 相切形状有限性结合单切口、双根端点、外部根符号和大小形状两端的分离。
 
 [原文](../phase-eleven/partition-zeros/ordered/gamma-zero-locus.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-contacts.log)
+
+### ML-PART-GAMMA-KUMMER
+
+实 \(p>0\) 时 \(M(1,p+2,w)\) 的上根辐角和相对 \(2\pi m\) 的虚部偏移严格递增。一般 \(M(A,B,w)\) 的非实零满足 \(\Re w=(B-2A)T,\ |w|>BT,\ T>1\)，其中 \(A\) 实且 \(B>0\)。
+
+Kummer 方程配方与正 Fourier 混合，沿单条等模曲线微分，控制起始指标。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-kummer.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-contacts.log)
+
+### ML-PART-GAMMA-ZETA
+
+对大块指数级数的每个整数阶 \(N\ge2\)，在显式给出的左半平面内，超几何 \(\zeta_N\) 每个指定竖带恰有一个简单实零点。中点位移有首个振荡修正和精确指数上极限。
+
+以上根的严格角序和间距控制共轭留数和，应用矩形 Rouché 计数，再分离第二对的位移。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-zeta.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-contacts.log)

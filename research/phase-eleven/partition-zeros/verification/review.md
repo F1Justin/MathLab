@@ -719,3 +719,18 @@ The finite set may contain shapes where a separate argument
 succeeds. No numerical upper bound on the row floor follows.
 The [contact identities](../ordered/check_gamma_contacts.py)
 were [replayed with rational arithmetic](gamma-contacts.log).
+
+## Zeros of the large-block series and its reciprocal
+
+An independent review checked the energy identity for all real
+Kummer parameters with positive second parameter, the fractional
+Fourier mixture, the initial index and the strict angular inequalities.
+The contour orientation, residue sign, projected tail estimate,
+rectangle count and displacement were checked separately.
+Hassen and Nguyen's results at orders two and three, the earlier
+sector bounds and the distinction between the two half-plane
+papers are recorded in the notes. The new zeta theorem concerns
+the integer orders of the large-block series.
+The [algebra replay](../ordered/check_gamma_contacts.py)
+includes the Laurent coefficient and the residue phase in
+[the receipt](gamma-contacts.log).
