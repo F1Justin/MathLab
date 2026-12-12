@@ -402,7 +402,9 @@
     "research/phase-eleven/unit-distance/verification/five-minimal-cover/artifacts.tar.xz": "97cb295c5b4b7c18bff48809d725e515d7835db6cd7286ca75afea2396a05384",
     "research/phase-eleven/unit-distance/verification/five-minimal-cover/independent-replay.json": "d3d0e1bcca1ffe1cddb945238ab0c322021f882b3e58abfe0ff9361bf3f6a870",
     "research/phase-eleven/unit-distance/verification/five-minimal-cover/kanako.log": "e4fe1ed7c0c52e8c5ff2eec4e9b78413ae6208a6baf466f761515902f5aaf387",
-    "research/phase-eleven/unit-distance/verification/five-minimal-cover/minimal-cover-result.json": "a72e969ecde58fa7ad9bf956ccec519bac4f82ac29f309b90972a0a954dd2dd3"
+    "research/phase-eleven/unit-distance/verification/five-minimal-cover/minimal-cover-result.json": "a72e969ecde58fa7ad9bf956ccec519bac4f82ac29f309b90972a0a954dd2dd3",
+    "research/phase-eleven/unit-distance/five-point-four-old-reduction.md": "113779def8aa097e1003adcf64e0ac985d0ed07a96deedcac77145500ccfd848",
+    "research/phase-eleven/unit-distance/five-minimal-cover.md": "10564dd6a0de08fbc0d5cd1f969bbd871fbc07370ec6bc256ff7026029839329"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1103,6 +1105,12 @@
       "verification": "Archived eight exact geometry and DIMACS bundles, eight site formula replays, 32 true induced extensions, and raw bounded search receipt.",
       "status": "verified-bounded-search",
       "open": "Neither the five-point class nor even the additional selector constraints were exhausted. For a fixed four-site core the enlarged bank left 20 candidate sites."
+    },
+    {
+      "base_commit": "bbc169048917dea1ddb07bf9f113d92aaee89189",
+      "decision": "两组显式固定四点加任意平面第五点恰为五色。",
+      "proof_status": "低接触定理与 143 份实际诱导五染，Kanako 独立复算两组各 5422 个位置，原先 48 个遗漏位置各有逐边五染。",
+      "archive_sha256": "8535b72c6ab7008850184e98f78f041bd7059dfab203f3733dc1ffba68837959"
     }
   ]
 }

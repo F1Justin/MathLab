@@ -1,0 +1,105 @@
+kanako
+guard_before not-found inactive
+0859e05868f5989d4e1b1acbbce8ed07679a2414a0a3c139acf22cc6064e9156  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-fixed-prefix.UUMIxw0M/research/phase-eleven/unit-distance/search-five-fixed-prefix.py
+50f4472b4bd1f3001ed4d12dd92683e7be5bed156d9463ee4af745fb364fdcef  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-fixed-prefix.UUMIxw0M/research/phase-eleven/unit-distance/verify-five-fixed-prefix.py
+dc287fb0bce299b46d7c556367883d2843b3d488f0459fbde55abf3dfebf48b2  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-minimal-cover.uRuemais/result/true-coloured-coverings.json.gz
+31fdb281142b0a1f311b034ff3e635f60b8f1108ba63ffdabdb3048fdf986132  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/prime-heights-and-closed-lists/drat-trim
+kanako_before {"available": 12520275968, "swap_free": 139264, "memory_stall_10s": 0.0, "disk_free": 3078462631936}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"initial_gaps": [16, 20, 25, 47, 122, 141, 142, 167, 219, 228, 253, 259, 345, 382, 444, 568, 626, 1173, 1366, 2478], "prefix": [0, 1, 2, 3]}
+{"initial_gaps": [10, 14, 16, 25, 26, 65, 92, 94, 124, 127, 162, 167, 187, 212, 228, 250, 259, 455, 492, 615, 810, 836, 919, 1172, 1173, 1210, 1316, 1366], "prefix": [0, 1, 2, 40]}
+{"k": 5, "cnf_sha256": "f92926a42486d743a11305b0bf16b05809b72ae7dc1a2546e1aa5444a252e339", "starting_conflicts": 0}
+{"augmentation_index": 122, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "site": 16}
+{"k": 5, "cnf_sha256": "29f8b8cc6f72312a972ba01fc7296684803cbbd270085069f28601425a15e40b", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 0, "conflicts": 9, "decisions": 1191, "propagations": 26604}, "solver_answer": true}
+{"augmentation_index": 123, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "site": 20}
+{"k": 5, "cnf_sha256": "448256b9a9c3fb894717894b8d02b6aa12f34cc23cf1163fced98bacf6d5ee31", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 6, "conflicts": 157, "decisions": 3176, "propagations": 91748}, "solver_answer": true}
+{"augmentation_index": 124, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "site": 25}
+{"k": 5, "cnf_sha256": "838326ac82b2ed6875cf3e4c75c58bc50462bae68ec7e225b12e37e60266dc09", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 0, "conflicts": 0, "decisions": 1182, "propagations": 24952}, "solver_answer": true}
+{"augmentation_index": 125, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "site": 47}
+{"k": 5, "cnf_sha256": "ef59726e4d5a1302c7d55e1189d8ad7fcab2a1a52e603e63e3fce95dee8f7834", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 0, "conflicts": 0, "decisions": 1165, "propagations": 24952}, "solver_answer": true}
+{"augmentation_index": 126, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "site": 122}
+{"k": 5, "cnf_sha256": "2f0d1c524a6abf3f56bd2f09c1fb7c8867860764d7b1b163636de3673869dfab", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 3, "conflicts": 100, "decisions": 2734, "propagations": 79454}, "solver_answer": true}
+{"augmentation_index": 127, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "site": 141}
+{"k": 5, "cnf_sha256": "1dcc674b8d4ff1ad7970cd1c5014956a2da7c54a91a7c37ca7a85c50c996ca8c", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 2, "conflicts": 57, "decisions": 2342, "propagations": 53735}, "solver_answer": true}
+{"augmentation_index": 128, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "site": 142}
+{"k": 5, "cnf_sha256": "01c46ed761edb7a16106bc51f3a73823ed83594999e21d1d5432797779b5cdcb", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 0, "conflicts": 0, "decisions": 1182, "propagations": 24946}, "solver_answer": true}
+{"augmentation_index": 129, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "site": 167}
+{"k": 5, "cnf_sha256": "0846cd7dd57379686bbf87a8f6f541c874a9441da30750f8ba0bf7b6fb5b2b4c", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 4, "conflicts": 116, "decisions": 2431, "propagations": 78938}, "solver_answer": true}
+{"augmentation_index": 130, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "site": 219}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "restriction_index": 122, "site": 228}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "restriction_index": 124, "site": 253}
+{"k": 5, "cnf_sha256": "1d1f555e3ec0db4f72dda06478c2c7f898279432f0bbeff0602880c96d713a4a", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 0, "conflicts": 0, "decisions": 1207, "propagations": 24948}, "solver_answer": true}
+{"augmentation_index": 131, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "site": 259}
+{"k": 5, "cnf_sha256": "501905bc241c50f6cb7887a890f8e7aa1643fe68c2331a2f6bd21855dbf03f4d", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 0, "conflicts": 10, "decisions": 1259, "propagations": 26433}, "solver_answer": true}
+{"augmentation_index": 132, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "site": 345}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "restriction_index": 124, "site": 382}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "restriction_index": 122, "site": 444}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "restriction_index": 124, "site": 568}
+{"k": 5, "cnf_sha256": "79ca70ad6e01ff9d44e92ed0b1ec7fe7fa0ba1f49f28ad76de6969618b8a7f24", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 0, "conflicts": 0, "decisions": 1194, "propagations": 24950}, "solver_answer": true}
+{"augmentation_index": 133, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "site": 626}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "restriction_index": 124, "site": 1173}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "restriction_index": 124, "site": 1366}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 3], "restriction_index": 124, "site": 2478}
+{"k": 5, "cnf_sha256": "78600f9603b4b0a682d034f4f6c52339adc9973c400dcfafe1b053e8dbf36a57", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 5, "conflicts": 176, "decisions": 3455, "propagations": 114444}, "solver_answer": true}
+{"augmentation_index": 134, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "site": 10}
+{"k": 5, "cnf_sha256": "a9af0cd5ab41d04fd257daa568b865620faf1c7ff75a7dbfc852a84ded47cd3e", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 1, "conflicts": 212, "decisions": 2153, "propagations": 100767}, "solver_answer": true}
+{"augmentation_index": 135, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "site": 14}
+{"k": 5, "cnf_sha256": "e21fbf04ab8e3291689163ccea75fd3d3370eb55bcd4dcc71f78f081d4502f43", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 0, "conflicts": 0, "decisions": 1131, "propagations": 24945}, "solver_answer": true}
+{"augmentation_index": 136, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "site": 16}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 135, "site": 25}
+{"k": 5, "cnf_sha256": "f79a6ec56e624c3d52bdd4620fdf10dd8823615276e7414415239107edc25720", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 4, "conflicts": 182, "decisions": 2463, "propagations": 99691}, "solver_answer": true}
+{"augmentation_index": 137, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "site": 26}
+{"k": 5, "cnf_sha256": "96d32bd7946f97cdf4750304bfea7f7c4fccd8de765d350a8ad875630ae132c1", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 3, "conflicts": 106, "decisions": 2362, "propagations": 68991}, "solver_answer": true}
+{"augmentation_index": 138, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "site": 65}
+{"k": 5, "cnf_sha256": "e4c8c8a849e3c98b95a727ce6760b7ef008a506684d0eb9931f1b1ca8597d063", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 0, "conflicts": 0, "decisions": 1122, "propagations": 24946}, "solver_answer": true}
+{"augmentation_index": 139, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "site": 92}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 134, "site": 94}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 137, "site": 124}
+{"k": 5, "cnf_sha256": "838b14684f1ee77c46d7747ee9ef151e1ca2632e5f1579ec8c0324500cdd3bf1", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 0, "conflicts": 28, "decisions": 1174, "propagations": 32391}, "solver_answer": true}
+{"augmentation_index": 140, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "site": 127}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 140, "site": 162}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 132, "site": 167}
+{"k": 5, "cnf_sha256": "ac5dd087c86be5fe127f127d7b7f49c46abc1546224b7c92171567f5fc8e407b", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 1, "conflicts": 34, "decisions": 1677, "propagations": 43913}, "solver_answer": true}
+{"augmentation_index": 141, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "site": 187}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 134, "site": 212}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 135, "site": 228}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 139, "site": 250}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 138, "site": 259}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 132, "site": 455}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 134, "site": 492}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 125, "site": 615}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 132, "site": 810}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 138, "site": 836}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 125, "site": 919}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 134, "site": 1172}
+{"k": 5, "cnf_sha256": "2763e26ce840c7e35fde6cb0d871aa148018b49d880c9758c87fdf97ea61e9f6", "starting_conflicts": 1}
+{"k": 5, "stats": {"restarts": 6, "conflicts": 126, "decisions": 3347, "propagations": 103833}, "solver_answer": true}
+{"augmentation_index": 142, "ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "site": 1173}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 127, "site": 1210}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 132, "site": 1316}
+{"ordinary_five": "SAT_VERIFIED", "prefix": [0, 1, 2, 40], "restriction_index": 138, "site": 1366}
+{"actual_tests": 48, "coverings": 143, "prefixes": {"prefix-001": {"fifth_position_counts": {"fifth_adjacent_to_prefix": 60, "old_at_least_five": 2740, "old_four": 2682}, "final_gaps": [], "initial_gaps": [16, 20, 25, 47, 122, 141, 142, 167, 219, 228, 253, 259, 345, 382, 444, 568, 626, 1173, 1366, 2478], "sites": [0, 1, 2, 3]}, "prefix-002": {"fifth_position_counts": {"fifth_adjacent_to_prefix": 60, "old_at_least_five": 2740, "old_four": 2682}, "final_gaps": [], "initial_gaps": [10, 14, 16, 25, 26, 65, 92, 94, 124, 127, 162, 167, 187, 212, 228, 250, 259, 455, 492, 615, 810, 836, 919, 1172, 1173, 1210, 1316, 1366], "sites": [0, 1, 2, 40]}}, "status": "ALL_PREFIXES_CLOSED"}
+search_exit 0
+{"checked_coverings": 143, "edges": 55498, "initial_coverings": 122, "prefixes": {"prefix-001": {"actual_graphs": {"1173": {"chromatic_six": false, "edges": 10238, "ordinary": {"5": "SAT_VERIFIED"}, "site": 1173}, "122": {"chromatic_six": false, "edges": 10240, "ordinary": {"5": "SAT_VERIFIED"}, "site": 122}, "1366": {"chromatic_six": false, "edges": 10238, "ordinary": {"5": "SAT_VERIFIED"}, "site": 1366}, "141": {"chromatic_six": false, "edges": 10240, "ordinary": {"5": "SAT_VERIFIED"}, "site": 141}, "142": {"chromatic_six": false, "edges": 10240, "ordinary": {"5": "SAT_VERIFIED"}, "site": 142}, "16": {"chromatic_six": false, "edges": 10242, "ordinary": {"5": "SAT_VERIFIED"}, "site": 16}, "167": {"chromatic_six": false, "edges": 10240, "ordinary": {"5": "SAT_VERIFIED"}, "site": 167}, "20": {"chromatic_six": false, "edges": 10242, "ordinary": {"5": "SAT_VERIFIED"}, "site": 20}, "219": {"chromatic_six": false, "edges": 10240, "ordinary": {"5": "SAT_VERIFIED"}, "site": 219}, "228": {"chromatic_six": false, "edges": 10240, "ordinary": {"5": "SAT_VERIFIED"}, "site": 228}, "2478": {"chromatic_six": false, "edges": 10237, "ordinary": {"5": "SAT_VERIFIED"}, "site": 2478}, "25": {"chromatic_six": false, "edges": 10242, "ordinary": {"5": "SAT_VERIFIED"}, "site": 25}, "253": {"chromatic_six": false, "edges": 10240, "ordinary": {"5": "SAT_VERIFIED"}, "site": 253}, "259": {"chromatic_six": false, "edges": 10240, "ordinary": {"5": "SAT_VERIFIED"}, "site": 259}, "345": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 345}, "382": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 382}, "444": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 444}, "47": {"chromatic_six": false, "edges": 10241, "ordinary": {"5": "SAT_VERIFIED"}, "site": 47}, "568": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 568}, "626": {"chromatic_six": false, "edges": 10238, "ordinary": {"5": "SAT_VERIFIED"}, "site": 626}}, "all_planar_fifths_five": true, "fifth_position_counts": {"fifth_adjacent_to_prefix": 60, "old_at_least_five": 2740, "old_four": 2682}, "fifth_positions": 5422, "final_gaps": [], "initial_gaps": [16, 20, 25, 47, 122, 141, 142, 167, 219, 228, 253, 259, 345, 382, 444, 568, 626, 1173, 1366, 2478], "sites": [0, 1, 2, 3]}, "prefix-002": {"actual_graphs": {"10": {"chromatic_six": false, "edges": 10241, "ordinary": {"5": "SAT_VERIFIED"}, "site": 10}, "1172": {"chromatic_six": false, "edges": 10237, "ordinary": {"5": "SAT_VERIFIED"}, "site": 1172}, "1173": {"chromatic_six": false, "edges": 10237, "ordinary": {"5": "SAT_VERIFIED"}, "site": 1173}, "1210": {"chromatic_six": false, "edges": 10237, "ordinary": {"5": "SAT_VERIFIED"}, "site": 1210}, "124": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 124}, "127": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 127}, "1316": {"chromatic_six": false, "edges": 10237, "ordinary": {"5": "SAT_VERIFIED"}, "site": 1316}, "1366": {"chromatic_six": false, "edges": 10237, "ordinary": {"5": "SAT_VERIFIED"}, "site": 1366}, "14": {"chromatic_six": false, "edges": 10241, "ordinary": {"5": "SAT_VERIFIED"}, "site": 14}, "16": {"chromatic_six": false, "edges": 10241, "ordinary": {"5": "SAT_VERIFIED"}, "site": 16}, "162": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 162}, "167": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 167}, "187": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 187}, "212": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 212}, "228": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 228}, "25": {"chromatic_six": false, "edges": 10241, "ordinary": {"5": "SAT_VERIFIED"}, "site": 25}, "250": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 250}, "259": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 259}, "26": {"chromatic_six": false, "edges": 10241, "ordinary": {"5": "SAT_VERIFIED"}, "site": 26}, "455": {"chromatic_six": false, "edges": 10239, "ordinary": {"5": "SAT_VERIFIED"}, "site": 455}, "492": {"chromatic_six": false, "edges": 10238, "ordinary": {"5": "SAT_VERIFIED"}, "site": 492}, "615": {"chromatic_six": false, "edges": 10237, "ordinary": {"5": "SAT_VERIFIED"}, "site": 615}, "65": {"chromatic_six": false, "edges": 10240, "ordinary": {"5": "SAT_VERIFIED"}, "site": 65}, "810": {"chromatic_six": false, "edges": 10237, "ordinary": {"5": "SAT_VERIFIED"}, "site": 810}, "836": {"chromatic_six": false, "edges": 10237, "ordinary": {"5": "SAT_VERIFIED"}, "site": 836}, "919": {"chromatic_six": false, "edges": 10237, "ordinary": {"5": "SAT_VERIFIED"}, "site": 919}, "92": {"chromatic_six": false, "edges": 10240, "ordinary": {"5": "SAT_VERIFIED"}, "site": 92}, "94": {"chromatic_six": false, "edges": 10240, "ordinary": {"5": "SAT_VERIFIED"}, "site": 94}}, "all_planar_fifths_five": true, "fifth_position_counts": {"fifth_adjacent_to_prefix": 60, "old_at_least_five": 2740, "old_four": 2682}, "fifth_positions": 5422, "final_gaps": [], "initial_gaps": [10, 14, 16, 25, 26, 65, 92, 94, 124, 127, 162, 167, 187, 212, 228, 250, 259, 455, 492, 615, 810, 836, 919, 1172, 1173, 1210, 1316, 1366], "sites": [0, 1, 2, 40]}}, "site_count": 5426}
+replay_exit 0
+peak_bytes 286740480
+guard_exit 0
