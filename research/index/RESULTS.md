@@ -8383,3 +8383,19 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 首次回零分解给出部分卷积。全秩双边界确定各个低一秩 Jacobi 节点的方向。
 
 [原文](../phase-eleven/full-height-columns/schubert/forced-prefix-convolution.md)
+
+### ML-GAMMA-VARIANCE-DRIFT
+
+设次数 \(d\to\infty,\ S_0/j=O(1)\)，按文中完整鞍点方差取 \(1\le k<d,\ \liminf S_k/j>0\)。则 Gamma 行在该秩严格交错，任意行距 \(1\le e\le j\) 的同秩对数位移渐近于 \(ej/S_k^2\)，含普通端点。
+
+负二项与 Poisson 混合律倾斜后作格点差分局部极限。固定秩和发散秩分别用变形指数和双边 theta 计数。
+
+[原文](../phase-eleven/partition-zeros/ordered/variance-drift.md) · [核验](../phase-eleven/partition-zeros/verification/variance.log)
+
+### ML-GAMMA-VARIANCE-CROSS-GAP
+
+在同一非退化方差条件下 \(k\to\infty\)，写 \(m=n-kj,\ p=\kappa+k\)。第 \(n+e\) 行第 \(k+1\) 根与第 \(n\) 行第 \(k\) 根的模之比的对数一致渐近于 \((j-e)j/S_k^2+1/k+jm/(p S_k^2)\)。
+
+移位一整阈值后先对齐残量，提取阶乘项和额外一个形状单位对应的独立卷积增量。
+
+[原文](../phase-eleven/partition-zeros/ordered/variance-drift.md) · [核验](../phase-eleven/partition-zeros/verification/variance.log)

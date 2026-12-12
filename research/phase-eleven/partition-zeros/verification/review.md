@@ -411,3 +411,19 @@ the inner scale. Both reviews checked the overlap with the
 The [finite replay](../ordinary/check_transition.py) and
 [transcript](transition.log) compare coefficients, insertions
 and prefactor identities. All uniform estimates use the proofs.
+
+## Motion at positive local variance
+
+The [row-difference proof](../ordered/variance-drift.md) was reviewed
+in isolation. The audit checked the tilted negative-binomial and
+Poisson characteristic functions, the dependence on the offset,
+uniform integrable bounds after differencing, the pole orders in
+the two rank counts, and the coefficient from the extra shape unit
+at a full shift. The latter has the same sign as the index-factorial
+correction. The extra gap for intermediate shifts follows by adding
+positive displacements. Along the sequences covered here the
+residual is comparable to the original row number. The argument
+does not include vanishing local variance ratios.
+The [algebraic replay](../ordered/check_variance.py) and [receipt](variance.log)
+check the translated coefficients, convolution and prefactors,
+separately from the analytic estimates.

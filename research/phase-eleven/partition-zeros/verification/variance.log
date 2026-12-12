@@ -1,0 +1,6 @@
+kanako
+kanako_before {"available": 13932625920, "swap_free": 88887296, "memory_stall_10s": 0.0, "disk_free": 3076587503616}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+translated Gamma coefficients, extra-factor convolution and full-shift ratios exact through row 18
+peak_bytes 11612160
+exit_status=0
