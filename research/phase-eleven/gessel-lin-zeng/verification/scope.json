@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "b9dcda4859ff1f60604bb48eb7a591f3ba34133b6308503e2619590cf7eae890",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "300fd41a4b20ef4931ef2dcd601ae7a1689485335fbf99ab0be17ed1940abf8c",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -95,7 +95,10 @@
     "research/phase-eleven/gessel-lin-zeng/verification/diagonal-cubic-kanako.log": "6681b3b35799ea53738f93ad3f2b82869719e340669abc4f7b969f61d47808cd",
     "research/phase-eleven/gessel-lin-zeng/diagonal-second-newton.md": "d7c10bf817a8f89d062ad3b34011ea4a983047ee7305855bb37fafbd0c1fdd45",
     "research/phase-eleven/gessel-lin-zeng/check_second_newton.py": "753b9bd1336bef2656d017fce413eebd64d98355ebb7ff75a62903e45de13f91",
-    "research/phase-eleven/gessel-lin-zeng/verification/second-newton-kanako.log": "92ec5bdcd7a03ae5b904ec5aae6154aecb23d4f9ea132b1a1c46ac951c044827"
+    "research/phase-eleven/gessel-lin-zeng/verification/second-newton-kanako.log": "92ec5bdcd7a03ae5b904ec5aae6154aecb23d4f9ea132b1a1c46ac951c044827",
+    "research/phase-eleven/gessel-lin-zeng/diagonal-fourth-retained.md": "27175d25c472351eaa7f768844c2168e2cf1d4a3fff8829334aa044d5f343424",
+    "research/phase-eleven/gessel-lin-zeng/check_diagonal_quartic.py": "5ea0914d0d2a6c62eef9efe822130427717a4f54537983b8b8c28ea25abc028b",
+    "research/phase-eleven/gessel-lin-zeng/verification/diagonal-quartic-kanako.log": "1fabbf07e32188c7220016e25d4bfcafb3a3b2af64a32626cec0faa9f6e9944b"
   },
   "subsequent_scope": [
     {
@@ -396,6 +399,11 @@
       "base_commit": "e36ed1933254f185f9aa70631ff24a9d3ae16b01",
       "decision": "保留三阶矩平移，由判别式和平方余量取得第二列精确牛顿常数及无条件混合符号。",
       "proof_status": "解析证明覆盖时间二十一以后，Kanako 整系数 Sturm 链补齐 5 至 20 的全部起点。另明确三次式降次时有限根簇重数的论证。"
+    },
+    {
+      "base_commit": "9685d228d082cd6365e76f88a294bf3eaf988192",
+      "decision": "将保留四字母的全根实性扩展到每一个合法 k。",
+      "proof_status": "核对两次有向穿越、指数微分换序、临界根处的误差及两类有限证书。Kanako 纯整数验证时间一百六十的三个多项式和初段全部单列。"
     }
   ]
 }

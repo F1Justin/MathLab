@@ -1,0 +1,13 @@
+kanako_before {"available": 12108341248, "swap_free": 28672, "memory_stall_10s": 0.0, "disk_free": 3077571497984}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+5ea0914d0d2a6c62eef9efe822130427717a4f54537983b8b8c28ea25abc028b  check_diagonal_quartic.py
+be75d2b6a44e3f3ba9cda6fd6adc31e46e019de38cdfc4e5130cc03f5ef8198f  check_diagonal_turan.py
+86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec  verify.py
+Rhat - 100, degree=318, subproblems=216, depth=29
+heated cubic discriminant, degree=636, subproblems=183, depth=24
+27 times corrected quartic discriminant, degree=954, subproblems=181, depth=26
+base_exit=0
+4 <= k <= 157: all A_(k,k-4) have k+3 simple negative roots
+checked_exit=0
+peak_bytes 64094208

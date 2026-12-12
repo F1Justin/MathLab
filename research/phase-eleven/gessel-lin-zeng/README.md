@@ -220,3 +220,5 @@ python3 -B verify.py
 **[保留三字母全参数定理](diagonal-third-retained.md)**　对每个 $k\ge3$，$A_{k,k-3}$ 有 $k+2$ 个简单负根。修正三次式与两次根穿越计数将精确起点延伸到所有后续时间。[三阶起点](verification/diagonal-cubic-kanako.log)
 
 [第二列的锐利不等式](diagonal-second-newton.md)将 $H_{n,2}$ 闭合到所有 $n\ge5$，并确定 $g_{n,1}g_{n,3}\le(2/3)g_{n,2}^2$ 的最佳常数。在固定 $2k-i$ 的对角上，保留数 $0,1,2,3$ 的相邻项始终严格交错。
+
+**[保留四字母全参数定理](diagonal-fourth-retained.md)**　对每个 $k\ge4$，$A_{k,k-4}$ 有 $k+3$ 个简单负根。用三次导数多项式的根间距控制四次式在三个临界点的符号。[起点与初段](verification/diagonal-quartic-kanako.log)
