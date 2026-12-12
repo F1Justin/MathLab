@@ -10,12 +10,12 @@ rows, simultaneously for every \(j\ge2\) and \(0<\kappa\le1\).
 The case \(\kappa=1\) counts ordered partitions. The conclusion also
 holds on an unspecified open neighborhood of one.
 
-The 35 chapters develop the proof, the motion of roots at the common
+The 37 chapters develop the proof, the motion of roots at the common
 edge, the angular transition for ordinary partitions, strict windows
 in the growing critical band, first failures near odd cubes, limiting
 zero distributions and a quantitative window uniform in shape.
 Chapter 35 identifies the remaining questions and computational scope.
-The text uses the [research notes and theorem register](../../../research/phase-eleven/partition-zeros/README.md)
+Chapters 36 and 37 turn the real-axis mass into a count of actual nonreal zeros at fixed positive finite shape. Their [source](https://github.com/F1Justin/MathLab/blob/458a1d7/research/phase-eleven/partition-zeros/ordered/gamma-physical.md) supplements the original 35 chapters. The first 35 chapters use the [research notes and theorem register](../../../research/phase-eleven/partition-zeros/README.md)
 at [853efcb](https://github.com/F1Justin/MathLab/tree/853efcbed71c21fa7e5a94cc2535f875a3b29c24/research/phase-eleven/partition-zeros).
 
 ## Reproduction
@@ -48,3 +48,10 @@ arguments, programs and manuscript, with separate model contexts
 for adversarial reviews. There has been no external peer review.
 The expository text is [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 Original code is [MIT licensed](../../../LICENSE).
+
+The [supplement](finite-shapes-and-lean.zip) preserves the fixed-shape algebra checker and its original log. From the extracted directory run
+`python3 -B research/phase-eleven/partition-zeros/ordered/check_gamma_physical.py`.
+The Lean source and logs record the threshold-nine prefix through 100
+and the signed Graeffe implication, with the pinned environment described in the Lean README.
+The interval 101–18419 uses the earlier Arb computation. The endpoint
+18420 has its own kernel proof. No new Lean build was used for this edition.
