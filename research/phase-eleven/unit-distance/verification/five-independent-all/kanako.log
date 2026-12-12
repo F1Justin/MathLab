@@ -1,0 +1,18 @@
+kanako
+454b92119fb0b565a906963fc4f1ee6de4aeee61090c1c8536230194fb7a8a5e  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-independent-all.zF7lUZmA/research/phase-eleven/unit-distance/verify-five-triple-prefix.py
+6b4ade0b07654f8c9fbd1d0a1935f6b3e81598e071eb58889c2c227348262a83  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-independent-all.zF7lUZmA/research/phase-eleven/unit-distance/verify-five-independent-cover.cpp
+01d3f34bd9740a6039e1799dd51a70d0b6dbfbe96f3a8d4c7a84ffcc2ce5ae4d  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-independent-all.zF7lUZmA/research/phase-eleven/unit-distance/verify-five-independent-cover.py
+0d54c569f0e05e2a4708e0869d07891157e92eb29982124239e3939901c1a396  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-independent-all.zF7lUZmA/research/phase-eleven/unit-distance/run-five-independent-cover.sh
+guard_before not-found inactive
+kanako_before {"available": 12395352064, "swap_free": 159744, "memory_stall_10s": 0.0, "disk_free": 3078409596928}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+branches 40 of 233 missing 0 elapsed_seconds 54.7813
+branches 80 of 233 missing 0 elapsed_seconds 78.6641
+branches 120 of 233 missing 0 elapsed_seconds 90.0409
+branches 160 of 233 missing 0 elapsed_seconds 98.9232
+branches 200 of 233 missing 0 elapsed_seconds 107.108
+{"depth_counts": [1, 233, 48830, 8625128, 1436306404], "edges": 6888, "geometry_sha256": "34aaf095ad7eddb01e0b93318720b38d91bac65771537ea120dff1d43f4fd7e2", "instance_sha256": "cf795a88e5857c18ff14102897ab89fb70c8ba208f51f103dce406de4a6b3ef0", "last_exact_tests": 34292003918, "last_table_hits": 48681016988, "missing_count": 0, "models": 984, "sites": 2744}
+peak_bytes 273444864
+guard_exit 0
+LoadState=not-found
+ActiveState=inactive

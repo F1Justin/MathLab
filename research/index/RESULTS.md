@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 806 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 807 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6765,3 +6765,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 [原文](../phase-eleven/gessel-lin-zeng/logarithmic-deletions-full-interlacing.md)
 
 ## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-ALL-INDEPENDENT-FIVE-POINTS
+
+1693 点七边形底图加至多五个任意平面点，只要新增点间没有单位边，所得诱导单位距离图恰需五色。
+
+四点闭合与度数归约，恢复 2744 个高接触位置及其 6888 条单位边，以 984 份真实底色逐分枝排除独立五元组的空交集。
+
+[原文](../phase-eleven/unit-distance/independent-five-attachments.md)

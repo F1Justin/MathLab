@@ -405,7 +405,8 @@
     "research/phase-eleven/unit-distance/verification/five-minimal-cover/minimal-cover-result.json": "a72e969ecde58fa7ad9bf956ccec519bac4f82ac29f309b90972a0a954dd2dd3",
     "research/phase-eleven/unit-distance/five-point-four-old-reduction.md": "113779def8aa097e1003adcf64e0ac985d0ed07a96deedcac77145500ccfd848",
     "research/phase-eleven/unit-distance/five-minimal-cover.md": "10564dd6a0de08fbc0d5cd1f969bbd871fbc07370ec6bc256ff7026029839329",
-    "research/phase-eleven/unit-distance/five-fixed-prefix.md": "64d969bf7bbaf61c944c2e1a3669e20371c3e73198aa74d76309e6f50353a849"
+    "research/phase-eleven/unit-distance/five-fixed-prefix.md": "64d969bf7bbaf61c944c2e1a3669e20371c3e73198aa74d76309e6f50353a849",
+    "research/phase-eleven/unit-distance/verify-five-triple-prefix.py": "454b92119fb0b565a906963fc4f1ee6de4aeee61090c1c8536230194fb7a8a5e"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1117,6 +1118,12 @@
       "base_commit": "b9e6dab49b6448b29ebe6fa52968090e9a0a6571",
       "decision": "三个指定三点组加任意两个平面点的精确五染。",
       "proof_status": "先用 984 份五染，首组余点对 (19,127)。增加一份后 985 份五染逐边复算，三组各 14701753 对均有见证。"
+    },
+    {
+      "base_commit": "c22984261c4e9848d1b0206ef498fb4a22fce2f8",
+      "decision": "独立的五个新增平面点不可能提升 1693 点图的色数。",
+      "proof_status": "按首个不可扩张位置分枝，位集窗口筛选后 34292003918 次完整末位检验，未出现空交集。",
+      "instance_sha256": "cf795a88e5857c18ff14102897ab89fb70c8ba208f51f103dce406de4a6b3ef0"
     }
   ]
 }
