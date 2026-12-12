@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 854 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 855 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7207,3 +7207,13 @@ GLZ 固定时间对角端点的连续变形 B_n 在所有阶均满次数且只�
 按大小双计数，将低选列项的全部损失吸收到一个固定大小上。有界秩由最大可行集的贡献控制。
 
 [原文](../phase-eleven/full-height-columns/schubert/unbounded-selection-interlacing.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-TWO-STEP-NODE-REDUCTION
+
+各奇数时间的导数节点条件 H(H+zJ)>0 足以推出所有 GLZ 时间齐次式实稳定。仅保留前一步的严格交错不能保证该条件，在 3/4 处有精确反例。
+
+在奇数步传递导数比留数，用双曲锥得到齐次稳定性，并在指定有理点计算失败的符号。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-two-step-reduction.md)

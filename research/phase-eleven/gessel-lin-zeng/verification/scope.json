@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "570db67f063685c7b66cd1358a0e92dcd4c1b1a3f51c9b6c9f179c3a890706d7",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "6b873fa3426af54abd7267b29b99f645dc70a0a28d31005fff8f65d98e2bd4a7",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -81,7 +81,8 @@
     "research/phase-eleven/gessel-lin-zeng/interior-quadrant-transfer.md": "54d742fb7ae047bcd2e62937e875d5925558e798adf92cf41074ec33e67e8fae",
     "research/phase-eleven/gessel-lin-zeng/small-proportion-full-interlacing.md": "b76eb4b21300c582ea8dfee53e3acabf4d8f3305cfb4c1d87376fbbbef3ed0b4",
     "research/phase-eleven/gessel-lin-zeng/retained-small-proportion-full-interlacing.md": "48abe1d30a4de2867d3344f33be74d4bac8ccca22c009e4ac10e1caefa1a1316",
-    "research/phase-eleven/gessel-lin-zeng/interior-circle-interlacing.md": "2fd6813ae039f81b417b5156b03a7eba6b8ee79798ceed01cedbf60cf3233437"
+    "research/phase-eleven/gessel-lin-zeng/interior-circle-interlacing.md": "2fd6813ae039f81b417b5156b03a7eba6b8ee79798ceed01cedbf60cf3233437",
+    "research/phase-eleven/gessel-lin-zeng/diagonal-endpoint-sharp-threshold.md": "0600fe8594b1b1e1534e354ef778b8093a8f172c976cd5fcc182b62dd63fee93"
   },
   "subsequent_scope": [
     {
@@ -337,6 +338,11 @@
       "base_commit": "da9720a7b500c89d73f76e358236cd2835551837",
       "decision": "时间多项式的正标记只剩中间区间，区间依赖于阶数。",
       "proof_status": "连续参数全阶充要条件、首个失败阶与正参数两端扰动。"
+    },
+    {
+      "base_commit": "4e66729e97e01e4c4ee90621532f980798f8be25",
+      "decision": "正标记的全阶实根性可经齐次双曲性推出所有原列的实根性。",
+      "proof_status": "两步节点充分条件及一般交错对的精确反例，未证节点条件总成立。"
     }
   ]
 }
