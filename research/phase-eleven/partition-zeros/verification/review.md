@@ -210,3 +210,17 @@ In particular the threshold-four theorem in paper/main.tex (blob
 root lists. The entry [original_all](https://github.com/AlexZander-666/ordered-partition-threshold-four/blob/865e14ff14b41e490ade1950f307d3862aa02f5f/formal/OrderedPartitions/FourPoleAllSizes.lean)
 splits the old row at 288. These are literature inputs. No assertion
 of a Lean verification of the combined theorem is made.
+
+## Two free short-block weights at threshold three
+
+An isolated review of [the proof](../ordinary/ordinary-three.md)
+checked the ranges of the saddle radius and of the two mass
+parameters, including the normalization of the multiplier for a
+multiple root, the far half-circle bound and the winding argument.
+We added the limiting equation for the chosen saddle at the fold
+and specified the finite prefix for the ray application. The proof
+is analytic and gives no numerical value of the uniform row bound.
+The last section records an implication of a reported upstream
+strict sign. The public splitness statement alone does not supply
+this input. The [small-row calculation](singleton.log) and the
+unconditional asymptotic result are independent of it.

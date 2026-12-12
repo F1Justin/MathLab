@@ -7907,3 +7907,11 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 统一在旧行根处检验前后符号。低阈值用已有结论，5–16 用整数乘子排除反向递推中的所有可达失效历史，15–59 用有限乘子约束同号段，60 起用区段求和。
 
 [原文](../phase-eleven/partition-zeros/ordered/all-orders.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
+
+### ML-PART-THREE-UNBOUNDED-SINGLETON
+
+普通划分阈值 3，单例权 \(c\ge c_0>0\) 无上界，二元块权 \(b\in[b_0,b_1]\subset(0,\infty)\)。所有充分大行均有简单负根，行距 1–3 有向严格交错，起点对该权重区域一致。固定 \(b\) 后全行成功集在 \(c\ge b\) 上是整个半轴或由有限前缀相邻接触决定的开射线。
+
+以两个局部乘子同时检验重根和两行共根。大半径时分别用折叠鞍点、变形指数函数和奇数峰的双边 theta 级数排除共同零点。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-three.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
