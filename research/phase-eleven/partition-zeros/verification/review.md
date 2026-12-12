@@ -545,3 +545,26 @@ polynomial identities at the indicated finite orders. It also
 checks the factorial comparison, cutoff, theta index shifts and
 boundary majorant. The [receipt](speed.log) identifies the public
 source and digest. The asymptotic and all-order proofs are analytic.
+
+## First losses for integer thresholds
+
+The first independent reader checked the positive side, the large
+offset criterion, the two stationary substitutions, the kernel
+estimates when a frequency passes through zero, and the secondary
+separation on the Rouché disks. The fixed-phase result does not
+allow the optimizer to drift. The second reader checked the added
+negative side and the inversion of the residual radius, including
+the competing upper odd integer. The fourth-order match retains
+both nonnegative costs. A separate check of the lower envelope
+shows why the branch with phase near the upper odd integer cannot
+be omitted. The endpoint cases, monotonicity of the limiting ratio
+and constant in the exception count were also reviewed.
+
+[Corollary 7 of the earlier paper](https://hexagonmath.org/pdf/2612.00873v1#page=8)
+gives the logarithmic main term. Here both first indices are
+located to relative precision off an exceptional range. The
+[polynomial replay](../ordinary/check_moving_half.py) checks the
+phase drift, tilt cancellation, tangent, fourth-order constants,
+residual expansion and block counts by exact rational algebra.
+Its [receipt](moving-half.log) records the public source digest.
+The angular estimates and limit arguments do not rely on a scan.

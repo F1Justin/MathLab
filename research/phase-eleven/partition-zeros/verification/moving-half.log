@@ -1,0 +1,10 @@
+kanako
+public_source=https://github.com/F1Justin/MathLab/blob/bb75865235553231d81a75006c26101c92ce18dc/research/phase-eleven/partition-zeros/ordinary/check_moving_half.py
+1148cee80925ddf3fc724d84cc733ad278e2e7f013138598c08d39349db10fde  check_moving_half.py
+check_moving_half.py: OK
+kanako_before {"available": 14126673920, "swap_free": 376832, "memory_stall_10s": 0.0, "disk_free": 3076321824768}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+exact polynomial identities: signed phase, tilt, two moving costs, tangent,
+fourth-order match, residual radius series, odd-cube inversion and counting
+peak_bytes 11747328
+exit_status=0

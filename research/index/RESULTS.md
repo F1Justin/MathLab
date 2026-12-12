@@ -8747,3 +8747,27 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 两个有限商各六行的颜色字给出共同带标签概率。未扩张时用总权 400 的五染分布对两个端点同时给出松弛。
 
 [原文](../phase-eleven/unit-distance/directed-seed-law.md)
+
+### ML-PART-BOTH-MOVING-PHASE
+
+在 \(r=W(n), b=j/r^{3/2}=1/2+O(r^{-1/2})\) 且相位从两侧以偏移 \(\delta\to0,\ \delta\sqrt r/(\log r)^2\to\infty\) 逼近半整数时，确定主副峰差至 \(o(\delta/\sqrt r)\) 所需的双侧分界。分界上方有全行距严格窗口，下方有定量简单非实根下界。
+
+正偏移保留阶乘代价，负偏移保留超额方差，分别优化随行号移动的系数鞍点。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-moving-half.md) · [核验](../phase-eleven/partition-zeros/verification/moving-half.log)
+
+### ML-PART-TYPICAL-FIRST
+
+记 \(z=(2j)^{1/3},p<z<p+2\) 且 \(p\) 奇，\(d=\sqrt{3z(z-p)},r_*=z^3/p-d+3/2+\log(z/d)\)。当 \(z\min(z-p,p+2-z)\to\infty\)，两个首次失效行号均渐近于 \(r_*e^{r_*}\)。对随机整数阈值，\((W(X_j)-z^2)/z\) 弱收敛到 \([0,2]\) 的均匀分布。
+
+在系数剩余半径上保留角损失与阶乘代价，取平方项的切线，一次排除更早的所有行。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-typical.md) · [核验](../phase-eleven/partition-zeros/verification/moving-half.log)
+
+### ML-PART-TYPICAL-EXCEPTIONS
+
+给定 \(0<\epsilon<1\)，两个首次失效行号任取其一，预测相对比偏离 1 超过 \(\epsilon\) 的阈值数渐近为 \((3/4)(x_\epsilon^2/6-T_c)(2J)^{2/3}\)。两行号互比偏离 1 超过 \(\epsilon\) 的数目为 \(o(J^{2/3})\)。
+
+在两侧奇立方窗口匹配极限比值，对最近奇数参数的水平集计数。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-typical.md) · [核验](../phase-eleven/partition-zeros/verification/moving-half.log)
