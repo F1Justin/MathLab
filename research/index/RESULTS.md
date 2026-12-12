@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 817 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 818 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6867,3 +6867,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 正跳量与标记鞍点统一相邻振幅，根处相位差为 2πp(1+o(1))，p=−1/x。
 
 [原文](../phase-eleven/gessel-lin-zeng/retained-small-proportion-full-interlacing.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-SIX-LOW-CENTRES
+
+在 1693 点固定底图上，六点非五染扩张中至少四点来自 38,059 个至少两旧接触的位置，其余点可一次取三点外心恢复。若恰有两个低接触点，则其两个私有新增邻点各至少有三个旧邻点，删低接触点后其公共新增邻点在每一份五染中必异色，二者距离 √3。
+
+相邻低接触点的公共邻点计数，等边三角形的剩余名单与长度二同色定理，两个单位圆至多两个交点。
+
+[原文](../phase-eleven/unit-distance/six-point-low-centres.md)
