@@ -1,0 +1,22 @@
+kanako_before {"available": 9144152064, "swap_free": 85741568, "memory_stall_10s": 0.0, "disk_free": 3076596105216}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+ee3d37239eb01890028541819cdcdad7cda6a2beb3ed6c978327975094d7ef3e  verify_prefix_rebate.py
+225e5e77dded660be86f98eecbd6a002b926ab57dab793f8e84f0505efc3bf0c  verify_rebate_density.py
+window 15000000000000000 density strictly above 1/15000
+rank 1-7: 1 boxes, density >= 19848455/10^10
+rank 8: 116 boxes, density >= 753824/10^10
+rank 9: 132 boxes, density >= 670181/10^10
+rank 10: 66 boxes, density >= 699063/10^10
+rank 11: 21 boxes, density >= 1698082/10^10
+rank 12: 5 boxes, density >= 2518600/10^10
+rank 13: 1 boxes, density >= 10830083/10^10
+window 1000000000000000 density strictly above 1/4000
+rank 1-7: 1 boxes, density >= 19848455/10^10
+rank 8: 77 boxes, density >= 2597007/10^10
+rank 9: 61 boxes, density >= 2580243/10^10
+rank 10: 28 boxes, density >= 3815529/10^10
+rank 11: 8 boxes, density >= 2846809/10^10
+rank 12: 1 boxes, density >= 12218720/10^10
+checked_exit=0
+peak_bytes 17436672

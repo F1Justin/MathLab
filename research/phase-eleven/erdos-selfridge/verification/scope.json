@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "e607f158ef850501448a4a6a3d975bb1e17228c0f12b3cd3aa126b331d0e0c38",
+    "research/phase-eleven/erdos-selfridge/README.md": "cd770730feb1981b8ee7e702560c65f4d14734b16ba30535b86785a3931e0ffb",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -235,7 +235,10 @@
     "research/phase-eleven/erdos-selfridge/singleton-five.md": "86aa5d6aac8a514e01d5a287bddc556b79b6c8276c1ce787983290fa5186874a",
     "research/phase-eleven/erdos-selfridge/prefix-rebate.md": "5296d3c18305bebd6924cc45bed5eb1a4740b9b8dd06369fff81911f4e6552ab",
     "research/phase-eleven/erdos-selfridge/verify_prefix_rebate.py": "ee3d37239eb01890028541819cdcdad7cda6a2beb3ed6c978327975094d7ef3e",
-    "research/phase-eleven/erdos-selfridge/verification/odd-cover-prefix-rebate.log": "2e594d85e7318368a9a02740988eef110a10410fa20d86143dd650919d541134"
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-prefix-rebate.log": "2e594d85e7318368a9a02740988eef110a10410fa20d86143dd650919d541134",
+    "research/phase-eleven/erdos-selfridge/rebate-density.md": "6e470da5c0ef0ae6232bd3da21b5d0814c09c4fec7de6e9d96fee4c597d5f8b4",
+    "research/phase-eleven/erdos-selfridge/verify_rebate_density.py": "225e5e77dded660be86f98eecbd6a002b926ab57dab793f8e84f0505efc3bf0c",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-rebate-density.log": "46d514f9c86f5ea02d7e48e88b0ac06eb90aba65cc52862add719bc34a4606e5"
   },
   "subsequent_scope": [
     {
@@ -763,6 +766,11 @@
       "base_commit": "da189a765eb0661b4a4ac2aac71f87b6b204468d",
       "decision": "全有理数短证。不依赖更大周期窗口和素因子定理。",
       "proof_status": "核对异枝首个损失覆盖整段的几何级数，复核各级增量没有重复扣费。Kanako 独立计算所有有理数。"
+    },
+    {
+      "base_commit": "67ee4e182691743eecb40c17aad232ad00ccd144",
+      "decision": "有限窗口内原周期的均匀计数定理，含整除周期以外的模数倒数和推论。",
+      "proof_status": "复核五个模九前缀的顶点、不同标签的扣减与均匀密度换算，Kanako 全有理数检查两个窗口。"
     }
   ]
 }
