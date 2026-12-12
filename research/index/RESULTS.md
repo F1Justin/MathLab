@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 823 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 825 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6923,3 +6923,21 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 四邻点集合的二元补集互不相交。取三个无公共交点且两两相交于两点的单位圆。
 
 [原文](../phase-eleven/unit-distance/seven-point-circumcentre-count.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-WIDE-FULL-ROW-EXTENSION
+
+对每个秩 n≥2，至少有 ⌊n/2⌋ 列的普通满高 Schubert 板追加任意合法新行后，Z_n 严格交错 Z_{n+1}，行差严格交错 Z_n。独立非负列权只需满足 ∑ min(1,wⱼ) ≥ (n−1)/2。
+
+引入辅助元素，双计数给出相邻二项式变换的比值界。以非负回返核和根处能量估计整行，低阶采用整数多项式证书。
+
+[原文](../phase-eleven/full-height-columns/schubert/wide-row-extension.md)
+
+### ML-SCHUBERT-INCLUSION-WIDTH-RESERVE
+
+若非负选列集权 a 满足 a(∅)=1 且 a(S∪{j})≥pⱼa(S) 对所有 j∉S 成立，其中 0≤pⱼ≤1，∑pⱼ≥(n−1)/2，则任意按包含关系不减的新行使用因子均给严格行间交错。n≥3 的旧行正根处归一行差 B/(C_n A_{n−1}) 大于 1/50。
+
+对新行使用因子和旧权构造同一组包含权下界。大秩用九个因子及 q=2/3 的核求和，低秩逐系数界定。
+
+[原文](../phase-eleven/full-height-columns/schubert/wide-row-extension.md)
