@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "8077d1cf0f997593be059ab7cf9b13ae00c21078363be41d0e94510752e959d6",
+    "research/phase-eleven/erdos-selfridge/README.md": "9b05dbd757487f81b4c0216b068b140f17cc35a628be553c0d52bf80a5e6c7a3",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -230,7 +230,8 @@
     "research/phase-eleven/erdos-selfridge/verification/no45-all-disjoint-kanako.log": "ca117a390076883b7d3a3915c66b8c18058d3d382bbe32218581e6d934cf1dc8",
     "research/phase-eleven/erdos-selfridge/five-projected-fibres.md": "33e818de6a8ba5e75c77142f28b710bb4e85a167ffd102c593b81d0547a1a465",
     "research/phase-eleven/erdos-selfridge/prepare_projected_five.py": "272c6e1488c980896686c7d11f6206e5d76a8b8620c35fada6c3873c826c0cd9",
-    "research/phase-eleven/erdos-selfridge/verify_projected_five.cpp": "39fb328465beaf77e134045a950607f2e3deec200cafbcea2b6ed2ba98b7985d"
+    "research/phase-eleven/erdos-selfridge/verify_projected_five.cpp": "39fb328465beaf77e134045a950607f2e3deec200cafbcea2b6ed2ba98b7985d",
+    "research/phase-eleven/erdos-selfridge/five-outside-prime.md": "37182e16102bd692051948fc7452a696fc489cb7695b1f10ffd51c8bb118659c"
   },
   "subsequent_scope": [
     {
@@ -743,6 +744,11 @@
       "base_commit": "17b7ef008dee65b624409961f05ca18963dee7a2",
       "decision": "所有互异奇数覆盖至少需要十六个五倍模数。",
       "proof_status": "单元素组缩小投影，两种深层容量加强。十四、十五两项重算均完整退出零。"
+    },
+    {
+      "base_commit": "0f508ac1dc193f7026f67437dc3e3dc694de418d",
+      "decision": "五外项取到现有下界时强制出现深层项。",
+      "proof_status": "按三个首位之间的投影重合与余数互斥逐类作有理估计。"
     }
   ]
 }
