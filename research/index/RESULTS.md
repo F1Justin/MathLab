@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 959 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 960 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8149,3 +8149,13 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 无选点的线都必须入选。由线外唯一投影得每条这样的线与同类线的最少交数，把每点的一份贡献在同类线之间均分，排除 2st 个顶点。上界沿用 Héger 与 Hernandez Lucas 的旗构造。
 
 [原文](../phase-eleven/vizing/generalized-quadrangle-domination.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-GQ-MINIMUM-DOMINATING-SETS-ALL-THICK
+
+s,t≥2 的有限广义四边形关联图中，每个最小支配集恰由一条关联边的距离二层与该边一个端点组成，唯一对应旗与端点，总数为 2(s+1)(t+1)(st+1)。
+
+分析分摊取等。各束中心被迫在同一直线上，另一种可能要求 s 整除 t−1，与点图特征值重数的整除条件矛盾。
+
+[原文](../phase-eleven/vizing/generalized-quadrangle-minimum-sets.md)
