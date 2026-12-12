@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 835 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 836 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7039,3 +7039,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 单坐标重数排除负赋值，用正三角形与同圆二次方程恢复圆心像，核对所有五叶或四叶补点的底色支持。
 
 [原文](../phase-eleven/unit-distance/six-one-centre.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-SIX-EXTERIOR-CLOSED
+
+固定 1693 点底图的任意六点平面非五染扩张必须全部取自模内 31,677 个至少有两个旧邻点的位置。
+
+以最小模外点为根，按度数差额补点，核对全部合格六点组的真实单位边和底色延拓。
+
+[原文](../phase-eleven/unit-distance/six-exterior.md)
