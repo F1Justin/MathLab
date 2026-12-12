@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "78ce725ab570260ec1f29a63199c37cf3c6a38a6649b3c16bac383a6ab4a18b1",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "59d6514303ca146627b6b9450829b7b866cc5df681c9741a62395578864295f2",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -77,7 +77,8 @@
     "research/phase-eleven/gessel-lin-zeng/logarithmic-deletions-full-interlacing.md": "3f4a2f626e27aad7d2c250ced3a13237692dc29527bb0cba4d96bd01488f4597",
     "research/phase-eleven/gessel-lin-zeng/retained-sphere-right-half-line.md": "ec431876b844b5ee71aac11472fc11b661d9ce39e283bfe71d115cf516b37c3e",
     "research/phase-eleven/gessel-lin-zeng/interior-unified-saddle.md": "1b80ec4acd1150a039a8ddd18d7dc66632d2084cec89e1a216747b113d0de8a2",
-    "research/phase-eleven/gessel-lin-zeng/interior-imaginary-axis.md": "d6dad0bb12c4148ffa8e3411310455721bb7647f5a42bcc0977479c4a467bbec"
+    "research/phase-eleven/gessel-lin-zeng/interior-imaginary-axis.md": "d6dad0bb12c4148ffa8e3411310455721bb7647f5a42bcc0977479c4a467bbec",
+    "research/phase-eleven/gessel-lin-zeng/interior-quadrant-transfer.md": "66530f21fe2da0269299fb401051c9fa857815cbd8cf26f0d2c574805f35974d"
   },
   "subsequent_scope": [
     {
@@ -313,6 +314,11 @@
       "base_commit": "0ff808d45933b433c680a9e4764735f5c5037f0a",
       "decision": "以纯虚标记的全局增长界控制反向波，再用调和测度和三圆定理延拓单波。",
       "proof_status": "第一象限内的时间系数定理。坐标轴只使用指数上界。"
+    },
+    {
+      "base_commit": "42ecee6a16f1bc457816196fef5d3293c34db33c",
+      "decision": "证明取系数圆上的鞍点支配实际系数并计算根处比值。",
+      "proof_status": "保留比例远离 0、1，x 限定在任意固定负实紧区间。"
     }
   ]
 }

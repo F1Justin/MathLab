@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 832 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 833 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7009,3 +7009,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 正实轴比较反向波的临界模，虚轴用矩极限估计。保留指数精度的原点积分，以水平带最大值和三圆定理传播。
 
 [原文](../phase-eleven/gessel-lin-zeng/interior-quadrant-transfer.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-INTERIOR-CIRCLE-INTERLACING
+
+当保留比例 β 在 (0,1) 的任意固定紧区间，充分大 k 时任意给定的负实紧区间内，等权 A_{k,i} 的根全部简单，相邻列严格交错。每个根的相邻列值与基列导数之比有式 (1) 给出的正渐近首项。
+
+时间势导数是正测度的 Cauchy 变换，圆周对数模严格凹。唯一内鞍给有导数余项的主波，比较两列的相位得到严格符号。
+
+[原文](../phase-eleven/gessel-lin-zeng/interior-circle-interlacing.md)
