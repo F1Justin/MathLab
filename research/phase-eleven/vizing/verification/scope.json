@@ -38,7 +38,8 @@
     "research/phase-eleven/vizing/four-roots-minimal-transversal.md": "c7bf2c347e3fcf38a1b07c953b751b8f8b7784725bacc851ba2eec7e321ba884",
     "research/phase-eleven/vizing/partial-target-fours.md": "9a3f695e35eca37691c288eac76ce12dd7a87b8d1d7d71de9b4a45c0195c8b0a",
     "research/phase-eleven/vizing/four-roots-path.md": "f4bbbc70d6884a26c55bdc5eb96952e9e9fe4854c8eb32862359f58de7ed6e8f",
-    "research/phase-eleven/vizing/four-roots-triangle-tail.md": "ea5e057c66c55d47620f891b7e1b36ddaed9ab2af0ac1f02ba14d2514a35f443"
+    "research/phase-eleven/vizing/four-roots-triangle-tail.md": "ea5e057c66c55d47620f891b7e1b36ddaed9ab2af0ac1f02ba14d2514a35f443",
+    "research/phase-eleven/vizing/four-roots-triangle-witnesses.md": "2c3bb63e62ba4adf39b352eaed42e697fbf9949febae269d717a1047a119987e"
   },
   "subsequent_scope": [
     {
@@ -192,6 +193,11 @@
       "base_commit": "40d538ae2e776c1a4cca119cd7d273ebae5c5ee0",
       "decision": "给定独立最小四元组，共邻图为三角形加悬边，且没有顶点同时接触三锚。",
       "proof_status": "检查两类跨行、暂定列撤回与极小横截集的相容性。"
+    },
+    {
+      "base_commit": "ed92856533196d67c0541ca65393a1bec4667f40",
+      "decision": "共邻图为三角形带悬边，允许三锚共同邻居且每个都有两种专属见证。",
+      "proof_status": "复核见证供应、初始禁色、撤回后的例外限制和末轮改色。"
     }
   ]
 }

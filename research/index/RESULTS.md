@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1057 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1059 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -9077,3 +9077,13 @@ g 在一切正参数下的正根下确界等于全双格路径 U 的首根，乘
 用零点方程消去四次项，选取精确参照权重并在共振的末阶检验系数。
 
 [原文](../phase-eleven/partition-zeros/ordinary/ordinary-margin-resonant.md) · [核验](../phase-eleven/partition-zeros/verification/margin-resonance.log)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-FOUR-ANCHOR-TRIANGLE-WITNESSES
+
+独立最小支配四元组的共邻图是三角形 abc 加 cd。每个三锚公共邻居在其闭邻域外都有 a、b 的专属行时，对任意搭档有指定四锚的整数投影。
+
+提前指定三锚单列，以专属行供应两色。将可能引入三锚共同邻居的双列同时处理，并在撤回时保留所有见证。
+
+[原文](../phase-eleven/vizing/four-roots-triangle-witnesses.md)
