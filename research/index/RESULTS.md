@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1002 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1004 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8527,3 +8527,21 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 将加法子群各陪集的实部模三约化至九元域，利用范数的两项赋值奇偶相反，再取常数坐标。
 
 [原文](../phase-eleven/unit-distance/sqrt-three-reverse-table.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-FIXED-RANK-STIELTJES
+
+固定 k 和 y>0 时，各保留列除以二项式数后为支集含开区间的 Stieltjes 矩列。每个连续截段的二项式标记在偶次时无实根，奇次时恰有一个简单负根。
+
+将完全齐次多项式表示为独立指数变量之和的幂矩，在 N 上正混合，对广义 Vandermonde 行列式的乘积积分。
+
+[原文](../phase-eleven/gessel-lin-zeng/row-moment-obstruction.md)
+
+### ML-GLZ-INSERTION-POSITIVE-SCALE-EIGHT
+
+行间插入行列式 K_m 在 y=(1/2+m/(4k))2^(−k−m) 上，对充分大 k 同时在 1≤m≤8 为正、9≤m≤k 为负。临界规范化值为 2/(3k)+O(k^(−2))。
+
+比较二字母项的无放回取样和有放回模型，统一控制其余尾项，再用阶乘矩处理临界值。
+
+[原文](../phase-eleven/gessel-lin-zeng/row-moment-obstruction.md)
