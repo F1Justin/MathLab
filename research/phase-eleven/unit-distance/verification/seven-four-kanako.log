@@ -1,0 +1,36 @@
+kanako
+3e9909f2052066c1cce24d2e2207092defcf35e07faa1944f8be942a72261a0a  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-four.fXRmvNOW/research/phase-eleven/unit-distance/verify-seven-four.cpp
+7789f962c8d362967df8d3ca3ad2f25b1ef693fb285d0c40629443a71d6f62b7  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-four.fXRmvNOW/research/phase-eleven/unit-distance/verify-six-two-centres.py
+107fa30ee75357116bae0c3bee7b6a052e78c09a11bd5d42da986ae21fd1761e  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-four.fXRmvNOW/research/phase-eleven/unit-distance/run-seven-four.sh
+79f24dfcb7efa9cd8b76772861caf2bb83c658f9d2640dd2c4910efa59fb676f  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-four.fXRmvNOW/research/phase-eleven/unit-distance/planar-exterior/verify-five-exterior-attachments.py
+7b148e97bfc1d4e622d711dbb1bc4b3cf364875a334f29a94072abe12c8ede6a  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-four.fXRmvNOW/research/phase-eleven/unit-distance/planar-exterior/verify-exterior-four-attachments.py
+2e124ee8eb6308352c6d3c74a74d348059c18be40d273b0ba50b3f7afbf6e96f  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-four.fXRmvNOW/research/phase-eleven/unit-distance/planar-exterior/verify-exterior-contact-arcs.py
+b48f6a61ef48ded13e8e249c86d81447af5bb39aed06fe91d303b8f016bb0618  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-four.fXRmvNOW/research/phase-eleven/unit-distance/planar-exterior/finish-unit-circle-cover.py
+052a5648b7633291ccb7b4ffcab6b5c9c18d5a1e98a559d0d034a0e4789a2c99  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-four.fXRmvNOW/research/phase-eleven/unit-distance/verification/k-double-contacts.json.gz
+guard_before not-found inactive
+kanako_before {"available": 13290135552, "swap_free": 192512, "memory_stall_10s": 0.0, "disk_free": 3077874540544}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+anchor 1 centres 32 stars 438 whole 21 connected 4837 7521 isolate 6574 pairs 0 singles 622077 gaps 0 seconds 1.67965
+anchor 10 centres 366 stars 10277 whole 418 connected 168944 319059 isolate 233864 pairs 0 singles 20929140 gaps 0 seconds 1.84606
+anchor 100 centres 3877 stars 200941 whole 5247 connected 2379116 4957613 isolate 4480436 pairs 0 singles 268810845 gaps 0 seconds 3.88902
+anchor 200 centres 7963 stars 456023 whole 13073 connected 5972748 12457726 isolate 11633293 pairs 0 singles 738760171 gaps 0 seconds 6.92232
+anchor 300 centres 12578 stars 833506 whole 25262 connected 11398031 23820419 isolate 20851611 pairs 0 singles 1364303154 gaps 0 seconds 10.7922
+anchor 400 centres 16775 stars 1117699 whole 32812 connected 14982566 31607364 isolate 26717449 pairs 0 singles 1760234778 gaps 0 seconds 13.523
+anchor 500 centres 21056 stars 1427811 whole 42113 connected 19281810 40376093 isolate 33945110 pairs 0 singles 2267078996 gaps 0 seconds 16.6858
+anchor 600 centres 25188 stars 1669028 whole 48991 connected 22263206 46528158 isolate 43065398 pairs 0 singles 2696248842 gaps 0 seconds 19.4535
+anchor 700 centres 29532 stars 1996407 whole 58028 connected 26318967 55099729 isolate 49698529 pairs 0 singles 3129487532 gaps 0 seconds 22.5214
+anchor 800 centres 33750 stars 2325117 whole 66939 connected 30397322 63547126 isolate 60460845 pairs 0 singles 3666632726 gaps 0 seconds 25.7594
+anchor 900 centres 38050 stars 2653484 whole 76139 connected 34642708 72635823 isolate 68332821 pairs 0 singles 4145329499 gaps 0 seconds 28.9068
+anchor 1000 centres 42505 stars 2994177 whole 86361 connected 39230490 82250581 isolate 77732997 pairs 0 singles 4736064326 gaps 0 seconds 32.4459
+anchor 1100 centres 47040 stars 3349098 whole 96045 connected 43499568 90921918 isolate 84952038 pairs 0 singles 5250897177 gaps 0 seconds 35.7313
+anchor 1200 centres 51081 stars 3618419 whole 103532 connected 46917565 98005208 isolate 93026558 pairs 0 singles 5706679043 gaps 0 seconds 38.6004
+anchor 1300 centres 55225 stars 3875704 whole 109682 connected 49798007 104196691 isolate 98959698 pairs 0 singles 6053673558 gaps 0 seconds 41.0816
+anchor 1400 centres 59261 stars 4099381 whole 114905 connected 52104373 108953374 isolate 103680547 pairs 0 singles 6324148958 gaps 0 seconds 43.2625
+anchor 1500 centres 63311 stars 4353278 whole 122319 connected 55276113 115284335 isolate 109198742 pairs 0 singles 6707365816 gaps 0 seconds 45.8759
+anchor 1600 centres 67406 stars 4600412 whole 129745 connected 58394205 121678651 isolate 115114542 pairs 0 singles 7091806391 gaps 0 seconds 48.4714
+anchor 1693 centres 71303 stars 4802727 whole 135913 connected 60976251 127003116 isolate 120305628 pairs 0 singles 7431628667 gaps 0 seconds 50.8006
+{"both": 127003116, "centres": 71303, "gaps": 0, "instance_sha256": "668e15e27e1a6180f18c3c23562b27e7d017c71a7c0d3dad0ea21b034368396a", "isolate_tests": 120305628, "models": 984, "old_links": 98570, "one": 60976251, "pair_failures": 0, "positions": 38059, "roots": [1402957656, 693605732], "site_links": 210891, "stars": 4802727, "two_singles": 7431628667, "whole": 135913, "with_fifth": 5995370}
+peak_bytes 401924096
+guard_exit 0
+LoadState=not-found
+ActiveState=inactive

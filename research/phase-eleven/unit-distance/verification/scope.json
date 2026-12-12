@@ -430,7 +430,8 @@
     "research/phase-eleven/unit-distance/planar-six-point-closure.md": "13c61964cf13ce8d683d42bc552ff5854996bf04de49ea321e42fb2d8c85f09e",
     "research/phase-eleven/unit-distance/eight-sites-contact-extremizers.md": "9276b9f59fffd88a6adb99e98997be4b3b88196a44972fda578fa1546bf0976b",
     "research/phase-eleven/unit-distance/half-unit-circle-equality.md": "370f183de45f87b25b46c6a986017ac26f433c4121de961995bc656d19138a67",
-    "research/phase-eleven/unit-distance/seven-multiple-centres.md": "86884f5bdc9eb1f7eed696fce2725aaa79feb89039fba9d934ce58fd0d7d65c4"
+    "research/phase-eleven/unit-distance/seven-multiple-centres.md": "86884f5bdc9eb1f7eed696fce2725aaa79feb89039fba9d934ce58fd0d7d65c4",
+    "research/phase-eleven/unit-distance/seven-high-degree-centre.md": "d6d9f771e3c812b13c1fd1be5bbac682fb172d5c0ab0063f039978e3cc478000"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1263,6 +1264,11 @@
       "base_commit": "c81bc6c16bc864e78f927d2f9d09abe88ed48f97",
       "decision": "七点扩张的唯一低接触点必须恰有四个新邻点和一个旧邻点。",
       "proof_status": "按圆周上有边与无边分枝，结合度数和底色交集排除。"
+    },
+    {
+      "base_commit": "a34f241112f0b673795bfef30c6009e3356e8f51",
+      "decision": "七点扩张的候选点全部在两接触位置表中。",
+      "proof_status": "用唯一旧邻点恢复候选圆心并补齐两点，逐分枝核对五染支持。"
     }
   ]
 }
