@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 942 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 943 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7995,3 +7995,13 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 共轭分解给出有理函数留数的模，用 Cauchy–Schwarz 控制同时求导后的行列式，从四个交错关系归纳。整数 Sturm 序列验证有限范围。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-turan-transfer.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-DIAGONAL-FIRST-NEWTON-SHARP
+
+对每个 n≥3 和实数 q≠1，g_{n,0}g_{n,2}<g_{n,1}²/2 且 H_{n,1}>0。q=1 两式均取等。1/2 是第一式的最小统一常数。
+
+对共轭分解的每个极点估算 q∂q−1，保留非零常数余量，以二次平方控制两步递推。q=0 的比值收敛到 1/2。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-first-newton.md)

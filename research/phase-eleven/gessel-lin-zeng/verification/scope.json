@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "d2e754e4bf194a00601389717246b966cfcd14f467c9cec542bcfec87e036f15",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "8245d7b760ea26d9287e5d55a6345a9b6e3f43c8a87ed07572c22bc3165c481e",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -88,7 +88,8 @@
     "research/phase-eleven/gessel-lin-zeng/diagonal-bezout-certificate.md": "e6bd34e2e13a349658703ad97409d921ae5fe4f63aff73fa5ed20868e52b0cca",
     "research/phase-eleven/gessel-lin-zeng/diagonal-turan-transfer.md": "549e2bff302fc041bff33d6e7aacfc4ecdf4d965a01550df1c42048da639cb77",
     "research/phase-eleven/gessel-lin-zeng/check_diagonal_turan.py": "be75d2b6a44e3f3ba9cda6fd6adc31e46e019de38cdfc4e5130cc03f5ef8198f",
-    "research/phase-eleven/gessel-lin-zeng/verification/diagonal-turan-kanako.log": "4f0d594782f8b46db54d81560a0c5ca38909d90afdddeb8ca4614fd92eb60ecf"
+    "research/phase-eleven/gessel-lin-zeng/verification/diagonal-turan-kanako.log": "4f0d594782f8b46db54d81560a0c5ca38909d90afdddeb8ca4614fd92eb60ecf",
+    "research/phase-eleven/gessel-lin-zeng/diagonal-first-newton.md": "ded3d6de0a21e57d1efe3dad2ecf165cb5bb6a36afa464ff5c788164b512ba05"
   },
   "subsequent_scope": [
     {
@@ -374,6 +375,11 @@
       "base_commit": "56a5068e637a304b2aed264d64f4651f55a7d4e4",
       "decision": "由相邻四项的混合行列式归约对角交错，并精确验证到时间三十五。",
       "proof_status": "复共轭分解和留数比较给出解析归约。Kanako 整系数 Sturm 复算覆盖 272 个行列式。"
+    },
+    {
+      "base_commit": "3d2fecca3ba9c13b8b3dcb03f159617cd835c5e9",
+      "decision": "对角第一列所得牛顿型常数 1/2 对全时间锐利，混合判据尚需处理第二列起的内部指标。",
+      "proof_status": "解析证明。核对初始时间两个整系数 Sturm 链、对角求导余项边界与 q=0 极限。"
     }
   ]
 }

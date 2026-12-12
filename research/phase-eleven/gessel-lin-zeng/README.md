@@ -214,3 +214,5 @@ python3 -B verify.py
 [固定时间行列式的结构](diagonal-bezout-endpoints.md)给出奇数步 n=2l+1 时的零点阶 l(l+1) 和余式次数 n(n−1)，并证明整个负半轴及正半轴两个端点附近的正定性。
 
 [混合 Turán 归约](diagonal-turan-transfer.md)把固定时间相邻交错化为一族实轴非负性条件。由此严格交错已核至 $2k-i\le35$，含 $k>25$ 的部分项。
+
+[第一列锐利不等式](diagonal-first-newton.md)证明了所有时间 $n\ge3$ 的混合条件 $H_{n,1}$，并给出 $g_{n,0}g_{n,2}\le g_{n,1}^2/2$ 的最佳统一常数。
