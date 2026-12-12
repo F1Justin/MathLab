@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 803 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 804 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6733,3 +6733,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 小标记鞍整圆归一化，双时间波的复邻域导数估计及原点 theta 带的绝对相位匹配。
 
 [原文](../phase-eleven/gessel-lin-zeng/small-proportion-right-half-line.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-TOP-TWO-HEIGHTS-ALL-RANKS
+
+任意秩 n≥3、任意多高 n−2 和 n−1 的列，每个非空可行指定选列集的 gamma 贡献除以 y 后严格交错空板。任意非负选列集权与单位空集权给 n 个简单负 Z 根。当 n≥69 且 1≤m≤n/6 时，纯 n−2 高的向外商在每个正节点均大于同规模满高商的四分之一。
+
+路径反转将最后一行的损失化为首行组，比较两组精确留数，用定量 Abel 尾和与相邻两步矩差吸收损失，再接合稠密选择与低秩定理。
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-all-ranks.md)
