@@ -1,8 +1,8 @@
 # 集合划分零点
 
-[149 页合订稿](../../../papers/editions/partition-zeros/partition-zeros.pdf) · [LaTeX 源码](../../../papers/editions/partition-zeros/partition-zeros-source.zip) · [独立复算包](../../../papers/editions/partition-zeros/partition-zeros-reproduction.zip) · [解压复算回执](../../../papers/editions/partition-zeros/edition-replay.log)
+[154 页合订稿](../../../papers/editions/partition-zeros/partition-zeros.pdf) · [LaTeX 源码](../../../papers/editions/partition-zeros/partition-zeros-source.zip) · [独立复算包](../../../papers/editions/partition-zeros/partition-zeros-reproduction.zip) · [解压复算回执](../../../papers/editions/partition-zeros/edition-replay.log)
 
-截至 2026 年 12 月 12 日。基线取 [8389abe](https://github.com/F1Justin/MathLab/tree/8389abe06193a27e456a22e2f4b627a8374bb425)，逐定理登记见[总索引](../../index/RESULTS.md)。
+[发行版及补充材料](https://doi.org/10.5281/zenodo.25117011) 含第 36、37 章。原合订基线取 [8389abe](https://github.com/F1Justin/MathLab/tree/8389abe06193a27e456a22e2f4b627a8374bb425)，逐定理登记见[总索引](../../index/RESULTS.md)。
 
 **[单位 Gamma 形状的全阶定理](ordered/unit-theorem.md)**　对每个 \(0<\kappa\le1,\ j\ge2,\ n\ge0\)，第 \(n\) 行恰有 \(\lfloor n/j\rfloor\) 个简单负实根。任意连续 \(j+1\) 行两两严格交错，后行的同秩根更靠右。这是对所有起点都能保证的最大窗口。固定阈值、固定顺位的根在归一化坐标中一致趋向同一个边缘。
 

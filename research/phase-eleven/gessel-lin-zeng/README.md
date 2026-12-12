@@ -2,7 +2,7 @@
 
 **[整行最终严格交错](eventual-all-column-interlacing.md)。** 存在与列号无关的绝对整数 \(k_0\)。对每个 \(k\ge k_0\) 和全部 \(0\le i\le k\)，等权列 \(A_{k,i}\) 有 \(2k-i-1\) 个简单负根，相邻列逐隙严格交错。这把[原猜想 15](https://arxiv.org/pdf/1201.0622#page=17)剩余的实根问题缩至有限初段。尚无 \(k_0\) 的显式上界，已验算范围与渐近定理还不能衔接。
 
-较早的固定保留数结果如下。给定任意保留数上限 $M$，当 $k$ 充分大时，等权 Jacobi–Stirling 下降多项式的保留数 $0,\ldots,M$ 构成全根严格交错链。每个固定保留数因此最终只有简单负根。证明仍留有随 $M$ 变化的有限初段，全参数猜想尚开放。[严格相邻交错](retained-adjacent-interlacing.md) · [独立的实根计数](retained-moving-left.md)
+[英文 v2 与核验附件](https://doi.org/10.5281/zenodo.25117280) · 较早的固定保留数结果如下。给定任意保留数上限 $M$，当 $k$ 充分大时，等权 Jacobi–Stirling 下降多项式的保留数 $0,\ldots,M$ 构成全根严格交错链。每个固定保留数因此最终只有简单负根。证明仍留有随 $M$ 变化的有限初段，全参数猜想尚开放。[严格相邻交错](retained-adjacent-interlacing.md) · [独立的实根计数](retained-moving-left.md)
 
 实根性经精确整数运算验证至 $k=25$，覆盖此前文献未给出全参数证明的 190 个 $(k,i)$，并同时得到这一范围内的严格相邻交错。任意非负加权的五删族在 $k=16$ 首次失败。对其首尾删法，权重轴上恰有两个开区间产生一对非实根，四个端点各出现一个实二重根。
 
@@ -183,7 +183,7 @@ python3 -B verify.py
 
 **全根交错推进到任意固定倍数的对数删除。** 对每个 \(A>0\) 和充分大 \(k\)，所有 \(0\le i\le A\log k\) 的列均有满次数个简单负根，相邻列严格交错。[反射积分与全根拼接](logarithmic-deletions-full-interlacing.md)
 
-**固定正比例内的全根交错。** 存在绝对常数 \(\varepsilon>0\)，当 \(k\) 充分大，所有 \(0\le i\le\varepsilon k\) 的等权列都有满次数个简单负根，相邻两列逐隙严格交错。这覆盖了任意 \(i=o(k)\) 的全部根。中间比例与另一端的统一处理仍待完成。[证明与左端留数首项](small-proportion-full-interlacing.md)
+**固定正比例内的全根交错。** 存在绝对常数 \(\varepsilon>0\)，当 \(k\) 充分大，所有 \(0\le i\le\varepsilon k\) 的等权列都有满次数个简单负根，相邻两列逐隙严格交错。这覆盖了任意 \(i=o(k)\) 的全部根。中间比例和另一端已在[整行大阶定理](eventual-all-column-interlacing.md)合并。[证明与左端留数首项](small-proportion-full-interlacing.md)
 
 [小保留比例的右半轴定理](retained-sphere-right-half-line.md)对每个固定 T>0，覆盖所有充分大的 k 和 0≤m≤ε_T k。保留 m 个带横线字母时，从原点到 −T 的根全部简单，相邻列逐隙严格交错。m=o(k) 时覆盖除 o(k) 外的全部位置，并给出任意固定负实紧区间内同序根差的渐近首项。
 

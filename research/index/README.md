@@ -1,6 +1,6 @@
 # MathLab theorem register
 
-[逐定理成果总表](RESULTS.md) · [Reviewed records](results.jsonl) · [Statement catalogue](source-statements.jsonl) · [December 10 papers](../phase-eleven/closeout/publications.md) · [December 9 audit](../harvest/2026-12-09/README.md)
+[逐定理成果总表](RESULTS.md) · [Reviewed records](results.jsonl) · [Statement catalogue](source-statements.jsonl) · [December 12 editions](../phase-eleven/closeout/2026-12-12.md) · [December 10 papers](../phase-eleven/closeout/publications.md) · [December 9 audit](../harvest/2026-12-09/README.md)
 
 Each reviewed result has a stable ID, exact statement, original source, proof or certificate scope, publication status, priority context and disposition. A date on a Git source identifies its earliest located file or pinned appearance. A date on an archived model answer identifies the recorded output. Both can lag the first derivation.
 
@@ -29,3 +29,5 @@ The Git version scan visits every locally available commit tree, including reflo
 The saved-response inventory extracts visible assistant text from existing Responses API envelopes and compares it with local `answer.md` copies. It records truncated and failed calls, preserves both source locations when copies differ, and points to candidates outside code and handoff blocks. It reads local files and records SHA-256 digests in the private freeze. Review the mathematical claims against the ledger, including repeated conclusions with different wording. [Example review](../harvest/2026-12-09/model-response-audit.md)
 
 The edition check reads the four-column publication table and its anonymous receipts in the selected harvest directory. GitHub Actions runs the offline comparison against the latest saved harvest by date. The comparison checks recorded publication status and PDF identity across GitHub and Zenodo. A GitHub release without uploaded assets uses the PDF at its public tag. The optional `--live` check reads the public APIs for availability, file inventories and newer versions. File digests come from the archived downloads. A Hexagon draft stays listed as pending even when its earlier edition or companion paper is publicly available. [Edition table and receipts](../harvest/2026-12-09/publications.md)
+
+Run python3 -B research/phase-eleven/closeout/check-editions.py to compare the December 12 edition tree with its stored public download hashes.

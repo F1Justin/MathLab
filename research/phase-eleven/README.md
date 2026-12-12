@@ -1,6 +1,6 @@
 # MathLab 第十一期
 
-本会话的研究、证明和复算均归入第十一期。 [成果总表](成果总表.md)
+[成果总表](成果总表.md) · [12 月 12 日发行与复核](closeout/2026-12-12.md) · [12 月 10 日初版](closeout/publications.md)
 
 - [四次 Cayley 染色与全秩高度证书](quartic-colouring/README.md)
 - [宽板严格交错与二次铅笔](wide-board-interlacing/README.md)

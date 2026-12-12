@@ -1,0 +1,1483 @@
+{
+  "freeze": "2026-12-12",
+  "research_base": "458a1d7b592f87041e135d529ff733e067d9965a",
+  "baseline": [
+    {
+      "edition": "erdos-7",
+      "as_of_utc": "2026-12-12T08:34:16+00:00",
+      "github": {
+        "tag": "erdos-7-v1.0.0",
+        "target": "1d24dc09b393393a843a0cc0e879c22412652a45",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/erdos-7-v1.0.0",
+        "published": "2026-12-10T14:32:52Z",
+        "assets": {
+          "erdos-7-reproduction.zip": {
+            "size": 17710,
+            "sha256": "ce946f1ca71468f63ea09f6aecbd0dc7202457e787f9428e19d68bedb2f24fbe",
+            "matches_local": true
+          },
+          "erdos-7-source.zip": {
+            "size": 7065,
+            "sha256": "c0b61e418382077becf80f8398d06be83517c95f6c14b59df9e9eec25131f3a5",
+            "matches_local": true
+          },
+          "erdos-7.pdf": {
+            "size": 298023,
+            "sha256": "212af7a7341034678d52eb10a9c2cd3b2aaa0a8a57a494a2368dff2ae31ac6a0",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 332,
+            "sha256": "0c71fb4b8d5c1108f8e34536977baa68ca563487432a71087caa67ce6fbc56bc",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25057272",
+        "concept": "10.5281/zenodo.25057271",
+        "latest": "https://zenodo.org/api/records/25057272/versions/latest",
+        "title": "The least common multiple of an odd distinct covering exceeds 10^15",
+        "version": "1.0.0",
+        "files": {
+          "erdos-7-source.zip": {
+            "size": 7065,
+            "sha256": "c0b61e418382077becf80f8398d06be83517c95f6c14b59df9e9eec25131f3a5",
+            "matches_local": true
+          },
+          "erdos-7-reproduction.zip": {
+            "size": 17710,
+            "sha256": "ce946f1ca71468f63ea09f6aecbd0dc7202457e787f9428e19d68bedb2f24fbe",
+            "matches_local": true
+          },
+          "erdos-7.pdf": {
+            "size": 298023,
+            "sha256": "212af7a7341034678d52eb10a9c2cd3b2aaa0a8a57a494a2368dff2ae31ac6a0",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": false,
+      "hexagon": {
+        "id": "2612.01077v1",
+        "title": "The least common multiple of an odd distinct covering exceeds $10^{15}$",
+        "url": "https://hexagonmath.org/abs/2612.01077v1",
+        "pages": 5,
+        "date": "2026-12-10 15:16:12",
+        "humanUnderstanding": "none",
+        "authorshipMode": "no-human-author-claimed",
+        "pdf_sha256": "e1a5461f2651af74d75a8f1edac28b90e829262855806e6f06b3a5b0b0447cd8",
+        "source_sha256": "f7b4275cea51003d1842ea5bdcb5ea1e08170e0dd8a187ce3bc13eeea9e6c430",
+        "source_files": {
+          "erdos-7.tex": "768092d349f8b0075eb3fd48f864f32e379b0367a999a897e7b2f9da8eea09da"
+        },
+        "same_source_content": true,
+        "same_pdf_text_ignoring_spaces": false,
+        "platform_stamp_count": 1,
+        "same_text_ignoring_spaces_and_platform_stamp": true
+      },
+      "same_shared_files": true
+    },
+    {
+      "edition": "erdos-30",
+      "as_of_utc": "2026-12-12T08:34:29+00:00",
+      "github": {
+        "tag": "erdos-30-v1.0.0",
+        "target": "1d24dc09b393393a843a0cc0e879c22412652a45",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/erdos-30-v1.0.0",
+        "published": "2026-12-10T14:32:50Z",
+        "assets": {
+          "erdos-30-reproduction.zip": {
+            "size": 8292,
+            "sha256": "5cbee3006be59844aa863c4f6a02fe9ebabec8f6b8d38e3d9439d9601ac0751c",
+            "matches_local": true
+          },
+          "erdos-30-source.zip": {
+            "size": 41803,
+            "sha256": "30fc53a2438c68f4f197765336497676dbfb8a6cf36fdaa0bd80d171c07e7ef8",
+            "matches_local": true
+          },
+          "erdos-30.pdf": {
+            "size": 541511,
+            "sha256": "0a354df7d6a6aa9a38c1293d504a8e552c84ab840928d285d5fbba2fbab164d2",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 336,
+            "sha256": "69c91691a2749c2787af66534e86e68b57f55fa1499b0c45dbdf09e460a9b9ba",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25058848",
+        "concept": "10.5281/zenodo.25058847",
+        "latest": "https://zenodo.org/api/records/25058848/versions/latest",
+        "title": "Difference constraints, rigidity, and windows for finite Sidon sets",
+        "version": "1.0.0",
+        "files": {
+          "erdos-30-source.zip": {
+            "size": 41803,
+            "sha256": "30fc53a2438c68f4f197765336497676dbfb8a6cf36fdaa0bd80d171c07e7ef8",
+            "matches_local": true
+          },
+          "erdos-30-reproduction.zip": {
+            "size": 8292,
+            "sha256": "5cbee3006be59844aa863c4f6a02fe9ebabec8f6b8d38e3d9439d9601ac0751c",
+            "matches_local": true
+          },
+          "erdos-30.pdf": {
+            "size": 541511,
+            "sha256": "0a354df7d6a6aa9a38c1293d504a8e552c84ab840928d285d5fbba2fbab164d2",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": false,
+      "hexagon": {
+        "id": "2612.01079v1",
+        "title": "Difference constraints, rigidity, and windows for finite Sidon sets",
+        "url": "https://hexagonmath.org/abs/2612.01079v1",
+        "pages": 30,
+        "date": "2026-12-10 15:16:42",
+        "humanUnderstanding": "none",
+        "authorshipMode": "no-human-author-claimed",
+        "pdf_sha256": "dda50f5144f343bdbdee4b8e223e0ce8b74665ea19b420504537e5b454c289c8",
+        "source_sha256": "6f0b55f6af31353bc7a010dee9fd4a88289060ae2cb685580ba3eb4a03badc84",
+        "source_files": {
+          "erdos-30.tex": "ce6fbc187007fc1c0a47e1cfb5b896fcf69a9c1a4073f1366d59ed033e166ed2"
+        },
+        "same_source_content": true,
+        "same_pdf_text_ignoring_spaces": false,
+        "platform_stamp_count": 1,
+        "same_text_ignoring_spaces_and_platform_stamp": true
+      },
+      "same_shared_files": true
+    },
+    {
+      "edition": "erdos-64",
+      "as_of_utc": "2026-12-12T08:34:29+00:00",
+      "github": {
+        "tag": "erdos-64-v1.0.0",
+        "target": "1d24dc09b393393a843a0cc0e879c22412652a45",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/erdos-64-v1.0.0",
+        "published": "2026-12-10T14:32:51Z",
+        "assets": {
+          "erdos-64-reproduction.zip": {
+            "size": 12159,
+            "sha256": "9b77523a6d9bc8bba5a2ca1b3d0b6961a791eec9db1e01bd03910e9651fda409",
+            "matches_local": true
+          },
+          "erdos-64-source.zip": {
+            "size": 34766,
+            "sha256": "eb118fdcd88147e06b2f289045b6286e7f152f991c77a10456610037fb878a7e",
+            "matches_local": true
+          },
+          "erdos-64.pdf": {
+            "size": 440968,
+            "sha256": "80e61e61e2b6010b38725b0c967e7ee1172704e5313bfc9ddba094edb74357ac",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 336,
+            "sha256": "a22bab00a49033f60719cc200c2958dabf629fa9ccc257cf66c464d79c7e48b9",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25058929",
+        "concept": "10.5281/zenodo.25058928",
+        "latest": "https://zenodo.org/api/records/25058929/versions/latest",
+        "title": "Power-of-two cycles in Petersen covers and sparse graphs",
+        "version": "1.0.0",
+        "files": {
+          "erdos-64.pdf": {
+            "size": 440968,
+            "sha256": "80e61e61e2b6010b38725b0c967e7ee1172704e5313bfc9ddba094edb74357ac",
+            "matches_local": true
+          },
+          "erdos-64-source.zip": {
+            "size": 34766,
+            "sha256": "eb118fdcd88147e06b2f289045b6286e7f152f991c77a10456610037fb878a7e",
+            "matches_local": true
+          },
+          "erdos-64-reproduction.zip": {
+            "size": 12159,
+            "sha256": "9b77523a6d9bc8bba5a2ca1b3d0b6961a791eec9db1e01bd03910e9651fda409",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": false,
+      "hexagon": {
+        "id": "2612.01080v1",
+        "title": "Power-of-two cycles in Petersen covers and sparse graphs",
+        "url": "https://hexagonmath.org/abs/2612.01080v1",
+        "pages": 26,
+        "date": "2026-12-10 15:16:35",
+        "humanUnderstanding": "none",
+        "authorshipMode": "no-human-author-claimed",
+        "pdf_sha256": "34317cc46c5c23e3be576739e80b220e5edd7419fd170b9b37fcf8d647adfb53",
+        "source_sha256": "6b21ca7d63017800f047a12d66a67a1807373588d67839e2e3c58aadd9b68091",
+        "source_files": {
+          "erdos-64.tex": "f2efdc15ba94bde34f5e9a8bec48e049d562fd0869e8a7609159b1dc867a47d3"
+        },
+        "same_source_content": true,
+        "same_pdf_text_ignoring_spaces": false,
+        "platform_stamp_count": 1,
+        "same_text_ignoring_spaces_and_platform_stamp": true
+      },
+      "same_shared_files": true
+    },
+    {
+      "edition": "erdos-66",
+      "status": "historical metadata only",
+      "tag": "erdos-66-v1.0.0",
+      "doi": "10.5281/zenodo.25058979",
+      "hexagon_id": "2612.01081v1"
+    },
+    {
+      "edition": "jacobi-stirling-descent",
+      "as_of_utc": "2026-12-12T08:34:15+00:00",
+      "github": {
+        "tag": "jacobi-stirling-descent-v1.0.0",
+        "target": "1d24dc09b393393a843a0cc0e879c22412652a45",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/jacobi-stirling-descent-v1.0.0",
+        "published": "2026-12-10T14:32:51Z",
+        "assets": {
+          "jacobi-stirling-descent-reproduction.zip": {
+            "size": 64851,
+            "sha256": "7fe28aa75e57f5ae3989dd5cb3c28c060b4a4b909a5c909d9de25ab2b7b79ee4",
+            "matches_local": true
+          },
+          "jacobi-stirling-descent-source.zip": {
+            "size": 5783,
+            "sha256": "4bc95ba422165319553ed01a8a57ac7d0d0b33f811dd0e894efbd93854099097",
+            "matches_local": true
+          },
+          "jacobi-stirling-descent.pdf": {
+            "size": 268718,
+            "sha256": "648b057ccb129f38e210960a435b0bba7a1a4c54d7b50ad9eaeb2b20f3bf22ef",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 396,
+            "sha256": "fcc39c4d86fba186d0e28e9aa9e4b8d206b30d4ddc473c7e1827fb6e9399ce74",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25059040",
+        "concept": "10.5281/zenodo.25059039",
+        "latest": "https://zenodo.org/api/records/25059040/versions/latest",
+        "title": "Interlacing and weighted obstructions for Jacobi–Stirling descent polynomials",
+        "version": "1.0.0",
+        "files": {
+          "jacobi-stirling-descent-reproduction.zip": {
+            "size": 64851,
+            "sha256": "7fe28aa75e57f5ae3989dd5cb3c28c060b4a4b909a5c909d9de25ab2b7b79ee4",
+            "matches_local": true
+          },
+          "jacobi-stirling-descent-source.zip": {
+            "size": 5783,
+            "sha256": "4bc95ba422165319553ed01a8a57ac7d0d0b33f811dd0e894efbd93854099097",
+            "matches_local": true
+          },
+          "jacobi-stirling-descent.pdf": {
+            "size": 268718,
+            "sha256": "648b057ccb129f38e210960a435b0bba7a1a4c54d7b50ad9eaeb2b20f3bf22ef",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": false,
+      "hexagon": {
+        "id": "2612.01082v1",
+        "title": "Interlacing and weighted obstructions for Jacobi–Stirling descent polynomials",
+        "url": "https://hexagonmath.org/abs/2612.01082v1",
+        "pages": 4,
+        "date": "2026-12-10 16:15:55",
+        "humanUnderstanding": "none",
+        "authorshipMode": "no-human-author-claimed",
+        "pdf_sha256": "ac3e3ea19bbbf853eca65d677d41dd8b6ea4b1f935c9fc5535d395f8001a25b1",
+        "source_sha256": "3b9779b5ec4e2b4b5a398a66191ee3b8907650468068550e935d4f08d595ea69",
+        "source_files": {
+          "jacobi-stirling-descent.tex": "06a914a4f704da6c3613ac869aa5ab9bfd7150005df5c92422f16fba97187da2"
+        },
+        "same_source_content": true,
+        "same_pdf_text_ignoring_spaces": false,
+        "platform_stamp_count": 1,
+        "same_text_ignoring_spaces_and_platform_stamp": true
+      },
+      "same_shared_files": true
+    },
+    {
+      "edition": "schubert-positive-nodes",
+      "as_of_utc": "2026-12-12T09:24:30+00:00",
+      "github": {
+        "tag": "schubert-positive-nodes-v1.0.0",
+        "target": "1d24dc09b393393a843a0cc0e879c22412652a45",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/schubert-positive-nodes-v1.0.0",
+        "published": "2026-12-10T14:32:53Z",
+        "assets": {
+          "schubert-positive-nodes-reproduction.zip": {
+            "size": 49124,
+            "sha256": "1b1147f1e330fce1d0580c9fac57a4c2bb4595f637379b76af42ce77544b6e4d",
+            "matches_local": true
+          },
+          "schubert-positive-nodes-source.zip": {
+            "size": 5101,
+            "sha256": "baf240c90df563abc6c3dfc612b462cf4987170f80b04c899904fc42aaa71d71",
+            "matches_local": true
+          },
+          "schubert-positive-nodes.pdf": {
+            "size": 255305,
+            "sha256": "dc7ad705675cd6439c7d163c3701a0546ec6cbf9b60ab84a18170e1b3872a245",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 396,
+            "sha256": "2abf6d0242d5a69b7318079c1d22799eaa7d96d0b5919850e3731d91ab202a0f",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25059051",
+        "concept": "10.5281/zenodo.25059050",
+        "latest": "https://zenodo.org/api/records/25059051/versions/latest",
+        "title": "The first twelve positive Jacobi nodes for two-column Schubert signs",
+        "version": "1.0.0",
+        "files": {
+          "schubert-positive-nodes-source.zip": {
+            "size": 5101,
+            "sha256": "baf240c90df563abc6c3dfc612b462cf4987170f80b04c899904fc42aaa71d71",
+            "matches_local": true
+          },
+          "schubert-positive-nodes-reproduction.zip": {
+            "size": 49124,
+            "sha256": "1b1147f1e330fce1d0580c9fac57a4c2bb4595f637379b76af42ce77544b6e4d",
+            "matches_local": true
+          },
+          "schubert-positive-nodes.pdf": {
+            "size": 255305,
+            "sha256": "dc7ad705675cd6439c7d163c3701a0546ec6cbf9b60ab84a18170e1b3872a245",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": false,
+      "hexagon": {
+        "id": "2612.01378v1",
+        "title": "The first twelve positive Jacobi nodes for two-column Schubert signs",
+        "url": "https://hexagonmath.org/abs/2612.01378v1",
+        "pages": 3,
+        "date": "2026-12-12 09:15:37",
+        "humanUnderstanding": "none",
+        "authorshipMode": "no-human-author-claimed",
+        "pdf_sha256": "84adcd795a52c0cb26ae41ff76604f6faca4cd2bc54532af58cfa8b2ff557b22",
+        "source_sha256": "f8cc4c9ffe51b6e32a806c29e98b8f8a4496bcc69cd2e647627aaddf15457a81",
+        "source_files": {
+          "schubert-positive-nodes.tex": "f8df59fd49c766d4f9b4426141bcefa4550389d2ea5494365aeacf6cb9ffec14"
+        },
+        "same_source_content": true,
+        "same_pdf_text_ignoring_spaces": false,
+        "platform_stamp_count": 1,
+        "same_text_ignoring_spaces_and_platform_stamp": true
+      },
+      "same_shared_files": true
+    },
+    {
+      "edition": "heptagon-localization",
+      "as_of_utc": "2026-12-12T09:24:33+00:00",
+      "github": {
+        "tag": "heptagon-localization-v1.0.0",
+        "target": "1d24dc09b393393a843a0cc0e879c22412652a45",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/heptagon-localization-v1.0.0",
+        "published": "2026-12-10T14:32:54Z",
+        "assets": {
+          "heptagon-localization-reproduction.zip": {
+            "size": 133929,
+            "sha256": "21c31b03e4f45846f4d94e734233735a7a82b4f8b6558589935b796038fbba4c",
+            "matches_local": true
+          },
+          "heptagon-localization-source.zip": {
+            "size": 5760,
+            "sha256": "f46a65d3cd5f5c3b68072ebff3a94220e78bcc32f3421e1662087f83b0f0e5ef",
+            "matches_local": true
+          },
+          "heptagon-localization.pdf": {
+            "size": 240551,
+            "sha256": "407fca4a3aa48517f74ae6b45146628ff7cb4fd3ed2cfb84f373daf1dce1124c",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 388,
+            "sha256": "29e121ec7dee6dc5be3f80c467c0173620794aeba56de92de9f56c7867d89f19",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25059067",
+        "concept": "10.5281/zenodo.25059066",
+        "latest": "https://zenodo.org/api/records/25059067/versions/latest",
+        "title": "Additive colourings of localized heptagon unit-distance graphs",
+        "version": "1.0.0",
+        "files": {
+          "heptagon-localization.pdf": {
+            "size": 240551,
+            "sha256": "407fca4a3aa48517f74ae6b45146628ff7cb4fd3ed2cfb84f373daf1dce1124c",
+            "matches_local": true
+          },
+          "heptagon-localization-reproduction.zip": {
+            "size": 133929,
+            "sha256": "21c31b03e4f45846f4d94e734233735a7a82b4f8b6558589935b796038fbba4c",
+            "matches_local": true
+          },
+          "heptagon-localization-source.zip": {
+            "size": 5760,
+            "sha256": "f46a65d3cd5f5c3b68072ebff3a94220e78bcc32f3421e1662087f83b0f0e5ef",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": false,
+      "hexagon": {
+        "id": "2612.01379v1",
+        "title": "Additive colourings of localized heptagon unit-distance graphs",
+        "url": "https://hexagonmath.org/abs/2612.01379v1",
+        "pages": 4,
+        "date": "2026-12-12 09:15:50",
+        "humanUnderstanding": "none",
+        "authorshipMode": "no-human-author-claimed",
+        "pdf_sha256": "c61173af390d9dc09e21dffc3a84c0ce98bb3b0d74c9064ad675a0957d269fdc",
+        "source_sha256": "7cb0a818ad20b4592d5171ee4a0b54ac7bda36938b13e81755380047160c7ada",
+        "source_files": {
+          "heptagon-localization.tex": "4a331296eebd15d216abe193a4396f44f0a3b43a62c02abddecfd5da61700658"
+        },
+        "same_source_content": true,
+        "same_pdf_text_ignoring_spaces": false,
+        "platform_stamp_count": 1,
+        "same_text_ignoring_spaces_and_platform_stamp": true
+      },
+      "same_shared_files": true
+    }
+  ],
+  "editions": [
+    {
+      "edition": "partition-zeros",
+      "as_of_utc": "2026-12-12T09:24:30+00:00",
+      "github": {
+        "tag": "partition-zeros-v1.0.0",
+        "target": "ff1601097f5dce19de7e4cbe6678856ca8952c9b",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/partition-zeros-v1.0.0",
+        "published": "2026-12-12T08:44:51Z",
+        "assets": {
+          "CHANGELOG.md": {
+            "size": 676,
+            "sha256": "d376eedcf6327ec1d820cd8788e097c9c30072a71b22214c3d573818384be292",
+            "matches_local": true
+          },
+          "citations.bib": {
+            "size": 309,
+            "sha256": "5423794c5c1b2062dd13c0536807d1536352fdf98e9d2145389c0d0057acbccb",
+            "matches_local": true
+          },
+          "edition-replay.log": {
+            "size": 38918,
+            "sha256": "47db40aca682441554613f1327b335fb637c8d65b538b9a19ea234c6c3367440",
+            "matches_local": true
+          },
+          "finite-shapes-and-lean.zip": {
+            "size": 41073,
+            "sha256": "d85ca309018bc3b7bb9162f6d7900fd85dc5c178b581259cdf00ca6d0ff3b8bf",
+            "matches_local": true
+          },
+          "partition-zeros-reproduction.zip": {
+            "size": 10969768,
+            "sha256": "0665814863f7088068d69bc0089c675a73779a41465e89f6f1e3b28a605efbc9",
+            "matches_local": true
+          },
+          "partition-zeros-source.zip": {
+            "size": 180990,
+            "sha256": "c42710721386c0de4b489fab24c8cea91d6b7a3723a0c2f2b175928909514c7b",
+            "matches_local": true
+          },
+          "partition-zeros.pdf": {
+            "size": 1153277,
+            "sha256": "49b67c3e49daad889af357afdab8167bc61ec1616722134939fc1e8a4fdb24b0",
+            "matches_local": true
+          },
+          "partition-zeros.tex": {
+            "size": 540341,
+            "sha256": "c0d856222903a39e8a3be3aae7697c6730bbfeb70f705d85f18860c4669f27be",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 3343,
+            "sha256": "0d15da7108c44915634457ed6521f9f688e34535de8ea577f8a656c00e22ccf0",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 777,
+            "sha256": "849c6cc3693e3cf72aa8bf1f349d5fcbd458524487256c6ec17206c3fd68c4ee",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25117011",
+        "concept": "10.5281/zenodo.25117010",
+        "latest": "https://zenodo.org/api/records/25117011/versions/latest",
+        "title": "Zeros of set partitions counted by large blocks",
+        "version": "1.0.0",
+        "files": {
+          "partition-zeros-reproduction.zip": {
+            "size": 10969768,
+            "sha256": "0665814863f7088068d69bc0089c675a73779a41465e89f6f1e3b28a605efbc9",
+            "matches_local": true
+          },
+          "finite-shapes-and-lean.zip": {
+            "size": 41073,
+            "sha256": "d85ca309018bc3b7bb9162f6d7900fd85dc5c178b581259cdf00ca6d0ff3b8bf",
+            "matches_local": true
+          },
+          "edition-replay.log": {
+            "size": 38918,
+            "sha256": "47db40aca682441554613f1327b335fb637c8d65b538b9a19ea234c6c3367440",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 777,
+            "sha256": "849c6cc3693e3cf72aa8bf1f349d5fcbd458524487256c6ec17206c3fd68c4ee",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 3343,
+            "sha256": "0d15da7108c44915634457ed6521f9f688e34535de8ea577f8a656c00e22ccf0",
+            "matches_local": true
+          },
+          "partition-zeros.pdf": {
+            "size": 1153277,
+            "sha256": "49b67c3e49daad889af357afdab8167bc61ec1616722134939fc1e8a4fdb24b0",
+            "matches_local": true
+          },
+          "partition-zeros-source.zip": {
+            "size": 180990,
+            "sha256": "c42710721386c0de4b489fab24c8cea91d6b7a3723a0c2f2b175928909514c7b",
+            "matches_local": true
+          },
+          "CHANGELOG.md": {
+            "size": 676,
+            "sha256": "d376eedcf6327ec1d820cd8788e097c9c30072a71b22214c3d573818384be292",
+            "matches_local": true
+          },
+          "partition-zeros.tex": {
+            "size": 540341,
+            "sha256": "c0d856222903a39e8a3be3aae7697c6730bbfeb70f705d85f18860c4669f27be",
+            "matches_local": true
+          },
+          "citations.bib": {
+            "size": 309,
+            "sha256": "5423794c5c1b2062dd13c0536807d1536352fdf98e9d2145389c0d0057acbccb",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": true,
+      "hexagon": {
+        "id": "2612.01380v1",
+        "title": "Zeros of set partitions counted by large blocks",
+        "url": "https://hexagonmath.org/abs/2612.01380v1",
+        "pages": 154,
+        "date": "2026-12-12 09:15:47",
+        "humanUnderstanding": "none",
+        "authorshipMode": "no-human-author-claimed",
+        "pdf_sha256": "e22fd3efa8800fea0577e43c08cf911c7417d18eb6da9e0a7895d5a72b0ed532",
+        "source_sha256": "4fcb6ac76f49edb2421b6bc8b77c7deda980ba1cd0520ec0980b1e4d12dd40c7",
+        "source_files": {
+          "partition-zeros.tex": "c0d856222903a39e8a3be3aae7697c6730bbfeb70f705d85f18860c4669f27be"
+        },
+        "same_source_content": true,
+        "same_pdf_text_ignoring_spaces": false,
+        "platform_stamp_count": 1,
+        "same_text_ignoring_spaces_and_platform_stamp": true
+      },
+      "same_shared_files": true,
+      "datacite": {
+        "doi": "10.5281/zenodo.25117011",
+        "url": "https://zenodo.org/doi/10.5281/zenodo.25117011",
+        "state": "findable",
+        "version": "1.0.0",
+        "title": "Zeros of set partitions counted by large blocks",
+        "is_version_of": "10.5281/zenodo.25117010"
+      }
+    },
+    {
+      "edition": "jacobi-stirling-descent",
+      "as_of_utc": "2026-12-12T09:02:08+00:00",
+      "github": {
+        "tag": "jacobi-stirling-descent-v2.0.0",
+        "target": "c6b804b5177bbbf271fce6668f74d4b89f2da8fb",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/jacobi-stirling-descent-v2.0.0",
+        "published": "2026-12-12T08:56:36Z",
+        "assets": {
+          "citations.bib": {
+            "size": 355,
+            "sha256": "659a990687c1edd73f06cd4139ac637dfe921cff2651ba6ea5c76ce065bfbf2b",
+            "matches_local": true
+          },
+          "jacobi-stirling-descent-reproduction.zip": {
+            "size": 326750,
+            "sha256": "42444ae771ab082cf71cbd2992c550a811add44e2d43f80951fb064b131180e7",
+            "matches_local": true
+          },
+          "jacobi-stirling-descent-source.zip": {
+            "size": 10365,
+            "sha256": "1e4db0de71aa6b3ac1f61160edb421df0033beb4d7fc2bad2b312312f34046db",
+            "matches_local": true
+          },
+          "jacobi-stirling-descent.pdf": {
+            "size": 310737,
+            "sha256": "9878f08e1b7c067b51935fd45aa7ea4d87a79cae7a393160b71715c6f4527591",
+            "matches_local": true
+          },
+          "jacobi-stirling-descent.tex": {
+            "size": 24575,
+            "sha256": "495ccf2dc9f62083465fc532e3fe6379bf53260da562573d567699095a23db48",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 2275,
+            "sha256": "4718af537255c1298dc0270389c10ee0c16b3cf37cb9080227dc75729599421b",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 552,
+            "sha256": "ea534e9afe9fa89f7c9da76c9c03c770fe2ac09eac5c2a1c3b8c06c63fa5b84f",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25117280",
+        "concept": "10.5281/zenodo.25059039",
+        "latest": "https://zenodo.org/api/records/25117280/versions/latest",
+        "title": "Interlacing and weighted obstructions for Jacobi–Stirling descent polynomials",
+        "version": "2.0.0",
+        "files": {
+          "citations.bib": {
+            "size": 355,
+            "sha256": "659a990687c1edd73f06cd4139ac637dfe921cff2651ba6ea5c76ce065bfbf2b",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 2275,
+            "sha256": "4718af537255c1298dc0270389c10ee0c16b3cf37cb9080227dc75729599421b",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 552,
+            "sha256": "ea534e9afe9fa89f7c9da76c9c03c770fe2ac09eac5c2a1c3b8c06c63fa5b84f",
+            "matches_local": true
+          },
+          "jacobi-stirling-descent-reproduction.zip": {
+            "size": 326750,
+            "sha256": "42444ae771ab082cf71cbd2992c550a811add44e2d43f80951fb064b131180e7",
+            "matches_local": true
+          },
+          "jacobi-stirling-descent-source.zip": {
+            "size": 10365,
+            "sha256": "1e4db0de71aa6b3ac1f61160edb421df0033beb4d7fc2bad2b312312f34046db",
+            "matches_local": true
+          },
+          "jacobi-stirling-descent.pdf": {
+            "size": 310737,
+            "sha256": "9878f08e1b7c067b51935fd45aa7ea4d87a79cae7a393160b71715c6f4527591",
+            "matches_local": true
+          },
+          "jacobi-stirling-descent.tex": {
+            "size": 24575,
+            "sha256": "495ccf2dc9f62083465fc532e3fe6379bf53260da562573d567699095a23db48",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": true,
+      "same_shared_files": true,
+      "datacite": {
+        "doi": "10.5281/zenodo.25117280",
+        "url": "https://zenodo.org/doi/10.5281/zenodo.25117280",
+        "state": "findable",
+        "version": "2.0.0",
+        "title": "Interlacing and weighted obstructions for Jacobi–Stirling descent polynomials",
+        "is_version_of": "10.5281/zenodo.25059039"
+      }
+    },
+    {
+      "edition": "schubert-row-interlacing",
+      "as_of_utc": "2026-12-12T09:08:56+00:00",
+      "github": {
+        "tag": "schubert-row-interlacing-v1.0.0",
+        "target": "191be101181f5d586c18699eb3d2d9026f77a708",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/schubert-row-interlacing-v1.0.0",
+        "published": "2026-12-12T09:05:38Z",
+        "assets": {
+          "citations.bib": {
+            "size": 351,
+            "sha256": "e6a457d5184f2ab23aa6debb6364016a6c8bc7654f69c9a1036b1905d6d57a20",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 2894,
+            "sha256": "e53e91cdb09bdba00e3586cba9c5526a4250be5e38238b91200173a8601dadc9",
+            "matches_local": true
+          },
+          "schubert-row-interlacing-reproduction.zip": {
+            "size": 225632,
+            "sha256": "fb728bb799b0c9cad9e1a7ab6eb2a49e8968e6530367a04101935359740388e3",
+            "matches_local": true
+          },
+          "schubert-row-interlacing-source.zip": {
+            "size": 6992,
+            "sha256": "f4a63251e0e805f3f10c201b8887df232e562075cb53ceb90d4208167f4ae001",
+            "matches_local": true
+          },
+          "schubert-row-interlacing.pdf": {
+            "size": 283011,
+            "sha256": "fd6572f4900d6c84eea1e5d00640b1e5579f3f2e43ca8cd721166d6440f7a175",
+            "matches_local": true
+          },
+          "schubert-row-interlacing.tex": {
+            "size": 15287,
+            "sha256": "265d64171dcd1975252a715e952f2c84fbca87def444de443e9af646e4a5be97",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 556,
+            "sha256": "c2d76e9c3c667eb04d9875e5f6549a732576b305482b1e76a4a7be895b42ffd9",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25117695",
+        "concept": "10.5281/zenodo.25117692",
+        "latest": "https://zenodo.org/api/records/25117695/versions/latest",
+        "title": "Successive rows and common interlacers for Schubert matroid Z-polynomials",
+        "version": "1.0.0",
+        "files": {
+          "schubert-row-interlacing.tex": {
+            "size": 15287,
+            "sha256": "265d64171dcd1975252a715e952f2c84fbca87def444de443e9af646e4a5be97",
+            "matches_local": true
+          },
+          "schubert-row-interlacing.pdf": {
+            "size": 283011,
+            "sha256": "fd6572f4900d6c84eea1e5d00640b1e5579f3f2e43ca8cd721166d6440f7a175",
+            "matches_local": true
+          },
+          "schubert-row-interlacing-reproduction.zip": {
+            "size": 225632,
+            "sha256": "fb728bb799b0c9cad9e1a7ab6eb2a49e8968e6530367a04101935359740388e3",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 556,
+            "sha256": "c2d76e9c3c667eb04d9875e5f6549a732576b305482b1e76a4a7be895b42ffd9",
+            "matches_local": true
+          },
+          "schubert-row-interlacing-source.zip": {
+            "size": 6992,
+            "sha256": "f4a63251e0e805f3f10c201b8887df232e562075cb53ceb90d4208167f4ae001",
+            "matches_local": true
+          },
+          "citations.bib": {
+            "size": 351,
+            "sha256": "e6a457d5184f2ab23aa6debb6364016a6c8bc7654f69c9a1036b1905d6d57a20",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 2894,
+            "sha256": "e53e91cdb09bdba00e3586cba9c5526a4250be5e38238b91200173a8601dadc9",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": true,
+      "same_shared_files": true,
+      "datacite": {
+        "doi": "10.5281/zenodo.25117695",
+        "url": "https://zenodo.org/doi/10.5281/zenodo.25117695",
+        "state": "findable",
+        "version": "1.0.0",
+        "title": "Successive rows and common interlacers for Schubert matroid Z-polynomials",
+        "is_version_of": "10.5281/zenodo.25117692"
+      }
+    },
+    {
+      "edition": "affine-norm-differences",
+      "as_of_utc": "2026-12-12T09:12:35+00:00",
+      "github": {
+        "tag": "affine-norm-differences-v1.0.0",
+        "target": "47a9961563f9b8900cab3afd399ba3c11a5fce85",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/affine-norm-differences-v1.0.0",
+        "published": "2026-12-12T09:09:10Z",
+        "assets": {
+          "affine-norm-differences-reproduction.zip": {
+            "size": 3071,
+            "sha256": "8795381390f365baccd1289c73e74bbfeb0fafcd845db430e41459b743cf039f",
+            "matches_local": true
+          },
+          "affine-norm-differences-source.zip": {
+            "size": 5080,
+            "sha256": "c238701d0b6c2edfcaa8654398d0da4621cbb5259f9345f2626b9e6cfee2f13f",
+            "matches_local": true
+          },
+          "affine-norm-differences.pdf": {
+            "size": 262440,
+            "sha256": "a7f7c030f2e69d149b4244ba5ad276c4b6fc7774de64950ea2008ee72dd33025",
+            "matches_local": true
+          },
+          "affine-norm-differences.tex": {
+            "size": 11043,
+            "sha256": "b8ae87037c0a1114fae6384121db04b5c7993dc1074b9ce2e56c8ba639955b4c",
+            "matches_local": true
+          },
+          "citations.bib": {
+            "size": 344,
+            "sha256": "b07a617ccfe7eff928d13361774f8a47355db18f5d4b196b6fe562da46a6e845",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 1453,
+            "sha256": "02ff39387d026ad6d927da783470ac67b21fa44fddda130f1789ef485af63450",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 552,
+            "sha256": "7f91fb574ccabbaabfd52a2811deae5d1983a028f8240ec714b16be331d2e691",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25118054",
+        "concept": "10.5281/zenodo.25118053",
+        "latest": "https://zenodo.org/api/records/25118054/versions/latest",
+        "title": "Translation primitives of zero-free affine norms over finite fields",
+        "version": "1.0.0",
+        "files": {
+          "affine-norm-differences.pdf": {
+            "size": 262440,
+            "sha256": "a7f7c030f2e69d149b4244ba5ad276c4b6fc7774de64950ea2008ee72dd33025",
+            "matches_local": true
+          },
+          "affine-norm-differences.tex": {
+            "size": 11043,
+            "sha256": "b8ae87037c0a1114fae6384121db04b5c7993dc1074b9ce2e56c8ba639955b4c",
+            "matches_local": true
+          },
+          "affine-norm-differences-reproduction.zip": {
+            "size": 3071,
+            "sha256": "8795381390f365baccd1289c73e74bbfeb0fafcd845db430e41459b743cf039f",
+            "matches_local": true
+          },
+          "affine-norm-differences-source.zip": {
+            "size": 5080,
+            "sha256": "c238701d0b6c2edfcaa8654398d0da4621cbb5259f9345f2626b9e6cfee2f13f",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 1453,
+            "sha256": "02ff39387d026ad6d927da783470ac67b21fa44fddda130f1789ef485af63450",
+            "matches_local": true
+          },
+          "citations.bib": {
+            "size": 344,
+            "sha256": "b07a617ccfe7eff928d13361774f8a47355db18f5d4b196b6fe562da46a6e845",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 552,
+            "sha256": "7f91fb574ccabbaabfd52a2811deae5d1983a028f8240ec714b16be331d2e691",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": true,
+      "same_shared_files": true,
+      "datacite": {
+        "doi": "10.5281/zenodo.25118054",
+        "url": "https://zenodo.org/doi/10.5281/zenodo.25118054",
+        "state": "findable",
+        "version": "1.0.0",
+        "title": "Translation primitives of zero-free affine norms over finite fields",
+        "is_version_of": "10.5281/zenodo.25118053"
+      }
+    },
+    {
+      "edition": "vizing-incidence",
+      "as_of_utc": "2026-12-12T09:19:37+00:00",
+      "github": {
+        "tag": "vizing-incidence-v1.0.0",
+        "target": "6ffca13f622671e4ca6719908f4046b997b66c1a",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/vizing-incidence-v1.0.0",
+        "published": "2026-12-12T09:13:16Z",
+        "assets": {
+          "citations.bib": {
+            "size": 340,
+            "sha256": "ac38597c439511c599ea570ccacf282eddbaaef55bc107c914b499f876bacee6",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 1592,
+            "sha256": "676001bb12c43ff03f54db649b12706d8cfaf669c6baaa9f302007dd0371e117",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 524,
+            "sha256": "9244367f176d8c4189c979514625c357de033b0f4117394852e9cc36bf7e49aa",
+            "matches_local": true
+          },
+          "vizing-incidence-reproduction.zip": {
+            "size": 26591,
+            "sha256": "a2e3b4bf5b08d0b6139d6ce8a561f02122b39274e11f8f7573e396d3123aa4ef",
+            "matches_local": true
+          },
+          "vizing-incidence-source.zip": {
+            "size": 6931,
+            "sha256": "d40105abb6b60543dd23effff6b7eaba817ef33c1f470359356e486b5cd73a12",
+            "matches_local": true
+          },
+          "vizing-incidence.pdf": {
+            "size": 273539,
+            "sha256": "9cab482e9743b0a0a3446c510b15bcd35666741612542782e003e20f492f8f0f",
+            "matches_local": true
+          },
+          "vizing-incidence.tex": {
+            "size": 15278,
+            "sha256": "e9d4a1bdb62a06c4f680cd79e59605499e7c3db2ec6183cb627352572369cd86",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25118129",
+        "concept": "10.5281/zenodo.25118128",
+        "latest": "https://zenodo.org/api/records/25118129/versions/latest",
+        "title": "Weighted product domination for incidence graphs of finite geometries",
+        "version": "1.0.0",
+        "files": {
+          "vizing-incidence-reproduction.zip": {
+            "size": 26591,
+            "sha256": "a2e3b4bf5b08d0b6139d6ce8a561f02122b39274e11f8f7573e396d3123aa4ef",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 1592,
+            "sha256": "676001bb12c43ff03f54db649b12706d8cfaf669c6baaa9f302007dd0371e117",
+            "matches_local": true
+          },
+          "vizing-incidence-source.zip": {
+            "size": 6931,
+            "sha256": "d40105abb6b60543dd23effff6b7eaba817ef33c1f470359356e486b5cd73a12",
+            "matches_local": true
+          },
+          "citations.bib": {
+            "size": 340,
+            "sha256": "ac38597c439511c599ea570ccacf282eddbaaef55bc107c914b499f876bacee6",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 524,
+            "sha256": "9244367f176d8c4189c979514625c357de033b0f4117394852e9cc36bf7e49aa",
+            "matches_local": true
+          },
+          "vizing-incidence.tex": {
+            "size": 15278,
+            "sha256": "e9d4a1bdb62a06c4f680cd79e59605499e7c3db2ec6183cb627352572369cd86",
+            "matches_local": true
+          },
+          "vizing-incidence.pdf": {
+            "size": 273539,
+            "sha256": "9cab482e9743b0a0a3446c510b15bcd35666741612542782e003e20f492f8f0f",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": true,
+      "same_shared_files": true,
+      "datacite": {
+        "doi": "10.5281/zenodo.25118129",
+        "url": "https://zenodo.org/doi/10.5281/zenodo.25118129",
+        "state": "findable",
+        "version": "1.0.0",
+        "title": "Weighted product domination for incidence graphs of finite geometries",
+        "is_version_of": "10.5281/zenodo.25118128"
+      }
+    },
+    {
+      "edition": "unit-circle-extensions",
+      "as_of_utc": "2026-12-12T09:26:35+00:00",
+      "github": {
+        "tag": "unit-circle-extensions-v1.0.0",
+        "target": "e6bd783ad0a8d93f905208b0a6483fde381fc997",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/unit-circle-extensions-v1.0.0",
+        "published": "2026-12-12T09:19:52Z",
+        "assets": {
+          "citations.bib": {
+            "size": 354,
+            "sha256": "d040fc2b457808f15344942bf65a0441d445c2945c22343a20829a5e45089b1d",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 3157,
+            "sha256": "fb3ac3ecec5ff086daf20a636ea6799a4981d64e802f11f6ee006292a61dd9ca",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 548,
+            "sha256": "947ce0cd983a3913aa3e743b8151f7456cd35d69b1b4251582dd5248cfe13980",
+            "matches_local": true
+          },
+          "unit-circle-extensions-reproduction.zip": {
+            "size": 1056088,
+            "sha256": "33f22d31cdf89f177eca432a60bf67a7a594138c129b6e2b9bbef5de5d1bf06d",
+            "matches_local": true
+          },
+          "unit-circle-extensions-source.zip": {
+            "size": 7737,
+            "sha256": "c522afdb55a807fccac352f6ca8f65878787addacbcccdfb079ca5f27eb81164",
+            "matches_local": true
+          },
+          "unit-circle-extensions.pdf": {
+            "size": 244264,
+            "sha256": "73885efa7a8975ba14acf5fecd2e2e71005ba1152ca6203ce90113d50b260576",
+            "matches_local": true
+          },
+          "unit-circle-extensions.tex": {
+            "size": 17752,
+            "sha256": "6743e9dc2d2b3c5600ea123a71fd5d377a2f17e063866b322df7a820e6813695",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25118427",
+        "concept": "10.5281/zenodo.25118426",
+        "latest": "https://zenodo.org/api/records/25118427/versions/latest",
+        "title": "Majority unit circles and six-point extensions of a planar unit-distance graph",
+        "version": "1.0.0",
+        "files": {
+          "unit-circle-extensions.tex": {
+            "size": 17752,
+            "sha256": "6743e9dc2d2b3c5600ea123a71fd5d377a2f17e063866b322df7a820e6813695",
+            "matches_local": true
+          },
+          "unit-circle-extensions-source.zip": {
+            "size": 7737,
+            "sha256": "c522afdb55a807fccac352f6ca8f65878787addacbcccdfb079ca5f27eb81164",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 3157,
+            "sha256": "fb3ac3ecec5ff086daf20a636ea6799a4981d64e802f11f6ee006292a61dd9ca",
+            "matches_local": true
+          },
+          "unit-circle-extensions.pdf": {
+            "size": 244264,
+            "sha256": "73885efa7a8975ba14acf5fecd2e2e71005ba1152ca6203ce90113d50b260576",
+            "matches_local": true
+          },
+          "citations.bib": {
+            "size": 354,
+            "sha256": "d040fc2b457808f15344942bf65a0441d445c2945c22343a20829a5e45089b1d",
+            "matches_local": true
+          },
+          "unit-circle-extensions-reproduction.zip": {
+            "size": 1056088,
+            "sha256": "33f22d31cdf89f177eca432a60bf67a7a594138c129b6e2b9bbef5de5d1bf06d",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 548,
+            "sha256": "947ce0cd983a3913aa3e743b8151f7456cd35d69b1b4251582dd5248cfe13980",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": true,
+      "same_shared_files": true,
+      "datacite": {
+        "doi": "10.5281/zenodo.25118427",
+        "url": "https://zenodo.org/doi/10.5281/zenodo.25118427",
+        "state": "findable",
+        "version": "1.0.0",
+        "title": "Majority unit circles and six-point extensions of a planar unit-distance graph",
+        "is_version_of": "10.5281/zenodo.25118426"
+      }
+    },
+    {
+      "edition": "odd-cover-structure",
+      "as_of_utc": "2026-12-12T09:27:26+00:00",
+      "github": {
+        "tag": "odd-cover-structure-v1.0.0",
+        "target": "784b5e7505bb78bccc55f5fc6997d0abf64ae83d",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/odd-cover-structure-v1.0.0",
+        "published": "2026-12-12T09:26:51Z",
+        "assets": {
+          "citations.bib": {
+            "size": 344,
+            "sha256": "9ac0a93d71aabf89a484ab852dce5b181449ef0b091d85e4b52b3c00c8a278e5",
+            "matches_local": true
+          },
+          "odd-cover-structure-reproduction.zip": {
+            "size": 376024,
+            "sha256": "84b452aad86b4bba70e0824e3216ff3c7db14d11d459e6cbeb685a22fa727c94",
+            "matches_local": true
+          },
+          "odd-cover-structure-source.zip": {
+            "size": 7028,
+            "sha256": "487bd5e6b5588569d5b2c1d86e712fe25ed719c4b45aa6f8b064bc8ef7a43559",
+            "matches_local": true
+          },
+          "odd-cover-structure.pdf": {
+            "size": 270780,
+            "sha256": "b6fc419a366eeaf6c7ad54e1d19e2d0d5e346e7d863413e31196109ccbd81653",
+            "matches_local": true
+          },
+          "odd-cover-structure.tex": {
+            "size": 15047,
+            "sha256": "9d28a1f358456041cf4d5d06e6567117bb583855d9df4bfc9f948ace285881e0",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 3361,
+            "sha256": "f043b89b177245f381104c7adc9844191bd7b6cf38659adc2d58dbd9c0018582",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 536,
+            "sha256": "60df25a65e40f20d50238985b8c826a1abe0522dad17025ebf2fcf018179686f",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25118702",
+        "concept": "10.5281/zenodo.25118701",
+        "latest": "https://zenodo.org/api/records/25118702/versions/latest",
+        "title": "Small moduli and forced multiplicities in odd distinct covering systems",
+        "version": "1.0.0",
+        "files": {
+          "odd-cover-structure-reproduction.zip": {
+            "size": 376024,
+            "sha256": "84b452aad86b4bba70e0824e3216ff3c7db14d11d459e6cbeb685a22fa727c94",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 3361,
+            "sha256": "f043b89b177245f381104c7adc9844191bd7b6cf38659adc2d58dbd9c0018582",
+            "matches_local": true
+          },
+          "odd-cover-structure-source.zip": {
+            "size": 7028,
+            "sha256": "487bd5e6b5588569d5b2c1d86e712fe25ed719c4b45aa6f8b064bc8ef7a43559",
+            "matches_local": true
+          },
+          "odd-cover-structure.pdf": {
+            "size": 270780,
+            "sha256": "b6fc419a366eeaf6c7ad54e1d19e2d0d5e346e7d863413e31196109ccbd81653",
+            "matches_local": true
+          },
+          "citations.bib": {
+            "size": 344,
+            "sha256": "9ac0a93d71aabf89a484ab852dce5b181449ef0b091d85e4b52b3c00c8a278e5",
+            "matches_local": true
+          },
+          "odd-cover-structure.tex": {
+            "size": 15047,
+            "sha256": "9d28a1f358456041cf4d5d06e6567117bb583855d9df4bfc9f948ace285881e0",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 536,
+            "sha256": "60df25a65e40f20d50238985b8c826a1abe0522dad17025ebf2fcf018179686f",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": true,
+      "same_shared_files": true,
+      "datacite": {
+        "doi": "10.5281/zenodo.25118702",
+        "url": "https://zenodo.org/doi/10.5281/zenodo.25118702",
+        "state": "findable",
+        "version": "1.0.0",
+        "title": "Small moduli and forced multiplicities in odd distinct covering systems",
+        "is_version_of": "10.5281/zenodo.25118701"
+      }
+    },
+    {
+      "edition": "erdos-30",
+      "as_of_utc": "2026-12-12T09:12:35+00:00",
+      "github": {
+        "tag": "erdos-30-v2.0.0",
+        "target": "47a9961563f9b8900cab3afd399ba3c11a5fce85",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/erdos-30-v2.0.0",
+        "published": "2026-12-12T09:09:17Z",
+        "assets": {
+          "citations.bib": {
+            "size": 330,
+            "sha256": "28f2da9231d7ec2058fc8a15299140b59ab5b28f32838ed0e33261a393c13f3c",
+            "matches_local": true
+          },
+          "erdos-30-reproduction.zip": {
+            "size": 14641,
+            "sha256": "769b3b122e6369490c9816175aed56d3d9530aa183462567f1819521130ae1f9",
+            "matches_local": true
+          },
+          "erdos-30-source.zip": {
+            "size": 54107,
+            "sha256": "b4b9840f1f46c2eb2b6bfa40d2f0f94b6e020d78b136ed94a0c7482ab16660e6",
+            "matches_local": true
+          },
+          "erdos-30.pdf": {
+            "size": 620162,
+            "sha256": "031fd39b369d33f108c8a196ed03be2e89c71178ab597c6172a0bc9944f028b2",
+            "matches_local": true
+          },
+          "erdos-30.tex": {
+            "size": 145605,
+            "sha256": "742743b10d82677f8f320b65e1b794cc76b644ef82611b947d99124db4eee094",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 2066,
+            "sha256": "5ba63fa4b6566f9f246ca867725876d7cea0d7745ffc19464f9e03daddcb6672",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 492,
+            "sha256": "09a15235a7ee2b981f62456d8e0717e85e6f7798c5f7d128104b9aa29f615813",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25118057",
+        "concept": "10.5281/zenodo.25058847",
+        "latest": "https://zenodo.org/api/records/25118057/versions/latest",
+        "title": "Difference constraints, rigidity, and windows for finite Sidon sets",
+        "version": "2.0.0",
+        "files": {
+          "erdos-30.pdf": {
+            "size": 620162,
+            "sha256": "031fd39b369d33f108c8a196ed03be2e89c71178ab597c6172a0bc9944f028b2",
+            "matches_local": true
+          },
+          "erdos-30.tex": {
+            "size": 145605,
+            "sha256": "742743b10d82677f8f320b65e1b794cc76b644ef82611b947d99124db4eee094",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 492,
+            "sha256": "09a15235a7ee2b981f62456d8e0717e85e6f7798c5f7d128104b9aa29f615813",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 2066,
+            "sha256": "5ba63fa4b6566f9f246ca867725876d7cea0d7745ffc19464f9e03daddcb6672",
+            "matches_local": true
+          },
+          "citations.bib": {
+            "size": 330,
+            "sha256": "28f2da9231d7ec2058fc8a15299140b59ab5b28f32838ed0e33261a393c13f3c",
+            "matches_local": true
+          },
+          "erdos-30-source.zip": {
+            "size": 54107,
+            "sha256": "b4b9840f1f46c2eb2b6bfa40d2f0f94b6e020d78b136ed94a0c7482ab16660e6",
+            "matches_local": true
+          },
+          "erdos-30-reproduction.zip": {
+            "size": 14641,
+            "sha256": "769b3b122e6369490c9816175aed56d3d9530aa183462567f1819521130ae1f9",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": true,
+      "same_shared_files": true,
+      "datacite": {
+        "doi": "10.5281/zenodo.25118057",
+        "url": "https://zenodo.org/doi/10.5281/zenodo.25118057",
+        "state": "findable",
+        "version": "2.0.0",
+        "title": "Difference constraints, rigidity, and windows for finite Sidon sets",
+        "is_version_of": "10.5281/zenodo.25058847"
+      }
+    },
+    {
+      "edition": "erdos-64",
+      "as_of_utc": "2026-12-12T09:12:52+00:00",
+      "github": {
+        "tag": "erdos-64-v2.0.0",
+        "target": "47a9961563f9b8900cab3afd399ba3c11a5fce85",
+        "url": "https://github.com/F1Justin/MathLab/releases/tag/erdos-64-v2.0.0",
+        "published": "2026-12-12T09:09:24Z",
+        "assets": {
+          "citations.bib": {
+            "size": 319,
+            "sha256": "294146264d31d61dae6a019c86c95370b8177e97cb3ddfb69ef32e62fafef5e3",
+            "matches_local": true
+          },
+          "erdos-64-reproduction.zip": {
+            "size": 30058,
+            "sha256": "a25d9368955ffe0b9ccb0908af3c7517066b11ed11f960ed6f837f8e8a7e2f94",
+            "matches_local": true
+          },
+          "erdos-64-source.zip": {
+            "size": 42706,
+            "sha256": "c596b7319d5822a0a53abc002c9e8d77116b9aad3a9c0f28228ba5517f18ae4d",
+            "matches_local": true
+          },
+          "erdos-64.pdf": {
+            "size": 488209,
+            "sha256": "a7d9b708e4331bb395949c337a5160f99c7a8d492674320607ace42bc082edcf",
+            "matches_local": true
+          },
+          "erdos-64.tex": {
+            "size": 123365,
+            "sha256": "7ffbc47742cc94828d0e5215341bf21a3f606c7f173ba0239a605ccc1aef14bc",
+            "matches_local": true
+          },
+          "README.md": {
+            "size": 2558,
+            "sha256": "869948a15f8636bd5f8f3a89748185b2b886359b50ae6fcf5ecc82295baaa34b",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 492,
+            "sha256": "fdf48047e61bf751e031a471d11e963d1600e9f2784aa92f70aeb7ad799f9713",
+            "matches_local": true
+          }
+        }
+      },
+      "zenodo": {
+        "doi": "10.5281/zenodo.25118064",
+        "concept": "10.5281/zenodo.25058928",
+        "latest": "https://zenodo.org/api/records/25118064/versions/latest",
+        "title": "Power-of-two cycles in Petersen covers and sparse graphs",
+        "version": "2.0.0",
+        "files": {
+          "README.md": {
+            "size": 2558,
+            "sha256": "869948a15f8636bd5f8f3a89748185b2b886359b50ae6fcf5ecc82295baaa34b",
+            "matches_local": true
+          },
+          "erdos-64-reproduction.zip": {
+            "size": 30058,
+            "sha256": "a25d9368955ffe0b9ccb0908af3c7517066b11ed11f960ed6f837f8e8a7e2f94",
+            "matches_local": true
+          },
+          "citations.bib": {
+            "size": 319,
+            "sha256": "294146264d31d61dae6a019c86c95370b8177e97cb3ddfb69ef32e62fafef5e3",
+            "matches_local": true
+          },
+          "erdos-64.pdf": {
+            "size": 488209,
+            "sha256": "a7d9b708e4331bb395949c337a5160f99c7a8d492674320607ace42bc082edcf",
+            "matches_local": true
+          },
+          "erdos-64-source.zip": {
+            "size": 42706,
+            "sha256": "c596b7319d5822a0a53abc002c9e8d77116b9aad3a9c0f28228ba5517f18ae4d",
+            "matches_local": true
+          },
+          "SHA256SUMS": {
+            "size": 492,
+            "sha256": "fdf48047e61bf751e031a471d11e963d1600e9f2784aa92f70aeb7ad799f9713",
+            "matches_local": true
+          },
+          "erdos-64.tex": {
+            "size": 123365,
+            "sha256": "7ffbc47742cc94828d0e5215341bf21a3f606c7f173ba0239a605ccc1aef14bc",
+            "matches_local": true
+          }
+        }
+      },
+      "identical_github_zenodo": true,
+      "same_shared_files": true,
+      "datacite": {
+        "doi": "10.5281/zenodo.25118064",
+        "url": "https://zenodo.org/doi/10.5281/zenodo.25118064",
+        "state": "findable",
+        "version": "2.0.0",
+        "title": "Power-of-two cycles in Petersen covers and sparse graphs",
+        "is_version_of": "10.5281/zenodo.25058928"
+      }
+    }
+  ],
+  "submissions": [
+    {
+      "edition": "schubert-positive-nodes",
+      "hexagon": "2612.01378v1",
+      "submitted_utc_minute": "2026-12-12T08:36Z",
+      "submitted_package_sha256": "cbd2291f4c71879b26483d4914233f82a2c8a63b9db0963d7972a5e100ca7a51",
+      "local_tex_sha256": "f8df59fd49c766d4f9b4426141bcefa4550389d2ea5494365aeacf6cb9ffec14",
+      "status": "published",
+      "url": "https://hexagonmath.org/abs/2612.01378v1"
+    },
+    {
+      "edition": "heptagon-localization",
+      "hexagon": "2612.01379v1",
+      "submitted_utc_minute": "2026-12-12T08:36Z",
+      "submitted_package_sha256": "33d4c1eb9c26b35ff21503331754018e663a370649d74a63cf998927c3604d06",
+      "local_tex_sha256": "4a331296eebd15d216abe193a4396f44f0a3b43a62c02abddecfd5da61700658",
+      "status": "published",
+      "url": "https://hexagonmath.org/abs/2612.01379v1"
+    },
+    {
+      "edition": "partition-zeros",
+      "hexagon": "2612.01380v1",
+      "submitted_utc_minute": "2026-12-12T08:51Z",
+      "submitted_package_sha256": "112613b437e37a0a318a05595b8331b36cc0a39173d4d73ad5342f1f95087f29",
+      "local_tex_sha256": "c0d856222903a39e8a3be3aae7697c6730bbfeb70f705d85f18860c4669f27be",
+      "status": "published",
+      "url": "https://hexagonmath.org/abs/2612.01380v1"
+    },
+    {
+      "edition": "jacobi-stirling-descent",
+      "hexagon": "2612.01082v2",
+      "submitted_utc_minute": "2026-12-12T09:01Z",
+      "submitted_package_sha256": "439ac35debadb724d12b4fb4a3be626c6b96993eae3ee867557346aa21ecefb3",
+      "local_tex_sha256": "495ccf2dc9f62083465fc532e3fe6379bf53260da562573d567699095a23db48",
+      "status": "under review",
+      "url": null
+    },
+    {
+      "edition": "schubert-row-interlacing",
+      "hexagon": "2612.01381v1",
+      "submitted_utc_minute": "2026-12-12T09:08Z",
+      "submitted_package_sha256": "30e5cf7e4e948e1625a665dd3884445ced8cef006340ac30f518d703f5db74a1",
+      "local_tex_sha256": "265d64171dcd1975252a715e952f2c84fbca87def444de443e9af646e4a5be97",
+      "status": "under review",
+      "url": null
+    }
+  ],
+  "local_queue": [
+    "affine-norm-differences",
+    "vizing-incidence",
+    "unit-circle-extensions",
+    "odd-cover-structure",
+    "erdos-64",
+    "erdos-30"
+  ]
+}

@@ -1,6 +1,22 @@
 # 成果总表
 
-此版逐项登记 1082 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1095 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../phase-eleven/closeout/2026-12-12.md)
+
+## 2026 年 12 月 12 日发行定位
+
+[九份定版、每稿复核范围与平台状态](../phase-eleven/closeout/2026-12-12.md) · [七份初版](../phase-eleven/closeout/publications.md)。沿用既有定理编号。Erdős #30、#64 增补 13 项，初版定理的行号已移至 v2，原始行号仍可在机器台账中查询。下表列出主要结论。技术底稿的更强变形以论文所列假设为限。
+
+| 论文 | 主要结论及原文定位 |
+|---|---|
+| [大块集合划分零点 v1](https://doi.org/10.5281/zenodo.25117011) | [GAMMA-ORDERED-ALL-ROWS](#ml-gamma-ordered-all-rows) · [GAMMA-UNIT-ALL-ROWS](#ml-gamma-unit-all-rows) · [PART-FIRST-ARC-CUTOFF](#ml-part-first-arc-cutoff) · [PART-CRITICAL-JOINT-LAW](#ml-part-critical-joint-law) · [PART-CRITICAL-REAL-FRACTION](#ml-part-critical-real-fraction) · [PART-GAMMA-PHYSICAL](#ml-part-gamma-physical) · [PART-LEAN-ROUNDED-RANGE](#ml-part-lean-rounded-range) |
+| [Jacobi–Stirling 下降多项式 v2](https://doi.org/10.5281/zenodo.25117280) | [GLZ-EVENTUAL-ALL-COLUMN-INTERLACING](#ml-glz-eventual-all-column-interlacing) · [GLZ-THIRD-RETAINED-ALL-K](#ml-glz-third-retained-all-k) · [GLZ-FOURTH-RETAINED-ALL-K](#ml-glz-fourth-retained-all-k) · [GLZ-FOURTH-ADJACENT-NEWTON-SHARP](#ml-glz-fourth-adjacent-newton-sharp) · [GLZ-DIAGONAL-GAMMA-SHARP](#ml-glz-diagonal-gamma-sharp) · [GLZ-BINARY-MARKERS-UNSTABLE-14](#ml-glz-binary-markers-unstable-14) · [GLZ-DIAGONAL-BEZOUT-15](#ml-glz-diagonal-bezout-15) |
+| [Schubert 拟阵相邻秩交错 v1](https://doi.org/10.5281/zenodo.25117695) | [SCHUBERT-ALL-RANK-RECTANGLE-INTERLACING](#ml-schubert-all-rank-rectangle-interlacing) · [SCHUBERT-ALL-RANK-ARBITRARY-ROW](#ml-schubert-all-rank-arbitrary-row) · [SCHUBERT-TWO-ROW-ALL-RANKS](#ml-schubert-two-row-all-ranks) · [SCHUBERT-THREE-HEIGHTS-EMPTY-INTERLACER](#ml-schubert-three-heights-empty-interlacer) · [SCHUBERT-ADJACENT-NINE](#ml-schubert-adjacent-nine) |
+| [有限域仿射范数差分 v1](https://doi.org/10.5281/zenodo.25118054) | [CAYLEY-FILTERED-SIMULTANEOUS-TRANSLATION](#ml-cayley-filtered-simultaneous-translation) · [CAYLEY-ALL-RANK-AFFINE-QUARTIC-NORM](#ml-cayley-all-rank-affine-quartic-norm) · [CAYLEY-MAXIMAL-RANK-NORM-DIFFERENCE](#ml-cayley-maximal-rank-norm-difference) |
+| [有限几何关联图的带权 Vizing 界 v1](https://doi.org/10.5281/zenodo.25118129) | [VIZING-FINITE-PLANE-INCIDENCE](#ml-vizing-finite-plane-incidence) · [VIZING-PROJECTIVE-SPACE-POINT-HYPERPLANE](#ml-vizing-projective-space-point-hyperplane) · [VIZING-GENERALIZED-QUADRANGLES](#ml-vizing-generalized-quadrangles) · [GQ-DOMINATION-ALL-ORDERS](#ml-gq-domination-all-orders) · [GQ-MINIMUM-DOMINATING-SETS-ALL-THICK](#ml-gq-minimum-dominating-sets-all-thick) · [VIZING-UNEQUAL-THICK-GENERALIZED-QUADRANGLES](#ml-vizing-unequal-thick-generalized-quadrangles) |
+| [单位圆极值与六点扩张 v1](https://doi.org/10.5281/zenodo.25118427) | [UNIT-PLANAR-FIVE-POINT-CLOSURE](#ml-unit-planar-five-point-closure) · [UNIT-PLANAR-SIX-POINT-CLOSURE](#ml-unit-planar-six-point-closure) · [UNIT-STRICT-MAJORITY-CIRCLES-EXACT](#ml-unit-strict-majority-circles-exact) · [UNIT-HALF-CIRCLES-EXACT](#ml-unit-half-circles-exact) · [UNIT-STRICT-MAJORITY-EQUALITY](#ml-unit-strict-majority-equality) · [UNIT-HALF-CIRCLE-ALL-EQUALITY](#ml-unit-half-circle-all-equality) · [UNIT-EIGHT-FOUR-CENTRES-EQUALITY](#ml-unit-eight-four-centres-equality) |
+| [奇数互异覆盖的结构限制 v1](https://doi.org/10.5281/zenodo.25118702) | [ODD-COVER-BOUNDED-MODULUS-WINDOWS](#ml-odd-cover-bounded-modulus-windows) · [ES-THREE-MULTIPLES-SIXTY-FIVE](#ml-es-three-multiples-sixty-five) · [ES-FIVE-SEVENTEEN](#ml-es-five-seventeen) · [ES-NO45-FOUR-TRIPLE-LABEL-GROUPS](#ml-es-no45-four-triple-label-groups) · [ES-NO45-NO7-FIFTEEN](#ml-es-no45-no7-fifteen) |
+| [有限 Sidon 集的差值与网格偏差 v2](https://doi.org/10.5281/zenodo.25118057) | [ERDOS30-SHORT-UNIQUE](../../papers/editions/erdos-30/erdos-30.tex#L2356) · [ERDOS30-NEAR-PERFECT-LAW](../../papers/editions/erdos-30/erdos-30.tex#L2450) · [ERDOS30-GRID-DISCREPANCY](../../papers/editions/erdos-30/erdos-30.tex#L2652) · [ERDOS30-GRID-SAMPLED](../../papers/editions/erdos-30/erdos-30.tex#L2704) · [ERDOS30-GRID-MOMENTS](../../papers/editions/erdos-30/erdos-30.tex#L2828) · [ERDOS30-GRID-RELAXATION](../../papers/editions/erdos-30/erdos-30.tex#L2887) |
+| [稀疏图的二幂长圈 v2](https://doi.org/10.5281/zenodo.25118064) | [ERDOS64-CUT-BALLS](../../papers/editions/erdos-64/erdos-64.tex#L1989) · [ERDOS64-ONE-DELETION](../../papers/editions/erdos-64/erdos-64.tex#L2049) · [ERDOS64-AVOIDANCE](../../papers/editions/erdos-64/erdos-64.tex#L2149) · [ERDOS64-BIADJACENCY](../../papers/editions/erdos-64/erdos-64.tex#L2196) · [ERDOS64-CUBIC-BIPARTITE-164](../../papers/editions/erdos-64/erdos-64.tex#L2244) · [ERDOS64-BIPARTITE-EXCESS](../../papers/editions/erdos-64/erdos-64.tex#L2414) · [ERDOS64-INDEPENDENCE-136](../../papers/editions/erdos-64/erdos-64.tex#L2436) |
 
 ## 一般 Schubert 拟阵零点
 
@@ -3556,7 +3572,7 @@ Green 定宽脉冲修复可在所有 x≥H>u₁ 取得卷积上界 O(exp[-a(ρx+
 
 首列差商归一化、三变量有向 Bernstein 证书、低秩整数 Jacobi 区间和既有小角及有界高度定理。
 
-[原文](../phase-eleven/jacobi-first-cut-normalization/schubert/normalized-node-transfer.md)
+[原文](../phase-eleven/jacobi-first-cut-normalization/schubert/normalized-node-transfer.md) · [v1 发行](https://doi.org/10.5281/zenodo.25059051)
 
 ## [Jacobi 混合和的首列均值误差界](../phase-eleven/jacobi-first-cut-mean/README.md)
 
@@ -3574,8 +3590,7 @@ Green 定宽脉冲修复可在所有 x≥H>u₁ 取得卷积上界 O(exp[-a(ρx+
 
 保留首列均值的归一化迁移，八个定向 Bernstein 核验，低秩真节点及有界高度证书。
 
-[原文](../phase-eleven/jacobi-first-cut-mean/schubert/first-cut-mean.md)
-
+[原文](../phase-eleven/jacobi-first-cut-mean/schubert/first-cut-mean.md) · [v1 发行](https://doi.org/10.5281/zenodo.25059051)
 
 ## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
 
@@ -3641,7 +3656,7 @@ Green 定宽脉冲修复可在所有 x≥H>u₁ 取得卷积上界 O(exp[-a(ρx+
 
 整数负余式独立证出 325 个相邻列比较和 300 个跨两列比较。
 
-[原文](../phase-eleven/gessel-lin-zeng/README.md)
+[原文](../phase-eleven/gessel-lin-zeng/README.md) · [v2 发行](https://doi.org/10.5281/zenodo.25117280)
 
 ### ML-GLZ-FIVE-DELETION-EXACT-WEIGHT-PHASES
 
@@ -3742,7 +3757,7 @@ Ma–Wang 的四删等权充分比较在 k=10 成立，把左端等权和替换�
 
 用跨两列的等权递推，把两端的比较归到 Ma–Wang 已证的插入中间式和二保留式。
 
-[原文](../phase-eleven/gessel-lin-zeng/adjacent-deletion-strips.md)
+[原文](../phase-eleven/gessel-lin-zeng/adjacent-deletion-strips.md) · [v2 发行](https://doi.org/10.5281/zenodo.25117280)
 
 ### ML-GLZ-ALTERNATING-DELETION-POSITION-INTERLACING
 
@@ -3795,8 +3810,7 @@ Ma–Wang 的四删等权充分比较在 k=10 成立，把左端等权和替换�
 
 四个定向 Bernstein 证书、整数 Jacobi 有限区间及有界高度定理。
 
-[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md)
-
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md) · [v1 发行](https://doi.org/10.5281/zenodo.25059051)
 
 ## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
 
@@ -3822,7 +3836,7 @@ Ma–Wang 的四删等权充分比较在 k=10 成立，把左端等权和替换�
 
 按 3、5、7 的缺失和低指数情形分别压缩素数，在六组范围内核对受限极大向量的精确比较损失。
 
-[原文](../phase-eleven/erdos-selfridge/bounded-divisibility.md)
+[原文](../phase-eleven/erdos-selfridge/bounded-divisibility.md) · [v1 发行](https://doi.org/10.5281/zenodo.25057272)
 
 ### ML-ODD-COVER-BOUNDED-LCM-DIVISIBLE-1488375
 
@@ -3830,7 +3844,7 @@ Ma–Wang 的四删等权充分比较在 k=10 成立，把左端等权和替换�
 
 在已证的三素数指数约束之上继续排除 v₃=4 与 v₅=2，使用普通判据和四个例外轮廓的分枝比较。
 
-[原文](../phase-eleven/erdos-selfridge/stronger-divisibility.md)
+[原文](../phase-eleven/erdos-selfridge/stronger-divisibility.md) · [v1 发行](https://doi.org/10.5281/zenodo.25057272)
 
 ### ML-ODD-COVER-ONLY-LCM-504393458443875-BELOW-1E15
 
@@ -3838,8 +3852,7 @@ Ma–Wang 的四删等权充分比较在 k=10 成立，把左端等权和替换�
 
 使用两道精确整除，再检查 1094 个极大向量、五组例外树形、唯一向量的严格前驱，以及末素数替换为 31 的最小非规范支持。
 
-[原文](../phase-eleven/erdos-selfridge/single-candidate.md)
-
+[原文](../phase-eleven/erdos-selfridge/single-candidate.md) · [v1 发行](https://doi.org/10.5281/zenodo.25057272)
 
 ## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
 
@@ -3886,8 +3899,7 @@ Ma–Wang 的四删等权充分比较在 k=10 成立，把左端等权和替换�
 
 先以整数判据压到 Q≤10¹⁵ 的唯一规范值，再逐一核验 27 种三进树形。两棵最坏树在模 15 类所在首枝改变五进分布，并耦合两枝的五进比较变量。
 
-[原文](../phase-eleven/erdos-selfridge/last-candidate.md)
-
+[原文](../phase-eleven/erdos-selfridge/last-candidate.md) · [v1 发行](https://doi.org/10.5281/zenodo.25057272)
 
 ## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
 
@@ -3915,7 +3927,7 @@ CRT 分解成模二与模三角色，以 29 个二元角色轨道为代表，精
 
 排除阶五六七并用已证普通五色图排除阶至多四。模二下 δ³=ξ⁷，三条显式角色的联合值分离全部 63 个单位步余类。
 
-[原文](../phase-eleven/unit-distance/localized-additive-eight.md)
+[原文](../phase-eleven/unit-distance/localized-additive-eight.md) · [v1 发行](https://doi.org/10.5281/zenodo.25059067)
 
 ### ML-UNIT-HEPTAGON-1154-VERTEX-STRIP-TRANSFER
 
@@ -3933,8 +3945,7 @@ CRT 分解成模二与模三角色，以 29 个二元角色轨道为代表，精
 
 四掩码方向 Bernstein 检查与 88 至 402 的整数有限秩补齐，较小高度由已有全秩证书覆盖。
 
-[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md)
-
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md) · [v1 发行](https://doi.org/10.5281/zenodo.25059051)
 
 ## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
 
@@ -4016,7 +4027,7 @@ Lambert W 共轭双奇点决定交错相位。用两个解析端区和 3068 个�
 
 在模七的两个六维局部因子上，把 42 次单位根的条件化为两值的二次剩余符号。精确枚举 19609 个归一化角色，排除阶七，并结合已证阶六排除和三条二元角色。
 
-[原文](../phase-eleven/unit-distance/second-layer-additive-minimum.md)
+[原文](../phase-eleven/unit-distance/second-layer-additive-minimum.md) · [v1 发行](https://doi.org/10.5281/zenodo.25059067)
 
 ### ML-UNIT-643-FINITE-ORDINARY-FIVE-ADDITIVE-EIGHT
 
@@ -4024,7 +4035,7 @@ Lambert W 共轭双奇点决定交错相位。用两个解析端区和 3068 个�
 
 精确重建全部单位边并核对五染，且单位方向在代数整数模中生成完整第二分母层。
 
-[原文](../phase-eleven/unit-distance/second-layer-additive-minimum.md)
+[原文](../phase-eleven/unit-distance/second-layer-additive-minimum.md) · [v1 发行](https://doi.org/10.5281/zenodo.25059067)
 
 ### ML-UNIT-1693-SEED-ALL-ONE-POINT-EXTENSIONS-FIVE
 
@@ -4106,7 +4117,7 @@ Lambert W 共轭双奇点决定交错相位。用两个解析端区和 3068 个�
 
 四种短列掩码由归一化 Bernstein 证书覆盖秩至少 472。秩 88 至 471 时用整数前缀穷尽 15,868,160 个 K>86 的高度对，其余高度由有界高列定理覆盖。
 
-[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md)
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md) · [v1 发行](https://doi.org/10.5281/zenodo.25059051)
 
 ## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
 
@@ -4127,7 +4138,7 @@ Lambert W 共轭双奇点决定交错相位。用两个解析端区和 3068 个�
 
 把去掉高素因子数类得到的测度余量与正指数 Euler 暴尾比较，取整数上根和定点向上取整。
 
-[原文](../phase-eleven/erdos-selfridge/bounded-modulus.md)
+[原文](../phase-eleven/erdos-selfridge/bounded-modulus.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118702)
 
 ### ML-ODD-COVER-FOLDED-THREE-FIVE-PRIME-PAIRING
 
@@ -4201,7 +4212,7 @@ M₂ 中非五染的有限单位距离图，在每个单位方向的纤维交互
 
 四种短列掩码由正 Bernstein 下界覆盖秩至少 550。秩 88 至 549 时用整数前缀穷尽 25,740,022 个 K>86 的高度对，其余高度由有界高列定理覆盖。
 
-[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md)
+[原文](../phase-eleven/jacobi-higher-positive-nodes/schubert/enlarged-domain.md) · [v1 发行](https://doi.org/10.5281/zenodo.25059051)
 
 ## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
 
@@ -4400,36 +4411,49 @@ Exoo–Ismailescu 的 426 点坐标含 2009 条单位边与 892 条长度二边�
 
 | 定理编号 | 证明 |
 | --- | --- |
-| [ML-ERDOS30-AVERAGED-DIFFERENCES](../../papers/editions/erdos-30/erdos-30.tex#L85) | 平衡块抽样与二阶矩。 |
-| [ML-ERDOS30-NEGATIVE-DIFFERENCE-CORRELATIONS](../../papers/editions/erdos-30/erdos-30.tex#L164) | 平移二阶矩和负相关比较。 |
-| [ML-ERDOS30-AVERAGED-SPHERE-CONSTRUCTION](../../papers/editions/erdos-30/erdos-30.tex#L222) | 无进位球层、仿射列置换、期望差值边界。 |
-| [ML-ERDOS30-MISSING-DIFFERENCE-MOMENT](../../papers/editions/erdos-30/erdos-30.tex#L360) | 帐篷核自相关、余数类方差和优化。 |
-| [ML-ERDOS30-MISSING-DIFFERENCE-EIGHTH](../../papers/editions/erdos-30/erdos-30.tex#L377) | 有限二阶矩不等式和显式选择窗口。 |
-| [ML-ERDOS30-TERNARY-RIGIDITY](../../papers/editions/erdos-30/erdos-30.tex#L563) | 近满局部差值、众数修复与相邻区间恢复。 |
-| [ML-ERDOS30-TERNARY-GAP](../../papers/editions/erdos-30/erdos-30.tex#L671) | 短差值修复及逐层延伸。 |
-| [ML-ERDOS30-MODEL-SCALE](../../papers/editions/erdos-30/erdos-30.tex#L785) | 余类 Fourier 上界与 Singer 子域嵌入。 |
-| [ML-ERDOS30-CRITICAL-WINDOW-SIXTH](../../papers/editions/erdos-30/erdos-30.tex#L892) | 帐篷相关主要化与非平凡 Fourier 系数界。 |
-| [ML-ERDOS30-FRACTIONAL-FOURIER-OBSTRUCTION](../../papers/editions/erdos-30/erdos-30.tex#L996) | 不同尺度的三角核组合。 |
-| [ML-ERDOS30-SINGER-PRIME-POWER-DISTANCE](../../papers/editions/erdos-30/erdos-30.tex#L1102) | 完美差集 Fourier 统计与相邻素幂误差。 |
-| [ML-ERDOS30-MODULAR-OVERLAP-STABILITY](../../papers/editions/erdos-30/erdos-30.tex#L1327) | 按缺失模差计数，剔除重叠严重的平移余数。 |
-| [ML-ERDOS30-MODULARIZATION-LOSS](../../papers/editions/erdos-30/erdos-30.tex#L1418) | 差的碰撞与原始端点计数。 |
-| [ML-ERDOS30-PERFECT-DIFFERENCE-GAP](../../papers/editions/erdos-30/erdos-30.tex#L1569) | 定向差计数与累积分布不等式。 |
-| [ML-ERDOS30-SINGER-FROBENIUS-PATTERNS](../../papers/editions/erdos-30/erdos-30.tex#L1844) | 公共曲线、函数域单位方程和 Frobenius。 |
-| [ML-ERDOS30-LARGE-CHARACTERISTIC-WINDOW](../../papers/editions/erdos-30/erdos-30.tex#L1948) | 复数单位方程和算术强零点定理。 |
-| [ML-ERDOS30-RUZSA-UNIFORM-WINDOW](../../papers/editions/erdos-30/erdos-30.tex#L2199) | 等和三元组的三次积和短区间分块。 |
-| [ML-ERDOS30-RUZSA-DENSITY-ONE-WINDOW](../../papers/editions/erdos-30/erdos-30.tex#L2285) | 四点模式的非零结式与素数计数。 |
-| [ML-ERDOS64-PETERSEN-FIVE-COMMUTATIONS](../../papers/editions/erdos-64/erdos-64.tex#L77) | 双行 theta 提升和固定纤维分类。 |
-| [ML-ERDOS64-PETERSEN-EXISTENCE-CLASSIFICATION](../../papers/editions/erdos-64/erdos-64.tex#L212) | 交替三对充分性，自由群覆盖及有限商必要性。 |
-| [ML-ERDOS64-PETERSEN-POINTWISE-CLASSIFICATION](../../papers/editions/erdos-64/erdos-64.tex#L283) | 根纤维上的闭步及相邻交换的反例。 |
-| [ML-ERDOS64-PATHWIDTH-THREE](../../papers/editions/erdos-64/erdos-64.tex#L352) | 光滑路径分解中逐步排除边界。 |
-| [ML-ERDOS64-CUBIC-COMPONENT-GIRTH](../../papers/editions/erdos-64/erdos-64.tex#L448) | 删除三度点分量、围长与关联计数。 |
-| [ML-ERDOS64-PATHWIDTH-DEGREE-DEFICIT](../../papers/editions/erdos-64/erdos-64.tex#L609) | 退化辅助图的割宽与分割三角扩张。 |
-| [ML-ERDOS64-BINARY-TWO-DEFECT-SUPPRESSION](../../papers/editions/erdos-64/erdos-64.tex#L741) | 二元综合、压缩和 Hamming 距离平均。 |
-| [ML-ERDOS64-TWO-DEFECT-ORDER24-IMPLICATIONS](../../papers/editions/erdos-64/erdos-64.tex#L942) | nauty 2.9.3 偶数阶枚举至 24，另用整数 Plotkin 界。 |
-| [ML-ERDOS64-NONBACKTRACKING-INTEGER-BOUND](../../papers/editions/erdos-64/erdos-64.tex#L1344) | Ihara–Bass 多项式的整数矩约束。 |
-| [ML-ERDOS64-PENTAGON-COMPONENTS](../../papers/editions/erdos-64/erdos-64.tex#L1483) | 最短奇圈交叠与局部结构。 |
-| [ML-ERDOS64-TWO-TERMINAL-RINGS](../../papers/editions/erdos-64/erdos-64.tex#L1657) | 有限加法半群的两端缺口及模倍增。 |
-| [ML-ERDOS64-TWO-EDGE-SUBDIVISION](../../papers/editions/erdos-64/erdos-64.tex#L1753) | 立方图的间距、局部圈和配置模型计数。 |
+| [ML-ERDOS30-AVERAGED-DIFFERENCES](../../papers/editions/erdos-30/erdos-30.tex#L95) | 平衡块抽样与二阶矩。 |
+| [ML-ERDOS30-NEGATIVE-DIFFERENCE-CORRELATIONS](../../papers/editions/erdos-30/erdos-30.tex#L174) | 平移二阶矩和负相关比较。 |
+| [ML-ERDOS30-AVERAGED-SPHERE-CONSTRUCTION](../../papers/editions/erdos-30/erdos-30.tex#L232) | 无进位球层、仿射列置换、期望差值边界。 |
+| [ML-ERDOS30-MISSING-DIFFERENCE-MOMENT](../../papers/editions/erdos-30/erdos-30.tex#L370) | 帐篷核自相关、余数类方差和优化。 |
+| [ML-ERDOS30-MISSING-DIFFERENCE-EIGHTH](../../papers/editions/erdos-30/erdos-30.tex#L387) | 有限二阶矩不等式和显式选择窗口。 |
+| [ML-ERDOS30-TERNARY-RIGIDITY](../../papers/editions/erdos-30/erdos-30.tex#L573) | 近满局部差值、众数修复与相邻区间恢复。 |
+| [ML-ERDOS30-TERNARY-GAP](../../papers/editions/erdos-30/erdos-30.tex#L681) | 短差值修复及逐层延伸。 |
+| [ML-ERDOS30-MODEL-SCALE](../../papers/editions/erdos-30/erdos-30.tex#L795) | 余类 Fourier 上界与 Singer 子域嵌入。 |
+| [ML-ERDOS30-CRITICAL-WINDOW-SIXTH](../../papers/editions/erdos-30/erdos-30.tex#L902) | 帐篷相关主要化与非平凡 Fourier 系数界。 |
+| [ML-ERDOS30-FRACTIONAL-FOURIER-OBSTRUCTION](../../papers/editions/erdos-30/erdos-30.tex#L1006) | 不同尺度的三角核组合。 |
+| [ML-ERDOS30-SINGER-PRIME-POWER-DISTANCE](../../papers/editions/erdos-30/erdos-30.tex#L1112) | 完美差集 Fourier 统计与相邻素幂误差。 |
+| [ML-ERDOS30-MODULAR-OVERLAP-STABILITY](../../papers/editions/erdos-30/erdos-30.tex#L1337) | 按缺失模差计数，剔除重叠严重的平移余数。 |
+| [ML-ERDOS30-MODULARIZATION-LOSS](../../papers/editions/erdos-30/erdos-30.tex#L1428) | 差的碰撞与原始端点计数。 |
+| [ML-ERDOS30-PERFECT-DIFFERENCE-GAP](../../papers/editions/erdos-30/erdos-30.tex#L1579) | 定向差计数与累积分布不等式。 |
+| [ML-ERDOS30-SINGER-FROBENIUS-PATTERNS](../../papers/editions/erdos-30/erdos-30.tex#L1854) | 公共曲线、函数域单位方程和 Frobenius。 |
+| [ML-ERDOS30-LARGE-CHARACTERISTIC-WINDOW](../../papers/editions/erdos-30/erdos-30.tex#L1958) | 复数单位方程和算术强零点定理。 |
+| [ML-ERDOS30-RUZSA-UNIFORM-WINDOW](../../papers/editions/erdos-30/erdos-30.tex#L2209) | 等和三元组的三次积和短区间分块。 |
+| [ML-ERDOS30-RUZSA-DENSITY-ONE-WINDOW](../../papers/editions/erdos-30/erdos-30.tex#L2295) | 四点模式的非零结式与素数计数。 |
+| [ML-ERDOS30-SHORT-UNIQUE](../../papers/editions/erdos-30/erdos-30.tex#L2356) | 短差值逐样本唯一与全差值期望上界的构造。 |
+| [ML-ERDOS30-NEAR-PERFECT-LAW](../../papers/editions/erdos-30/erdos-30.tex#L2450) | 接近完美差集的平均模型与唯一最大 Sidon 子集。 |
+| [ML-ERDOS30-GRID-DISCREPANCY](../../papers/editions/erdos-30/erdos-30.tex#L2652) | 用格点偏差给出 Sidon 上误差。 |
+| [ML-ERDOS30-GRID-SAMPLED](../../papers/editions/erdos-30/erdos-30.tex#L2704) | 采样差分与有限区间平滑估计。 |
+| [ML-ERDOS30-GRID-MOMENTS](../../papers/editions/erdos-30/erdos-30.tex#L2828) | 各格相对幂和相同的高阶消去。 |
+| [ML-ERDOS30-GRID-RELAXATION](../../papers/editions/erdos-30/erdos-30.tex#L2887) | 每格一个点的平均差值模型达到相应误差量级。 |
+| [ML-ERDOS64-PETERSEN-FIVE-COMMUTATIONS](../../papers/editions/erdos-64/erdos-64.tex#L90) | 双行 theta 提升和固定纤维分类。 |
+| [ML-ERDOS64-PETERSEN-EXISTENCE-CLASSIFICATION](../../papers/editions/erdos-64/erdos-64.tex#L225) | 交替三对充分性，自由群覆盖及有限商必要性。 |
+| [ML-ERDOS64-PETERSEN-POINTWISE-CLASSIFICATION](../../papers/editions/erdos-64/erdos-64.tex#L296) | 根纤维上的闭步及相邻交换的反例。 |
+| [ML-ERDOS64-PATHWIDTH-THREE](../../papers/editions/erdos-64/erdos-64.tex#L365) | 光滑路径分解中逐步排除边界。 |
+| [ML-ERDOS64-CUBIC-COMPONENT-GIRTH](../../papers/editions/erdos-64/erdos-64.tex#L461) | 删除三度点分量、围长与关联计数。 |
+| [ML-ERDOS64-PATHWIDTH-DEGREE-DEFICIT](../../papers/editions/erdos-64/erdos-64.tex#L622) | 退化辅助图的割宽与分割三角扩张。 |
+| [ML-ERDOS64-BINARY-TWO-DEFECT-SUPPRESSION](../../papers/editions/erdos-64/erdos-64.tex#L754) | 二元综合、压缩和 Hamming 距离平均。 |
+| [ML-ERDOS64-TWO-DEFECT-ORDER24-IMPLICATIONS](../../papers/editions/erdos-64/erdos-64.tex#L955) | nauty 2.9.3 偶数阶枚举至 24，另用整数 Plotkin 界。 |
+| [ML-ERDOS64-NONBACKTRACKING-INTEGER-BOUND](../../papers/editions/erdos-64/erdos-64.tex#L1357) | Ihara–Bass 多项式的整数矩约束。 |
+| [ML-ERDOS64-PENTAGON-COMPONENTS](../../papers/editions/erdos-64/erdos-64.tex#L1496) | 最短奇圈交叠与局部结构。 |
+| [ML-ERDOS64-TWO-TERMINAL-RINGS](../../papers/editions/erdos-64/erdos-64.tex#L1670) | 有限加法半群的两端缺口及模倍增。 |
+| [ML-ERDOS64-TWO-EDGE-SUBDIVISION](../../papers/editions/erdos-64/erdos-64.tex#L1766) | 立方图的间距、局部圈和配置模型计数。 |
+| [ML-ERDOS64-CUT-BALLS](../../papers/editions/erdos-64/erdos-64.tex#L1989) | 任意割上的二元半径一球和 Plotkin 比较。 |
+| [ML-ERDOS64-ONE-DELETION](../../papers/editions/erdos-64/erdos-64.tex#L2049) | 给定二缺陷输入后的单点回避。 |
+| [ML-ERDOS64-AVOIDANCE](../../papers/editions/erdos-64/erdos-64.tex#L2149) | 单点和两点回避的精确适用区间。 |
+| [ML-ERDOS64-BIADJACENCY](../../papers/editions/erdos-64/erdos-64.tex#L2196) | 临界阶的二元关联矩阵可逆条件。 |
+| [ML-ERDOS64-CUBIC-BIPARTITE-164](../../papers/editions/erdos-64/erdos-64.tex#L2244) | 二缺陷有限输入、临界阶与距离奇偶排除。 |
+| [ML-ERDOS64-BIPARTITE-EXCESS](../../papers/editions/erdos-64/erdos-64.tex#L2414) | 非三正则二部图的度盈余表。 |
+| [ML-ERDOS64-INDEPENDENCE-136](../../papers/editions/erdos-64/erdos-64.tex#L2436) | 阶数至 136 时独立数的上界。 |
 | [ML-ERDOS66-EXACT-ROUNDED-LOG](../../papers/editions/erdos-66/erdos-66.tex#L67) | 互补数字、前缀编码及重叠补偿。 |
 | [ML-ERDOS66-LOG-EXCEPTION-ENERGY](../../papers/editions/erdos-66/erdos-66.tex#L279) | 圆上 Parseval 与对数生成函数的 L¹ 界。 |
 | [ML-ERDOS66-GLOBAL-LOG-AND-LONG-WINDOWS](../../papers/editions/erdos-66/erdos-66.tex#L333) | 平坦有限掩模、区段粘合及混合计数。 |
@@ -4918,7 +4942,7 @@ In a distinct odd cover with no modulus divisible by 45, at least four admissibl
 
 精确证书
 
-[原文](../phase-eleven/erdos-selfridge/folded-prime-pairs.md)
+[原文](../phase-eleven/erdos-selfridge/folded-prime-pairs.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118702)
 
 ## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
 
@@ -6508,7 +6532,7 @@ For K-independent directions on a finite field of characteristic p, orbit totals
 
 filtered-binomial-Artin-Schreier-basis
 
-[原文](../phase-eleven/quartic-colouring/cayley/translation-primitives-and-maximal-norms.md)
+[原文](../phase-eleven/quartic-colouring/cayley/translation-primitives-and-maximal-norms.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118054)
 
 ### ML-CAYLEY-SHARP-MULTIAFFINE-CODIMENSION-TEST
 
@@ -6520,11 +6544,11 @@ Frobenius-stable-leading-ideal
 
 ### ML-CAYLEY-MAXIMAL-RANK-NORM-DIFFERENCE
 
-For every extension degree d, an affine norm of rank d-1 over q>2 with d at least p-1 is a directional difference only in kernel directions, except for quadratic extensions in characteristic two whose projected step is determined by the trace. For d<p-1 or q=2 every nonzero direction is allowed.
+For every extension degree d≥2, a zero-free affine norm of rank d-1 over q>2 with d at least p-1 is a directional difference only in kernel directions, except for quadratic extensions in characteristic two whose projected step is determined by the trace. For d<p-1 or q=2 every nonzero direction is allowed.
 
 orbit-norm-expansion-and-sharp-affine-identity-test
 
-[原文](../phase-eleven/quartic-colouring/cayley/translation-primitives-and-maximal-norms.md)
+[原文](../phase-eleven/quartic-colouring/cayley/translation-primitives-and-maximal-norms.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118054)
 
 ## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
 
@@ -6638,11 +6662,11 @@ exact-geometry-induced-colour-witnesses-and-complete-pair-check
 
 ### ML-CAYLEY-ALL-RANK-AFFINE-QUARTIC-NORM
 
-Affine-linear quartic norms admit a complete nonkernel step classification over every finite base field. The maximal possible rank is two in characteristic two with q>2, one in characteristic three, and three over F2 or characteristic at least seven. Characteristic five admits no nonkernel step.
+Zero-free affine-linear quartic norms admit a complete nonkernel step classification over every finite base field. The maximal possible rank is two in characteristic two with q>2, one in characteristic three, and three over F2 or characteristic at least seven. Characteristic five admits no nonkernel step.
 
 intermediate-field-trace-and-trace-form-square-class
 
-[原文](../phase-eleven/quartic-colouring/cayley/affine-quartic-norm-differences.md)
+[原文](../phase-eleven/quartic-colouring/cayley/affine-quartic-norm-differences.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118054)
 
 ### ML-CAYLEY-TRACE-QUADRATIC-ADJACENT-NORM-RANKS
 
@@ -6842,6 +6866,8 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 
 [原文](../phase-eleven/unit-distance/planar-five-point-closure.md)
 
+五点情形已由六点定理包含，保留该底图的六色构造至少需要七个新增点。 [v1 发行](https://doi.org/10.5281/zenodo.25118427)
+
 ### ML-UNIT-FIVE-ONE-ADDED-MODEL
 
 在四旧接触起的 5426 个位置取五个，要求每个新增点总度至少五。指定 984 份底色恰遗漏 {0,1,2,19,127}，增补一份底色足够且必要。增补后各组合能用的底色份数最小值恰为一。
@@ -7028,7 +7054,7 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 
 两端正比例全轴交错，加上内部比例任意负实紧区间上的正根处比值及左右两段实际编号交错，通过两个重叠区逐列归纳。
 
-[原文](../phase-eleven/gessel-lin-zeng/eventual-all-column-interlacing.md)
+[原文](../phase-eleven/gessel-lin-zeng/eventual-all-column-interlacing.md) · [v2 发行](https://doi.org/10.5281/zenodo.25117280)
 
 ## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
 
@@ -7074,7 +7100,7 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 
 等短块实部时比较完整指数，低阈值直接比较，5–8 继承圆周证书。
 
-[原文](../phase-eleven/partition-zeros/ordinary/circle-split.md) · [核验](../phase-eleven/partition-zeros/verification/circle.log)
+[原文](../phase-eleven/partition-zeros/ordinary/circle-split.md) · [核验](../phase-eleven/partition-zeros/verification/circle.log) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-PART-FIRST-ARC-TWO-TIES
 
@@ -7082,7 +7108,7 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 
 错开 2π/j 比较短块权重的两个矩，有理界覆盖初值，首鞍导数给整数区间，连续性给两次并列。
 
-[原文](../phase-eleven/partition-zeros/ordinary/circle-split.md) · [核验](../phase-eleven/partition-zeros/verification/circle.log)
+[原文](../phase-eleven/partition-zeros/ordinary/circle-split.md) · [核验](../phase-eleven/partition-zeros/verification/circle.log) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-GAMMA-ENDPOINT-STABILITY
 
@@ -7152,7 +7178,7 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 
 对后缀函数作上下双向递推，逐根匹配扣除计数一、二的密度帽收益。
 
-[原文](../phase-eleven/erdos-selfridge/no45-no7-fifteen.md)
+[原文](../phase-eleven/erdos-selfridge/no45-no7-fifteen.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118702)
 
 ## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
 
@@ -7182,7 +7208,7 @@ GLZ 固定时间对角端点的连续变形 B_n 在所有阶均满次数且只�
 
 在正半轴剥离实幂，逐阶传递导数比的正留数，在阈值下用首个偶阶非正首项证必要性。
 
-[原文](../phase-eleven/gessel-lin-zeng/diagonal-endpoint-sharp-threshold.md)
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-endpoint-sharp-threshold.md) · [v2 发行](https://doi.org/10.5281/zenodo.25117280)
 
 ### ML-GLZ-POSITIVE-TIME-MARK-ENDS
 
@@ -7250,6 +7276,8 @@ GLZ 固定时间对角端点的连续变形 B_n 在所有阶均满次数且只�
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-binary-paths.md)
 
+独立位置联合稳定性在时间 14 已有反例。合并后的三元式认证至 15，全时间仍开放。 [v2 发行](https://doi.org/10.5281/zenodo.25117280)
+
 ## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
 
 ### ML-SCHUBERT-EVENTUAL-UNIFORM-ROW-INTERLACING
@@ -7306,7 +7334,7 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 
 四角差为负，用双线性表达式显式给出上半平面零点。
 
-[原文](../phase-eleven/gessel-lin-zeng/diagonal-binary-paths.md)
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-binary-paths.md) · [v2 发行](https://doi.org/10.5281/zenodo.25117280)
 
 ## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
 
@@ -7316,7 +7344,7 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 
 指定关联数余量将七点五圆压到两型，中点恒等式排除两型，其余参数由圆对和三圆计数与构造闭合。
 
-[原文](../phase-eleven/unit-distance/strict-majority-unit-circles.md)
+[原文](../phase-eleven/unit-distance/strict-majority-unit-circles.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118427)
 
 ## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
 
@@ -7378,7 +7406,7 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 
 证明旧行和行差的 Jacobi 降阶具有完全相同的权变换，用正特征向量将目标权提升至任意大秩，再保持严格交错逐级下降。
 
-[原文](../phase-eleven/full-height-columns/schubert/all-ranks-rectangle-interlacing.md)
+[原文](../phase-eleven/full-height-columns/schubert/all-ranks-rectangle-interlacing.md) · [v1 发行](https://doi.org/10.5281/zenodo.25117695)
 
 ## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
@@ -7458,7 +7486,7 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 
 在旧行根处利用全延长和式严格为正，按行差分量的单次变号转移到部分延长。乘积权以嵌套条件抽样给出所需单调性。
 
-[原文](../phase-eleven/full-height-columns/schubert/all-ranks-arbitrary-row.md)
+[原文](../phase-eleven/full-height-columns/schubert/all-ranks-arbitrary-row.md) · [v1 发行](https://doi.org/10.5281/zenodo.25117695)
 
 ## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
@@ -7520,7 +7548,7 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 
 利用点对、圆对关联上界，五圆十点时交换圆心与已知点调用五点引理。各参数给出构造。
 
-[原文](../phase-eleven/unit-distance/half-unit-circles.md)
+[原文](../phase-eleven/unit-distance/half-unit-circles.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118427)
 
 ## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
 
@@ -7540,7 +7568,7 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 
 用奇数步导数对的 Bézout 矩阵统一推出后两步实根性，整数插值后对正半轴两个区间验证行列式严格为正。
 
-[原文](../phase-eleven/gessel-lin-zeng/diagonal-bezout-certificate.md)
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-bezout-certificate.md) · [v2 发行](https://doi.org/10.5281/zenodo.25117280)
 
 ## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
@@ -7578,7 +7606,7 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 
 二正则亏数图的二圈归到六点分类，单边情形通过对偶缺边与共弦中点恒等式排除。
 
-[原文](../phase-eleven/unit-distance/eight-sites-contact-extremizers.md)
+[原文](../phase-eleven/unit-distance/eight-sites-contact-extremizers.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118427)
 
 ## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
 
@@ -7598,7 +7626,7 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 
 共轭与求导回推单根性，逐个分解复二次因子并下降到实数。终项用有理探针、交错符号和介值定理。
 
-[原文](../phase-eleven/partition-zeros/lean/SplitBack.lean) · [核验](../phase-eleven/partition-zeros/verification/chain.log)
+[原文](../phase-eleven/partition-zeros/lean/SplitBack.lean) · [核验](../phase-eleven/partition-zeros/verification/chain.log) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-PART-LEAN-NINE-PREFIX
 
@@ -7616,7 +7644,7 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 
 在旧度和大分量归约后，以双底色库和平均阻断数无遗漏分枝，所得 73 个例外组由完整五染逐边补证。
 
-[原文](../phase-eleven/unit-distance/planar-six-point-closure.md)
+[原文](../phase-eleven/unit-distance/planar-six-point-closure.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118427)
 
 ## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
 
@@ -7676,7 +7704,7 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 
 双计数十点的单重、二重、三重关联，判定四种可行类型并分别构造，结合六点和八点分类完成全参数刻画。
 
-[原文](../phase-eleven/unit-distance/half-unit-circle-equality.md)
+[原文](../phase-eleven/unit-distance/half-unit-circle-equality.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118427)
 
 ## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
@@ -7686,7 +7714,7 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 
 大标记将原积分限制到有限个角格点。在移动的对数半径区段上计算局部次调和极限，取分布拉普拉斯后按行求和。
 
-[原文](../phase-eleven/partition-zeros/ordinary/bulk.md) · [核验](../phase-eleven/partition-zeros/verification/bulk.log)
+[原文](../phase-eleven/partition-zeros/ordinary/bulk.md) · [核验](../phase-eleven/partition-zeros/verification/bulk.log) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-PART-CRITICAL-REAL-FRACTION
 
@@ -7694,7 +7722,7 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 
 保留次阶鞍点差，以相位和导数计数真实过零。模二中点排除三类并列，整数取整实现任意差分偏移。
 
-[原文](../phase-eleven/partition-zeros/ordinary/bulk.md) · [核验](../phase-eleven/partition-zeros/verification/bulk.log)
+[原文](../phase-eleven/partition-zeros/ordinary/bulk.md) · [核验](../phase-eleven/partition-zeros/verification/bulk.log) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-PART-CRITICAL-BOUNDARY-MASS
 
@@ -7702,7 +7730,7 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 
 比较主周期和第一次周期的次阶代价。
 
-[原文](../phase-eleven/partition-zeros/ordinary/bulk.md) · [核验](../phase-eleven/partition-zeros/verification/bulk.log)
+[原文](../phase-eleven/partition-zeros/ordinary/bulk.md) · [核验](../phase-eleven/partition-zeros/verification/bulk.log) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-PART-CRITICAL-HALF-REAL-REMAINDER
 
@@ -7720,7 +7748,7 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 
 按覆盖并集和点对计数分析。五点用缺边图判别，七点排除第三个三重交点。
 
-[原文](../phase-eleven/unit-distance/strict-majority-equality.md)
+[原文](../phase-eleven/unit-distance/strict-majority-equality.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118427)
 
 ## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
 
@@ -7780,7 +7808,7 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 
 约数压缩和四组投影给出 12763 个候选。素数幂余类划分后仅余两型各八个分组，再分三进首位质量作有理数比较。
 
-[原文](../phase-eleven/erdos-selfridge/five-seventeen.md)
+[原文](../phase-eleven/erdos-selfridge/five-seventeen.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118702)
 
 ## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
 
@@ -7860,7 +7888,7 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 
 把中间行剥离项和双强制项转入相邻阶 Laguerre 符号。用同一个多项式的导数与宽度递推表示以及有符号权的严格比值顺序先后比较两侧，再用对角乘子与第二行重加权传回。
 
-[原文](../phase-eleven/full-height-columns/schubert/two-row-all-ranks.md)
+[原文](../phase-eleven/full-height-columns/schubert/two-row-all-ranks.md) · [v1 发行](https://doi.org/10.5281/zenodo.25117695)
 
 ### ML-SCHUBERT-THREE-TOP-HEIGHTS-ALL-RANKS
 
@@ -7932,7 +7960,7 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 
 统一在旧行根处检验前后符号。低阈值用已有结论，5–16 用整数乘子排除反向递推中的所有可达失效历史，15–59 用有限乘子约束同号段，60 起用区段求和。
 
-[原文](../phase-eleven/partition-zeros/ordered/all-orders.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
+[原文](../phase-eleven/partition-zeros/ordered/all-orders.md) · [核验](../phase-eleven/partition-zeros/verification/review.md) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-PART-THREE-UNBOUNDED-SINGLETON
 
@@ -7984,7 +8012,7 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 
 由共线和对偶关系界定闭邻域打包，构造支配集及内点不交路径，逐项满足严格点割判据。
 
-[原文](../phase-eleven/vizing/vertex-cuts-and-plane-incidence.md)
+[原文](../phase-eleven/vizing/vertex-cuts-and-plane-incidence.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118129)
 
 ## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
@@ -8004,7 +8032,7 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 
 按最后两时刻分成四类。全短组在低一秩 Jacobi 节点用双强制分量和上一行的外向符号判号。仅一根满高的混合组有三个 Laguerre 符号的非负分解，用二阶导数和对角乘子比较两个端点。
 
-[原文](../phase-eleven/full-height-columns/schubert/three-height-empty-interlacing.md)
+[原文](../phase-eleven/full-height-columns/schubert/three-height-empty-interlacing.md) · [v1 发行](https://doi.org/10.5281/zenodo.25117695)
 
 ## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
@@ -8084,6 +8112,8 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-third-retained.md)
 
+保留三字母与四字母均已覆盖合法全阶。见 ML-GLZ-FOURTH-RETAINED-ALL-K。 [v2 发行](https://doi.org/10.5281/zenodo.25117280)
+
 ## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-GAMMA-UNIT-ALL-ROWS
@@ -8092,7 +8122,7 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 
 阈值 2、3 用奇点比较，4–12 用根处的全历史界与整数证书，11–199 用参数区间上的同号段乘子，200 起用显式统一乘子。各段均从独立于有序点全阶结论的起点出发。
 
-[原文](../phase-eleven/partition-zeros/ordered/unit-theorem.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
+[原文](../phase-eleven/partition-zeros/ordered/unit-theorem.md) · [核验](../phase-eleven/partition-zeros/verification/review.md) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-GAMMA-UNIT-MONOTONE-EDGE
 
@@ -8100,7 +8130,7 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 
 在超过端点的每个标记处，低于该标记的根数单调增加且不能有上界，否则最终符号固定。紧区间上的单调收敛给一致性。
 
-[原文](../phase-eleven/partition-zeros/ordered/unit-theorem.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
+[原文](../phase-eleven/partition-zeros/ordered/unit-theorem.md) · [核验](../phase-eleven/partition-zeros/verification/review.md) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
 
@@ -8120,7 +8150,7 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 
 用邻列实际覆盖的行降低每列的预估费用，按同侧选点数分类。PG(3,2) 在单点邻列按漏行统一付费，并由删点支配构造等号。
 
-[原文](../phase-eleven/vizing/projective-space-incidence.md)
+[原文](../phase-eleven/vizing/projective-space-incidence.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118129)
 
 ## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
 
@@ -8130,7 +8160,7 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 
 对删去已选点和遗漏点后的边，沿唯一三步路径对应至一对非关联顶点，再控制遗漏点的外边界。
 
-[原文](../phase-eleven/vizing/generalized-quadrangle-incidence.md)
+[原文](../phase-eleven/vizing/generalized-quadrangle-incidence.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118129)
 
 ### ML-DOMINATION-GENERALIZED-QUADRANGLE-DIFFERENCE
 
@@ -8186,6 +8216,8 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 
 [原文](../phase-eleven/vizing/generalized-quadrangle-domination.md)
 
+所有参数的支配数见该稿的广义四边形论证。最小集分类仅适用于厚情形。未主张最早发表。 [v1 发行](https://doi.org/10.5281/zenodo.25118129)
+
 ## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
 
 ### ML-GQ-MINIMUM-DOMINATING-SETS-ALL-THICK
@@ -8194,7 +8226,7 @@ s,t≥2 的有限广义四边形关联图中，每个最小支配集恰由一条
 
 分析分摊取等。各束中心被迫在同一直线上，另一种可能要求 s 整除 t−1，与点图特征值重数的整除条件矛盾。
 
-[原文](../phase-eleven/vizing/generalized-quadrangle-minimum-sets.md)
+[原文](../phase-eleven/vizing/generalized-quadrangle-minimum-sets.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118129)
 
 ## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
 
@@ -8204,7 +8236,7 @@ s,t≥2 的有限广义四边形关联图中，每个最小支配集恰由一条
 
 利用根速度下界传递三阶根距，以修正四次式导数的三个根为采样点，严格控制平移误差及有理余项。用整数细分验证时间 160 的起点，并独立检查 4≤k≤157。
 
-[原文](../phase-eleven/gessel-lin-zeng/diagonal-fourth-retained.md)
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-fourth-retained.md) · [v2 发行](https://doi.org/10.5281/zenodo.25117280)
 
 ## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
 
@@ -8214,7 +8246,7 @@ n≥7 时，实数 q≠1 有 g_{n,2}g_{n,4}<(3/4)g_{n,3}²，q=1 取等，常数
 
 将四次式临界值余量延至降次点，倒数根的离差平方给牛顿式。由穿越方向确定相邻留数，初段逐项核验。
 
-[原文](../phase-eleven/gessel-lin-zeng/diagonal-fourth-adjacent.md)
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-fourth-adjacent.md) · [v2 发行](https://doi.org/10.5281/zenodo.25117280)
 
 ## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
 
@@ -8280,7 +8312,7 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 
 对点线取不同投影权，结合未选点线分摊与开邻域并集界。以 Higman 界和谱整除缩小参数范围，剩余小参数用严格整数比较。
 
-[原文](../phase-eleven/vizing/generalized-quadrangle-unequal.md)
+[原文](../phase-eleven/vizing/generalized-quadrangle-unequal.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118129)
 
 ## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
 
@@ -8336,7 +8368,7 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 
 有序点成立以及统一的有限约化，配合开性和实量词消去。未给出有效的全行延展长度。
 
-[原文](../phase-eleven/partition-zeros/ordered/above-unit.md) · [核验](../phase-eleven/partition-zeros/verification/above.log)
+[原文](../phase-eleven/partition-zeros/ordered/above-unit.md) · [核验](../phase-eleven/partition-zeros/verification/above.log) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-PART-ADJACENT-RATIO-SIGN
 
@@ -8488,7 +8520,7 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 
 在相邻行与整步的插入积分中分别减去旧行的实倍数，对竞争周期保留其频率，兼顾内侧合并鞍点与末端。
 
-[原文](../phase-eleven/partition-zeros/ordinary/ordinary-critical-window.md) · [核验](../phase-eleven/partition-zeros/verification/critical-window.log)
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-critical-window.md) · [核验](../phase-eleven/partition-zeros/verification/critical-window.log) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-PART-CRITICAL-SHARP-PREFIX
 
@@ -8496,7 +8528,7 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 
 将两个解析鞍点的加权项除以相应无权项。第三项高度差压过最小位移，再用 Pascal 归约和平方根过渡。
 
-[原文](../phase-eleven/partition-zeros/ordinary/ordinary-critical-window.md) · [核验](../phase-eleven/partition-zeros/verification/critical-window.log)
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-critical-window.md) · [核验](../phase-eleven/partition-zeros/verification/critical-window.log) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-PART-CRITICAL-FIRST-LOSS
 
@@ -8504,7 +8536,7 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 
 在 Lambert 坐标中平移有限距离，先证整段前缀的阈值，再反演严格单调的临界高度。
 
-[原文](../phase-eleven/partition-zeros/ordinary/ordinary-first-window.md) · [核验](../phase-eleven/partition-zeros/verification/critical-window.log)
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-first-window.md) · [核验](../phase-eleven/partition-zeros/verification/critical-window.log) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-PART-ODD-CUBE-FIRST-LOSS
 
@@ -8602,7 +8634,7 @@ Lean 内核证明逐系数独立二进制指数的向外取整能沿任意有限
 
 对角卷积逐项换指数，按任意精度表迭代后用整数端点验证 Kurtz 严格不等式。原行 36 的常数项确有非零区间宽度。
 
-[原文](../phase-eleven/partition-zeros/lean/Rounded.lean) · [核验](../phase-eleven/partition-zeros/verification/rounded.log)
+[原文](../phase-eleven/partition-zeros/lean/Rounded.lean) · [核验](../phase-eleven/partition-zeros/verification/rounded.log) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-PART-LEAN-ROUNDED-RANGE
 
@@ -8610,7 +8642,7 @@ Lean 内核证明逐系数独立二进制指数的向外取整能沿任意有限
 
 第 36 行验证非零舍入宽度，37–42 行无平方，43–62 行一步，63–100 行两步，再用区间覆盖合并旧起点。
 
-[原文](../phase-eleven/partition-zeros/lean/Range.lean) · [核验](../phase-eleven/partition-zeros/verification/range.log)
+[原文](../phase-eleven/partition-zeros/lean/Range.lean) · [核验](../phase-eleven/partition-zeros/verification/range.log) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
 
@@ -9050,7 +9082,7 @@ g 在一切正参数下的正根下确界等于全双格路径 U 的首根，乘
 
 删去纯三幂后给两条活枝分别赋权，对第一层模数使用分支实际质量。按固定项数的最高费用是凸函数，在每个分段用两个端点控制。
 
-[原文](../phase-eleven/erdos-selfridge/three-two-branches.md)
+[原文](../phase-eleven/erdos-selfridge/three-two-branches.md) · [v1 发行](https://doi.org/10.5281/zenodo.25118702)
 
 ### ML-ES-THREE-MULTIPLES-SIXTY-FIVE-SHAPE
 
@@ -9104,7 +9136,7 @@ Ax 微分定理、无穷远阶数与反射后的线性关系消元。
 
 分支独立性保证实轴上只有共轭对能持续并列。变形固定分支以有理极点排除振幅恒消，再数实轴变号。
 
-[原文](../phase-eleven/partition-zeros/ordered/gamma-physical.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-physical.log)
+[原文](../phase-eleven/partition-zeros/ordered/gamma-physical.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-physical.log) · [v1 发行](https://doi.org/10.5281/zenodo.25117011)
 
 ### ML-PART-GAMMA-SHAPE-COMPONENTS
 
@@ -9150,11 +9182,13 @@ Ax 微分定理、无穷远阶数与反射后的线性关系消元。
 
 ### ML-SCHUBERT-ADJACENT-NINE
 
-秩 n 任意多列，高度不超过 min(9,n−1)，空集权一且每个非空选列集任取固定有限非负权，追加空行后两行只有简单负根且严格交错，行差严格交错旧行。
+秩 n 任意多列，高度不超过 min(9,n−1)，空集权一且每个非空选列集任取固定有限非负权，追加空行后两行只有简单负根且严格交错，n≥2 时行差严格交错旧行。
 
 交叉行列式对权线性，奇偶行分别排除低秩与高秩中心，端点用 Jacobi 比值差。中间区间用逆递推化为正定二次型，整数 Bernstein 系数覆盖所有秩。
 
 [原文](../phase-eleven/full-height-columns/schubert/adjacent-nine.md)
+
+任意秩均可追加空行，行差比较从 n≥2 起。任意延长列的版本未证明。 [v1 发行](https://doi.org/10.5281/zenodo.25117695)
 
 ## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
