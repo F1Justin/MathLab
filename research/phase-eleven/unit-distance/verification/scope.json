@@ -427,7 +427,8 @@
     "research/phase-eleven/unit-distance/six-sites-contact-extremizers.md": "20998af4b89493215b33772ef803688110b742aac9c25cd500eb1711fb42376f",
     "research/phase-eleven/unit-distance/half-unit-circles.md": "8f5873cf32a44529aabde24acd1cbd4e12287a9885ea323e202375e52171b01c",
     "research/phase-eleven/unit-distance/verify-six-extra.py": "4721c2e901ced4015b494525ecf53d64d1d4d100eb55e3a66a35637270ecfe1a",
-    "research/phase-eleven/unit-distance/planar-six-point-closure.md": "13c61964cf13ce8d683d42bc552ff5854996bf04de49ea321e42fb2d8c85f09e"
+    "research/phase-eleven/unit-distance/planar-six-point-closure.md": "13c61964cf13ce8d683d42bc552ff5854996bf04de49ea321e42fb2d8c85f09e",
+    "research/phase-eleven/unit-distance/eight-sites-contact-extremizers.md": "9276b9f59fffd88a6adb99e98997be4b3b88196a44972fda578fa1546bf0976b"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1245,6 +1246,11 @@
       "base_commit": "f1e48d6a56a6126e36d4f0987a782e6b18b44f69",
       "decision": "固定底图的七点反例至多一个低接触点。",
       "proof_status": "剩余域枚举两种双中心及两种三中心，守卫回执无配色缺口。"
+    },
+    {
+      "base_commit": "bbd65d43209e8fe51c65f7015467a10a70c6cd54",
+      "decision": "临界线每个参数的全部取等条件。",
+      "proof_status": "双计数和交点关系确定十点四型并逐一构造。"
     }
   ]
 }
