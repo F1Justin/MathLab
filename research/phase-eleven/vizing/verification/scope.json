@@ -34,7 +34,8 @@
     "research/phase-eleven/vizing/check_generalized_quadrangle.py": "1312100a1a5efb53f311661d984bbf415569fd89dac8346fa24496a485c1b598",
     "research/phase-eleven/vizing/verification/generalized-quadrangle-kanako.log": "e37fd43b939aee9e387fec628e2e749ef08eb0226efe0eae51e2c48d4e97dcfb",
     "research/phase-eleven/vizing/complete-multipartite-subdivision.md": "4133375fda06a811f86b3626c5c93f085cd07ab3f9f2b8d7a9b4645c4fc3b010",
-    "research/phase-eleven/vizing/paired-roots-four-projection.md": "675b5d6df26e09aa14560212f0405272e9e434297e10577fca0cfc9f0b26adc6"
+    "research/phase-eleven/vizing/paired-roots-four-projection.md": "675b5d6df26e09aa14560212f0405272e9e434297e10577fca0cfc9f0b26adc6",
+    "research/phase-eleven/vizing/four-roots-minimal-transversal.md": "c7bf2c347e3fcf38a1b07c953b751b8f8b7784725bacc851ba2eec7e321ba884"
   },
   "subsequent_scope": [
     {
@@ -168,6 +169,11 @@
       "base_commit": "5acdef4e7206f972afe1b0a1f6fafc1770e2a471",
       "decision": "全搭档证明及单列列表障碍。适用于满足两种条件的独立四锚图。",
       "proof_status": "核对调色集极小化、借色双列的重排和未改列的支配来源。"
+    },
+    {
+      "base_commit": "1b29cf971f2043fc4f89f4cbd079c450af5a9da5",
+      "decision": "全搭档、任意非负列成本的整数投影定理。共邻图含完美匹配并另有边的情形仍待研究。",
+      "proof_status": "独立核对缺色必给完美匹配、极小横截集的私有邻列、全部改色与未改色列。"
     }
   ]
 }

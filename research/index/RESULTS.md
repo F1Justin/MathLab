@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1014 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1015 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8633,3 +8633,13 @@ Q(√33,√−3)、Q(√5,√−3) 的有限构型各有等距相容真五染分
 四个星与完全二分部分构造图。以树为搭档，根的双列孩子必须都显示另一对颜色，故根必须超出列表。
 
 [原文](../phase-eleven/vizing/paired-roots-four-projection.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-FOUR-ROOTS-MINIMAL-TRANSVERSAL
+
+支配数四，给定独立最小四锚，其共邻图无完美匹配或恰为两条独立边时，对任意搭档的任一乘积支配集存在保留四锚、逐列不超容量的整数四投影。覆盖跨两部的独立二分四锚。
+
+借色邻列的互补配对迫使共邻图有完美匹配。仅有匹配时，极小横截集的私有列和额外邻列提供两种颜色，未入横截集的列仍由同行锚供色。
+
+[原文](../phase-eleven/vizing/four-roots-minimal-transversal.md)
