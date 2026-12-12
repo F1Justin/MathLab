@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 972 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 978 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8313,3 +8313,13 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 剩余标号的插入式给相邻尺寸系数比双边界，逐根应用增量判据，再由 Pascal 归纳和单例单调性传递。
 
 [原文](../phase-eleven/partition-zeros/ordinary/ratio-window.md) · [核验](../phase-eleven/partition-zeros/verification/ratio-window.log)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-COMMON-PREFIX-GEOMETRIC-REBATE
+
+有限奇数互异模数覆盖的最小公倍数大于 15·10¹⁵。共同首枝的整段扣减公式只需 335 个有理数指数矩形即可证明此窗口。
+
+五进比较深度为零时，首个改换三进分枝的标签损失足够抵掉整个几何尾和。与正深度中同一标签的损失合并。
+
+[原文](../phase-eleven/erdos-selfridge/prefix-rebate.md)

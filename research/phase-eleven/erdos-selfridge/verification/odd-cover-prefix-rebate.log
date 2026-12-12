@@ -1,0 +1,14 @@
+kanako_before {"available": 10248384512, "swap_free": 123453440, "memory_stall_10s": 0.0, "disk_free": 3076615168000}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+ee3d37239eb01890028541819cdcdad7cda6a2beb3ed6c978327975094d7ef3e  verify_prefix_rebate.py
+rank 1-7: boxes 1, guaranteed gap >= 46170581/10^9
+rank 8: boxes 117, guaranteed gap >= 66127/10^9
+rank 9: boxes 126, guaranteed gap >= 1552502/10^9
+rank 10: boxes 64, guaranteed gap >= 4625974/10^9
+rank 11: boxes 21, guaranteed gap >= 28371756/10^9
+rank 12: boxes 5, guaranteed gap >= 55836646/10^9
+rank 13: boxes 1, guaranteed gap >= 366843137/10^9
+LCM strictly greater than 15000000000000000
+checked_exit=0
+peak_bytes 14852096
