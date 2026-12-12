@@ -1,0 +1,8 @@
+kanako
+kanako_before {"available": 11894853632, "swap_free": 8192, "memory_stall_10s": 0.0, "disk_free": 3078144860160}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"tail_variation_bound": 44509840, "ordered_N": 400000, "ordered_S": 32, "gamma_S": 44}
+{"ordered_run_min_j": 10000000000, "ordered_min_jb": 1000000000}
+{"gamma_run_min_j": 100000000000000, "gamma_min_jb": 100000000000000}
+peak_bytes 12206080
+exit_status=0

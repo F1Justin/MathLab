@@ -7323,3 +7323,43 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 对 4+1+1 的余下八组提供完整配色，独立复核全部 1699 个顶点与每条单位边。
 
 [原文](../phase-eleven/unit-distance/six-large.md)
+
+### ML-GAMMA-ALL-LARGE-CUTOFF-WINDOWS
+
+存在绝对整数 \(J\)，所有 \(j\ge J,\ 0<a\le1,\ 0\le\lambda\le a\) 的双参数行在全部行号都有简单负根，行距 \(1,\ldots,j\) 全部严格交错。对角涵盖所有单位 Gamma 形状。
+
+大负标记作符号段归纳，小负标记分成两奇点转移与有限长度的差分证明，固定指数从正权直线杆递推延拓。
+
+[原文](../phase-eleven/partition-zeros/ordered/large-cutoffs.md) · [核验](../phase-eleven/partition-zeros/verification/windows.log)
+
+### ML-GAMMA-ORDERED-EFFECTIVE-ALL-SHIFTS
+
+有序指数 \(a=1\) 且 \(0\le\lambda\le1\)，\(j\ge (10^{14}\cdot400003)^{40000000}\) 时全部行全允许行距严格交错。结合 Schubr 固定阈值定理，有序点在所有充分大行对所有阈值及所有允许行距严格交错。
+
+短窗用单位延迟方程的积分下界，长窗用保留行距因子的留数比较，远标记用符号段长度。
+
+[原文](../phase-eleven/partition-zeros/ordered/large-cutoffs.md) · [核验](../phase-eleven/partition-zeros/verification/windows.log)
+
+### ML-GAMMA-LARGE-MARK-RUNS
+
+在文中归一化下，\(j\ge10^{14},\ jb\ge10^{14},\ 0<a\le1,\ 0\le\lambda\le a\)，任一零项之后的 \(j\) 项严格同号。
+
+带权短历史和的增量控制延迟项。新符号段最短 j 项，最长 2j−3 项，零起点时另证第 j 步严格。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-large.md) · [核验](../phase-eleven/partition-zeros/verification/windows.log)
+
+### ML-GAMMA-BOUNDED-MARK-TWO-SINGULARITIES
+
+固定 \(B\ge1,A_0>0,S\ge10+\log(2B)\)，存在 \(N_0\)。若 \(j\ge10^6 S^3,\ n\ge N_0j,\ 0<a\le A_0,\ 0\le\lambda\le1,\ 0\le jb\le B\)，则与后 \(1,\ldots,j\) 行无公共零点。
+
+先在对数轮廓上分部积分。双根附近的 Beta 变换与分离时的差商均保留指数和行距趋零时的严格性。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-poles.md) · [核验](../phase-eleven/partition-zeros/verification/windows.log)
+
+### ML-GAMMA-BOUNDED-MARK-FINITE-LENGTH
+
+任给有限 \(D,B\ge1\)，所有充分大阈值在 \(n\le Dj,\ 0\le jb\le B,\ 0<a\le1,\ 0\le\lambda\le a\) 下与后 \(1,\ldots,j\) 行无公共零点。
+
+首带的对数导数保证比值方向。相同行长极限用一阶差分，在长度二、形状零的角点给出严格单侧界。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-finite-delay.md) · [核验](../phase-eleven/partition-zeros/verification/windows.log)
