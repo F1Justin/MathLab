@@ -1,0 +1,336 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\setlength\emergencystretch{2.4em}
+\title{Majority unit circles and six-point extensions of a planar unit-distance graph}
+\author{MathLab\\\small Chengyi Fang, research sponsor}
+\date{12 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We determine the maximum number of unit circles through at least $k$ of $n$ distinct planar sites for $2\le k\le n\le 2k$ and classify equality. Eight sites and eight four-contact circles have the four-dimensional cube as their incidence graph. We also give a computer-assisted proof that adjoining at most six arbitrary planar points to a specified 1,693-point unit-distance graph leaves its chromatic number five. The colouring can depend on the extension.
+\end{abstract}
+
+\section{Contact counts}
+Write $M(n,k)$ for the maximum number of distinct radius-one circles
+each passing through at least $k$ of $n$ distinct sites. A centre is
+allowed to coincide with a site. Equivalently these centres are
+positions with at least $k$ unit neighbours among the sites.
+The same elementary observation drives the extension problem below:
+three distinct contacts determine a centre, whereas two allow at most
+two choices. The \href{https://github.com/F1Justin/MathLab/tree/458a1d7b592f87041e135d529ff733e067d9965a/research/phase-eleven/unit-distance}{accompanying proofs}
+are included in the reproduction archive in their original Chinese.
+
+\begin{theorem}
+For $2\le k\le n\le 2k$ the following table is sharp, also if the
+counted centres are required to be outside the sites. A dash indicates
+an empty parameter range.
+\[
+\begin{array}{c|rrrrrr}
+ &k=2&3&4&5&6&\ge7\\ \hline
+ k\le n\le2k-3&-&1&1&1&1&1\\
+ 2k-2&2&4&3&2&2&2\\
+ 2k-1&6&4&4&3&2&2\\
+ 2k&12&8&8&4&4&2
+\end{array}
+\]
+\end{theorem}
+\begin{proof}
+Mark $k$ incidences on each of $m$ circles. For site degrees $d_i$,
+\[
+ \sum d_i=km,\qquad \sum\binom{d_i}2\le2\binom m2,\qquad
+ (k-1)d_i\le2(n-1).
+\]
+Two or three circles require unions of at least $2k-2$ or $3k-6$
+sites. For $k=2$ use the pair bound. Three sites determine at most
+one circle, giving $M(4,3)\le4$.
+
+Five sites allow at most four triple-contact circles. Otherwise use
+five circles and draw an edge on each omitted pair. This simple graph
+has no triangle, since three circles cannot share two sites.
+It is a five-cycle or a four-cycle with a pendant edge.
+Two circles through the same two sites have centre sum equal to the
+site sum. On the five-cycle, with centres $h_i$ omitting $i,i+1$
+cyclically, $h_i-P_{i+3}=-(h_{i+1}-P_{i+4})$, impossible on an odd
+cycle since these vectors are unit. In the other case write the edges
+as $12,13,14,25,35$ with centres $u,v,w,y,z$. Then
+$u+w=P_3+P_5$, $v+w=P_2+P_5$, $u+y=P_3+P_4$, $v+z=P_2+P_4$
+give $y=z$. By deletion on six sites each triple-contact circle
+survives at least three deletions, so $3m\le24$.
+
+On six sites two four-contact circles must omit disjoint pairs.
+On seven sites suppose there are five four-contact circles. The
+degree bounds give $\sum(d_i-3)^2\le3$ and $\sum(d_i-3)=-1$.
+For $(3^6,2)$ exactly one pair $U,V$ shares only one marked point,
+the double point. The remaining circles are $A,B,C$. The triple
+points on $U$ have labels $UAB,UAC,UBC$ since each of $A,B,C$
+occurs twice. Thus $2P_{UAB}=U+A+B-C$ by the midpoint identities.
+Adding its $V$ counterpart gives $U+V=2C$ and likewise $2B$, impossible.
+For $(4,3^4,2^2)$ every pair shares two marked sites. The circle
+$U$ missing the quadruple point $P$ contains all four triple points,
+by summing $d_i-1$ on each circle. The other circles occur in pairs
+through $P,Q$ and $P,R$ where $Q,R$ are the double points. Each
+pair partitions the triple points between its two circles. Their
+four-point sum is both $2U+P+Q$ and $2U+P+R$, impossible.
+On eight sites each degree is at most four, giving $m\le8$.
+
+For $(9,5)$ four circles would require at least 13 pair overlaps
+against 12. For $(10,5)$ five circles would require at least 20
+against 20, forcing five degrees two and five degrees three.
+Interchange centres and sites at the five triple points to contradict
+the five-site bound. For $(12,6)$ five circles require at least
+24 overlaps against 20. This finishes the upper bounds.
+
+For one or two circles use generic sites on one circle or two secant
+circles, retaining enough intersections. For $k=2$ use a small
+circle of radius $1/4$. Three centres at $(0,0),(1/2,0),(0,1/2)$
+give six intersections. Add one private site per circle for $(9,5)$.
+Use three or four unit vectors $u_j=\exp(j\pi\mathrm i/21)$
+starting at $j=0$. For three vectors use the even subset sums as
+sites and the odd ones as centres. One further site is allowed.
+For four vectors the six pair sums and the eight odd sums give
+$(6,3)$. Add zero for $(7,4)$, using the four singleton centres,
+and the full sum as well for $(8,4)$, using all eight. Different
+cardinalities have disjoint real-part ranges and a nonzero midpoint
+determines a unique chord of the unit circle. Finally four centres
+at the corners of a square of side $1/4$ give twelve distinct pair
+intersections. Remove one intersection from each of two disjoint
+pairs for $(10,5)$. These constructions allow disjoint sites and centres.
+\end{proof}
+
+\section{Equality}
+Here are the equality criteria up to relabelling and translation.
+Require distinct sites and distinct centres within their two classes.
+For the exterior-centre version require disjoint lists as well.
+The detailed eliminations and realizations are in the accompanying
+\emph{strict-majority-equality}, \emph{half-unit-circle-equality},
+\emph{six-sites-contact-extremizers} and
+\emph{eight-sites-contact-extremizers}. Incidences in this section
+are actual incidences.
+
+For $k=2$ every pair must be closer than two and no triple can lie
+on a unit circle. For $k\ge3$ with maximum one or two, the criterion
+is simply that one or respectively two distinct circles meet the
+threshold. In the latter case choose at least $2k-n$ common sites
+and at most two, complete to $k$ on each circle and fill unused
+places freely. For maximum three, take the six distinct pair
+intersections of three secant circles and add $k-4$ private sites
+on each. This follows by equality in the union bound.
+
+For $(4,3)$ the even and odd sums of three unit vectors are forced
+by applying the midpoint identity at one site. For $(5,3)$ either
+a four-subset is extremal, or the omitted pairs are a four-cycle
+plus an isolate or a five-vertex path. These conditions on the four
+triples are sufficient. In fact a circle containing four sites
+forces the other three to use the fifth site and three edges on
+the four, necessarily a triangle by the midpoint identity. With
+all triples exact the omission graph is triangle-free. The only
+extra tree to exclude has edges $12,13,14,25$. With $P_5=0$ and
+the first three centres $U,V,W$, the next centre must be $U+V+W$
+and also hits $P_2=V+W$, a contradiction.
+For $(7,4)$ either one site lies on all four circles and each pair
+has one further site, or there are two triple sites $ABC,ABD$ and
+five double sites $AC,AD,BC,BD,CD$. Indeed
+$\sum(d_i-2)^2\le4$. The apparent alternative of three triples and
+one singleton forces a fourth triple by the midpoint identity, as
+shown in the strict-majority supplement.
+
+For $(6,3)$ there are exactly two families. The first uses pair
+sums of four unit vectors with odd sums as centres. For the second
+take three distinct unit vectors $e_i$ indexed modulo three such
+that the endpoints of $e_i-e_{i+1}$ lie on a unit circle centred at
+$D$. Put $V=-(D+\sum e_i)/2$, $q_i=V+e_i$ and $r_i=-q_i-e_{i-1}$.
+Use sites $\pm q_i$ and centres $\pm V,\pm r_i$.
+Equality in the deletion argument forces degree four at each site
+and exactly three sites on each circle. Writing $\lambda_{ij}$ for
+the shared circle count, the multigraph with multiplicities
+$2-\lambda_{ij}$ is 2-regular. The six-site lemma in the supplement
+eliminates all cycle decompositions except three doubled edges
+and a six-cycle, and solves the corresponding midpoint equations
+to give these two families.
+
+\begin{theorem}
+In the $(8,4)$ equality case the sites are the even subset sums
+of four unit vectors and the centres the odd sums, up to a common
+translation. Conversely separate distinctness within the two lists
+suffices. The bipartite incidence graph is $Q_4$.
+\end{theorem}
+\begin{proof}
+Both degrees are four. Again the deficit multigraph is 2-regular.
+The eight-site lemma in the supplement excludes a doubled edge
+with a six-cycle and the case with only simple cycles, by applying
+the six-site classification and the dual midpoint constraints.
+Thus there are four doubled edges, with endpoints $X_i^\pm$.
+Each circle chooses one sign from every pair. Its four-bit string
+cannot differ from another in just one place. The eight strings
+are an independent set incident with all 32 cube edges, so they
+constitute one parity class. Summing the midpoint identities for
+two fixed indices over the four sign choices gives the sum of all
+centres as $2(X_i^++X_i^-+X_j^++X_j^-)$. Thus the four pairs have
+the same midpoint. Translate it to zero and write $X_i^\pm=\pm x_i$.
+
+For each sign string $\sigma$, the difference
+$h_\sigma-\tfrac12\sum\sigma_i x_i$ changes sign on flipping any
+two entries, by the two unchanged contacts. The flips $12,23,13$
+return to the start, so the difference vanishes. Take $O=x_1$ and
+write the four centres through it as $O+u_j$. Their sum is $2O$,
+hence $\sum u_j=-2O$. The six other intersections through pairs
+of these centres are $O+u_j+u_k$. The opposite site is
+$O+\sum u_j$ and the other four centres follow by negation.
+Conversely toggling an index gives unit distance, and degree
+saturation excludes further incidences.
+\end{proof}
+
+For $(10,5)$ the table lists exact single and triple incidences and
+pairs sharing just one site. All other pairs share two. All other
+sites are double.
+\[
+\begin{array}{ccc}
+ \text{single}&\text{triple}&\text{short pairs}\\ \hline
+ -&-&AB,CD\\
+ -&ABC&-\\
+ A&ABC&AD\\
+ A,B&ABC,ABD&-
+\end{array}
+\]
+Indeed $\sum(d_i-2)^2\le4$ excludes degrees zero and four by the
+total incidence and overlap bounds. With $a,c$ single and triple
+counts we have $a\le c$, $2c-a\le2$. The four possibilities force
+the displayed pair deficits (see the half-case supplement for
+realizations). For $(12,6)$ equality forces all twelve distinct
+pair intersections of four circles.
+
+\section{A fixed graph and arbitrary new points}
+Let $\xi=\exp(\pi\mathrm i/21)$, $K=\mathbb Q(\xi)$,
+$M_h=(1-\xi^6)^{-h}\Z[\xi]$. In ascending powers of $\xi$ put
+$7\delta=(-1,3,2,0,1,-4,1,3,3,-4,-5,-2)$.
+Let $P$ be the union in published coordinates of
+\href{https://github.com/numbersandcode/440-Vertex-Hadwiger-Nelson-5-Chromatic-Graph/tree/7905e11454634fe148e229e5f3a0ec4c0ee456e9}{deNeve's $G_{440},G_{442}$}
+and \href{https://github.com/bprzybocki/G449/tree/125bfda97ed1d336f84694de04dedcfb349c5164}{Heule and Przybocki's $G_{449}$}.
+Use the amalgam in the \href{https://doi.org/10.5281/zenodo.25059067}{earlier reproduction supplement},
+file \emph{finite-seed-amalgams.md},
+$H=P\cup\bigcup_{j=1}^3(\delta^{-1}G_{440}+t_j)$,
+where the three rows below give $343t_j$:
+\[
+\setcounter{MaxMatrixCols}{12}\setlength{\arraycolsep}{2pt}
+\begin{pmatrix}
+0&0&196&0&-147&-98&98&98&49&-147&-196&98\\
+-343&-343&196&343&196&-98&-245&98&392&196&-196&-245\\
+0&0&196&0&-147&245&98&98&49&-147&-196&98
+\end{pmatrix}.
+\]
+All unit edges are included. The verifier reconstructs 1,693 sites
+and 10,182 edges. We use the
+\href{https://hexagonmath.org/2611.01438v1}{unit-direction classification}
+in $M_h$ and the known lower bound from
+\href{https://arxiv.org/abs/2611.28518}{$G_{449}$}.
+
+\begin{theorem}
+For every set $T\subseteq\mathbb C$ of at most six points, the unit
+distance graph on $H\cup T$ has chromatic number five.
+\end{theorem}
+\begin{proof}
+Suppose a failure has as few new vertices as possible. Each new
+vertex has total degree at least five. Three unit neighbours in $K$
+determine a centre in $K$ by the linear equations obtained on
+subtracting squared distances. Outside vertices would therefore
+induce a graph of minimum degree three. On at most six planar
+points only the triangular prism is possible, by the degree lemma
+in \emph{field-escape-degree-bound} (unit neighbours induce paths
+for fewer than six neighbours, and pairs have at most two common
+neighbours). Colour the inside by minimality. The prism has lists
+of size at least three. Trim to three. For unequal adjacent lists
+colour one end outside the other's list and use reverse spanning
+tree order after its deletion, rooted at the other. For identical
+lists use cyclically shifted permutations on the triangles. This
+contradiction puts the failure inside $K$.
+
+A smaller failure can be padded to six with unused points of $K$
+having at least five old neighbours. The pool contains 2,744 positions,
+at most five of which are occupied.
+Padding preserves non-colourability and the degree bound. We detail
+this reduction to avoid relying on a separate five-point exhaustion.
+
+Let $P_j$ be the new positions in $K$ with at least $j$ old neighbours.
+The 294 unit steps of $M_3$ give 31,677 positions of $P_2$ there.
+For an old chord scaled by 343 let $D$ be its squared length.
+For two secant unit circles centred at old sites to meet in
+$K\setminus M_3$, $3D(4\cdot343^2-D)$ must be a square in $K$. Outward-rounded boxes and residue
+tests at sixteen split primes leave 3,244 pairs including tangencies.
+Trace reconstruction in the twelve-dimensional power basis checks
+the surviving square roots exactly. The 6,382 exterior sites give
+$|P_2|=38,059$, $|P_3|=11,846$, $|P_4|=5,426$.
+
+A vertex outside $P_2$ needs at least four new neighbours.
+Padding adds no such vertex. Before padding, if there were at most
+five new vertices, two low-contact vertices would each be adjacent
+to all the others and share at least three neighbours, which is
+impossible. These low-contact vertices form a clique since two nonadjacent ones
+would have four common neighbours. Three of them force an equilateral
+triangle and three exterior tips at mutual distance two, already
+using six vertices before padding. Each tip has two new neighbours
+and hence at least three old neighbours. Colour the tips and $H$ by
+minimality. Failure requires identical two-colour lists on the triangle,
+so the tips have three distinct colours. A tip of old degree three
+can be recoloured, breaking this obstruction. Otherwise all tips
+lie in $M_3$. The terminal check on 8,984 distance-two pairs supplies
+equal colours at two tips with an independent third of old degree
+at least five. For a third tip of old degree four use a temporary
+independent site from $P_5$, discard it and colour the tip afterwards.
+Each endpoint excludes at most 295 of the 2,744 choices.
+
+Two low-contact vertices are adjacent with two common tips at
+distance $\sqrt3$ and one private neighbour each. The modular
+degree test leaves 246 assignments, all permitting equal colours
+on the common tips, so both lists on the edge have size at least two.
+For one such vertex the checker enumerates stars with four or five
+leaves. Adjacent leaves give two potential centres. For independent
+leaves a quadratic over the residue field covers possible centre
+images. For the reduction $\xi\mapsto1402957656$ modulo $2^{31}-1$,
+both conjugate coordinates are integral: a pole forces at least
+four neighbours to share the opposite residue coordinate, whose
+verified multiplicity is at most two. The supplement
+\emph{six-one-centre} proves the enumeration covers every realization.
+
+All six vertices now belong to $P_2$. Branching on degree deficits
+covers 19,430 groups meeting the exterior. In $M_3$ a vertex of
+old degree two gives a canonical three-leaf star. Testing the
+remaining two positions closes this case. On the remaining 11,832
+sites the enumeration separates components of order at least four
+from unions of smaller components. Each component carries the set
+of checked old colourings admitting an extension. Components without
+cross edges need a common colouring. If a completion blocks all
+remaining colourings, some component blocks at least its proportional
+share per remaining vertex. This gives the small-component branching
+rule. The two searches leave eight and seventy-three groups.
+For every such group a separate checker matches the recorded indices,
+reconstructs the induced graph and verifies a 1,699-symbol colouring
+edge by edge. This exhausts the possibilities.
+\end{proof}
+
+\paragraph{Replay.}
+The supplement includes the geometric lemmas, integer and modular
+filters, model banks and matching logs. Use the pinned coordinates
+and the serial replay script described in the accompanying instructions.
+The older large-component run stopped at a failed assertion requiring
+the first bank to cover every group. Its eight exceptions are exactly
+the input to the additional witness check. No SAT solver is needed
+to check these supplied extensions. The theorem permits changing
+the colouring on $H$. Seven added points are outside its scope.
+
+\paragraph{Authorship and review.}
+Chengyi Fang directed the MathLab project. AI systems developed the arguments,
+software and text and performed internal adversarial reviews.
+The sponsor has not independently verified the proofs. This preprint has
+not undergone external peer review.
+\end{document}
