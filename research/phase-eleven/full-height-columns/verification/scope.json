@@ -278,7 +278,10 @@
     "research/phase-eleven/full-height-columns/verification/sharp-descent-kanako.log": "67644a40c0d793940ab9a91a1a88193cf1367d1c2b28f5a6283ee9c4172aa859",
     "research/phase-eleven/full-height-columns/schubert/one-column-common-interlacing.md": "bbfe71f15f30d00044f435f19448d862461b226cbc51d9e73904b86b3569ef78",
     "research/phase-eleven/full-height-columns/schubert/check_one_column_common.py": "24a70f0c67e379fc9f2b5231cbe57ce0766d0e2f5b8e5ad0e7855b6bed984637",
-    "research/phase-eleven/full-height-columns/verification/one-column-common-kanako.log": "0cd713a7ecfe5d7bda00774c3f7d8ec83a4709552aed3e008cb030c239412086"
+    "research/phase-eleven/full-height-columns/verification/one-column-common-kanako.log": "0cd713a7ecfe5d7bda00774c3f7d8ec83a4709552aed3e008cb030c239412086",
+    "research/phase-eleven/full-height-columns/schubert/initial-marks-free-height.md": "f4166f9d43aa7629f68d823056589f87db2e39fa973e0b7cabed58c0e962d41c",
+    "research/phase-eleven/full-height-columns/schubert/check_initial_marks.py": "239d89a3b8f6772c704fa38b3a1de1b0e0a2d3eeab2b8015b599ef5050c6ec5c",
+    "research/phase-eleven/full-height-columns/verification/initial-marks-kanako.log": "ee6453c21dfd7ad845cb601d37d977b6344ef0ba447f37827da85404a2664bd6"
   },
   "subsequent_scope": [
     {
@@ -519,6 +522,11 @@
       "base_commit": "25b6ad89d7c60bec072796126d62d45dd68e54ae",
       "decision": "全秩解析证明。各类选列集共享低一秩空板，另有连续参数的相邻行阈值。",
       "proof_status": "以正频率二阶项和常数项的单调性处理短段，完整卷积减反射短段处理长段。Kanako 按全部高度复核到秩 40。"
+    },
+    {
+      "base_commit": "09b68f92ca114d1f4f04b8a0332b66e65dc926df",
+      "decision": "全秩解析证明与低秩整数区间证书。适用于一根任意高度列配高一、高二列，尚未覆盖两根任意高度列。",
+      "proof_status": "使用对数凹、完整卷积与两种离散能量估计，Kanako 在秩 3 至 95 验证所有正节点及高度。"
     }
   ]
 }

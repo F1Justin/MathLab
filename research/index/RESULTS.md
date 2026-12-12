@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1004 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1008 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8561,3 +8561,21 @@ Lean 内核证明逐系数独立二进制指数的向外取整能沿任意有限
 第 36 行验证非零舍入宽度，37–42 行无平方，43–62 行一步，63–100 行两步，再用区间覆盖合并旧起点。
 
 [原文](../phase-eleven/partition-zeros/lean/Range.lean) · [核验](../phase-eleven/partition-zeros/verification/range.log)
+
+## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-FIRST-TWO-MARKS-FREE-HEIGHT
+
+首两个内部时刻任选子集 S，再从 max(S∪{0}) 之后的前缀任取一个时刻。将所有合法选择的路径贡献相加，除以 v 后严格交错低一秩空板。末次选择允许任意非零的非负不增权。
+
+最大节点用对数凹和完整卷积，其他节点将短段平均与长段逆向尾和分开估计。时刻二单独选择的贡献再分解到旧秩。
+
+[原文](../phase-eleven/full-height-columns/schubert/initial-marks-free-height.md)
+
+### ML-SCHUBERT-FIRST-MARK-SHARP-DESCENT
+
+−1≤h≤0，首时刻强制为正，再按 w₁=1、w_{j+1}=w_j(j+h)/j 选择一个可与首时刻重合的时刻。与同权旧行全射线交错的精确非负放大范围为 [0,(n+h)/(n−2)]。
+
+删横步时含首时刻的双标记项按 j−1 与 n−j 分裂，加权后整体降阶倍数为 n+h，代入锐界。
+
+[原文](../phase-eleven/full-height-columns/schubert/initial-marks-free-height.md)
