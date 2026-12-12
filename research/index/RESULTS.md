@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 997 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1002 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8509,3 +8509,21 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 将所有序列分解为有界形状或发散形状。只需统一相邻同秩与整步交叉两个下界。
 
 [原文](../phase-eleven/partition-zeros/ordered/variance-window.md) · [核验](../phase-eleven/partition-zeros/verification/variance-window.log)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-THREE-RAYS-SQRT-THREE
+
+至多 136 个点、135 个长度 √3 的观测位置，任意色数真染色的同色位置至多 67 个。
+
+八段折线的净位移为 R/3。三份 45 项路径只能有一份达到 23 个同色位置。
+
+[原文](../phase-eleven/unit-distance/sqrt-three-reverse-table.md)
+
+### ML-UNIT-DISTANCE-QUADRATIC-FIELD-SIMULTANEOUS
+
+在 Q(√5,√−3) 的任意等距副本内，存在一份三染，使所有长度 √3 的点对同色，所有长度一和二的点对异色。
+
+将加法子群各陪集的实部模三约化至九元域，利用范数的两项赋值奇偶相反，再取常数坐标。
+
+[原文](../phase-eleven/unit-distance/sqrt-three-reverse-table.md)

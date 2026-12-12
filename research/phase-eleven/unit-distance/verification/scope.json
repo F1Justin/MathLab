@@ -447,7 +447,8 @@
     "research/phase-eleven/unit-distance/verification/diameter-all-pairs.log": "82ccd3756105e9ac03b4a7843b2735ede0a4d7414aff0e809ca5f8db33652059",
     "research/phase-eleven/unit-distance/real-distance-odd-segments.md": "e17bc4599dacd02d43c700dcc792d7d1f313c9caba0f7b10c26f32f226328821",
     "research/phase-eleven/unit-distance/prime-power-shortest-segments.md": "384bcd7a82c503de9b5451d901dddf91b12931838419d0c9ef40c28b3b0c7148",
-    "research/phase-eleven/unit-distance/branched-diameter-table.md": "783ef16e2f2056eb32fd27de7958d4c2353f652badd2d9232cce5f7d46ad2b81"
+    "research/phase-eleven/unit-distance/branched-diameter-table.md": "783ef16e2f2056eb32fd27de7958d4c2353f652badd2d9232cce5f7d46ad2b81",
+    "research/phase-eleven/unit-distance/sqrt-three-reverse-table.md": "72d97e9096a615fa999b5eef9308d409eb045977ef698569b8906cf1d58045ec"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1330,6 +1331,11 @@
       "base_commit": "68aa30cb55076679712029fbe41456e3f0949a40",
       "decision": "给出更短的长度二表与有限构造六色图的更宽充分条件。反向表仍缺。",
       "proof_status": "检查八个区块的位移、三种旋转、冲突传递和合成阈值。未声称最短。"
+    },
+    {
+      "base_commit": "333bfa428bf64efe0c612e513f1aaba051c8a9d5",
+      "decision": "解析证明。六色判据所需的反向上界仍须严格低于 23/267。",
+      "proof_status": "逐段核对旋转次数、折线净位移、三角形边长和三进赋值。"
     }
   ]
 }
