@@ -210,3 +210,5 @@ python3 -B verify.py
 [独立位置标记在时间十四失稳](diagonal-binary-paths.md)。固定其余位置后，两个位置的多仿射差为 −708901486168808112。原 GLZ 只使用全部位置取同一标记的情形。
 
 [Bézout 矩阵的整数证书](diagonal-bezout-certificate.md)证明固定时间三元齐次式在 1 至 15 全部实稳定，特别是第十四步合并位置变量后恢复实稳定性。
+
+[固定时间行列式的结构](diagonal-bezout-endpoints.md)给出奇数步 n=2l+1 时的零点阶 l(l+1) 和余式次数 n(n−1)，并证明整个负半轴及正半轴两个端点附近的正定性。

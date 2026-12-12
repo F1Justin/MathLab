@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "65d629e6297d35e5277ca4fd7f0f38e28020d82e3bdbbea433924f32da339cd4",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "5efbedbf9ed54c6b12db62873aae2df18c3479dd493dd9082398f8b76c433fce",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -84,7 +84,8 @@
     "research/phase-eleven/gessel-lin-zeng/interior-circle-interlacing.md": "2fd6813ae039f81b417b5156b03a7eba6b8ee79798ceed01cedbf60cf3233437",
     "research/phase-eleven/gessel-lin-zeng/diagonal-endpoint-sharp-threshold.md": "0600fe8594b1b1e1534e354ef778b8093a8f172c976cd5fcc182b62dd63fee93",
     "research/phase-eleven/gessel-lin-zeng/diagonal-two-step-reduction.md": "3db946db67e1fb6f1c14f71f1f765554b7c28e9e7739ed56f3b4489e45f7e25b",
-    "research/phase-eleven/gessel-lin-zeng/diagonal-binary-paths.md": "d0a6cc33b4336614101f3d7e2bf96816eee4d295c4354e78059d47ffc4951625"
+    "research/phase-eleven/gessel-lin-zeng/diagonal-binary-paths.md": "d0a6cc33b4336614101f3d7e2bf96816eee4d295c4354e78059d47ffc4951625",
+    "research/phase-eleven/gessel-lin-zeng/diagonal-bezout-certificate.md": "e6bd34e2e13a349658703ad97409d921ae5fe4f63aff73fa5ed20868e52b0cca"
   },
   "subsequent_scope": [
     {
@@ -360,6 +361,11 @@
       "base_commit": "ccf3e2b2744e3c2425f4cfa0b0b2ab0c0419df70",
       "decision": "奇数时间单个行列式给出后两个时间的充分判据。",
       "proof_status": "正半轴由两个整数系数正性证书覆盖，核验到时间十五。"
+    },
+    {
+      "base_commit": "7fdb9a6cd52458d706f9698ceaccb849a3b0224a",
+      "decision": "将全时间行列式判据集中到各阶正半轴内部。",
+      "proof_status": "由固定与伸缩坐标的全部根及其留数确定行列式两端次数。"
     }
   ]
 }

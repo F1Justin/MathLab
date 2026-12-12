@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 894 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 895 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7567,3 +7567,13 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 二正则亏数图的二圈归到六点分类，单边情形通过对偶缺边与共弦中点恒等式排除。
 
 [原文](../phase-eleven/unit-distance/eight-sites-contact-extremizers.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-ODD-BEZOUT-ENDPOINTS
+
+奇数 n=2l+1 的 Bézout 判据行列式为 z^{l(l+1)} 乘 n(n−1) 次多项式，常项与首项系数均正。矩阵在整条负半轴及正半轴两端正定。
+
+分开固定 q 与 q=−zt 的根，逐个控制导数比的正留数，代入 Vandermonde 行列式乘积。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-bezout-endpoints.md)
