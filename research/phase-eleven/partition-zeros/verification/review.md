@@ -177,3 +177,36 @@ inspected for Zuo's results at two, three and four respectively were
 af3b364ac54c71d5e42670032ead7f834f35734b and
 595ae59bd8f35ded5c578fd7825358732f7531d3. Those are independent
 literature inputs. Their Lean projects were not rebuilt here.
+
+## Ordered partitions at all cutoffs
+
+A separate adversarial reader checked the medium-cutoff proof and
+its rational checker. The review traced the initial run, zero at
+the start of a run, signed old history, the two mass bounds, the
+last index in the delayed sum, the finite multiplier and its
+infinite geometric continuation. It located a mismatch of scope
+between (9) and the finite check. The text now gives the unrestricted
+estimate via \(h\tau^{h-1}\le1\) and limits the positivity statement
+for the convolution to the contributing indices. The revised source
+was run again on Kanako, with the [exact output](medium.log).
+
+A second isolated reader audited the [combined theorem](../ordered/all-orders.md).
+This included both degree cases, both directions of induction,
+positivity of the rescaling factors and sharpness at arbitrarily
+late row indices. The audit checked the cutoffs at the joins, the
+zero-start extra step, the two indices \(M-N=p-1\), \(M-r=i+1\)
+in the multiplier argument, the strict cutoff of the homogeneous
+recurrence in the cones, the sign of the discarded term in (7),
+and the boundary contribution in the large-cutoff sum. It did not
+rerun the integer trees. The independent solver-free replay is
+recorded [above](cones.log).
+
+The [catalog entry](https://www.symmetricfunctions.com/realRootedOpenProblems.htm#openProblemsSetPartitions)
+asks for adjacent rows at thresholds at least three and credits
+Abdelli for the earlier adjacent result at two. The combined
+statement links Zuo's three theorem statements at fixed revisions.
+In particular the threshold-four theorem in paper/main.tex (blob
+8b8ed65601346611b3759cbea49a7863145462ae) has the same directed
+root lists. The entry [original_all](https://github.com/AlexZander-666/ordered-partition-threshold-four/blob/865e14ff14b41e490ade1950f307d3862aa02f5f/formal/OrderedPartitions/FourPoleAllSizes.lean)
+splits the old row at 288. These are literature inputs. No assertion
+of a Lean verification of the combined theorem is made.

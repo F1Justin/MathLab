@@ -7891,3 +7891,19 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 把容差不等式写成有限个有界多面体的并，强连通分量给出同阶上下界。对五个配置分离不相交的反向约束，再按最大剩余变量做有理积分。
 
 [原文](../phase-eleven/row-cones-and-runner-thresholds/runner/local-phase-volume.md)
+
+### ML-GAMMA-ORDERED-MEDIUM
+
+有序集合划分在 \(15\le j\le59\) 的任意行均具有简单负根，全部行距 \(1,\ldots,j\) 有向严格交错。
+
+对任意负标记归纳各个同号段。用有限多项式乘子排除首次过快下降，零开头的同号段再多走一步。
+
+[原文](../phase-eleven/partition-zeros/ordered/ordered-medium.md) · [核验](../phase-eleven/partition-zeros/verification/medium.log)
+
+### ML-GAMMA-ORDERED-ALL-ROWS
+
+对每个整数 \(j\ge2,n\ge0\)，按大小至少 \(j\) 的块数计数的有序集合划分行具有 \(\lfloor n/j\rfloor\) 个简单负根，相距 \(1,\ldots,j\) 的行严格交错，后行对应根更靠右。连续 \(j+1\) 行的窗口最优。
+
+统一在旧行根处检验前后符号。低阈值用已有结论，5–16 用整数乘子排除反向递推中的所有可达失效历史，15–59 用有限乘子约束同号段，60 起用区段求和。
+
+[原文](../phase-eleven/partition-zeros/ordered/all-orders.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
