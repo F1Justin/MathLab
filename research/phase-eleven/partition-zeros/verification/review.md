@@ -117,3 +117,16 @@ earlier strict-side and shrinking-margin results remain necessary to
 decide whether even one nonreal zero exists in a regime of zero density.
 The exact [envelope receipt](bulk.log) checks examples, not asymptotic
 remainders. Prior count and phase sources are linked in the proof.
+
+## Unit triangle from ten thousand
+
+An isolated reader checked the variable-coefficient estimates,
+initial jump, retained mass in the last block, the first failure
+indices, and the weighted rod case. In the middle range of (14)
+we now explicitly bound the normalized history by \(1/.69+.1<1.55\)
+before applying the adjacent weight ratio. The audit script includes
+the historical remainder in its reported bound. The [receipt](ten-thousand.log)
+gives the rational margins. The new sufficient cutoff applies on the
+whole unit triangle; the smaller ordered bound uses constant exponent
+one. The underlying estimates and earlier priority are recorded with
+the previous real recursion and the ordered window.
