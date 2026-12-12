@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1008 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1010 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8579,3 +8579,21 @@ Lean 内核证明逐系数独立二进制指数的向外取整能沿任意有限
 删横步时含首时刻的双标记项按 j−1 与 n−j 分裂，加权后整体降阶倍数为 n+h，代入锐界。
 
 [原文](../phase-eleven/full-height-columns/schubert/initial-marks-free-height.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-TWO-FIELD-COMMON-LAW
+
+Q(√33,√−3)、Q(√5,√−3) 的有限构型各有等距相容真五染分布。两域都可实现且距离只取 1、√3、2 的构型有完全相同的标签联合律。
+
+由二进与五进赋值构造两个有限商，分类公共构型为七点轮或六点三角形子集。整数穷举核对二者的有序划分分布。
+
+[原文](../phase-eleven/unit-distance/two-field-colour-law.md)
+
+### ML-UNIT-DISTANCE-TWO-FIELD-TREE-GLUE
+
+两类块覆盖全部单位边，每块的旧交叠包含在一个早先块内，异类交叠仅用 1、√3、2 三种距离时，拼接图总可五染且保持每块边缘律。
+
+逐块按交叠的条件概率取样。相容性保证每一步只用正概率事件。
+
+[原文](../phase-eleven/unit-distance/two-field-colour-law.md)

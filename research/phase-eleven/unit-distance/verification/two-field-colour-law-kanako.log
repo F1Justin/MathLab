@@ -1,0 +1,14 @@
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+work=/data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/dual-wt-verify-mFVQIaZP
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+093c54711fbf3e83709e1f674d22b734573e5acd2a42e92354d36dd3cd9cd5ba  verify-two-field-colour-law.py
+kanako
+kanako_before {"available": 12720779264, "swap_free": 233472, "memory_stall_10s": 0.0, "disk_free": 3076331823104}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+wheel ordered partitions of positive mass 30
+triangle ordered partitions of positive mass 14
+sample weights 20813568 520339200 p(sqrt(3)) = p(2) = 1/4
+peak_bytes 12242944
+checked_exit=0
