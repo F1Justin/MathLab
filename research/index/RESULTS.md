@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 889 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 890 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7521,3 +7521,13 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 对一个首位组选择代价较低的素数投影，另三组逐层取交。穷尽十四项的规范约数闭集和深层分支。
 
 [原文](../phase-eleven/erdos-selfridge/five-projected-fibres.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-DIAGONAL-BEZOUT-15
+
+固定时间三元齐次式 H_n 在 1≤n≤15 时实稳定。时间十四的独立位置反例在位置变量合并后成为实稳定多项式。
+
+用奇数步导数对的 Bézout 矩阵统一推出后两步实根性，整数插值后对正半轴两个区间验证行列式严格为正。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-bezout-certificate.md)
