@@ -7,10 +7,17 @@
 \newtheorem{lemma}[theorem]{Lemma}
 \title{Interlacing and weighted obstructions for Jacobi--Stirling descent polynomials}
 \author{MathLab\\\small Chengyi Fang, research sponsor}
-\date{10 December 2026}
+\date{12 December 2026 \quad Version 2}
 \begin{document}
 \maketitle
 \begin{abstract}
+For all sufficiently large $k$, the $k+1$ equal-weight columns
+simultaneously form a strict interlacing chain. This reduces Conjecture
+15 of Gessel, Lin and Zeng to a finite initial range whose size is
+not determined here. The columns retaining three or four barred letters have
+simple negative roots at every admissible $k$. At fixed time we give a sharp half-threshold for
+an endpoint recurrence, a failure of stability with independent
+markers at time 14 and a certificate for the merged form through time 15.
 We verify the Gessel--Lin--Zeng real-rootedness conjecture and strict
 adjacent interlacing through row 25. A separate sufficient comparison
 verifies the equal-weight four-deletion column through row 47. Arbitrary
@@ -18,9 +25,15 @@ nonnegative weights first fail in rows 31 and 16 for four and five
 deletions, respectively. We give exact algebraic brackets for all
 critical weights of the two extreme five-deletion patterns in row 16.
 We also prove two all-row adjacent strips and interlacing for alternating
-fixed deletion patterns. We describe the companion asymptotic result for
-every fixed number of retained barred letters.
+fixed deletion patterns. 
 \end{abstract}
+
+\noindent This revision of \href{https://doi.org/10.5281/zenodo.25059040}{version 1}
+keeps its finite and weighted results in Sections 1--3.
+Sections 4--6 give the new results and use the analytic lemmas in
+the accompanying \href{https://github.com/F1Justin/MathLab/tree/458a1d7b592f87041e135d529ff733e067d9965a/research/phase-eleven/gessel-lin-zeng}{versioned proof archive}.
+We specify the inputs by file name. The companion contains the proofs
+in their original Chinese, including the uniformity estimates.
 
 \section{Insertion and adjacent interlacing}
 Let $A_{k,S}$ be the descent polynomial of the Jacobi--Stirling
@@ -226,16 +239,242 @@ joins them to the indexed endpoint roots. The asymptotic onset is
 allowed to depend on $M$. The Gessel--Lin--Zeng conjecture for all
 parameters remains open.
 
+\section{Simultaneous interlacing in large rows}
+\begin{theorem}
+There is an absolute integer $k_0$ such that, for every $k\ge k_0$,
+\[
+ A_{k,k}\prec A_{k,k-1}\prec\cdots\prec A_{k,1}\prec A_{k,0}.
+\]
+In particular $A_{k,i}$ has exactly $2k-i-1$ simple negative zeros.
+\end{theorem}
+\begin{proof}
+Write $A=A_{k,i}$ and $B=A_{k,i+1}$. For a real-rooted $A$ with
+simple negative roots, it suffices to show
+\begin{equation}\label{ratio}
+ B(r)/A'(r)>0\qquad(A(r)=0).
+\end{equation}
+These signs force a zero in each gap and exhaust the degree of $B$.
+We start at $i=0$, by the insertion argument of Section 1.
+
+We record the uniform inputs precisely. In the archive,
+\emph{small-proportion-full-interlacing} and
+\emph{retained-small-proportion-full-interlacing} give absolute
+$\varepsilon_1,\varepsilon_2>0$ and strict interlacing of successive
+columns within $i\le\varepsilon_1 k$ and within
+$k-i\le\varepsilon_2 k$, respectively, for all sufficiently large $k$.
+Take $0<2\delta<\min(1,\varepsilon_1,\varepsilon_2)$.
+For large $k$ this covers both neighbours of every pair whose first
+index lies outside $[\delta k,(1-\delta)k]$.
+
+Inside this interval both ratios $i/k,(i+1)/k$ stay in the compact
+interval $[\delta/2,1-\delta/2]$. The two
+\emph{interior-deletion} half-interval theorems
+(\emph{left-half-interval} and \emph{right-half-interval}) supply
+$0<m<M$, independent of the column, and simple roots interlaced from
+their respective ends on $(-\infty,-M]$ and $[-m,0)$.
+The transition estimate in \emph{interior-deletion-square-root-transition}
+after (15) only needs the derivative on the segment between the
+paired roots. There (14) gives $\Phi_s=j+o(1)$, hence the normalized
+derivative is $\pi c(a_*)(-1)^j+o(1)$ uniformly.
+By \emph{interior-circle-interlacing}, \eqref{ratio} holds on
+$[-2M,-m/2]$ and there are linearly many roots of $A$ in the interiors
+of both $[-2M,-M]$ and $[-m,-m/2]$.
+
+If $r<-2M$ is the $j$th root from the left, its next neighbour
+is still in the left half-interval. Exactly $j-1$ roots of $B$
+precede it, so $B(r)$ and $A'(r)$ both have sign $(-1)^{\deg A-j}$.
+For $r>-m/2$ counted $j$th from the right, the overlap likewise
+keeps the next root in the right half-interval, and both signs are
+$(-1)^{j-1}$. No phase origins need to be identified between the
+three expansions. Taking the maximum of the finitely many onsets,
+then inducting on $i$, proves the assertion.
+\end{proof}
+The finite verification through row 25 does not bound $k_0$.
+
+\section{Fixed time and the first five columns}
+Set $n=2k-i$, $m=k-i$ and $T_{n,m}=A_{n-m,n-2m}$.
+At fixed $n$ an increase of $m$ decreases $k$.
+\begin{theorem}
+For $n\ge1$ and $0\le m\le\min(4,\lfloor n/2\rfloor)$,
+$T_{n,m}$ has $n-1$ simple negative roots. For successive admissible
+$m$ these roots move strictly left and alternate. In particular,
+$A_{k,k-3}$ and $A_{k,k-4}$ have simple negative roots for every
+$k\ge3$ and $k\ge4$, respectively.
+\end{theorem}
+\begin{proof}
+Here are the transfer and certificate details needed to use the
+companion lemmas. Set $D=q(q-1)$ and $F_0=G_0=q$. With primes
+denoting $q$ derivatives, take
+\[
+ F_{j+1}=qD G_j',\qquad G_{j+1}=F_{j+1}+zD F_j'.
+\]
+Put $f_{j,m}=(-1)^j q^{m-j-1}[z^m]F_j$ and define $g$ from $G$
+in the same way. Differentiating, with $J_aP=(1-q)(aP+qP')$, gives
+\[
+ f_{j+1,m}=J_{j+1-m}g_{j,m},\qquad
+ g_{j+1,m}=f_{j+1,m}+J_{j+2-m}f_{j,m-1}.
+\]
+Outside the index ranges the terms vanish. The insertion identity gives
+\[
+ f_{j,m}=(-1)^{j-1}(1-q)q^{j-1}T_{j,m}((q-1)/q),\qquad j\ge1.
+\]
+Thus the interior roots are to be compared on $0<q<1$.
+
+In the following references the prefix is \emph{diagonal-}.
+The cubic induction in \emph{third-retained}, (1)--(2), starts
+at time 20 by Sturm signs of the corrected variance bound and
+discriminant. Two root-crossing counts give the result for $k\ge19$,
+with $3\le k\le18$ covered by Section 1. The quartic induction in
+\emph{fourth-retained}, (1)--(15), starts at time 160. After the common factor $1-q$ is removed, the initial
+binary quartic has nonzero discriminant for every real $q$ and four
+real projective roots at $q=0$. Counting projectively keeps the count
+valid through zeros of the leading coefficient. The crossing argument
+now covers $k\ge158$. In the remaining range $4\le k\le157$ the
+integer evaluations in the quartic certificate give $k+3$ sign changes,
+including the endpoint signs.
+
+For the ordering, use the four comparison recurrences of
+\emph{turan-transfer} restricted to $m\le4$. The first three steps are
+in \emph{second-newton}. For $7\le j\le160$ integer subdivision certifies positivity of
+$(f_{j,3}g_{j,3}-f_{j,2}g_{j,4})/(1-q)^2$,
+giving the required comparison at the next time. For $j\ge161$
+the ordering of the interior roots of $g_{j,4}$ and $g_{j,3}$ follows
+directly from (3) of \emph{fourth-adjacent}. The companion proves in particular
+$g_{j,2}g_{j,4}<3g_{j,3}^2/4$ for $j\ge7$ and real $q\ne1$.
+The other comparisons then follow by the stated recurrences.
+The map $q\mapsto(q-1)/q$ is strictly increasing, giving the asserted
+direction in $T$.
+\end{proof}
+
+\subsection*{A sharp endpoint test}
+Let $\gamma\ge0$, $p_j=1+\gamma j$, $\delta=y\partial_y$ and set
+\[
+ B_0=B_1=1,\quad C_j=(p_j-\delta)B_j,\quad
+ B_n=(p_{n-1}-\delta)(B_{n-1}+yC_{n-2})\quad(n\ge2).
+\]
+The endpoints $\gamma=1,2$ encode respectively the leading
+coefficients of $T_{n,m}$ and the values $T_{n,m}(1)$ as coefficients
+of $y^m$ (see \emph{diagonal-endpoint-sharp-threshold}, (3)--(6)).
+\begin{theorem}
+All $B_n$ have degree $\lfloor n/2\rfloor$ and simple negative
+roots simultaneously if and only if $\gamma\ge1/2$.
+\end{theorem}
+\begin{proof}
+For $\gamma\ge1/2$ all coefficients through that degree are positive
+by induction. Write $W_j=t^{p_j}B_j(-1/t)$, $L=t^\gamma\partial_t$.
+Then $W_n=tL(W_{n-1}-LW_{n-2})$ and
+$R_n=W_n/(LW_{n-1})=tB_n(-1/t)/C_{n-1}(-1/t)$.
+We induct on the simple positive roots of $W_n$ and the property
+that $R_n$ maps the upper half-plane into itself, starting with $R_1=t$.
+Put $G=W_{n-1}$, $H=LW_{n-2}$, $d=p_{n-1}-\lfloor(n-1)/2\rfloor$.
+The proper rational function $H/G=1/R_{n-1}$ has simple poles at
+nonnegative real points with positive residues, since its imaginary
+part is negative in the upper half-plane. The residue $b_0$ at zero
+is positive precisely for even $n$, by the degrees.
+
+The logarithmic derivative $G'/G=d/t+\sum_{r>0:G(r)=0}1/(t-r)$
+decreases between poles. Each consecutive pair of poles gives
+one positive zero $\rho$ of $G'$, exhausting the degree of $C_{n-1}$.
+At each such zero the residue of $H'/G'$ is
+$(H/G)'(\rho)G(\rho)/G''(\rho)>0$.
+At zero it is $b_0(1-1/d)$, positive for even $n$ since then $d>1$.
+The quotient is $O(1/t)$ at infinity. Hence $R_n=t-tH'/G'$ has
+slope one at infinity and negative residues at the positive poles,
+so it has the mapping property and increases strictly between poles.
+Its value at zero is negative for even $n$ and zero for odd $n$.
+Counting one root between successive positive poles, one after the
+last and for even $n$ one before the first gives the required count
+(the pole-free case $n=2$ gives one directly).
+
+For $\gamma<1/2$ take the first $r\ge1$ with $p_{2r-1}\le r$.
+Up to time $2r-1$ the same argument applies, using $d>0$ and
+$d>1$ at the even steps. Now
+\[
+ [y^r]B_{2r}=(p_{2r-1}-r)(p_{2r-2}-r+1)[y^{r-1}]B_{2r-2}\le0.
+\]
+Either the degree drops or the positive constant term forces a
+positive root.
+\end{proof}
+
+\section{Independent and merged markers}
+The following multiaffine refinement in $\mathbf X$ uses subsets
+$S$ of $[n-1]$ without consecutive entries and arbitrary $I\subseteq[n-1]$:
+\[
+ P_n(\mathbf X,y)=\sum_{I,S} X^I y^{|S|}
+ \prod_{j=1}^n(2j-1-|I\cap[j-1]|-|S\cap[j-1]|).
+\]
+The binary path identity (\emph{diagonal-binary-paths}) gives
+$P_n(X,\ldots,X,y)=\sum_m T_{n,m}(1+X)y^m$.
+At $n=14$, set $X_1=1$, $X_2=u$, $X_3=v$, $X_4=\cdots=X_{13}=-1$
+and $y=-27$. For the resulting $a+bu+cv+duv$, the value matrix
+with $u,v=0,1$ is
+\[
+ \begin{pmatrix}52615805814&105245466574\\90791203440&181619787448\end{pmatrix}.
+\]
+Direct multiplication gives $bc-ad=-708901486168808112$.
+With $u=\mathrm i$, $v=-(a+b\mathrm i)/(c+d\mathrm i)$ has positive
+imaginary part. The other variables can be perturbed into the upper
+half-plane while solving for $v$ continuously. Thus stability fails.
+
+\begin{theorem}
+For $1\le j\le15$ the merged form
+$\mathcal H_j(X,Y,Z)=X\sum_m Y^{2j-m}T_{j,m}(X/Y)Z^m$
+is real stable.
+\end{theorem}
+\begin{proof}
+We have $\mathcal H_j(q-1,q,z)=F_j(q,z)$. The hyperbolicity
+reduction of \emph{diagonal-two-step-reduction} uses direction
+$(1,1,0)$ and homogeneity to reduce to real-rootedness in $q$
+for every real $z$. The positive orthant is in the same nonvanishing
+component, by nonnegative coefficients, so G{\aa}rding's theorem
+applies (\href{https://arxiv.org/abs/0912.5220}{Harvey--Lawson},
+Corollary 2.7 and Theorem 2.9). The case $z\le0$ is proved in
+\emph{interior-imaginary-axis}.
+
+For $n=2l+1\le13$, let $f=q^{-l}F_n'$, $h=q^{-l}(DF_{n-1}')'$,
+$d=3l+2$. These polynomials have degrees $d,d-1$ in $q$ and at
+most $l$ in $z$, by the recurrence. Form the coefficient matrix of
+$(f(x)h(y)-f(y)h(x))/(x-y)$ on powers $0,\ldots,d-1$.
+Its determinant has degree at most $M=2ld$. The exact checker evaluates
+it at $0,\ldots,M$, interpolates by forward differences, and checks
+positive definiteness at 1 by leading principal minors. Removing
+the power of $z$ leaves a polynomial $P$ of degree $b$. Both
+$P(1+t)$ and $(1+t)^bP(1/(1+t))$ have strictly positive coefficients.
+The pairs (removed order, remaining degree) in increasing $n$ are
+$(0,0),(2,6),(6,20),(12,42),(20,72),(30,110),(42,156)$.
+
+The matrix therefore stays positive definite on $z>0$.
+Evaluating its kernel at $(\bar r,r)$ rules out nonreal roots of $f$,
+and the diagonal gives $f'(r)h(r)>0$ at every root.
+Thus $h/f$ has strictly positive residues. For $g=f+zh=q^{-l}G_n'$,
+$g/f$ has strictly negative imaginary part in the upper half-plane,
+and $q+zf/g$ has positive imaginary part there. Both $g$ and $qg+zf$
+are real-rooted. The recurrence gives real-rootedness of $F_{n+1}$
+and $G_{n+1}$, then of $F_{n+2}$ by Rolle's theorem. Starting with
+$\mathcal H_1=XY^2$ covers the claimed range. Setting $Y=1$, dividing out $X$ and translating $X$ by one
+recovers the merged position polynomial and preserves stability.
+Higher times remain open.
+\end{proof}
+
 \paragraph{Reproduction.}
-The finite certificates use two commands.
+The first two commands below concern version 1. The other six command lines cover the main new certificates.
 \begin{verbatim}
 python3 -B verify.py
 python3 -B verify_four_deletions.py --maximum 47 --seconds 600
+python3 -B check_diagonal_cubic.py --time 20
+python3 -B check_diagonal_quartic.py
+python3 -B check_second_newton.py
+python3 -B check_fourth_adjacent.py
+python3 -B check_diagonal_binary_paths.py
+python3 -B check_diagonal_bezout.py
 \end{verbatim}
 Check that the second run reports row 47. The versioned companion includes the
 proof of the fixed-retention theorem and the root-location lemmas.
-Work developed with AI assistance in MathLab under the direction of
-Chengyi Fang.
+\paragraph{Authorship and review.}
+Chengyi Fang directed the MathLab project. AI systems developed the arguments,
+software and text and performed internal adversarial reviews.
+The sponsor has not independently verified the proofs. This preprint has
+not undergone external peer review.
 
 \begin{thebibliography}{9}
 \bibitem{glz} I. M. Gessel, Z. Lin and J. Zeng, \emph{Jacobi--Stirling
