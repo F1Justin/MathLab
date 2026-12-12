@@ -178,3 +178,5 @@ python3 -B verify.py
 [两条时间主波](interior-deletion-global-time-waves.md)现已覆盖整个负实轴的任意紧区间。对实标记 \(r\ge1\) 的紧集，包括 \(r=1\)，每支的相对误差在复邻域内一致为 \(O(N^{-1})\)。标记系数的提取另需鞍点分析。
 
 对任意固定 \(T>0\)，有 \(\varepsilon_T>0\) 使所有 \(i\le\varepsilon_T k\) 在 \([-T,0)\) 上的根于充分大阶全简单，相邻列逐隙严格交错。任意 \(i=o(k)\) 仅余末尾 \(o(k)\) 个位置，固定紧区间内的同序根差有显式首项。[小删除比例全段定理](small-proportion-right-half-line.md)
+
+**全根交错推进到任意固定倍数的对数删除。** 对每个 \(A>0\) 和充分大 \(k\)，所有 \(0\le i\le A\log k\) 的列均有满次数个简单负根，相邻列严格交错。[反射积分与全根拼接](logarithmic-deletions-full-interlacing.md)

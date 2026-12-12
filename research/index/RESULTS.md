@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 805 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 806 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6753,3 +6753,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 低接触归约、固定三点后的名单交集和同一单元素名单判据，逐对核验 985 份五染。
 
 [原文](../phase-eleven/unit-distance/five-triple-prefix.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-LOGARITHMIC-DELETIONS-FULL-INTERLACING
+
+每个固定 A>0 下，充分大 k 的所有 0≤i≤⌊A log k⌋ 均有 deg A_{k,i}=2k−i−1 个简单负根，范围内每对相邻列严格交错。
+
+反射 Gamma 积分两支的统一解析估计与标记系数精确差分，在两段重叠区按实际根间隙拼接，以次数归纳收尾。
+
+[原文](../phase-eleven/gessel-lin-zeng/logarithmic-deletions-full-interlacing.md)
