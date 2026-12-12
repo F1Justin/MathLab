@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 954 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 955 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8105,3 +8105,13 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 用未支配点线的加权计数界对二次式配方，再由距关联边二步的顶点集给上界。
 
 [原文](../phase-eleven/vizing/generalized-quadrangle-incidence.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-PAIRED-WHEELS-MINIMUM-43
+
+逐方向配对直径的双层轮构造至少含 8 个不同轮、43 个点，最小构型唯一到全等。其 48 对距离 √3 点等权给出五染的最优保证同色率 1/12。
+
+计两侧公共邻轮数迫出 K₄,₄ 去完美匹配，各圆交点唯一确定三向子集和。将 67 点证书限制在两种最小子图上。
+
+[原文](../phase-eleven/unit-distance/minimum-paired-wheels.md)
