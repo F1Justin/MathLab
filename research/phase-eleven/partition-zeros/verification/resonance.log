@@ -1,0 +1,6 @@
+kanako
+kanako_before {"available": 12435443712, "swap_free": 81809408, "memory_stall_10s": 0.0, "disk_free": 3076578156544}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+odd-cube phase, exponent, derivative, lower envelope and odd-integer counts verified exactly
+peak_bytes 11595776
+exit_status=0

@@ -453,3 +453,16 @@ The [exact replay](../ordinary/check_critical_window.py) checks
 the insertion identities on finite rows and the algebra of the
 two optimizations by rational polynomial interpolation. Its
 [receipt](critical-window.log) covers no asymptotic estimate.
+
+## The odd-cube scale
+
+A fresh reading of [the arithmetic corollary](../ordinary/ordinary-resonance.md)
+checked the error in rounding both variables, the exact residual
+cube, the equivalence for escaping phases, the minimum, its
+quadratic expansion and the odd-integer counting constant. The
+third upper-envelope term and the one-row phase cutoff are prior
+inputs. The two-parameter ratio for the first failures supplies
+the passage to a statement indexed only by the integer cutoff.
+The [rational replay](../ordinary/check_resonance.py) verifies the
+algebra and examples of endpoint rounding. The [receipt](resonance.log)
+does not test convergence rates.

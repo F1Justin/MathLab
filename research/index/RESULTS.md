@@ -8459,3 +8459,19 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 在 Lambert 坐标中平移有限距离，先证整段前缀的阈值，再反演严格单调的临界高度。
 
 [原文](../phase-eleven/partition-zeros/ordinary/ordinary-first-window.md) · [核验](../phase-eleven/partition-zeros/verification/critical-window.log)
+
+### ML-PART-ODD-CUBE-FIRST-LOSS
+
+令 \(A_j=2j\exp((2j)^{2/3})\)，\(p\) 是离 \((2j)^{1/3}\) 最近的正奇数。普通划分的首次交错失效与首次非实行号除以 \(A_j\) 都由 \((2j-p^3)/(6p)\) 的极限决定。下极限为 \(C_*=(2/3)\exp(1/3-2\pi^2/9)\)，恰在 \(j=p^3/2+(2-\pi^2/3)p+o(p)\) 时逼近。
+
+取 Lambert 坐标为主项加一半对数，消去第三项尺度的高度，剩下到奇立方的归一化距离。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-resonance.md) · [核验](../phase-eleven/partition-zeros/verification/resonance.log)
+
+### ML-PART-ODD-CUBE-COUNT
+
+对任一首次失效行号及固定 \(C>C_*\)，在 \(2\le j\le J\) 中行号至多为 \(C A_j\) 的阈值数渐近于 \(3(T_+-T_-)(2J)^{2/3}/4\)，其中 \(T_\pm\) 为极限函数的两逆像。
+
+用极限函数的严格两侧夹住有界距离带，在奇数立方附近逐区间计数。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-resonance.md) · [核验](../phase-eleven/partition-zeros/verification/resonance.log)
