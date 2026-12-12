@@ -1,0 +1,45 @@
+kanako
+4721c2e901ced4015b494525ecf53d64d1d4d100eb55e3a66a35637270ecfe1a  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-small-witness.OFcWgQcv/research/phase-eleven/unit-distance/verify-six-extra.py
+784b8d0b65a1e9b535a75753ac3e42c76d8dc0a8a4099c09015d0bb08aa76159  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-small-witness.OFcWgQcv/research/phase-eleven/unit-distance/triple-prefix-extra.json.gz
+1a4ad343c6e78ec1f392a1a10d422f0331a488b26688dbfda55e25d51a8c8842  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-small-witness.OFcWgQcv/research/phase-eleven/unit-distance/verification/six-small.json
+8535b72c6ab7008850184e98f78f041bd7059dfab203f3733dc1ffba68837959  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-small-witness.OFcWgQcv/research/phase-eleven/unit-distance/verification/five-fixed-prefix/artifacts.tar.xz
+guard_before not-found inactive
+kanako_before {"available": 12480671744, "swap_free": 0, "memory_stall_10s": 0.18, "disk_free": 3077889835008}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Solve [0, 2, 7, 11, 27, 92]
+Solve [0, 2, 7, 14, 30, 41]
+Solve [0, 2, 14, 76, 137, 226]
+Solve [0, 2, 20, 30, 49, 68]
+Solve [0, 2, 22, 47, 65, 176]
+Solve [0, 2, 30, 90, 127, 153]
+Solve [0, 7, 14, 17, 43, 55]
+Solve [0, 7, 15, 18, 22, 41]
+Solve [0, 7, 27, 92, 105, 175]
+Solve [0, 11, 20, 27, 92, 176]
+Solve [0, 13, 55, 82, 175, 258]
+Solve [0, 16, 17, 44, 70, 167]
+Solve [0, 16, 20, 30, 49, 68]
+Solve [1, 2, 117, 127, 181, 237]
+Solve [1, 3, 20, 30, 68, 92]
+Solve [1, 7, 11, 18, 25, 29]
+Solve [1, 7, 18, 25, 104, 217]
+Solve [2, 4, 11, 16, 52, 258]
+Solve [2, 7, 11, 22, 27, 92]
+Solve [2, 7, 11, 27, 55, 92]
+Solve [2, 11, 27, 41, 92, 206]
+Solve [2, 27, 76, 92, 105, 206]
+Solve [2, 27, 76, 92, 137, 206]
+Solve [3, 7, 19, 30, 92, 97]
+Solve [3, 14, 55, 66, 96, 217]
+Solve [3, 20, 25, 30, 68, 92]
+Solve [3, 20, 30, 68, 83, 92]
+Solve [5, 7, 25, 28, 49, 88]
+Solve [7, 28, 84, 92, 97, 219]
+Solve [11, 30, 44, 50, 55, 79]
+Solve [14, 16, 43, 45, 73, 118]
+Solve [20, 21, 27, 28, 92, 206]
+{"count_sha256": "1a4ad343c6e78ec1f392a1a10d422f0331a488b26688dbfda55e25d51a8c8842", "distinct_old_colourings": 49, "edge_counts": {"10238": 4, "10239": 2, "10240": 9, "10241": 7, "10242": 10, "10243": 8, "10244": 14, "10245": 5, "10246": 6, "10247": 3, "10248": 1, "10249": 2, "10250": 2}, "groups": 73, "models": 985, "witness_sha256": "76d66b3624f89a2822b63e7c073799c8788776deb2e553cfd2b7be572daf3081"}
+peak_bytes 193294336
+guard_exit 0
+LoadState=not-found
+ActiveState=inactive

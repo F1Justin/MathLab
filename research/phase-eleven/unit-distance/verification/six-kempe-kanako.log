@@ -1,0 +1,44 @@
+kanako
+d739e1313eddaddf8adaf597111bb09790b3d07d57739b836ef32ba1b347b33d  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-kempe.n2ohUndw/research/phase-eleven/unit-distance/augment-six-kempe.cpp
+0c8572fe5611c8dea6dad3622f2f29c777eb92227bd3ebaa8b06a14a66fd0210  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-kempe.n2ohUndw/research/phase-eleven/unit-distance/augment-six-kempe.py
+d40988cd5ff9b508bef297c5d6a9b95f940b27e070fb50482e494bafee76a50a  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-kempe.n2ohUndw/research/phase-eleven/unit-distance/run-six-kempe.sh
+784b8d0b65a1e9b535a75753ac3e42c76d8dc0a8a4099c09015d0bb08aa76159  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-kempe.n2ohUndw/research/phase-eleven/unit-distance/triple-prefix-extra.json.gz
+83979ab9fdcb81d4ede2b17f08863b3c4e316aa8fac4f3078174850fbe308c1c  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-kempe.n2ohUndw/research/phase-eleven/unit-distance/verification/dense-induced-1943/witness-5.txt
+6b9898fd4a997e933a574a1ff4feead498d7deab5ed7e2ffa0b4ed477b21533b  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-kempe.n2ohUndw/research/phase-eleven/unit-distance/verification/dense-active-1747/witness-5.txt
+3555cd8e60e67aa362602b3f1c44c01fcb340fe634c179080a268f5997a86a00  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-kempe.n2ohUndw/research/phase-eleven/unit-distance/verification/dense-seed-incremental-4437/new-bottom-five.json.gz
+8535b72c6ab7008850184e98f78f041bd7059dfab203f3733dc1ffba68837959  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-kempe.n2ohUndw/research/phase-eleven/unit-distance/verification/five-fixed-prefix/artifacts.tar.xz
+guard_before not-found inactive
+kanako_before {"available": 12194394112, "swap_free": 163840, "memory_stall_10s": 0.0, "disk_free": 3078132314112}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+1 rows; 202 -> 135 steps 53 peak 1 bad 135
+2 rows; 230 -> 176 steps 46 peak 2 bad 306
+3 rows; 202 -> 130 steps 72 peak 3 bad 319
+4 rows; 236 -> 163 steps 58 peak 4 bad 449
+10 rows; 202 -> 133 steps 65 peak 7 bad 398
+20 rows; 281 -> 218 steps 61 peak 9 bad 294
+30 rows; 174 -> 171 steps 17 peak 14 bad 390
+40 rows; 218 -> 217 steps 3 peak 18 bad 322
+50 rows; 184 -> 181 steps 3 peak 21 bad 290
+60 rows; 164 -> 166 steps 5 peak 23 bad 349
+70 rows; 281 -> 221 steps 55 peak 26 bad 324
+80 rows; 186 -> 187 steps 4 peak 30 bad 307
+90 rows; 205 -> 207 steps 2 peak 32 bad 345
+100 rows; 214 -> 215 steps 2 peak 37 bad 327
+110 rows; 283 -> 215 steps 72 peak 40 bad 322
+120 rows; 185 -> 185 steps 1 peak 42 bad 338
+130 rows; 203 -> 202 steps 2 peak 45 bad 332
+140 rows; 286 -> 200 steps 75 peak 48 bad 318
+150 rows; 216 -> 216 steps 7 peak 51 bad 336
+160 rows; 191 -> 192 steps 1 peak 54 bad 328
+170 rows; 218 -> 217 steps 8 peak 57 bad 314
+180 rows; 193 -> 192 steps 4 peak 60 bad 337
+190 rows; 190 -> 190 steps 0 peak 62 bad 327
+200 rows; 192 -> 192 steps 4 peak 65 bad 314
+210 rows; 232 -> 180 steps 61 peak 67 bad 330
+220 rows; 209 -> 209 steps 0 peak 70 bad 325
+224 rows; 266 -> 179 steps 82 peak 71 bad 313
+{"bank": 224, "distinct": 208, "histogram": {"130": 2, "131": 1, "132": 1, "133": 4, "134": 7, "135": 3, "136": 2, "137": 1, "138": 2, "163": 1, "164": 1, "166": 1, "167": 1, "168": 4, "169": 3, "171": 1, "173": 4, "174": 5, "175": 5, "176": 8, "177": 1, "178": 2, "179": 3, "180": 2, "181": 2, "182": 3, "183": 7, "184": 3, "185": 5, "186": 5, "187": 5, "188": 6, "189": 2, "190": 3, "191": 2, "192": 8, "193": 5, "194": 2, "195": 1, "196": 2, "197": 1, "200": 4, "201": 3, "202": 1, "203": 2, "204": 1, "205": 1, "206": 1, "207": 2, "208": 1, "209": 4, "210": 4, "211": 3, "212": 2, "213": 2, "214": 1, "215": 10, "216": 7, "217": 4, "218": 2, "219": 5, "220": 12, "221": 6, "223": 1, "224": 6, "225": 1, "226": 2, "227": 4, "229": 1, "232": 2, "233": 1, "235": 1}, "maximum": 235, "mean": 191.92410714285714, "minimum": 130, "sha256": "65c21437144d22315b81ecb52cbcf92f92e259db8fa695201812aa912d042b19"}
+peak_bytes 200019968
+guard_exit 0
+LoadState=not-found
+ActiveState=inactive

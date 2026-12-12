@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 895 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 898 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7593,3 +7593,13 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 证明整数列表测试的可靠性，在内核内直接归约首段。
 
 [原文](../phase-eleven/partition-zeros/lean/Prefix.lean) · [核验](../phase-eleven/partition-zeros/verification/prefix.log)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-PLANAR-SIX-POINT-CLOSURE
+
+对固定 1693 点七边形底图，任意加入至多六个平面点，并补齐全部单位距离边，色数仍为五。保留该底图的六色构造至少需要七个新增点。
+
+在旧度和大分量归约后，以双底色库和平均阻断数无遗漏分枝，所得 73 个例外组由完整五染逐边补证。
+
+[原文](../phase-eleven/unit-distance/planar-six-point-closure.md)
