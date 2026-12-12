@@ -1191,6 +1191,11 @@
       "base_commit": "44097ab6f8f9d65fb210bd95a631008cf2c00aa7",
       "decision": "七点三低接触分支的候选系数从十降到二。",
       "proof_status": "距离二图的三角形与孤立边互斥，给出取等坐标。"
+    },
+    {
+      "base_commit": "87f73a55f55eeac0b5ba5c68370f12ddcc952c13",
+      "decision": "七点四类的候选系数缩为 1、3、3、2。",
+      "proof_status": "五边无三角形图分类、中点恒等式及数域内同时取等坐标。"
     }
   ]
 }

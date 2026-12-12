@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 859 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 860 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7257,3 +7257,13 @@ GLZ 固定时间对角端点的连续变形 B_n 在所有阶均满次数且只�
 高频用固定选列二阶展开和大选列统一引理。端点用完整标记矩不等式，将任意权极值压到两个大小，由 Bessel 比值的严格负导数定号。
 
 [原文](../phase-eleven/full-height-columns/schubert/eventual-uniform-row-interlacing.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-FIVE-TRIPLE-CENTRES-SHARP
+
+任意五个平面点中，至少接触其中三点的单位圆心数至多为四。位于五点外的这些圆心之间至多有三条单位边。同一七边形数域内构型同时取到两界。
+
+对指定邻点集的补集构图，用公共邻点中点关系排除五圈和带悬边的四圈。圆心间的单位图为森林。
+
+[原文](../phase-eleven/unit-distance/seven-point-circumcentre-count.md)
