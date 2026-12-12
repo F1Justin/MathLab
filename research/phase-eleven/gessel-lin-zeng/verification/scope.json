@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "59d6514303ca146627b6b9450829b7b866cc5df681c9741a62395578864295f2",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "05b2fed1bb7a7908ae9475816fff465edee96d92cb38db763b32fc2c9a074558",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -78,7 +78,10 @@
     "research/phase-eleven/gessel-lin-zeng/retained-sphere-right-half-line.md": "ec431876b844b5ee71aac11472fc11b661d9ce39e283bfe71d115cf516b37c3e",
     "research/phase-eleven/gessel-lin-zeng/interior-unified-saddle.md": "1b80ec4acd1150a039a8ddd18d7dc66632d2084cec89e1a216747b113d0de8a2",
     "research/phase-eleven/gessel-lin-zeng/interior-imaginary-axis.md": "d6dad0bb12c4148ffa8e3411310455721bb7647f5a42bcc0977479c4a467bbec",
-    "research/phase-eleven/gessel-lin-zeng/interior-quadrant-transfer.md": "66530f21fe2da0269299fb401051c9fa857815cbd8cf26f0d2c574805f35974d"
+    "research/phase-eleven/gessel-lin-zeng/interior-quadrant-transfer.md": "66530f21fe2da0269299fb401051c9fa857815cbd8cf26f0d2c574805f35974d",
+    "research/phase-eleven/gessel-lin-zeng/small-proportion-full-interlacing.md": "b76eb4b21300c582ea8dfee53e3acabf4d8f3305cfb4c1d87376fbbbef3ed0b4",
+    "research/phase-eleven/gessel-lin-zeng/retained-small-proportion-full-interlacing.md": "48abe1d30a4de2867d3344f33be74d4bac8ccca22c009e4ac10e1caefa1a1316",
+    "research/phase-eleven/gessel-lin-zeng/interior-circle-interlacing.md": "2fd6813ae039f81b417b5156b03a7eba6b8ee79798ceed01cedbf60cf3233437"
   },
   "subsequent_scope": [
     {
@@ -319,6 +322,11 @@
       "base_commit": "42ecee6a16f1bc457816196fef5d3293c34db33c",
       "decision": "证明取系数圆上的鞍点支配实际系数并计算根处比值。",
       "proof_status": "保留比例远离 0、1，x 限定在任意固定负实紧区间。"
+    },
+    {
+      "base_commit": "853544c646d9e54ffdb98dec15a2bfa43443d9a4",
+      "decision": "删除端、保留端与全体内部比例接合，得到整行最终严格交错。",
+      "proof_status": "存在与列号无关的 k₀。尚无显式 k₀，未证明有限初段全部通过。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 833 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 834 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7019,3 +7019,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 时间势导数是正测度的 Cauchy 变换，圆周对数模严格凹。唯一内鞍给有导数余项的主波，比较两列的相位得到严格符号。
 
 [原文](../phase-eleven/gessel-lin-zeng/interior-circle-interlacing.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-EVENTUAL-ALL-COLUMN-INTERLACING
+
+存在绝对整数 k₀，使所有 k≥k₀ 和 0≤i≤k 的等权 Jacobi–Stirling 下降多项式 A_{k,i} 恰有 2k−i−1 个简单负根，且整行 A_{k,k}≺A_{k,k−1}≺⋯≺A_{k,0} 严格交错。
+
+两端正比例全轴交错，加上内部比例任意负实紧区间上的正根处比值及左右两段实际编号交错，通过两个重叠区逐列归纳。
+
+[原文](../phase-eleven/gessel-lin-zeng/eventual-all-column-interlacing.md)
