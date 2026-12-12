@@ -414,7 +414,9 @@
     "research/phase-eleven/unit-distance/six-point-low-centres.md": "6fd91213b7b8fd39e52bef8aa0df22e24b97a4a2832a29a0d13832ea518173c9",
     "research/phase-eleven/unit-distance/six-two-centres.md": "c6e584868a79fce8345b79ad5d01a0a21b2349c269e13a06b68af70f4fd1d95e",
     "research/phase-eleven/unit-distance/verify-six-two-centres.py": "7789f962c8d362967df8d3ca3ad2f25b1ef693fb285d0c40629443a71d6f62b7",
-    "research/phase-eleven/unit-distance/six-one-centre.md": "23d970d0bd0c1d49fa0a6f6fc57b1c7d86f80a598f7a80ea979ec8cfdeb6dd72"
+    "research/phase-eleven/unit-distance/six-one-centre.md": "23d970d0bd0c1d49fa0a6f6fc57b1c7d86f80a598f7a80ea979ec8cfdeb6dd72",
+    "research/phase-eleven/unit-distance/six-exterior.md": "f45d0ba8ed08a58c2b9391c4cf8c4322d05ed7ab551243b85d28ebbf5c89ed32",
+    "research/phase-eleven/unit-distance/six-low-list.md": "22049bb52c33904475671f592d06f4b9f51d863ea8860fecc25d347410697efb"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1172,6 +1174,11 @@
       "base_commit": "f728417b3a81cafa5501540632402d44c37d00c7",
       "decision": "六点反例还必须至少有一个点接触四个旧点。",
       "proof_status": "六点名单上界、极值与等号分类，984 份底图五染上的两个精确最小值。"
+    },
+    {
+      "base_commit": "1bda480a75e3ea264b0dab60f9f32a792bcca141",
+      "decision": "排除含恰两个旧邻点位置的全部六点扩张。",
+      "proof_status": "四点星唯一分解与补点，985 份底图五染的位集证书。"
     }
   ]
 }

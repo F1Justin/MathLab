@@ -1,0 +1,54 @@
+kanako
+5dd01718d622a1f3d1f5e9255f368f209b4e2e12265f78e0829e11b817666d2d  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-old2.kpPOK5ul/research/phase-eleven/unit-distance/verify-six-local.cpp
+a9ba848883a9108bef5bed612ddfd18317309bd90df6f5662ffbbb81b5776d8e  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-old2.kpPOK5ul/research/phase-eleven/unit-distance/verify-six-local.py
+0e0430c0d9e48968bcb7d7bde04ea1cdfcec40b1a419976d3bae066c6001b5d4  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-old2.kpPOK5ul/research/phase-eleven/unit-distance/run-six-local.sh
+784b8d0b65a1e9b535a75753ac3e42c76d8dc0a8a4099c09015d0bb08aa76159  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-old2.kpPOK5ul/research/phase-eleven/unit-distance/triple-prefix-extra.json.gz
+guard_before not-found inactive
+kanako_before {"available": 12190904320, "swap_free": 86016, "memory_stall_10s": 0.0, "disk_free": 3078163664896}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+ready triples 0 full4 0 full5 0 full6 0 missing 0 elapsed_seconds 0.0573941
+roots 500 triples 49829 full4 1670 full5 54982 full6 1361653 missing 0 elapsed_seconds 0.130391
+roots 1000 triples 105923 full4 3261 full5 106971 full6 2693061 missing 0 elapsed_seconds 0.196323
+roots 1500 triples 175776 full4 6548 full5 219419 full6 5676801 missing 0 elapsed_seconds 0.317664
+roots 2000 triples 242777 full4 9750 full5 326126 full6 8433173 missing 0 elapsed_seconds 0.433863
+roots 2500 triples 301322 full4 12581 full5 417909 full6 10775593 missing 0 elapsed_seconds 0.532038
+roots 3000 triples 358154 full4 14649 full5 487969 full6 12545261 missing 0 elapsed_seconds 0.611942
+roots 3500 triples 431367 full4 17803 full5 592285 full6 15217021 missing 0 elapsed_seconds 0.725297
+roots 4000 triples 487809 full4 20445 full5 679345 full6 17447322 missing 0 elapsed_seconds 0.821667
+roots 4500 triples 552530 full4 22958 full5 763610 full6 19643381 missing 0 elapsed_seconds 0.915348
+roots 5000 triples 600336 full4 24811 full5 820803 full6 21047733 missing 0 elapsed_seconds 0.981935
+roots 5500 triples 668582 full4 28142 full5 930355 full6 23866713 missing 0 elapsed_seconds 1.10306
+roots 6000 triples 724847 full4 30799 full5 1020958 full6 26238528 missing 0 elapsed_seconds 1.19925
+roots 6500 triples 783983 full4 33080 full5 1089150 full6 27865207 missing 0 elapsed_seconds 1.28883
+roots 7000 triples 839702 full4 36214 full5 1192552 full6 30508445 missing 0 elapsed_seconds 1.41629
+roots 7500 triples 928091 full4 42835 full5 1418824 full6 36501144 missing 0 elapsed_seconds 1.6621
+roots 8000 triples 998321 full4 46984 full5 1552968 full6 39935881 missing 0 elapsed_seconds 1.81067
+roots 8500 triples 1048660 full4 49762 full5 1646002 full6 42319252 missing 0 elapsed_seconds 1.91433
+roots 9000 triples 1110497 full4 52027 full5 1720990 full6 44218736 missing 0 elapsed_seconds 2.003
+roots 9500 triples 1157708 full4 54711 full5 1806397 full6 46326281 missing 0 elapsed_seconds 2.09467
+roots 10000 triples 1206320 full4 57306 full5 1891421 full6 48465443 missing 0 elapsed_seconds 2.19131
+roots 10500 triples 1256638 full4 60230 full5 1982105 full6 50684771 missing 0 elapsed_seconds 2.2914
+roots 11000 triples 1301273 full4 62884 full5 2067510 full6 52772118 missing 0 elapsed_seconds 2.385
+roots 11500 triples 1343711 full4 64658 full5 2128511 full6 54364686 missing 0 elapsed_seconds 2.45297
+roots 12000 triples 1396161 full4 68336 full5 2246136 full6 57317923 missing 0 elapsed_seconds 2.58461
+roots 12500 triples 1436450 full4 70338 full5 2310575 full6 58921063 missing 0 elapsed_seconds 2.65755
+roots 13000 triples 1486995 full4 73694 full5 2420530 full6 61732595 missing 0 elapsed_seconds 2.77708
+roots 13500 triples 1524597 full4 75690 full5 2484282 full6 63332975 missing 0 elapsed_seconds 2.85536
+roots 14000 triples 1569083 full4 78563 full5 2575714 full6 65647807 missing 0 elapsed_seconds 2.95775
+roots 14500 triples 1614497 full4 82925 full5 2719916 full6 69398911 missing 0 elapsed_seconds 3.09931
+roots 15000 triples 1656706 full4 85766 full5 2813303 full6 71735024 missing 0 elapsed_seconds 3.19597
+roots 15500 triples 1696015 full4 88302 full5 2896364 full6 73866021 missing 0 elapsed_seconds 3.28454
+roots 16000 triples 1738870 full4 91087 full5 2991010 full6 76319947 missing 0 elapsed_seconds 3.38846
+roots 16500 triples 1784764 full4 95451 full5 3137550 full6 80099629 missing 0 elapsed_seconds 3.53822
+roots 17000 triples 1818055 full4 97736 full5 3216749 full6 82162010 missing 0 elapsed_seconds 3.61958
+roots 17500 triples 1851722 full4 100368 full5 3299416 full6 84178899 missing 0 elapsed_seconds 3.70443
+roots 18000 triples 1880516 full4 102966 full5 3377216 full6 86010714 missing 0 elapsed_seconds 3.7872
+roots 18500 triples 1905984 full4 105221 full5 3445951 full6 87645117 missing 0 elapsed_seconds 3.86068
+roots 19000 triples 1933145 full4 107410 full5 3517197 full6 89401201 missing 0 elapsed_seconds 3.93419
+roots 19500 triples 1953574 full4 109305 full5 3578591 full6 90908437 missing 0 elapsed_seconds 3.99577
+complete triples 1970034 full4 111306 full5 3640298 full6 92417145 missing 0 elapsed_seconds 4.05803
+{"connected_fallback": 270, "edge_tests": 12382, "five_full": 3640298, "four_full": 111306, "instance_sha256": "3457a32c2a3474bf2903d3e9d2eb06be84a3416d7ea118ad00df63ad56cab3fc", "isolate_pairs": 644620, "isolate_tests": 6900, "missing_by_case": [0, 0, 0, 0, 0], "missing_count": 0, "models": 985, "one_linked": 37255891, "roots": 19845, "sites": 31677, "stars": 1970034, "two_linked": 55161254}
+peak_bytes 364523520
+guard_exit 0
+LoadState=not-found
+ActiveState=inactive
