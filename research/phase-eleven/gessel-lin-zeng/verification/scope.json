@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "8245d7b760ea26d9287e5d55a6345a9b6e3f43c8a87ed07572c22bc3165c481e",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "8589a1a915e9eb536c47d3480222779b015abeb3afb3dbe48447355f7240fc35",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -89,7 +89,10 @@
     "research/phase-eleven/gessel-lin-zeng/diagonal-turan-transfer.md": "549e2bff302fc041bff33d6e7aacfc4ecdf4d965a01550df1c42048da639cb77",
     "research/phase-eleven/gessel-lin-zeng/check_diagonal_turan.py": "be75d2b6a44e3f3ba9cda6fd6adc31e46e019de38cdfc4e5130cc03f5ef8198f",
     "research/phase-eleven/gessel-lin-zeng/verification/diagonal-turan-kanako.log": "4f0d594782f8b46db54d81560a0c5ca38909d90afdddeb8ca4614fd92eb60ecf",
-    "research/phase-eleven/gessel-lin-zeng/diagonal-first-newton.md": "ded3d6de0a21e57d1efe3dad2ecf165cb5bb6a36afa464ff5c788164b512ba05"
+    "research/phase-eleven/gessel-lin-zeng/diagonal-first-newton.md": "ded3d6de0a21e57d1efe3dad2ecf165cb5bb6a36afa464ff5c788164b512ba05",
+    "research/phase-eleven/gessel-lin-zeng/diagonal-third-retained.md": "70fce5bb00348f713fcf717f84c63d37375895a3597a9f740a30288a8bd4423b",
+    "research/phase-eleven/gessel-lin-zeng/check_diagonal_cubic.py": "daa6a83f6a7a8f5282ac330fa11af5a5fd754e45b22fc43140ee2146c4f7ecae",
+    "research/phase-eleven/gessel-lin-zeng/verification/diagonal-cubic-kanako.log": "6681b3b35799ea53738f93ad3f2b82869719e340669abc4f7b969f61d47808cd"
   },
   "subsequent_scope": [
     {
@@ -380,6 +383,11 @@
       "base_commit": "3d2fecca3ba9c13b8b3dcb03f159617cd835c5e9",
       "decision": "对角第一列所得牛顿型常数 1/2 对全时间锐利，混合判据尚需处理第二列起的内部指标。",
       "proof_status": "解析证明。核对初始时间两个整系数 Sturm 链、对角求导余项边界与 q=0 极限。"
+    },
+    {
+      "base_commit": "1e2352636155b5dd1753b0ba8a1bbfc8ceef9dcb",
+      "decision": "闭合等权保留三字母的一整条对角线，参数 k 无上限。",
+      "proof_status": "解析归纳结合时间二十的整系数 Sturm 起点，另用已有初段覆盖 3≤k≤18。核对修正项消去、根穿越重数及全实轴余量。"
     }
   ]
 }

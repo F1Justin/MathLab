@@ -216,3 +216,5 @@ python3 -B verify.py
 [混合 Turán 归约](diagonal-turan-transfer.md)把固定时间相邻交错化为一族实轴非负性条件。由此严格交错已核至 $2k-i\le35$，含 $k>25$ 的部分项。
 
 [第一列锐利不等式](diagonal-first-newton.md)证明了所有时间 $n\ge3$ 的混合条件 $H_{n,1}$，并给出 $g_{n,0}g_{n,2}\le g_{n,1}^2/2$ 的最佳统一常数。
+
+**[保留三字母全参数定理](diagonal-third-retained.md)**　对每个 $k\ge3$，$A_{k,k-3}$ 有 $k+2$ 个简单负根。修正三次式与两次根穿越计数将精确起点延伸到所有后续时间。[三阶起点](verification/diagonal-cubic-kanako.log)

@@ -1,0 +1,9 @@
+kanako_before {"available": 12402159616, "swap_free": 77824, "memory_stall_10s": 0.0, "disk_free": 3077572169728}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+daa6a83f6a7a8f5282ac330fa11af5a5fd754e45b22fc43140ee2146c4f7ecae  check_diagonal_cubic.py
+be75d2b6a44e3f3ba9cda6fd6adc31e46e019de38cdfc4e5130cc03f5ef8198f  check_diagonal_turan.py
+86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec  verify.py
+n=20, lower degree=38, cubic discriminant degree=76, certificates=(True, True, True)
+checked_exit=0
+peak_bytes 19779584
