@@ -7771,3 +7771,51 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 在中间行的根处对满高选列项与双强制项分别用相反方向的单调重加权。有限范围用精确负余式链复算。
 
 [原文](../phase-eleven/full-height-columns/schubert/two-row-comparison.md)
+
+### ML-PART-PASCAL-FARTHEST-SHIFT
+
+阈值 \(j\ge2\)，短块权正且非增。严格相邻交错到第 \(N\) 行即推出此前缀所有行距 \(1,\ldots,j\) 严格交错。若 \(N\ge j-1\)，还能推出 \(P_{N+1-j}\prec P_{N+1}\)。
+
+Pascal 和对长块插入项与标记导数给出正组合，利用两个端点夹住中间行。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-new.md) · [核验](../phase-eleven/partition-zeros/verification/singleton.log)
+
+### ML-PART-SINGLETON-RAY
+
+设短块权正且非增。提高单例权会保持严格交错的前缀，并使各根左移。固定 \(j\ge3\) 和其他短块权，在 \(c\ge w_2\) 上，若有限前缀有失败，成功射线的端点是相邻行结式乘积的最大实根，最早失效边的同序根横截相交。
+
+对单例权求导使行号降低。最远行距提供共同前驱，排除不利方向的首次接触。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-new.md) · [核验](../phase-eleven/partition-zeros/verification/singleton.log)
+
+### ML-PART-LOGCONCAVE-TWO-FREQUENCIES
+
+无内零的对数凹概率序列支撑在至多 \(N\) 个连续整数上。\(0\le u<2\pi/N,\ u\le v\le\pi\) 时，特征函数模比 \(|\phi(v)|/|\phi(u)|\) 的最大值由点质量或整段均匀分布实现。连续单位区间的上确界为 \(\max(1,|\operatorname{sinc}(v/2)|/\operatorname{sinc}(u/2))\)，其中 \(0\le u<2\pi,\ v\ge u\)。
+
+相位约束局部化到等比段，加角不等式把候选长度化到两端。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-fourier.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
+
+### ML-PART-EXPONENTIAL-TAIL-ANGULAR-MINIMUM
+
+每个 \(j\ge2,\ R>0\) 上，指数尾 \(\Re\sum_{k\ge j}(Re^{i\theta})^k/k!\) 的上半圆唯一全局最小值都在首个正驻点。
+
+双频极值压低远弧。近弧用两个 Beta 积分的相位顺序与严格下穿。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-fourier.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
+
+### ML-PART-UNBOUNDED-SINGLETON-WINDOW
+
+固定 \(j\ge4\)，其余短块权可在任意正紧集中变化，单例权 \(c\ge c_0>0\) 不设上界。存在统一 \(N\)，使 \(n\ge N\) 的各行均简单负实且与后 \(1,\ldots,j\) 行严格交错。
+
+在负轴排除双零和两行共同零。分离鞍点用共轭振幅，折点用立方积分与导数，外端使用同一尺度的相邻循环截面差。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-contact.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
+
+### ML-PART-SINGLETON-CRITICAL-VALUE
+
+令除单例外权重全为 1，在 \(c\ge1\) 上要求所有行、行距 \(1,\ldots,j\) 严格交错。\(4\le j\le8\) 时全部成功。每个 \(j\ge9\) 存在代数数 \(c_j>1\)，成功集恰为 \((c_j,\infty)\)。
+
+一致最终定理把问题约化为有限前缀，再应用单例射线与原有全分类。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-contact.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)

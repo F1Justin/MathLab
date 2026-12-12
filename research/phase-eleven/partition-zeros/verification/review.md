@@ -130,3 +130,28 @@ gives the rational margins. The new sufficient cutoff applies on the
 whole unit triangle; the smaller ordered bound uses constant exponent
 one. The underlying estimates and earlier priority are recorded with
 the previous real recursion and the ordered window.
+## Pascal comparisons, the Fourier extremum and singleton weights
+
+An isolated reader checked the Pascal endpoint induction, including
+the lower degree at a jump, the sign at the first adjacent contact,
+and the upper endpoint of the resultant ray. The upstream discussion
+already contains a Pascal argument through distance \(j-1\), and a
+singleton-weight argument at threshold two. The proof cites both.
+The exported threshold-three splitness result alone does not imply the
+strict signs. We retain only the conditional application there, with
+the small exact signs recorded in [singleton.log](singleton.log).
+
+For the Fourier theorem the review followed the equality-constrained
+localization, strict positivity after rotating the low frequency,
+the reduction of the geometric ratio to the two endpoint lengths,
+and the first negative crossing of the exponential tail. The previous
+finite angular certificates are unnecessary for this lemma. For
+the uniform contact theorem the review checked the unbounded weight,
+the common scale at the farthest shift, the two differentiated
+coefficient identities, the distant arcs, the translated cubic
+contour and the merging saddle estimates. The proof gives an
+existence threshold. Only its corollary identifying the two sides of
+the 8/9 split uses the earlier classification. The Fourier and
+uniform contact theorems use analytic inequalities throughout.
+Their evidence is the written argument and this independent reading,
+with no finite computation as a hypothesis.

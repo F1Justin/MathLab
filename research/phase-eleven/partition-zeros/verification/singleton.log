@@ -1,0 +1,9 @@
+kanako
+kanako_before {"available": 12382048256, "swap_free": 188416, "memory_stall_10s": 0.0, "disk_free": 3077855383552}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"threshold": 3, "first_nonconstant": 3, "rows": [[4, 1], [10, 5], [26, 26], [76, 117, 10], [232, 540, 105], [764, 2445, 931]], "P6(-1)": -31}
+{"rows": [6, 7], "arguments": ["-5", "-1", "-1/2"], "values": [["-259", "157"], ["-31", "-203"], ["20", "-47/4"]]}
+{"rows": [7, 8], "arguments": ["-3", "-1", "-2/5"], "values": [["-443", "1808"], ["-203", "-750"], ["164/5", "-1626/25"]]}
+{"Vandermonde": "1 <= r <= n <= 32, 0 <= k <= n-r"}
+peak_bytes 11751424
+exit_status=0

@@ -12,6 +12,9 @@
 | 普通划分 \(j\sim b W(n)^{3/2}\) 的整行零点有显式对数半径与方向联合分布。实根比例由负轴最小项决定。并列处，同一极限参数可以实现两个权重间的任意比例。 | [相图与证明](ordinary/bulk.md) · [精确下包络](ordinary/check_bulk.py) · [回执](verification/bulk.log) |
 | \(\rho=\log(1+\kappa)\sim c\sqrt j\) 时，全相位实际非实根比例有有限和公式，实轴限制的支撑至多分两段。跨过边界，非实比例按平方根增长。 | [定理](ordered/phase-mass.md) · [区间复算](ordered/check_phase_mass.py) · [回执](verification/phase-mass.log) |
 | \(\sqrt j=o(\rho),\ \rho=o(j)\)时，实根比例仅在奇分母有理相位附近保留。完整复零点分布分解为射线和面积两部分。两项相图均先取行极限。 | [定理与证明](ordered/fast-shape.md) |
+| 普通划分只要已知前缀上的严格相邻交错，就可推出全行距及下一行的最远行距。增加单例权保持此前缀的严格交错。 | [代数归纳](ordinary/ordinary-new.md) · [起步复算](ordinary/check_singleton.py) · [回执](verification/singleton.log) |
+| 对数凹分布的双频傅里叶模比有精确最优上界。由此纯解析证明所有 \(j\ge2\) 的指数尾的圆周实部唯一最小点。 | [极值与角向定理](ordinary/ordinary-fourier.md) |
+| 固定 \(j\ge4\) 时，无上界的单例权也有统一的最终全行距交错。其余块权为 1、单例权 \(c\ge1\) 时，\(4\le j\le8\) 对全部 \(c\) 成立，\(j\ge9\) 的全行全行距成功集为 \((c_j,\infty)\)，其中 \(c_j>1\) 是代数数。 | [统一证明](ordinary/ordinary-contact.md) · [临界点判据](ordinary/ordinary-new.md#an-exact-ray-criterion) |
 | 普通划分的第一弧最大点在每个圆周、每个正倾斜量下独占上半圆最大值，当且仅当 \(2\le j\le8\)。每个 \(j\ge9\) 都有显式失效弧和至少两次并列。 | [证明](ordinary/circle-split.md) · [有理界](ordinary/check_circle_split.py) · [回执](verification/circle.log) |
 | 大块终点的多元细化恰在 \(n<2j\) 时实稳定。有序点上，间距 \(j\) 的每对可行终点都严格正相关。内部极限的该相关性有唯一形状分界。 | [证明](ordered/endpoint-correlation.md) · [独立复算](ordered/check_endpoint_correlation.py) · [回执](verification/endpoint.log) |
 
