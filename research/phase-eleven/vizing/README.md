@@ -37,3 +37,5 @@ Heawood 图对任意搭档满足 Vizing 不等式，常数一对无边搭档可�
 [点与超平面](projective-space-incidence.md)在所有 $d\ge3$ 的有限射影空间上给任意搭档和非负列成本以系数 $2(q+1)$。除 $\mathrm{PG}(3,2)$ 外，每个含边分量再使普通下界多一。例外图与每点挂一叶的 $K_{30}$ 恰取等。
 
 [广义四边形](generalized-quadrangle-incidence.md)给所有 $\mathrm{GQ}(q,q)$ 关联图的全搭档带权不等式，普通下界再加含边分量数。非等阶时若 $(s-t)^2<4(s+t+1)$，单图支配数也恰为 $2st+1$。
+
+**[任意有限广义四边形的支配数](generalized-quadrangle-domination.md)**　对所有 $s,t\ge1$，点线关联图的支配数恰为 $2st+1$，给出了 Héger 与 Hernandez Lucas 第 5 节一般参数问题的证明。

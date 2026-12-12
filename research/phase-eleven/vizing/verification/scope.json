@@ -27,7 +27,8 @@
     "research/phase-eleven/vizing/nonuniform-blowups-of-cycle-powers.md": "028055c82879637d9627a3ed0852a1909fa24673e51f01eba24261b84b3619ff",
     "research/phase-eleven/vizing/vertex-cuts-and-plane-incidence.md": "c74ef25122e91f7db9c917b62dfac6d90171361106f94a8b4bce85bca9e885a9",
     "research/phase-eleven/vizing/projective-space-incidence.md": "bb26bcf33ea8489635369e11d82f482dc275ce604b3a497c1ed43660d246e1e0",
-    "research/phase-eleven/vizing/generalized-quadrangle-incidence.md": "5ab3ac49ebffd46bd9539c54fcdba10863f3d4fa4da6f8bce1bb89b7103b2760"
+    "research/phase-eleven/vizing/generalized-quadrangle-incidence.md": "5ab3ac49ebffd46bd9539c54fcdba10863f3d4fa4da6f8bce1bb89b7103b2760",
+    "research/phase-eleven/vizing/generalized-quadrangle-domination.md": "4251e466eb0f31eec3adb8ac1ce27a7c6581d0210eba5bed5ae6241ef52448de"
   },
   "subsequent_scope": [
     {
@@ -136,6 +137,11 @@
       "base_commit": "ceb90fdb9011d4a23de3e01669b88d23fed4f714",
       "decision": "由未支配顶点数和边界的联合下界，证明所有等阶广义四边形关联图的带权乘积结论。",
       "proof_status": "解析证明。按遗漏数及支配数差值分段复核，独立核查非等阶判据和以往单图结果。"
+    },
+    {
+      "base_commit": "b15b55f6746e7f54f9003eade0a5d493bf8303d3",
+      "decision": "对广义四边形的一般阶上界给出等号证明。第 5 节问题原文已核对，首发优先权仍待核查。",
+      "proof_status": "解析证明。核对空线相交数、逐点分摊、点线交换及旗构造。"
     }
   ]
 }

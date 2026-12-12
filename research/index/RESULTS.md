@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 955 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 959 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8139,3 +8139,13 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 从二次离散矩中减去一项严格 Wronskian，利用相邻整数之间没有支撑点。起始段用整数余式链和单例权单调性。
 
 [原文](../phase-eleven/partition-zeros/ordinary/ordinary-signed-right.md) · [核验](../phase-eleven/partition-zeros/verification/ordinary-signed-start.log)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-GQ-DOMINATION-ALL-ORDERS
+
+任何有限广义四边形 GQ(s,t)，s,t≥1，其点线关联图支配数恰为 2st+1。
+
+无选点的线都必须入选。由线外唯一投影得每条这样的线与同类线的最少交数，把每点的一份贡献在同类线之间均分，排除 2st 个顶点。上界沿用 Héger 与 Hernandez Lucas 的旗构造。
+
+[原文](../phase-eleven/vizing/generalized-quadrangle-domination.md)
