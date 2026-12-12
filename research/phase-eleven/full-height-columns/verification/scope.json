@@ -455,6 +455,11 @@
       "base_commit": "94d92bab1b60872f27f22cd6a9a47cf0e9f9d2aa",
       "decision": "确定连续参数的根序范围及两次追加后的行差公式。",
       "proof_status": "Laguerre 连续斜率比较和末两步分解，未断言第二次追加的一般交错。"
+    },
+    {
+      "base_commit": "ff80ec01cec07f817d3b761e6539c2feadb888e9",
+      "decision": "有限秩上一次删除横步证明行间严格交错，扩大独立列权范围。",
+      "proof_status": "不依赖渐近起点，直接路径计数复算至秩十二，含列权判据的边界。"
     }
   ]
 }

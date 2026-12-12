@@ -2,7 +2,7 @@
 
 ## Schubert 拟阵
 
-**[全秩相邻行定理](schubert/all-ranks-arbitrary-row.md)** 给出任意宽矩形旧板接任意一行的严格交错，行差也严格交错旧行。对所有 \(n\ge2\) 和所有独立列权 \(0\le w_i\le1\) 成立。若只问一行的简单负根，[最高两种列高定理](schubert/penultimate-all-ranks.md)允许两种列高任意混合、选列集权任意非负。旧板列高不齐时的一般相邻行问题仍开放。
+**[全秩相邻行定理](schubert/all-ranks-arbitrary-row.md)** 给出任意宽矩形旧板接任意一行的严格交错，行差也严格交错旧行。[删横步的有限秩证明](schubert/direct-horizontal-descent.md)允许列权高于一，给出降阶判据所能保证的精确统一上界。若只问一行的简单负根，[最高两种列高定理](schubert/penultimate-all-ranks.md)允许两种列高任意混合、选列集权任意非负。旧板列高不齐时的一般相邻行问题仍开放。
 
 两列旧列均高 \(n-1\) 时，任意秩、任意非负单选与双选权重，追加含零、一或两个单元的末行后，相邻两行和行差均严格交错。双选权重可以独立指定。证明在主角区展开整数行列式，在端点角区用有理尾和与 Arb 外舍入证书。
 
@@ -93,3 +93,5 @@
 [逐步计数复核](schubert/check_all_rank_rows.py)覆盖秩二至十二、宽零至八的每种追加行，并检验一族非等权非布尔行因子。
 
 [两次追加行的修正项](schubert/two-terminal-root-order.md)引入连续参数 c，证明 c>N−1 的全部分量根序。c=N 时得到两个相邻强制时刻的贡献及第二行差分解。
+
+[删一个横步的全秩证明](schubert/direct-horizontal-descent.md)只需一次降阶和两边的根序比较。若 r 为正权列数与 n−1 中较小者，r≥2 时允许每列权至 r/(r−1)，r≤1 时不设上界。常数对所用的权重比较判据锐利。

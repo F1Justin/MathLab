@@ -115,6 +115,19 @@ def verify():
             for e in range(w+1):
                 active = [a-comb(w-e, m) for m, a in enumerate(weights)]
                 check_row(s, weights, active)
+            r = min(w, s-1)
+            u, v = (r, r-1) if r >= 2 else (23, 1)
+            top = [a*u**m*v**(w-m) for m, a in enumerate(weights)]
+            down = [(s+1+m)*a+m*b for m, (a, b)
+                    in enumerate(zip(top, top[1:]+[0]))]
+            for m in range(r):
+                assert top[m]*down[m+1] >= down[m]*top[m+1]
+            if w == r and r >= 2:
+                assert top[r-1]*down[r] == down[r-1]*top[r]
+            for e in range(w+1):
+                active = [(a-comb(w-e, m))*u**m*v**(w-m)
+                          for m, a in enumerate(weights)]
+                check_row(s, top, active)
         # Column i has weight i/6, and delta(S) = max(S union {0})/6.
         weights, active = [0]*7, [0]*7
         for mask in range(64):
@@ -125,7 +138,7 @@ def verify():
             active[m] += max(subset, default=0)*a
         check_row(s, weights, active)
     print("Direct paths, Jacobi descent and strict row interlacing verified")
-    print("ranks 2..12, widths 0..8, all extensions, plus weighted six-column rows")
+    print("ranks 2..12, widths 0..8, all extensions at unit and boundary weights, plus weighted six-column rows")
 
 
 if __name__ == "__main__":
