@@ -242,3 +242,5 @@ python3 -B verify.py
 [固定时间的显式正参数区间](diagonal-explicit-parameter-windows.md)覆盖同一参数下全部 $j\le2d+1$。小端界为 $\Theta(d^{-2})$，大端界为 $\Theta(d^2\log^2 d)$，两个区域均有全部实根、非零根简单及奇数步正留数。
 
 [双步判据两侧极点的锐利尺度](diagonal-sharp-pole-scales.md)给出负根 $|r|/z$ 下确界的渐近常数 $\pi^2/4$，正根下确界则精确等于全双格路径的首根，并确定其缩放极限。
+
+[小参数端的前缀估计](diagonal-sparse-prefix-window.md)利用正根位置和参数的联合下界，将前 \(2d+1\) 步的实根区间拓宽到 \(1/(d\log d)\) 量级。

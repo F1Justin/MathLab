@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1067 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1073 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -9197,3 +9197,13 @@ Kummer 方程配方与正 Fourier 混合，沿单条等模曲线微分，控制�
 以上根的严格角序和间距控制共轭留数和，应用矩形 Rouché 计数，再分离第二对的位移。
 
 [原文](../phase-eleven/partition-zeros/ordered/gamma-zeta.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-contacts.log)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-SPARSE-PREFIX-WINDOW
+
+N=2d，θ_N=1/[36(N+2)(1/2+log N)]，0<q+z≤θ_N 且 q,z>0 时 G_{N−1}'(q,z) 非零。0<z≤λθ_N/(16+λ) 时 F_j 对 q 全实根且非零根简单，1≤j≤2d+1，λ=2(√(1+φ⁻²)−1)，φ 为黄金比。
+
+对二元路径按 B 的个数分组，约束前缀位置占用率并对插入一个位置的权重倍数取期望，得严格递减交错和和正根下界。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-sparse-prefix-window.md)
