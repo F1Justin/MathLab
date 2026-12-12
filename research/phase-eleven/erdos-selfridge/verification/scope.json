@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "b21fefa5167d2ead5eaf3bb58d9b74b6615580e18dc4015fbd3d5874a0ec85bb",
+    "research/phase-eleven/erdos-selfridge/README.md": "2d5ba4fc3386adf109773bfeca0c850feaca697d5d789fb6f2483c1909196785",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -668,6 +668,12 @@
       "base_commit": "c9a290cd8d0d17ca103a816e62193540e5c42b52",
       "decision": "无 45 倍模数且缺字面模数 7 时排除至多九组。",
       "proof_status": "七阶全帽段扣去 c/42，十二种条件的有理数上界均严格低于余量。"
+    },
+    {
+      "base_commit": "fb987a86cb5cbcbeda65e175ccbcbc5c8e08da23",
+      "decision": "只归档比较参数及原始回执，保留超出引理范围的形式代入说明。",
+      "proof_status": "筛选试验。七进帽单独降到 6/5 时基准损失增加 0.038905021；联调的 0.731405536 未作为新定理输入。",
+      "run_base_sha256": "09ea2cec15f917cca655985610a68684ee9478bd47f156b363c58e11c8e03a87"
     }
   ]
 }

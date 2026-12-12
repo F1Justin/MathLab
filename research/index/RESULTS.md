@@ -6763,3 +6763,5 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 反射 Gamma 积分两支的统一解析估计与标记系数精确差分，在两段重叠区按实际根间隙拼接，以次数归纳收尾。
 
 [原文](../phase-eleven/gessel-lin-zeng/logarithmic-deletions-full-interlacing.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)

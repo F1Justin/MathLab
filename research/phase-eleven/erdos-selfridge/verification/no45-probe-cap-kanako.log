@@ -1,0 +1,76 @@
+no45-probe-cap.7vQQmURm
+MainPID=0
+LoadState=not-found
+ActiveState=inactive
+kanako_before {"available": 12591099904, "swap_free": 147456, "memory_stall_10s": 0.0, "disk_free": 3078409961472}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+3c95f2d9edaacb6468899d12624824212d6042eb13a7361f25a93c2942ee6c7b  probe-no45-caps.py
+09ea2cec15f917cca655985610a68684ee9478bd47f156b363c58e11c8e03a87  verify_mixed_fifteen.py
+terminal 114568404195562
+original 738582927
+candidate 7 0 1 857273303
+candidate 7 1 6/5 777487948
+candidate 7 3 2 774471973
+candidate 7 4 3 870941423
+candidate 11 1 10/9 791997190
+candidate 11 2 5/4 745680626
+candidate 11 4 5/3 744160174
+candidate 11 5 2 762155930
+candidate 13 1 12/11 796003969
+candidate 13 2 6/5 751739494
+candidate 13 4 3/2 734262137
+candidate 13 5 12/7 743844101
+candidate 17 2 8/7 765419799
+candidate 17 3 16/13 749356902
+candidate 17 5 16/11 739043089
+candidate 17 6 8/5 740380338
+candidate 19 3 6/5 753053190
+candidate 19 4 9/7 740465093
+candidate 19 6 3/2 737073238
+candidate 19 7 18/11 739975561
+candidate 23 4 11/9 746186453
+candidate 23 5 22/17 742366687
+candidate 23 7 22/15 738322789
+candidate 23 8 11/7 738081161
+candidate 29 6 14/11 742545203
+candidate 29 7 4/3 740639030
+candidate 29 9 28/19 738974834
+candidate 29 10 14/9 739626697
+candidate 31 6 5/4 743475337
+candidate 31 7 30/23 741117950
+candidate 31 9 10/7 738547920
+candidate 31 10 3/2 738714475
+candidate 37 8 9/7 739818157
+candidate 37 9 4/3 739144229
+candidate 37 11 36/25 738184499
+candidate 37 12 3/2 737753219
+candidate 41 10 4/3 740037845
+candidate 41 11 40/29 739335322
+candidate 41 13 40/27 738736469
+candidate 41 14 20/13 738901855
+candidate 43 10 21/16 740347533
+candidate 43 11 42/31 739493552
+candidate 43 13 42/29 738576425
+candidate 43 14 3/2 738569491
+candidate 47 10 23/18 740635721
+candidate 47 11 46/35 739638527
+candidate 47 13 46/33 738372300
+candidate 47 14 23/16 738148538
+new best 738582927 {7: Fraction(3, 2)}
+new best 734262137 {7: Fraction(3, 2), 13: Fraction(3, 2)}
+new best 732976596 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2)}
+new best 732889025 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2), 23: Fraction(22, 15)}
+new best 732843463 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2), 23: Fraction(11, 7)}
+new best 732511101 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2), 23: Fraction(11, 7), 37: Fraction(36, 25)}
+new best 732151384 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2), 23: Fraction(11, 7), 37: Fraction(3, 2)}
+new best 731973325 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2), 23: Fraction(11, 7), 37: Fraction(3, 2), 47: Fraction(46, 33)}
+new best 731784165 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2), 23: Fraction(11, 7), 37: Fraction(3, 2), 47: Fraction(23, 16)}
+round 0 731784165 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2), 23: Fraction(11, 7), 37: Fraction(3, 2), 47: Fraction(23, 16)}
+new best 731783155 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2), 23: Fraction(22, 15), 37: Fraction(3, 2), 47: Fraction(23, 16)}
+new best 731593511 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2), 23: Fraction(22, 15), 37: Fraction(3, 2), 47: Fraction(46, 31)}
+new best 731405536 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2), 23: Fraction(22, 15), 37: Fraction(3, 2), 47: Fraction(23, 15)}
+round 1 731405536 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2), 23: Fraction(22, 15), 37: Fraction(3, 2), 47: Fraction(23, 15)}
+round 2 731405536 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2), 23: Fraction(22, 15), 37: Fraction(3, 2), 47: Fraction(23, 15)}
+round 3 731405536 {7: Fraction(3, 2), 13: Fraction(3, 2), 19: Fraction(3, 2), 23: Fraction(22, 15), 37: Fraction(3, 2), 47: Fraction(23, 15)}
+probe exit=0
+peak_bytes 53424128
