@@ -682,3 +682,24 @@ occurs. The [rational checks](../ordered/check_gamma_physical.py)
 verify the coefficient, derivative, endpoint and Fourier identities
 in the [public-source replay](gamma-physical.log). The dependence
 and asymptotic arguments are analytic.
+
+## Multiple zeros and the curvature of the limiting fraction
+
+An isolated reviewer checked the logarithmic-derivative
+determinant for moving roots and the reflection argument at a
+fixed pair under unbounded scaled shape drift. Exclusions at a
+finite drift are made after subsequence extraction. The Cauchy
+estimate uses the full holomorphic error. For related multiplicity
+methods see the references in the [note](../ordered/gamma-multiple.md).
+
+The tail-curvature review verified the differentiated implicit
+branches and both moving endpoints. The jump is governed by the
+square of the difference between the two endpoint velocities.
+The earlier stationary curves on fixed interior intervals are
+credited explicitly. A further isolated review independently
+checked the order of the phase derivative, the second curvature
+term, the transition between the short-interval and analytic
+estimates, and the extreme limit points of the normalized
+modulus. The [exact identities](../ordered/check_gamma_contacts.py)
+are [replayed here](gamma-contacts.log). They do not certify
+asymptotic row floors.

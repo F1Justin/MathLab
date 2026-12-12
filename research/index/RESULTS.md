@@ -9121,3 +9121,27 @@ Ax 微分定理、无穷远阶数与反射后的线性关系消元。
 正 Fourier 变换给出逆映射实部界，沿等模曲线积分，并单独控制起始指标。
 
 [原文](../phase-eleven/partition-zeros/ordered/gamma-fixed-exceptions.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-physical.log)
+
+### ML-PART-GAMMA-MULTIPLE
+
+固定 \(j\ge2\)，整个复平面上全部重根按完整重数计数，其占次数的比例在任意正指数与形状紧集上一致趋零。
+
+极限测度几乎处处只有两个横截层。结合固定对分裂速率与导数方程排除重根聚集。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-multiple.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-contacts.log)
+
+### ML-PART-GAMMA-CURVATURE
+
+固定 \(j\ge6\)，充分大形状时 \(F_j\) 严格递减且一阶连续可微。每个充分大的相位半周期恰有两个二阶导数跳点，在两点之间严格凹，外侧严格凸。
+
+跟踪驻相点穿过两个真实移动端点，并保留端点速度的平方贡献。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-nonanalytic.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-contacts.log)
+
+### ML-PART-GAMMA-MODULUS
+
+取 \(h=1/\eta,\ \kappa=X(\eta),\ j\ge6\)，极限非实比例对 \(h\) 的导数的连续模为 \(C\delta b^{-3}(x^3-6x^2\log x+O(x^2))\)，\(x=\log(1/\delta)\)。下一阶归一化余项有显式聚点区间。
+
+一致控制移动窄带内外曲率，优化一个长度至多 \(\delta\) 的区间与窄带的交长。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-tail-modulus.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-contacts.log)

@@ -1,0 +1,11 @@
+kanako
+public_source=https://github.com/F1Justin/MathLab/blob/4722a92137178c53c21d3d30dfb19e5c94de803d/research/phase-eleven/partition-zeros/ordered/check_gamma_contacts.py
+78a5f9656a652295d16cb7333303dd34096951eca96b2bf0f771c6a1db2200d0  check_gamma_contacts.py
+check_gamma_contacts.py: OK
+kanako_before {"available": 13823881216, "swap_free": 262144, "memory_stall_10s": 0.0, "disk_free": 3076265689088}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+contact derivative, opposite-germ obstruction, exterior normalization and conjugacy classes
+moving-boundary second variation, reciprocal curvature and the first two modulus coefficients
+Kummer energy and Fourier identities, zeta Laurent coefficients and residue normalization
+peak_bytes 12308480
+exit_status=0

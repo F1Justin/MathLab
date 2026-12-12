@@ -27,6 +27,8 @@
 | 对任何固定 \(B>0\) 与充分大 \(j\)，在 \(N(1+W(N))+N^2/(1+\kappa)\le B^2j^2\) 下，全体正形状直到普通极限都有完整严格窗口。同秩与交叉秩的对数间隙分别至少 \(c_Be/j\) 和 \(c_B((j-e)/j+1/i)\)。覆盖有界次数的所有形状。 | [统一定理](ordered/variance-window.md) · [局部方差退化](ordered/variance-tail.md) · [有界形状](ordered/variance-compact.md) · [复算](ordered/check_variance_window.py) · [回执](verification/variance-window.log) |
 | 固定 \(j\) 时，每个正形状的实际非实根比例都收敛。极限是有限个角度差之和的补数，随形状连续，零比例集合在整个正轴上只有有限多个连通分支。 | [比例公式](ordered/gamma-physical.md) · [分支独立性](ordered/gamma-branch-rigidity.md) · [代数核验](ordered/check_gamma_physical.py) · [回执](verification/gamma-physical.log) |
 | 指数余项在上半平面的零点，虚部相邻间距严格大于 \(2\pi\)。每个阈值至多有 \(\lfloor(j-2)/4\rfloor\) 个形状可能出现固定奇点，且只能出现在超越形状。 | [严格间距与固定奇点](ordered/gamma-fixed-exceptions.md) |
+| 重根按完整重数计入后，其占比在正参数紧集上一致趋零，范围覆盖整个复平面。 | [复平面重根](ordered/gamma-multiple.md) |
+| 固定 \(j\ge6\)，非实根比例在大形状端严格递减，每个充分靠后的相位半周期有两处二阶导数跳跃。换到倒数坐标后，一阶导数的连续模主阶是 \(\delta\log^3(1/\delta)\)。 | [曲率跳跃](ordered/gamma-nonanalytic.md) · [精确连续模](ordered/gamma-tail-modulus.md) · [有理核验](ordered/check_gamma_contacts.py) · [回执](verification/gamma-contacts.log) |
 | Gamma 的鞍点标准差与阈值之比有界、次数趋于无穷时，局部方差未退化的根秩有全行距严格交错和统一位移。最远行距上还得到严格间隙的首项。 | [行差证明](ordered/variance-drift.md) · [恒等式](ordered/check_variance.py) · [回执](verification/variance.log) |
 | \(\rho=\log(1+\kappa)\sim c\sqrt j\) 时，全相位实际非实根比例有有限和公式，实轴限制的支撑至多分两段。跨过边界，非实比例按平方根增长。 | [定理](ordered/phase-mass.md) · [区间复算](ordered/check_phase_mass.py) · [回执](verification/phase-mass.log) |
 | \(\sqrt j=o(\rho),\ \rho=o(j)\)时，实根比例仅在奇分母有理相位附近保留。完整复零点分布分解为射线和面积两部分。两项相图均先取行极限。 | [定理与证明](ordered/fast-shape.md) |
