@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1039 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1040 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8905,3 +8905,13 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 按极点求和并消去常数项。由节点条件给出的椭圆界与配方可逐个控制极点贡献。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-imaginary-node-test.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-FOUR-ANCHOR-PATH
+
+支配数四，指定独立最小四元组的共邻图为四点路径，则任意搭档及任意乘积支配集均有保留指定行、逐列不超容量的四个支配集投影。于是任意非负列成本也给出四倍搭档最小成本的下界。
+
+允许中间行单列从暂定 b 改成永久 c，以互补双列和锚行供应保证所有指定列在更新后仍被覆盖，最后借极小横截集为两侧同时补色。
+
+[原文](../phase-eleven/vizing/four-roots-path.md)
