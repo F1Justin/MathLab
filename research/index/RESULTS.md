@@ -7451,3 +7451,43 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 在旧行根处利用全延长和式严格为正，按行差分量的单次变号转移到部分延长。乘积权以嵌套条件抽样给出所需单调性。
 
 [原文](../phase-eleven/full-height-columns/schubert/all-ranks-arbitrary-row.md)
+
+### ML-GAMMA-FIXED-SHAPES-ALL-SHIFTS
+
+每个固定 \(j\ge4,A_0>0\) 有 \(n_0\)，所有 \(n\ge n_0,\ 0<a\le A_0,\ 0\le\lambda\le1\) 独立双参数行均简单负实，行距 \(1,\ldots,j\) 严格交错。
+
+圆周上比较标记商，证明最近奇点只发生一次正实折叠。紧参数两奇点的差商和外部展开排除共同根。
+
+[原文](../phase-eleven/partition-zeros/ordered/fixed-shapes.md) · [核验](../phase-eleven/partition-zeros/verification/fixed.log)
+
+### ML-GAMMA-ABSOLUTE-ROW-WINDOW
+
+存在绝对 \(N\)，所有 \(n\ge N,\ j\ge2,\ 0<a\le1,\ 0\le\lambda\le a\)，对应行简单负实且与后 \(1,\ldots,j\) 行严格交错。特别地涵盖全部单位 Gamma 形状。
+
+大阈值全行与其余有限个固定阈值最终定理拼合。
+
+[原文](../phase-eleven/partition-zeros/ordered/finite-reduction.md) · [核验](../phase-eleven/partition-zeros/verification/fixed.log)
+
+### ML-GAMMA-ABSOLUTE-SMALL-SHAPES
+
+存在绝对 \(\epsilon>0\)，所有 \(j\ge2,n\ge0,\ 0<a\le1,\ 0\le\lambda\le\min(a,\epsilon)\) 同时全行、全允许行距严格交错。特别地 \(0<\kappa\le\epsilon\) 不依赖阈值。
+
+固定阈值小尺度区间只需对有限个阈值取最小值。
+
+[原文](../phase-eleven/partition-zeros/ordered/finite-reduction.md) · [核验](../phase-eleven/partition-zeros/verification/fixed.log)
+
+### ML-GAMMA-FINITE-SEMIALGEBRAIC-REDUCTION
+
+在单位参数三角形内，全阈值全行的严格窗口、仅相邻窗口或仅简单负实根的成功集，分别由有限多个行测试确定，均为相对开且在有理数上半代数。单位 Gamma 对角线的各集合只有有限多个区间，端点均为实代数数。
+
+只需测试 \(2\le j\le n<N\)，固定行的根序可作实量词消去。
+
+[原文](../phase-eleven/partition-zeros/ordered/finite-reduction.md) · [核验](../phase-eleven/partition-zeros/verification/fixed.log)
+
+### ML-GAMMA-LINEAR-PHASE-BOUNDARY
+
+在独立单位参数下，\(1+a\ge\lambda/\log(1+\lambda)\) 时，所有充分大阈值的整段一次行零点严格向右。任一固定反向严格不等式使前两条一次行最终反序，右端在零取连续值。
+
+更新系数下界及对数导数给出一次项增长，常数项用一阶比值展开。
+
+[原文](../phase-eleven/partition-zeros/ordered/finite-reduction.md) · [核验](../phase-eleven/partition-zeros/verification/fixed.log)
