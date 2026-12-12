@@ -33,7 +33,8 @@
     "research/phase-eleven/vizing/generalized-quadrangle-unequal.md": "85acc700e3d62fb8efc9af73f0ab36d403fd7b3f055e3139c8413a8dfcb333ad",
     "research/phase-eleven/vizing/check_generalized_quadrangle.py": "1312100a1a5efb53f311661d984bbf415569fd89dac8346fa24496a485c1b598",
     "research/phase-eleven/vizing/verification/generalized-quadrangle-kanako.log": "e37fd43b939aee9e387fec628e2e749ef08eb0226efe0eae51e2c48d4e97dcfb",
-    "research/phase-eleven/vizing/complete-multipartite-subdivision.md": "4133375fda06a811f86b3626c5c93f085cd07ab3f9f2b8d7a9b4645c4fc3b010"
+    "research/phase-eleven/vizing/complete-multipartite-subdivision.md": "4133375fda06a811f86b3626c5c93f085cd07ab3f9f2b8d7a9b4645c4fc3b010",
+    "research/phase-eleven/vizing/paired-roots-four-projection.md": "675b5d6df26e09aa14560212f0405272e9e434297e10577fca0cfc9f0b26adc6"
   },
   "subsequent_scope": [
     {
@@ -162,6 +163,11 @@
       "base_commit": "21b66730ae1698c44ba6b7bea8a84d968485fbc5",
       "decision": "完成薄情形，全部有限广义四边形的带权与普通严格结论闭合。",
       "proof_status": "解析证明。核对分部权重、重复端点数的星形例外、单图取等及乘积的空列替换。"
+    },
+    {
+      "base_commit": "5acdef4e7206f972afe1b0a1f6fafc1770e2a471",
+      "decision": "全搭档证明及单列列表障碍。适用于满足两种条件的独立四锚图。",
+      "proof_status": "核对调色集极小化、借色双列的重排和未改列的支配来源。"
     }
   ]
 }

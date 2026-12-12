@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1012 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1014 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8615,3 +8615,21 @@ Q(√33,√−3)、Q(√5,√−3) 的有限构型各有等距相容真五染分
 按简单极点与无穷远的主部估计复平方因子的导数，再配方得到非负性。
 
 [原文](../phase-eleven/gessel-lin-zeng/row-positive-sharp-transfer.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-PAIRED-INDEPENDENT-FOUR-PROJECTION
+
+独立最小支配集分成两对，每行只接触其中一对，每个共邻点闭邻域外有该对两种专属行时，任意搭档上的每个乘积支配集都有保留锚色的逐列整数四投影。
+
+在对邻列不交时允许双列借色。极小化邻列颜色重叠，重排剩余单列与双列，逐类检查四种颜色。
+
+[原文](../phase-eleven/vizing/paired-roots-four-projection.md)
+
+### ML-VIZING-PAIRED-ROOT-SINGLETON-BARRIER
+
+存在无限多支配数四、二打包数二的二分图，其指定放置允许整数四投影，但要求单列均取原有锚列表时即使双列任取两色也不成立。
+
+四个星与完全二分部分构造图。以树为搭档，根的双列孩子必须都显示另一对颜色，故根必须超出列表。
+
+[原文](../phase-eleven/vizing/paired-roots-four-projection.md)
