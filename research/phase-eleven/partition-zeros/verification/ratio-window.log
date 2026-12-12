@@ -1,0 +1,8 @@
+kanako
+kanako_before {"available": 9362763776, "swap_free": 111955968, "memory_stall_10s": 0.0, "disk_free": 3076613922816}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+root isolation and opposite-tail comparison verified
+coefficient bounds and ratios verified
+two exponential bounds at log(2N) = 8 and derivative margins verified
+peak_bytes 12128256
+exit_status=0

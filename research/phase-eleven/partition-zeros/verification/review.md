@@ -375,3 +375,19 @@ neighborhood and the eventual row floor are existential.
 The [exact checker](../ordered/check_above.py) and its
 [run](above.log) check rational margins, including the Taylor
 bounds for the exponentials. They do not compute either threshold.
+
+## An explicit ordinary window
+
+In the first draft of the [coefficient-ratio argument](../ordinary/ratio-window.md)
+the two alternating sums were assigned the same initial sign.
+They have opposite signs. The corrected argument isolates each root
+between \(10/11\) and \(11/10\) times its ratio. The lower sum
+retains at least \(767/800\) of its first magnitude and the whole
+upper sum costs less than \(121/150\) in the same units.
+The isolated reviewer rechecked the revised comparison, the case of
+an increase in degree, the log-concavity induction, both insertion
+bounds, the split at \(\log(2N)=8\) and the use of the prefix theorem.
+The [earlier coefficient estimate](https://github.com/PerAlexandersson/RealRooted/issues/1773#issuecomment-7139029318)
+concerns individual rows. The [earlier full windows](https://hexagonmath.org/2612.00873v1)
+have different asymptotic ranges. The [rational checker](../ordinary/check_ratio_window.py)
+and its [transcript](ratio-window.log) verify the numerical margins.

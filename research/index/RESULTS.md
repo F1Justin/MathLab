@@ -8297,3 +8297,19 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 有序点成立以及统一的有限约化，配合开性和实量词消去。未给出有效的全行延展长度。
 
 [原文](../phase-eleven/partition-zeros/ordered/above-unit.md) · [核验](../phase-eleven/partition-zeros/verification/above.log)
+
+### ML-PART-ADJACENT-RATIO-SIGN
+
+正系数多项式对若满足正文系数比增长、对数增量和交叉间隔条件 (2)，且后者同次或高一次，则所有根简单负实，严格定向交错。
+
+在旧根处消去对应项。低侧交错尾保留首项的至少 767/800，高侧严格小于低侧首项的 121/150。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ratio-window.md) · [核验](../phase-eleven/partition-zeros/verification/ratio-window.log)
+
+### ML-PART-EXPLICIT-FULL-PREFIX
+
+普通划分若 \(N\ge j\ge2,\ j^2\ge8N(1+\log(2N))\)，则所有 \(c\ge1\) 下前 \(0,\ldots,N\) 行有简单负根，任意相隔 \(1,\ldots,j\) 的两行严格交错。
+
+剩余标号的插入式给相邻尺寸系数比双边界，逐根应用增量判据，再由 Pascal 归纳和单例单调性传递。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ratio-window.md) · [核验](../phase-eleven/partition-zeros/verification/ratio-window.log)
