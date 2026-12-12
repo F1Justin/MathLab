@@ -336,3 +336,22 @@ the estimate with \(D=\max(1,\sqrt b)\), the integer remainder chain
 and the overlap at row 49. The [run](ordinary-signed-start.log) covers
 \(b=c=1\). The extension to \(b=1,\ c\ge1\) uses singleton monotonicity.
 The proof assumes strict interlacing of the preceding rows.
+
+## Uniform expansion at the lower edge
+
+An isolated adversarial audit checked the [fixed cutoff](../ordered/unit-edge.md)
+and [variable cutoff](../ordered/unit-edge-uniform.md) arguments.
+It identified a derivative estimate for \(T^\alpha\Phi_\alpha\)
+that must stay away from zero. The revised proof uses the entire
+series of \(\Phi_\alpha\) near zero. The reviewer rechecked that
+change, the one-disk rank count, the subtraction under the common
+contour, the exponent-zero limit and the variation bound independent
+of \(j\). In particular the error retains \(h=1/j\) for adjacent rows.
+The literature check added the implications of the earlier ordered
+sinc limit, the separated-fold lemma, the Jacobi angle expansion
+and the uniform Darboux method for merging singularities.
+
+The [rational check](../ordered/check_edge.py) compares differentiated
+rods with the independent multinomial formula and checks the local
+shift in the quadratic case. The [transcript](edge.log) records the
+finite checks. The uniform error bounds are analytic.

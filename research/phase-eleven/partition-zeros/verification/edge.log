@@ -1,0 +1,6 @@
+kanako
+kanako_before {"available": 11918123008, "swap_free": 508465152, "memory_stall_10s": 0.0, "disk_free": 3076616704000}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+zero-scale fold jets and differentiated rows verified over rationals: 8118
+peak_bytes 12255232
+exit_status=0

@@ -8217,3 +8217,19 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 自相关系数经分圆多项式归并只能有极小的平方和。分类排除更短表，以三个幂的位移路径达到例外界。
 
 [原文](../phase-eleven/unit-distance/prime-power-shortest-segments.md)
+
+### ML-GAMMA-EDGE-ALL-ORDERS
+
+固定 \(j\ge2\)、导数阶 \(d\ge0\)，独立 \(0\le a\le A,\ 0\le\lambda\le1\)。取 \(N=n/j\) 及 \(1\le e\le j\)，在非零比例的前段，近端正根与相隔 \(e\) 行的同秩差可展至任意阶，行差误差保留 \(e/j\)。形状与导数阶同时为零时，角坐标误差指数小。
+
+把共轭根参数化后对截断的 Hankel 展开作一致的隐函数反演，在同一圈上相减控制行差。
+
+[原文](../phase-eleven/partition-zeros/ordered/unit-edge.md) · [核验](../phase-eleven/partition-zeros/verification/edge.log)
+
+### ML-GAMMA-EDGE-UNIFORM-ORDER
+
+近端展开对所有 \(j\ge2\) 一致。当 \(j,N=n/j\) 同趋无穷且 \(k=o(N)\) 时，以折点 \(b_*\) 归一，位置偏差、同排间距、相隔 \(e\) 行位移分别渐近于 \(\xi_k^2/(2N^2),(\xi_{k+1}^2-\xi_k^2)/(2N^2),(e/j)\xi_k^2/N^3\)，其中 \(\xi_k\) 为 \(J_{a+d-1/2}\) 正零点。
+
+对数尺度上构造统一二次零点邻域，在外竖线上积分分部保留微小行距因子。
+
+[原文](../phase-eleven/partition-zeros/ordered/unit-edge-uniform.md) · [核验](../phase-eleven/partition-zeros/verification/edge.log)
