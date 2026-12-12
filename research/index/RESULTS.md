@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1040 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1041 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8915,3 +8915,13 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 允许中间行单列从暂定 b 改成永久 c，以互补双列和锚行供应保证所有指定列在更新后仍被覆盖，最后借极小横截集为两侧同时补色。
 
 [原文](../phase-eleven/vizing/four-roots-path.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-DIAGONAL-NEAR-NODE-TEST
+
+正留数假设下，在每个非零双步节点 q 都可显式选取相对距离至多 √(10/(n+3)) 的非实 ξ，使得 M≥Im[(ξ+B|ξ|²/q)Y(ξ)]/Im ξ。
+
+利用原点全部重数和根一的节点约束，消去展开式一次与二次项。任意复取值点另有两平方型的下界。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-shifted-node-test.md)
