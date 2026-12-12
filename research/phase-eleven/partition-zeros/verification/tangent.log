@@ -1,0 +1,10 @@
+kanako
+public_source=https://github.com/F1Justin/MathLab/blob/080646ab8d4e5a06c2c163707aca59e3481524dc/research/phase-eleven/partition-zeros/ordinary/check_tangent.py
+359fe91a9a665bca84179384a9ce8c4201951efd276c14986c3294be38f622fc  check_tangent.py
+check_tangent.py: OK
+kanako_before {"available": 12411809792, "swap_free": 135168, "memory_stall_10s": 0.0, "disk_free": 3076278902784}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+tangent minimum, exact smaller branch, reciprocal expansion, excess variance
+positive endpoint derivative and shift, odd-block integral, rounding signs and periods
+peak_bytes 11685888
+exit_status=0

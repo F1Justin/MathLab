@@ -629,3 +629,22 @@ constructs the full cancellation polynomial independently by shifts
 and checks its degrees and coefficients, first two reductions,
 exponents and transform identities. See its [receipt](margin-count.log).
 A leading equality with a specific Airy level needs a further term.
+
+## The switch and integer rounding
+
+An isolated reader recomputed the centering constants, stationary
+quadratic and fifth-order terms, and the uniform error on the two
+ranges of the excess variance. The audit checked the minimum for
+the positive endpoint, the separation of the second competitor
+on the crossing disk, the insertion errors and the second-derivative
+bound used in the Fejér estimate. Which of the two possible
+locations occurs inside the last tangency band remains open.
+
+A second independent review checked the sign of the upper endpoint
+shift, possible rational rotations, the analytic exclusion of
+integer endpoints in that case, and both sides of the last
+truncated block. No monotonicity of either first index is assumed.
+The two shrinking ambiguity intervals each contain at most one
+integer for large odd cutoffs. The [rational replay](../ordinary/check_tangent.py)
+and [receipt](tangent.log) cover the branch, variance, endpoint
+and integer identities. The counting error bounds are analytic.

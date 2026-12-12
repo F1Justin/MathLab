@@ -8969,3 +8969,27 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 把指数尾比化为线性分母加指数小量，逐阶比较短块多项式的相邻系数。
 
 [原文](../phase-eleven/partition-zeros/ordinary/ordinary-margin-count.md) · [核验](../phase-eleven/partition-zeros/verification/margin-count.log)
+
+### ML-PART-TANGENT-SWITCH
+
+普通权 \(T_+\to T_c,\ z=(2j)^{1/3}\) 时，首次交错失效与首次非实行号由 \(D-D_c(z)\) 的符号决定，\(D_c(z)=\sqrt{2(1+4/z)/z}\)，判据保留 \(K/z^2\) 的过渡带。过渡带中每个指标仍只有两种渐近位置。
+
+五阶中心鞍的实部抵消、方差与阶乘代价的精细平衡，并为两个可能的半整数相位分别构造非实行。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-tangent.md) · [核验](../phase-eleven/partition-zeros/verification/tangent.log)
+
+### ML-PART-TANGENT-EXCEPTIONS
+
+给定 \(\epsilon>0\)，直到整数阈值 \(J\)，首次非实行号比首次严格窗口失败行号大 \(1+\epsilon\) 倍以上的阈值只有 \(O_\epsilon(J^{1/6})\) 个。典型公式的相对误差计数在 \(0<\epsilon<1\) 时有第二项 \(-4\sqrt J/3\) 与余项 \(O_\epsilon(J^{1/3})\)。
+
+换支带压入每个奇立方附近的短区间，再对中心模 1 用二阶导数估计和 Fejér 核。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-tangent.md) · [核验](../phase-eleven/partition-zeros/verification/tangent.log)
+
+### ML-PART-EXCEPTION-ROUNDING
+
+典型预测误差计数有显式整数取整和末块截断项，余项 \(o_\epsilon(J^{1/3})\)。充分大的每个奇数块中例外整数形成一个区间，自然密度一的奇数块上两种首败指标给出同一区间。
+
+精确平移正端点，分别处理无理旋转和有理旋转，并用超越性排除有理退化中的端点取整歧义。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-count-rounding.md) · [核验](../phase-eleven/partition-zeros/verification/tangent.log)
