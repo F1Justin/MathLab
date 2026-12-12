@@ -256,7 +256,9 @@
     "research/phase-eleven/full-height-columns/../../phase-ten/schubert/positive-density-full-columns.md": "d9f943151caa5ff98e0472fe5e8c473343feb40079d3f43b191311a71d1a3626",
     "research/phase-eleven/full-height-columns/schubert/unbounded-selection-interlacing.md": "1598590f2f4540c58b710c6b27b8304c262a66edaa1612051b6d6cc98de95739",
     "research/phase-eleven/full-height-columns/../../phase-ten/schubert/many-flags.md": "afc5cf417a6be5d69576ec2b74e25dd2dc8ae9c74961f5d04010de897d75c99c",
-    "research/phase-eleven/full-height-columns/schubert/eventual-uniform-row-interlacing.md": "7c5bebb0d90b965d2023c51644f37ea21412a1391bdfb2f07c5368acfa4315ca"
+    "research/phase-eleven/full-height-columns/schubert/eventual-uniform-row-interlacing.md": "7c5bebb0d90b965d2023c51644f37ea21412a1391bdfb2f07c5368acfa4315ca",
+    "research/phase-eleven/full-height-columns/schubert/row-difference-root-order.md": "16d77d466977da2514ef6b0d0785f45bb9c2e29e0f27bbaadc6bc83f4b77396a",
+    "research/phase-eleven/full-height-columns/schubert/all-ranks-rectangle-interlacing.md": "c987199a93aea9744d9bd8bde773ff6bacf1d71d7ea65d9dc4754ed65ebb4b23"
   },
   "subsequent_scope": [
     {
@@ -437,6 +439,11 @@
       "base_commit": "3569768bfd15ff1aea073d7c40423a4ebb6175ac",
       "decision": "行差分量在每个空板根隙内的次序已确定。",
       "proof_status": "环递推的对角乘子，Laguerre 下降阶乘两侧夹逼，增量零点判号。"
+    },
+    {
+      "base_commit": "d50e1f48a1e25c17c98244240f191b005c856a06",
+      "decision": "旧板满高、任意追加一行的单位权问题及单位区间独立列权推广全参数闭合。",
+      "proof_status": "全延长严格交错、行差分量单次变号及单调耦合。对旧板本身已有多种列高的情形未作全域断言。"
     }
   ]
 }

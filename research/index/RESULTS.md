@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 880 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 881 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7441,3 +7441,13 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 以环递推构造实根保持乘子，比较两族 Laguerre 多项式，在符号增量的零点给出严格交错。
 
 [原文](../phase-eleven/full-height-columns/schubert/row-difference-root-order.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-ALL-RANK-ARBITRARY-ROW
+
+满高 Schubert 旧板在任意秩 n≥2、任意宽度和任意延长列数下，旧行严格交错新行，行差严格交错旧行。允许所有 [0,1] 独立列权及任意按集包含不减的新行因子。
+
+在旧行根处利用全延长和式严格为正，按行差分量的单次变号转移到部分延长。乘积权以嵌套条件抽样给出所需单调性。
+
+[原文](../phase-eleven/full-height-columns/schubert/all-ranks-arbitrary-row.md)
