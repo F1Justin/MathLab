@@ -176,3 +176,5 @@ python3 -B verify.py
 [三维左端鞍的绝对根序号](interior-deletion-left-phase-index.md)在平方根重叠区逐项匹配两套二阶相位。三维区整数节点就是实际根序号，固定左半轴的根数可用鞍相位逼近到 \(O(1)\)。
 
 [两条时间主波](interior-deletion-global-time-waves.md)现已覆盖整个负实轴的任意紧区间。对实标记 \(r\ge1\) 的紧集，包括 \(r=1\)，每支的相对误差在复邻域内一致为 \(O(N^{-1})\)。标记系数的提取另需鞍点分析。
+
+对任意固定 \(T>0\)，有 \(\varepsilon_T>0\) 使所有 \(i\le\varepsilon_T k\) 在 \([-T,0)\) 上的根于充分大阶全简单，相邻列逐隙严格交错。任意 \(i=o(k)\) 仅余末尾 \(o(k)\) 个位置，固定紧区间内的同序根差有显式首项。[小删除比例全段定理](small-proportion-right-half-line.md)

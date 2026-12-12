@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "ef41b459d0d5b01d5b1fc99855209f196cf34e4a76a9d92d3af17b68833471d9",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "e1731e795852666728773ef4df0a77bfefea26d34a49a4cde9686cd6a7b93420",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -71,7 +71,8 @@
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-square-root-left-roots.md": "c7dfaab49adb9e0a69fd11896b2a268ebe4992fce0b2cda8ae4a781fa98cb8e6",
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-critical-log-left-roots.md": "ba31349e85730614a095e839b1cfc46b6dfa435da1a2d09ce7ffa62d9e432178",
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-square-root-transition.md": "deeec7f75c6de919056991c617dcdfafcdff9601e5c366aeccd43a4c427185b1",
-    "research/phase-eleven/gessel-lin-zeng/interior-deletion-left-half-interval.md": "b2ec4289e6e9c9d69f0936b670ca1a5022e4ee9425931557ff52838315d4b8af"
+    "research/phase-eleven/gessel-lin-zeng/interior-deletion-left-half-interval.md": "b2ec4289e6e9c9d69f0936b670ca1a5022e4ee9425931557ff52838315d4b8af",
+    "research/phase-eleven/gessel-lin-zeng/interior-deletion-global-time-waves.md": "78177f37b0d13383ae439fcb8751268406c4ac360e76aae8abccbf9e46d808a7"
   },
   "subsequent_scope": [
     {
@@ -267,6 +268,11 @@
       "base_commit": "c00b198811e26364babd88d70550178b08d0ee45",
       "decision": "以分别避开核极点和逆映射临界值的上下弧线延拓时间转移。",
       "proof_status": "负实 x 与实 r≥1 任意紧集的局部复邻域，尚未对所有标记次数取系数。"
+    },
+    {
+      "base_commit": "e1106bf207fa7ff18c8e96e66f8e87d4d689005f",
+      "decision": "推进到小删除比例、原点到任意固定负实端点的整段，给出实际根编号及紧区间同序根差。",
+      "proof_status": "整圆系数积分、相位一致导数、theta 带绝对编号。允许的比例依赖所选区间。"
     }
   ]
 }
