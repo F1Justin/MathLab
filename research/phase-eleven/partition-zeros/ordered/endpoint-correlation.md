@@ -15,6 +15,13 @@ in the [Gamma family](https://hexagonmath.org/2612.00306v1).
 Probabilities refer to the weights at \(\mathbf t=\mathbf1\), divided
 by \(F_n(\mathbf1)\).
 
+[ProgramComputer](https://github.com/ProgramComputer/open-math-research/issues/1#issuecomment-7205558087)
+proved positive covariance and the corresponding obstruction to stability
+for ordered block starts at \(0,j\) when \(n=2j\). Reversing the composition
+identifies these with the endpoints \(2j,j\) here. The ordered covariance
+below covers every admissible location and every length, and the stability
+classification allows every positive shape.
+
 **Theorem.** The endpoint polynomial is real stable exactly when
 \(n<2j\). For the ordered model \(\kappa=1\), every pair at the first
 possible separation has strictly positive covariance,

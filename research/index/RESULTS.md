@@ -7277,3 +7277,19 @@ GLZ 固定时间对角端点的连续变形 B_n 在所有阶均满次数且只�
 排除三叶星与缺边四圈，按缺边五点路逐个检验圆心路的相邻顺序。
 
 [原文](../phase-eleven/unit-distance/five-sites-contact-extremizers.md)
+
+### ML-GAMMA-THREE-UNIT-WINDOW
+
+阈值 \(j=3\)，每个 \(0<\kappa\le1\) 的全部 Gamma 行有简单负根，与后 1、2、3 行分别严格交错，后行最右根更靠右。常数行取空根约定。
+
+连续变形到圆棒多项式。保留负实奇点的径向积分，三步时用两行的线性组合抵消其主项。40 行以前用整数结式在参数区间上排除共同零点。
+
+[原文](../phase-eleven/partition-zeros/ordered/three-window.md) · [核验](../phase-eleven/partition-zeros/verification/three-window.log)
+
+### ML-GAMMA-THREE-INDEPENDENT-UNIT-TAIL
+
+令 \(U_3(z)=6(e^z-1-z-z^2/2)/z^3\)，任取独立 \(0<a,s\le1\)。从 \(n=40\) 起，\([w^n](1-w-sw^2/2-xw^3U_3(sw))^{-a}\) 有简单负根，与随后三行分别严格交错。
+
+三点除差将余因子写成正测度的指数积分。利用角度协方差、负实奇点消去和两个端点的系数估计，一致排除共同负根。
+
+[原文](../phase-eleven/partition-zeros/ordered/three-window.md) · [核验](../phase-eleven/partition-zeros/verification/three-bounds.log)

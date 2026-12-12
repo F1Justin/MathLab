@@ -5,6 +5,7 @@
 | 新结果 | 证据 |
 | --- | --- |
 | 阈值 \(j=2\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2 严格交错。 | [证明](ordered/two.md) · [精确复算](ordered/check_two.py) · [回执](verification/two.log) |
+| 阈值 \(j=3\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2、3 严格交错。40 行起允许指数与尾部尺度在单位区间内独立变化。 | [相邻行](ordered/three.md) · [全行距](ordered/three-window.md) · [结式](ordered/check_three.py) · [常数](ordered/check_three_bounds.py) · [结式回执](verification/three-window.log) · [常数回执](verification/three-bounds.log) |
 | 普通划分的第一弧最大点在每个圆周、每个正倾斜量下独占上半圆最大值，当且仅当 \(2\le j\le8\)。每个 \(j\ge9\) 都有显式失效弧和至少两次并列。 | [证明](ordinary/circle-split.md) · [有理界](ordinary/check_circle_split.py) · [回执](verification/circle.log) |
 | 大块终点的多元细化恰在 \(n<2j\) 时实稳定。有序点上，间距 \(j\) 的每对可行终点都严格正相关。内部极限的该相关性有唯一形状分界。 | [证明](ordered/endpoint-correlation.md) · [独立复算](ordered/check_endpoint_correlation.py) · [回执](verification/endpoint.log) |
 
@@ -30,6 +31,6 @@
 
 ## 复算
 
-使用 Python 3 标准库，在本目录运行各项链接的程序。MathLab 的研究任务通过 [Kanako 入口](../../phase-nine/run_on_kanako.py) 串行执行。每份回执给出主机、资源限制和退出状态。[独立审查](verification/review.md) · [SHA-256](verification/SHA256SUMS)
+在本目录使用 Python 3 运行各项链接的程序。阈值 3 的整数结式使用 python-flint 0.9.0，其余脚本只需标准库。MathLab 的研究任务通过 [Kanako 入口](../../phase-nine/run_on_kanako.py) 串行执行。每份回执给出主机、资源限制和退出状态。[独立审查](verification/review.md) · [SHA-256](verification/SHA256SUMS)
 
 当前缺口包括一般阈值的单位形状全行定理、普通划分全行距的统一代数证明、阈值九前缀的内核证书和碰撞边界的完整刻画。
