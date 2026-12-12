@@ -411,7 +411,9 @@
     "research/phase-eleven/unit-distance/five-triple-prefix.md": "180c336d3de8e25a2e517c812bed12ccf6651ac6857fcc6415f5d26ce9be367d",
     "research/phase-eleven/unit-distance/triple-prefix-extra.json.gz": "784b8d0b65a1e9b535a75753ac3e42c76d8dc0a8a4099c09015d0bb08aa76159",
     "research/phase-eleven/unit-distance/planar-five-point-closure.md": "103fb6f7eeceeed3f7a38ccfabd22258eac3c7f03c0448cc407d68866f8ce307",
-    "research/phase-eleven/unit-distance/six-point-low-centres.md": "6fd91213b7b8fd39e52bef8aa0df22e24b97a4a2832a29a0d13832ea518173c9"
+    "research/phase-eleven/unit-distance/six-point-low-centres.md": "6fd91213b7b8fd39e52bef8aa0df22e24b97a4a2832a29a0d13832ea518173c9",
+    "research/phase-eleven/unit-distance/six-two-centres.md": "c6e584868a79fce8345b79ad5d01a0a21b2349c269e13a06b68af70f4fd1d95e",
+    "research/phase-eleven/unit-distance/verify-six-two-centres.py": "7789f962c8d362967df8d3ca3ad2f25b1ef693fb285d0c40629443a71d6f62b7"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1154,6 +1156,11 @@
       "base_commit": "19c2c323a1c16e9f60fd9f34cd91a08be77434ed",
       "decision": "通过真实单位边和有限域筛选排除所有双低接触点。",
       "proof_status": "Kanako 剩余域枚举保留 246 个候选四元组，每个都有公共邻点同色的五染。"
+    },
+    {
+      "base_commit": "e16ee48f977b7a8201cd879e7f2ef418e211c1f1",
+      "decision": "有边与无边的圆周点组全部经过列表试色。",
+      "proof_status": "未知圆心以素位赋值证明可约化。真实构型全部落入枚举的上界集合。"
     }
   ]
 }
