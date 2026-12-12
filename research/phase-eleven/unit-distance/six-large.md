@@ -1,6 +1,6 @@
-# 六点新增图的四种大分量及八个底色缺口
+# 六点新增图有四点及以上的连通分量时总可五染
 
-设 \(H\) 为 [1693 点七边形底图](finite-seed-amalgams.md)，加入六个平面点，补齐旧点和新增点之间的全部单位边。若六个新增点的单位距离图连通，或其分量大小为 \(5+1\)、\(4+2\)，则整个图恰需五色。分量大小为 \(4+1+1\) 时，985 份底色在本次枚举范围中还留下八个位置组。
+设 \(H\) 为 [1693 点七边形底图](finite-seed-amalgams.md)，加入六个平面点并补齐全部单位边。若六个新增点的单位距离图有一个连通分量至少含四点，则整个图恰需五色。
 
 **证明。** 重合点或旧点已有[五点定理](planar-five-point-closure.md)。由[两接触点排除](six-local.md)，只需测试 \(M_3\) 内旧度至少三的 11,832 个位置，并要求总度至少五。这些位置之间共有 56,677 条单位边。按分量大小只需四类。
 
@@ -23,9 +23,17 @@
 | 4+2 | 1,871,169 | 0 |
 | 4+1+1 | 150,523,415 | 8 |
 
-连通组仅 3182 个需转完整递归。前三类均有五染。第四类未获底色见证的八组已按[位置编号](six-local.md#四点星及其余两点)记录在计数文件中。∎
+连通组仅 3182 个需转完整递归。前三类均有五染。第四类未获底色见证的八组已按[位置编号](six-local.md#四点星及其余两点)记录在计数文件中。
+
+## 八组位置的全图五染
+
+对每组单独重建 1699 点的诱导单位距离图。先用独立的标签递归确认 985 份底色均无法扩张。再尝试[固定四点档案](verification/five-fixed-prefix/artifacts.tar.xz)中的旧点配色及前面各组已解出的配色。仍有需要时，调用 CaDiCaL 3.0.0 给该组的全图重新五染。八组中有三次需调用求解器。
+
+最终八份[完整色号](verification/six-large-ordinary.json.gz)在旧点上给出七个不同的五染。实际单位边数介于 10,239 和 10,249 之间。验证时核实位置组与未覆盖清单完全相同，逐份检查 1699 个色号及每条单位边。所有八组均可五染。结合 \(H\) 自身的五色下界，定理得证。∎
 
 [清单重建](verify-six-local.py) · [枚举程序](verify-six-large.cpp) · [计数与八组位置](verification/six-large.json) · [原始回执](verification/six-large-initial-kanako.log)
+
+[八组复核](verify-six-extra.py) · [复核计数与摘要](verification/six-large-extra.json) · [补证回执](verification/six-large-extra-kanako.log)
 
 首次运行要求 985 份底色在四类上全部覆盖。计数文件写出后，八个底色缺口触发该断言，原始回执的退出码为 1。下方计数入口仅去掉末尾的 `--expect-closed`，保留全部四类及八组编号。枚举源码与原始回执逐字节一致。
 
@@ -35,4 +43,8 @@ work=$(mktemp -d)
 cd "$work"
 bash "$src/run-six-large.sh" "$src" /path/to/seed-input
 cmp "$src/verification/six-large.json" result.json
+python3 -B -u "$src/verify-six-extra.py" /path/to/seed-input --source "$src" \
+  --count result.json --witness "$src/verification/six-large-ordinary.json.gz" \
+  --report extra.json
+cmp "$src/verification/six-large-extra.json" extra.json
 ~~~

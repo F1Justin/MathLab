@@ -1,0 +1,16 @@
+kanako
+4721c2e901ced4015b494525ecf53d64d1d4d100eb55e3a66a35637270ecfe1a  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-extra.ld84W84w/research/phase-eleven/unit-distance/verify-six-extra.py
+784b8d0b65a1e9b535a75753ac3e42c76d8dc0a8a4099c09015d0bb08aa76159  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-extra.ld84W84w/research/phase-eleven/unit-distance/triple-prefix-extra.json.gz
+f23bff649a8c74f491d2fc753d390f3551df7df5b516b48c584abf7a87a52b12  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-extra.ld84W84w/research/phase-eleven/unit-distance/verification/six-large.json
+8535b72c6ab7008850184e98f78f041bd7059dfab203f3733dc1ffba68837959  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-extra.ld84W84w/research/phase-eleven/unit-distance/verification/five-fixed-prefix/artifacts.tar.xz
+guard_before not-found inactive
+kanako_before {"available": 11452002304, "swap_free": 765952, "memory_stall_10s": 0.0, "disk_free": 3078145286144}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Solve [0, 1, 2, 43, 127, 383]
+Solve [2, 30, 75, 92, 186, 919]
+Solve [11, 14, 27, 70, 92, 187]
+{"count_sha256": "f23bff649a8c74f491d2fc753d390f3551df7df5b516b48c584abf7a87a52b12", "distinct_old_colourings": 7, "edge_counts": {"10239": 2, "10240": 1, "10241": 1, "10245": 1, "10247": 1, "10249": 2}, "groups": 8, "models": 985, "witness_sha256": "f9e15d0662128bba082b88a8584102244e030eacb629998097b5fbb889d3b045"}
+peak_bytes 191102976
+guard_exit 0
+LoadState=not-found
+ActiveState=inactive

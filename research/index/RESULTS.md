@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 865 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 866 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7313,3 +7313,13 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 指定关联数余量将七点五圆压到两型，中点恒等式排除两型，其余参数由圆对和三圆计数与构造闭合。
 
 [原文](../phase-eleven/unit-distance/strict-majority-unit-circles.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-SIX-COMPONENT-FOUR-CLOSED
+
+固定 1693 点底图的任意六点平面扩张，若新增图有至少四点的连通分量，则整个扩张恰需五色。
+
+对 4+1+1 的余下八组提供完整配色，独立复核全部 1699 个顶点与每条单位边。
+
+[原文](../phase-eleven/unit-distance/six-large.md)
