@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1054 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1057 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -9041,3 +9041,29 @@ g 在一切正参数下的正根下确界等于全双格路径 U 的首根，乘
 用一阶算子传递根的单调性，二阶倒数和限制首根尺度，再用紧集收敛确定极限。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-sharp-pole-scales.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-THREE-MULTIPLES-SIXTY-FIVE
+
+任意互异奇模数覆盖至少有 65 个三倍模数，其中至少 59 个非纯三幂。缺 5 时两界为 141、134，无纯五幂时两界为 164、157。
+
+删去纯三幂后给两条活枝分别赋权，对第一层模数使用分支实际质量。按固定项数的最高费用是凸函数，在每个分段用两个端点控制。
+
+[原文](../phase-eleven/erdos-selfridge/three-two-branches.md)
+
+### ML-ES-THREE-MULTIPLES-SIXTY-FIVE-SHAPE
+
+若三倍模数恰有 65 个，模 3、5、9、15、27、81 均出现，有恰五个互不相交的纯三幂类，模 9、27 在同一个异于模 15 的三进首位。
+
+在五个纯三幂的情形，六个分段中只有最末一段允许总数为 65。缺前四幂之一会使可用质量回到更强的一行。
+
+[原文](../phase-eleven/erdos-selfridge/three-two-branches.md)
+
+### ML-ES-THREE-AFFINE-CONDITIONAL
+
+缺模数 15 的互异奇模数覆盖至少含 120 个三倍模数。缺 3 时至少 442 个，缺 3、5 时至少 868 个，没有纯三幂时至少 927 个。
+
+固定三进点，利用后缀上界对五进密度帽的仿射性吸收多层五幂投影，另给含 15 的一支赋权。
+
+[原文](../phase-eleven/erdos-selfridge/three-layer-affine.md)

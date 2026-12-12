@@ -1,0 +1,65 @@
+kanako_before {"available": 12696678400, "swap_free": 188416, "memory_stall_10s": 0.0, "disk_free": 3076272611328}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+f7167876e86787fa6fcb96835cdf13c21350a97efa9e66f39021edf381619d4b  verify_three_layers.py
+4bb687a5926a95882ae73a99a1128154d2b018602fd6e7c234c49f31130c2c96  verify_five_discount.py
+ef961c7e7b6e9d3ef94ad65b1212679ad67b5471178d91c39c7802215be4fabe  verify_mixed_fifteen.py
+dceb076eb263187ff29cc7307cd42273c41fba26e5fe4605d8fa259a7dbc6eea  verify_smooth_support.py
+ffe03c8b966a12b42279e654121f79a7b7e485de9a7cd97de26b9ec5d864102b  verify_modulus_window.py
+f53d292c550c6f53c30ecdef04dc4ae7c1a7751f6c537b42024a7cb697242194  verification/full_suffix_moments.txt
+intercept upper in 1e-12 960965613571
+caps 4/3 20/11 reserve lower in 1e-12 774434781733 706605388338
+first 1 15 True total by pure count [927, 166, 81, 64, 60, 59, 59, 60, 61, 62, 63]
+nonpure minimum 53 minimum gap 67761404
+r 5 edge 1911955698 excess upper 1037691136 forced powers [1, 2, 3, 4, 5] outside 15 branch [1, 2, 3, 4]
+total 59 pure 5 tilt /100 76 gap 874264563 forced other than 15 32 [21, 33, 39, 45, 51, 63, 75, 99, 105, 117]
+r 6 edge 1963861708 excess upper 188060242 forced powers [1, 2, 3, 4, 5, 6] outside 15 branch [1, 2, 3, 4, 5, 6]
+total 59 pure 6 tilt /100 76 gap 1775801467 forced other than 15 48 [21, 33, 39, 45, 51, 63, 75, 99, 105, 117]
+first 1 15 False total by pure count [1459, 325, 165, 131, 122, 120, 120, 120, 121, 122, 123]
+nonpure minimum 113 minimum gap 20640901
+total 120 pure 5 tilt /100 0 gap 376263473 forced other than 15 69 [21, 33, 39, 45, 51, 57, 63, 69, 75, 99]
+total 120 pure 6 tilt /100 0 gap 322306010 forced other than 15 64 [21, 33, 39, 45, 51, 57, 63, 75, 99, 105]
+total 120 pure 7 tilt /100 0 gap 978314828 forced other than 15 108 [21, 33, 39, 45, 51, 57, 63, 69, 75, 99]
+first 2 15 True total by pure count [927, 571, 480, 452, 444, 442, 442, 443, 444, 445, 446]
+nonpure minimum 436 minimum gap 1638836
+total 442 pure 5 tilt /100 74 gap 224484648 forced other than 15 261 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+total 442 pure 6 tilt /100 74 gap 225667476 forced other than 15 261 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+first 2 15 False total by pure count [1459, 927, 792, 752, 740, 736, 736, 736, 737, 738, 739]
+nonpure minimum 729 minimum gap 34394705
+total 736 pure 5 tilt /100 0 gap 172682477 forced other than 15 523 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+total 736 pure 6 tilt /100 0 gap 60067421 forced other than 15 332 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+total 736 pure 7 tilt /100 0 gap 184021589 forced other than 15 554 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+caps 20/19 4/3 reserve lower in 1e-12 813704430541 774434781733
+first 1 15 True total by pure count [1816, 369, 181, 141, 131, 128, 128, 129, 129, 130, 131]
+nonpure minimum 121 minimum gap 38309452
+total 128 pure 5 tilt /100 95 gap 605487210 forced other than 15 90 [21, 33, 39, 45, 51, 57, 63, 69, 75, 99]
+total 128 pure 6 tilt /100 95 gap 410373663 forced other than 15 74 [21, 33, 39, 45, 51, 57, 63, 69, 75, 99]
+first 1 15 False total by pure count [2535, 565, 302, 236, 218, 213, 212, 212, 213, 214, 215]
+nonpure minimum 205 minimum gap 40021233
+total 212 pure 6 tilt /100 0 gap 323357339 forced other than 15 138 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+total 212 pure 7 tilt /100 0 gap 515801433 forced other than 15 178 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+first 2 15 True total by pure count [1816, 1116, 941, 890, 874, 869, 868, 869, 870, 871, 872]
+nonpure minimum 862 minimum gap 3486521
+total 868 pure 6 tilt /100 86 gap 189518627 forced other than 15 804 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+first 2 15 False total by pure count [2535, 1610, 1370, 1298, 1275, 1268, 1267, 1267, 1268, 1269, 1269]
+nonpure minimum 1259 minimum gap 639970
+total 1267 pure 6 tilt /100 0 gap 36715794 forced other than 15 646 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+total 1267 pure 7 tilt /100 0 gap 55760594 forced other than 15 704 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+caps 1 5/4 reserve lower in 1e-12 821067489692 786092958723
+first 1 15 True total by pure count [2057, 426, 213, 166, 153, 150, 149, 150, 151, 152, 153]
+nonpure minimum 143 minimum gap 92892421
+total 149 pure 6 tilt /100 99 gap 798718116 forced other than 15 139 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+first 1 15 False total by pure count [2808, 624, 337, 265, 244, 238, 237, 237, 238, 239, 240]
+nonpure minimum 230 minimum gap 38355752
+total 237 pure 6 tilt /100 0 gap 243004974 forced other than 15 144 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+total 237 pure 7 tilt /100 0 gap 360394529 forced other than 15 171 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+first 2 15 True total by pure count [2057, 1272, 1074, 1014, 996, 991, 990, 990, 991, 992, 993]
+nonpure minimum 983 minimum gap 9315676
+total 990 pure 6 tilt /100 89 gap 27327086 forced other than 15 450 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+total 990 pure 7 tilt /100 89 gap 80143129 forced other than 15 585 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+first 2 15 False total by pure count [2808, 1786, 1519, 1439, 1414, 1406, 1404, 1404, 1405, 1406, 1407]
+nonpure minimum 1397 minimum gap 21755630
+total 1404 pure 6 tilt /100 0 gap 79612247 forced other than 15 943 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+total 1404 pure 7 tilt /100 0 gap 84327455 forced other than 15 974 [21, 33, 39, 45, 51, 57, 63, 69, 75, 87]
+checked_exit=0
+peak_bytes 146411520

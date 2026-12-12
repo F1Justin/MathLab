@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "e7566f5f8deb419ed272544391bc5c0f58cff6d742cc7c98212750596a0902fb",
+    "research/phase-eleven/erdos-selfridge/README.md": "8932928d8126a8e3c7489d58738582410123172135f476469a625964fae65e28",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -241,7 +241,13 @@
     "research/phase-eleven/erdos-selfridge/verification/odd-cover-rebate-density.log": "46d514f9c86f5ea02d7e48e88b0ac06eb90aba65cc52862add719bc34a4606e5",
     "research/phase-eleven/erdos-selfridge/five-layer-discount.md": "701e911d55b5e33dee9f438ad34b89502f61cea02cdbd5a98100758998010bc9",
     "research/phase-eleven/erdos-selfridge/verify_five_discount.py": "4bb687a5926a95882ae73a99a1128154d2b018602fd6e7c234c49f31130c2c96",
-    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-discount.log": "89cc493c36ba8af3b028b7810b9e8ee7218191beda22c7e8e938bc7dbdedd0fd"
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-discount.log": "89cc493c36ba8af3b028b7810b9e8ee7218191beda22c7e8e938bc7dbdedd0fd",
+    "research/phase-eleven/erdos-selfridge/three-two-branches.md": "7cc62f4ec9056b5b2e692185d580e0c8b459b00b68e0fc94b86536934d7e47c3",
+    "research/phase-eleven/erdos-selfridge/three-layer-affine.md": "f26b2db2af04a336d8c3920310895a68fb894938d6a0de9a46e1d2fd7c11f5ff",
+    "research/phase-eleven/erdos-selfridge/verify_three_layers.py": "f7167876e86787fa6fcb96835cdf13c21350a97efa9e66f39021edf381619d4b",
+    "research/phase-eleven/erdos-selfridge/verify_three_branches.py": "250f7c472c33b9ed6d3af7da6ea5676b34d376d4c32b718e9d211a0a81cb326f",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-three-layers.log": "b3130d63887ba753cb15cf3a2df84731d995d08158a7f9685ea08c6ff5d5e879",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-three-branches.log": "33c1dd6eb777b76c8995f8ba9281df45aa9a510619919bea02a9a22bbdbaf3ab"
   },
   "subsequent_scope": [
     {
@@ -779,6 +785,11 @@
       "base_commit": "bb75865235553231d81a75006c26101c92ce18dc",
       "decision": "在所列缺失条件下成立，不限制周期或模数大小。尚未排除所有奇数互异覆盖。",
       "proof_status": "对固定五进路径按素数阶段及五进深度计费，用两条割线分摊，按全帽传递。Kanako 以已提交的依赖和既有后缀表作整数复算。"
+    },
+    {
+      "base_commit": "7653bc7b597298593c73a43255dc0e91227c287d",
+      "decision": "任意有限奇数互异覆盖的必要条件，无周期和素因子数限制。未证明不存在覆盖。",
+      "proof_status": "交换三进和五进角色后使用仿射费用与逐分支凸性。Kanako 对提交版本的依赖、后缀表及全部区间端点作整数复算。"
     }
   ]
 }
