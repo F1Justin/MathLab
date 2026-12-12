@@ -67,3 +67,5 @@
 借助反向 Gegenbauer 权的精确方差，倒数第二行高度的外端真节点带扩大为 \(\sqrt{1-x^2}\le m/(8N)\)。它适用于所有合法 \(m\)，从 \(m=31\) 起保证首节点。 [八分之一外端带](schubert/penultimate-outer-node-refinement.md)
 
 [倒数第二行六分之一选列](schubert/penultimate-sixth-selection.md)在所有秩证明，固定至少 \(\lceil(n-2)/6\rceil\) 个高度 \(n-2\) 的列时，剥离后的 gamma 严格交错空板。与至多十列的定理合并，两种最高列高在 \(n\le68\) 时可任意混排，且可赋任意非负的选列集权。
+
+固定倒数第二行选列数 \(m\) 时，节点归一值在离端点的区域有显式主项 \(m(3+x^2)/4\)，误差控制到端点距离为秩平方倒数的尺度。结合 Bessel 矩，任意固定上限内的倒数第二行列与不限量满高列在充分大秩下可按选列集加权混排。[统一节点估计](schubert/penultimate-fixed-selection-eventual.md)

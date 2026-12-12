@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 798 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 799 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6683,3 +6683,13 @@ exact-root-position-replay-and-private-point-deletion
 [原文](../phase-eleven/erdos-selfridge/no45-eight-group-deep-seven-position.md)
 
 ## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-PENULTIMATE-FIXED-SELECTION-EVENTUAL
+
+对任意固定 m≥1，N=n−2，正空板节点上 z=N²(1−x²)≥1 时，归一值 B/N^(m−1)=m(3+x²)/4+O_m(1/N+1/√z)。充分大秩下至多 m 个倒数第二行高列可与任意多个满高列按任意非负选列集权混排，且 Z 有 n 个简单负根。
+
+Jacobi 导数的逐阶界、两项精确转移和 Bessel 节点矩严格正性。
+
+[原文](../phase-eleven/full-height-columns/schubert/penultimate-fixed-selection-eventual.md)

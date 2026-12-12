@@ -380,6 +380,11 @@
       "claim": "All-rank strict stripped gamma interlacing for prescribed penultimate-height selections of size at least ceil((n-2)/6). All ranks up to n=68 allow arbitrary widths and nonnegative subset weights for the two highest heights.",
       "verification": "700,536 exact positive Bernstein coefficients, signed row tails for 56 <= N < 200 and an explicit infinite geometric tail bound.",
       "status": "proved"
+    },
+    {
+      "base_commit": "b3bc7dd0aabd6049c7a80168bc0b849f285810d2",
+      "decision": "给出固定 m 的归一主项和误差，重证已知的固定近满列正号，允许满高列数任意增长。",
+      "proof_status": "Jacobi 方程逐阶估计与紧区间 Bessel 矩证明。秩阈值依赖 m。"
     }
   ]
 }
