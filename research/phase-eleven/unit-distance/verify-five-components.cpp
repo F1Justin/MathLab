@@ -187,7 +187,8 @@ struct Scan {
     // prefix. Once a bit has succeeded it need not search other labels.
     template<bool Any>
     Word extend(int k, int d, int w, Word remaining, Group &label) const {
-        int v = chosen[d];
+        assert(0 <= d && d < k && k <= 5 && 0 <= w && w < words);
+        int v = chosen.at(d);
         unsigned colours = 31;
         for (int a = 0; a < d; ++a) if (closed[v][chosen[a]]) colours &= ~(1u << label[a]);
         Word found = 0;
@@ -196,7 +197,7 @@ struct Scan {
             colours &= colours-1;
             Word test = remaining & palette[v][c][w];
             if (!test) continue;
-            label[d] = c;
+            label.at(d) = c;
             Word success = d+1 == k ? test : extend<Any>(k, d+1, w, test, label);
             if (Any && success) return success;
             found |= success;
@@ -394,6 +395,7 @@ struct Scan {
             if (k == 4) four();
         }
         if (k == 4 && mode == "split") return;
+        assert(1 <= k && k <= 4);
         int last = chosen[k-1];
         size_t old_end = frontier.size();
         for (int x : near[last]) if (x > chosen[0] && !marked[x]) {

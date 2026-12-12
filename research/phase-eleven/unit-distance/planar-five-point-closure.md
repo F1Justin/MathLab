@@ -51,16 +51,19 @@
 
 由此，从这个固定底图构造非五染扩张至少需要六个新增点。若恰加六点，按[域外点下界](field-escape-degree-bound.md)，六个新增点必全在 \(\mathbb Q(e^{i\pi/21})\) 内。若有域外点，所有域内点先由本定理五染，再补至多六个域外点即可。
 
-[几何及名单重建](verify-five-components.py) · [分量核验](verify-five-components.cpp) · [原底色计数](verification/five-components/initial.json) · [Kanako 原始回执](verification/five-components/initial-kanako.log.gz)
+[几何及名单重建](verify-five-components.py) · [分量核验](verify-five-components.cpp) · [原底色计数](verification/five-components/initial.json) · [增补后计数](verification/five-components/final.json) · [Kanako 双轮回执](verification/five-components/kanako.log)
 
 ## 复算
 
-使用 Python 标准库、C++17 和[三份固定种子坐标](finite-seed-amalgams.md#复算)。先前独立五点与低接触的证明有各自的复算入口。下列命令从本目录运行，核对含边五点的原底色库。原始日志含编译器对递归内联的数组边界警告。递归参数满足 \(0\le d<k\le5\)，初始 \(d=0\)，到 \(d+1=k\) 时直接返回当前标签的成功位，因此递归中只访问下标零至四。
+使用 Python 标准库、C++17 和[三份固定种子坐标](finite-seed-amalgams.md#复算)。先前独立五点与低接触的证明有各自的复算入口。下列命令从本目录运行，先用原 984 份底色，再用增补后的 985 份底色，分别核对所有含边五点组。两轮的几何摘要和各分量枚举数相同，唯一缺口在第二轮消失。
+
+[首次运行](verification/five-components/initial-kanako.log.gz)时，编译器对递归内联给出数组边界警告。现版显式检查递归深度 \(0\le d<k\le5\)，并用带下标检查的访问方式。两轮复算在 `-Wall -Wextra -Werror` 下通过编译，第一轮的计数文件与首次运行逐字节一致。
 
 ~~~sh
 src=$PWD
 work=$(mktemp -d)
 cd "$work"
-bash "$src/run-five-components.sh" "$src" /path/to/seed-input --mode both
-cmp "$src/verification/five-components/initial.json" component-result.json
+bash "$src/run-five-components.sh" "$src" /path/to/seed-input
+cmp "$src/verification/five-components/initial.json" initial.json
+cmp "$src/verification/five-components/final.json" final.json
 ~~~

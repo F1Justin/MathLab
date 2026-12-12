@@ -1,0 +1,35 @@
+kanako
+784b8d0b65a1e9b535a75753ac3e42c76d8dc0a8a4099c09015d0bb08aa76159  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-components-replay.UFOcO3z5/research/phase-eleven/unit-distance/triple-prefix-extra.json.gz
+454b92119fb0b565a906963fc4f1ee6de4aeee61090c1c8536230194fb7a8a5e  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-components-replay.UFOcO3z5/research/phase-eleven/unit-distance/verify-five-triple-prefix.py
+dbdecc31d963e426ac6c7fcd6027618df6e0f07a9c875219664a15aadbb675ac  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-components-replay.UFOcO3z5/research/phase-eleven/unit-distance/run-five-components.sh
+c5c446d2149337bae54c83f107e2f5dd9a96c44dcc27c60592108a6b29c96873  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-components-replay.UFOcO3z5/research/phase-eleven/unit-distance/verify-five-components.py
+de94a385c42512885f5eafea93c1827db47c42cd0868e25ed7b4e40ee03cc3b3  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-components-replay.UFOcO3z5/research/phase-eleven/unit-distance/verify-five-components.cpp
+guard_before not-found inactive
+kanako_before {"available": 12127666176, "swap_free": 8192, "memory_stall_10s": 0.0, "disk_free": 3077682769920}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+pair index missing 0 elapsed_seconds 0.269833
+2+1+1+1 missing 1 elapsed_seconds 3.41045
+2+2+1 missing 1 elapsed_seconds 3.80142
+through root 199 missing 1 elapsed_seconds 4.45202
+through root 999 missing 1 elapsed_seconds 5.58093
+through root 1999 missing 1 elapsed_seconds 6.14539
+through root 2999 missing 1 elapsed_seconds 6.35981
+through root 3999 missing 1 elapsed_seconds 6.42055
+through root 4999 missing 1 elapsed_seconds 6.4461
+complete missing 1 elapsed_seconds 6.44988
+{"component_tests": {"2111": {"branch_last": 891419021, "candidate_checks": 100335124, "missing": 1}, "221": {"branch_last": 0, "candidate_checks": 8603480, "missing": 0}, "311": {"branch_last": 30667660, "candidate_checks": 3584763, "missing": 0}, "32": {"branch_last": 0, "candidate_checks": 51536, "missing": 0}, "41": {"branch_last": 0, "candidate_checks": 18789, "missing": 0}, "5": {"branch_last": 0, "candidate_checks": 0, "missing": 0}}, "connected_sizes": [5426, 18432, 131812, 1283533, 14793425], "edges": 18432, "five_after_fast_path": 19, "four_after_fast_path": 11491, "geometry_sha256": "34aaf095ad7eddb01e0b93318720b38d91bac65771537ea120dff1d43f4fd7e2", "instance_sha256": "5e4ec971211fed7177218839ba4492f8a390cf64ab77bff95b64ee1a12b1d20c", "missing_count": 1, "mode": "both", "models": 984, "pair_pairs": 168743864, "sites": 5426}
+pair index missing 0 elapsed_seconds 0.263443
+2+1+1+1 missing 0 elapsed_seconds 3.18014
+2+2+1 missing 0 elapsed_seconds 3.60652
+through root 199 missing 0 elapsed_seconds 4.23677
+through root 999 missing 0 elapsed_seconds 5.35054
+through root 1999 missing 0 elapsed_seconds 5.95803
+through root 2999 missing 0 elapsed_seconds 6.17659
+through root 3999 missing 0 elapsed_seconds 6.23137
+through root 4999 missing 0 elapsed_seconds 6.25948
+complete missing 0 elapsed_seconds 6.26346
+{"component_tests": {"2111": {"branch_last": 891419021, "candidate_checks": 100335124, "missing": 0}, "221": {"branch_last": 0, "candidate_checks": 8603480, "missing": 0}, "311": {"branch_last": 30667660, "candidate_checks": 3584763, "missing": 0}, "32": {"branch_last": 0, "candidate_checks": 51536, "missing": 0}, "41": {"branch_last": 0, "candidate_checks": 18789, "missing": 0}, "5": {"branch_last": 0, "candidate_checks": 0, "missing": 0}}, "connected_sizes": [5426, 18432, 131812, 1283533, 14793425], "edges": 18432, "five_after_fast_path": 19, "four_after_fast_path": 11491, "geometry_sha256": "34aaf095ad7eddb01e0b93318720b38d91bac65771537ea120dff1d43f4fd7e2", "instance_sha256": "459b248187403649fd3025fee487878f32dea14fa66865f9b1d7525e145d0b4d", "missing_count": 0, "mode": "both", "models": 985, "pair_pairs": 168743864, "sites": 5426}
+peak_bytes 264925184
+guard_exit 0
+LoadState=not-found
+ActiveState=inactive
