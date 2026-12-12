@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "6b873fa3426af54abd7267b29b99f645dc70a0a28d31005fff8f65d98e2bd4a7",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "59a291d6765a53a1503166e127571fb892e12ba636669fdfbb2ade51495e3563",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -343,6 +343,11 @@
       "base_commit": "4e66729e97e01e4c4ee90621532f980798f8be25",
       "decision": "正标记的全阶实根性可经齐次双曲性推出所有原列的实根性。",
       "proof_status": "两步节点充分条件及一般交错对的精确反例，未证节点条件总成立。"
+    },
+    {
+      "base_commit": "eb4428936d65e1dfe681f90def8e6eee7190691e",
+      "decision": "对角多项式可按二元序列细化，联合稳定性仍待证明。",
+      "proof_status": "逐步选择幂指数的交错及路径展开。"
     }
   ]
 }

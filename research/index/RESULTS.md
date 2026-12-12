@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 857 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 858 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7237,3 +7237,13 @@ GLZ 固定时间对角端点的连续变形 B_n 在所有阶均满次数且只�
 距离二图中三尖端给三角形，两尖端给孤立边。反射排除同一孤立边的重复候选。
 
 [原文](../phase-eleven/unit-distance/seven-point-circumcentre-count.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-DIAGONAL-BINARY-PATHS
+
+固定时间等权 GLZ 多项式有二元序列和独立集的正权展开。固定每个二元序列后，独立集计数多项式有满次数个简单负根。
+
+把对角阈值定理的幂指数独立化，按使用二次幂导数的位置展开。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-binary-paths.md)
