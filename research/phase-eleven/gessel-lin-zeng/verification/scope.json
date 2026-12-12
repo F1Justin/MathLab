@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "7049997ac121154ad2d57c1074b0ded721ca41e32dc9a7e2aa6029f02d5b368e",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "ea8112673d359a0b3f267708b24417a7d1a69caa9311b5b9887e8b3151659bd9",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -105,7 +105,8 @@
     "research/phase-eleven/gessel-lin-zeng/diagonal-third-mixed.md": "6a41923dbbcb8bab44d8ea06f8785dbd01d8e081e5887443ccd082445c8a43b8",
     "research/phase-eleven/gessel-lin-zeng/check_third_mixed.py": "d777e4d9566e4b84629e0c89ecf77c7b31e089f2370a2051e2176a60041d1d98",
     "research/phase-eleven/gessel-lin-zeng/verification/third-mixed-kanako.log": "10a8fb06fef39916e44f89394f7a1474b9ee700e1a63c194c0f7440963992363",
-    "research/phase-eleven/gessel-lin-zeng/row-moment-obstruction.md": "96b1ab221a4a450a5fa51c4f8a8b80d85403a4cf9bfcc6301b676e94fab33823"
+    "research/phase-eleven/gessel-lin-zeng/row-moment-obstruction.md": "96b1ab221a4a450a5fa51c4f8a8b80d85403a4cf9bfcc6301b676e94fab33823",
+    "research/phase-eleven/gessel-lin-zeng/row-positive-sharp-transfer.md": "63617f6991f24c317699295b2ba165820c55a3774423339532f711be5512124a"
   },
   "subsequent_scope": [
     {
@@ -426,6 +427,11 @@
       "base_commit": "635ea7805f64620923662c620ec1ef39cfe4f834",
       "decision": "全秩矩表示及一致渐近证明。原猜想需要负实区间内的交错。",
       "proof_status": "核对指数混合、行列式积分、插入判据和双字母项的一阶修正。"
+    },
+    {
+      "base_commit": "4ca6207adc47cf7847191cf0f56540d2aecd969a",
+      "decision": "全指标、全正半轴的渐近锐界。负根区间的行间交错仍待证明。",
+      "proof_status": "将比值化为正矩的商，按主导整数的三种尺度证明集中，核对两个最小整数共存时的一阶正余量。"
     }
   ]
 }

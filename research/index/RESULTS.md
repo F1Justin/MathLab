@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1010 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1012 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8597,3 +8597,21 @@ Q(√33,√−3)、Q(√5,√−3) 的有限构型各有等距相容真五染分
 逐块按交叠的条件概率取样。相容性保证每一步只用正概率事件。
 
 [原文](../phase-eleven/unit-distance/two-field-colour-law.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-ADJACENT-POSITIVE-SHARP-RATIO
+
+对所有充分大 k、1≤m≤k 及 y>0，P_{m−1}Q_{m+1}/(P_m Q_m)<9/8，常数最佳。趋于等号等价于 m→∞ 且 2^(k+m)x/(1/2+m/(4k))→1。
+
+以 T/S 矩与随机整数 N 表示比值。分布集中的三段之外只剩相邻两整数，最大比值只能来自 1 和 2。二字母项的首阶修正给出严格界。
+
+[原文](../phase-eleven/gessel-lin-zeng/row-positive-sharp-transfer.md)
+
+### ML-GLZ-INSERTION-COMMON-DERIVATIVE
+
+在当前列严格交错且 K_α 全实轴非负时，对四个多项式施加任意同一实系数一阶微分算子，带 α>0 的相邻行列式仍非负。
+
+按简单极点与无穷远的主部估计复平方因子的导数，再配方得到非负性。
+
+[原文](../phase-eleven/gessel-lin-zeng/row-positive-sharp-transfer.md)
