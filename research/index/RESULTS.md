@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 963 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 965 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8189,3 +8189,21 @@ n≥7 时，实数 q≠1 有 g_{n,2}g_{n,4}<(3/4)g_{n,3}²，q=1 取等，常数
 新表平均给七对严格余量，交换第零行迫使另外两对也取零权。其余权由原表循环证书唯一确定。
 
 [原文](../phase-eleven/unit-distance/diameter-all-pairs-minimax.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-REAL-ODD-SEGMENT-DUAL-NORM
+
+设 d>1/2，ρ 为转角且 ρ+ρ⁻¹=2−1/d²。奇数段表存在当且仅当 d² 与 d²/(4d²−1) 至少一个是 Z[ρ²,ρ⁻²] 中的复范数。若 ρ 阶为 h，则恰当 4 不整除 h 时可行。
+
+用商环约束轨迹，逆元情形由整个旋转环降至偶幂子环。由奇圈实现两种可行转角并以共轭排除其余。
+
+[原文](../phase-eleven/unit-distance/real-distance-odd-segments.md)
+
+### ML-UNIT-DISTANCE-RATIONAL-ANGLE-SHARP-ODD-CYCLE
+
+h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对该长度上的最优归一权唯一为等权，任意至少三种可用颜色下最小最大同色率为 (q−1)/(2q)。q 为素数时这也是最短的奇数段表。
+
+奇圈的三染经循环平移得到平均值及等号限制，方向指数跨度与素阶最小多项式排除短表。
+
+[原文](../phase-eleven/unit-distance/real-distance-odd-segments.md)
