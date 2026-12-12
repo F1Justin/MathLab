@@ -1,0 +1,11 @@
+kanako_before {"available": 12653826048, "swap_free": 57344, "memory_stall_10s": 0.0, "disk_free": 3076307644416}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+252746a723fe80b7470cd2ae343e72f4712c943f35233bc173c2e8e9a0942cab  check_three_marks.py
+239d89a3b8f6772c704fa38b3a1de1b0e0a2d3eeab2b8015b599ef5050c6ec5c  check_initial_marks.py
+3e65e90ae8409bb0cc1485b425540d426c98ce13000256ea470f876b4a8363ac  check_all_rank_rows.py
+44bcab3c124cf708ad71504db3dda90ca28ffd5dc6b2bcdbe3b1c56f5b592ec2  check_forced_prefix.py
+Outer zero, energy constants, short averages and long tails verified.
+Ranks 4..223, all positive nodes, marks 13 and 123, all initial signs and 3585450 strict prefix signs.
+checked_exit=0
+peak_bytes 14090240

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1031 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1038 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8885,3 +8885,13 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 在共同折点圆上保留位移乘子，统一控制变化行距和差商退化。
 
 [原文](../phase-eleven/partition-zeros/ordinary/ordinary-margin-airy.md) · [核验](../phase-eleven/partition-zeros/verification/margin-terms.log)
+
+## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-THREE-SHORT-HEIGHTS-AND-ONE-FREE
+
+任意秩下，列高为一、二、三的列数任意，再加至多一根任意高度列，每个可行选列集独立给非负权且空集权一。末列行权可非负不增，变换后由低一秩空板严格交错，Z 只有简单负根。
+
+分别证明时刻 13 与 123 的任意前缀在低一秩节点上的严格符号。半圆积分的两项相消给短前缀界，第三时刻的尾和可由完整卷积控制。其余组通过首步分解传递。
+
+[原文](../phase-eleven/full-height-columns/schubert/three-short-heights-and-one-free.md)
