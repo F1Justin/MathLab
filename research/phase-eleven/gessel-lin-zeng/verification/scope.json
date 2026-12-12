@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "29f3f6406b7d303a327b960382a2ed9c5701db8af4e533a538dbb0dac327e06e",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "78ce725ab570260ec1f29a63199c37cf3c6a38a6649b3c16bac383a6ab4a18b1",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -75,7 +75,9 @@
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-global-time-waves.md": "78177f37b0d13383ae439fcb8751268406c4ac360e76aae8abccbf9e46d808a7",
     "research/phase-eleven/gessel-lin-zeng/small-proportion-right-half-line.md": "a644587d8df67dfb651a303fcca6aee4479fda4aa036d73b5164284240f118f8",
     "research/phase-eleven/gessel-lin-zeng/logarithmic-deletions-full-interlacing.md": "3f4a2f626e27aad7d2c250ced3a13237692dc29527bb0cba4d96bd01488f4597",
-    "research/phase-eleven/gessel-lin-zeng/retained-sphere-right-half-line.md": "ec431876b844b5ee71aac11472fc11b661d9ce39e283bfe71d115cf516b37c3e"
+    "research/phase-eleven/gessel-lin-zeng/retained-sphere-right-half-line.md": "ec431876b844b5ee71aac11472fc11b661d9ce39e283bfe71d115cf516b37c3e",
+    "research/phase-eleven/gessel-lin-zeng/interior-unified-saddle.md": "1b80ec4acd1150a039a8ddd18d7dc66632d2084cec89e1a216747b113d0de8a2",
+    "research/phase-eleven/gessel-lin-zeng/interior-imaginary-axis.md": "d6dad0bb12c4148ffa8e3411310455721bb7647f5a42bcc0977479c4a467bbec"
   },
   "subsequent_scope": [
     {
@@ -306,6 +308,11 @@
       "base_commit": "a9d7a6832846b47f1a27e11a2ccb0774621c9e99",
       "decision": "用固定时间的实根定理提供虚轴边界估计。",
       "proof_status": "所有非负 ξ 的 Pick 比及增长率上界。原等权列是从这些多项式中另取的系数。"
+    },
+    {
+      "base_commit": "0ff808d45933b433c680a9e4764735f5c5037f0a",
+      "decision": "以纯虚标记的全局增长界控制反向波，再用调和测度和三圆定理延拓单波。",
+      "proof_status": "第一象限内的时间系数定理。坐标轴只使用指数上界。"
     }
   ]
 }
