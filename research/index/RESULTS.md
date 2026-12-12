@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1081 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1082 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -9281,3 +9281,13 @@ F 含 √3、√11 且有剩余域为 F11 的离散赋值，F(i) 外部点诱导
 对轴的二次扩张分别检查赋值延伸与双共轭像。整弦充分时每个剩余图五染都能补回，否则域内陪集独立随机五染使单轴失败概率至多 4/5⁷，最后取并界。
 
 [原文](../phase-eleven/unit-distance/moser-residue-bound.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-MOSER-CONGRUENCE-ESCAPE
+
+在指定的数域并及其二次扩张内，对任意正整数 h 有一个有限连通可五染单位距离图，其每种真五染都使至少一对预先指定且 v₁₁(p−P)>h 的域内点异色。每个指定点对由三条域内单位边相连。
+
+用有限同色组合线挑出七点，为每条线与两个颜色基准分别配置一条域外轴，十一进和实绝对值下同时选参数，保证两域内接点分别逼近目标。
+
+[原文](../phase-eleven/unit-distance/moser-congruence-escape.md)

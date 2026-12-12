@@ -462,7 +462,8 @@
     "research/phase-eleven/unit-distance/sqrt-three-unequal-branches.md": "c16ad5df9108d5e73eb0963f319542c227e7ca7d07ea5d68cf3eee7259337e56",
     "research/phase-eleven/unit-distance/moser-residue-bound.md": "7c383a12f26b0b8fe8ae2cb930ea668258048c201c8d1c9fa216cde650d1f9d0",
     "research/phase-eleven/unit-distance/verify-moser-residue-bound.py": "d7fa5fd115f860ba0622e2b75713e13d3b99ccbecb467e72959ecce34ee8bad4",
-    "research/phase-eleven/unit-distance/verification/moser-residue-bound-kanako.log": "eebbe0062082406cd89cfde88c604ea5b6c109e9a79b25c3320f2dcd7db3a4bb"
+    "research/phase-eleven/unit-distance/verification/moser-residue-bound-kanako.log": "eebbe0062082406cd89cfde88c604ea5b6c109e9a79b25c3320f2dcd7db3a4bb",
+    "research/phase-eleven/unit-distance/moser-congruence-escape.md": "368e2e620226162027ce343136a442493778af9f8791f35ca622dcd2558082c8"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1375,6 +1376,11 @@
       "base_commit": "a309041ae9b49cb54508b630567c7a74935c4c32",
       "decision": "限于所述实坐标域及不同轴之间没有单位边的扩张。需要破坏全部剩余图着色的构造至少要有 19532 条例外轴。",
       "proof_status": "二次扩张的局部分类与有限域逐点计数。Kanako 复算整弦的两种幸存参数和双陪集的六组计数。"
+    },
+    {
+      "base_commit": "63469ff2f7d732d489e7ca7f984de24d03daa79e",
+      "decision": "对每个指定深度都有一个有限反例，排除所有该深度的剩余类着色延拓。构造本身可五染，六色图仍开放。",
+      "proof_status": "解析证明。给出有限组合线递归、两种赋值下的同时逼近、精确接点和连通路径。"
     }
   ]
 }
