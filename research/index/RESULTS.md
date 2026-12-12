@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 969 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 970 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8243,3 +8243,13 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 对点线取不同投影权，结合未选点线分摊与开邻域并集界。以 Higman 界和谱整除缩小参数范围，剩余小参数用严格整数比较。
 
 [原文](../phase-eleven/vizing/generalized-quadrangle-unequal.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-COMPLETE-MULTIPARTITE-SUBDIVISION
+
+至少三部或两部均至少有两个点的完全多部图有 n 个原顶点，其一次细分图 F 满足 γ(F)=n−1，对任意 H 有非负列权乘积结论及 γ(F□H)≥(n−1)γ(H)+b(H)。特别包括全部薄广义四边形的关联图。
+
+只对原顶点分配行权，计入每条已选细分边的重复端点，星形的缺额由不等行权补足。
+
+[原文](../phase-eleven/vizing/complete-multipartite-subdivision.md)

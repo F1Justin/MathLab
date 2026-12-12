@@ -43,3 +43,5 @@ Heawood 图对任意搭档满足 Vizing 不等式，常数一对无边搭档可�
 [全部最小支配集](generalized-quadrangle-minimum-sets.md)在 $s,t\ge2$ 时恰由一面旗的距离二层和一个端点组成。旗及端点唯一，总数为 $2(s+1)(t+1)(st+1)$。
 
 [非等阶广义四边形的两侧行权](generalized-quadrangle-unequal.md)给所有 $2\le s<t$ 及其对偶的全搭档带权不等式。与等阶结论合并，厚参数全覆盖，普通乘积下界统一增加含边分量数。
+
+[完全多部图的一次细分](complete-multipartite-subdivision.md)对至少三部，或两部均至少二点的情形，给出系数 $n-1$ 的全搭档带权不等式和普通含边分量加项。其中完全二部图给出全部薄广义四边形。至此任意有限广义四边形的关联图均满足 $\gamma(F\square H)\ge(2st+1)\gamma(H)+b(H)$。

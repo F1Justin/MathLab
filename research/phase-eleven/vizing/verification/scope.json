@@ -32,7 +32,8 @@
     "research/phase-eleven/vizing/generalized-quadrangle-minimum-sets.md": "97570c36708e3e7d3f5f53cb5a5abc8324cba58b33a95adef1e4f0c4b98c9803",
     "research/phase-eleven/vizing/generalized-quadrangle-unequal.md": "85acc700e3d62fb8efc9af73f0ab36d403fd7b3f055e3139c8413a8dfcb333ad",
     "research/phase-eleven/vizing/check_generalized_quadrangle.py": "1312100a1a5efb53f311661d984bbf415569fd89dac8346fa24496a485c1b598",
-    "research/phase-eleven/vizing/verification/generalized-quadrangle-kanako.log": "e37fd43b939aee9e387fec628e2e749ef08eb0226efe0eae51e2c48d4e97dcfb"
+    "research/phase-eleven/vizing/verification/generalized-quadrangle-kanako.log": "e37fd43b939aee9e387fec628e2e749ef08eb0226efe0eae51e2c48d4e97dcfb",
+    "research/phase-eleven/vizing/complete-multipartite-subdivision.md": "4133375fda06a811f86b3626c5c93f085cd07ab3f9f2b8d7a9b4645c4fc3b010"
   },
   "subsequent_scope": [
     {
@@ -156,6 +157,11 @@
       "base_commit": "53431ffd895c79177cd1e1e46afdc7224b2196f1",
       "decision": "覆盖非等阶厚广义四边形的全部搭档。",
       "proof_status": "联合边计数与按侧加权，较小阶数至少 30 时用解析估计，其余由 Kanako 纯整数核验。检查参数范围和最后 19 个五元组所在分支。"
+    },
+    {
+      "base_commit": "21b66730ae1698c44ba6b7bea8a84d968485fbc5",
+      "decision": "完成薄情形，全部有限广义四边形的带权与普通严格结论闭合。",
+      "proof_status": "解析证明。核对分部权重、重复端点数的星形例外、单图取等及乘积的空列替换。"
     }
   ]
 }
