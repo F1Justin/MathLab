@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 827 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 828 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6961,3 +6961,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 用两个共轭坐标的模像保留全部真实构型。核对已知位置间真边计数，穷尽 246 个度数可行四元组的端点同色证书。
 
 [原文](../phase-eleven/unit-distance/six-two-centres.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-NINE-FOLDED-GROUPS
+
+奇数互异覆盖中若没有模数被 45 整除，至少有九组 (d,j)，其中 d>1、(d,30)=1、P⁺(d)≤10⁷、j≥1，且 3^j d、5^j d、3·5^j d 中至少两个实际出现。若恰有九组则模 7 类实际出现且有私有覆盖点。
+
+互斥首位合并后仅余四型。对每个首位匹配改变低素数条件密度帽，五套共同必要条件以整数交叉相乘检验，四型均无解。
+
+[原文](../phase-eleven/erdos-selfridge/no45-nine-folded-groups.md)
