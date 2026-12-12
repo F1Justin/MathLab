@@ -1,0 +1,13 @@
+kanako
+454b92119fb0b565a906963fc4f1ee6de4aeee61090c1c8536230194fb7a8a5e  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-triple-plus.ijTf2EwP/research/phase-eleven/unit-distance/verify-five-triple-prefix.py
+784b8d0b65a1e9b535a75753ac3e42c76d8dc0a8a4099c09015d0bb08aa76159  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-five-triple-plus.ijTf2EwP/research/phase-eleven/unit-distance/triple-prefix-extra.json.gz
+guard_before not-found inactive
+kanako_before {"available": 11051356160, "swap_free": 147456, "memory_stall_10s": 0.0, "disk_free": 3078409973760}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"attainers": {"edge": [39, 127], "nonedge": [5, 127]}, "coordinates": [[0, -98, 147, -98, 196, 49, 196, 49, 196, -98, -196, -98], [-196, -245, 98, 196, 147, -196, -196, -196, 196, 98, 98, -196], [0, -98, 147, -98, 196, 49, -147, 49, 196, -98, -196, -98]], "individual_positions": 5423, "minimum_witnesses": {"edge": 4, "nonedge": 1}, "missing_pairs": 0, "pair_counts": {"edge": 18382, "nonedge": 14683371}, "prefix_edges": [[0, 2]], "prefix_supported": 46, "scale": 343, "sites": [0, 1, 2], "touching_prefix": 47}
+{"attainers": {"edge": [22, 77], "nonedge": [1, 83]}, "coordinates": [[0, -98, 147, -98, 196, 49, 196, 49, 196, -98, -196, -98], [0, -98, 147, -98, 196, 49, -147, 49, 196, -98, -196, -98], [0, 245, 147, -98, -147, -294, 196, 49, -147, -98, -196, -98]], "individual_positions": 5423, "minimum_witnesses": {"edge": 5, "nonedge": 3}, "missing_pairs": 0, "pair_counts": {"edge": 18381, "nonedge": 14683372}, "prefix_edges": [[0, 2]], "prefix_supported": 48, "scale": 343, "sites": [0, 2, 3], "touching_prefix": 48}
+{"attainers": {"edge": [17, 70], "nonedge": [1, 127]}, "coordinates": [[0, -98, 147, -98, 196, 49, 196, 49, 196, -98, -196, -98], [0, -98, 147, -98, 196, 49, -147, 49, 196, -98, -196, -98], [-49, -49, 392, 147, 98, -98, -245, 245, 196, -49, -294, -294]], "individual_positions": 5423, "minimum_witnesses": {"edge": 12, "nonedge": 6}, "missing_pairs": 0, "pair_counts": {"edge": 18380, "nonedge": 14683373}, "prefix_edges": [[0, 2], [2, 40]], "prefix_supported": 86, "scale": 343, "sites": [0, 2, 40], "touching_prefix": 48}
+peak_bytes 220405760
+guard_exit 0
+LoadState=not-found
+ActiveState=inactive
