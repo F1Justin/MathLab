@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 951 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 952 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8077,3 +8077,13 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 从三次判别式得牛顿界，令 X=Y−1 并在混合行列式中保留 S−4，用两次配方得严格正的标量下界。q=0 的比值决定常数。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-second-newton.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-PROJECTIVE-SPACE-POINT-HYPERPLANE
+
+所有 d≥3 的有限射影空间点与超平面关联图 F 对任意搭档 H 满足非负列权的 Vizing 不等式，系数 γ(F)=2(q+1)。除 PG(3,2) 外普通下界可加含边分量数。PG(3,2) 与每点挂一叶的 K₃₀ 取等。
+
+用邻列实际覆盖的行降低每列的预估费用，按同侧选点数分类。PG(3,2) 在单点邻列按漏行统一付费，并由删点支配构造等号。
+
+[原文](../phase-eleven/vizing/projective-space-incidence.md)
