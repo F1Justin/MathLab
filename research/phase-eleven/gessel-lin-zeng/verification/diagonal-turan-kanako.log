@@ -1,0 +1,7 @@
+kanako_before {"available": 12232347648, "swap_free": 0, "memory_stall_10s": 0.0, "disk_free": 3077573902336}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+be75d2b6a44e3f3ba9cda6fd6adc31e46e019de38cdfc4e5130cc03f5ef8198f  check_diagonal_turan.py
+86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec  verify.py
+2k-i <= 35: 272 mixed determinants strictly positive after dividing by (1-q)^2
+turan_exit=0

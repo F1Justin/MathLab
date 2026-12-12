@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 940 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 942 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7985,3 +7985,13 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 从零形状的圆铺法启动前缀，以整系数结式覆盖到第 8j 行。随后两条变系数递推相减控制全部旧历史，有理区间上用整数乘子排除相邻行的首次失效，最远比较补足全窗口。
 
 [原文](../phase-eleven/partition-zeros/ordered/gamma-cones.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-cones.log)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-DIAGONAL-MIXED-TURAN-TRANSFER
+
+若 3≤n<N、1≤m≤⌊(n−1)/2⌋ 时 f_{n,m}g_{n,m}−f_{n,m−1}g_{n,m+1} 在实轴非负，则到时间 N 为止，f、g 两族各自的相邻项在去掉 1−q 后严格交错，2k−i≤N 的 A_{k,i} 均有简单负根。条件已精确验证至 N=35。
+
+共轭分解给出有理函数留数的模，用 Cauchy–Schwarz 控制同时求导后的行列式，从四个交错关系归纳。整数 Sturm 序列验证有限范围。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-turan-transfer.md)
