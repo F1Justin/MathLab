@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 909 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 910 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7703,3 +7703,13 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 按覆盖并集和点对计数分析。五点用缺边图判别，七点排除第三个三重交点。
 
 [原文](../phase-eleven/unit-distance/strict-majority-equality.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-SEVEN-LOW-DEGREE-FOUR
+
+若固定 1693 点七边形底图添加七个平面点后不能五染，则每个新增点都有旧邻点，且至多一点旧度为一，此点若存在则新增度恰为四。
+
+以单位边或指定锚点恢复可能的圆心，按圆周度数补齐末点并在底图五染库中求共同支持。
+
+[原文](../phase-eleven/unit-distance/seven-high-degree-centre.md)

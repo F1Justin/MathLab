@@ -1,0 +1,24 @@
+kanako
+d66343825062a7ce5b93925f2d56fafa993831ccfc4173177162533e95d9b3a6  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-hub.9fGGFW25/research/phase-eleven/unit-distance/verify-seven-hub.cpp
+7789f962c8d362967df8d3ca3ad2f25b1ef693fb285d0c40629443a71d6f62b7  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-hub.9fGGFW25/research/phase-eleven/unit-distance/verify-six-two-centres.py
+4671cad41a60d1afb1fbf72b4908c0cdd4851be1d2c5a5ec10150af6982e86c6  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-hub.9fGGFW25/research/phase-eleven/unit-distance/run-seven-hub.sh
+79f24dfcb7efa9cd8b76772861caf2bb83c658f9d2640dd2c4910efa59fb676f  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-hub.9fGGFW25/research/phase-eleven/unit-distance/planar-exterior/verify-five-exterior-attachments.py
+7b148e97bfc1d4e622d711dbb1bc4b3cf364875a334f29a94072abe12c8ede6a  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-hub.9fGGFW25/research/phase-eleven/unit-distance/planar-exterior/verify-exterior-four-attachments.py
+2e124ee8eb6308352c6d3c74a74d348059c18be40d273b0ba50b3f7afbf6e96f  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-hub.9fGGFW25/research/phase-eleven/unit-distance/planar-exterior/verify-exterior-contact-arcs.py
+b48f6a61ef48ded13e8e249c86d81447af5bb39aed06fe91d303b8f016bb0618  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-hub.9fGGFW25/research/phase-eleven/unit-distance/planar-exterior/finish-unit-circle-cover.py
+052a5648b7633291ccb7b4ffcab6b5c9c18d5a1e98a559d0d034a0e4789a2c99  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-hub.9fGGFW25/research/phase-eleven/unit-distance/verification/k-double-contacts.json.gz
+guard_before not-found inactive
+kanako_before {"available": 12436140032, "swap_free": 172032, "memory_stall_10s": 0.0, "disk_free": 3077876666368}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+adjacent leaves max_star 32 six 182005 103355 five 1537436 947215 linked 14082863 isolate_queries 677816 gaps 0 seconds 7.95669
+independent leaves, no old anchor max_star 32 six 294592 103355 five 3046581 947215 linked 23748573 isolate_queries 1263094 gaps 0 seconds 24.5063
+independent leaves, old anchor 399 max_star 32 six 294592 107776 five 3046581 1053059 linked 24293547 isolate_queries 1271853 gaps 0 seconds 25.6465
+independent leaves, old anchor 799 max_star 32 six 294592 112338 five 3046581 1168443 linked 24874673 isolate_queries 1336481 gaps 0 seconds 26.7865
+independent leaves, old anchor 1199 max_star 32 six 294592 118601 five 3046581 1297980 linked 25554927 isolate_queries 1381998 gaps 0 seconds 27.9238
+independent leaves, old anchor 1599 max_star 32 six 294592 121102 five 3046581 1374862 linked 25919583 isolate_queries 1430126 gaps 0 seconds 29.0381
+complete max_star 32 six 294592 121567 five 3046581 1386923 linked 25994161 isolate_queries 1437603 gaps 0 seconds 29.2899
+{"five_leaves_old_0": 3046581, "five_leaves_old_1": 1386923, "gaps": 0, "heavy": 11846, "independent_anchor_0": 71220, "independent_anchor_1": 14289, "instance_sha256": "668e15e27e1a6180f18c3c23562b27e7d017c71a7c0d3dad0ea21b034368396a", "isolate_branches": 452705, "last_query": 1437603, "max_star": 32, "models": 984, "old_links": 98570, "positions": 38059, "roots": [1402957656, 693605732], "site_links": 210891, "six_leaves_old_0": 294592, "six_leaves_old_1": 121567, "sixth_linked": 25994161, "triangle_centres": 200412}
+peak_bytes 250650624
+guard_exit 0
+LoadState=not-found
+ActiveState=inactive
