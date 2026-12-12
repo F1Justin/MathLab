@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 818 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 820 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6877,3 +6877,21 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 相邻低接触点的公共邻点计数，等边三角形的剩余名单与长度二同色定理，两个单位圆至多两个交点。
 
 [原文](../phase-eleven/unit-distance/six-point-low-centres.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-INTERIOR-UNIFIED-SADDLE
+
+每个 s>0 和 0<β<1，F(P)=P I₂(P)−β(1−I₀(P)) 在上半平面恰有一个简单根。两端指数在这里有共同的非退化驻点，主相位沿 V 递增，相邻列主相位增量在 (0,π)。
+
+由时间波与球面鞍点消元，实轴边界值和大半圆的辐角原理计数，两个矩的半平面估计控制相位。
+
+[原文](../phase-eleven/gessel-lin-zeng/interior-unified-saddle.md)
+
+### ML-GLZ-INTERIOR-MOMENT-HALF-PLANE
+
+若 s>0、Im P>0，Iⱼ=∫₀¹tʲ/(1−(1+s)t−t(1−t)P)dt，则 Im(I₂/I₁²)<0。
+
+部分分式确定实轴上的严格符号，再用上半圆调和测度与次线性增长推广到内部。
+
+[原文](../phase-eleven/gessel-lin-zeng/interior-unified-saddle.md)

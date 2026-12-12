@@ -186,3 +186,5 @@ python3 -B verify.py
 [小保留比例的右半轴定理](retained-sphere-right-half-line.md)对每个固定 T>0，覆盖所有充分大的 k 和 0≤m≤ε_T k。保留 m 个带横线字母时，从原点到 −T 的根全部简单，相邻列逐隙严格交错。m=o(k) 时覆盖除 o(k) 外的全部位置，并给出任意固定负实紧区间内同序根差的渐近首项。
 
 [保留端的全负轴定理](retained-small-proportion-full-interlacing.md)给出绝对常数 ε>0。对充分大的 k，保留 0≤m≤εk 个带横线字母的每个等权列都有 k+m−1 个简单负根，逐列严格交错。结合[删除端](small-proportion-full-interlacing.md)，两端均覆盖固定正比例。比例界与起始秩尚无显式数值。
+
+[任意内部比例的唯一复驻点](interior-unified-saddle.md)把删除端和保留端都化为同一个上半平面方程。对所有负实 x 与 0<m/k<1，该方程有且仅有一个简单根。主相位沿 V 严格递增，对相邻列的主相位增量严格在 0 与 π 之间。实际系数还需要全局轮廓估计。
