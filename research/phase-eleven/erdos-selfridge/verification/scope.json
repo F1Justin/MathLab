@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "3e8591ebbd4f3b54a35708a30f63bbb911b44eb7fdaea56c693fd81e1373b903",
+    "research/phase-eleven/erdos-selfridge/README.md": "9b85e0c61ed449421e6fbda4cf126f660ca4a7afc2adc1c29c8a603d7fbe0512",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -221,7 +221,9 @@
     "research/phase-eleven/erdos-selfridge/no45-nine-folded-groups.md": "7f3766765d2f3ee314e2101ca2e333ca6c16bfe6aa6e8e07a082842021fc8a97",
     "research/phase-eleven/erdos-selfridge/verification/full_suffix_moments.txt": "f53d292c550c6f53c30ecdef04dc4ae7c1a7751f6c537b42024a7cb697242194",
     "research/phase-eleven/erdos-selfridge/verification/no45-caps-and-pairs-kanako.log": "35e517202477ab66c42c2dd99ed7db9608320b007af347bb55642b76dae8ef84",
-    "research/phase-eleven/erdos-selfridge/verification/no7-and-verify-kanako.log": "696b8a363193d49eb227de325d568c1030be25e0245c2fd6810789fe16579029"
+    "research/phase-eleven/erdos-selfridge/verification/no7-and-verify-kanako.log": "696b8a363193d49eb227de325d568c1030be25e0245c2fd6810789fe16579029",
+    "research/phase-eleven/erdos-selfridge/no45-no7-fourteen.md": "01d365fb89759bc34962b0b1c3ff210efbe8cafc7d82907c931418958198cad8",
+    "research/phase-eleven/erdos-selfridge/verify_no45_no7_disjoint.py": "3839fa0368f02059be622c3a3679ce96e70f3c14b37d54d8581cd30920cc6fed"
   },
   "subsequent_scope": [
     {
@@ -709,6 +711,11 @@
       "base_commit": "c85e696c04481e1cb7c8033e14ee39c3da109992",
       "decision": "无 45 倍模数且缺模 7 的分支只剩至少十四组，十四组有唯一的根匹配形状。",
       "proof_status": "端点费用核验，附计数二手算节省量 1/2142。"
+    },
+    {
+      "base_commit": "849306b06e3801c69f91e4e0921fc138c9464837",
+      "decision": "无 45 倍模数且缺模 7 时的折叠下界提高到十五。",
+      "proof_status": "有理数双向后缀夹逼，十四组最大费用差至多 −627046/10^8。"
     }
   ]
 }

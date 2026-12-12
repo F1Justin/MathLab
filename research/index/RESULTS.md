@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 847 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 848 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7141,3 +7141,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 先抵消七阶额外项，再用三进计数二处的空区间和后缀差排除十三组。
 
 [原文](../phase-eleven/erdos-selfridge/no45-no7-fourteen.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO45-NO7-FIFTEEN
+
+无 45 倍模数且缺模 7 的奇数互异覆盖至少有十五个三标签折叠组。无 45 倍模数且至多十四组时，模 7 类必须有单独覆盖的整数。
+
+对后缀函数作上下双向递推，逐根匹配扣除计数一、二的密度帽收益。
+
+[原文](../phase-eleven/erdos-selfridge/no45-no7-fifteen.md)

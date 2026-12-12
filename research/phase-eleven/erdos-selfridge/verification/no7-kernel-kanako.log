@@ -1,0 +1,18 @@
+MainPID=0
+LoadState=not-found
+ActiveState=inactive
+kanako_before {"available": 12483682304, "swap_free": 24576, "memory_stall_10s": 0.0, "disk_free": 3078165131264}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+09ea2cec15f917cca655985610a68684ee9478bd47f156b363c58e11c8e03a87  verify_mixed_fifteen.py
+f53d292c550c6f53c30ecdef04dc4ae7c1a7751f6c537b42024a7cb697242194  full_suffix_moments.txt
+3839fa0368f02059be622c3a3679ce96e70f3c14b37d54d8581cd30920cc6fed  verify_no45_no7_disjoint.py
+eb0944f81877e62fa0483a51c5c34be0272dd3bad012fa0f1f380eda7399f488  verify_no45_no7_kernel.py
+x 1 moment lower 2377430 scale 10^8
+gain 417499/100000000
+x 2 moment lower 19871765 scale 10^8
+gain 5260173/100000000
+9 and 27 in the same branch short upper excess at scale 100000000
+10: -5355584 (4, 2, 4) 11: -4099852 (5, 2, 4) 12: -2896073 (5, 2, 5) 13: -1716179 (5, 2, 6) 14: -627046 (5, 3, 6)
+M=14 -627046
+seven kernel exit=0
+peak_bytes 53784576
