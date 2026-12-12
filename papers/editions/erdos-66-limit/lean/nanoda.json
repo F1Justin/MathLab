@@ -1,0 +1,31 @@
+{
+  "export_file_path": "proof.ndjson",
+  "use_stdin": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "print_success_message": true,
+  "pp_to_stdout": true,
+  "pp_declars": [
+    "Erdos66.erdos_66",
+    "Erdos66.prescribed_sumRep",
+    "Erdos66.sumRep_eq_ncard",
+    "AdditiveCombinatorics.sumRep_def",
+    "Erdos66.prescribed_ordered",
+    "Erdos66.prescribed_ncard",
+    "Erdos66.prescribed_unordered",
+    "Erdos66.prescribed_strict",
+    "Erdos66.erdos_66_positive",
+    "Erdos66.erdos_66_expanded"
+  ],
+  "pp_options": {
+    "proofs": false,
+    "width": 110,
+    "universes": false
+  }
+}

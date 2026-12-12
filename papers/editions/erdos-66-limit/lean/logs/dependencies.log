@@ -1,0 +1,150 @@
+Launch UTC 2026-12-12T10:53:34Z
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 fresh checkout
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+plausible dfa4f38190d07c37e315953e08b90fe2d95b3c24 fresh checkout
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+LeanSearchClient d6b4c7be5be75ec4917c873ac50c756dc1436372 fresh checkout
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+importGraph a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93 fresh checkout
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+proofwidgets df72b022e558978a1c50264cfc4d7fec86fa8e04 fresh checkout
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+aesop 4a174c490d8707121c4a9290800489f105d85e07 fresh checkout
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+Qq dce0ad79c486cb1fb504af04f953c3466b0c6db8 fresh checkout
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+batteries 66e469188fe07963e5cf666c7d4433f45b8131c5 fresh checkout
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint:
+hint: 	git config --global init.defaultBranch <name>
+hint:
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint:
+hint: 	git branch -m <name>
+Cli c24fe6078c630e89b489bffe59b3e20ac30d12c8 fresh checkout
+Mathlib roots 72
+✔ [1/4] Built Cache.Cli (242ms)
+✔ [2/7] Built Cache.Lean (228ms)
+✔ [4/7] Built Batteries.Tactic.OpenPrivate (750ms)
+✔ [5/11] Built Cache.IO (1.2s)
+✔ [6/11] Built Cache.Hashing (421ms)
+✔ [7/11] Built Cache.Env (173ms)
+✔ [8/11] Built Cache.Infra (202ms)
+✔ [9/11] Built Cache.Location (291ms)
+✔ [10/14] Built Cache.Requests (1.6s)
+✔ [11/18] Built Cache.Marker (200ms)
+✔ [12/19] Built Cache.Upload.Curl (225ms)
+✔ [13/19] Built Cache.Upload.Rclone (281ms)
+✔ [15/41] Built Cache.Upload.Azure (202ms)
+✔ [16/41] Built Cache.Query (309ms)
+✔ [17/41] Built Cache.Upload.S3 (374ms)
+✔ [18/41] Built Cache.Cli:c.o (86ms)
+✔ [19/41] Built Cache.Lean:c.o (98ms)
+✔ [20/41] Built Batteries.Tactic.OpenPrivate:c.o (691ms)
+✔ [21/41] Built Cache.IO:c.o (1.1s)
+✔ [22/41] Built Cache.Hashing:c.o (371ms)
+✔ [23/41] Built Cache.Env:c.o (99ms)
+✔ [24/41] Built Cache.Infra:c.o (110ms)
+✔ [25/41] Built Cache.Location:c.o (152ms)
+✔ [26/41] Built Cache.Requests:c.o (1.7s)
+✔ [27/41] Built Cache.Marker:c.o (90ms)
+✔ [28/41] Built Cache.Upload.Curl:c.o (115ms)
+✔ [29/41] Built Cache.Upload.Azure:c.o (96ms)
+✔ [30/41] Built Cache.Upload.Rclone:c.o (160ms)
+✔ [31/41] Built Cache.Query:c.o (173ms)
+✔ [32/41] Built Cache.Upload.S3:c.o (181ms)
+✔ [33/41] Built Cache.Warning (339ms)
+✔ [34/41] Built Cache.Upload.Defs (233ms)
+✔ [35/41] Built Cache.Warning:c.o (212ms)
+✔ [36/41] Built Cache.Upload.Defs:c.o (97ms)
+✔ [37/41] Built Cache.Upload (189ms)
+✔ [38/41] Built Cache.Upload:c.o (75ms)
+✔ [39/41] Built Cache.Main (569ms)
+✔ [40/41] Built Cache.Main:c.o (607ms)
+✔ [41/41] Built cache:exe (1.2s)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Decompressing 2605 already-cached file(s)
+Attempting to download 1202 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Downloaded: 1 file(s) [attempted 1/1202 = 0%, 60 KB/s]Downloaded: 7 file(s) [attempted 7/1202 = 0%, 116 KB/s]Downloaded: 12 file(s) [attempted 12/1202 = 0%, 206 KB/s]Downloaded: 19 file(s) [attempted 19/1202 = 1%, 367 KB/s]Downloaded: 28 file(s) [attempted 28/1202 = 2%, 131 KB/s]Downloaded: 37 file(s) [attempted 37/1202 = 3%, 483 KB/s]Downloaded: 46 file(s) [attempted 46/1202 = 3%, 299 KB/s]Downloaded: 55 file(s) [attempted 55/1202 = 4%, 167 KB/s]Downloaded: 64 file(s) [attempted 64/1202 = 5%, 291 KB/s]Downloaded: 71 file(s) [attempted 71/1202 = 5%, 488 KB/s]Downloaded: 82 file(s) [attempted 82/1202 = 6%, 102 KB/s]Downloaded: 91 file(s) [attempted 91/1202 = 7%, 544 KB/s]Downloaded: 100 file(s) [attempted 100/1202 = 8%, 778 KB/s]Downloaded: 106 file(s) [attempted 106/1202 = 8%, 432 KB/s]Downloaded: 115 file(s) [attempted 115/1202 = 9%, 403 KB/s]Downloaded: 124 file(s) [attempted 124/1202 = 10%, 64 KB/s]Downloaded: 133 file(s) [attempted 133/1202 = 11%, 243 KB/s]Downloaded: 137 file(s) [attempted 137/1202 = 11%, 918 KB/s]Downloaded: 146 file(s) [attempted 146/1202 = 12%, 261 KB/s]Downloaded: 153 file(s) [attempted 153/1202 = 12%, 446 KB/s]Downloaded: 160 file(s) [attempted 160/1202 = 13%, 529 KB/s]Downloaded: 166 file(s) [attempted 166/1202 = 13%, 570 KB/s]Downloaded: 173 file(s) [attempted 173/1202 = 14%, 586 KB/s]Downloaded: 182 file(s) [attempted 182/1202 = 15%, 528 KB/s]Downloaded: 191 file(s) [attempted 191/1202 = 15%, 1356 KB/s]Downloaded: 200 file(s) [attempted 200/1202 = 16%, 175 KB/s]Downloaded: 206 file(s) [attempted 206/1202 = 17%, 226 KB/s]Downloaded: 215 file(s) [attempted 215/1202 = 17%, 132 KB/s]Downloaded: 221 file(s) [attempted 221/1202 = 18%, 1351 KB/s]Downloaded: 229 file(s) [attempted 229/1202 = 19%, 225 KB/s]Downloaded: 237 file(s) [attempted 237/1202 = 19%, 440 KB/s]Downloaded: 246 file(s) [attempted 246/1202 = 20%, 201 KB/s]Downloaded: 257 file(s) [attempted 257/1202 = 21%, 390 KB/s]Downloaded: 269 file(s) [attempted 269/1202 = 22%, 1223 KB/s]Downloaded: 277 file(s) [attempted 277/1202 = 23%, 413 KB/s]Downloaded: 286 file(s) [attempted 286/1202 = 23%, 226 KB/s]Downloaded: 297 file(s) [attempted 297/1202 = 24%, 254 KB/s]Downloaded: 304 file(s) [attempted 304/1202 = 25%, 463 KB/s]Downloaded: 313 file(s) [attempted 313/1202 = 26%, 255 KB/s]Downloaded: 320 file(s) [attempted 320/1202 = 26%, 1048 KB/s]Downloaded: 326 file(s) [attempted 326/1202 = 27%, 72 KB/s]Downloaded: 333 file(s) [attempted 333/1202 = 27%, 328 KB/s]Downloaded: 342 file(s) [attempted 342/1202 = 28%, 259 KB/s]Downloaded: 351 file(s) [attempted 351/1202 = 29%, 523 KB/s]Downloaded: 355 file(s) [attempted 355/1202 = 29%, 369 KB/s]Downloaded: 366 file(s) [attempted 366/1202 = 30%, 133 KB/s]Downloaded: 375 file(s) [attempted 375/1202 = 31%, 1583 KB/s]Downloaded: 386 file(s) [attempted 386/1202 = 32%, 259 KB/s]Downloaded: 393 file(s) [attempted 393/1202 = 32%, 1534 KB/s]Downloaded: 400 file(s) [attempted 400/1202 = 33%, 846 KB/s]Downloaded: 406 file(s) [attempted 406/1202 = 33%, 267 KB/s]Downloaded: 415 file(s) [attempted 415/1202 = 34%, 55 KB/s]Downloaded: 422 file(s) [attempted 422/1202 = 35%, 475 KB/s]Downloaded: 429 file(s) [attempted 429/1202 = 35%, 1698 KB/s]Downloaded: 435 file(s) [attempted 435/1202 = 36%, 128 KB/s]Downloaded: 444 file(s) [attempted 444/1202 = 36%, 426 KB/s]Downloaded: 455 file(s) [attempted 455/1202 = 37%, 466 KB/s]Downloaded: 466 file(s) [attempted 466/1202 = 38%, 167 KB/s]Downloaded: 473 file(s) [attempted 473/1202 = 39%, 748 KB/s]Downloaded: 480 file(s) [attempted 480/1202 = 39%, 1482 KB/s]Downloaded: 486 file(s) [attempted 486/1202 = 40%, 562 KB/s]Downloaded: 493 file(s) [attempted 493/1202 = 41%, 78 KB/s]Downloaded: 504 file(s) [attempted 504/1202 = 41%, 370 KB/s]Downloaded: 513 file(s) [attempted 513/1202 = 42%, 1377 KB/s]Downloaded: 520 file(s) [attempted 520/1202 = 43%, 793 KB/s]Downloaded: 526 file(s) [attempted 526/1202 = 43%, 95 KB/s]Downloaded: 535 file(s) [attempted 535/1202 = 44%, 158 KB/s]Downloaded: 542 file(s) [attempted 542/1202 = 45%, 516 KB/s]Downloaded: 549 file(s) [attempted 549/1202 = 45%, 91 KB/s]Downloaded: 558 file(s) [attempted 558/1202 = 46%, 459 KB/s]Downloaded: 566 file(s) [attempted 566/1202 = 47%, 1729 KB/s]Downloaded: 575 file(s) [attempted 575/1202 = 47%, 119 KB/s]Downloaded: 584 file(s) [attempted 584/1202 = 48%, 118 KB/s]Downloaded: 591 file(s) [attempted 591/1202 = 49%, 479 KB/s]Downloaded: 595 file(s) [attempted 595/1202 = 49%, 214 KB/s]Downloaded: 604 file(s) [attempted 604/1202 = 50%, 270 KB/s]Downloaded: 613 file(s) [attempted 613/1202 = 50%, 68 KB/s]Downloaded: 622 file(s) [attempted 622/1202 = 51%, 183 KB/s]Downloaded: 629 file(s) [attempted 629/1202 = 52%, 472 KB/s]Downloaded: 638 file(s) [attempted 638/1202 = 53%, 225 KB/s]Downloaded: 647 file(s) [attempted 647/1202 = 53%, 423 KB/s]Downloaded: 655 file(s) [attempted 655/1202 = 54%, 228 KB/s]Downloaded: 664 file(s) [attempted 664/1202 = 55%, 250 KB/s]Downloaded: 673 file(s) [attempted 673/1202 = 55%, 514 KB/s]Downloaded: 680 file(s) [attempted 680/1202 = 56%, 183 KB/s]Downloaded: 687 file(s) [attempted 687/1202 = 57%, 187 KB/s]Downloaded: 695 file(s) [attempted 695/1202 = 57%, 35 KB/s]Downloaded: 700 file(s) [attempted 700/1202 = 58%, 299 KB/s]Downloaded: 709 file(s) [attempted 709/1202 = 58%, 1652 KB/s]Downloaded: 713 file(s) [attempted 713/1202 = 59%, 736 KB/s]Downloaded: 722 file(s) [attempted 722/1202 = 60%, 1422 KB/s]Downloaded: 729 file(s) [attempted 729/1202 = 60%, 421 KB/s]Downloaded: 735 file(s) [attempted 735/1202 = 61%, 315 KB/s]Downloaded: 744 file(s) [attempted 744/1202 = 61%, 148 KB/s]Downloaded: 751 file(s) [attempted 751/1202 = 62%, 438 KB/s]Downloaded: 756 file(s) [attempted 756/1202 = 62%, 218 KB/s]Downloaded: 762 file(s) [attempted 762/1202 = 63%, 1152 KB/s]Downloaded: 769 file(s) [attempted 769/1202 = 63%, 1213 KB/s]Downloaded: 776 file(s) [attempted 776/1202 = 64%, 215 KB/s]Downloaded: 784 file(s) [attempted 784/1202 = 65%, 1873 KB/s]Downloaded: 793 file(s) [attempted 793/1202 = 65%, 87 KB/s]Downloaded: 802 file(s) [attempted 802/1202 = 66%, 305 KB/s]Downloaded: 809 file(s) [attempted 809/1202 = 67%, 132 KB/s]Downloaded: 816 file(s) [attempted 816/1202 = 67%, 63 KB/s]Downloaded: 824 file(s) [attempted 824/1202 = 68%, 630 KB/s]Downloaded: 833 file(s) [attempted 833/1202 = 69%, 457 KB/s]Downloaded: 842 file(s) [attempted 842/1202 = 70%, 936 KB/s]Downloaded: 853 file(s) [attempted 853/1202 = 70%, 468 KB/s]Downloaded: 864 file(s) [attempted 864/1202 = 71%, 138 KB/s]Downloaded: 873 file(s) [attempted 873/1202 = 72%, 560 KB/s]Downloaded: 882 file(s) [attempted 882/1202 = 73%, 484 KB/s]Downloaded: 889 file(s) [attempted 889/1202 = 73%, 406 KB/s]Downloaded: 898 file(s) [attempted 898/1202 = 74%, 618 KB/s]Downloaded: 904 file(s) [attempted 904/1202 = 75%, 384 KB/s]Downloaded: 911 file(s) [attempted 911/1202 = 75%, 146 KB/s]Downloaded: 918 file(s) [attempted 918/1202 = 76%, 337 KB/s]Downloaded: 927 file(s) [attempted 927/1202 = 77%, 858 KB/s]Downloaded: 938 file(s) [attempted 938/1202 = 78%, 120 KB/s]Downloaded: 944 file(s) [attempted 944/1202 = 78%, 1033 KB/s]Downloaded: 953 file(s) [attempted 953/1202 = 79%, 107 KB/s]Downloaded: 960 file(s) [attempted 960/1202 = 79%, 1063 KB/s]Downloaded: 969 file(s) [attempted 969/1202 = 80%, 453 KB/s]Downloaded: 976 file(s) [attempted 976/1202 = 81%, 264 KB/s]Downloaded: 982 file(s) [attempted 982/1202 = 81%, 608 KB/s]Downloaded: 991 file(s) [attempted 991/1202 = 82%, 128 KB/s]Downloaded: 998 file(s) [attempted 998/1202 = 83%, 1445 KB/s]Downloaded: 1002 file(s) [attempted 1002/1202 = 83%, 167 KB/s]Downloaded: 1007 file(s) [attempted 1007/1202 = 83%, 493 KB/s]Downloaded: 1011 file(s) [attempted 1011/1202 = 84%, 126 KB/s]Downloaded: 1016 file(s) [attempted 1016/1202 = 84%, 469 KB/s]Downloaded: 1022 file(s) [attempted 1022/1202 = 85%, 114 KB/s]Downloaded: 1029 file(s) [attempted 1029/1202 = 85%, 75 KB/s]Downloaded: 1033 file(s) [attempted 1033/1202 = 85%, 459 KB/s]Downloaded: 1040 file(s) [attempted 1040/1202 = 86%, 90 KB/s]Downloaded: 1042 file(s) [attempted 1042/1202 = 86%, 607 KB/s]Downloaded: 1049 file(s) [attempted 1049/1202 = 87%, 410 KB/s]Downloaded: 1053 file(s) [attempted 1053/1202 = 87%, 65 KB/s]Downloaded: 1058 file(s) [attempted 1058/1202 = 88%, 204 KB/s]Downloaded: 1062 file(s) [attempted 1062/1202 = 88%, 167 KB/s]Downloaded: 1069 file(s) [attempted 1069/1202 = 88%, 127 KB/s]Downloaded: 1076 file(s) [attempted 1076/1202 = 89%, 249 KB/s]Downloaded: 1080 file(s) [attempted 1080/1202 = 89%, 143 KB/s]Downloaded: 1087 file(s) [attempted 1087/1202 = 90%, 644 KB/s]Downloaded: 1091 file(s) [attempted 1091/1202 = 90%, 456 KB/s]Downloaded: 1096 file(s) [attempted 1096/1202 = 91%, 776 KB/s]Downloaded: 1102 file(s) [attempted 1102/1202 = 91%, 110 KB/s]Downloaded: 1109 file(s) [attempted 1109/1202 = 92%, 164 KB/s]Downloaded: 1116 file(s) [attempted 1116/1202 = 92%, 333 KB/s]Downloaded: 1124 file(s) [attempted 1124/1202 = 93%, 202 KB/s]Downloaded: 1131 file(s) [attempted 1131/1202 = 94%, 189 KB/s]Downloaded: 1138 file(s) [attempted 1138/1202 = 94%, 119 KB/s]Downloaded: 1147 file(s) [attempted 1147/1202 = 95%, 484 KB/s]Downloaded: 1156 file(s) [attempted 1156/1202 = 96%, 207 KB/s]Downloaded: 1162 file(s) [attempted 1162/1202 = 96%, 450 KB/s]Downloaded: 1169 file(s) [attempted 1169/1202 = 97%, 323 KB/s]Downloaded: 1176 file(s) [attempted 1176/1202 = 97%, 176 KB/s]Downloaded: 1184 file(s) [attempted 1184/1202 = 98%, 671 KB/s]Downloaded: 1191 file(s) [attempted 1191/1202 = 99%, 457 KB/s]Downloaded: 1200 file(s) [attempted 1200/1202 = 99%, 215 KB/s]Downloaded: 1202 file(s) [attempted 1202/1202 = 100%, 215 KB/s]
+Still decompressing downloaded files...
+Decompressed 1202 file(s)
+Decompressed 2605 already-cached file(s)
+Completed successfully in 23642 ms!
+exit=0
