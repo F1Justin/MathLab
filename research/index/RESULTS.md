@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1077 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1081 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -9271,3 +9271,13 @@ N=2d。q,z>0 且 G_{N−1}'(q,z)=0 时 q+z 的下确界在 1/[500(N+2)] 与 2/(N
 真实双根左右的对数半径差分别按平方根和线性变化，积分竞争对的角变差。
 
 [原文](../phase-eleven/partition-zeros/ordered/gamma-log-fraction.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-layers.log)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-MOSER-RESIDUE-BOUND
+
+F 含 √3、√11 且有剩余域为 F11 的离散赋值，F(i) 外部点诱导互不相连的 Moser 轴。除至多 19531 条轴外，若每轴有一个少于两个域内邻点的顶点或至少两根整弦，则整个有限构型能五染。
+
+对轴的二次扩张分别检查赋值延伸与双共轭像。整弦充分时每个剩余图五染都能补回，否则域内陪集独立随机五染使单轴失败概率至多 4/5⁷，最后取并界。
+
+[原文](../phase-eleven/unit-distance/moser-residue-bound.md)

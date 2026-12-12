@@ -1,0 +1,9 @@
+kanako_before {"available": 12587204608, "swap_free": 118784, "memory_stall_10s": 0.0, "disk_free": 3076021325824}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+d7fa5fd115f860ba0622e2b75713e13d3b99ccbecb467e72959ecce34ee8bad4  verify-moser-residue-bound.py
+f30ff49345b4fddf67812b9472a8267e0f42fe6fcc38599e56663cc8cb8d8655  verify-eleven-joint-law.py
+integral branch, formal survivors [(7, (0, 0)), (8, (0, 0))]
+two different cosets, counts {(1, 1): 0, (2, 6): 230, (3, 4): 12, (5, 9): 8, (7, 8): 0, (10, 10): 8} denominator 42166080
+checked_exit=0
+peak_bytes 15257600
