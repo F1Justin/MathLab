@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "3746ad54c3bfbd75af9bb3dc1b567d6b13a1cc0686b865649e4ae3ef312d4c2f",
+    "research/phase-eleven/erdos-selfridge/README.md": "f7ec2c1ac322ccac4f9d458d9ce94ce6589d8c2e2b7ed2e0775ef1ad89307e6a",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -226,7 +226,8 @@
     "research/phase-eleven/erdos-selfridge/verify_no45_no7_disjoint.py": "3839fa0368f02059be622c3a3679ce96e70f3c14b37d54d8581cd30920cc6fed",
     "research/phase-eleven/erdos-selfridge/no15-disjoint-pairs.md": "7311babc89b5bb8a122128520198af637c0aac0087f33bed3d38cee08014304a",
     "research/phase-eleven/erdos-selfridge/two-trits-five-pairs.md": "f72126112af3911914ee29cded05c03dce8371c6b33dc9dd67843ae1e305d7b7",
-    "research/phase-eleven/erdos-selfridge/verification/suffix_moments.txt": "a7aa877100acaa658b93ec490d4ad790517522d4cf83abe4dea174de54a8b9c8"
+    "research/phase-eleven/erdos-selfridge/verification/suffix_moments.txt": "a7aa877100acaa658b93ec490d4ad790517522d4cf83abe4dea174de54a8b9c8",
+    "research/phase-eleven/erdos-selfridge/verification/no45-all-disjoint-kanako.log": "ca117a390076883b7d3a3915c66b8c18058d3d382bbe32218581e6d934cf1dc8"
   },
   "subsequent_scope": [
     {
@@ -724,6 +725,11 @@
       "base_commit": "f21568e5f38ccce245df47c5c4b88206676a1e35",
       "decision": "建立同深度配对数与混合类数量的反向约束。",
       "proof_status": "循环匹配和深度禁位的推导，费用取有理数上界。"
+    },
+    {
+      "base_commit": "eba93e581d19440250f0b116d166d44b6aa8fcd7",
+      "decision": "对所有奇数互异覆盖约束五进首位中含外部素因子的模数，不限纯三五类数量。",
+      "proof_status": "三条五进路径、单项费用与柱交集的联合计数。"
     }
   ]
 }

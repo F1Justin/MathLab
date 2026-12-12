@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 872 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 879 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7421,3 +7421,13 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 证明复势的局部一致极限，在光滑区域微分最优值，在角平分线上计算法向跳跃，以不同势的有界调和差区分子列。
 
 [原文](../phase-eleven/partition-zeros/ordered/fast-shape.md) · [核验](../phase-eleven/partition-zeros/verification/phase-mass.log)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-THREE-DIGITS-OUTSIDE-PRIME
+
+任意三个避开字面模 5、15 类的五进首位中，至少五个指定这些首位的五倍模数另含大于 5 的素因子，且其五进深度权和严格大于 190/63。
+
+逐层避开三个指定模数，三组必须各自覆盖同一余集。按外项投影与交集权排除总数至多四。
+
+[原文](../phase-eleven/erdos-selfridge/five-outside-prime.md)
