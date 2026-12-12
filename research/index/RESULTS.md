@@ -8333,3 +8333,35 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 保留模九前缀，合并第二层同一标签在所有五进比较深度的质量。逐坐标估计条件密度，再对数位单射平均。
 
 [原文](../phase-eleven/erdos-selfridge/rebate-density.md)
+
+### ML-PART-SQRT-FULL-PREFIX
+
+任意固定 \(a>0\)，对充分大 \(N\) 及 \(a\sqrt N\le j\le N\)，所有 \(c\ge1\) 的第 0 至 \(N\) 行均有简单负根，所有允许行距严格交错。
+
+用有限次变形二项式保留左端点，在参考单根内外两圆上比较旧行和相邻行差，除去根因子后用最大模原理。末端改用系数比隔离。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-transition-outer.md) · [核验](../phase-eleven/partition-zeros/verification/transition.log)
+
+### ML-PART-SUPERLOG-FULL-PREFIX
+
+存在绝对常数 \(A,N_0>0\)，每个 \(N\ge N_0,\ A(\log N)^{3/2}\le j\le N\)，普通划分任意单例权 \(c\ge1\) 的整段前缀均有最大严格交错窗口。
+
+反例中取失效的相邻边，按其与平方根的比例接合两种比较引理。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-transition-outer.md) · [核验](../phase-eleven/partition-zeros/verification/transition.log)
+
+### ML-PART-SQRT-ALL-RANK-DRIFT
+
+普通划分 \(c=1,\ a\sqrt n\le j\le n\)，令 \(m=n-ij\)。任意根秩 \(i\) 及 \(1\le e\le j\)，同秩模的对数位移一致渐近于 \(\sum_{h=1}^e\log(W(m+j+h)/W(m+h))\)，含 \(m=0\)。
+
+插入式将末端相邻系数比的对数误差压到剩余规模的倒数阶。内部用双圆比较，正位移累加。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-transition-outer.md) · [核验](../phase-eleven/partition-zeros/verification/transition.log)
+
+### ML-PART-INNER-CONTINUOUS-SHIFT
+
+当 \((\log n)^{3/2}=o(j),\ j=O(\sqrt{n\log n})\)，令 \(D_0=n(1+W(n))/j^2\)。在 \(n\le v<w\le n+j,\ i\le C(1+D_0)\) 上，普通行根模的对数位移一致渐近于 \((w-v)/(jD_0)\)，在原坐标和平移坐标均成立。
+
+固定积分端点引入连续行参数，以中心化乘子比较两个导数，拼接 Airy 计数与相位计数，有限正极限时改用变形指数。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-transition-inner.md) · [核验](../phase-eleven/partition-zeros/verification/transition.log)

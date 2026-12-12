@@ -391,3 +391,23 @@ The [earlier coefficient estimate](https://github.com/PerAlexandersson/RealRoote
 concerns individual rows. The [earlier full windows](https://hexagonmath.org/2612.00873v1)
 have different asymptotic ranges. The [rational checker](../ordinary/check_ratio_window.py)
 and its [transcript](ratio-window.log) verify the numerical margins.
+
+## Ordinary interlacing across the square-root transition
+
+Separate isolated reviews checked the [two-circle comparison](../ordinary/ordinary-transition-outer.md)
+and [inner-root velocities](../ordinary/ordinary-transition-inner.md).
+The first review covered the arbitrarily small fixed lower constant,
+the complex interpolation and its derivative before division by a
+small slope, both counts on the annulus, the top rank at zero
+residual, and the transfer to unbounded singleton weights. Relative
+error is asserted for logarithmic displacements in (3).
+The second review checked continuous shifts with fixed contour
+endpoints, the losses on both outer arcs, the indexed Airy
+cut and the differentiated phase estimates, including the switch
+to a finite limiting variance parameter. It distinguished the
+earlier growing initial ranks from the full bounded multiple of
+the inner scale. Both reviews checked the overlap with the
+[previous paper](../../../../papers/editions/growing-blocks/growing-blocks.tex).
+The [finite replay](../ordinary/check_transition.py) and
+[transcript](transition.log) compare coefficients, insertions
+and prefactor identities. All uniform estimates use the proofs.

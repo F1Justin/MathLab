@@ -1,0 +1,7 @@
+kanako
+kanako_before {"available": 12637736960, "swap_free": 88363008, "memory_stall_10s": 0.0, "disk_free": 3076589219840}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+ordinary translated and original coefficients, insertions and reference ratios exact through row 32
+finite deformed reference recurrence verified
+peak_bytes 11829248
+exit_status=0
