@@ -1,0 +1,10 @@
+kanako
+public_source=https://github.com/F1Justin/MathLab/blob/080646ab8d4e5a06c2c163707aca59e3481524dc/research/phase-eleven/partition-zeros/ordinary/check_margin_count.py
+94d683217e3885b91f040640e39f8bec45dccb53cd6136e3f4591c4dec9c8b25  check_margin_count.py
+check_margin_count.py: OK
+kanako_before {"available": 12676055040, "swap_free": 135168, "memory_stall_10s": 0.0, "disk_free": 3076278902784}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+short-weight cancellation polynomial through p=80, all orders of cancellation
+first and second margin coefficients, rank exponent, Lambert and partial-fraction identities
+peak_bytes 11739136
+exit_status=0

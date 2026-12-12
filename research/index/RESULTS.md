@@ -8943,3 +8943,29 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 在 Madore 的约化方法上选三份明确的有限图着色，在陪集内把平移、等距与标签平均后取凸组合。
 
 [原文](../phase-eleven/unit-distance/eleven-joint-law.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
+### ML-PART-CORRECTED-COUNT
+
+固定 \(p=j-1\ge3\) 与正短块权，记 \(U_0=D^2A(a)/a^2,\ DA(a)=n,\ q=a_{p-1}/(pa_p)<1\)。前向余量小于或不超过 \(1/p\) 的根数均渐近于 \((1-q)y_q U_0/\pi\)，其中 \(y_q\cot y_q=q\)。普通权下即 \(n^{1-2/p}\) 阶。
+
+正标记对数导数的 Lambert 极限给根数，负标记鞍半径给各秩余量并排除远端。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-margin-count.md) · [核验](../phase-eleven/partition-zeros/verification/margin-count.log)
+
+### ML-PART-SHRINKING-MARGIN
+
+固定 \(p\ge3\) 与正短块权，任取 \(i\to\infty,\ i=o(U_f)\)。根模相对折点超额渐近于 \((3\pi i/(2\sqrt2 U_f))^{2/3}\)，余量相对精确中心的增量渐近于该超额乘 \(2(p-1)/(3pa)\)。
+
+在首根之前的实鞍比较两个对数导数的差，紧化后反演平方根密度。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-margin-count.md) · [核验](../phase-eleven/partition-zeros/verification/margin-count.log)
+
+### ML-PART-SHORT-CANCELLATION
+
+固定 \(p\ge3\) 与正短块权时，折点基线与 \(1/p\) 的首个不等阶由首个 \(l a_{p-l}\ne p a_{p-l+1}\) 决定，全消时为 \(p\) 阶。与 \((2p-1)/3\) 比较给出失号根数的分层，精确撞上 Airy 值的一个固定秩须另算。
+
+把指数尾比化为线性分母加指数小量，逐阶比较短块多项式的相邻系数。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-margin-count.md) · [核验](../phase-eleven/partition-zeros/verification/margin-count.log)

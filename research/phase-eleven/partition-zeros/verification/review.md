@@ -611,3 +611,21 @@ The [rational checks](../ordinary/check_margin_terms.py) and
 finite Jensen identities, cancellation and the first terms of
 the fold expansions. The asymptotic proofs require no extrapolation.
 Neither starting row for the eventual assertion is made effective.
+
+## How many corrected inequalities fail?
+
+The isolated review checked the two weighted compactifications,
+the Lambert boundary density, exclusion of unbounded scaled marks,
+the real Gaussian estimate just before the fold, and the inversion
+at shrinking rank fractions. The phase-cell argument in the earlier
+paper also yields position counts for unit weights. This calculation
+uses general positive weights and recovers the margins on those scales.
+
+In the last section the reviewer found that the coefficient
+from the lower power must divide by the factorial of \(p-l-1\).
+The corrected expression agrees with both the first and second
+terms and was checked again by the reviewer. The [rational replay](../ordinary/check_margin_count.py)
+constructs the full cancellation polynomial independently by shifts
+and checks its degrees and coefficients, first two reductions,
+exponents and transform identities. See its [receipt](margin-count.log).
+A leading equality with a specific Airy level needs a further term.

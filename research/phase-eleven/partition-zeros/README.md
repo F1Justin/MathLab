@@ -32,6 +32,7 @@
 | 在普通划分的旧根处分解所需符号。任意有限回溯仍可容纳两类违反该符号的辅助前史。真实递推在阈值 3 的首次相邻交错失败若存在，必牵涉最右根以外的根。 | [分解与构造](ordinary/ordinary-signed.md) · [最右根](ordinary/ordinary-signed-right.md) · [整数核验](ordinary/ordinary-signed-start.py) · [回执](verification/ordinary-signed-start.log) |
 | RealRooted #1773 提出的导数修正夹逼在所有 \(j\ge3\) 中首次失效恰为 \(j=4,n=64\)。\(t=-1/14\) 给出负 Wronskian，唯一违反的是最右根。原来第 64、65 行仍严格交错。 | [证明](ordinary/corrected-first.md) · [整数链](ordinary/check_corrected.py) · [独立隔离](ordinary/check_corrected_witness.py) · [首败回执](verification/corrected.log) · [区间](verification/corrected-witness.log) |
 | 普通权 \(j=3\) 的最小前向余量从上方趋于 \(1/2\)，每个固定 \(j\ge4\) 从下方趋于 \(1/(j-1)\)，故导数修正的左侧比较在每个充分大的行号上失败。固定正短块权下最右根最终唯一取得最小值，前端各固定秩的余量有显式修正及失号行距。 | [二阶项](ordinary/ordinary-margin-second.md) · [Airy 端点](ordinary/ordinary-margin-airy.md) · [有理核验](ordinary/check_margin_terms.py) · [回执](verification/margin-terms.log) |
+| 固定 \(p=j-1\ge3\)，普通权违反导数修正的根有渐近 \(C_p n^{1-2/p}\) 个。给出常数、变权下的层次及从固定秩到发散秩的过渡。 | [根数与权重](ordinary/ordinary-margin-count.md) · [系数核验](ordinary/check_margin_count.py) · [回执](verification/margin-count.log) |
 | 在普通划分可能首次失效的根中，有一组正标记不等式同时限制全部根的位置与个数。只假定上一行交错，即可用正轴系数比求每根的单例权速度。 | [正标记不等式与极限](ordinary/ordinary-invariant-next.md) · [有理核验](ordinary/check_ordinary_speed.py) · [回执](verification/speed.log) |
 | 固定 \(j\ge3\) 及正短块权，最小前向余量趋于 \(1/(j-1)\)，最靠近零的根渐近取等。单个大半径根处的行距符号可延伸到正鞍半径的任意固定真分数，常数 1 锐。 | [全秩余量与行距](ordinary/ordinary-root-margin.md) · [回执](verification/speed.log) |
 | 若 \(j^2\ge8N(1+\log(2N))\)，普通划分从第 0 行到第 \(N\) 行在所有允许行距上严格交错，对任意单例权 \(c\ge1\) 成立。 | [系数比证明](ordinary/ratio-window.md) · [常数核验](ordinary/check_ratio_window.py) · [回执](verification/ratio-window.log) |
@@ -72,6 +73,6 @@
 
 ## 复算
 
-在本目录使用 Python 3 运行各项链接的程序。单位形状的整数结式和相图区间算术使用 python-flint 0.9.0，反向递推的整数证书用标准库回放，重新搜索乘子需 highspy 1.16.1 与 NumPy 2.2.4。其余脚本只需标准库。MathLab 的研究任务通过 [Kanako 入口](../../phase-nine/run_on_kanako.py) 串行执行。每份回执给出主机、资源限制和退出状态。[独立审查](verification/review.md) · [SHA-256](verification/SHA256SUMS)
+在本目录使用 Python 3.9 或更高版本并启用断言，运行各项链接的程序。单位形状的整数结式和相图区间算术使用 python-flint 0.9.0，反向递推的整数证书用标准库回放，重新搜索乘子需 highspy 1.16.1 与 NumPy 2.2.4。其余脚本只需标准库。MathLab 的研究任务通过 [Kanako 入口](../../phase-nine/run_on_kanako.py) 串行执行。每份回执给出主机、资源限制和退出状态。[独立审查](verification/review.md) · [SHA-256](verification/SHA256SUMS)
 
 尚待解决的部分包括普通划分全行距的统一代数证明、阈值九剩余前缀的 Lean 内核证书、单位区间以外的完整连续形状边界和普通增长阈值临界等式上的全行判据。
