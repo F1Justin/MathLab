@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 810 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 812 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6803,3 +6803,21 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 先合并互斥三进首位，再从计数一估计后缀损失。按两组指定枝和纯类位置逐匹配核验。
 
 [原文](../phase-eleven/erdos-selfridge/no45-eight-disjoint-trits.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-FULL-HEIGHT-ROW-DIFFERENCE
+
+任意秩 n≥2 的满高板，列数不限，任意合法末行扩张和共享非负选列集权下，行差 [Z_{n+1}−(1+t)Z_n]/t 有 n−1 个简单负根。其 gamma 与低一秩空板同次，逐根在空板根左侧严格交替。
+
+强制首时刻为正的剥离项等于低两秩空板的二项倍数减去满高选列项。以棋盘权汇总后逐节点比较。
+
+[原文](../phase-eleven/full-height-columns/schubert/full-height-row-difference.md)
+
+### ML-SCHUBERT-TOP-TWO-HEIGHTS-REVERSE-THRESHOLD
+
+对最高两种列高任意可行非空选列集贡献的非零非负混合 G，沿 E_s−λG 的正参数射线，保持 s 个简单负 Z 根的锐利上界等于空板 gamma 与 G 的首项系数之比。等号时降一次，超过时恰有一枚正 gamma 根。
+
+开隙严格定号、首项消去及常数一联合计数。
+
+[原文](../phase-eleven/full-height-columns/schubert/full-height-row-difference.md)

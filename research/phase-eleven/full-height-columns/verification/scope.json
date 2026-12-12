@@ -248,7 +248,8 @@
     "research/phase-eleven/full-height-columns/schubert/penultimate-sixth-selection.md": "bb2f731af865588024e39c71a6255e5c9ee6a18e4390e99115a9122b7280823f",
     "research/phase-eleven/full-height-columns/../../phase-ten/schubert/full-column-radial-moments.md": "c7881425521a9247ae6ad250b069b1c1ea0461dda3a54afd53185397d4b02279",
     "research/phase-eleven/full-height-columns/../../phase-ten/schubert/full-column-first-short-moment.md": "35458e71369a123ff12ea5638dc2cf054d8ff9a0a349117a3479549c0d534637",
-    "research/phase-eleven/full-height-columns/../../phase-ten/schubert/one-terminal-row.md": "cb95f5320c37f674a706b65c824e4628656d9dd873668a88bbeb5814c27b87a1"
+    "research/phase-eleven/full-height-columns/../../phase-ten/schubert/one-terminal-row.md": "cb95f5320c37f674a706b65c824e4628656d9dd873668a88bbeb5814c27b87a1",
+    "research/phase-eleven/full-height-columns/schubert/penultimate-all-ranks.md": "2993408e18e8f50f47daabdfaf5c3ed01b5ce2224f9d3c214283bdc9903d6f3c"
   },
   "subsequent_scope": [
     {
@@ -394,6 +395,11 @@
       "base_commit": "3a7ddafe53cb4b09c54b367a12e055ecb534bb00",
       "decision": "消去两种最高列高的秩与选列规模限制。任意非负指定选列集权，空集权一，不要求权分解。",
       "proof_status": "精确留数、Abel 尾和正下界、相邻径向矩递推相加。两次独立核稿重算常数。有理数抽查不作为全称证明，稠密部分沿用已有精确证书。"
+    },
+    {
+      "base_commit": "e307a6d06258e12bc2444ce38edc5aa363d862c3",
+      "decision": "任意宽满高板的行差实根性与反向选列集权阈值。",
+      "proof_status": "强制首行互补恒等式及节点处正留数。仅比较行差与低一秩空板，尚未据此证明它与实际旧行严格交错。"
     }
   ]
 }
