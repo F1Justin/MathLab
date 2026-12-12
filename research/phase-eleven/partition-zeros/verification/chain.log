@@ -1,0 +1,47 @@
+kanako
+kanako_before {"available": 11757334528, "swap_free": 225280, "memory_stall_10s": 0.01, "disk_free": 3077407744000}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+f6fd38d211e5823e051c441396f764d28209cda058a8da73057cc9b3eabb8e1b  Graeffe.lean
+b2971c023260b5d547e3700e2d51c763a337832cb2bc05bb0a7f3001f44f4ac9  Kurtz.lean
+009dff62c0a6d95efc0351843ad3a49a819db7ce0d05e857166df9039c12ac23  Terminal.lean
+7151801d269e9a6e20286fadd377a6dbb058bad773f6d16b20685d02d6605bc8  SplitBack.lean
+'Graeffe.step_of_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graeffe.conj_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graeffe.of_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graeffe.of_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graeffe.negative_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.alt_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.sign_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.before_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.tail_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.before_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.tail_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.peak_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.ratio_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.ratio_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.ratio_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.radius_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.sign_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.eval_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.eval_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.splits_of_sign_brackets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.radius_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.opposite_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.good_of_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.certificate_of_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graeffe.real_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graeffe.complex_square_of_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graeffe.quadratic_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graeffe.pullback_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graeffe.splits_of_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graeffe.splits_of_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.splits_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.simple_negative_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kurtz.first_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak_bytes 1623232512
+exit_status=0

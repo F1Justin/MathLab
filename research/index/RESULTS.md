@@ -7577,3 +7577,19 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 分开固定 q 与 q=−zt 的根，逐个控制导数比的正留数，代入 Vandermonde 行列式乘积。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-bezout-endpoints.md)
+
+### ML-PART-LEAN-GRAEFFE-CHAIN
+
+Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件即推出首项实分裂。首项系数非负且常数项为正时，所有根简单负实。各行允许不同的链长。
+
+共轭与求导回推单根性，逐个分解复二次因子并下降到实数。终项用有理探针、交错符号和介值定理。
+
+[原文](../phase-eleven/partition-zeros/lean/SplitBack.lean) · [核验](../phase-eleven/partition-zeros/verification/chain.log)
+
+### ML-PART-LEAN-NINE-PREFIX
+
+阈值九的原始整数递推在 \(0\le n<36\) 的各行实分裂，根单且严格为负。一般整数区间检查成功时同样成立。
+
+证明整数列表测试的可靠性，在内核内直接归约首段。
+
+[原文](../phase-eleven/partition-zeros/lean/Prefix.lean) · [核验](../phase-eleven/partition-zeros/verification/prefix.log)

@@ -69,3 +69,17 @@ endpoint. The exact rational calculations in [direct.log](direct.log)
 check the stated margins. They do not iterate through rows or replace
 the induction. The cutoffs are sufficient bounds. The ordered source
 links the earlier bounded-window and uniform eventual results.
+
+## Lean transfer and threshold-nine prefix
+
+Independent readers checked the signed identity, the use of complex
+simplicity, the terminal probes, and the types of the minimality and
+endpoint theorems. A separate review traced the list test to the actual
+threshold-nine coefficients and inspected the split arithmetic module.
+The original 63 interval-run summaries in the fourth-phase archive
+record aggregate computations. They cannot stand in for hypotheses of
+the kernel theorem. The earlier paper already proved the mathematical
+first-failure result. The new contribution is the formal transfer and
+a finite initial range. The two successful receipts match all six
+Lean sources and all three recompiled dependencies. The reported axioms
+are confined to propext, Classical.choice and Quot.sound.

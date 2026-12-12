@@ -15,6 +15,8 @@
 
 [早期大阈值证明](ordered/large-cutoffs.md)将实递推、复积分与有界比例极限拼合，附[常数复算](ordered/check_windows.py)与[回执](verification/windows.log)。上表的实递推给出较小的显式充分界。余下阈值所需的统一行号 \(N\) 仍未显式化。
 
+[Lean 前缀证书](lean/README.md)已证明带符号 Graeffe 链的实分裂回推与严格系数判据，并从原始递推核过阈值九的第 0–35 行。首败最小性还需第 36–18419 行的内核证书。[通用定理回执](verification/chain.log) · [原行回执](verification/prefix.log)
+
 ## 起点与边界
 
 记 \(X_j(z)=\sum_{1\le m<j}z^m/m!\)，\(Y_j=e^z-1-X_j\)，
@@ -39,4 +41,4 @@
 
 在本目录使用 Python 3 运行各项链接的程序。阈值 3 的整数结式和相图区间算术使用 python-flint 0.9.0，其余脚本只需标准库。MathLab 的研究任务通过 [Kanako 入口](../../phase-nine/run_on_kanako.py) 串行执行。每份回执给出主机、资源限制和退出状态。[独立审查](verification/review.md) · [SHA-256](verification/SHA256SUMS)
 
-当前缺口包括单位形状定理中剩余阈值的全行判定、普通划分全行距的统一代数证明、阈值九前缀的内核证书和碰撞边界的完整刻画。
+当前缺口包括单位形状定理中剩余阈值的全行判定、普通划分全行距的统一代数证明、阈值九剩余前缀的内核证书和碰撞边界的完整刻画。

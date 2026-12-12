@@ -1,0 +1,24 @@
+kanako
+kanako_before {"available": 12008140800, "swap_free": 282624, "memory_stall_10s": 0.0, "disk_free": 3077889835008}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+3ffc71afbae406f3dbca33bfdb54034f1a9a341ae19ee9cc016804af255d5e4a  PrefixData.lean
+683a41b5abda603543733f245625b70378a72e5221c8350f7df1452b69371227  Prefix.lean
+16cda5bffd88ca731fb78ae1f704200ba143c940bb9caf8b2116d7e44a1d8968  MathLab/PartitionCounterexample/Arithmetic.lean
+aedd6b913050990e6b15480a9ef8d2bf83fc393fc41d3619f1915ef914f28034  MathLab/PartitionCounterexample/RealZeroTests.lean
+6dc7995bf3bb9e659b0ff25b903744e80b065f03d9b8483216ca6db837791d52  MathLab/PartitionCounterexample/Horner.lean
+'RealZeroTests.vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealZeroTests.laguerre_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealZeroTests.not_splits_of_row_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealZeroTests.not_splits_of_vertical_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Prefix.initial_check' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Prefix.coeff_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Prefix.entry_outside' depends on axioms: [propext]
+'PartitionCounterexample.Prefix.degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Prefix.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Prefix.checkRows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Prefix.initial_check' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Prefix.initial_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Prefix.first_failure_18420' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak_bytes 551350272
+exit_status=0
