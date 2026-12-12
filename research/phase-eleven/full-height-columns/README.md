@@ -2,7 +2,7 @@
 
 ## Schubert 拟阵
 
-**[全秩相邻行定理](schubert/all-ranks-arbitrary-row.md)** 给出任意宽矩形旧板接任意一行的严格交错，行差也严格交错旧行。[删横步的有限秩证明](schubert/direct-horizontal-descent.md)允许列权高于一，给出降阶判据所能保证的精确统一上界。若只问一行的简单负根，[最高两种列高定理](schubert/penultimate-all-ranks.md)允许两种列高任意混合、选列集权任意非负。[最高两种列高接任意一行](schubert/two-row-all-ranks.md)已在单位权下证明所有秩、宽度和延长列数的严格交错，因而最高三种列高任意混排均有简单负根。更一般列高的相邻行问题仍开放。
+**[全秩相邻行定理](schubert/all-ranks-arbitrary-row.md)** 给出任意宽矩形旧板接任意一行的严格交错，行差也严格交错旧行。[删横步的有限秩证明](schubert/direct-horizontal-descent.md)允许列权高于一，给出降阶判据所能保证的精确统一上界。[最高三种列高的共同交错](schubert/three-height-empty-interlacing.md)覆盖任意列数、任意非负选列集权，所有这样的板均由低一秩空板严格交错。[最高两种列高接任意一行](schubert/two-row-all-ranks.md)已在单位权下证明所有秩、宽度和延长列数的严格交错，因而最高三种列高任意混排均有简单负根。更一般列高的相邻行问题仍开放。
 
 两列旧列均高 \(n-1\) 时，任意秩、任意非负单选与双选权重，追加含零、一或两个单元的末行后，相邻两行和行差均严格交错。双选权重可以独立指定。证明在主角区展开整数行列式，在端点角区用有理尾和与 Arb 外舍入证书。
 
@@ -103,3 +103,5 @@
 [两行延长中的二项式系数比](schubert/two-row-binomial-order.md)证明中间行剥离项的 Laguerre 展开权相对双强制系数严格递减，允许末段取负值。
 
 [连续两次延长的全参数证明](schubert/two-row-all-ranks.md)通过同一个 Laguerre 多项式比较剥离项和双强制项，得到单位权下最高两种列高旧板接任意合法一行的严格交错。最高三种列高任意混排的简单负根性随之成立。[两种符号的独立复核](schubert/check_two_row_symbols.py)同时对照原始路径计数。
+
+[三种列高的全秩加权定理](schubert/three-height-empty-interlacing.md)把三种最高列高的实根性推到每个选列集可任意独立赋非负权，并给出统一的低一秩空板交错。对最矮的一种列高，两个末时刻的递推在不同节点区间分别判号。仅有一根满高列时，可将剥离项写成三个 Laguerre 符号的非负组合。

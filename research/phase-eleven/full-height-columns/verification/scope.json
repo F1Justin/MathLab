@@ -266,7 +266,10 @@
     "research/phase-eleven/full-height-columns/schubert/check_all_rank_rows.py": "3e65e90ae8409bb0cc1485b425540d426c98ce13000256ea470f876b4a8363ac",
     "research/phase-eleven/full-height-columns/schubert/two-row-comparison.md": "e87a8ba6313aec62e7aa62d030a24d4c1416f15005eb1dabcd97abc27ec1d92b",
     "research/phase-eleven/full-height-columns/schubert/two-row-binomial-order.md": "8717620ec0c8ebed92295e01079fb5b51703fc7d056c24755d120ea3647e8f59",
-    "research/phase-eleven/full-height-columns/schubert/check_two_terminal_comparison.py": "755e1ebf07560a13a0608ab6057a72d1e3d91825d0c688c7e196c108e34f2e87"
+    "research/phase-eleven/full-height-columns/schubert/check_two_terminal_comparison.py": "755e1ebf07560a13a0608ab6057a72d1e3d91825d0c688c7e196c108e34f2e87",
+    "research/phase-eleven/full-height-columns/schubert/three-height-empty-interlacing.md": "266004270de9377f46c5962c55e5479b204a00e28967c7bd5c1d2a99436117f4",
+    "research/phase-eleven/full-height-columns/schubert/check_three_heights.py": "7c21f8391981147e05cacf804f1cd979d09751f2f0cd234361d37a7ee6fc97c6",
+    "research/phase-eleven/full-height-columns/verification/three-heights-kanako.log": "2a6866ee847b189d9897cf3addc17242076a04bc55169802bf6da04229d4e526"
   },
   "subsequent_scope": [
     {
@@ -487,6 +490,11 @@
       "base_commit": "8d4872671b24cebff2ba5116d4abc522a0005bba",
       "decision": "单位权满高矩形接任意两行的行间与行差交错在所有秩、宽度和合法延长方式下成立。",
       "proof_status": "两种 Laguerre 表示给出严格根序，二项式系数比和对称对角乘法将其传到行间。以原始路径逐系数核对两种符号。"
+    },
+    {
+      "base_commit": "5a5e8e9daa980fb4c2ef4722e02d499d37f0b63e",
+      "decision": "三种最高列高由单位权扩到任意选列集权，并确定共同严格交错多项式。",
+      "proof_status": "四类路径分解。两份独立审阅核对了末端递推和 Laguerre 分解。低秩余式链及 4 至 25 秩的整数路径计数已在 Kanako 复算。"
     }
   ]
 }

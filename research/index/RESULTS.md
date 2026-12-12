@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 938 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 940 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7967,3 +7967,13 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 归一化单例模型后对短项和延迟项分别做分部求和。首块质量估计独立处理初始项，显式乘子在缺失延迟处保留正余量，连接无限几何尾。
 
 [原文](../phase-eleven/partition-zeros/ordered/gamma-medium.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-medium.log)
+
+## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-THREE-HEIGHTS-EMPTY-INTERLACER
+
+对任意 n≥4，列高任取 n−3、n−2、n−1 的 Schubert 板允许每个选列集独立赋有限非负权，空集权一。秩 n−1 空板的 Z 多项式严格交错所有这些 Z 多项式，后者均有 n 个简单负根。
+
+按最后两时刻分成四类。全短组在低一秩 Jacobi 节点用双强制分量和上一行的外向符号判号。仅一根满高的混合组有三个 Laguerre 符号的非负分解，用二阶导数和对角乘子比较两个端点。
+
+[原文](../phase-eleven/full-height-columns/schubert/three-height-empty-interlacing.md)

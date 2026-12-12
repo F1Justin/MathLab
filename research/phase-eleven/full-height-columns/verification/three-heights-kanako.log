@@ -1,0 +1,19 @@
+kanako_before {"available": 13676912640, "swap_free": 2228224, "memory_stall_10s": 0.0, "disk_free": 3077592809472}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+3e65e90ae8409bb0cc1485b425540d426c98ce13000256ea470f876b4a8363ac  check_all_rank_rows.py
+7c21f8391981147e05cacf804f1cd979d09751f2f0cd234361d37a7ee6fc97c6  check_three_heights.py
+N 2 m 2 primitive D -1 0 5
+N 3 m 2 primitive D 0 -7 0 19
+N 3 m 3 primitive D 0 -2 0 5
+N 4 m 2 primitive D 8 0 -149 0 265
+N 4 m 3 primitive D 21 0 -338 0 557
+N 4 m 4 primitive D 5 0 -74 0 117
+N 5 m 2 primitive D 0 79 0 -604 0 785
+N 5 m 3 primitive D 0 293 0 -2038 0 2481
+N 5 m 4 primitive D 0 135 0 -886 0 1039
+N 5 m 5 primitive D 0 25 0 -158 0 181
+All four classes checked by integer remainder chains for ranks 4 through 25.
+Mixed symbols and two-step recurrences agree with direct path counts.
+checked_exit=0
+peak_bytes 16101376
