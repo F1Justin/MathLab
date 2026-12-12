@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 890 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 893 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7547,3 +7547,13 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 归一化后控制带变系数的延迟和。单独隔离极小形状时初始段的跳跃，用同号段比较取代复积分。
 
 [原文](../phase-eleven/partition-zeros/ordered/gamma-direct.md) · [核验](../phase-eleven/partition-zeros/verification/direct.log)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-SINGLETON-FIVE-SIXTEEN
+
+在所有模数大于一且两两不同的有限奇数覆盖中，至少有十六个模数是五的倍数。
+
+将单元素组约束并入可吸收素数投影，改进行内七、八个深层类的容量，完整排除十五项。
+
+[原文](../phase-eleven/erdos-selfridge/singleton-five.md)
