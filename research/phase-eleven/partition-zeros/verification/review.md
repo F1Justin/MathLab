@@ -303,3 +303,19 @@ through 199. We checked the returned indices against this integer
 range. Cutoffs 11 and 12 also have independent interval history
 certificates. At 10 the present multiplier was insufficient. The
 history proof covers 10 without using it.
+
+## The full unit interval
+
+An isolated synthesis audit checked [the two theorems](../ordered/unit-theorem.md)
+against the component statements and the prior literature. The
+direction of the polynomial variable is always from \(t\) to
+\(-b\), possibly with the additional positive factor \(\rho^j\).
+The two inductions at 11 and 12 share the positivity result and
+the recurrence. Neither induction relies on an all-row theorem
+at the ordered point. The auditor checked the logarithmic
+endpoint, the exceptional possible equality at the first uncounted
+rank and the use of Dini's theorem. The statement explicitly
+credits ProgramComputer's sharper ordered fixed-rank asymptotic.
+These are internal adversarial reviews by separate AI contexts.
+External peer review and formal verification of the complete
+classification have not been recorded.

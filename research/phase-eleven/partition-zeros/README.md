@@ -2,17 +2,22 @@
 
 截至 2026 年 12 月 12 日。基线取 [8389abe](https://github.com/F1Justin/MathLab/tree/8389abe06193a27e456a22e2f4b627a8374bb425)，逐定理登记见[总索引](../../index/RESULTS.md)。
 
-| 新结果 | 证据 |
+**[单位 Gamma 形状的全阶定理](ordered/unit-theorem.md)**　对每个 \(0<\kappa\le1,\ j\ge2,\ n\ge0\)，第 \(n\) 行恰有 \(\lfloor n/j\rfloor\) 个简单负实根。任意连续 \(j+1\) 行两两严格交错，后行的同秩根更靠右。这是对所有起点都能保证的最大窗口。固定阈值、固定顺位的根在归一化坐标中一致趋向同一个边缘。
+
+\(\kappa=1\) 给出按大块数计数的有序集合划分猜想。另有[直接证明](ordered/all-orders.md)，其中阈值 2–4 引用先行文献，5–16 用[整数证书](ordered/ordered-cones.md)，15–59 用[有限乘子](ordered/ordered-medium.md)，60 起用[区段求和](ordered/ordered-sixty.md)。下表的 Gamma 证明可从圆铺法极限独立启动。
+
+| 阈值 | 全行证明 | 精确核验 |
+| --- | --- | --- |
+| 2 | [两种行距](ordered/two.md) | [回执](verification/two.log) |
+| 3 | [相邻行](ordered/three.md) · [全行距](ordered/three-window.md) | [前缀](verification/three-window.log) · [常数](verification/three-bounds.log) |
+| 4–12 | [旧行根处的变系数递推](ordered/gamma-cones.md) | [整数证书](ordered/gamma) · [前缀](verification/gamma-start.log) · [回放](verification/gamma-cones.log) |
+| 11–199 | [形状区间上的乘子](ordered/gamma-bridge.md) | [逐阈值回执](verification/gamma-bridge.log) |
+| 200 起 | [统一乘子](ordered/gamma-medium.md) | [有理界](verification/gamma-medium.log) |
+
+| 其他结果 | 证据 |
 | --- | --- |
-| **有序集合划分猜想。** 对任意 \(j\ge2,n\ge0\)，全部 \(\lfloor n/j\rfloor\) 个零点都简单且为负。任意连续 \(j+1\) 行两两严格交错，窗口长度最优。 | [全阈值定理](ordered/all-orders.md) · [5–16](ordered/ordered-cones.md) · [15–59](ordered/ordered-medium.md) · [60 起](ordered/ordered-sixty.md) |
-| 存在绝对行号 \(N\)，所有 \(n\ge N\)、所有阈值、所有 \(0<\kappa\le1\) 全行距严格交错。另有与阈值无关的 \(\epsilon>0\)，使 \(0<\kappa\le\epsilon\) 的全部行成功。单位形状猜想约化到有限行，尚无可执行的行号上界。 | [有限约化](ordered/finite-reduction.md) · [固定阈值](ordered/fixed-shapes.md) · [有理界](ordered/check_fixed.py) · [回执](verification/fixed.log) |
-| 任意 \(0<\kappa\le1\)、\(j\ge200\) 的全部行都有简单负根，行距 \(1,\ldots,j\) 严格交错。尾部尺度还可独立减小到零。 | [变系数乘子](ordered/gamma-medium.md) · [有理界](ordered/check_gamma_medium.py) · [回执](verification/gamma-medium.log) |
-| 阈值 \(j=2\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2 严格交错。 | [证明](ordered/two.md) · [精确复算](ordered/check_two.py) · [回执](verification/two.log) |
-| 阈值 \(j=3\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2、3 严格交错。40 行起允许指数与尾部尺度在单位区间内独立变化。 | [相邻行](ordered/three.md) · [全行距](ordered/three-window.md) · [结式](ordered/check_three.py) · [常数](ordered/check_three_bounds.py) · [结式回执](verification/three-window.log) · [常数回执](verification/three-bounds.log) |
 | 独立尺度 \(0\le\lambda\le1\)、任意指数 \(a>0\) 的所有行有精确公共正值区间。首个正实奇点合并处给出负实根模的下确界。 | [端点定理](ordered/gamma-fold.md) · [有理界](ordered/check_gamma_fold.py) · [回执](verification/gamma-fold.log) |
 | 同一参数域的 \(j\ge4\) 只需证明同秩根逐行右移。最远行距交错和下一行的简单负根提前成立。 | [递推](ordered/gamma-window.md) · [有理界](ordered/check_gamma_window.py) · [回执](verification/gamma-window.log) |
-| 单位形状 \(0<\kappa\le1\) 在阈值 4–12 上全行全行距严格交错。 | [变系数递推](ordered/gamma-cones.md) · [整数证书](ordered/gamma) · [前缀](verification/gamma-start.log) · [归纳回执](verification/gamma-cones.log) |
-| 单位形状在阈值 11–199 上全行全行距严格交错。对每个阈值，按参数区间构造同号段的乘子。 | [定理](ordered/gamma-bridge.md) · [整数检查](ordered/check_gamma_bridge.py) · [回执](verification/gamma-bridge.log) |
 | 普通划分 \(j\sim b W(n)^{3/2}\) 的整行零点有显式对数半径与方向联合分布。实根比例由负轴最小项决定。并列处，同一极限参数可以实现两个权重间的任意比例。 | [相图与证明](ordinary/bulk.md) · [精确下包络](ordinary/check_bulk.py) · [回执](verification/bulk.log) |
 | \(\rho=\log(1+\kappa)\sim c\sqrt j\) 时，全相位实际非实根比例有有限和公式，实轴限制的支撑至多分两段。跨过边界，非实比例按平方根增长。 | [定理](ordered/phase-mass.md) · [区间复算](ordered/check_phase_mass.py) · [回执](verification/phase-mass.log) |
 | \(\sqrt j=o(\rho),\ \rho=o(j)\)时，实根比例仅在奇分母有理相位附近保留。完整复零点分布分解为射线和面积两部分。两项相图均先取行极限。 | [定理与证明](ordered/fast-shape.md) |
@@ -24,7 +29,7 @@
 
 有序点的阈值 2–4 引用下表先行成果。阈值 5–16 的[整数证书](ordered/cones)刻画所有可能导致归纳失败的历史，可用[标准库程序](ordered/cones/verify_cone.py)独立[回放](verification/cones.log)。阈值 15–59 的[乘子](ordered/check_medium.py)和 60 起的[统一估计](ordered/check_sixty.py)只需有理数计算，分别附[乘子回执](verification/medium.log)和[大阈值回执](verification/sixty.log)。
 
-[早期大阈值证明](ordered/large-cutoffs.md)将实递推、复积分与有界比例极限拼合，附[常数复算](ordered/check_windows.py)与[回执](verification/windows.log)。第一版实递推给出[有序界](ordered/ordered-direct.md)与[单位区间界](ordered/gamma-direct.md)，附[复算](ordered/check_direct.py)和[回执](verification/direct.log)。[阈值一万版](ordered/gamma-ten-thousand.md)附[复算](ordered/check_ten_thousand.py)和[回执](verification/ten-thousand.log)。上表列出改进后的充分界。余下阈值所需的统一行号 \(N\) 仍未显式化。
+[早期大阈值证明](ordered/large-cutoffs.md)、[固定阈值证明](ordered/fixed-shapes.md)和[有限约化](ordered/finite-reduction.md)还处理独立尺度。第一版实递推给出[有序界](ordered/ordered-direct.md)与[单位区间界](ordered/gamma-direct.md)，随后改进到[阈值一万](ordered/gamma-ten-thousand.md)。上表列出现在的全行结论。
 
 [Lean 前缀证书](lean/README.md)已证明带符号 Graeffe 链的实分裂回推与严格系数判据，并从原始递推核过阈值九的第 0–35 行。首败最小性还需第 36–18419 行的内核证书。[通用定理回执](verification/chain.log) · [原行回执](verification/prefix.log)
 
@@ -52,4 +57,4 @@
 
 在本目录使用 Python 3 运行各项链接的程序。单位形状的整数结式和相图区间算术使用 python-flint 0.9.0，反向递推的整数证书用标准库回放，重新搜索乘子需 highspy 1.16.1 与 NumPy 2.2.4。其余脚本只需标准库。MathLab 的研究任务通过 [Kanako 入口](../../phase-nine/run_on_kanako.py) 串行执行。每份回执给出主机、资源限制和退出状态。[独立审查](verification/review.md) · [SHA-256](verification/SHA256SUMS)
 
-当前缺口包括单位形状定理中剩余阈值的全行判定、普通划分全行距的统一代数证明、阈值九剩余前缀的内核证书和碰撞边界的完整刻画。
+尚待解决的部分包括普通划分全行距的统一代数证明、阈值九剩余前缀的 Lean 内核证书、单位区间以外的完整连续形状边界和普通增长阈值临界等式上的全行判据。

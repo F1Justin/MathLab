@@ -8051,3 +8051,19 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 引入修正的三阶矩与三次多项式，实根的定向穿越两次交换变量。用有理函数留数与平方分解控制记忆项，保证判别式严格为正。时间二十用整数 Sturm 起始，更小参数由原阵列证书覆盖。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-third-retained.md)
+
+### ML-GAMMA-UNIT-ALL-ROWS
+
+对所有整数 \(n\ge0,\ j\ge2\) 和所有 \(0<\kappa\le1\)，Gamma 划分行恰有 \(\lfloor n/j\rfloor\) 个简单负根，相距 1 到 \(j\) 的行有向严格交错。任意起点均能保证的最大窗口长 \(j+1\)。
+
+阈值 2、3 用奇点比较，4–12 用根处的全历史界与整数证书，11–199 用参数区间上的同号段乘子，200 起用显式统一乘子。各段均从独立于有序点全阶结论的起点出发。
+
+[原文](../phase-eleven/partition-zeros/ordered/unit-theorem.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
+
+### ML-GAMMA-UNIT-MONOTONE-EDGE
+
+固定整数 \(j\ge2\) 和根顺位 \(i\ge1\)。在归一化标记 \(-t\kappa^{j-1}/j!\) 下，第 \(i\) 小的根模从第 \(ij\) 行起严格下降到精确正值区间端点。收敛对含圆铺法边界的整个 \([0,1]\) 一致。
+
+在超过端点的每个标记处，低于该标记的根数单调增加且不能有上界，否则最终符号固定。紧区间上的单调收敛给一致性。
+
+[原文](../phase-eleven/partition-zeros/ordered/unit-theorem.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
