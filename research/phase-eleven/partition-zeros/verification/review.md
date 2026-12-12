@@ -734,3 +734,22 @@ the integer orders of the large-block series.
 The [algebra replay](../ordered/check_gamma_contacts.py)
 includes the Laurent coefficient and the residue phase in
 [the receipt](gamma-contacts.log).
+
+## Endpoint contacts and whole-row logarithmic phases
+
+The endpoint review was independent of the single-cut and
+tangency reviews. It checked the exclusion of further multiple
+roots, the angular bound, the coefficient contour near and away
+from coalescence, signed shifts and the mean square at exponent
+one. The half-circle argument explicitly separates the one-root
+region. The references distinguish earlier separated cases.
+
+A separate review of the logarithmic-window proof tested the
+uniformity at arbitrarily small log shapes, real marking tails,
+bounded-chart extraction and both sides of the finite fold.
+The two scaled log-radius slopes on its oscillating side are
+\(-2/3\) and \(-1/2\), including at the opposite phase. The
+earlier iterated actual fraction limit is distinguished from the
+present fixed-cutoff window statement. The
+[exact algebra](../ordered/check_gamma_log_window.py)
+is [replayed here](gamma-log-window.log).

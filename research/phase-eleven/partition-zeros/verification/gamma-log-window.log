@@ -1,0 +1,12 @@
+kanako
+public_source=https://github.com/F1Justin/MathLab/blob/c7c847d66eb58b8da992976f42bc28fa5884ff45/research/phase-eleven/partition-zeros/ordered/check_gamma_log_window.py
+c2530fac8e3eddb0df97bbc5b6458293f6ea1b4236cafaf9c7cad26c06c3b694  check_gamma_log_window.py
+check_gamma_log_window.py: OK
+kanako_before {"available": 12512264192, "swap_free": 57344, "memory_stall_10s": 0.0, "disk_free": 3076022341632}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+double-root derivative, extra-pair second moment, simple satellite and one-sided gap 1/6
+log radius through fourth degree and exponential divided difference through second degree
+opposite-phase gap by exact polynomial interpolation: curvature pi^2/4, linear term 5pi/6
+minimum correction 7pi^2/12 + 4/3; independent of the bounded cell offset
+peak_bytes 11972608
+exit_status=0

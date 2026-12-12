@@ -9207,3 +9207,21 @@ N=2d，θ_N=1/[36(N+2)(1/2+log N)]，0<q+z≤θ_N 且 q,z>0 时 G_{N−1}'(q,z) 
 对二元路径按 B 的个数分组，约束前缀位置占用率并对插入一个位置的权重倍数取期望，得严格递减交错和和正根下界。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-sparse-prefix-window.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
+### ML-PART-GAMMA-ENDPOINT-CONTACT
+
+零比例形状上，额外最小奇点均为简单根。若仅正实双根处出现额外并列，所有固定正指数最终全行简单负实根，最终全行距严格交错恰当指数大于 1。指数至多 1 时相邻弱交错以正下密度失败。
+
+主对合并时单独提取额外简单根的系数，比较相邻阶差，在指数一处由辐角和均方严格分离。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-endpoint-contact.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-log-window.log)
+
+### ML-PART-GAMMA-LOG-WINDOW
+
+对任意固定 \(C>0\) 及充分大的 \(j\)，在 \(0<\log(1+\kappa)\le C\sqrt j\) 上，Gamma 最终全窗口严格交错、零非实比例及正实双根处无更小模奇点三者等价。
+
+实轴尾部作一致圆周比较，紧标记上用 Lambert 分支竞争，利用两侧斜率之差在正实折点精确判定。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-log-window.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-log-window.log)
