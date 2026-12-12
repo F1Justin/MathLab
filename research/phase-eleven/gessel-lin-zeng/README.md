@@ -188,3 +188,5 @@ python3 -B verify.py
 [保留端的全负轴定理](retained-small-proportion-full-interlacing.md)给出绝对常数 ε>0。对充分大的 k，保留 0≤m≤εk 个带横线字母的每个等权列都有 k+m−1 个简单负根，逐列严格交错。结合[删除端](small-proportion-full-interlacing.md)，两端均覆盖固定正比例。比例界与起始秩尚无显式数值。
 
 [任意内部比例的唯一复驻点](interior-unified-saddle.md)把删除端和保留端都化为同一个上半平面方程。对所有负实 x 与 0<m/k<1，该方程有且仅有一个简单根。主相位沿 V 严格递增，对相邻列的主相位增量严格在 0 与 π 之间。实际系数还需要全局轮廓估计。
+
+[纯虚标记的交错定理](interior-imaginary-axis.md)对每个固定时间成立。递推多项式在非正标记参数下只有非负实根，导数比给交错。矩法把实根位置转化为虚轴上时间系数的指数上界。

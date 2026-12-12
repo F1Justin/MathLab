@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 828 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 829 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6971,3 +6971,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 互斥首位合并后仅余四型。对每个首位匹配改变低素数条件密度帽，五套共同必要条件以整数交叉相乘检验，四型均无解。
 
 [原文](../phase-eleven/erdos-selfridge/no45-nine-folded-groups.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-IMAGINARY-TIME-PICK
+
+对任意 ξ≥0 和时间 n≥1，递推 a_n(q,−ξ) 全部零点为非负实数，a_n/(𝒟a_{n−1}) 是上半平面自映射。相应时间系数在纯虚标记上有式 (5) 的指数上界，允许参数沿序列趋近。
+
+正留数在求导后保留，倒数多项式的对数系数逐阶收敛，由根测度的矩识别解析极限并取割线边界。
+
+[原文](../phase-eleven/gessel-lin-zeng/interior-imaginary-axis.md)

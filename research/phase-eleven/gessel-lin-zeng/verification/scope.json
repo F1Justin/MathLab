@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "cdce47b5f8962392c6a0821173bc187f51c1f0e49c581350ae4dccda9c806117",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "29f3f6406b7d303a327b960382a2ed9c5701db8af4e533a538dbb0dac327e06e",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -301,6 +301,11 @@
       "base_commit": "53de538bd8c46530f6b437823785231f494bb602",
       "decision": "统一内部比例的驻点方程并严格确定主相位方向。",
       "proof_status": "解析驻点定理，尚缺相应鞍点支配实际系数的全局估计。"
+    },
+    {
+      "base_commit": "a9d7a6832846b47f1a27e11a2ccb0774621c9e99",
+      "decision": "用固定时间的实根定理提供虚轴边界估计。",
+      "proof_status": "所有非负 ξ 的 Pick 比及增长率上界。原等权列是从这些多项式中另取的系数。"
     }
   ]
 }
