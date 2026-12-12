@@ -7959,3 +7959,11 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 由共线和对偶关系界定闭邻域打包，构造支配集及内点不交路径，逐项满足严格点割判据。
 
 [原文](../phase-eleven/vizing/vertex-cuts-and-plane-incidence.md)
+
+### ML-GAMMA-UNIT-TWO-HUNDRED
+
+任意 \(j\ge200,\ 0<a\le1,\ 0\le\lambda\le a\) 下，独立尺度的 Gamma 行全都只有简单负根，行距 1 到 \(j\) 全部有向严格交错。特别地对角 \(a=\lambda=\kappa\) 覆盖整个单位形状区间。
+
+归一化单例模型后对短项和延迟项分别做分部求和。首块质量估计独立处理初始项，显式乘子在缺失延迟处保留正余量，连接无限几何尾。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-medium.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-medium.log)

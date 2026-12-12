@@ -245,3 +245,18 @@ hypothesis and spell out the resulting first-contact test.
 The [constant checks](gamma-window.log) are independent of the
 previous script. Neither implication establishes rightward movement
 for an arbitrary exponent.
+
+## A variable-coefficient multiplier from cutoff 200
+
+The isolated review of [the multiplier](../ordered/gamma-medium.md)
+found a direction error in a numerical check for the upper bound
+on the short mean. The function \(x/(1-1/E)\) decreases in \(E\).
+The corrected check uses the lower bound \(e^{.694}>2\) to deduce
+the upper bound \(2\cdot.694\). We made the start of the \(Z\)
+induction explicit, included the correction to \(c_{r+3}\) and
+retained the geometric remainder in the terminal checks. The
+[Kanako receipt](gamma-medium.log) is for the corrected script.
+The separate audit also checked the initial history with variable
+\(B_0\), both growth coefficients in the delayed sum, the missing
+delay and the switch to the geometric tail. The cited weight
+calculations are algebraic and require no earlier cutoff bound.

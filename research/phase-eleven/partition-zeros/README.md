@@ -6,7 +6,7 @@
 | --- | --- |
 | **有序集合划分猜想。** 对任意 \(j\ge2,n\ge0\)，全部 \(\lfloor n/j\rfloor\) 个零点都简单且为负。任意连续 \(j+1\) 行两两严格交错，窗口长度最优。 | [全阈值定理](ordered/all-orders.md) · [5–16](ordered/ordered-cones.md) · [15–59](ordered/ordered-medium.md) · [60 起](ordered/ordered-sixty.md) |
 | 存在绝对行号 \(N\)，所有 \(n\ge N\)、所有阈值、所有 \(0<\kappa\le1\) 全行距严格交错。另有与阈值无关的 \(\epsilon>0\)，使 \(0<\kappa\le\epsilon\) 的全部行成功。单位形状猜想约化到有限行，尚无可执行的行号上界。 | [有限约化](ordered/finite-reduction.md) · [固定阈值](ordered/fixed-shapes.md) · [有理界](ordered/check_fixed.py) · [回执](verification/fixed.log) |
-| 任意 \(0<\kappa\le1\)、\(j\ge10000\) 的全部行都有简单负根，行距 \(1,\ldots,j\) 严格交错。 | [单位区间](ordered/gamma-ten-thousand.md) · [有理界](ordered/check_ten_thousand.py) · [回执](verification/ten-thousand.log) |
+| 任意 \(0<\kappa\le1\)、\(j\ge200\) 的全部行都有简单负根，行距 \(1,\ldots,j\) 严格交错。尾部尺度还可独立减小到零。 | [变系数乘子](ordered/gamma-medium.md) · [有理界](ordered/check_gamma_medium.py) · [回执](verification/gamma-medium.log) |
 | 阈值 \(j=2\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2 严格交错。 | [证明](ordered/two.md) · [精确复算](ordered/check_two.py) · [回执](verification/two.log) |
 | 阈值 \(j=3\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2、3 严格交错。40 行起允许指数与尾部尺度在单位区间内独立变化。 | [相邻行](ordered/three.md) · [全行距](ordered/three-window.md) · [结式](ordered/check_three.py) · [常数](ordered/check_three_bounds.py) · [结式回执](verification/three-window.log) · [常数回执](verification/three-bounds.log) |
 | 独立尺度 \(0\le\lambda\le1\)、任意指数 \(a>0\) 的所有行有精确公共正值区间。首个正实奇点合并处给出负实根模的下确界。 | [端点定理](ordered/gamma-fold.md) · [有理界](ordered/check_gamma_fold.py) · [回执](verification/gamma-fold.log) |
@@ -22,7 +22,7 @@
 
 有序点的阈值 2–4 引用下表先行成果。阈值 5–16 的[整数证书](ordered/cones)刻画所有可能导致归纳失败的历史，可用[标准库程序](ordered/cones/verify_cone.py)独立[回放](verification/cones.log)。阈值 15–59 的[乘子](ordered/check_medium.py)和 60 起的[统一估计](ordered/check_sixty.py)只需有理数计算，分别附[乘子回执](verification/medium.log)和[大阈值回执](verification/sixty.log)。
 
-[早期大阈值证明](ordered/large-cutoffs.md)将实递推、复积分与有界比例极限拼合，附[常数复算](ordered/check_windows.py)与[回执](verification/windows.log)。第一版实递推给出[有序界](ordered/ordered-direct.md)与[单位区间界](ordered/gamma-direct.md)，附[复算](ordered/check_direct.py)和[回执](verification/direct.log)。上表列出改进后的充分界。余下阈值所需的统一行号 \(N\) 仍未显式化。
+[早期大阈值证明](ordered/large-cutoffs.md)将实递推、复积分与有界比例极限拼合，附[常数复算](ordered/check_windows.py)与[回执](verification/windows.log)。第一版实递推给出[有序界](ordered/ordered-direct.md)与[单位区间界](ordered/gamma-direct.md)，附[复算](ordered/check_direct.py)和[回执](verification/direct.log)。[阈值一万版](ordered/gamma-ten-thousand.md)附[复算](ordered/check_ten_thousand.py)和[回执](verification/ten-thousand.log)。上表列出改进后的充分界。余下阈值所需的统一行号 \(N\) 仍未显式化。
 
 [Lean 前缀证书](lean/README.md)已证明带符号 Graeffe 链的实分裂回推与严格系数判据，并从原始递推核过阈值九的第 0–35 行。首败最小性还需第 36–18419 行的内核证书。[通用定理回执](verification/chain.log) · [原行回执](verification/prefix.log)
 
