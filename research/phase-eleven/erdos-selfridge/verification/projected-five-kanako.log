@@ -1,0 +1,59 @@
+MainPID=0
+LoadState=not-found
+ActiveState=inactive
+kanako_before {"available": 12152008704, "swap_free": 143360, "memory_stall_10s": 0.0, "disk_free": 3078132875264}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+09ea2cec15f917cca655985610a68684ee9478bd47f156b363c58e11c8e03a87  verify_mixed_fifteen.py
+39fb328465beaf77e134045a950607f2e3deec200cafbcea2b6ed2ba98b7985d  verify_projected_five.cpp
+272c6e1488c980896686c7d11f6206e5d76a8b8620c35fada6c3873c826c0cd9  prepare_projected_five.py
+f53d292c550c6f53c30ecdef04dc4ae7c1a7751f6c537b42024a7cb697242194  full_suffix_moments.txt
+2000000000 666666667 142857143
+1500000000 144984255 142857143
+1428571429 46842111 44733756
+1333333334 40454819 38016385
+1333333334 25981976 24254093
+1384615385 13505301 15615963
+1375000000 11426207 12810560
+1400000000 8051594 10344828
+1363636364 8051594 9426058
+1384615385 8051594 8019009
+1428571429 8051594 7466402
+1400000000 8051594 6976745
+1352941177 8051594 6168425
+1444444445 8051594 5840072
+1380952381 8051594 5606396
+size 12 nested threshold 261417073 ideals 101127 pair bound 236 triple bound 87 tested 0 remaining 0 complete 1
+size 12 nested 5 threshold 261417073 ideals 123 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size 12 nested 6 threshold 261417073 ideals 39 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size 12 nested 7 threshold 261417073 ideals 13 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size 12 nested 8 threshold 261417073 ideals 5 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size=12 exit=0
+size 13 nested threshold 261417073 ideals 448231 pair bound 2042 triple bound 1064 tested 0 remaining 0 complete 1
+size 13 nested 5 threshold 261417073 ideals 422 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size 13 nested 5 5 threshold 261417073 ideals 2 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size 13 nested 6 threshold 261417073 ideals 123 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size 13 nested 7 threshold 261417073 ideals 39 pair bound 1 triple bound 0 tested 0 remaining 0 complete 1
+size 13 nested 8 threshold 261417073 ideals 13 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size 13 nested 9 threshold 261417073 ideals 5 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size=13 exit=0
+size 14 nested threshold 261417073 ideals 2069757 pair bound 13895 triple bound 8000 tested 173 remaining 0 complete 1
+size 14 nested 5 threshold 261417073 ideals 1531 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size 14 nested 5 5 threshold 261417073 ideals 5 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size 14 nested 5 6 threshold 261417073 ideals 2 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size 14 nested 6 threshold 261417073 ideals 422 pair bound 5 triple bound 2 tested 0 remaining 0 complete 1
+size 14 nested 7 threshold 261417073 ideals 123 pair bound 8 triple bound 6 tested 0 remaining 0 complete 1
+size 14 nested 8 threshold 261417073 ideals 39 pair bound 1 triple bound 1 tested 0 remaining 0 complete 1
+size 14 nested 9 threshold 261417073 ideals 13 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size 14 nested 10 threshold 261417073 ideals 5 pair bound 0 triple bound 0 tested 0 remaining 0 complete 1
+size=14 exit=0
+survives 261861663 | 3 | 7 9 | 21 27 99 117 | 11 13 33 39 49 63 81
+survives 261861663 | 3 | 9 21 | 7 27 99 117 | 11 13 33 39 49 63 81
+survives 261623805 | 3 | 9 11 49 63 | 7 13 27 99 | 21 33 39 81 117
+survives 261623805 | 3 | 9 11 49 63 | 13 21 27 99 | 7 33 39 81 117
+survives 261623805 | 3 | 9 11 49 63 | 7 27 39 99 | 13 21 33 81 117
+survives 261623805 | 3 | 9 11 49 63 | 21 27 39 99 | 7 13 33 81 117
+survives 261623805 | 3 | 9 11 49 63 | 7 27 33 117 | 13 21 39 81 99
+survives 261623805 | 3 | 9 11 49 63 | 21 27 33 117 | 7 13 39 81 99
+size 15 nested threshold 261417073 ideals 9878888 pair bound 77478 triple bound 46582 tested 63371 remaining 8 complete 0
+size=15 exit=1
+peak_bytes 135802880

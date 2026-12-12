@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "f7ec2c1ac322ccac4f9d458d9ce94ce6589d8c2e2b7ed2e0775ef1ad89307e6a",
+    "research/phase-eleven/erdos-selfridge/README.md": "6bc70c923c610e617afae589b3e0d69880215cbc554930ae876069fcf5ad7f14",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -730,6 +730,11 @@
       "base_commit": "eba93e581d19440250f0b116d166d44b6aa8fcd7",
       "decision": "对所有奇数互异覆盖约束五进首位中含外部素因子的模数，不限纯三五类数量。",
       "proof_status": "三条五进路径、单项费用与柱交集的联合计数。"
+    },
+    {
+      "base_commit": "6456eeabc166a3630c33c1afc409736ed737ffb8",
+      "decision": "对所有互异奇数覆盖排除至多十四个五倍模数。",
+      "proof_status": "四组递归交集界及整数向上舍入。原批次十四项退出零，十五项初探提前停止。"
     }
   ]
 }

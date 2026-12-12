@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 888 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 889 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7511,3 +7511,13 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 利用点对、圆对关联上界，五圆十点时交换圆心与已知点调用五点引理。各参数给出构造。
 
 [原文](../phase-eleven/unit-distance/half-unit-circles.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-FIVE-PROJECTED-FIFTEEN
+
+在所有模数大于一且两两不同的有限奇数覆盖中，至少有十五个模数是五的倍数。
+
+对一个首位组选择代价较低的素数投影，另三组逐层取交。穷尽十四项的规范约数闭集和深层分支。
+
+[原文](../phase-eleven/erdos-selfridge/five-projected-fibres.md)
