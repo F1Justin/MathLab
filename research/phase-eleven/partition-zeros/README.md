@@ -1,5 +1,7 @@
 # 集合划分零点
 
+[149 页合订稿](../../../papers/editions/partition-zeros/partition-zeros.pdf) · [LaTeX 源码](../../../papers/editions/partition-zeros/partition-zeros-source.zip) · [独立复算包](../../../papers/editions/partition-zeros/partition-zeros-reproduction.zip) · [解压复算回执](../../../papers/editions/partition-zeros/edition-replay.log)
+
 截至 2026 年 12 月 12 日。基线取 [8389abe](https://github.com/F1Justin/MathLab/tree/8389abe06193a27e456a22e2f4b627a8374bb425)，逐定理登记见[总索引](../../index/RESULTS.md)。
 
 **[单位 Gamma 形状的全阶定理](ordered/unit-theorem.md)**　对每个 \(0<\kappa\le1,\ j\ge2,\ n\ge0\)，第 \(n\) 行恰有 \(\lfloor n/j\rfloor\) 个简单负实根。任意连续 \(j+1\) 行两两严格交错，后行的同秩根更靠右。这是对所有起点都能保证的最大窗口。固定阈值、固定顺位的根在归一化坐标中一致趋向同一个边缘。
@@ -41,7 +43,7 @@
 
 [早期大阈值证明](ordered/large-cutoffs.md)、[固定阈值证明](ordered/fixed-shapes.md)和[有限约化](ordered/finite-reduction.md)还处理独立尺度。第一版实递推给出[有序界](ordered/ordered-direct.md)与[单位区间界](ordered/gamma-direct.md)，随后改进到[阈值一万](ordered/gamma-ten-thousand.md)。上表列出现在的全行结论。
 
-[Lean 前缀证书](lean/README.md)已证明带符号 Graeffe 链的实分裂回推与严格系数判据，并从原始递推核过阈值九的第 0–35 行。首败最小性还需第 36–18419 行的内核证书。[通用定理回执](verification/chain.log) · [原行回执](verification/prefix.log)
+[Lean 前缀证书](lean/README.md)已证明带符号 Graeffe 链的实分裂回推与严格系数判据，并从原始递推核过阈值九的第 0–100 行。逐系数向外取整、任意长度的平方链和终端严格比较已接入内核。首败最小性还需第 101–18419 行的内核证书。[舍入定理](lean/Rounded-notes.md) · [内核证明](lean/Range.lean) · [回执](verification/range.log)
 
 ## 起点与边界
 

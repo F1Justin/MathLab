@@ -1,6 +1,6 @@
 # The threshold-nine prefix in Lean
 
-[Prefix.lean](Prefix.lean) proves that for every \(0\le n<36\) the
+[Range.lean](Range.lean) proves that for every \(0\le n<101\) the
 original threshold-nine row splits over the reals, with distinct,
 strictly negative roots. Constant rows have no roots. This uses
 [the original integer recurrence](../../../../formal/MathLab/PartitionCounterexample/Arithmetic.lean)
@@ -54,12 +54,30 @@ for an arbitrary interval where the check succeeds.
 `PartitionCounterexample.Prefix.first_failure_18420` still takes two
 arguments. The existing [row 18420 theorem](../../../phase-ten/lean/Row18420PureKernel.lean)
 has the type of the first argument. The second requires real splitting
-for every \(36\le n<18420\). The earlier interval computations establish
-that prefix in the paper, but the historical run summaries do not
-supply kernel terms for every step and terminal comparison. A scalable
-route is to verify rounded integer coefficient enclosures through
-each squaring and certify the terminal comparisons from the enclosures.
-This needs a sound rounding proof as well as row data.
+for every \(36\le n<18420\).
+
+[Rounded.lean](Rounded.lean) now proves the soundness of the
+[rounded chain](Rounded-notes.md) and applies it to row 36 with
+a nondegenerate initial interval. The exponent is chosen separately
+for each coefficient and each iteration. There is no assumed bound
+on mantissa size. The [next range](Range.lean) uses the same rule
+with parameter 48 and the following numbers of signed squarings.
+
+| Rows | Steps |
+| --- | --- |
+| 37 through 42 | 0 |
+| 43 through 62 | 1 |
+| 63 through 100 | 2 |
+
+The kernel checks these schedules. Their optimality is not required.
+The combined theorem is `PartitionCounterexample.Rounded.initial_rows`.
+The new `Rounded.first_failure_18420` takes the same endpoint
+and only requires the remaining prefix \(101\le n<18420\).
+The paper covers this prefix by Arb interval computations. The
+historical summaries do not supply the kernel terms. Re-evaluating
+the initial recurrence separately for each row and using a quadratic
+number of product slots for each squaring make this implementation
+expensive at large degrees.
 
 ## Reproduction
 
@@ -73,3 +91,9 @@ The [chain](../verification/chain.log) and [prefix](../verification/prefix.log)
 receipts record the hashes and axiom reports. The prefix run recompiles
 Arithmetic, RealZeroTests and Horner from source. It does not rebuild
 the large endpoint theorem.
+
+Next run `bash verify_rounded.sh` then `bash verify_range.sh`.
+Copy [RoundedBoxes.lean](../../../phase-nine/lean/RoundedBoxes.lean)
+to the working directory or set `MATHLAB_BOX_SOURCE` to its path.
+The [rounded](../verification/rounded.log) and [range](../verification/range.log)
+receipts report each file digest and the axioms of the checked theorems.

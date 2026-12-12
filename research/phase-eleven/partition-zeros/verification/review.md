@@ -496,3 +496,23 @@ normalization. An initial version used Python division of two
 integers in a degree-zero binomial coefficient. The corrected
 version forces a rational denominator, as in the [receipt](variance-window.log).
 The general estimates are analytic.
+
+## Outward-rounded kernel checks
+
+An independent reader audited the two signs in the diagonal formula,
+the closure of the degree bound, the rebasings of the two endpoint
+products and the roundings made before summation. The review traced
+the terminal comparison to the exact polynomial chain. A separate
+reader checked the interval union, constant rows, the logical type
+of the minimality reduction, the hashes in [rounded.log](rounded.log)
+and [range.log](range.log), and the existing connection to labelled
+set partitions. Both computations were run with Lean 4.35.0.
+Small independent kernel reductions replace a single oversized
+reduction. No native evaluation is used for any theorem.
+
+The earlier article established the mathematical minimality by
+interval arithmetic. The new formalization covers rows 36 through
+100 in addition to the previous 0 through 35. Its conditional
+theorem still expects the existing endpoint statement and the
+unverified kernel prefix from 101 through 18419. The first edition
+of the collected paper freezes the code before these new checks.

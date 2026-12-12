@@ -8545,3 +8545,19 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 比较二字母项的无放回取样和有放回模型，统一控制其余尾项，再用阶乘矩处理临界值。
 
 [原文](../phase-eleven/gessel-lin-zeng/row-moment-obstruction.md)
+
+### ML-PART-LEAN-ROUNDED-CHAIN
+
+Lean 内核证明逐系数独立二进制指数的向外取整能沿任意有限带符号 Graeffe 链保持包围。对任意自然数系数列表，若含正常数项且检查通过，则原多项式实分裂，所有根互异且严格为负。
+
+对角卷积逐项换指数，按任意精度表迭代后用整数端点验证 Kurtz 严格不等式。原行 36 的常数项确有非零区间宽度。
+
+[原文](../phase-eleven/partition-zeros/lean/Rounded.lean) · [核验](../phase-eleven/partition-zeros/verification/rounded.log)
+
+### ML-PART-LEAN-ROUNDED-RANGE
+
+阈值九由真实整数递推得到的第 0 至 100 行均经 Lean 内核证明实分裂且所有根互异、严格为负。第 18420 行首败归约中未闭合的前缀为 \(101\le n<18420\)。
+
+第 36 行验证非零舍入宽度，37–42 行无平方，43–62 行一步，63–100 行两步，再用区间覆盖合并旧起点。
+
+[原文](../phase-eleven/partition-zeros/lean/Range.lean) · [核验](../phase-eleven/partition-zeros/verification/range.log)

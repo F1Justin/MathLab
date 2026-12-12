@@ -1,0 +1,27 @@
+kanako
+kanako_before {"available": 12355575808, "swap_free": 274432, "memory_stall_10s": 0.27, "disk_free": 3075845812224}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+921cdef2400edc07c4cb57b119740c8a28269be539228bd71e6d1e868a433f27  Range.lean
+'PartitionCounterexample.Rounded.segment_37' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_43' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_48' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_53' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_58' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_63' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_66' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_69' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_72' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_75' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_78' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_81' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_84' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_87' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_90' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_93' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_96' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.segment_99' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.initial_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Rounded.first_failure_18420' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak_bytes 1113583616
+exit_status=0

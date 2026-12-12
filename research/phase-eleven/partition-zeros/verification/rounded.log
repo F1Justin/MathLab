@@ -1,0 +1,24 @@
+kanako
+kanako_before {"available": 12752920576, "swap_free": 131072, "memory_stall_10s": 0.05, "disk_free": 3076564590592}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+eb1ba5dd18af0cc8078e970ad4602174f6b602480148b96eaa8bc66a2d72a56e  RoundedBoxes.lean
+'MathLab.PhaseNine.row18420_box_check' does not depend on any axioms
+'MathLab.PhaseNine.row18420_box_implication' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Box.roundDiv_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Box.mul_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.Rect.mulAt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MathLab.PhaseNine.fails_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+bb8754472fed885cabc02ed6f2ebb40b7f011b295a822a8e605357e5a6dc55ec  Rounded.lean
+'PartitionCounterexample.Rounded.step_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Rounded.rebase_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Rounded.advance_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Rounded.run_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Rounded.terminal_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Rounded.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Rounded.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Rounded.checkRows_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PartitionCounterexample.Rounded.row36_check' depends on axioms: [propext, Quot.sound]
+'PartitionCounterexample.Rounded.row36' depends on axioms: [propext, Classical.choice, Quot.sound]
+peak_bytes 676032512
+exit_status=0
