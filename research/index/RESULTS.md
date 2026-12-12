@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 952 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 954 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8087,3 +8087,21 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 用邻列实际覆盖的行降低每列的预估费用，按同侧选点数分类。PG(3,2) 在单点邻列按漏行统一付费，并由删点支配构造等号。
 
 [原文](../phase-eleven/vizing/projective-space-incidence.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-GENERALIZED-QUADRANGLES
+
+任意阶 (q,q)、q≥2 的有限广义四边形关联图对所有搭档及非负列权有系数 2q²+1 的乘积下界。普通下界另加含边分量数。
+
+对删去已选点和遗漏点后的边，沿唯一三步路径对应至一对非关联顶点，再控制遗漏点的外边界。
+
+[原文](../phase-eleven/vizing/generalized-quadrangle-incidence.md)
+
+### ML-DOMINATION-GENERALIZED-QUADRANGLE-DIFFERENCE
+
+若有限广义四边形的参数满足 (s−t)²<4(s+t+1)，则其关联图支配数为 2st+1。
+
+用未支配点线的加权计数界对二次式配方，再由距关联边二步的顶点集给上界。
+
+[原文](../phase-eleven/vizing/generalized-quadrangle-incidence.md)

@@ -35,3 +35,5 @@ Heawood 图对任意搭档满足 Vizing 不等式，常数一对无边搭档可�
 设 $k=\gamma(F)$，$r$ 为最大度点中闭邻域两两不交的最大点数。若 $n\ge k\Delta$ 且点连通度 $\kappa\ge 2r(\Delta+1-n/k)$，任意搭档及非负列成本均有常数一投影。后一式严格且 $n>2k$ 时，每个含边的搭档分量还给普通乘积下界多加一。所有有限射影平面、仿射平面的点线关联图都满足严格情形。[点割与有限平面](vertex-cuts-and-plane-incidence.md)
 
 [点与超平面](projective-space-incidence.md)在所有 $d\ge3$ 的有限射影空间上给任意搭档和非负列成本以系数 $2(q+1)$。除 $\mathrm{PG}(3,2)$ 外，每个含边分量再使普通下界多一。例外图与每点挂一叶的 $K_{30}$ 恰取等。
+
+[广义四边形](generalized-quadrangle-incidence.md)给所有 $\mathrm{GQ}(q,q)$ 关联图的全搭档带权不等式，普通下界再加含边分量数。非等阶时若 $(s-t)^2<4(s+t+1)$，单图支配数也恰为 $2st+1$。
