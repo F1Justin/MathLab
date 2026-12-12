@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1041 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1043 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8925,3 +8925,21 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 利用原点全部重数和根一的节点约束，消去展开式一次与二次项。任意复取值点另有两平方型的下界。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-shifted-node-test.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-ONE-POINT-DIRECTIONAL-THREE-TENTHS
+
+1693 点底图任加一个平面点后，存在同一真五染分布，使全部 454 个旧 √3 端对同色率至少 3/10、237 个旧长度二端对至多 23/100。
+
+交换双色连通分量，按可补色行调整权重后重新从颜色字逐对复核。
+
+[原文](../phase-eleven/unit-distance/eleven-joint-law.md)
+
+### ML-UNIT-RESIDUE-ELEVEN-JOINT-TRIANGLE
+
+仅以两个同色率联系两侧时，旧端点的有方向线性不等式与剩余域 F11 的实子域平面全体有限构型的局部真五染分布，其共同可行参数域含面积 18/726² 的三角形。
+
+在 Madore 的约化方法上选三份明确的有限图着色，在陪集内把平移、等距与标签平均后取凸组合。
+
+[原文](../phase-eleven/unit-distance/eleven-joint-law.md)

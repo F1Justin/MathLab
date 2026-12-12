@@ -1,0 +1,20 @@
+Pseudo-terminal will not be allocated because stdin is not a terminal.
+work=/data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/field11-verified-fGsFl9qB
+f30ff49345b4fddf67812b9472a8267e0f42fe6fcc38599e56663cc8cb8d8655  verify-eleven-joint-law.py
+6b6abc4fa8f31763c69e3746f4ae745401678d32f5807a401d37b9a48c2f2cea  verify-eleven-joint-law.cpp
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+kanako
+kanako_before {"available": 12229771264, "swap_free": 135168, "memory_stall_10s": 0.0, "disk_free": 3076278956032}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+residue profile for squared distances 1 through 10 0 266 217 169 86 155 131 186 110 86
+residue profile for squared distances 1 through 10 0 267 214 175 87 149 131 184 113 86
+residue profile for squared distances 1 through 10 0 253 210 171 91 154 132 192 115 86
+twice the unscaled triangle area 36
+edges and observed pairs 10182 454 237 seed colourings 984 high-contact sites 2744
+models 984 verified 2743 remaining 2 max sweeps 14
+models 1968 verified 2 remaining 0 max sweeps 57
+peak_bytes 137502720
+checked_exit=0
