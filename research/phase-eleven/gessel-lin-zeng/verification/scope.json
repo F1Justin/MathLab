@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "6dfd68036696c1d07431ba302c8815ff690acceb3ebb9b22020ece11099b3c8d",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "4db3d5084eee6ab31a101d9f8159872cbff0aa6843ce7dc90dcaf669a21cb658",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -74,7 +74,8 @@
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-left-half-interval.md": "b2ec4289e6e9c9d69f0936b670ca1a5022e4ee9425931557ff52838315d4b8af",
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-global-time-waves.md": "78177f37b0d13383ae439fcb8751268406c4ac360e76aae8abccbf9e46d808a7",
     "research/phase-eleven/gessel-lin-zeng/small-proportion-right-half-line.md": "a644587d8df67dfb651a303fcca6aee4479fda4aa036d73b5164284240f118f8",
-    "research/phase-eleven/gessel-lin-zeng/logarithmic-deletions-full-interlacing.md": "3f4a2f626e27aad7d2c250ced3a13237692dc29527bb0cba4d96bd01488f4597"
+    "research/phase-eleven/gessel-lin-zeng/logarithmic-deletions-full-interlacing.md": "3f4a2f626e27aad7d2c250ced3a13237692dc29527bb0cba4d96bd01488f4597",
+    "research/phase-eleven/gessel-lin-zeng/retained-sphere-right-half-line.md": "ec431876b844b5ee71aac11472fc11b661d9ce39e283bfe71d115cf516b37c3e"
   },
   "subsequent_scope": [
     {
@@ -290,6 +291,11 @@
       "base_commit": "427970c802ee164adb0990089276ea959c3cc110",
       "decision": "以球面积分同时处理小保留比例与两支时间奇点，严格交错覆盖右半轴的任意固定截段。",
       "proof_status": "定理常数依赖给定 T。此步尚未统一控制趋于负无穷的根。"
+    },
+    {
+      "base_commit": "cd4793f718bf8a161a678fdd58544bc72318e79f",
+      "decision": "保留端从任意固定区间延伸至全负轴。",
+      "proof_status": "等权相邻列的存在性比例界。中间比例和全部起始阶未解决。"
     }
   ]
 }

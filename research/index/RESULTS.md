@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 815 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 817 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6849,3 +6849,21 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 分量支持集递归与反向查表，独立 Python 复核唯一遗漏，限制已验五染得到取等证书。
 
 [原文](../phase-eleven/unit-distance/planar-five-point-closure.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-RETAINED-SMALL-PROPORTION-FULL-INTERLACING
+
+存在绝对 ε>0 和 k₀，对于 k≥k₀ 且 0≤m≤εk，等权保留列 P_{k,m}=A_{k,k−m} 恰有 k+m−1 个简单负根，范围内相邻列严格交错。
+
+将 Lambert 两条割缝的正跳量按精确 Laplace 积分归一，保留振幅的实解析性，取得左端相邻相位差与根处符号，再接右半轴定理。
+
+[原文](../phase-eleven/gessel-lin-zeng/retained-small-proportion-full-interlacing.md)
+
+### ML-GLZ-RETAINED-SMALL-PROPORTION-LEFT-RESIDUE
+
+当 m=o(k)，对 P_{k,m} 任意趋向负无穷的根 x，P_{k,m+1}(x)/P′_{k,m}(x)∼−kx²/(m+1)。
+
+正跳量与标记鞍点统一相邻振幅，根处相位差为 2πp(1+o(1))，p=−1/x。
+
+[原文](../phase-eleven/gessel-lin-zeng/retained-small-proportion-full-interlacing.md)
