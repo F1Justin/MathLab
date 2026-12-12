@@ -1,0 +1,14 @@
+kanako
+kanako_before {"available": 12336058368, "swap_free": 4096, "memory_stall_10s": 0.0, "disk_free": 3077573894144}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"j": 4, "first_old_index": 32, "shape_segments": 11, "strict_contradictions": 422, "sha256": "a6590a1c078a17a0a9b0c2b6c8d07cf9510343892a736792a6c4ce7a12a60798"}
+{"j": 5, "first_old_index": 40, "shape_segments": 10, "strict_contradictions": 512, "sha256": "778ff2e58440d5d51a93fc7144803a26441d11652ce245491494191c09c3b621"}
+{"j": 6, "first_old_index": 48, "shape_segments": 8, "strict_contradictions": 629, "sha256": "e8765041d99e8dd19f12aa2c42cfb007e2f43a8bae9a0a98395d792715301879"}
+{"j": 7, "first_old_index": 56, "shape_segments": 24, "strict_contradictions": 1577, "sha256": "f76d1407b6e1ad37501c467eafcfaa6f209a9612ee1a715d032030fbf9636030"}
+{"j": 8, "first_old_index": 64, "shape_segments": 25, "strict_contradictions": 2074, "sha256": "0d85b3b7d7b3c1d15234e371c7ac30cea2a7822f79ff1c0af09fc781d3dab554"}
+{"j": 9, "first_old_index": 72, "shape_segments": 25, "strict_contradictions": 2920, "sha256": "e5770243bb41a0a026ebe284d6830e3e581d03821a4fe006e2f063919ea1e912"}
+{"j": 10, "first_old_index": 80, "shape_segments": 32, "strict_contradictions": 3981, "sha256": "f0622ffc391bebf397b87da6a2b1a3e631119d2593d0f8922a292d135e1e2fb9"}
+{"j": 11, "first_old_index": 88, "shape_segments": 32, "strict_contradictions": 5436, "sha256": "6e41f924a5865860506923b2407d644c90f91d081838fb32f8d1a4cc88e6f6d5"}
+{"j": 12, "first_old_index": 96, "shape_segments": 32, "strict_contradictions": 6931, "sha256": "f0fb70ea3f8a30333425dabfc6f60bd0abab2690776194925d9e00e8facbf72a"}
+peak_bytes 113147904
+exit_status=0

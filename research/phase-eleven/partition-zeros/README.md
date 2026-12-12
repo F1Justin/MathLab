@@ -11,6 +11,7 @@
 | 阈值 \(j=3\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2、3 严格交错。40 行起允许指数与尾部尺度在单位区间内独立变化。 | [相邻行](ordered/three.md) · [全行距](ordered/three-window.md) · [结式](ordered/check_three.py) · [常数](ordered/check_three_bounds.py) · [结式回执](verification/three-window.log) · [常数回执](verification/three-bounds.log) |
 | 独立尺度 \(0\le\lambda\le1\)、任意指数 \(a>0\) 的所有行有精确公共正值区间。首个正实奇点合并处给出负实根模的下确界。 | [端点定理](ordered/gamma-fold.md) · [有理界](ordered/check_gamma_fold.py) · [回执](verification/gamma-fold.log) |
 | 同一参数域的 \(j\ge4\) 只需证明同秩根逐行右移。最远行距交错和下一行的简单负根提前成立。 | [递推](ordered/gamma-window.md) · [有理界](ordered/check_gamma_window.py) · [回执](verification/gamma-window.log) |
+| 单位形状 \(0<\kappa\le1\) 在阈值 4–12 上全行全行距严格交错。 | [变系数递推](ordered/gamma-cones.md) · [整数证书](ordered/gamma) · [前缀](verification/gamma-start.log) · [归纳回执](verification/gamma-cones.log) |
 | 普通划分 \(j\sim b W(n)^{3/2}\) 的整行零点有显式对数半径与方向联合分布。实根比例由负轴最小项决定。并列处，同一极限参数可以实现两个权重间的任意比例。 | [相图与证明](ordinary/bulk.md) · [精确下包络](ordinary/check_bulk.py) · [回执](verification/bulk.log) |
 | \(\rho=\log(1+\kappa)\sim c\sqrt j\) 时，全相位实际非实根比例有有限和公式，实轴限制的支撑至多分两段。跨过边界，非实比例按平方根增长。 | [定理](ordered/phase-mass.md) · [区间复算](ordered/check_phase_mass.py) · [回执](verification/phase-mass.log) |
 | \(\sqrt j=o(\rho),\ \rho=o(j)\)时，实根比例仅在奇分母有理相位附近保留。完整复零点分布分解为射线和面积两部分。两项相图均先取行极限。 | [定理与证明](ordered/fast-shape.md) |
@@ -48,6 +49,6 @@
 
 ## 复算
 
-在本目录使用 Python 3 运行各项链接的程序。阈值 3 的整数结式和相图区间算术使用 python-flint 0.9.0，有序点的整数证书用标准库回放，重新搜索乘子需 highspy 1.16.1 与 NumPy 2.2.4。其余脚本只需标准库。MathLab 的研究任务通过 [Kanako 入口](../../phase-nine/run_on_kanako.py) 串行执行。每份回执给出主机、资源限制和退出状态。[独立审查](verification/review.md) · [SHA-256](verification/SHA256SUMS)
+在本目录使用 Python 3 运行各项链接的程序。单位形状的整数结式和相图区间算术使用 python-flint 0.9.0，反向递推的整数证书用标准库回放，重新搜索乘子需 highspy 1.16.1 与 NumPy 2.2.4。其余脚本只需标准库。MathLab 的研究任务通过 [Kanako 入口](../../phase-nine/run_on_kanako.py) 串行执行。每份回执给出主机、资源限制和退出状态。[独立审查](verification/review.md) · [SHA-256](verification/SHA256SUMS)
 
 当前缺口包括单位形状定理中剩余阈值的全行判定、普通划分全行距的统一代数证明、阈值九剩余前缀的内核证书和碰撞边界的完整刻画。

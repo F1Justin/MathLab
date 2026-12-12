@@ -1,0 +1,15 @@
+kanako
+kanako_before {"available": 12404879360, "swap_free": 262144, "memory_stall_10s": 0.0, "disk_free": 3077580079104}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+python-flint 0.9.0
+{"j": 4, "through": 32, "max_degree": 289, "scaled_sha256": "78c106b646ec18d97b89d472d373a41e7dacf3a62ec9411c146919b46fe88507"}
+{"j": 5, "through": 40, "max_degree": 353, "scaled_sha256": "85f8bf1bfe215440827793829632e8345a1267c00f27a17b1881877401a584db"}
+{"j": 6, "through": 48, "max_degree": 417, "scaled_sha256": "e0567b0652127d5af3904663c329c2eb0006eb4d8f92436d1cd0cf7d629b7b16"}
+{"j": 7, "through": 56, "max_degree": 481, "scaled_sha256": "ac3930f285e4d93c5f8156f9acb7489e47919376f979de004281076a6e1833ed"}
+{"j": 8, "through": 64, "max_degree": 545, "scaled_sha256": "bf5e24354550ac90abf3cfb8247817903686adb15dc5c152ab8073696d77e5bd"}
+{"j": 9, "through": 72, "max_degree": 609, "scaled_sha256": "7824ad59e2172183e9b47836c4e224896d6f9a4a50fe4dd29cfad316ea10204c"}
+{"j": 10, "through": 80, "max_degree": 673, "scaled_sha256": "ca2300b96919c7b3d24e7ede4f530e0115f836938d74ccd7d0740d1f4f351c7d"}
+{"j": 11, "through": 88, "max_degree": 737, "scaled_sha256": "1b0cc850568e0713c05779c3d07e09b4c37fd32df665b422f68a94cd4cd73771"}
+{"j": 12, "through": 96, "max_degree": 801, "scaled_sha256": "bb88255f3f2a9eb7af954dc0804a00d3da21cbccb980a0f95b8a93d939d26696"}
+peak_bytes 112185344
+exit_status=0

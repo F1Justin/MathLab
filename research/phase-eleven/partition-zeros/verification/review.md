@@ -260,3 +260,29 @@ The separate audit also checked the initial history with variable
 \(B_0\), both growth coefficients in the delayed sum, the missing
 delay and the switch to the geometric tail. The cited weight
 calculations are algebraic and require no earlier cutoff bound.
+
+## Gamma histories on a continuous parameter interval
+
+Two isolated readers audited [the proof](../ordered/gamma-cones.md).
+The first checked normalization by \(d_n\), both delayed
+eliminations, outer bounds for omitted terms, weak signs and
+the degree of the adjacent resultant. The second compared every
+row type in the integer replay to the rational specification.
+If the common denominator is \(D\), the integer deficit is exactly
+\(2D\) times the direct deficit. The order of the two mark rows
+reverses at a negative or unassigned sign. The second reader
+caught a subscript in the displayed ratio of the short coefficients.
+The divided equation one step back uses \(g_{n-1,j}\). The
+factorization, coefficient bound and checker already used the
+correct ratio.
+
+The prefix proof now starts with the circular tilings at shape
+zero from [Fang, Theorem 2.1](https://hexagonmath.org/pdf/2612.00306v1#page=2).
+This avoids using the ordered theorem as input. An early prefix
+prototype subtracted the Sylvester weight twice and failed the
+extra interpolation check. The [final prefix run](gamma-start.log)
+uses total weight \(de\) and verifies that extra point at each degree.
+The [independent replay](gamma-cones.log) starts at exactly the last
+row in the corresponding prefix. We compared all local certificate
+hashes to that replay. Search tolerances and preliminary runs are
+not evidence for the theorem.

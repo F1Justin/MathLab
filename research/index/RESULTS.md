@@ -7977,3 +7977,11 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 按最后两时刻分成四类。全短组在低一秩 Jacobi 节点用双强制分量和上一行的外向符号判号。仅一根满高的混合组有三个 Laguerre 符号的非负分解，用二阶导数和对角乘子比较两个端点。
 
 [原文](../phase-eleven/full-height-columns/schubert/three-height-empty-interlacing.md)
+
+### ML-GAMMA-UNIT-HISTORY-CONES
+
+阈值 \(4\le j\le12\)，任意 \(0<\kappa\le1\) 和每一行，Gamma 划分行有 \(\lfloor n/j\rfloor\) 个简单负根，行距 \(1,\ldots,j\) 有向严格交错。
+
+从零形状的圆铺法启动前缀，以整系数结式覆盖到第 8j 行。随后两条变系数递推相减控制全部旧历史，有理区间上用整数乘子排除相邻行的首次失效，最远比较补足全窗口。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-cones.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-cones.log)
