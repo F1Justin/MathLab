@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 970 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 971 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8253,3 +8253,13 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 只对原顶点分配行权，计入每条已选细分边的重复端点，星形的缺额由不等行权补足。
 
 [原文](../phase-eleven/vizing/complete-multipartite-subdivision.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-DIAGONAL-THIRD-MIXED-ALL-TIMES
+
+对 j≥7 及实 q≠1，有 f_{j,3}g_{j,3}−f_{j,2}g_{j,4}>0。j≥241 时约去 1−q 的三次 F 与四次 G 的 Jensen 多项式在所有实参数严格交错。
+
+让热移随时间增长，由临界点控制两种平移式的根序，再在 1 处计算 Wronskian。整数正性细分补足有限初段。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-third-mixed.md)

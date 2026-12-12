@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "0d8f45c271658178fcc56243120bd65ba6d9ed1712794031e6e4c74dcfe89a9f",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "df2e4609bb6d7fd2531d740a6697fd6cce84de9f449997c7a30acd229c58f056",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -101,7 +101,10 @@
     "research/phase-eleven/gessel-lin-zeng/verification/diagonal-quartic-kanako.log": "1fabbf07e32188c7220016e25d4bfcafb3a3b2af64a32626cec0faa9f6e9944b",
     "research/phase-eleven/gessel-lin-zeng/diagonal-fourth-adjacent.md": "98f9cdc31938936e786fb824e42217c7d230be4053498e70031c8d4bb0b83446",
     "research/phase-eleven/gessel-lin-zeng/check_fourth_adjacent.py": "17f9146928cdf2dd7bb1a4a4d44452402a17039437f34ffdb93fc63d935f66ba",
-    "research/phase-eleven/gessel-lin-zeng/verification/diagonal-fourth-adjacent-kanako.log": "3f73d6846a576042afae671b90cc9ee957be76a4c84076900e3b454259927897"
+    "research/phase-eleven/gessel-lin-zeng/verification/diagonal-fourth-adjacent-kanako.log": "3f73d6846a576042afae671b90cc9ee957be76a4c84076900e3b454259927897",
+    "research/phase-eleven/gessel-lin-zeng/diagonal-third-mixed.md": "6a41923dbbcb8bab44d8ea06f8785dbd01d8e081e5887443ccd082445c8a43b8",
+    "research/phase-eleven/gessel-lin-zeng/check_third_mixed.py": "d777e4d9566e4b84629e0c89ecf77c7b31e089f2370a2051e2176a60041d1d98",
+    "research/phase-eleven/gessel-lin-zeng/verification/third-mixed-kanako.log": "10a8fb06fef39916e44f89394f7a1474b9ee700e1a63c194c0f7440963992363"
   },
   "subsequent_scope": [
     {
@@ -412,6 +415,11 @@
       "base_commit": "8904a4eb879b5e67f788722bfeb688cff6c8de5b",
       "decision": "固定时间对角交错链已达保留四字母，第三个牛顿常数为 3/4。",
       "proof_status": "解析证明核对首项消失时的射影根和一般水平的穿越方向。Kanako 严格正性验证覆盖 7≤n≤160。"
+    },
+    {
+      "base_commit": "9f733a512bb36ee1d8dc5fe779ad900cbd866781",
+      "decision": "对角混合判据已闭合前三列。",
+      "proof_status": "检查热移量的线性增长、局部三次展开和严格符号，Kanako 额外核验 161 至 240 的初段。"
     }
   ]
 }

@@ -224,3 +224,5 @@ python3 -B verify.py
 **[保留四字母全参数定理](diagonal-fourth-retained.md)**　对每个 $k\ge4$，$A_{k,k-4}$ 有 $k+3$ 个简单负根。用三次导数多项式的根间距控制四次式在三个临界点的符号。[起点与初段](verification/diagonal-quartic-kanako.log)
 
 [保留四字母的交错与最佳常数](diagonal-fourth-adjacent.md)证明固定 $2k-i$ 时保留数从零到四逐项严格交错，且 $g_{n,2}g_{n,4}\le (3/4)g_{n,3}^2$ 的统一常数最佳。
+
+[第三个混合行列式](diagonal-third-mixed.md)在 $j\ge7$、实 $q\ne1$ 时严格为正。$j\ge241$ 时三次与四次 Jensen 多项式严格交错，三次式的辅助根距下界随时间的平方根增长。
