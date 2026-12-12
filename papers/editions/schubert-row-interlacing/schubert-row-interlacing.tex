@@ -1,0 +1,302 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\setlength\emergencystretch{2.4em}
+\title{Successive rows and common interlacers for Schubert matroid $Z$-polynomials}
+\author{MathLab\\\small Chengyi Fang, research sponsor}
+\date{12 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove strict interlacing at every rank for a rectangular board with any subset of columns extended, and for two successive nested extensions at unit weight. A common strict interlacer covers the top three heights with arbitrary nonnegative selected-set weights. For columns of height at most nine we prove consecutive-rank interlacing when the added row is empty. The normalized row difference also interlaces in the extension theorems. The bounded-height result uses an integer certificate uniform over all ranks and all widths.
+\end{abstract}
+
+\section{Boards and changes of rank}
+We use the Motzkin--rook model of
+\href{https://www.symmetricfunctions.com/schubertMatroidZ.htm}{Alexandersson}.
+At rank $n$, columns have heights in $[1,n-1]$. For a chosen set
+of columns of sorted heights $h_1\le\cdots\le h_l$, sum over
+strictly increasing row numbers $j_i\le h_i$ and length-$n$
+Motzkin excursions positive at those times. A path with $k$ up-steps
+contributes $t^k(1+t)^{n-2k}$ per such placement. Multiply the sum
+by the set weight and sum over the sets. The empty set has weight one.
+Unit weights give $Z_n$. We use the same notation for finite
+nonnegative weights. An extension raises the rank by one and may
+increase some columns of height $n-1$ to $n$.
+
+Write $U\prec V$ for strict separation with $\deg V=\deg U+1$
+and simple negative roots. Define $B_n=(Z_{n+1}-(1+t)Z_n)/t$.
+The following results concern the actual successive rows unless the
+comparison is explicitly with the empty board.
+\begin{theorem}\label{main}
+\leavevmode
+\begin{enumerate}
+\item At rank $n\ge2$ let all $W\ge0$ columns have height $n-1$.
+Extend any subset. For product weights with $0\le w_i\le1$,
+$B_n\prec Z_n\prec Z_{n+1}$.
+\item At unit weights extend any subset of those extended columns
+once again. The same conclusion holds at the second step.
+\item For $n\ge4$ and heights in $\{n-3,n-2,n-1\}$, the empty
+rank-$(n-1)$ board strictly interlaces every $Z_n$, with arbitrary
+selected-set weights.
+\item At rank $n\ge1$ let all heights be at most $\min(9,n-1)$.
+Keep all heights and all selected-set weights fixed. Then
+$Z_n\prec Z_{n+1}$, and $B_n\prec Z_n$ for $n\ge2$.
+\end{enumerate}
+\end{theorem}
+Here $Z_n$ has degree $n$. The last assertion adds an empty row.
+There is no assertion about arbitrary extensions of all boards.
+
+For the uniform matroid comparison see
+\href{https://arxiv.org/abs/2609.07636}{Xie and Zhang, Theorem 1.2},
+which covers the unit-weight simultaneous full extension.
+\href{https://github.com/ianmogensen/math-notes/blob/main/results/nested-matroid-z/proofs/03-residue-families.md}{Mogensen's residue families}
+address real-rootedness for bounded numbers of nonempty rows.
+Our earlier \href{https://doi.org/10.5281/zenodo.25059051}{positive-node paper}
+concerns specific Jacobi nodes for long columns. The comparison of
+successive rows here does not follow from a finite list of such signs.
+The proof uses the lemmas identified below by name in the
+\href{https://github.com/F1Justin/MathLab/tree/458a1d7b592f87041e135d529ff733e067d9965a/research/phase-eleven/full-height-columns/schubert}{archived proof notes}. The companion includes the core notes and scripts in English and Chinese. Earlier analytic inputs are linked at the pinned revision.
+
+\section{A horizontal deletion}
+Use $x=(1+t)/(1-t)$, $v=(x^2-1)/4$ and normalize by $(1-t)^n$.
+A horizontal step has weight $x$, a matched pair has weight $v$.
+A polynomial $P_n$ in this coordinate has parity $n$ and values
+$(\pm1)^n$ at the endpoints. Write $A_s=P_s^{(1,1)}(x)/(s+1)$
+for the empty board, using the Jacobi normalization. Let $F_{s,m}$
+be the contribution of a specified full-height set of size $m$.
+With $h$ positive interior times a path is counted $\binom hm$ times.
+Write $a_m$ for the elementary symmetric functions of the column
+weights and $f_s(a)=\sum a_mF_{s,m}$.
+
+The operator $\mathcal D_s=(1-x^2)\partial_x+sx$ takes $v^kx^{s-2k}$
+to $(s-2k)v^kx^{s-2k-1}$, deleting a marked horizontal step.
+Reinsertion into a path of length $s-1$ gives $s$ slots, of which
+$h$ create another positive interior time. Since
+$h\binom h{m-1}=m\binom hm+(m-1)\binom h{m-1}$,
+\[
+ \mathcal D_{n+1}f_{n+1}(a)=f_n(b),\qquad
+ b_m=(n+1+m)a_m+ma_{m+1}.
+\]
+The full-height lemmas \emph{full-height-gamma-interlacing},
+\emph{full-height-root-monotonicity} and \emph{half-row-extension}
+give simple roots in $(-1,1)$, a common lower interlacer $A_n$
+for $f_{n+1}$, and monotonicity of its ordered positive roots under
+increasing likelihood ratios on the size weights. These lemmas use
+the Laguerre symbols of the individual contributions and the
+coefficient multiplier of the positive-time distribution.
+
+Indeed $b_m/a_m$ is increasing on the support. Sample a size-$m$
+set with probability proportional to the product weight and let
+$h_m$ be the expected unused weight. Double counting gives
+$h_m=(m+1)a_{m+1}/a_m$. Couple successive sets by inclusion.
+To see this, remove the last column, writing $a^*_m$ for the
+remaining elementary functions. The inclusion probability
+$w_W a^*_{m-1}/(a^*_m+w_W a^*_{m-1})$ increases by log concavity.
+Use a common uniform variable for the last column, then induct on
+the others, sampling identically if the remaining sizes agree.
+Hence $0\le h_m-h_{m+1}\le1$ and
+\[
+ \frac{b_{m+1}}{a_{m+1}}-\frac{b_m}{a_m}
+ =1-\frac m{m+1}(h_m-h_{m+1})
+   +\frac{h_{m+1}}{(m+1)(m+2)}>0.
+\]
+
+Let $\rho_i$ denote positive roots in decreasing order.
+For $f=f_{n+1}(a)$ we have
+$\mathcal D_{n+1}f/f=\sum_{f(u)=0}(1-u^2)/(x-u)$ by parity, so
+$f_n(b)$ separates $f$. The cited comparisons give, wherever defined,
+\[
+ \rho_{i+1}(f)<\rho_i(A_n)\le\rho_i(f_n(a))
+       \le\rho_i(f_n(b))<\rho_i(f).
+\]
+Parity gives the full ordering. At each old root $v<0$, hence
+$(f-xf_n(a))/v$ has alternating signs and degree at most $n-1$.
+
+For a partial extension let $\delta(S)$ indicate that $S$ meets the
+extended columns. In the row-difference decomposition of
+\emph{full-height-row-difference}, the coefficient of the
+$(l-1)$st forced-positive-time component changes from $a_{l-1}+a_l$
+to $p_l(a_{l-1}+a_l)$, where
+\[
+ 1-p_l=\frac{a_l}{a_{l-1}+a_l}\,\mathbb E[1-\delta(S_l)].
+\]
+Omit zero denominators and put $p_l=1$ when $a_l=0$. Log concavity
+and the coupling show that $p_l$ is positive and nondecreasing.
+At each positive old root, divide the summands by $A_{n-1}$.
+Their signs can change only from negative to positive by
+\emph{row-difference-root-order}. Their original sum is positive
+by the full comparison just proved. Multiplying by $p_l$ preserves
+strict positivity, by comparison with the multiplier of the first
+positive summand. At zero the terms with no horizontal steps agree
+in sign and the empty-set contribution ensures strictness.
+Parity and the two endpoints finish the proof of part 1.
+
+\section{The second extension}
+Start at rank $N$, extend $e_1$ columns and then $e_2\le e_1$
+of those. Write $S=W-e_1$, $T=W-e_2$, $q=N-1$,
+and $f,g,k$ for the normalized rows. For $W>0$ put
+\[
+ U_m=\binom N{m+1}A_N-F_{N,m+1},\qquad
+ Y=\sum_{m=0}^{N-1}\binom{W+2}{m+2}U_m,\qquad D=(g-A_{N+1})/v .
+\]
+We detail the comparison that removes $e_2$. The symbol of a form
+$x^a G(v/x^2)$ is a polynomial $Q$ with
+$G(y)=\sum_{j\le a/2}j!\binom{a-j}j [z^j]Q(-z)y^j/(a-j)$.
+Use degrees $a=q,N$ for $D,Y$, taking for $D$ precisely the symbol in (2) of \emph{two-row-all-ranks}.
+Let $p_i=L_i^{(1)}$, $c_i=\binom{W+2+i}W$,
+$J_W=\sum_{i=0}^q c_i p_i$ and
+$K=\sum_{i<q}(q-i)c_i L_i^{(0)}$. The binomial expansion in
+\emph{two-row-all-ranks}, (2)--(3), gives
+\[
+ \widehat Y=J_W+K,\qquad
+ H=\sum_{i<q}(q-i)c_i p_i=K-K'=(q+W+3)J_W-(W+1)J_{W+1}.
+\]
+The two representations compare at the same nodes. Specifically,
+for $N\ge3$ the Laguerre root-order lemma and
+\emph{two-row-binomial-order} give, in increasing order, the roots
+$y_i,h_i,\delta_i$ of $\widehat Y,H,\widehat D$ satisfying
+$y_i<h_i<\delta_i$ for $1\le i<q$.
+This is inequality (5) of \emph{two-row-all-ranks}.
+The multiplier has exponential generating polynomial
+$\sum_j \binom{a-j}j z^j/(a-j)$, whose roots are
+$-1/(4\cos^2((2i-1)\pi/(2a)))$, $1\le i\le\lfloor a/2\rfloor$.
+They move towards zero from $q$ to $N$. Multiplier monotonicity
+first in the symbol and then in this polynomial gives
+$\rho_i(D)<\rho_i(Y)$. Strictness in the first step follows by
+shrinking the old symbol roots by a common factor just below one
+before applying weak monotonicity. Missing roots are obtained by
+letting extra negative roots tend to minus infinity.
+The opposite inequality follows from the common gaps:
+$\rho_{i+1}(Y)<\rho_{i+1}(A_{N+1})<\rho_i(D)$ by
+\emph{penultimate-all-ranks} and \emph{two-row-comparison}.
+Thus $D$ strictly separates $Y$ by parity. For $N=2$, $D$ is
+a positive multiple of $x$ and $Y$ separates $A_3$.
+
+At positive roots of $g$ this gives $Y/A_N>0$ by the
+stripped-term lemma of \emph{two-row-comparison}. Also $f/A_N>0$
+by part 1 and the common empty-board interlacer.
+The two-terminal path identity gives
+\[
+ (k-xg)/v=\sum_{m=0}^{N-1}(\alpha_mF_{N,m}+\beta_mU_m),
+ \]
+\[\alpha_m=\sum_{j=T}^W\binom jm,\quad
+ \beta_m=\sum_{j=T+1}^{W+1}\left(\binom j{m+1}-\binom S{m+1}\right).
+\]
+The first weights relative to $\binom Wm$ decrease weakly, matching
+the positive-to-negative signs of $F_{N,m}/A_N$.
+The second weights relative to $\binom{W+2}{m+2}$ increase weakly,
+matching the negative-to-positive signs of $U_m/A_N$ in
+\emph{two-terminal-root-order}. Indeed the latter ratios are
+expectations of
+$\mathbf1_{j>T}(1-\binom S{m+1}/\binom j{m+1})$
+on the support of weights proportional to $\binom j{m+1}$,
+$0\le j\le W+1$. The integrand increases in both indices and the
+next distribution reweights by $j-m-1$. Both sums remain strictly
+positive after division by $A_N$. The same center and endpoint
+argument as before proves part 2. For $W=0$ use Jacobi interlacing.
+
+\section{A common empty-board interlacer}
+Write $n=N+2$. For each feasible nonempty selected set divide its
+contribution by $v$, obtaining $D$ of degree at most $N$.
+In the first $N-1$ times there is no additional restriction.
+At the last two times the only possibilities are unrestricted choice,
+only time $N$ allowed, neither allowed, or at most one allowed.
+The last case corresponds to one full column with one or more
+columns all of height $N-1$. The single full column is unrestricted.
+The two-height lemma (\emph{two-height-empty-interlacing}) handles
+the first two cases. The last two are the endpoint comparisons in
+\emph{three-height-empty-interlacing}, (2)--(5), including the finite
+initial table reproduced by the three-height checker. Together they give
+$D(r)/A_N(r)>0$ at every positive zero $r$ of $A_{N+1}$.
+Parity handles negative nodes, and the completely nested path gives
+strictness at a zero node. Since
+$A_{N+2}(r)=-(N+1)A_N(r)/(N+4)$, every $vD(r)$ has the sign of
+$A_{N+2}(r)$. Nonnegative sums preserve these signs, and the empty
+term fixes both endpoint values. This proves part 3.
+
+\section{Appending an empty row through height nine}
+For a set of required positive times $S$ let $F_{m,S}$ denote the
+path sum, now indexed by times. First failure gives
+$F_{m,S}=A_m-\sum_{j\in S}F_{j,S_{<j}}A_{m-j}$.
+Tighten the sorted height bounds from right to left by replacing
+$h_i$ with $\min(h_i,h_{i+1}-1)$. Drop infeasible groups.
+There are at most $2^9-1$ nonempty profiles. For each, sum $F_{m,S}$
+over the permitted time sets to obtain $U_{m,h}$. The same time
+sets occur at both ranks. The resulting determinant is linear in
+the weights, with contributions
+\[
+ R_h=A_{n+1}U_{n,h}-A_nU_{n+1,h}
+ =\sum_{S}\sum_{j\in S}F_{j,S_{<j}}
+ (A_nA_{n+1-j}-A_{n+1}A_{n-j}).
+\]
+A common root is impossible wherever $R_h>0$ for all groups,
+or where one row is of fixed strict sign. The following certificate
+covers $0<x<1$, writing $y=x^2$.
+
+For $n\ge64$ and $y\le1/(4n^2)$ use the even rank $m=2r$.
+At least $\mathrm{Cat}_{r-1}$ paths without horizontal steps survive,
+by wrapping any Dyck path. The relative contribution in absolute
+value from $2j$ horizontal steps is bounded by
+$\binom m{2j}(4y/(1-y))^j$ for $j\ge1$. The sum is at most
+$\cosh((n+1)/\sqrt{n^2-1/4})-1<0.6$.
+For $y\ge1-4/n^2$ the endpoint estimate of \emph{adjacent-nine}
+bounds the first summand for each $S$ below by $0.98$ times the
+positive determinant at $\min S$. All later summands together in
+absolute value are below $0.76$ times that determinant.
+
+In between, reverse the recurrence
+$(m+3)A_{m+1}=(2m+3)xA_m-mA_{m-1}$. With $E=A_n$, $P=A_{n-1}$
+and $L=\prod_{j=1}^8(n-j)$ this gives
+$4^9(n+3)L R_h=aE^2+bEP+cP^2$.
+The integer checker proves $c/x>0$ and $4ac-b^2>0$
+for all 511 profiles by substituting
+\[
+ n=64+q,\qquad y=\frac{1+(4n^2-16)z}{4n^2(1+z)}.
+\]
+After clearing denominators it tests each nonzero coefficient in
+$q$ for positivity on $z>0$, and the constant layer at both endpoints.
+This treats unbounded rank. For $2\le n\le63$, use the odd rank
+$m$ and $D=\max(3,\lfloor m^2/4\rfloor)$. The checker proves the
+fixed sign $(-1)^{(m-1)/2}$ on $0<y\le1/D$ for that row and
+$R_h/(x(1-y))>0$ on $1/D<y<1$, in 28,096 profile-rank cases.
+It certifies positivity by nonnegative, nonzero Bernstein coefficient
+vectors on open intervals, subdividing when necessary and checking
+junctions separately. Unresolved intervals fail the check.
+
+At zero the even rank has fixed nonzero sign. Reflect by parity and
+scale all nonempty weights continuously from zero to their final
+values. Leading coefficients stay positive and neither endpoint
+vanishes. At the first loss of strict interlacing, weak interlacing
+would force a common root even in case of a multiple root in one
+row. This is impossible. At old roots $B_n=Z_{n+1}/t$, and alternating
+signs exhaust its degree bound $n-1$. For $n=1$ both boards are empty.
+This proves part 4.
+
+\paragraph{Reproduction.}
+Run both scripts with \texttt{python3 -B} in the supplied directory.
+Use \texttt{check\_adjacent\_nine.py} and
+\texttt{check\_three\_heights.py} in the companion's
+Schubert directory. The row and symbol programs there provide
+additional small checks independent of the analytic argument.
+The penultimate-height input uses four small-selection and five
+fractional-selection scripts listed in the companion instructions.
+For two shortened columns and ranks 4 to 8 the exact remainder
+checks are also given separately.
+
+\paragraph{Authorship and review.}
+Chengyi Fang directed the MathLab project. AI systems developed the arguments,
+software and text and performed internal adversarial reviews.
+The sponsor has not independently verified the proofs. This preprint has
+not undergone external peer review.
+\end{document}
