@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 850 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 852 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7171,3 +7171,21 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 以最小旧度二点定位四点星，分别核验直接连接、单点连接和无连接的剩余两点。
 
 [原文](../phase-eleven/unit-distance/six-local.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-DIAGONAL-GAMMA-SHARP
+
+GLZ 固定时间对角端点的连续变形 B_n 在所有阶均满次数且只有简单负根，当且仅当 γ≥1/2。此时每阶均与 C_{n−1} 严格交错。
+
+在正半轴剥离实幂，逐阶传递导数比的正留数，在阈值下用首个偶阶非正首项证必要性。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-endpoint-sharp-threshold.md)
+
+### ML-GLZ-POSITIVE-TIME-MARK-ENDS
+
+每个固定时间 n 的 a_n(q,z) 在充分小及充分大的正 z 上均只有实根，非零根均简单。
+
+令 q=−zt，用 γ=1、2 的两个端点恢复负根，用已知边界列恢复正根。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-endpoint-sharp-threshold.md)

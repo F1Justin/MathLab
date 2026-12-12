@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "2593284d67afc43eb3e98c536bccc139f17603e29d708130807c0a5168eb1e5c",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "570db67f063685c7b66cd1358a0e92dcd4c1b1a3f51c9b6c9f179c3a890706d7",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -332,6 +332,11 @@
       "base_commit": "51175baa0c7ed565e9568eab76efabfbcce20cba",
       "decision": "明确固定 h 求导与复参数反射的次序。",
       "proof_status": "独立复核了象限转移与整行拼接，起始阶仍未显式化。"
+    },
+    {
+      "base_commit": "da9720a7b500c89d73f76e358236cd2835551837",
+      "decision": "时间多项式的正标记只剩中间区间，区间依赖于阶数。",
+      "proof_status": "连续参数全阶充要条件、首个失败阶与正参数两端扰动。"
     }
   ]
 }
