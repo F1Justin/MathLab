@@ -9087,3 +9087,37 @@ g 在一切正参数下的正根下确界等于全双格路径 U 的首根，乘
 提前指定三锚单列，以专属行供应两色。将可能引入三锚共同邻居的双列同时处理，并在撤回时保留所有见证。
 
 [原文](../phase-eleven/vizing/four-roots-triangle-witnesses.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
+### ML-PART-GAMMA-AX
+
+固定 \(j\ge2,\kappa>0\)，分母的任意有限条相异移动逆分支在 \(\mathbb C(t)\) 上代数独立。任意解析弧上不存在持续的三条移动分支等模或两条移动分支同常模。
+
+Ax 微分定理、无穷远阶数与反射后的线性关系消元。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-branch-rigidity.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-physical.log)
+
+### ML-PART-GAMMA-PHYSICAL
+
+固定 \(j\ge2\)，实际非实根比例在正指数和正形状紧集上一致收敛到 \(F_j(\kappa)\)。极限与指数无关，由最小共轭对的有限角变差给出。实轴及补集的限制测度分别弱收敛。
+
+分支独立性保证实轴上只有共轭对能持续并列。变形固定分支以有理极点排除振幅恒消，再数实轴变号。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-physical.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-physical.log)
+
+### ML-PART-GAMMA-SHAPE-COMPONENTS
+
+\(F_j\) 连续，每个正形状紧区间上全局次解析，过渡端点有单侧收敛 Puiseux 展开。零比例集在整条正轴上只有有限个连通分支，含 \((0,101/100]\)。
+
+角度公式与受限解析胞腔分解结合大小形状两端定理。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-physical.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-physical.log)
+
+### ML-PART-GAMMA-FIXED-SINGULARITIES
+
+指数余项上半平面零点的虚部为 \(2\pi m+\delta_m\)，偏移严格递增至 \((j-1)\pi/2\)。固定奇点至多出现于 \(\lfloor(j-2)/4\rfloor\) 个超越形状，各有一对。
+
+正 Fourier 变换给出逆映射实部界，沿等模曲线积分，并单独控制起始指标。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-fixed-exceptions.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-physical.log)

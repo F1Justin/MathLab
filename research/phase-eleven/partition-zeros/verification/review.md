@@ -661,3 +661,24 @@ from [Alexandersson](https://github.com/PerAlexandersson/RealRooted/issues/1773#
 and the unit-weight Airy analysis has a [published precursor](https://hexagonmath.org/pdf/2611.01129v4#page=15).
 The [rational replay](../ordinary/check_margin_resonance.py) checks the
 moment and substitution algebra [on Kanako](margin-resonance.log).
+
+## Moving branches, real restrictions and fixed singularities
+
+Two independent isolated reviews tested the application of Ax's
+differential theorem, the distinction between planar and real-arc
+ties, the rank reduction under reflection, endpoint charts, the
+choice of branches and uniform singularity transfer when shapes
+approach a fixed pair. The derivative-of-angle assertion concerns
+nonreal moving pairs. The source note distinguishes the prior
+weak measure theorem from the new convergence of both restrictions.
+The argument in the fixed-pair case uses the unequal pole orders
+of the two logarithmic derivatives, even along drifting shapes.
+The appendix on [spacing](../ordered/gamma-fixed-exceptions.md)
+was reviewed separately, including the first index, strict Fourier
+inequality at the endpoint, possible transcendental parameters,
+and the conditional phase count with an error in one derivative.
+The finite candidate bound does not decide whether an equality
+occurs. The [rational checks](../ordered/check_gamma_physical.py)
+verify the coefficient, derivative, endpoint and Fourier identities
+in the [public-source replay](gamma-physical.log). The dependence
+and asymptotic arguments are analytic.

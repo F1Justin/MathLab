@@ -1,0 +1,10 @@
+kanako
+public_source=https://github.com/F1Justin/MathLab/blob/fdf7a64f9ca0ece44368066a39b9cd3b70078b5e/research/phase-eleven/partition-zeros/ordered/check_gamma_physical.py
+089984503c9c633926ad112323bc64f1e1a9c1d68b4a8e294b23ef8270e189a5  check_gamma_physical.py
+check_gamma_physical.py: OK
+kanako_before {"available": 12384096256, "swap_free": 217088, "memory_stall_10s": 0.0, "disk_free": 3076269400064}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+inverse polynomial and implicit derivative, fixed-pair poles and exterior series
+constant-level polynomial, integral coefficients and Fourier identities
+peak_bytes 11595776
+exit_status=0
