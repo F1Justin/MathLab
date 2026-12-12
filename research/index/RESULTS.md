@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 861 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 864 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7293,3 +7293,13 @@ GLZ 固定时间对角端点的连续变形 B_n 在所有阶均满次数且只�
 三点除差将余因子写成正测度的指数积分。利用角度协方差、负实奇点消去和两个端点的系数估计，一致排除共同负根。
 
 [原文](../phase-eleven/partition-zeros/ordered/three-window.md) · [核验](../phase-eleven/partition-zeros/verification/three-bounds.log)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-BINARY-MARKERS-UNSTABLE-14
+
+GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，指定两变量的 Rayleigh 差为 −708901486168808112。
+
+四角差为负，用双线性表达式显式给出上半平面零点。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-binary-paths.md)

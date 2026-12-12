@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "59a291d6765a53a1503166e127571fb892e12ba636669fdfbb2ade51495e3563",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "0bc89353f9a77230cc5bba76103949b4b9727476e27e1ee03a9e2beef96b06c7",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -82,7 +82,8 @@
     "research/phase-eleven/gessel-lin-zeng/small-proportion-full-interlacing.md": "b76eb4b21300c582ea8dfee53e3acabf4d8f3305cfb4c1d87376fbbbef3ed0b4",
     "research/phase-eleven/gessel-lin-zeng/retained-small-proportion-full-interlacing.md": "48abe1d30a4de2867d3344f33be74d4bac8ccca22c009e4ac10e1caefa1a1316",
     "research/phase-eleven/gessel-lin-zeng/interior-circle-interlacing.md": "2fd6813ae039f81b417b5156b03a7eba6b8ee79798ceed01cedbf60cf3233437",
-    "research/phase-eleven/gessel-lin-zeng/diagonal-endpoint-sharp-threshold.md": "0600fe8594b1b1e1534e354ef778b8093a8f172c976cd5fcc182b62dd63fee93"
+    "research/phase-eleven/gessel-lin-zeng/diagonal-endpoint-sharp-threshold.md": "0600fe8594b1b1e1534e354ef778b8093a8f172c976cd5fcc182b62dd63fee93",
+    "research/phase-eleven/gessel-lin-zeng/diagonal-two-step-reduction.md": "3db946db67e1fb6f1c14f71f1f765554b7c28e9e7739ed56f3b4489e45f7e25b"
   },
   "subsequent_scope": [
     {
@@ -348,6 +349,11 @@
       "base_commit": "eb4428936d65e1dfe681f90def8e6eee7190691e",
       "decision": "对角多项式可按二元序列细化，联合稳定性仍待证明。",
       "proof_status": "逐步选择幂指数的交错及路径展开。"
+    },
+    {
+      "base_commit": "d427ded1f061f6c27901deda69c1339e06d3cfca",
+      "decision": "排除独立位置标记的联合稳定性，等变量情形继续保留。",
+      "proof_status": "整数反例、上半平面零点构造及路径复算。"
     }
   ]
 }
