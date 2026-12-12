@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 901 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 902 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7631,3 +7631,13 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 标记并删除横步计算新行降阶权。大小权重比单调与低一秩空板根隙同时给出旧行根的两侧界，再对行差分量按延长方式比较。
 
 [原文](../phase-eleven/full-height-columns/schubert/direct-horizontal-descent.md)
+
+## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-TWO-HEIGHT-EMPTY-INTERLACER
+
+每个秩 s≥3、列高取 s−1 或 s−2 的 Schubert 板，在任意非负选列集权下均由低一秩空板严格交错。
+
+把两种剥离项写成同一对角乘子下的相邻 Laguerre 组合，在低两秩空板符号的零点比较。
+
+[原文](../phase-eleven/full-height-columns/schubert/two-height-empty-interlacing.md)

@@ -95,3 +95,5 @@
 [两次追加行的修正项](schubert/two-terminal-root-order.md)引入连续参数 c，证明 c>N−1 的全部分量根序。c=N 时得到两个相邻强制时刻的贡献及第二行差分解。
 
 [删一个横步的全秩证明](schubert/direct-horizontal-descent.md)只需一次降阶和两边的根序比较。若 r 为正权列数与 n−1 中较小者，r≥2 时允许每列权至 r/(r−1)，r≤1 时不设上界。常数对所用的权重比较判据锐利。
+
+[两种最高列高与低一秩空板](schubert/two-height-empty-interlacing.md)证明所有选列集的剥离贡献根位均不超过低两秩空板，因而低一秩空板严格交错任意这样的旧行。
