@@ -1,0 +1,293 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\setlength\emergencystretch{2.4em}
+\title{Weighted product domination for incidence graphs of finite geometries}
+\author{MathLab\\\small Chengyi Fang, research sponsor}
+\date{12 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove a column-weighted Vizing inequality against arbitrary finite graph partners for finite planes, projective point--hyperplane incidence graphs and finite generalized quadrangles. The ordinary inequality has a surplus per nontrivial partner component except for the binary projective three-space, where we give an equality partner. We also determine the domination number of every finite generalized quadrangle and classify the minimum sets in the thick case.
+\end{abstract}
+
+\section{The product inequality}
+All graphs are finite, simple and nonempty. A dominating set meets
+every closed neighborhood. Write $\gamma_z(H)$ for its minimum cost
+at nonnegative vertex prices $z_h$, and $\gamma(H)$ for unit prices.
+For a dominating set $D$ in the Cartesian product $F\square H$
+put $S_h=\{x:(x,h)\in D\}$. Costs refer to columns. Let $b(H)$
+count the components of $H$ containing an edge.
+
+\begin{theorem}\label{product}
+For each incidence graph $F$ in the table, $k=\gamma(F)$ has the
+indicated value and, for every $H,D,z$,
+\[
+ \sum_h z_h|S_h|\ge k\gamma_z(H).
+\]
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Incidence structure & $k$\\
+\midrule
+Projective plane of order $q\ge2$ & $2q$\\
+Affine plane of order $q\ge2$ & $2q-1$\\
+Points and hyperplanes of $\mathrm{PG}(d,q)$, $d\ge3$ & $2(q+1)$\\
+Generalized quadrangle of order $(s,t)$, $s,t\ge1$ & $2st+1$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Except for $\mathrm{PG}(3,2)$,
+$\gamma(F\square H)\ge k\gamma(H)+b(H)$.
+For the exception some connected $H$ with edges attains $k\gamma(H)$.
+\end{theorem}
+No coordinatization of the planes is assumed. In the third line $q$
+is a prime power. The proof adapts the two-colour projection of
+\href{https://doi.org/10.5281/zenodo.24991422}{Wu and Peng, Lemma 8.2}.
+For the design background see
+\href{https://arxiv.org/abs/1405.3436}{Goldberg, Rajendraprasad and Mathew},
+and for the point--hyperplane domination number and deletion exception
+see \href{https://airr.science/papers/ARR-2026-50NMBM8HFX98FR60/versions/v2/}{the earlier AIRR preprint, Section 3}.
+The \href{https://github.com/F1Justin/MathLab/tree/458a1d7b592f87041e135d529ff733e067d9965a/research/phase-eleven/vizing}{proof supplement}
+contains the detailed column estimates in Chinese. We give the
+reduction, the geometric arguments and the finite certificate interface
+below, specifying where longer estimates enter.
+
+\section{Projecting two dominating sets per row}
+In a column write $S=S_h$, $A=N_F[S]$, $U=V(F)\setminus A$,
+$I=V(F)\setminus N_F[U]$. Then $S\subseteq I\subseteq A$ and
+$U\subseteq\bigcup_{j\sim h} S_j$.
+In each row $v$ put two colours at $h$ for $v\in I$, one for
+$v\in A\setminus I$ and none otherwise. A blank sees a two-colour
+neighbour. A one-colour position has a neighbour needing at least
+one colour, since some $u\in U\cap N_F[v]$ occurs in a neighbouring
+column. Colour nontrivial components of the one-colour positions
+alternately on a spanning tree, and colour isolates arbitrarily.
+Both colour classes dominate $H$. The total usage in one column is
+\[
+ |A|+|I|=2|V(F)|-|U|-|N_F[U]|.
+\]
+We may initially reduce a pair of colours to a single one on
+$I\setminus S$ whenever the row occurs in a neighbouring $A_j$,
+by the very same argument.
+
+Give the resulting dominating sets nonnegative weights adding to $k$. If the
+usage in each column has weight at most $m=|S|$, summing their cost
+bounds proves the weighted assertion. Whenever usage is strictly
+below capacity for $0<m<k$ and $|V(F)|>2k$, the ordinary inequality
+is strict for connected partners with an edge. Indeed equality would
+force each nonempty column to have exactly $k$ tokens. Their indices
+form a minimum dominating set $T$ and every empty column has at
+least three neighbours in $T$. An edge inside $T$ would allow deletion
+of an endpoint. Otherwise one can replace two neighbours of any
+empty column by that column. Both contradict minimality. Sum the
+integer improvement over components.
+
+\subsection*{Planes}
+Put $n=|V(F)|$, $\Delta=\Delta(F)$ and let $r$ be the largest
+number of maximum-degree vertices with disjoint closed neighborhoods.
+Then $|A|\le\Delta m+\min(m,r)$: order the maximum-degree vertices
+along spanning trees of their neighborhood intersection graph.
+Only the first in each component can contribute $\Delta+1$.
+For $0<m<k$, the set $A\setminus I$ separates $S$ from $U$.
+With connectivity $\kappa$ and $a=n/k-\Delta\in[0,1]$,
+\[
+ |A|+|I|-2nm/k\le2\min(m,r)-2am-\kappa\le2r(1-a)-\kappa.
+\]
+Use weight $k/(2n)$ per class.
+
+For a projective plane $n=2(q^2+q+1)$, $\Delta=q+1$, $r=2$.
+The neighborhood bound forces $k\ge2q$. Take the points of a line
+except one and all other lines through that point to attain it.
+Nonincident point--line pairs have $q+1$ internally disjoint paths
+via the points of the line. For two points use their joining line
+and pair the remaining lines through them, joining each pair at its
+intersection. Dualize for two lines. Thus
+$\kappa\ge q+1>4(1-1/q)$. For an affine plane $n=q(2q+1)$,
+$\Delta=q+1$, $r=1$. The bound gives $k\ge2q-1$, attained by all
+points of a line and its other parallels. Deleting a point leaves
+the remaining points pairwise collinear and every line incident
+with one of them. Deleting a line permits detours via a point off
+it. Thus $\kappa\ge2>2(1-1/(2q-1))$. The strict test applies in both cases.
+
+\section{Higher projective spaces}
+Let $\lambda=(q^{d-1}-1)/(q-1)$, $c=q^{d-1}$, $K=c+\lambda$ and
+$V=(q+1)c+\lambda$. There are $V$ vertices on either side, each of
+degree $K$, and same-side pairs have $\lambda$ common neighbours.
+Put $\alpha=V/(q+1)$. We need usage at most $2\alpha m$ before
+weighting by $1/(2\alpha)$. Only $0<m\le2q+1$ needs treatment.
+Order the two sides $P,B$ so that their selected counts satisfy
+$a\le b$. Counting the first neighbourhood and each increment gives
+\[
+ |A_P|\le a+bc+\lambda,\quad |A_B|\le b+ac+\lambda,\quad
+ |U_B|\ge(q+1-a)c-b\ge c-q-1\ge1 .
+\]
+This proves the domination lower bound. A line of points and the
+pencil of hyperplanes through a codimension-two subspace attain it.
+If $a\lambda+b<K$, an unselected point has too few neighbours in
+$A_B$ to lie in $I_P$, so $I_P=S_P$. One or two missed vertices in
+$B$ give $|I_P|\le V-K$ or $V-K-c$, respectively. Apply also the
+dual statements. They give the following upper bounds on usage.
+\[
+\begin{array}{ll}
+ b<q\ \text{or }(a,b)=(0,q)& (K+2)m\\
+ b=q,\ 1\le a<q &(c+1)m+2\lambda+a+(q-1)c\\
+ b=q+1,\ a<q & V+a+2(b+ac+\lambda)\\
+ b\ge q+2 & 2V-K+2(b+ac+\lambda)
+\end{array}
+\]
+Each is strictly below $2\alpha m$ by $c=(q-1)\lambda+1$ and
+$\lambda\ge q+1$ (the four differences are expanded in
+\emph{projective-space-incidence}, cases 1--4).
+At $a=b=q$ the missed set and its closed neighbourhood have total
+size at least $2(c-q)+2(K+c)>4\alpha$. At $(a,b)=(q,q+1)$,
+two missed vertices give at least $K+c+4>2\alpha$.
+
+The only outstanding case is binary dimension three, $m=5$ and
+$U=\{u\}$. Here $V=15$, $K=7$ and the capacity is 50 against an
+initial bound of 51. A neighbouring token $w\ne u$ saves a colour
+on $(N[w]\setminus N[u])\setminus S$. This set is nonempty because
+opposite-side vertices give a difference of size at least six, and
+same-side vertices give four vertices on the side with just two
+selections. Otherwise every nonempty neighbour is a singleton $u$.
+Fix $f(u)\in N(u)$, put two colours in this row at every singleton
+$u$ column (usage at most ten), and remove its single colour in
+each outstanding column. The latter sees a supplemented neighbour.
+Every neighbouring nonempty column now has both colours there,
+and all originally blank positions still see both at a token. This simultaneous change
+preserves domination and saves the required unit.
+
+For equality take $H$ to be $K_{30}$ with one leaf at each centre.
+Each vertex $u$ of $F$ admits a five-set dominating $F-u$.
+For a hyperplane with normal $(1,1,0,0)$ take $e_1,e_2$ and the
+hyperplanes with normals $(1,1,i,j)$ for $(i,j)\ne(0,0)$.
+Direct incidence verifies the claim, and duality handles points.
+Place $u$ at centre $u$ and the five-set at its leaf. Each centre column sees every row in the clique, and its leaf receives its sole missing row from the centre. This costs
+$180=6\gamma(H)$ because each centre--leaf pair must be met.
+
+\section{Generalized quadrangles}
+Each line has $s+1$ points, each point $t+1$ lines. Two points
+have at most one joining line, and a point off a line has a unique
+projection to it. Counting by projection gives $(s+1)(st+1)$
+points and dually $(t+1)(st+1)$ lines.
+\href{https://doi.org/10.26493/1855-3974.2106.423}{H\'eger and Hernandez Lucas}
+give the upper bound in Theorem 2.1, equality for $\min(s,t)=1$ or $|s-t|\le3$ in Theorems 2.2 and 3.1 and the equal-order classification in Theorem 5.1. We use their projection count from Lemma 2.8 to treat the full range.
+
+\begin{theorem}
+The domination number is $2st+1$. If $s,t\ge2$, every minimum set
+consists of all vertices at distance two from a flag edge together
+with one of its endpoints. In that thick case there are exactly $2(s+1)(t+1)(st+1)$ sets.
+\end{theorem}
+\begin{proof}
+For a flag $(P,\ell)$ take $P$, the other points on the $t$ other
+lines through $P$, and the lines other than $\ell$ through its
+remaining $s$ points. Projection gives domination and size $1+2st$.
+
+Suppose $a$ points and $b$ lines dominate. Let $\mathcal L_0$ be the lines without selected points. All are selected. For such a line $L$ at least
+$d=(s+1)t-a$ other lines meeting it also have no selected point,
+because each selected point accounts for just one line meeting $L$.
+If $d\ge0$, give each point on their union equal shares among the lines of this
+kind through it, say $m_P$ of them. On $L$ put $J=\sum(m_P-1)\ge d$.
+The share of $L$ is $s+1-\sum_{P\in L}(m_P-1)/m_P$, bounded since $m_P\le J+1$ by $s+1-J/(J+1)\le s+1/(d+1)$.
+All other selected lines contribute at most $s$ unselected points.
+Thus
+\[
+ (s+1)(st+1)\le a+sb+|\mathcal L_0|/(d+1)\le a+b(s+1/(d+1)).
+\]
+If a set of size $2st$ exists, dualize to write $a=st+x,b=st-x$
+with $x\ge0$. The crude bound $a+(s+1)b$ on covered points gives
+$d=t-x\ge0$. Yet
+$(d+1)((s+1)(st+1)-a-sb)-b=((s-1)x+1)d+s+1>0$,
+a contradiction. Smaller sets could be enlarged.
+
+For a minimum set in the thick case dualize if necessary so that $a\ge b$ and take $a=st+x,b=st+1-x$,
+$1\le x\le t$ by the crude bound. The same left side becomes
+$(s-1)(x-1)(t-x)\le0$. Equality holds throughout, so selected lines
+avoid selected points and selected points are precisely the points on no selected line. For $x=1$, equality forces one repeated point per selected
+line, with multiplicity $t$. Thus there are $s$ pencils of size $t$,
+disjoint across pencils. Two noncollinear centres would induce a
+bijection by intersection between the lines through them, impossible
+since $t\ge2$ and only one line through each centre is unselected.
+The centres therefore lie on one line, determining it and its missing
+point uniquely.
+
+For $x=t$ the selected lines are disjoint. Each selected point sees
+$s+t-1$ other selected points by collinearity. On unselected lines
+the counts $c_L$ satisfy
+\[
+ a(s+t-1)=\sum c_L(c_L-1)\le(s+1)\sum(c_L-1)=a(s+t-1).
+\]
+Thus each count is $1$ or $s+1$, so $t\equiv1\bmod s$.
+Counting common neighbours shows that the point graph has degree
+$s(t+1)$ and restricted eigenvalues $s-1,-t-1$ (the common-neighbour
+numbers are $s-1,t+1$). The zero trace gives multiplicity
+$st(s+1)(t+1)/(s+t)$ for $s-1$. Coprimality now implies
+$s+t\mid s^2-1$. The positive quotient is below $s-1$ but congruent
+to $-1$ modulo $s$, impossible. Counting the flags and choices proves
+the result.
+\end{proof}
+
+\subsection*{Column bounds for quadrangles}
+Here we apply the three longer boundary estimates of the supplement.
+For thin order $(1,t)$ the point graph is $K_{t+1,t+1}$: the
+neighbourhoods of adjacent vertices are disjoint independent sets
+of size $t+1$. The incidence graph is its subdivision. Use only
+the $n=2(t+1)$ original rows, each class of weight $(1-1/n)/2$.
+The endpoint count (2) of \emph{complete-multipartite-subdivision}
+gives strict capacity for $0<m<n-1$: its hypothesis is
+$1/n+2(t+1-1)/n<1$. Duality covers the other thin case.
+For $s=t=q\ge2$ put $\alpha=|V(F)|/k$. Inequality (5) of
+\emph{generalized-quadrangle-incidence} gives
+$|U|+|N[U]|>2\alpha(k-m)$ for $0<m<k$. Use weight $1/(2\alpha)$.
+
+Finally dualize to $2\le s<t$ and put $P=s+1,Q=t+1,C=PQ,p=st$.
+Give a point class weight $k/(4P(p+1))$ and a line class
+$k/(4Q(p+1))$. Let $x,y$ count missed points and lines, $X,Y$
+those in $N[U]$. Put $W=Qx+Py$, $L=W+QX+PY$, $r=k-m$.
+Usage is $k-kL/(4C(p+1))$. We need $L>C(2+2/k)r$
+for $0<m<k$. The estimate for $r=1$ uses the flag classification:
+a deleted member has an external private neighbour, hence a single
+miss is impossible. For larger deficits let $a,b$ count selected
+points and lines. Write $e(U)$ for the number of edges induced by $U$. Counting middle edges of paths of length three
+between selected points and lines gives
+\[
+ W\ge E+e(U),\quad E=C(p+1)-Qa-Pb-ab,\qquad
+ tL\ge(t-1)W+2QE .
+\]
+Indeed edges outside $U$ not incident with the selection have their
+two ends adjacent to selected vertices, and any such pair accounts
+for at most one middle edge by uniqueness of projection. The second
+bound counts edges leaving $U$ at outside endpoints, each of which
+has at least one selected neighbour and degree at most $Q$. Thus $W-2e(U)\le(t/Q)(L-2W)$.
+
+The boundary lemma in \emph{generalized-quadrangle-unequal},
+(1)--(8), proves the strict estimate for $r=1$, $r\ge4t$ or
+$s\ge30$ and reduces the remainder to integer inequalities.
+The point-graph multiplicity and the Higman bound there give
+$s+t\mid st(s+1)(t+1)$ and $t\le s^2$. Thus it suffices to check
+$2\le s<30$, $s<t\le s^2$, $2\le r<\min(4t,k)$.
+The integer script \texttt{check\_generalized\_quadrangle.py}
+assumes failure and tests the necessary inequalities for $r$,
+the split $a+b=m$, and the pair $x,y$ in turn. It starts with
+586 order pairs, retains 3,689 triples and then 19 five-tuples.
+No pair of missed counts remains. The archived transcript gives
+the script digest and exit status. This exhausts the parameter range.
+The row weights sum to $k$, and $|V(F)|>2k$ in each case, so the
+component argument finishes Theorem~\ref{product}.
+
+\paragraph{Authorship and review.}
+Chengyi Fang directed the MathLab project. AI systems developed the arguments,
+software and text and performed internal adversarial reviews.
+The sponsor has not independently verified the proofs. This preprint has
+not undergone external peer review.
+\end{document}
