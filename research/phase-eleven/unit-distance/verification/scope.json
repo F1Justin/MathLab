@@ -418,7 +418,8 @@
     "research/phase-eleven/unit-distance/six-exterior.md": "f45d0ba8ed08a58c2b9391c4cf8c4322d05ed7ab551243b85d28ebbf5c89ed32",
     "research/phase-eleven/unit-distance/six-low-list.md": "22049bb52c33904475671f592d06f4b9f51d863ea8860fecc25d347410697efb",
     "research/phase-eleven/unit-distance/six-local.md": "ceddc2e2c3216e2b04e59360b827afdc2a1700e5e148032d810b2ce1459918a5",
-    "research/phase-eleven/unit-distance/verify-six-local.py": "a9ba848883a9108bef5bed612ddfd18317309bd90df6f5662ffbbb81b5776d8e"
+    "research/phase-eleven/unit-distance/verify-six-local.py": "a9ba848883a9108bef5bed612ddfd18317309bd90df6f5662ffbbb81b5776d8e",
+    "research/phase-eleven/unit-distance/seven-point-circumcentre-count.md": "d697b91d6d6f3067f2eb90b83ba7a7a1e77a2ce76785e206d52a920b0e1893cf"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1196,6 +1197,11 @@
       "base_commit": "87f73a55f55eeac0b5ba5c68370f12ddcc952c13",
       "decision": "七点四类的候选系数缩为 1、3、3、2。",
       "proof_status": "五边无三角形图分类、中点恒等式及数域内同时取等坐标。"
+    },
+    {
+      "base_commit": "4dd42d550eb3b1e7b674b52587a1f3fcee667b95",
+      "decision": "七点二低接触几何锐界的等号情形已分类。",
+      "proof_status": "缺边图与两圆中点恒等式，必要充分参数及九点互异限制。"
     }
   ]
 }
