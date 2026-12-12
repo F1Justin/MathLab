@@ -433,7 +433,8 @@
     "research/phase-eleven/unit-distance/seven-multiple-centres.md": "86884f5bdc9eb1f7eed696fce2725aaa79feb89039fba9d934ce58fd0d7d65c4",
     "research/phase-eleven/unit-distance/seven-high-degree-centre.md": "d6d9f771e3c812b13c1fd1be5bbac682fb172d5c0ab0063f039978e3cc478000",
     "research/phase-eleven/unit-distance/seven-four-neighbours.md": "46175d34eb980f88f5e9dc7202dff6488748d3e7cc2aa96d93357bcb53f7dd15",
-    "research/phase-eleven/unit-distance/weighted-terminal-criterion.md": "b545afa5a1951dca45ca00457ef59dd1d047a983aeae4829ed07b850091d3865"
+    "research/phase-eleven/unit-distance/weighted-terminal-criterion.md": "b545afa5a1951dca45ca00457ef59dd1d047a983aeae4829ed07b850091d3865",
+    "research/phase-eleven/unit-distance/odd-segment-table-classification.md": "aed4fefedff5625328b947d644a4e7466e6361ce0669f8fe3b3f98a16a6affd4"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1281,6 +1282,11 @@
       "base_commit": "201d85ad28a747a618e40e18a8ad0bffbf62dd91",
       "decision": "把单对端点关系放宽为同一张有限点对表上的同色率限制。",
       "proof_status": "逐对核验直径互斥、25 段折线的单位终距与有限平均误差。判据中反向的同色率界尚无对应实例。"
+    },
+    {
+      "base_commit": "66e0e9d35947494cc0d00484ed60906193bdf83d",
+      "decision": "分类相邻线段共端且另两端距一、偶下标段连接出单位边的奇数项表。",
+      "proof_status": "解析充要条件和有限判定。核对模 n 射影、平移构造、局部整除次数、范数元分母上界及 m=21 的模 41 算术。"
     }
   ]
 }
