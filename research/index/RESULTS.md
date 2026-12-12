@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 826 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 827 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6951,3 +6951,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 前缀单射删去混合类。深层可额外禁一位，首层合并互斥标签并在计数二处扣减，利用后缀矩上界。
 
 [原文](../phase-eleven/erdos-selfridge/two-trits-five-pairs.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-SIX-TWO-LOW-CENTRES-CLOSED
+
+若给 1693 点底图增添六个任意平面点得到非五染图，则至少五个新增点在 38,059 个域内至少两旧邻的位置中。若只有五个，则第六个是接触至少四个已选点的唯一单位圆心。
+
+用两个共轭坐标的模像保留全部真实构型。核对已知位置间真边计数，穷尽 246 个度数可行四元组的端点同色证书。
+
+[原文](../phase-eleven/unit-distance/six-two-centres.md)

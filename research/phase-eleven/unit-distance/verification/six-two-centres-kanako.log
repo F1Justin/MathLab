@@ -1,0 +1,20 @@
+kanako
+a94d30aa3e77fd852643857fa73b41b63f1f1560685acf9308349c035445621d  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-two-centres.mKyft4HM/research/phase-eleven/unit-distance/verify-six-two-centres.cpp
+7789f962c8d362967df8d3ca3ad2f25b1ef693fb285d0c40629443a71d6f62b7  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-two-centres.mKyft4HM/research/phase-eleven/unit-distance/verify-six-two-centres.py
+f9b407f8a45fed7af12661d729c997b44bfeb39798175a34f411e49459e3ccd3  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-two-centres.mKyft4HM/research/phase-eleven/unit-distance/run-six-two-centres.sh
+79f24dfcb7efa9cd8b76772861caf2bb83c658f9d2640dd2c4910efa59fb676f  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-two-centres.mKyft4HM/research/phase-eleven/unit-distance/planar-exterior/verify-five-exterior-attachments.py
+7b148e97bfc1d4e622d711dbb1bc4b3cf364875a334f29a94072abe12c8ede6a  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-two-centres.mKyft4HM/research/phase-eleven/unit-distance/planar-exterior/verify-exterior-four-attachments.py
+2e124ee8eb6308352c6d3c74a74d348059c18be40d273b0ba50b3f7afbf6e96f  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-two-centres.mKyft4HM/research/phase-eleven/unit-distance/planar-exterior/verify-exterior-contact-arcs.py
+b48f6a61ef48ded13e8e249c86d81447af5bb39aed06fe91d303b8f016bb0618  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-two-centres.mKyft4HM/research/phase-eleven/unit-distance/planar-exterior/finish-unit-circle-cover.py
+052a5648b7633291ccb7b4ffcab6b5c9c18d5a1e98a559d0d034a0e4789a2c99  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-two-centres.mKyft4HM/research/phase-eleven/unit-distance/verification/k-double-contacts.json.gz
+guard_before not-found inactive
+kanako_before {"available": 12505915392, "swap_free": 16384, "memory_stall_10s": 0.0, "disk_free": 3078167568384}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+tips 17578 tests 126 gaps 0
+tips 29545 tests 176 gaps 0
+tips 36552 tests 246 gaps 0
+{"both_at_old": 330, "gaps": 0, "heavy": 11846, "instance_sha256": "668e15e27e1a6180f18c3c23562b27e7d017c71a7c0d3dad0ea21b034368396a", "known_centre": 35417, "models": 984, "old_links": 98570, "positions": 38059, "private_assignments": 8202, "roots": [1402957656, 693605732], "site_links": 210891, "sqrt_three_pairs": 37008, "tested": 246}
+peak_bytes 209395712
+guard_exit 0
+LoadState=not-found
+ActiveState=inactive
