@@ -83,3 +83,18 @@ first-failure result. The new contribution is the formal transfer and
 a finite initial range. The two successful receipts match all six
 Lean sources and all three recompiled dependencies. The reported axioms
 are confined to propext, Classical.choice and Quot.sound.
+
+## Ordered cutoff sixty
+
+The independent review found that the equation defining the radius
+also admits negative solutions at some cutoffs. We now specify the
+unique positive solution. The history bound (8) was initially stated
+too far into the last delay. It is used only at indices through
+\(u-1\), with the induction available for strictly earlier starts.
+The review rechecked the corrected range, the missing pre-run mass in
+(7), the left endpoint term in (9), the final short forcing estimate,
+and the rod induction for each fixed pair. The lower bound on the
+first forcing is close to its target. See the exact fractions in
+[sixty.log](sixty.log). The references at the end of the proof
+distinguish earlier bounded windows, fixed cutoffs and adjacent rows.
+The exponent here is exactly one.

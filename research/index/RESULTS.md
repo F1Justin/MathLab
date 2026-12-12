@@ -7613,3 +7613,11 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 连续改变 Laguerre 增量的斜率，在其各根判号。取 c=N 后按最后两个正内部时刻分解行差。
 
 [原文](../phase-eleven/full-height-columns/schubert/two-terminal-root-order.md)
+
+### ML-GAMMA-ORDERED-CUTOFF-SIXTY
+
+对全部整数 \(j\ge60,\ n\ge0\)，有序点的行多项式有简单负实根，与后 \(1,\ldots,j\) 行均严格交错。该结论同时适用于指数 1 下 \(0\le\lambda\le1\) 的独立尾部尺度。
+
+把短块尾和与标记卷积的差写成精确一阶差分。后一区段的保留量吸收边界项，再用延迟方程跨过符号变化。
+
+[原文](../phase-eleven/partition-zeros/ordered/ordered-sixty.md) · [核验](../phase-eleven/partition-zeros/verification/sixty.log)
