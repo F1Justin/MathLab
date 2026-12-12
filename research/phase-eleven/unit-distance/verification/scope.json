@@ -446,7 +446,8 @@
     "research/phase-eleven/unit-distance/diameter-table-142-colours.txt": "1355a9342bd44e2280f876af5a9351a6c3b8fe46891575d798cd77aabfc2c248",
     "research/phase-eleven/unit-distance/verification/diameter-all-pairs.log": "82ccd3756105e9ac03b4a7843b2735ede0a4d7414aff0e809ca5f8db33652059",
     "research/phase-eleven/unit-distance/real-distance-odd-segments.md": "e17bc4599dacd02d43c700dcc792d7d1f313c9caba0f7b10c26f32f226328821",
-    "research/phase-eleven/unit-distance/prime-power-shortest-segments.md": "384bcd7a82c503de9b5451d901dddf91b12931838419d0c9ef40c28b3b0c7148"
+    "research/phase-eleven/unit-distance/prime-power-shortest-segments.md": "384bcd7a82c503de9b5451d901dddf91b12931838419d0c9ef40c28b3b0c7148",
+    "research/phase-eleven/unit-distance/branched-diameter-table.md": "783ef16e2f2056eb32fd27de7958d4c2353f652badd2d9232cce5f7d46ad2b81"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1324,6 +1325,11 @@
       "base_commit": "6d640fd5ef3df331f7b12dd55c319135e8de54e7",
       "decision": "判定两种转角阶下的全局最短奇数段表，给出三幂例外的构造。",
       "proof_status": "解析证明。核对方向跨度、分圆系数、自相关的能量约束和奇偶符号。"
+    },
+    {
+      "base_commit": "68aa30cb55076679712029fbe41456e3f0949a40",
+      "decision": "给出更短的长度二表与有限构造六色图的更宽充分条件。反向表仍缺。",
+      "proof_status": "检查八个区块的位移、三种旋转、冲突传递和合成阈值。未声称最短。"
     }
   ]
 }

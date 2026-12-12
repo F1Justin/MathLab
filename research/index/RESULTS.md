@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 971 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 972 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8263,3 +8263,13 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 让热移随时间增长，由临界点控制两种平移式的根序，再在 1 处计算 Wronskian。整数正性细分补足有限初段。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-third-mixed.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-BRANCHED-89
+
+至多 90 点的平面图可放置 89 个长度二观测位置，任意真染色最多 44 个同色。至多 3827 点可令长度 √3 的加权同色率在真五染中至少为 357/4272。反向表同色率低于 23/267 即足以有限合成六色图。
+
+沿 24 段折线分八块传播，以 44 组二步旋转得到矛盾。以 43 点图的直径对替代冲突，并用有限平移旋转平均计算阈值。
+
+[原文](../phase-eleven/unit-distance/branched-diameter-table.md)
