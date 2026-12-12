@@ -30,6 +30,8 @@
 | \(\sqrt j=o(\rho),\ \rho=o(j)\)时，实根比例仅在奇分母有理相位附近保留。完整复零点分布分解为射线和面积两部分。两项相图均先取行极限。 | [定理与证明](ordered/fast-shape.md) |
 | 普通划分只要已知前缀上的严格相邻交错，就可推出全行距及下一行的最远行距。增加单例权保持此前缀的严格交错。 | [代数归纳](ordinary/ordinary-new.md) · [起步复算](ordinary/check_singleton.py) · [回执](verification/singleton.log) |
 | 在普通划分的旧根处分解所需符号。任意有限回溯仍可容纳两类违反该符号的辅助前史。真实递推在阈值 3 的首次相邻交错失败若存在，必牵涉最右根以外的根。 | [分解与构造](ordinary/ordinary-signed.md) · [最右根](ordinary/ordinary-signed-right.md) · [整数核验](ordinary/ordinary-signed-start.py) · [回执](verification/ordinary-signed-start.log) |
+| 在普通划分可能首次失效的根中，有一组正标记不等式同时限制全部根的位置与个数。只假定上一行交错，即可用正轴系数比求每根的单例权速度。 | [正标记不等式与极限](ordinary/ordinary-invariant-next.md) · [有理核验](ordinary/check_ordinary_speed.py) · [回执](verification/speed.log) |
+| 固定 \(j\ge3\) 及正短块权，最小前向余量趋于 \(1/(j-1)\)，最靠近零的根渐近取等。单个大半径根处的行距符号可延伸到正鞍半径的任意固定真分数，常数 1 锐。 | [全秩余量与行距](ordinary/ordinary-root-margin.md) · [回执](verification/speed.log) |
 | 若 \(j^2\ge8N(1+\log(2N))\)，普通划分从第 0 行到第 \(N\) 行在所有允许行距上严格交错，对任意单例权 \(c\ge1\) 成立。 | [系数比证明](ordinary/ratio-window.md) · [常数核验](ordinary/check_ratio_window.py) · [回执](verification/ratio-window.log) |
 | 存在绝对常数 \(A,N_0\)，当 \(N\ge N_0,\ A(\log N)^{3/2}\le j\le N\)，普通划分对每个 \(c\ge1\) 均有全前缀、全行距严格交错。\(c=1\) 时另给平方根尺度以上的全秩对数位移及内侧秩的一致速度。 | [平方根过渡](ordinary/ordinary-transition-outer.md) · [内侧秩](ordinary/ordinary-transition-inner.md) · [恒等式](ordinary/check_transition.py) · [回执](verification/transition.log) |
 | 令 \(r=W(N)\)。上行界 \(j\ge r^{3/2}/2-(3/8)\sqrt r\log r+H\sqrt r\) 的最优第三项常数同样控制整个前缀、全部允许行距和每个单例权 \(c\ge1\)。另有依赖相位的更精细判据，以及首次交错失效和首次出现非实根的行号渐近比。 | [严格窗口](ordinary/ordinary-critical-window.md) · [首次失效](ordinary/ordinary-first-window.md) · [复算](ordinary/check_critical_window.py) · [回执](verification/critical-window.log) |

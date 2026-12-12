@@ -516,3 +516,32 @@ interval arithmetic. The new formalization covers rows 36 through
 theorem still expects the existing endpoint statement and the
 unverified kernel prefix from 101 through 18419. The first edition
 of the collected paper freezes the code before these new checks.
+
+## Positive-mark tests and forward margins
+
+One isolated audit traced the residue signs, translated beta moments,
+Hölder prefactors, the bounded-radius continuation and both local
+limits at threshold three. The general kernel test states the precise
+condition for strictness. The estimate at threshold three uses both
+old comparisons. For diverging tail intensity the unit atoms locate
+the phase and every limiting geometric ratio, including uniqueness.
+
+A separate reader checked the comparison of the two radii, the
+normalized real affine combination at a putative contact, all three
+fold scales, and the absolute and relative errors under unbounded
+singleton weights. The long row distances use the negative saddle
+radius in the normalization. A sign at one root does not imply a
+whole-row comparison. The weak limit on fixed positive intervals
+and the estimate at the rightmost root were checked separately.
+The [root-sign question](https://github.com/PerAlexandersson/RealRooted/issues/1773)
+and the stronger special target reported for
+[A355144](https://github.com/PerAlexandersson/RealRooted/issues/601)
+are credited in the notes.
+
+The [exact script](../ordinary/check_ordinary_speed.py) builds
+labelled rows with a separate singleton count. It checks insertion,
+the Laurent identity and the shifted beta-Poisson expansion as
+polynomial identities at the indicated finite orders. It also
+checks the factorial comparison, cutoff, theta index shifts and
+boundary majorant. The [receipt](speed.log) identifies the public
+source and digest. The asymptotic and all-order proofs are analytic.

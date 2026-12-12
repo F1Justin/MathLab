@@ -8671,3 +8671,35 @@ Q(√33,√−3)、Q(√5,√−3) 的有限构型各有等距相容真五染分
 初等对称函数给出逆序列的条件矩。插入一个整数后根序限制条件均值的变化，按三个尺度控制混合分布的二阶尾。
 
 [原文](../phase-eleven/gessel-lin-zeng/row-reciprocal-exterior.md)
+
+### ML-PART-POSITIVE-SPEED
+
+固定 \(j\ge3\)，单例权 \(c\ge c_0>0\) 无上界，其他短块权在正紧集。仅假设旧相邻两行严格交错，所有旧根模 \(x\) 的单例权对数速度一致等于 \((D^2 A(r)/r^2+xe^r/r)^{-1}+o(1)\)，其中 \(DA(r)+xDB(r)=n\)。阈值三在有界分母、发散尾强度时旧根比趋于双向几何列。
+
+以正标记上的行比和对数导数同时识别极限原子，分别处理变形指数和周期高斯。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-invariant-next.md) · [核验](../phase-eleven/partition-zeros/verification/speed.log)
+
+### ML-PART-POSITIVE-EXCLUSION
+
+普通权 \(c\ge1\) 下，若所有短距旧比较成立，则下一步不满足严格符号的根模集 \(E\) 对每个 \(u\ge1\) 满足 \(\sum_{x\in E}x/(u+x)\le\sum_{h=1}^{j-2}\binom jh(n/(ju))^{h/j}\)。固定 \(j\) 时总数至多 \(O_j(n^{1-1/(j-1)})\)，模至少 1 的至多 \(O_j((\log n)^{j-2})\)。
+
+留数正性约束全体可疑根，平移标记后用泊松与 Beta 矩的 Hölder 界。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-invariant-next.md) · [核验](../phase-eleven/partition-zeros/verification/speed.log)
+
+### ML-PART-MINIMUM-FORWARD
+
+固定 \(j\ge3\)，单例权无上界且有正下界，其他短块权在正紧集。旧根处的前向余量一致至少 \(n/D^2A(a)-o(1)\)，其中 \(DA(a)=n\)。当 \(c=o(n)\) 时最右根渐近达到下界。固定权下极限为 \(1/(j-1)\)。
+
+在负标记接触证明中归一化两种乘子，利用它们的有界仿射组合求相对速度。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-root-margin.md) · [核验](../phase-eleven/partition-zeros/verification/speed.log)
+
+### ML-PART-LONG-LOCAL-ROW
+
+固定 \(j\ge3\) 和允许的变权，正鞍半径 \(r\to\infty\) 时每一旧根在 \(0<|h|\le(1-\delta)r\) 都有正确行距符号。固定权下任意正紧区间 \([A,B]\) 的根数渐近于 \(n\log(B/A)/(\log n)^2\)，这些根在 \(1<\lim |h|/r<2\) 时符号反转。
+
+分离峰的正弦因子、变形指数与周期高斯差商，正标记对数导数给局部计数。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-root-margin.md) · [核验](../phase-eleven/partition-zeros/verification/speed.log)

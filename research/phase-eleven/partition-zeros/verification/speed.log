@@ -1,0 +1,11 @@
+kanako
+public_source=https://github.com/F1Justin/MathLab/blob/bb75865235553231d81a75006c26101c92ce18dc/research/phase-eleven/partition-zeros/ordinary/check_ordinary_speed.py
+60a3a22602ef7263f9b58d11162fff9a0e778e6b6f6cc7522dd24e255331089c  check_ordinary_speed.py
+check_ordinary_speed.py: OK
+kanako_before {"available": 11775455232, "swap_free": 376832, "memory_stall_10s": 0.0, "disk_free": 3076321824768}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+labelled ordinary and weighted coefficients 0..26 j=3..12 sha256 cb2cc63ba088b4344b1e52350a6a090fe9e7b460080f7a4de7d941f3fbb9775e
+insertion, Laurent multiplier, singleton derivative, translated beta-Poisson coefficients,
+falling factorial bounds, cubic cutoff, theta indices and boundary majorant verified
+peak_bytes 12894208
+exit_status=0
