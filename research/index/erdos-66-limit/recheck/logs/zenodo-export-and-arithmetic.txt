@@ -1,0 +1,31 @@
+Lean (version 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+f6a6483d518a11b323c28b9bac176d2220df0e9fc3230833815db9586669c074  leanexport
+12c38901cdbfab178f1bf6145dd30012e9a3b2c11ca695292a5884fa3cbaddb6  leanchecker
+ca74d1e9a856149ed05acb600d8931a574dd9f465745beeaf93e3de7b7cbe274  leanchecker-paranoid
+baaec030a70c78562ced2c75866ab0d2410e81ce680b835179ed16570ad5ef97  lean4lean
+cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5  nanoda_bin
+23a32522ea2c79f4ec8b48916272b37a423bda171e57cd83cfcf142eec50e621  con-leche
+60f4ca9fb9436c323789fa49aae33af6dcd1b9b54b43a66b461779ce79fd8eec  con-ron
+8ba83c98f76562d03b8dbc33f1057151ba6cbb121679dde76b2260ccc90495e1  lake
+Sat Dec 12 11:51:54 UTC 2026
+$ leanexport Verify -- Erdos66.erdos_66 Erdos66.prescribed_sumRep Erdos66.sumRep_eq_ncard AdditiveCombinatorics.sumRep_def Erdos66.prescribed_ordered Erdos66.prescribed_ncard Erdos66.prescribed_unordered Erdos66.prescribed_strict Erdos66.erdos_66_positive Erdos66.erdos_66_expanded Erdos66.symmetric_coloring Erdos66.Remote.projection_estimate Erdos66.Digit.wordInput Erdos66.finite_digit Erdos66.grids Erdos66.Experiment.near Erdos66.Experiment.far Erdos66.Experiment.limit
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"eb6cafb7290e8bd5f2937522d8d804f58f02bafc","version":"4.35.0"}}}
+586225975 proof.ndjson
+e7d41da66666a31318964e194c5f821f26d4108e5da1589409e05f213fa77198  proof.ndjson
+The export from the public distribution and the release build are byte-identical.
+Sat Dec 12 11:52:20 UTC 2026
+All earlier containment and adjacent compatibility, stages 288
+Reverse schedule, all earlier restricted slots checked 5221440
+Quadratic order lifts, kernel translations and midpoint identities checked
+Unconditioned linear maps, singular loss and depth exponents checked
+Planar discriminants and common centers checked
+Vertical patches over F_10007, maximum ordered mixed mass 4
+Recoding across the free extension preserves every sample key checked
+Mixed-radix reconstruction, ordered pairs 25179
+Carry adjustment, half labels, buffer and 32 raw fillers checked
+Exact digit graphs and carry records, targets 1664
+Whole-column endpoints, disjointness per carry and diagonal orders checked
+Exact star, matching, factorial moment and weighted truncation bounds checked
+Symmetric coloring, centers and normalized directions 960400
+Finite-digit margins and discrete convolution through n = 514 checked
+Sampled conditional projection and hash bounds (80-digit decimal arithmetic)

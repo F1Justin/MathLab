@@ -1,0 +1,901 @@
+UTC 2026-12-12T11:45:15Z
+Lean (version 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+Verified source hashes and inventory, 203 Lean files
+Source scan clean
+Project build directory absent
+$ lake build
+✔ [1586/1620] Built Erdos66.AlgebraRadicals (1.2s)
+✔ [1618/1636] Built Erdos66.AlgebraOrder (1.5s)
+✔ [1631/1636] Built Erdos66.AlgebraLattice (1.2s)
+✔ [1632/1636] Built Erdos66.AlgebraMidpoint (1.6s)
+✔ [1633/1637] Built Erdos66.AlgebraDigits (1.6s)
+✔ [1634/1639] Built Erdos66.AlgebraPrecolor (1.2s)
+✔ [1636/1645] Built Erdos66.AlgebraTransfer (1.1s)
+✔ [2113/2122] Built Erdos66.AlgebraFamilies (1.0s)
+✔ [2118/2122] Built Erdos66.AlgebraNorm (1.0s)
+✔ [2119/2122] Built Erdos66.AlgebraColor (1.3s)
+✔ [2120/2122] Built Erdos66.AlgebraControl (930ms)
+✔ [2121/2254] Built Erdos66.AlgebraRatios (1.2s)
+✔ [3821/3831] Built Erdos66.PrimeDirichlet (2.3s)
+✔ [3823/3841] Built Erdos66.PrimeLValue (1.5s)
+✔ [3827/3843] Built Erdos66.PrimeTwist (1.5s)
+✔ [3828/3843] Built Erdos66.RemotePlanes (623ms)
+✔ [3831/3843] Built Erdos66.AlgebraParabola (1.4s)
+✔ [3832/3877] Built Erdos66.PrimePrincipal (1.6s)
+✔ [3835/3931] Built Erdos66.RemoteDecoder (612ms)
+✔ [3836/3931] Built Erdos66.PrimeInterval (1.4s)
+✔ [3838/3931] Built Erdos66.DigitsCarry (2.2s)
+✔ [3839/4019] Built Erdos66.RemoteProduct (1.1s)
+✔ [3840/4019] Built Erdos66.AlgebraPatch (2.3s)
+✔ [3841/4019] Built Erdos66.DigitsProjection (963ms)
+✔ [3843/4019] Built Erdos66.SlopeQR (1.2s)
+✔ [3844/4019] Built Erdos66.Counting (1.2s)
+✔ [3845/4019] Built Erdos66.GraphBasic (839ms)
+✔ [3846/4019] Built Erdos66.RemoteDictionary (1.1s)
+✔ [3847/4019] Built Erdos66.PrimeScale (1.3s)
+✔ [3848/4019] Built Erdos66.AlgebraSigns (2.1s)
+✔ [3849/4019] Built Erdos66.DigitsJoin (1.1s)
+✔ [3851/4020] Built Erdos66.Grid (1.4s)
+✔ [3852/4020] Built Erdos66.Arcsine (2.5s)
+✔ [3853/4020] Built Erdos66.Conventions (1.0s)
+✔ [3854/4020] Built Erdos66.Bernoulli (1.2s)
+✔ [3855/4020] Built Erdos66.GraphMatching (890ms)
+✔ [3856/4020] Built Erdos66.RemoteRecords (1.3s)
+✔ [3857/4020] Built Erdos66.AlgebraProgression (1.3s)
+✔ [3858/4020] Built Erdos66.AlgebraPlane (1.7s)
+✔ [3859/4020] Built Erdos66.DigitsCounts (1.1s)
+✔ [3860/4020] Built Erdos66.SlopeMarkers (749ms)
+✔ [3861/4020] Built Erdos66.GridGrowth (883ms)
+✔ [3862/4024] Built FormalConjecturesForMathlib.Algebra.Group.Indicator (432ms)
+✔ [3863/4024] Built Erdos66.Ideal (1.9s)
+✔ [3864/4024] Built Erdos66.Exponential (1.3s)
+✔ [3865/4024] Built Erdos66.GraphStar (1.1s)
+✔ [3866/4024] Built Erdos66.AlgebraSymmetry (1.6s)
+✔ [3867/4024] Built Erdos66.AlgebraLines (1.2s)
+✔ [3868/4024] Built Erdos66.AlgebraPlanePatch (1.5s)
+✔ [3869/4024] Built Erdos66.DigitsRecords (912ms)
+✔ [3870/4026] Built Erdos66.RemoteCyclic (921ms)
+✔ [3871/4026] Built Erdos66.SlopePrime (1.1s)
+✔ [3872/4026] Built Erdos66.GridSlots (1.5s)
+✔ [3874/4028] Built Erdos66.Blocks (1.2s)
+✔ [3875/4028] Built Erdos66.Uniform (993ms)
+✔ [3876/4028] Built Erdos66.GraphMoments (894ms)
+✔ [3877/4028] Built Erdos66.AlgebraPlaneFlat (1.6s)
+✔ [3878/4028] Built Erdos66.DigitsWeights (978ms)
+✔ [3879/4028] Built Erdos66.DigitsTile (656ms)
+✔ [3880/4028] Built Erdos66.RemoteLocal (1.2s)
+✔ [3882/4030] Built Erdos66.RemoteWeights (1.2s)
+✔ [3883/4030] Built Erdos66.GridChange (808ms)
+✔ [3885/4030] Built Erdos66.Endpoint (1.2s)
+ℹ [3886/4030] Built StatementCheck (740ms)
+info: StatementCheck.lean:9:0: ∀ (c : ℝ),
+  0 < c →
+    ∃ A,
+      (∀ a ∈ A, 0 < a) ∧
+        Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A})) / Real.log ↑n) atTop (𝓝 c) : Prop
+info: StatementCheck.lean:13:0: ∀ (c : ℝ),
+  0 < c →
+    ∃ A,
+      (∀ a ∈ A, 0 < a) ∧
+        Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 ≤ p.2})) / Real.log ↑n) atTop (𝓝 c) : Prop
+info: StatementCheck.lean:17:0: ∃ A c,
+  0 < c ∧
+    (∀ a ∈ A, 0 < a) ∧
+      Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A})) / Real.log ↑n) atTop (𝓝 c) : Prop
+info: StatementCheck.lean:21:0: ∃ A c, c ≠ 0 ∧ Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A})) / Real.log ↑n) atTop (𝓝 c) : Prop
+✔ [3888/4030] Built Erdos66.RemoteUniform (866ms)
+✔ [3889/4030] Built Erdos66.GraphTruncate (867ms)
+✔ [3890/4030] Built Erdos66.AlgebraLabels (1.5s)
+✔ [3891/4030] Built Erdos66.DigitsProfile (1.2s)
+✔ [3892/4030] Built Erdos66.RemoteProjection (1.0s)
+✔ [3893/4030] Built FormalConjecturesForMathlib.Combinatorics.Additive.Convolution (765ms)
+✔ [3895/4030] Built Erdos66.FullTail (1.5s)
+✔ [3896/4030] Built Erdos66.RemoteHash (1.7s)
+✔ [3897/4030] Built Erdos66.RemoteLinear (1.4s)
+✔ [3898/4030] Built Erdos66.GraphBlocks (774ms)
+✔ [3899/4030] Built Erdos66.DigitsGraph (841ms)
+✔ [3900/4030] Built Erdos66.AlgebraSeparation (1.8s)
+✔ [3901/4030] Built Erdos66.AlgebraChart (1.1s)
+✔ [3902/4030] Built Erdos66.DigitsTally (1.1s)
+✔ [3903/4030] Built Erdos66.Compact (1.2s)
+✔ [3904/4030] Built Erdos66.RemoteHashScale (1.2s)
+✔ [3905/4030] Built Erdos66.RemoteVariance (1.4s)
+✔ [3906/4030] Built Erdos66.RemoteKernel (1.1s)
+✔ [3907/4030] Built Erdos66.GraphExponential (1.0s)
+✔ [3908/4030] Built Erdos66.AlgebraChartBuild (1.1s)
+✔ [3909/4030] Built Erdos66.AlgebraWords (1.1s)
+✔ [3910/4030] Built Erdos66.DigitsColumns (2.4s)
+✔ [3911/4030] Built Erdos66.RemoteTriples (1.4s)
+✔ [3912/4030] Built Erdos66.RemoteGraph (1.0s)
+✔ [3913/4030] Built Erdos66.Columns (1.3s)
+✔ [3914/4030] Built Erdos66.AlgebraPlanes (1.5s)
+✔ [3915/4030] Built Erdos66.DigitsWord (1.1s)
+✔ [3916/4030] Built Erdos66.AlgebraIndexCarry (1.2s)
+✔ [3917/4030] Built Erdos66.AlgebraWordCount (1.3s)
+✔ [3918/4030] Built Erdos66.DigitsVariation (1.8s)
+✔ [3919/4030] Built Erdos66.RemoteIncidence (1.3s)
+✔ [3920/4030] Built Erdos66.RemoteBands (1.3s)
+✔ [3921/4030] Built Erdos66.RecordTail (1.1s)
+✔ [3922/4030] Built Erdos66.AlgebraParameters (1.0s)
+✔ [3923/4030] Built Erdos66.AlgebraOuter (821ms)
+✔ [3924/4030] Built Erdos66.AlgebraWordPrefix (1.2s)
+✔ [3925/4030] Built Erdos66.DigitsRead (12s)
+✔ [3926/4030] Built Erdos66.DigitsStrip (1.4s)
+✔ [3927/4030] Built Erdos66.RemoteDraw (1.3s)
+✔ [3928/4030] Built Erdos66.RemoteAggregate (1.1s)
+✔ [3929/4030] Built Erdos66.AlgebraWindow (1.1s)
+✔ [3930/4030] Built Erdos66.AlgebraWordTree (1.4s)
+✔ [3931/4030] Built Erdos66.DigitsRawCarry (1.3s)
+✔ [3932/4030] Built Erdos66.DigitsMean (1.8s)
+✔ [3933/4030] Built Erdos66.RemoteFibers (1.6s)
+✔ [3934/4030] Built Erdos66.RemoteTiny (1.2s)
+✔ [3935/4030] Built Erdos66.AlgebraSegment (1.3s)
+✔ [3936/4030] Built Erdos66.AlgebraWordLevels (1.3s)
+✔ [3937/4030] Built Erdos66.DigitsPath (958ms)
+✔ [3938/4030] Built Erdos66.DigitsConvolution (1.3s)
+✔ [3939/4030] Built Erdos66.RemoteRows (1.3s)
+✔ [3940/4030] Built Erdos66.RemoteTail (1.3s)
+✔ [3941/4030] Built Erdos66.AlgebraTruncate (1.1s)
+✔ [3942/4030] Built Erdos66.AlgebraWordMarked (1.2s)
+✔ [3943/4030] Built Erdos66.DigitsTransform (1.4s)
+✔ [3944/4030] Built Erdos66.DigitsColumnTest (1.2s)
+✔ [3945/4030] Built Erdos66.RemoteEndRows (1.4s)
+✔ [3946/4030] Built Erdos66.RemoteExponents (2.2s)
+✔ [3947/4030] Built Erdos66.AlgebraMargins (3.2s)
+✔ [3948/4030] Built Erdos66.AlgebraWordBounds (1.5s)
+✔ [3949/4030] Built Erdos66.DigitsSlots (1.6s)
+✔ [3950/4030] Built Erdos66.DigitsMaps (1.6s)
+✔ [3951/4030] Built Erdos66.RemoteStep (1.3s)
+✔ [3952/4030] Built Erdos66.RemoteStage (1.2s)
+✔ [3953/4030] Built Erdos66.AlgebraDensity (1.5s)
+✔ [3954/4030] Built Erdos66.DigitsInner (1.2s)
+✔ [3955/4030] Built Erdos66.DigitsOrientation (1.4s)
+✔ [3956/4030] Built Erdos66.RemoteProjectionBound (1.4s)
+✔ [3957/4030] Built Erdos66.RemoteScale (1.0s)
+✔ [3958/4030] Built Erdos66.AlgebraOuterScale (1.8s)
+✔ [3959/4030] Built Erdos66.DigitsBounds (1.9s)
+✔ [3960/4030] Built Erdos66.RemoteTests (1.2s)
+✔ [3961/4030] Built Erdos66.RemoteAssembly (1.3s)
+✔ [3962/4030] Built Erdos66.AlgebraOuterEstimates (1.3s)
+✔ [3963/4030] Built Erdos66.DigitsValid (1.4s)
+✔ [3964/4030] Built Erdos66.RemoteEncoding (1.2s)
+✔ [3965/4030] Built Erdos66.RemoteLayout (1.5s)
+✔ [3966/4030] Built Erdos66.DigitsRelabel (1.2s)
+✔ [3967/4030] Built Erdos66.DigitsDiagonal (1.7s)
+✔ [3968/4030] Built Erdos66.DigitsInput (1.1s)
+✔ [3969/4030] Built Erdos66.DigitsTileBounds (1.6s)
+✔ [3970/4030] Built Erdos66.DigitsEstimate (1.2s)
+✔ [3971/4030] Built Erdos66.AlgebraHeavy (1.1s)
+✔ [3972/4030] Built Erdos66.DigitsPeriodic (987ms)
+✔ [3973/4030] Built Erdos66.DigitsTrial (1.6s)
+✔ [3974/4030] Built Erdos66.DigitsWordInput (965ms)
+✔ [3975/4030] Built Erdos66.Word (1.2s)
+✔ [3976/4030] Built Erdos66.Factory (1.0s)
+✔ [3977/4030] Built Erdos66.DigitsConstants (1.7s)
+✔ [3978/4030] Built Erdos66.DigitsApply (1.2s)
+✔ [3979/4030] Built Erdos66.DigitsLabels (1.2s)
+✔ [3980/4030] Built Erdos66.GridSlice (1.4s)
+✔ [3981/4030] Built Erdos66.RemoteFactory (1.5s)
+✔ [3982/4030] Built Erdos66.Quality (1.3s)
+✔ [3983/4030] Built Erdos66.DigitsTolerance (2.0s)
+✔ [3984/4030] Built Erdos66.DigitsEqual (1.6s)
+✔ [3985/4030] Built Erdos66.DigitsMatching (1.3s)
+✔ [3986/4030] Built Erdos66.GridSegments (1.1s)
+✔ [3987/4030] Built Erdos66.DigitsRates (1.8s)
+✔ [3988/4030] Built Erdos66.DigitsFiniteTail (1.3s)
+✔ [3989/4030] Built Erdos66.DigitsTileLabels (1.4s)
+✔ [3990/4030] Built Erdos66.Supply (1.6s)
+✔ [3991/4030] Built Erdos66.DigitsRisk (1.9s)
+✔ [3992/4030] Built Erdos66.DigitsDictionary (1.3s)
+✔ [3993/4030] Built Erdos66.GridFiber (3.2s)
+✔ [3994/4030] Built Erdos66.DigitsNear (1.1s)
+✔ [3995/4030] Built Erdos66.DigitsCost (1.4s)
+✔ [3996/4030] Built Erdos66.GridProjection (1.4s)
+✔ [3997/4030] Built Erdos66.DigitsFinite (1.5s)
+✔ [3998/4030] Built Erdos66.Experiment (1.2s)
+✔ [3999/4030] Built Erdos66.RemoteParts (1.4s)
+✔ [4000/4030] Built Erdos66.Match (1.4s)
+✔ [4001/4030] Built Erdos66.RemoteGridSlot (1.4s)
+✔ [4002/4030] Built Erdos66.GridMatch (1.3s)
+✔ [4003/4030] Built Erdos66.RemoteGridLower (1.2s)
+✔ [4004/4030] Built Erdos66.Timing (1.2s)
+✔ [4005/4030] Built Erdos66.RemoteGridTop (1.2s)
+✔ [4006/4030] Built Erdos66.GridWindow (1.4s)
+✔ [4007/4030] Built Erdos66.GridBudget (1.3s)
+✔ [4008/4030] Built Erdos66.ExperimentProb (1.1s)
+✔ [4009/4030] Built Erdos66.RemoteDyadic (1.2s)
+✔ [4010/4030] Built Erdos66.AlgebraFarScale (1.7s)
+✔ [4011/4030] Built Erdos66.ExperimentWord (1.0s)
+✔ [4012/4030] Built Erdos66.AlgebraSampling (1.2s)
+✔ [4013/4030] Built Erdos66.RemoteNetwork (2.5s)
+✔ [4014/4030] Built Erdos66.RemoteEnlarge (1.1s)
+✔ [4015/4030] Built Erdos66.ExperimentColumns (3.5s)
+✔ [4016/4030] Built Erdos66.RemoteSize (1.4s)
+✔ [4017/4030] Built Erdos66.ExperimentNear (960ms)
+✔ [4018/4030] Built Erdos66.RemoteSeparation (1.2s)
+✔ [4019/4030] Built Erdos66.StageErrors (1.3s)
+✔ [4020/4030] Built Erdos66.RemoteLowest (1.9s)
+✔ [4021/4030] Built Erdos66.ExperimentLimit (1.2s)
+✔ [4022/4030] Built Erdos66.RemoteExperiment (1.8s)
+✔ [4023/4030] Built Erdos66.Construction (1.1s)
+✔ [4024/4030] Built Erdos66.RemoteFar (981ms)
+✔ [4025/4030] Built Erdos66 (1.3s)
+✔ [4027/4030] Built FormalConjectures.ErdosProblems.«66» (1.2s)
+ℹ [4029/4030] Built Verify (1.2s)
+info: Verify.lean:47:0: Erdos66.sumRep_eq_ncard (A : Set ℕ) (n : ℕ) :
+  AdditiveCombinatorics.sumRep A n = {p | p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 + p.2 = n}.ncard
+info: Verify.lean:48:0: Erdos66.prescribed_sumRep (c : ℝ) (hc : 0 < c) :
+  ∃ A, A.Infinite ∧ (∀ a ∈ A, 0 < a) ∧ Tendsto (fun n => ↑(AdditiveCombinatorics.sumRep A n) / Real.log ↑n) atTop (𝓝 c)
+info: Verify.lean:49:0: Erdos66.erdos_66 : ∃ A c, c ≠ 0 ∧ Tendsto (fun n => ↑(AdditiveCombinatorics.sumRep A n) / Real.log ↑n) atTop (𝓝 c)
+info: Verify.lean:50:0: Erdos66.prescribed_ordered (c : ℝ) (hc : 0 < c) :
+  ∃ A, (∀ a ∈ A, 0 < a) ∧ Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A})) / Real.log ↑n) atTop (𝓝 c)
+info: Verify.lean:51:0: Erdos66.prescribed_ncard (c : ℝ) (hc : 0 < c) :
+  ∃ A,
+    A.Infinite ∧
+      (∀ a ∈ A, 0 < a) ∧ Tendsto (fun n => ↑{p | p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 + p.2 = n}.ncard / Real.log ↑n) atTop (𝓝 c)
+info: Verify.lean:52:0: Erdos66.prescribed_unordered (c : ℝ) (hc : 0 < c) :
+  ∃ A,
+    (∀ a ∈ A, 0 < a) ∧
+      Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 ≤ p.2})) / Real.log ↑n) atTop (𝓝 c)
+info: Verify.lean:53:0: Erdos66.prescribed_strict (c : ℝ) (hc : 0 < c) :
+  ∃ A,
+    (∀ a ∈ A, 0 < a) ∧
+      Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 < p.2})) / Real.log ↑n) atTop (𝓝 c)
+info: Verify.lean:54:0: Erdos66.erdos_66_positive :
+  ∃ A c,
+    0 < c ∧
+      (∀ a ∈ A, 0 < a) ∧ Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A})) / Real.log ↑n) atTop (𝓝 c)
+info: Verify.lean:55:0: Erdos66.erdos_66_expanded :
+  ∃ A c, c ≠ 0 ∧ Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A})) / Real.log ↑n) atTop (𝓝 c)
+info: Verify.lean:57:0: 'Erdos66.erdos_66' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:58:0: 'Erdos66.prescribed_sumRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:59:0: 'Erdos66.sumRep_eq_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:60:0: 'AdditiveCombinatorics.sumRep_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:61:0: 'Erdos66.prescribed_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:62:0: 'Erdos66.prescribed_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:63:0: 'Erdos66.prescribed_unordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:64:0: 'Erdos66.prescribed_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:65:0: 'Erdos66.erdos_66_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:66:0: 'Erdos66.erdos_66_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:67:0: 'Erdos66.symmetric_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:68:0: 'Erdos66.Remote.projection_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:69:0: 'Erdos66.Digit.wordInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:70:0: 'Erdos66.finite_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:71:0: 'Erdos66.grids' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:72:0: 'Erdos66.Experiment.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:73:0: 'Erdos66.Experiment.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:74:0: 'Erdos66.Experiment.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4030 jobs).
+Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+$ lean -j1 -DwarningAsError=true StatementCheck.lean
+∀ (c : ℝ),
+  0 < c →
+    ∃ A,
+      (∀ a ∈ A, 0 < a) ∧
+        Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A})) / Real.log ↑n) atTop (𝓝 c) : Prop
+∀ (c : ℝ),
+  0 < c →
+    ∃ A,
+      (∀ a ∈ A, 0 < a) ∧
+        Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 ≤ p.2})) / Real.log ↑n) atTop (𝓝 c) : Prop
+∃ A c,
+  0 < c ∧
+    (∀ a ∈ A, 0 < a) ∧
+      Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A})) / Real.log ↑n) atTop (𝓝 c) : Prop
+∃ A c, c ≠ 0 ∧ Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A})) / Real.log ↑n) atTop (𝓝 c) : Prop
+$ lean -j1 -DwarningAsError=true Verify.lean
+Erdos66.sumRep_eq_ncard (A : Set ℕ) (n : ℕ) :
+  AdditiveCombinatorics.sumRep A n = {p | p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 + p.2 = n}.ncard
+Erdos66.prescribed_sumRep (c : ℝ) (hc : 0 < c) :
+  ∃ A, A.Infinite ∧ (∀ a ∈ A, 0 < a) ∧ Tendsto (fun n => ↑(AdditiveCombinatorics.sumRep A n) / Real.log ↑n) atTop (𝓝 c)
+Erdos66.erdos_66 : ∃ A c, c ≠ 0 ∧ Tendsto (fun n => ↑(AdditiveCombinatorics.sumRep A n) / Real.log ↑n) atTop (𝓝 c)
+Erdos66.prescribed_ordered (c : ℝ) (hc : 0 < c) :
+  ∃ A, (∀ a ∈ A, 0 < a) ∧ Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A})) / Real.log ↑n) atTop (𝓝 c)
+Erdos66.prescribed_ncard (c : ℝ) (hc : 0 < c) :
+  ∃ A,
+    A.Infinite ∧
+      (∀ a ∈ A, 0 < a) ∧ Tendsto (fun n => ↑{p | p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 + p.2 = n}.ncard / Real.log ↑n) atTop (𝓝 c)
+Erdos66.prescribed_unordered (c : ℝ) (hc : 0 < c) :
+  ∃ A,
+    (∀ a ∈ A, 0 < a) ∧
+      Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 ≤ p.2})) / Real.log ↑n) atTop (𝓝 c)
+Erdos66.prescribed_strict (c : ℝ) (hc : 0 < c) :
+  ∃ A,
+    (∀ a ∈ A, 0 < a) ∧
+      Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 < p.2})) / Real.log ↑n) atTop (𝓝 c)
+Erdos66.erdos_66_positive :
+  ∃ A c,
+    0 < c ∧
+      (∀ a ∈ A, 0 < a) ∧ Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A})) / Real.log ↑n) atTop (𝓝 c)
+Erdos66.erdos_66_expanded :
+  ∃ A c, c ≠ 0 ∧ Tendsto (fun n => ↑(#({p ∈ antidiagonal n | p.1 ∈ A ∧ p.2 ∈ A})) / Real.log ↑n) atTop (𝓝 c)
+'Erdos66.erdos_66' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.prescribed_sumRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.sumRep_eq_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AdditiveCombinatorics.sumRep_def' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.prescribed_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.prescribed_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.prescribed_unordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.prescribed_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.erdos_66_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.erdos_66_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.symmetric_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.Remote.projection_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.Digit.wordInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.finite_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.grids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.Experiment.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.Experiment.far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos66.Experiment.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Axiom reports match the allowlist exactly
+UTC 2026-12-12T11:51:03Z
+Sat Dec 12 11:51:04 UTC 2026
+Lean (version 4.35.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+6c99df8a8be91274c095aa350cb8053c81e2a7063f74d0e5ed9217e63d4e86d1  ../../compare-statements.sh
+82fbd33da9cb10d1b1a6090507ea2c32c12068c78c721eb26a1c91e3accd62b6  Verify.lean
+module
+import Mathlib.Analysis.SpecialFunctions.Log.Basic
+import Mathlib.Data.Finset.NatAntidiagonal
+import Mathlib.Data.Set.Card
+import FormalConjecturesForMathlib.Combinatorics.Additive.Convolution
+open Filter Finset AdditiveCombinatorics
+open scoped Topology Classical
+set_option pp.all true
+#check ((∀ c : ℝ, 0 < c → ∃ A : Set ℕ, (∀ a ∈ A, 0 < a) ∧
+  Tendsto (fun n : ℕ ↦ (((antidiagonal n).filter
+    (fun p ↦ p.1 ∈ A ∧ p.2 ∈ A)).card : ℝ) / Real.log n) atTop (𝓝 c)))
+#check ((∀ c : ℝ, 0 < c → ∃ A : Set ℕ, (∀ a ∈ A, 0 < a) ∧
+  Tendsto (fun n : ℕ ↦ (((antidiagonal n).filter
+    (fun p ↦ p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 ≤ p.2)).card : ℝ) / Real.log n) atTop (𝓝 c)))
+#check ((∃ A : Set ℕ, ∃ c : ℝ, 0 < c ∧ (∀ a ∈ A, 0 < a) ∧
+  Tendsto (fun n : ℕ ↦ (((antidiagonal n).filter
+    (fun p ↦ p.1 ∈ A ∧ p.2 ∈ A)).card : ℝ) / Real.log n) atTop (𝓝 c)))
+#check ((∃ (A : Set ℕ) (c : ℝ), c ≠ 0 ∧
+  Tendsto (fun n : ℕ ↦ (((antidiagonal n).filter
+    (fun p ↦ p.1 ∈ A ∧ p.2 ∈ A)).card : ℝ) / Real.log n) atTop (𝓝 c)))
+#check (∀ c : ℝ, 0 < c → ∃ A : Set ℕ, Set.Infinite A ∧ (∀ a ∈ A, 0 < a) ∧
+    Filter.Tendsto (fun n : ℕ ↦
+      (Set.ncard {p : ℕ × ℕ | p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 + p.2 = n} : ℝ) / Real.log n)
+      Filter.atTop (nhds c))
+#check (∀ c : ℝ, 0 < c → ∃ A : Set ℕ, (∀ a ∈ A, 0 < a) ∧
+    Filter.Tendsto (fun n : ℕ ↦
+      (Finset.card ((Finset.antidiagonal n).filter
+        (fun p ↦ p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 < p.2)) : ℝ) / Real.log n)
+      Filter.atTop (nhds c))
+#check (∀ A : Set ℕ, ∀ n : ℕ, AdditiveCombinatorics.sumRep A n =
+    Set.ncard {p : ℕ × ℕ | p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 + p.2 = n})
+#check (∀ c : ℝ, 0 < c → ∃ A : Set ℕ, Set.Infinite A ∧ (∀ a ∈ A, 0 < a) ∧
+    Filter.Tendsto (fun n : ℕ ↦
+      (AdditiveCombinatorics.sumRep A n : ℝ) / Real.log n)
+      Filter.atTop (nhds c))
+#check (∃ (A : Set ℕ) (c : ℝ), c ≠ 0 ∧
+    Filter.Tendsto (fun n : ℕ ↦ (AdditiveCombinatorics.sumRep A n : ℝ) / Real.log n)
+      Filter.atTop (nhds c))
+#print AdditiveCombinatorics.sumConv
+#print AdditiveCombinatorics.sumRep
+#print Set.indicatorOne
+#check (∃ (A : Set ℕ) (c : ℝ), c ≠ 0 ∧
+    Tendsto (fun n ↦ (sumRep A n : ℝ) / Real.log n) atTop (𝓝 c))
+$ lean -j1 -DwarningAsError=true Base.lean
+∀ (c : Real),
+  @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) c →
+    @Exists.{1} (Set.{0} Nat) fun (A : Set.{0} Nat) =>
+      And
+        (∀ (a : Nat),
+          @Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A a →
+            @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) a)
+        (@Filter.Tendsto.{0, 0} Nat Real
+          (fun (n : Nat) =>
+            @HDiv.hDiv.{0, 0, 0} Real Real Real
+              (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+              (@Nat.cast.{0} Real Real.instNatCast
+                (@Finset.card.{0} (Prod.{0, 0} Nat Nat)
+                  (@Finset.filter.{0} (Prod.{0, 0} Nat Nat)
+                    (fun (p : Prod.{0, 0} Nat Nat) =>
+                      And
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.fst.{0, 0} Nat Nat p))
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.snd.{0, 0} Nat Nat p)))
+                    (fun (a : Prod.{0, 0} Nat Nat) =>
+                      @instDecidableAnd
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.fst.{0, 0} Nat Nat a))
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.snd.{0, 0} Nat Nat a))
+                        (Classical.propDecidable
+                          (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                            (@Prod.fst.{0, 0} Nat Nat a)))
+                        (Classical.propDecidable
+                          (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                            (@Prod.snd.{0, 0} Nat Nat a))))
+                    (@Finset.HasAntidiagonal.antidiagonal.{0} Nat instAddNat Finset.Nat.instHasAntidiagonal n))))
+              (Real.log (@Nat.cast.{0} Real Real.instNatCast n)))
+          (@Filter.atTop.{0} Nat Nat.instPreorder)
+          (@nhds.{0} Real
+            (@UniformSpace.toTopologicalSpace.{0} Real
+              (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+            c)) : Prop
+∀ (c : Real),
+  @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) c →
+    @Exists.{1} (Set.{0} Nat) fun (A : Set.{0} Nat) =>
+      And
+        (∀ (a : Nat),
+          @Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A a →
+            @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) a)
+        (@Filter.Tendsto.{0, 0} Nat Real
+          (fun (n : Nat) =>
+            @HDiv.hDiv.{0, 0, 0} Real Real Real
+              (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+              (@Nat.cast.{0} Real Real.instNatCast
+                (@Finset.card.{0} (Prod.{0, 0} Nat Nat)
+                  (@Finset.filter.{0} (Prod.{0, 0} Nat Nat)
+                    (fun (p : Prod.{0, 0} Nat Nat) =>
+                      And
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.fst.{0, 0} Nat Nat p))
+                        (And
+                          (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                            (@Prod.snd.{0, 0} Nat Nat p))
+                          (@LE.le.{0} Nat instLENat (@Prod.fst.{0, 0} Nat Nat p) (@Prod.snd.{0, 0} Nat Nat p))))
+                    (fun (a : Prod.{0, 0} Nat Nat) =>
+                      @instDecidableAnd
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.fst.{0, 0} Nat Nat a))
+                        (And
+                          (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                            (@Prod.snd.{0, 0} Nat Nat a))
+                          (@LE.le.{0} Nat instLENat (@Prod.fst.{0, 0} Nat Nat a) (@Prod.snd.{0, 0} Nat Nat a)))
+                        (Classical.propDecidable
+                          (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                            (@Prod.fst.{0, 0} Nat Nat a)))
+                        (@instDecidableAnd
+                          (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                            (@Prod.snd.{0, 0} Nat Nat a))
+                          (@LE.le.{0} Nat instLENat (@Prod.fst.{0, 0} Nat Nat a) (@Prod.snd.{0, 0} Nat Nat a))
+                          (Classical.propDecidable
+                            (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                              (@Prod.snd.{0, 0} Nat Nat a)))
+                          (Nat.decLe (@Prod.fst.{0, 0} Nat Nat a) (@Prod.snd.{0, 0} Nat Nat a))))
+                    (@Finset.HasAntidiagonal.antidiagonal.{0} Nat instAddNat Finset.Nat.instHasAntidiagonal n))))
+              (Real.log (@Nat.cast.{0} Real Real.instNatCast n)))
+          (@Filter.atTop.{0} Nat Nat.instPreorder)
+          (@nhds.{0} Real
+            (@UniformSpace.toTopologicalSpace.{0} Real
+              (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+            c)) : Prop
+@Exists.{1} (Set.{0} Nat) fun (A : Set.{0} Nat) =>
+  @Exists.{1} Real fun (c : Real) =>
+    And (@LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) c)
+      (And
+        (∀ (a : Nat),
+          @Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A a →
+            @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) a)
+        (@Filter.Tendsto.{0, 0} Nat Real
+          (fun (n : Nat) =>
+            @HDiv.hDiv.{0, 0, 0} Real Real Real
+              (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+              (@Nat.cast.{0} Real Real.instNatCast
+                (@Finset.card.{0} (Prod.{0, 0} Nat Nat)
+                  (@Finset.filter.{0} (Prod.{0, 0} Nat Nat)
+                    (fun (p : Prod.{0, 0} Nat Nat) =>
+                      And
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.fst.{0, 0} Nat Nat p))
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.snd.{0, 0} Nat Nat p)))
+                    (fun (a : Prod.{0, 0} Nat Nat) =>
+                      @instDecidableAnd
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.fst.{0, 0} Nat Nat a))
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.snd.{0, 0} Nat Nat a))
+                        (Classical.propDecidable
+                          (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                            (@Prod.fst.{0, 0} Nat Nat a)))
+                        (Classical.propDecidable
+                          (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                            (@Prod.snd.{0, 0} Nat Nat a))))
+                    (@Finset.HasAntidiagonal.antidiagonal.{0} Nat instAddNat Finset.Nat.instHasAntidiagonal n))))
+              (Real.log (@Nat.cast.{0} Real Real.instNatCast n)))
+          (@Filter.atTop.{0} Nat Nat.instPreorder)
+          (@nhds.{0} Real
+            (@UniformSpace.toTopologicalSpace.{0} Real
+              (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+            c))) : Prop
+@Exists.{1} (Set.{0} Nat) fun (A : Set.{0} Nat) =>
+  @Exists.{1} Real fun (c : Real) =>
+    And (@Ne.{1} Real c (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@Filter.Tendsto.{0, 0} Nat Real
+        (fun (n : Nat) =>
+          @HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@Nat.cast.{0} Real Real.instNatCast
+              (@Finset.card.{0} (Prod.{0, 0} Nat Nat)
+                (@Finset.filter.{0} (Prod.{0, 0} Nat Nat)
+                  (fun (p : Prod.{0, 0} Nat Nat) =>
+                    And
+                      (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                        (@Prod.fst.{0, 0} Nat Nat p))
+                      (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                        (@Prod.snd.{0, 0} Nat Nat p)))
+                  (fun (a : Prod.{0, 0} Nat Nat) =>
+                    @instDecidableAnd
+                      (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                        (@Prod.fst.{0, 0} Nat Nat a))
+                      (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                        (@Prod.snd.{0, 0} Nat Nat a))
+                      (Classical.propDecidable
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.fst.{0, 0} Nat Nat a)))
+                      (Classical.propDecidable
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.snd.{0, 0} Nat Nat a))))
+                  (@Finset.HasAntidiagonal.antidiagonal.{0} Nat instAddNat Finset.Nat.instHasAntidiagonal n))))
+            (Real.log (@Nat.cast.{0} Real Real.instNatCast n)))
+        (@Filter.atTop.{0} Nat Nat.instPreorder)
+        (@nhds.{0} Real
+          (@UniformSpace.toTopologicalSpace.{0} Real
+            (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+          c)) : Prop
+∀ (c : Real),
+  @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) c →
+    @Exists.{1} (Set.{0} Nat) fun (A : Set.{0} Nat) =>
+      And (@Set.Infinite.{0} Nat A)
+        (And
+          (∀ (a : Nat),
+            @Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A a →
+              @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) a)
+          (@Filter.Tendsto.{0, 0} Nat Real
+            (fun (n : Nat) =>
+              @HDiv.hDiv.{0, 0, 0} Real Real Real
+                (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                (@Nat.cast.{0} Real Real.instNatCast
+                  (@Set.ncard.{0} (Prod.{0, 0} Nat Nat)
+                    (@Set.ofPred.{0} (Prod.{0, 0} Nat Nat) fun (p : Prod.{0, 0} Nat Nat) =>
+                      And
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.fst.{0, 0} Nat Nat p))
+                        (And
+                          (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                            (@Prod.snd.{0, 0} Nat Nat p))
+                          (@Eq.{1} Nat
+                            (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat)
+                              (@Prod.fst.{0, 0} Nat Nat p) (@Prod.snd.{0, 0} Nat Nat p))
+                            n)))))
+                (Real.log (@Nat.cast.{0} Real Real.instNatCast n)))
+            (@Filter.atTop.{0} Nat Nat.instPreorder)
+            (@nhds.{0} Real
+              (@UniformSpace.toTopologicalSpace.{0} Real
+                (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+              c))) : Prop
+∀ (c : Real),
+  @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) c →
+    @Exists.{1} (Set.{0} Nat) fun (A : Set.{0} Nat) =>
+      And
+        (∀ (a : Nat),
+          @Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A a →
+            @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) a)
+        (@Filter.Tendsto.{0, 0} Nat Real
+          (fun (n : Nat) =>
+            @HDiv.hDiv.{0, 0, 0} Real Real Real
+              (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+              (@Nat.cast.{0} Real Real.instNatCast
+                (@Finset.card.{0} (Prod.{0, 0} Nat Nat)
+                  (@Finset.filter.{0} (Prod.{0, 0} Nat Nat)
+                    (fun (p : Prod.{0, 0} Nat Nat) =>
+                      And
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.fst.{0, 0} Nat Nat p))
+                        (And
+                          (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                            (@Prod.snd.{0, 0} Nat Nat p))
+                          (@LT.lt.{0} Nat instLTNat (@Prod.fst.{0, 0} Nat Nat p) (@Prod.snd.{0, 0} Nat Nat p))))
+                    (fun (a : Prod.{0, 0} Nat Nat) =>
+                      @instDecidableAnd
+                        (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                          (@Prod.fst.{0, 0} Nat Nat a))
+                        (And
+                          (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                            (@Prod.snd.{0, 0} Nat Nat a))
+                          (@LT.lt.{0} Nat instLTNat (@Prod.fst.{0, 0} Nat Nat a) (@Prod.snd.{0, 0} Nat Nat a)))
+                        (Classical.propDecidable
+                          (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                            (@Prod.fst.{0, 0} Nat Nat a)))
+                        (@instDecidableAnd
+                          (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                            (@Prod.snd.{0, 0} Nat Nat a))
+                          (@LT.lt.{0} Nat instLTNat (@Prod.fst.{0, 0} Nat Nat a) (@Prod.snd.{0, 0} Nat Nat a))
+                          (Classical.propDecidable
+                            (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A
+                              (@Prod.snd.{0, 0} Nat Nat a)))
+                          (Nat.decLt (@Prod.fst.{0, 0} Nat Nat a) (@Prod.snd.{0, 0} Nat Nat a))))
+                    (@Finset.HasAntidiagonal.antidiagonal.{0} Nat instAddNat Finset.Nat.instHasAntidiagonal n))))
+              (Real.log (@Nat.cast.{0} Real Real.instNatCast n)))
+          (@Filter.atTop.{0} Nat Nat.instPreorder)
+          (@nhds.{0} Real
+            (@UniformSpace.toTopologicalSpace.{0} Real
+              (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+            c)) : Prop
+∀ (A : Set.{0} Nat) (n : Nat),
+  @Eq.{1} Nat (AdditiveCombinatorics.sumRep A n)
+    (@Set.ncard.{0} (Prod.{0, 0} Nat Nat)
+      (@Set.ofPred.{0} (Prod.{0, 0} Nat Nat) fun (p : Prod.{0, 0} Nat Nat) =>
+        And (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A (@Prod.fst.{0, 0} Nat Nat p))
+          (And (@Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A (@Prod.snd.{0, 0} Nat Nat p))
+            (@Eq.{1} Nat
+              (@HAdd.hAdd.{0, 0, 0} Nat Nat Nat (@instHAdd.{0} Nat instAddNat) (@Prod.fst.{0, 0} Nat Nat p)
+                (@Prod.snd.{0, 0} Nat Nat p))
+              n)))) : Prop
+∀ (c : Real),
+  @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) c →
+    @Exists.{1} (Set.{0} Nat) fun (A : Set.{0} Nat) =>
+      And (@Set.Infinite.{0} Nat A)
+        (And
+          (∀ (a : Nat),
+            @Membership.mem.{0, 0} Nat (Set.{0} Nat) (@Set.instMembership.{0} Nat) A a →
+              @LT.lt.{0} Nat instLTNat (@OfNat.ofNat.{0} Nat (nat_lit 0) (instOfNatNat (nat_lit 0))) a)
+          (@Filter.Tendsto.{0, 0} Nat Real
+            (fun (n : Nat) =>
+              @HDiv.hDiv.{0, 0, 0} Real Real Real
+                (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+                (@Nat.cast.{0} Real Real.instNatCast (AdditiveCombinatorics.sumRep A n))
+                (Real.log (@Nat.cast.{0} Real Real.instNatCast n)))
+            (@Filter.atTop.{0} Nat Nat.instPreorder)
+            (@nhds.{0} Real
+              (@UniformSpace.toTopologicalSpace.{0} Real
+                (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+              c))) : Prop
+@Exists.{1} (Set.{0} Nat) fun (A : Set.{0} Nat) =>
+  @Exists.{1} Real fun (c : Real) =>
+    And (@Ne.{1} Real c (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@Filter.Tendsto.{0, 0} Nat Real
+        (fun (n : Nat) =>
+          @HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@Nat.cast.{0} Real Real.instNatCast (AdditiveCombinatorics.sumRep A n))
+            (Real.log (@Nat.cast.{0} Real Real.instNatCast n)))
+        (@Filter.atTop.{0} Nat Nat.instPreorder)
+        (@nhds.{0} Real
+          (@UniformSpace.toTopologicalSpace.{0} Real
+            (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+          c)) : Prop
+def AdditiveCombinatorics.sumConv.{u_1} : {R : Type u_1} → [Semiring.{u_1} R] → (f g : Nat → R) → (n : Nat) → R :=
+fun {R : Type u_1} [inst : Semiring.{u_1} R] (f g : Nat → R) (n : Nat) =>
+  @Finset.sum.{0, u_1} (Prod.{0, 0} Nat Nat) R (@Semiring.toAddCommMonoid.{u_1} R inst)
+    (@Finset.HasAntidiagonal.antidiagonal.{0} Nat instAddNat Finset.Nat.instHasAntidiagonal n)
+    fun (p : Prod.{0, 0} Nat Nat) =>
+    @HMul.hMul.{u_1, u_1, u_1} R R R (@instHMul.{u_1} R (@Distrib.toMul.{u_1} R (@instDistribOfSemiring.{u_1} R inst)))
+      (f (@Prod.fst.{0, 0} Nat Nat p)) (g (@Prod.snd.{0, 0} Nat Nat p))
+def AdditiveCombinatorics.sumRep : (A : Set.{0} Nat) → Nat → Nat :=
+fun (A : Set.{0} Nat) =>
+  @AdditiveCombinatorics.sumConv.{0} Nat Nat.instSemiring
+    (@Set.indicatorOne.{0, 0} Nat Nat Nat.instOne (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) A)
+    (@Set.indicatorOne.{0, 0} Nat Nat Nat.instOne (@MulZeroClass.toZero.{0} Nat Nat.instMulZeroClass) A)
+def Set.indicatorOne.{u_1, u_2} : {α : Type u_1} →
+  {R : Type u_2} → [One.{u_2} R] → [Zero.{u_2} R] → (A : Set.{u_1} α) → α → R :=
+fun {α : Type u_1} {R : Type u_2} [inst : One.{u_2} R] [inst_1 : Zero.{u_2} R] (A : Set.{u_1} α) =>
+  @Set.indicator.{u_1, u_2} α R inst_1 A fun (x : α) => @OfNat.ofNat.{u_2} R (nat_lit 1) (@One.toOfNat1.{u_2} R inst)
+@Exists.{1} (Set.{0} Nat) fun (A : Set.{0} Nat) =>
+  @Exists.{1} Real fun (c : Real) =>
+    And (@Ne.{1} Real c (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)))
+      (@Filter.Tendsto.{0, 0} Nat Real
+        (fun (n : Nat) =>
+          @HDiv.hDiv.{0, 0, 0} Real Real Real (@instHDiv.{0} Real (@DivInvMonoid.toDiv.{0} Real Real.instDivInvMonoid))
+            (@Nat.cast.{0} Real Real.instNatCast (AdditiveCombinatorics.sumRep A n))
+            (Real.log (@Nat.cast.{0} Real Real.instNatCast n)))
+        (@Filter.atTop.{0} Nat Nat.instPreorder)
+        (@nhds.{0} Real
+          (@UniformSpace.toTopologicalSpace.{0} Real
+            (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+          c)) : Prop
+$ lean -j1 -DwarningAsError=true Project.lean
+fb21a3107198cba81921b09c9e36d0ce177b40ddcf697abee4af91ca37455e17  <tmp>/base
+fb21a3107198cba81921b09c9e36d0ce177b40ddcf697abee4af91ca37455e17  <tmp>/project
+Identical pp.all output for all nine assigned types, three definitions and the upstream target with and without the project import.
+Sat Dec 12 11:51:06 UTC 2026
+FormalConjecturesForMathlib.Algebra.Group.Indicator 4
+FormalConjecturesForMathlib.Combinatorics.Additive.Convolution 12
+Erdos66.AlgebraRadicals 12
+Erdos66.AlgebraOrder 64
+Erdos66.AlgebraLattice 17
+Erdos66.AlgebraMidpoint 19
+Erdos66.AlgebraDigits 20
+Erdos66.AlgebraPrecolor 34
+Erdos66.AlgebraTransfer 11
+Erdos66.AlgebraNorm 13
+Erdos66.AlgebraColor 14
+Erdos66.AlgebraControl 8
+Erdos66.AlgebraFamilies 8
+Erdos66.AlgebraRatios 41
+Erdos66.PrimeDirichlet 13
+Erdos66.PrimeLValue 8
+Erdos66.PrimeTwist 19
+Erdos66.PrimePrincipal 15
+Erdos66.PrimeInterval 11
+Erdos66.PrimeScale 10
+Erdos66.AlgebraProgression 2
+Erdos66.SlopeQR 7
+Erdos66.AlgebraSymmetry 14
+Erdos66.RemotePlanes 8
+Erdos66.RemoteDecoder 20
+Erdos66.DigitsProjection 26
+Erdos66.AlgebraParabola 28
+Erdos66.AlgebraPatch 50
+Erdos66.AlgebraSigns 42
+Erdos66.AlgebraPlane 46
+Erdos66.AlgebraPlanePatch 13
+Erdos66.AlgebraPlaneFlat 11
+Erdos66.AlgebraLabels 20
+Erdos66.AlgebraLines 11
+Erdos66.AlgebraChart 40
+Erdos66.AlgebraWords 26
+Erdos66.DigitsWord 47
+Erdos66.AlgebraWordCount 6
+Erdos66.DigitsRead 18
+Erdos66.DigitsCarry 49
+Erdos66.DigitsJoin 63
+Erdos66.DigitsRawCarry 48
+Erdos66.DigitsPath 8
+Erdos66.DigitsCounts 31
+Erdos66.RemoteProduct 9
+Erdos66.RemoteCyclic 30
+Erdos66.AlgebraOuter 2
+Erdos66.DigitsTransform 42
+Erdos66.DigitsSlots 27
+Erdos66.AlgebraIndexCarry 19
+Erdos66.AlgebraWordPrefix 34
+Erdos66.AlgebraWordTree 52
+Erdos66.AlgebraWordLevels 28
+Erdos66.AlgebraWordMarked 7
+Erdos66.AlgebraWordBounds 17
+Erdos66.DigitsInner 10
+Erdos66.DigitsRecords 52
+Erdos66.DigitsTile 40
+Erdos66.DigitsWeights 33
+Erdos66.DigitsProfile 35
+Erdos66.DigitsTally 22
+Erdos66.Arcsine 51
+Erdos66.Counting 22
+Erdos66.Ideal 21
+Erdos66.Blocks 26
+Erdos66.DigitsColumns 40
+Erdos66.DigitsVariation 14
+Erdos66.DigitsStrip 27
+Erdos66.DigitsMean 36
+Erdos66.DigitsConvolution 16
+Erdos66.GraphBasic 16
+Erdos66.GraphMatching 23
+Erdos66.GraphStar 8
+Erdos66.GraphMoments 9
+Erdos66.Bernoulli 21
+Erdos66.GraphTruncate 17
+Erdos66.DigitsGraph 45
+Erdos66.GraphBlocks 5
+Erdos66.GraphExponential 5
+Erdos66.RemoteGraph 6
+Erdos66.Exponential 8
+Erdos66.Columns 59
+Erdos66.DigitsColumnTest 9
+Erdos66.DigitsMaps 56
+Erdos66.DigitsOrientation 23
+Erdos66.DigitsBounds 25
+Erdos66.DigitsValid 33
+Erdos66.DigitsRelabel 12
+Erdos66.RecordTail 8
+Erdos66.DigitsInput 74
+Erdos66.DigitsTileBounds 47
+Erdos66.DigitsPeriodic 11
+Erdos66.Uniform 4
+Erdos66.RemoteUniform 7
+Erdos66.RemoteHash 13
+Erdos66.RemoteHashScale 13
+Erdos66.DigitsWordInput 3
+Erdos66.DigitsLabels 47
+Erdos66.DigitsMatching 27
+Erdos66.AlgebraHeavy 5
+Erdos66.AlgebraWindow 12
+Erdos66.AlgebraSegment 21
+Erdos66.AlgebraTruncate 8
+Erdos66.AlgebraMargins 18
+Erdos66.AlgebraDensity 23
+Erdos66.AlgebraOuterScale 4
+Erdos66.AlgebraOuterEstimates 11
+Erdos66.DigitsTileLabels 10
+Erdos66.RemoteDictionary 19
+Erdos66.RemoteRecords 12
+Erdos66.DigitsDictionary 23
+Erdos66.DigitsCost 6
+Erdos66.AlgebraChartBuild 13
+Erdos66.AlgebraSeparation 27
+Erdos66.SlopeMarkers 31
+Erdos66.SlopePrime 3
+Erdos66.AlgebraPlanes 21
+Erdos66.AlgebraParameters 4
+Erdos66.DigitsFinite 4
+Erdos66.RemoteLinear 18
+Erdos66.RemoteKernel 7
+Erdos66.RemoteVariance 37
+Erdos66.RemoteTriples 19
+Erdos66.RemoteIncidence 6
+Erdos66.RemoteDraw 30
+Erdos66.RemoteFibers 13
+Erdos66.RemoteRows 34
+Erdos66.RemoteEndRows 9
+Erdos66.RemoteStep 19
+Erdos66.RemoteProjectionBound 16
+Erdos66.RemoteWeights 18
+Erdos66.RemoteTests 19
+Erdos66.RemoteEncoding 9
+Erdos66.Factory 3
+Erdos66.RemoteFactory 3
+Erdos66.Word 66
+Erdos66.Grid 99
+Erdos66.GridGrowth 25
+Erdos66.GridSlots 44
+Erdos66.GridChange 31
+Erdos66.GridSlice 46
+Erdos66.GridSegments 20
+Erdos66.Endpoint 8
+Erdos66.FullTail 13
+Erdos66.Compact 10
+Erdos66.Quality 54
+Erdos66.Supply 28
+Erdos66.GridFiber 23
+Erdos66.RemoteLocal 53
+Erdos66.RemoteProjection 37
+Erdos66.GridProjection 11
+Erdos66.Experiment 19
+Erdos66.Match 8
+Erdos66.GridMatch 10
+Erdos66.DigitsDiagonal 32
+Erdos66.DigitsEstimate 25
+Erdos66.DigitsTrial 65
+Erdos66.DigitsApply 15
+Erdos66.DigitsEqual 18
+Erdos66.DigitsFiniteTail 11
+Erdos66.DigitsConstants 50
+Erdos66.DigitsTolerance 12
+Erdos66.DigitsRates 11
+Erdos66.DigitsRisk 25
+Erdos66.DigitsNear 2
+Erdos66.Timing 20
+Erdos66.GridWindow 43
+Erdos66.GridBudget 12
+Erdos66.ExperimentProb 6
+Erdos66.ExperimentWord 16
+Erdos66.ExperimentColumns 23
+Erdos66.ExperimentNear 4
+Erdos66.StageErrors 9
+Erdos66.ExperimentLimit 5
+Erdos66.Construction 2
+Erdos66.Conventions 7
+Erdos66.RemoteBands 51
+Erdos66.RemoteAggregate 37
+Erdos66.RemoteTiny 18
+Erdos66.RemoteTail 6
+Erdos66.RemoteExponents 10
+Erdos66.RemoteStage 2
+Erdos66.RemoteScale 26
+Erdos66.RemoteAssembly 33
+Erdos66.RemoteLayout 48
+Erdos66.RemoteParts 86
+Erdos66.RemoteGridSlot 33
+Erdos66.RemoteGridLower 10
+Erdos66.RemoteGridTop 15
+Erdos66.RemoteDyadic 25
+Erdos66.RemoteEnlarge 15
+Erdos66.RemoteNetwork 19
+Erdos66.RemoteSize 16
+Erdos66.RemoteSeparation 12
+Erdos66.AlgebraFarScale 11
+Erdos66.RemoteLowest 7
+Erdos66.AlgebraSampling 13
+Erdos66.RemoteExperiment 32
+Erdos66.RemoteFar 4
+Erdos66 6
+FormalConjectures.ErdosProblems.«66» 3
+Verify 0
+StatementCheck 0
+Proof modules 203, constants 4420, theorem bodies 3228
+Transitive closure 77653, theorem bodies 59529
+Axioms #[propext, Classical.choice, Quot.sound]

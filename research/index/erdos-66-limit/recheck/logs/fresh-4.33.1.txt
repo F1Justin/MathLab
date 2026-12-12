@@ -1,0 +1,9 @@
+Lean (version 4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Lake version 5.0.0-src+819816b (Lean version 4.33.1)
+Lean (version 4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+84bc3e7cd6efa5bfecd1e7c37571fed9428fb2b3e16da0ddf62f2163573486d0  leanchecker
+Sat Dec 12 12:55:00 UTC 2026
+$ lake env leanchecker --fresh -v Verify
+replaying Verify with --fresh
+Replay from a fresh environment finished with exit status 0.
+Sat Dec 12 13:04:37 UTC 2026

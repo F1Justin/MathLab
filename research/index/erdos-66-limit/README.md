@@ -17,6 +17,10 @@ The two private commitments document versions preceding the public edition. Thei
 
 ## Verification
 
+[Rebuild on Lean 4.33.1 and 4.35.0](recheck/README.md) · [Checks against the upstream definitions](recheck/logs/upstream.txt) · [Six-kernel replay](recheck/logs/kernels.txt) · [Formal Conjectures issue](https://github.com/google-deepmind/formal-conjectures/issues/10273)
+
+The [Palomar comparison](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/48972603628) checked six targets at [the submitted commit](https://github.com/F1Justin/MathLab/tree/c10dd69e2898d285a6b277aa6172b3d72cf417b5). All 203 proof files match this release. The separate challenge file supplies the statements. The solution imports only the complete proof.
+
 [release.json](release.json) contains the anonymous download digests, publication times and Git tag. To match both public servers, run the following command at repository root. Omit `--live` to check just the committed evidence and the two ZIP archives.
 
 ```sh

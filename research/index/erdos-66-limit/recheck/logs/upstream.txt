@@ -1,0 +1,26 @@
+Formal Conjectures 79ee62f15b78fb47d33c4193315bdec9fa708bf0
+Lean (version 4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+43a23e3e77b0427450514b3954c1bc2c7a5329b9 FormalConjectures/ErdosProblems/66.lean
+9da52a928d03864f4b012662c0941b40e4888946 FormalConjecturesForMathlib/Algebra/Group/Indicator.lean
+cb534ea66bd32dca892aa972e72b1bea83e58554 FormalConjecturesForMathlib/Combinatorics/Additive/Convolution.lean
+Upstream statement matched verbatim in namespace Erdos66
+Build completed successfully (8990 jobs).
+Erdos66.sumRep_eq_ncard (A : Set ℕ) (n : ℕ) :
+  AdditiveCombinatorics.sumRep A n = {p | p.1 ∈ A ∧ p.2 ∈ A ∧ p.1 + p.2 = n}.ncard
+'Erdos66.sumRep_eq_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos66.prescribed_sumRep (c : ℝ) (hc : 0 < c) :
+  ∃ A,
+    A.Infinite ∧
+      (∀ a ∈ A, 0 < a) ∧
+        Filter.Tendsto (fun n => ↑(AdditiveCombinatorics.sumRep A n) / Real.log ↑n) Filter.atTop (nhds c)
+'Erdos66.prescribed_sumRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos66.erdos_66 :
+  ∃ A c, c ≠ 0 ∧ Filter.Tendsto (fun n => ↑(AdditiveCombinatorics.sumRep A n) / Real.log ↑n) Filter.atTop (nhds c)
+'Erdos66.erdos_66' depends on axioms: [propext, Classical.choice, Quot.sound]
+Erdos66.erdos_66.variants.prescribed_limit (c : ℝ) (hc : 0 < c) :
+  ∃ A,
+    A.Infinite ∧
+      (∀ a ∈ A, 0 < a) ∧
+        Filter.Tendsto (fun n => ↑(AdditiveCombinatorics.sumRep A n) / Real.log ↑n) Filter.atTop (nhds c)
+'Erdos66.erdos_66.variants.prescribed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+All four declarations passed the exact three-axiom check.
