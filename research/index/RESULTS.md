@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1076 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1077 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -9235,3 +9235,13 @@ N=2d，θ_N=1/[36(N+2)(1/2+log N)]，0<q+z≤θ_N 且 q,z>0 时 G_{N−1}'(q,z) 
 将最后两块单格砖重铺为双格砖，逐位置条件概率给出二项分布下界，逆矩和对数比较把相邻权比压至二次界。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-dense-prefix-window.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-JOINT-ZERO-FREE-ORDER
+
+N=2d。q,z>0 且 G_{N−1}'(q,z)=0 时 q+z 的下确界在 1/[500(N+2)] 与 2/(N+1) 之间。对 0<z≤λ/[500(16+λ)(N+2)]，直至 N+1 步 F_j 全实根且非零根简单。
+
+给定铺法后用固定 S 的实根多项式求奇偶期望，控制逆根二阶矩使好前缀贡献压过坏前缀概率。空铺法的首根给相同阶的上界。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-linear-window.md)

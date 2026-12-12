@@ -246,3 +246,5 @@ python3 -B verify.py
 [小参数端的前缀估计](diagonal-sparse-prefix-window.md)利用正根位置和参数的联合下界，将前 \(2d+1\) 步的实根区间拓宽到 \(1/(d\log d)\) 量级。
 
 [大参数端的二次界](diagonal-dense-prefix-window.md)把 \(2d+1\) 步以内实根性的充分下界降至 \(2\varphi^2(d+1)^2\)，消去原先的对数平方。
+
+[联合无根区间的锐阶](diagonal-linear-window.md)证明 \(G_{2d-1}'\) 的正根上 \(q+z\) 的下确界恰为 \(1/d\) 量级，给出同阶的实根性充分区间。

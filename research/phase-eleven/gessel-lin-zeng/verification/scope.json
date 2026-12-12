@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "b2a612abc9043c40ffba0e6919086d4729ab18db1c67d64495308be4c5a23347",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "1adebaddbd098ca8fb09a4d8dbb3c4d9ba06a35737b513a7494dc881a1b353eb",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -114,7 +114,8 @@
     "research/phase-eleven/gessel-lin-zeng/diagonal-explicit-parameter-windows.md": "2f66b377e7f5170701623073f33ba0fcc2561b998bb71a162e422c1344415713",
     "research/phase-eleven/gessel-lin-zeng/diagonal-sharp-pole-scales.md": "f3b70e8eb50f65933675a60fc49c1fd9501ff493f3db8a85eaacfde8bd357ec0",
     "research/phase-eleven/gessel-lin-zeng/diagonal-sparse-prefix-window.md": "9a9ded190eddec45d60cf80a8e0a3c9a076d1079ae70cfb3e08a5303b13ffef5",
-    "research/phase-eleven/gessel-lin-zeng/diagonal-dense-prefix-window.md": "c20388c16f577599863e5f6aad8650cd12ddc5f290a29a84bcabc7c1d4723888"
+    "research/phase-eleven/gessel-lin-zeng/diagonal-dense-prefix-window.md": "c20388c16f577599863e5f6aad8650cd12ddc5f290a29a84bcabc7c1d4723888",
+    "research/phase-eleven/gessel-lin-zeng/diagonal-linear-window.md": "ea75657abc3d21de58f8a4a225f339d1382cbe24a719ec8cbe0410feedfe5c28"
   },
   "subsequent_scope": [
     {
@@ -480,6 +481,11 @@
       "base_commit": "b037ff54a6a560e839d6ceaa432b1e3470927975",
       "decision": "双步递推的大端已有显式二次界。两端之间及等权全秩仍开放。",
       "proof_status": "解析证明。耦合二项分布控制末尾重铺的权重比，再用原有的双步正留数归约。"
+    },
+    {
+      "base_commit": "350c5c889250e9e6b695773a9fdb64e284aecefb",
+      "decision": "联合无根区间的阶已定，显式实根充分条件可与旧界取并集。等权猜想一般情况仍待证明。",
+      "proof_status": "解析证明。条件取样、坏前缀上界、两个逆根矩与简单首根扰动。"
     }
   ]
 }
