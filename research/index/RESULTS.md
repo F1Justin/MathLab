@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 961 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 962 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8169,3 +8169,13 @@ s,t≥2 的有限广义四边形关联图中，每个最小支配集恰由一条
 利用根速度下界传递三阶根距，以修正四次式导数的三个根为采样点，严格控制平移误差及有理余项。用整数细分验证时间 160 的起点，并独立检查 4≤k≤157。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-fourth-retained.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-FOURTH-ADJACENT-NEWTON-SHARP
+
+n≥7 时，实数 q≠1 有 g_{n,2}g_{n,4}<(3/4)g_{n,3}²，q=1 取等，常数最佳。固定 n=2k−i 时，保留数从零到四的可用项逐项严格交错且向左移动。
+
+将四次式临界值余量延至降次点，倒数根的离差平方给牛顿式。由穿越方向确定相邻留数，初段逐项核验。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-fourth-adjacent.md)

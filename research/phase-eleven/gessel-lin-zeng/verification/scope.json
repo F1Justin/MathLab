@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "300fd41a4b20ef4931ef2dcd601ae7a1689485335fbf99ab0be17ed1940abf8c",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "0d8f45c271658178fcc56243120bd65ba6d9ed1712794031e6e4c74dcfe89a9f",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -98,7 +98,10 @@
     "research/phase-eleven/gessel-lin-zeng/verification/second-newton-kanako.log": "92ec5bdcd7a03ae5b904ec5aae6154aecb23d4f9ea132b1a1c46ac951c044827",
     "research/phase-eleven/gessel-lin-zeng/diagonal-fourth-retained.md": "27175d25c472351eaa7f768844c2168e2cf1d4a3fff8829334aa044d5f343424",
     "research/phase-eleven/gessel-lin-zeng/check_diagonal_quartic.py": "5ea0914d0d2a6c62eef9efe822130427717a4f54537983b8b8c28ea25abc028b",
-    "research/phase-eleven/gessel-lin-zeng/verification/diagonal-quartic-kanako.log": "1fabbf07e32188c7220016e25d4bfcafb3a3b2af64a32626cec0faa9f6e9944b"
+    "research/phase-eleven/gessel-lin-zeng/verification/diagonal-quartic-kanako.log": "1fabbf07e32188c7220016e25d4bfcafb3a3b2af64a32626cec0faa9f6e9944b",
+    "research/phase-eleven/gessel-lin-zeng/diagonal-fourth-adjacent.md": "98f9cdc31938936e786fb824e42217c7d230be4053498e70031c8d4bb0b83446",
+    "research/phase-eleven/gessel-lin-zeng/check_fourth_adjacent.py": "17f9146928cdf2dd7bb1a4a4d44452402a17039437f34ffdb93fc63d935f66ba",
+    "research/phase-eleven/gessel-lin-zeng/verification/diagonal-fourth-adjacent-kanako.log": "3f73d6846a576042afae671b90cc9ee957be76a4c84076900e3b454259927897"
   },
   "subsequent_scope": [
     {
@@ -404,6 +407,11 @@
       "base_commit": "9685d228d082cd6365e76f88a294bf3eaf988192",
       "decision": "将保留四字母的全根实性扩展到每一个合法 k。",
       "proof_status": "核对两次有向穿越、指数微分换序、临界根处的误差及两类有限证书。Kanako 纯整数验证时间一百六十的三个多项式和初段全部单列。"
+    },
+    {
+      "base_commit": "8904a4eb879b5e67f788722bfeb688cff6c8de5b",
+      "decision": "固定时间对角交错链已达保留四字母，第三个牛顿常数为 3/4。",
+      "proof_status": "解析证明核对首项消失时的射影根和一般水平的穿越方向。Kanako 严格正性验证覆盖 7≤n≤160。"
     }
   ]
 }

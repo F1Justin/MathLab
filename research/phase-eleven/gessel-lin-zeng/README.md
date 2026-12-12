@@ -222,3 +222,5 @@ python3 -B verify.py
 [第二列的锐利不等式](diagonal-second-newton.md)将 $H_{n,2}$ 闭合到所有 $n\ge5$，并确定 $g_{n,1}g_{n,3}\le(2/3)g_{n,2}^2$ 的最佳常数。在固定 $2k-i$ 的对角上，保留数 $0,1,2,3$ 的相邻项始终严格交错。
 
 **[保留四字母全参数定理](diagonal-fourth-retained.md)**　对每个 $k\ge4$，$A_{k,k-4}$ 有 $k+3$ 个简单负根。用三次导数多项式的根间距控制四次式在三个临界点的符号。[起点与初段](verification/diagonal-quartic-kanako.log)
+
+[保留四字母的交错与最佳常数](diagonal-fourth-adjacent.md)证明固定 $2k-i$ 时保留数从零到四逐项严格交错，且 $g_{n,2}g_{n,4}\le (3/4)g_{n,3}^2$ 的统一常数最佳。

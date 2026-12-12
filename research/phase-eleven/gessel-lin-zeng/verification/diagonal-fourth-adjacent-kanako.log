@@ -1,0 +1,10 @@
+kanako_before {"available": 12285714432, "swap_free": 212992, "memory_stall_10s": 0.0, "disk_free": 3076847292416}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+17f9146928cdf2dd7bb1a4a4d44452402a17039437f34ffdb93fc63d935f66ba  check_fourth_adjacent.py
+5ea0914d0d2a6c62eef9efe822130427717a4f54537983b8b8c28ea25abc028b  check_diagonal_quartic.py
+be75d2b6a44e3f3ba9cda6fd6adc31e46e019de38cdfc4e5130cc03f5ef8198f  check_diagonal_turan.py
+86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec  verify.py
+7 <= n <= 160: strict mixed and Newton determinants at index 3, subproblems=63057, depth=34
+checked_exit=0
+peak_bytes 33755136
