@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 966 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 969 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8233,3 +8233,13 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 对数尺度上构造统一二次零点邻域，在外竖线上积分分部保留微小行距因子。
 
 [原文](../phase-eleven/partition-zeros/ordered/unit-edge-uniform.md) · [核验](../phase-eleven/partition-zeros/verification/edge.log)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-UNEQUAL-THICK-GENERALIZED-QUADRANGLES
+
+所有 2≤s<t 的 GQ(s,t) 及其对偶关联图 F 满足任意非负列成本的常数一乘积投影，γ(F□H)≥(2st+1)γ(H)+b(H)。
+
+对点线取不同投影权，结合未选点线分摊与开邻域并集界。以 Higman 界和谱整除缩小参数范围，剩余小参数用严格整数比较。
+
+[原文](../phase-eleven/vizing/generalized-quadrangle-unequal.md)

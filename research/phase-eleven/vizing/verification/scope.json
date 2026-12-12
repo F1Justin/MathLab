@@ -29,7 +29,10 @@
     "research/phase-eleven/vizing/projective-space-incidence.md": "bb26bcf33ea8489635369e11d82f482dc275ce604b3a497c1ed43660d246e1e0",
     "research/phase-eleven/vizing/generalized-quadrangle-incidence.md": "5ab3ac49ebffd46bd9539c54fcdba10863f3d4fa4da6f8bce1bb89b7103b2760",
     "research/phase-eleven/vizing/generalized-quadrangle-domination.md": "4251e466eb0f31eec3adb8ac1ce27a7c6581d0210eba5bed5ae6241ef52448de",
-    "research/phase-eleven/vizing/generalized-quadrangle-minimum-sets.md": "97570c36708e3e7d3f5f53cb5a5abc8324cba58b33a95adef1e4f0c4b98c9803"
+    "research/phase-eleven/vizing/generalized-quadrangle-minimum-sets.md": "97570c36708e3e7d3f5f53cb5a5abc8324cba58b33a95adef1e4f0c4b98c9803",
+    "research/phase-eleven/vizing/generalized-quadrangle-unequal.md": "85acc700e3d62fb8efc9af73f0ab36d403fd7b3f055e3139c8413a8dfcb333ad",
+    "research/phase-eleven/vizing/check_generalized_quadrangle.py": "1312100a1a5efb53f311661d984bbf415569fd89dac8346fa24496a485c1b598",
+    "research/phase-eleven/vizing/verification/generalized-quadrangle-kanako.log": "e37fd43b939aee9e387fec628e2e749ef08eb0226efe0eae51e2c48d4e97dcfb"
   },
   "subsequent_scope": [
     {
@@ -148,6 +151,11 @@
       "base_commit": "0c5b2098c1e9f4cfe80961d9cc26e4d91b69a736",
       "decision": "完成有限厚广义四边形的最小支配集分类与准确计数。",
       "proof_status": "解析证明。分别检查等号分摊的两种参数，复核点图谱重数整除和旗的唯一性。"
+    },
+    {
+      "base_commit": "53431ffd895c79177cd1e1e46afdc7224b2196f1",
+      "decision": "覆盖非等阶厚广义四边形的全部搭档。",
+      "proof_status": "联合边计数与按侧加权，较小阶数至少 30 时用解析估计，其余由 Kanako 纯整数核验。检查参数范围和最后 19 个五元组所在分支。"
     }
   ]
 }

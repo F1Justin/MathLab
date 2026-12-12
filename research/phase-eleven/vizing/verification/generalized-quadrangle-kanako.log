@@ -1,0 +1,7 @@
+kanako_before {"available": 11863580672, "swap_free": 57344, "memory_stall_10s": 0.02, "disk_free": 3076846993408}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+1312100a1a5efb53f311661d984bbf415569fd89dac8346fa24496a485c1b598  check_generalized_quadrangle.py
+orders=586, remaining_r=3689, remaining_splits=19, unresolved=0
+checked_exit=0
+peak_bytes 11325440

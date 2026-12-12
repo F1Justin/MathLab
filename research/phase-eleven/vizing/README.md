@@ -41,3 +41,5 @@ Heawood 图对任意搭档满足 Vizing 不等式，常数一对无边搭档可�
 **[任意有限广义四边形的支配数](generalized-quadrangle-domination.md)**　对所有 $s,t\ge1$，点线关联图的支配数恰为 $2st+1$，给出了 Héger 与 Hernandez Lucas 第 5 节一般参数问题的证明。
 
 [全部最小支配集](generalized-quadrangle-minimum-sets.md)在 $s,t\ge2$ 时恰由一面旗的距离二层和一个端点组成。旗及端点唯一，总数为 $2(s+1)(t+1)(st+1)$。
+
+[非等阶广义四边形的两侧行权](generalized-quadrangle-unequal.md)给所有 $2\le s<t$ 及其对偶的全搭档带权不等式。与等阶结论合并，厚参数全覆盖，普通乘积下界统一增加含边分量数。
