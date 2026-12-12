@@ -253,7 +253,9 @@
     "research/phase-eleven/full-height-columns/schubert/full-height-row-difference.md": "541b9a9a8a73f72e5691a3a116afe41f1f92819842dc28dee599abda269112a6",
     "research/phase-eleven/full-height-columns/schubert/two-full-columns-row-extension.md": "fc3772862059a10b640d8b11bf1c6e319e040e8d649ba08ef71d500acbab7347",
     "research/phase-eleven/full-height-columns/schubert/half-row-extension.md": "33b07a8eec82170e531a52d86b0838764dd57e190425b2f56f725ce72bcc181a",
-    "research/phase-eleven/full-height-columns/../../phase-ten/schubert/positive-density-full-columns.md": "d9f943151caa5ff98e0472fe5e8c473343feb40079d3f43b191311a71d1a3626"
+    "research/phase-eleven/full-height-columns/../../phase-ten/schubert/positive-density-full-columns.md": "d9f943151caa5ff98e0472fe5e8c473343feb40079d3f43b191311a71d1a3626",
+    "research/phase-eleven/full-height-columns/schubert/unbounded-selection-interlacing.md": "1598590f2f4540c58b710c6b27b8304c262a66edaa1612051b6d6cc98de95739",
+    "research/phase-eleven/full-height-columns/../../phase-ten/schubert/many-flags.md": "afc5cf417a6be5d69576ec2b74e25dd2dc8ae9c74961f5d04010de897d75c99c"
   },
   "subsequent_scope": [
     {
@@ -419,6 +421,11 @@
       "base_commit": "062aa5fffbe5f6f16558cb1bff80b1ec6f49c0fa",
       "decision": "单位权满高旧板的相邻行问题只剩有界宽度，任意随秩趋于无穷的宽度都最终成立。",
       "proof_status": "分支点一致插值、复标记系数积分及端点分母估计，经两路独立审读。修正低秩证明以允许非单调新行因子。存在性常数仍待量化。"
+    },
+    {
+      "base_commit": "c08ec3ac5c086ade1af29e85fabf14a1fea0afd7",
+      "decision": "充分大秩的满高旧板全部列数、权与延长方式下严格交错。",
+      "proof_status": "二阶 Jacobi 展开、Bessel 节点、负导数和双支点极值归约，两个独立审读均未发现未补缺口。无显式起始秩。"
     }
   ]
 }

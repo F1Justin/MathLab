@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 858 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 859 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7247,3 +7247,13 @@ GLZ 固定时间对角端点的连续变形 B_n 在所有阶均满次数且只�
 把对角阈值定理的幂指数独立化，按使用二次幂导数的位置展开。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-binary-paths.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-EVENTUAL-UNIFORM-ROW-INTERLACING
+
+存在绝对整数 N，使所有秩 n≥N 的满高 Schubert 旧板在任意新行下均有严格相邻行与行差交错。列数和非负选列集权任意，新行因子可逐集任取 [0,1]。
+
+高频用固定选列二阶展开和大选列统一引理。端点用完整标记矩不等式，将任意权极值压到两个大小，由 Bessel 比值的严格负导数定号。
+
+[原文](../phase-eleven/full-height-columns/schubert/eventual-uniform-row-interlacing.md)
