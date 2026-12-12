@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1052 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1054 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -9023,3 +9023,21 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 用铺砖比较约束两侧极点，结合 A′(0) 的精确值和统一节点区域，逐步传递整个区间。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-explicit-parameter-windows.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-NEGATIVE-POLE-SHARP-CONSTANT
+
+n=2d−1，g=G′_n，在一切 z>0 及 g 的负实根 r 中，|r|/z 的下确界渐近为 π²/(4d²log²d)。log(1+z)=o(log d) 时达到该渐近界。
+
+对全部二元路径求统一余弦极限，再按首项权重控制标记集合大小。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-sharp-pole-scales.md)
+
+### ML-GLZ-POSITIVE-POLE-EXACT-INFIMUM
+
+g 在一切正参数下的正根下确界等于全双格路径 U 的首根，乘以 d² 后收敛于显式整函数的首个正根。
+
+用一阶算子传递根的单调性，二阶倒数和限制首根尺度，再用紧集收敛确定极限。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-sharp-pole-scales.md)
