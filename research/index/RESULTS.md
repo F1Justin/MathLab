@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 879 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 880 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7431,3 +7431,13 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 逐层避开三个指定模数，三组必须各自覆盖同一余集。按外项投影与交集权排除总数至多四。
 
 [原文](../phase-eleven/erdos-selfridge/five-outside-prime.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-ROW-DIFFERENCE-ROOT-ORDER
+
+满高旧板的行差分量 R_m 的每个 gamma 根随 m 严格右移，直至最后两个分量与低一秩空板的根重合。R_m/E 在非极点负实数处至多从负到正变号一次。
+
+以环递推构造实根保持乘子，比较两族 Laguerre 多项式，在符号增量的零点给出严格交错。
+
+[原文](../phase-eleven/full-height-columns/schubert/row-difference-root-order.md)

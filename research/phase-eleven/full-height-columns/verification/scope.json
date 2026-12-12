@@ -432,6 +432,11 @@
       "base_commit": "87d049bfe842e686dff98be31d4e2956c14f2a46",
       "decision": "矩形到同宽矩形的全秩交错已闭合，独立列权在单位区间内也成立。",
       "proof_status": "Jacobi 同步降阶与移位二项式特征向量提升，利用最终统一定理消去未知起始秩。"
+    },
+    {
+      "base_commit": "3569768bfd15ff1aea073d7c40423a4ebb6175ac",
+      "decision": "行差分量在每个空板根隙内的次序已确定。",
+      "proof_status": "环递推的对角乘子，Laguerre 下降阶乘两侧夹逼，增量零点判号。"
     }
   ]
 }
