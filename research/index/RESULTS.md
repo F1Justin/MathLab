@@ -9067,3 +9067,13 @@ g 在一切正参数下的正根下确界等于全双格路径 U 的首根，乘
 固定三进点，利用后缀上界对五进密度帽的仿射性吸收多层五幂投影，另给含 15 的一支赋权。
 
 [原文](../phase-eleven/erdos-selfridge/three-layer-affine.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
+### ML-PART-MARGIN-RESONANT
+
+固定正短块权下，若 \(p=3k+2\) 且固定秩 Airy 首项与权重修正相消，显式多项式的次数 \(1\le m\le k+1\) 与首项决定 \(M_{n,i}-1/p\) 的精确等价式。\(m=1\) 时恒为负，更高各阶的两种符号均可达。
+
+用零点方程消去四次项，选取精确参照权重并在共振的末阶检验系数。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-margin-resonant.md) · [核验](../phase-eleven/partition-zeros/verification/margin-resonance.log)

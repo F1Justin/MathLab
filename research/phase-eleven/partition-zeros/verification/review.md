@@ -648,3 +648,16 @@ The two shrinking ambiguity intervals each contain at most one
 integer for large odd cutoffs. The [rational replay](../ordinary/check_tangent.py)
 and [receipt](tangent.log) cover the branch, variance, endpoint
 and integer identities. The counting error bounds are analytic.
+
+## The tied Airy rank
+
+An isolated adversarial reviewer recomputed the quartic coefficient
+\(-8/135\), the sign in the zero equation, the substitution of the
+reference weights and the last surviving coefficient, including
+the exceptional \(p=5\) term. The [tied-rank criterion](../ordinary/ordinary-margin-resonant.md)
+settles the fixed-rank equality left in the leading-order count.
+It concerns positive short weights. The derivative correction comes
+from [Alexandersson](https://github.com/PerAlexandersson/RealRooted/issues/1773#issuecomment-6312224901)
+and the unit-weight Airy analysis has a [published precursor](https://hexagonmath.org/pdf/2611.01129v4#page=15).
+The [rational replay](../ordinary/check_margin_resonance.py) checks the
+moment and substitution algebra [on Kanako](margin-resonance.log).

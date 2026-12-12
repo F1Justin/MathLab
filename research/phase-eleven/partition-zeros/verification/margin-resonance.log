@@ -1,0 +1,10 @@
+kanako
+public_source=https://github.com/F1Justin/MathLab/blob/7653bc7b597298593c73a43255dc0e91227c287d/research/phase-eleven/partition-zeros/ordinary/check_margin_resonance.py
+0daad341ac964fc1e6b98094a4d9433d7b10c12f5b7e1f9d97b052b3fca11c16  check_margin_resonance.py
+check_margin_resonance.py: OK
+kanako_before {"available": 12650590208, "swap_free": 196608, "memory_stall_10s": 0.0, "disk_free": 3076271816704}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+Airy derivatives, shift and four moment equations; quartic coefficient -8/135
+reference substitution, binomial sign recurrence and final coefficient at p=5
+peak_bytes 11845632
+exit_status=0
