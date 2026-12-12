@@ -7743,3 +7743,11 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 分类两种非空组大小，用同余或互斥的模七投影及每组三进纯项权重估计排除五个外项都只含一次五。
 
 [原文](../phase-eleven/erdos-selfridge/five-outside-prime-direct.md)
+
+### ML-GAMMA-UNIT-CUTOFF-TEN-THOUSAND
+
+任意 \(0<a\le1,\ 0\le\lambda\le a\)，阈值 \(j\ge10000\) 的双参数行在所有行号均简单负实，行距 \(1,\ldots,j\) 严格交错。特别地覆盖 \(0<\kappa\le1\) 全部 Gamma 形状。
+
+把首次延迟的奇异系数放回完整区段求和，利用前 j 个权重总和至多 2j。保留长段尾部，用阶乘界吸收前端漏项。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-ten-thousand.md) · [核验](../phase-eleven/partition-zeros/verification/ten-thousand.log)
