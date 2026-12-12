@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 962 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 963 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8179,3 +8179,13 @@ n≥7 时，实数 q≠1 有 g_{n,2}g_{n,4}<(3/4)g_{n,3}²，q=1 取等，常数
 将四次式临界值余量延至降次点，倒数根的离差平方给牛顿式。由穿越方向确定相邻留数，初段逐项核验。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-fourth-adjacent.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-98-ALL-142-UNIQUE-MINIMAX
+
+对 98 点图全部 142 个长度二点对和 q≥4，最小化至多 q 色真染色下的最大加权同色率，极值为 66/133，唯一最优归一非负权在指定 133 对上等权、其余全零。
+
+新表平均给七对严格余量，交换第零行迫使另外两对也取零权。其余权由原表循环证书唯一确定。
+
+[原文](../phase-eleven/unit-distance/diameter-all-pairs-minimax.md)

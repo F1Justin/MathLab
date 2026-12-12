@@ -1,0 +1,13 @@
+kanako_before {"available": 12309745664, "swap_free": 978944, "memory_stall_10s": 0.0, "disk_free": 3077570527232}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+486117e6e1e3baa0c1bd80d87d68990467b85fdd6bdcadac5b72b8380b8631eb  verify-diameter-table-142.py
+4bb5b867b7c00a4c9589f48e400fbf2e3438dd5b8818035d767b5b420fac52cf  verify-diameter-table-98.py
+76971fe0c897e39d98ae3197eaa3706924d4b0395789acc6b77ed4c7b2d15175  diameter-table-98-colours.txt
+1355a9342bd44e2280f876af5a9351a6c3b8fe46891575d798cd77aabfc2c248  diameter-table-142-colours.txt
+unit_edges 160 length_two 142 extra_pairs [(2, 25), (3, 4), (7, 25), (19, 58), (21, 23), (25, 27), (29, 58), (41, 77), (58, 60)]
+matched_occurrences [67, 67, 66, 67, 67, 67, 66, 67, 67]
+exchange 135 rows [(0, 0), (4, 2), (13, 74), (20, 10)]
+exchange 139 rows [(0, 0), (4, 2), (8, 4), (12, 6)]
+optimal_weight 1/133 on selected, zero on the remaining 9
+tables_exit=0

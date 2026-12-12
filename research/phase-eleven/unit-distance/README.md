@@ -221,3 +221,5 @@
 [两张表的锐利极值](two-sharp-terminal-tables.md)确定了 67 点图上全部 84 条 $\sqrt3$ 弦在五染下的最大保证同色率 $1/12$，以及 98 点图上指定 133 条长二线段在至少四种可用颜色下的最小同色率上界 $66/133$。后一项只有等权最优。[逐边复核](verification/two-sharp-terminal-tables.log)
 
 [43 点最小双层轮图](minimum-paired-wheels.md)把 67 点上的最优界缩至 8 个轮。全部 48 对 $\sqrt3$ 弦等权即达五染最优保证率 $1/12$。在文中三方向配对规则下，43 点和 8 轮均为最小，构型唯一到全等。
+
+[98 点图上全部 142 对距离二点](diameter-all-pairs-minimax.md)的赋权极值仍为 $66/133$。唯一最优配置恰把新增九对全赋零权，其余各取 $1/133$。[完整复算](verification/diameter-all-pairs.log)
