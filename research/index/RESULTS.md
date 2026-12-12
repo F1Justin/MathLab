@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 928 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 930 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7873,3 +7873,21 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 两个反向接触随同一快轨迹平移，选择慢轨迹外移的一侧，再向快轨迹外侧移动至两项相等或达到第三轨迹余量。
 
 [原文](../phase-eleven/row-cones-and-runner-thresholds/runner/fixed-speed-contacts.md)
+
+## [Schubert 行锥与跑者临界构型](../phase-eleven/row-cones-and-runner-thresholds/README.md)
+
+### ML-RUNNER-LOCAL-PHASE-DIMENSION
+
+在覆盖半径严格介于零和半圈的配置处，每个最高峰从正端点到负端点各选一条边，固定速度下存在任意小的严格改进当且仅当某个选边图无圈。局部极小点附近极小值集维数等于最大强连通分量个数。
+
+最高峰的仿射接触函数交点给出精确局部公式。相位增量除以速度后，每个选边图的可行锥正是强连通缩图的序锥。
+
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/local-phase-volume.md)
+
+### ML-RUNNER-LOCAL-PHASE-LEADING-VOLUME
+
+非退化半径的固定速度局部极小点附近，独立均匀小盒的近极小概率在归一化容差零点右侧为有理多项式，首项次数为极小集余维。五个仿射配置从 58 至 62 人依次为 20、8、21、9、7 次，首项常数均显式求出。
+
+把容差不等式写成有限个有界多面体的并，强连通分量给出同阶上下界。对五个配置分离不相交的反向约束，再按最大剩余变量做有理积分。
+
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/local-phase-volume.md)
