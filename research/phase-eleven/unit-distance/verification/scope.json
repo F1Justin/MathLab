@@ -1202,6 +1202,11 @@
       "base_commit": "4dd42d550eb3b1e7b674b52587a1f3fcee667b95",
       "decision": "七点二低接触几何锐界的等号情形已分类。",
       "proof_status": "缺边图与两圆中点恒等式，必要充分参数及九点互异限制。"
+    },
+    {
+      "base_commit": "6b9880987e181768cf4d7a5c6ce648b528fa10b0",
+      "decision": "平面严格多数共圆数问题在全部 n、k 上闭合。",
+      "proof_status": "圆对计数、中点恒等式及显式取等点集。"
     }
   ]
 }
