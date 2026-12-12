@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1015 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1017 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8643,3 +8643,21 @@ Q(√33,√−3)、Q(√5,√−3) 的有限构型各有等距相容真五染分
 借色邻列的互补配对迫使共邻图有完美匹配。仅有匹配时，极小横截集的私有列和额外邻列提供两种颜色，未入横截集的列仍由同行锚供色。
 
 [原文](../phase-eleven/vizing/four-roots-minimal-transversal.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-FIVE-LAYER-SECANT
+
+无模数 3 的奇数互异覆盖至少有 203 个五倍模数。缺 3、5，缺 3、9，缺 3、5、9 时分别至少有 646、485、1436 个。只计非纯五幂时四个下界为 198、642、480、1431。
+
+每个最大素数处按五进深度分层，分开纯素数幂与其它投影，用两段割线估计联合费用。按五进可用质量与纯幂个数取下界。
+
+[原文](../phase-eleven/erdos-selfridge/five-layer-discount.md)
+
+### ML-ES-FIVE-LAYER-EQUALITY
+
+四条五倍模数总数下界若取等，则 15、35、45、55、65、75、85、95 都必须出现。若无纯五幂且缺 3，至少有 816 个五倍模数，另缺 9 时至少有 1827 个。
+
+按纯幂数逐行计费，依次移除单项并补入下一项验证必需模数。
+
+[原文](../phase-eleven/erdos-selfridge/five-layer-discount.md)

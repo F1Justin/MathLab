@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "cd770730feb1981b8ee7e702560c65f4d14734b16ba30535b86785a3931e0ffb",
+    "research/phase-eleven/erdos-selfridge/README.md": "e7566f5f8deb419ed272544391bc5c0f58cff6d742cc7c98212750596a0902fb",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -238,7 +238,10 @@
     "research/phase-eleven/erdos-selfridge/verification/odd-cover-prefix-rebate.log": "2e594d85e7318368a9a02740988eef110a10410fa20d86143dd650919d541134",
     "research/phase-eleven/erdos-selfridge/rebate-density.md": "6e470da5c0ef0ae6232bd3da21b5d0814c09c4fec7de6e9d96fee4c597d5f8b4",
     "research/phase-eleven/erdos-selfridge/verify_rebate_density.py": "225e5e77dded660be86f98eecbd6a002b926ab57dab793f8e84f0505efc3bf0c",
-    "research/phase-eleven/erdos-selfridge/verification/odd-cover-rebate-density.log": "46d514f9c86f5ea02d7e48e88b0ac06eb90aba65cc52862add719bc34a4606e5"
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-rebate-density.log": "46d514f9c86f5ea02d7e48e88b0ac06eb90aba65cc52862add719bc34a4606e5",
+    "research/phase-eleven/erdos-selfridge/five-layer-discount.md": "701e911d55b5e33dee9f438ad34b89502f61cea02cdbd5a98100758998010bc9",
+    "research/phase-eleven/erdos-selfridge/verify_five_discount.py": "4bb687a5926a95882ae73a99a1128154d2b018602fd6e7c234c49f31130c2c96",
+    "research/phase-eleven/erdos-selfridge/verification/odd-cover-five-discount.log": "89cc493c36ba8af3b028b7810b9e8ee7218191beda22c7e8e938bc7dbdedd0fd"
   },
   "subsequent_scope": [
     {
@@ -771,6 +774,11 @@
       "base_commit": "67ee4e182691743eecb40c17aad232ad00ccd144",
       "decision": "有限窗口内原周期的均匀计数定理，含整除周期以外的模数倒数和推论。",
       "proof_status": "复核五个模九前缀的顶点、不同标签的扣减与均匀密度换算，Kanako 全有理数检查两个窗口。"
+    },
+    {
+      "base_commit": "bb75865235553231d81a75006c26101c92ce18dc",
+      "decision": "在所列缺失条件下成立，不限制周期或模数大小。尚未排除所有奇数互异覆盖。",
+      "proof_status": "对固定五进路径按素数阶段及五进深度计费，用两条割线分摊，按全帽传递。Kanako 以已提交的依赖和既有后缀表作整数复算。"
     }
   ]
 }

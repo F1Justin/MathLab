@@ -1,0 +1,31 @@
+kanako_before {"available": 12491386880, "swap_free": 327680, "memory_stall_10s": 0.0, "disk_free": 3076329807872}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+4bb687a5926a95882ae73a99a1128154d2b018602fd6e7c234c49f31130c2c96  verify_five_discount.py
+ef961c7e7b6e9d3ef94ad65b1212679ad67b5471178d91c39c7802215be4fabe  verify_mixed_fifteen.py
+dceb076eb263187ff29cc7307cd42273c41fba26e5fe4605d8fa259a7dbc6eea  verify_smooth_support.py
+ffe03c8b966a12b42279e654121f79a7b7e485de9a7cd97de26b9ec5d864102b  verify_modulus_window.py
+f53d292c550c6f53c30ecdef04dc4ae7c1a7751f6c537b42024a7cb697242194  verification/full_suffix_moments.txt
+cap3 6/5 reserve lower (10^-12) 541236489397
+first exponent 1 minimum nonpure 198
+total bounds for 0..9, 10+ pure powers: [816, 276, 214, 204, 203, 203, 204, 205, 206, 207, 208]
+total, pure, nonpure, gap, edge, mandatory count, first examples (203, 4, 199, 164652442, 405609429, 118, [15, 35, 45, 55, 65, 75, 85, 95])
+total, pure, nonpure, gap, edge, mandatory count, first examples (203, 5, 198, 398039465, 406582700, 193, [15, 35, 45, 55, 65, 75, 85, 95])
+least gap in 10^-12 118319305 least retained weight in 10^-12 139169161
+first exponent 2 minimum nonpure 642
+total bounds for 0..9, 10+ pure powers: [816, 675, 650, 646, 646, 647, 648, 649, 650, 651, 652]
+total, pure, nonpure, gap, edge, mandatory count, first examples (646, 3, 643, 101090071, 170455124, 390, [15, 35, 45, 55, 65, 75, 85, 95])
+total, pure, nonpure, gap, edge, mandatory count, first examples (646, 4, 642, 98419168, 170524773, 384, [15, 35, 45, 55, 65, 75, 85, 95])
+least gap in 10^-12 55120249 least retained weight in 10^-12 139169161
+cap3 18/17 reserve lower (10^-12) 590616386359
+first exponent 1 minimum nonpure 480
+total bounds for 0..9, 10+ pure powers: [1827, 645, 512, 489, 485, 486, 486, 487, 488, 489, 490]
+total, pure, nonpure, gap, edge, mandatory count, first examples (485, 4, 481, 190511443, 200220243, 446, [15, 35, 45, 55, 65, 75, 85, 95])
+least gap in 10^-12 1514200 least retained weight in 10^-12 67907223
+first exponent 2 minimum nonpure 1431
+total bounds for 0..9, 10+ pure powers: [1827, 1505, 1447, 1437, 1436, 1436, 1437, 1438, 1439, 1440, 1441]
+total, pure, nonpure, gap, edge, mandatory count, first examples (1436, 4, 1432, 580448, 82504848, 638, [15, 35, 45, 55, 65, 75, 85, 95])
+total, pure, nonpure, gap, edge, mandatory count, first examples (1436, 5, 1431, 45333525, 82552525, 923, [15, 35, 45, 55, 65, 75, 85, 95])
+least gap in 10^-12 580448 least retained weight in 10^-12 67907223
+checked_exit=0
+peak_bytes 75288576
