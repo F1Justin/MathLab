@@ -410,7 +410,8 @@
     "research/phase-eleven/unit-distance/independent-five-attachments.md": "82590e4380a37fd3b3fc913f0026969df69e57a6ce3b029986524dd2433bf6e3",
     "research/phase-eleven/unit-distance/five-triple-prefix.md": "180c336d3de8e25a2e517c812bed12ccf6651ac6857fcc6415f5d26ce9be367d",
     "research/phase-eleven/unit-distance/triple-prefix-extra.json.gz": "784b8d0b65a1e9b535a75753ac3e42c76d8dc0a8a4099c09015d0bb08aa76159",
-    "research/phase-eleven/unit-distance/planar-five-point-closure.md": "52774616a9b4484b3df3b8547596edda428e21f9d26b23376671b739b3291617"
+    "research/phase-eleven/unit-distance/planar-five-point-closure.md": "52774616a9b4484b3df3b8547596edda428e21f9d26b23376671b739b3291617",
+    "research/phase-eleven/unit-distance/six-point-low-centres.md": "6fd91213b7b8fd39e52bef8aa0df22e24b97a4a2832a29a0d13832ea518173c9"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1138,6 +1139,11 @@
       "base_commit": "a9fe212edd012501f638ded9f6c125d0fa2ffb16",
       "decision": "用最小度与三角形名单排除三个低接触点，两个低接触点时进一步限制私有点。",
       "proof_status": "六点非五染扩张的必要条件。"
+    },
+    {
+      "base_commit": "8868e70cc02e12d6c916f51793c039182d459966",
+      "decision": "一步外心恢复扩展至七点并计候选数。",
+      "proof_status": "得出反例的必要条件。一般六点集的四接触圆心上界可取等。"
     }
   ]
 }
