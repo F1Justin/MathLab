@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 848 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 849 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7151,3 +7151,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 对后缀函数作上下双向递推，逐根匹配扣除计数一、二的密度帽收益。
 
 [原文](../phase-eleven/erdos-selfridge/no45-no7-fifteen.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO-PAIRS-MIXED-COUNT
+
+无同深度配对时，每两条活三进枝中未被模 5 类遮住的 15 倍模数至少有十四个。缺模 5、7、15 时至少四十二个。配对数至多一时一般至少七个。
+
+循环排列首位匹配，将每个混合标签分配给至多一个匹配，逐层多避一位并排序剩余费用。
+
+[原文](../phase-eleven/erdos-selfridge/mixed-count-without-pairs.md)

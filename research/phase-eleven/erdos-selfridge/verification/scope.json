@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "9b85e0c61ed449421e6fbda4cf126f660ca4a7afc2adc1c29c8a603d7fbe0512",
+    "research/phase-eleven/erdos-selfridge/README.md": "3746ad54c3bfbd75af9bb3dc1b567d6b13a1cc0686b865649e4ae3ef312d4c2f",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -223,7 +223,10 @@
     "research/phase-eleven/erdos-selfridge/verification/no45-caps-and-pairs-kanako.log": "35e517202477ab66c42c2dd99ed7db9608320b007af347bb55642b76dae8ef84",
     "research/phase-eleven/erdos-selfridge/verification/no7-and-verify-kanako.log": "696b8a363193d49eb227de325d568c1030be25e0245c2fd6810789fe16579029",
     "research/phase-eleven/erdos-selfridge/no45-no7-fourteen.md": "01d365fb89759bc34962b0b1c3ff210efbe8cafc7d82907c931418958198cad8",
-    "research/phase-eleven/erdos-selfridge/verify_no45_no7_disjoint.py": "3839fa0368f02059be622c3a3679ce96e70f3c14b37d54d8581cd30920cc6fed"
+    "research/phase-eleven/erdos-selfridge/verify_no45_no7_disjoint.py": "3839fa0368f02059be622c3a3679ce96e70f3c14b37d54d8581cd30920cc6fed",
+    "research/phase-eleven/erdos-selfridge/no15-disjoint-pairs.md": "7311babc89b5bb8a122128520198af637c0aac0087f33bed3d38cee08014304a",
+    "research/phase-eleven/erdos-selfridge/two-trits-five-pairs.md": "f72126112af3911914ee29cded05c03dce8371c6b33dc9dd67843ae1e305d7b7",
+    "research/phase-eleven/erdos-selfridge/verification/suffix_moments.txt": "a7aa877100acaa658b93ec490d4ad790517522d4cf83abe4dea174de54a8b9c8"
   },
   "subsequent_scope": [
     {
@@ -716,6 +719,11 @@
       "base_commit": "849306b06e3801c69f91e4e0921fc138c9464837",
       "decision": "无 45 倍模数且缺模 7 时的折叠下界提高到十五。",
       "proof_status": "有理数双向后缀夹逼，十四组最大费用差至多 −627046/10^8。"
+    },
+    {
+      "base_commit": "f21568e5f38ccce245df47c5c4b88206676a1e35",
+      "decision": "建立同深度配对数与混合类数量的反向约束。",
+      "proof_status": "循环匹配和深度禁位的推导，费用取有理数上界。"
     }
   ]
 }
