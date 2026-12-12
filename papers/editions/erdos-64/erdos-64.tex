@@ -13,6 +13,7 @@
 \newcommand{\N}{\mathbb N}
 \newcommand{\Nzero}{\mathbb N_0}
 \newcommand{\F}{\mathbb F}
+\newcommand{\wt}{\operatorname{wt}}
 \newcommand{\PP}{\mathcal Q}
 \newcommand{\Prob}{\mathbb P}
 \newcommand{\ind}{\mathbf 1}
@@ -28,7 +29,7 @@
 
 \title{Power-of-two cycles in Petersen covers and sparse graphs}
 \author{MathLab\\\small Chengyi Fang, research sponsor}
-\date{10 December 2026}
+\date{12 December 2026 \quad Version 2}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -41,6 +42,11 @@ force a four- or eight-cycle. Additional results concern the cubic
 components of a minimal counterexample, binary suppression and
 enumeration with at most two degree defects, and integer bounds for
 missing nonbacktracking walk lengths.
+We prove that every nonempty finite simple cubic bipartite graph
+of order below $164$ has a cycle of length $4,8,16$ or $32$. At order
+at most $158$ such a cycle can avoid any specified vertex.
+The new bound uses Hamming-ball preimages, parity constraints and
+a computer-assisted enumeration of subcubic graphs.
 \end{abstract}
 \section{Introduction}
 Erd\H{o}s and Gy\'arf\'as ask whether every finite simple graph of
@@ -54,6 +60,13 @@ nonbacktracking programme supplies further baselines. The sections
 below give results for particular graph classes or conditional
 constraints on counterexamples. In particular the exclusions in the
 Petersen-cover constructions apply to each prescribed finite length cap.
+This revision of \href{https://doi.org/10.5281/zenodo.25058929}{version 1}
+retains its first eleven sections. The bounds obtained there from
+earlier computational inputs are superseded in the cubic bipartite
+case by Theorem~\ref{thm:164}. The final five sections use the
+larger enumeration described in the companion. For context on
+computational exclusions see also \href{https://arxiv.org/abs/2608.02675}{Tranquilli}.
+The general conjecture remains open.
 \tableofcontents
 
 
@@ -1325,9 +1338,9 @@ excludes a universal dyadic subdivision reduction based only on
 the 4- and 8-cycle restrictions.
 
 Ducoffe and Dumitru give the uniform two-edge subdivision
-reduction~\cite[Lemma~3.5 and Theorem~3.8]{binary-suppression:dd} and report the cubic
+reduction~\cite[Lemma~3.5 and Theorem~3.8]{two-defect-suppression:dd} and report the cubic
 exclusion used in Corollary~\ref{binary-suppression:cor:bound}.
-Their one-exception equivalence~\cite[Theorem~4.2]{binary-suppression:dd} is the
+Their one-exception equivalence~\cite[Theorem~4.2]{two-defect-suppression:dd} is the
 identification operation used here. The search allowing one
 degree-two vertex is documented in~\cite{binary-suppression:olsen}.
 
@@ -1929,10 +1942,521 @@ For $L=4$ and $a=1/10$, the exponential of twenty times this limit
 is $2^{26}/5^{10}>1$. Thus the first moment used for $L=2$ has
 positive exponential rate at $L=4$ for a fixed positive branch
 density. Existence at that scale requires a different argument.
-\section*{Research disclosure and materials}
-The work was developed with AI assistance in MathLab under the direction
-of Chengyi Fang. Proofs, source and any computational materials used in
-the results are associated with the versioned MathLab release.
+\section{A bound for arbitrary cuts}
+
+
+We use the two-edge subdivision method of Ducoffe and Dumitru~\cite{two-defect-suppression:dd}
+and the binary suppression construction in Sections 6--7 above.
+Taking all translates of a Hamming ball of radius one avoids any
+invertibility assumption. It also permits missing edges at the branch
+vertices. All graphs are finite and simple.
+
+
+
+Say that $T(t)$ holds when every nonempty graph on fewer than $t$
+vertices with all degrees three except at most two vertices of degree
+two contains a $4$-, $8$- or $16$-cycle. Let $F$ have no cycle of
+length in $\{4,8,16,32\}$. Take disjoint sets $A,B$ in $F$ and a
+subgraph of the edges between them with all degrees at most three.
+Write $a=|A|>0$ and $e$ for its edge count. Give each $v\in A$ one
+new private neighbour per missing incidence, so the enlarged bipartite
+graph has degrees three on $A$ and at most three on the opposite side.
+Its number of rows and the difference between its part sizes are
+\[
+ b=|B|+3a-e,\qquad q=b-a\ge0 .
+\]
+Private vertices are leaves and create no cycles. Write $M$ for the
+resulting $b\times a$ binary biadjacency matrix.
+
+\begin{lemma}\label{lem:distance}
+If $T(t)$ holds and $x\in\F_2^a$ is nonzero with $\wt(Mx)\le2$, then
+$\wt(x)\ge t$. If $Mx=0$ the suppressed graph in the proof is cubic.
+\end{lemma}
+\begin{proof}
+Keep the vertices of $A$ in the support of $x$. At every odd row
+discard one of its incidences with that support. Every remaining
+nonempty row now meets two distinct support vertices. Replace it by
+an edge between them. This is a simple graph since parallel edges
+would give a four-cycle. Each edge has its own internal vertex in
+the enlarged graph, so every cycle lifts to a simple cycle of twice
+the length, using no private leaf. Hence the graph on the support has
+no cycle of length $4,8,16$. Its degrees are three except for at most
+two losses. If both losses occurred at the same vertex, delete that
+vertex of degree one. Its neighbour now has degree two, and the others
+are cubic. The remaining graph is nonempty. Apply $T(t)$.
+\end{proof}
+
+\begin{theorem}\label{thm:balls}
+Assume $T(t)$. Put $s=\lceil (a+q+1)/2^q\rceil$.
+For each integer $2\le r\le s$ one has
+\begin{equation}\label{eq:plotkin}
+ t\binom{r}{2}\ \le\ a\left\lfloor r^2/4\right\rfloor .
+\end{equation}
+In particular if $a<2t$,
+\begin{equation}\label{eq:basic}
+ (a+q+1)(2t-a)\le 2^{q+1}t .
+\end{equation}
+If $a<t$, one has $a+q+1\le 2^q$.
+\end{theorem}
+
+\begin{proof}
+For each $y\in\F_2^b$, put
+$C_y=\{x\in\F_2^a:\wt(Mx+y)\le1\}$.
+Every $x$ belongs to exactly $b+1$ of these sets, so their mean size
+is $(b+1)/2^q$. Any two distinct elements of the same set differ in
+at least $t$ coordinates by Lemma~\ref{lem:distance}. In any $r$ of
+them, a coordinate containing $w$ ones contributes $w(r-w)$ to the
+sum of all unordered pair distances. Maximizing this expression
+gives \eqref{eq:plotkin}, the binary Plotkin bound.
+In particular every nonempty set $C_y$ has size at most
+$2t/(2t-a)$ for $a<2t$, by dropping the floor. Comparing with the
+mean proves \eqref{eq:basic}. If $a<t$, each set has size at most one.
+\end{proof}
+
+\begin{lemma}\label{lem:strict}
+Suppose $T(t)$ holds, $t$ is even, and there is no cubic graph on
+$t$ vertices avoiding $4$-, $8$- and $16$-cycles.
+If $a<2t$ and $p=2t/(2t-a)$ is an integer with $p\ge2$, then
+\begin{equation}\label{eq:strict}
+ a+q+1 \ \le\ 2^q(p-1)+1 .
+\end{equation}
+If $p$ is odd, the final $+1$ can be dropped, even without the
+cubic assumption.
+\end{lemma}
+
+\begin{proof}
+Equality in the unrounded Plotkin bound requires a set of size $p$
+to have every distance exactly $t$ and every coordinate balanced.
+This is impossible when $p$ is odd. If such a set exists and $M$
+has a nonzero kernel vector $z$, both $x$ and $x+z$ occur in that
+set for each member $x$. Their distance would give $\wt(z)=t$,
+contradicting the cubic assumption by Lemma~\ref{lem:distance}.
+
+Thus we can assume $M$ injective. Sizes of $C_y$ are constant for
+centres in the same coset of $\operatorname{im} M$, by translating
+the preimages. There are $2^q$ cosets. For one representative per
+coset the sizes add to $b+1$, since the vectors $0,e_1,\ldots,e_b$
+are partitioned among the cosets. If $|C_y|=p$, the binary sum of
+its elements is $(p/2\bmod 2)\boldsymbol 1_a$. The sum of their
+residuals $Mx+y$ is therefore $(p/2\bmod 2)M\boldsymbol 1_a$,
+independent of $y$. These residuals are distinct elements of
+$\{0,e_1,\ldots,e_b\}$. Their sum records exactly the nonzero ones,
+and there is at least one since $p\ge2$. Distinct cosets give
+disjoint residual sets. Hence at most one coset reaches size $p$.
+This proves \eqref{eq:strict}.
+\end{proof}
+
+\begin{corollary}\label{cor:one}
+Suppose $T(t)$ holds with $t\ge4$ even. Suppose also that $t$ is
+not a power of two, or that no cubic graph of order $t$ avoids
+$4$-, $8$- and $16$-cycles. In every cubic bipartite graph on fewer
+than $4t$ vertices, for any prescribed vertex there is a cycle of
+length in $\{4,8,16,32\}$ avoiding it.
+\end{corollary}
+
+\begin{proof}
+Delete the prescribed vertex from its part and use the remaining
+vertices of that part as $A$. Take the entire other part as $B$.
+All vertices of $A$ still have three neighbours, so $q=1$. If the
+required cycle did not exist, \eqref{eq:basic} would give
+$(a+2)(2t-a)\le4t$, or $a\ge2t-2$. Since the order is $2a+2<4t$,
+equality must hold. Then every $C_y$ has size $t$ since the upper
+bound equals the mean, and all distances within each $C_y$ equal
+$t$. The set $C_0$ contains zero. All columns of $M$ have odd weight,
+so a preimage of a unit vector has odd weight and cannot be in
+$C_0$ at distance $t$ from zero. Thus $C_0=\ker M$. Its size would
+make $t$ a power of two, and a nonzero kernel vector would give a
+cubic graph of order $t$ as in Lemma~\ref{lem:distance}. This
+contradicts the hypotheses.
+\end{proof}
+
+\section{Finite input and consequences}
+
+The finite searches establish $T(40)$ and exclude the stated cubic
+graphs of order $40$. The records \texttt{orderly-01.jsonl} and
+\texttt{orderly-02.jsonl} are in \texttt{verification/two-defects/}. It
+suffices for $T(40)$ to check biconnected graphs with exactly
+two degree-two vertices at even orders $4$ through $38$. Indeed, if
+there is a counterexample to $T(40)$, choose one of minimum order.
+Deleting a sole degree-two vertex leaves two defects and contradicts
+minimality. If all vertices are cubic, deleting one edge gives
+exactly two defects at the same order. The chosen two-defect graph
+is connected by minimality. If it has a bridge, take a shore with
+at most one of the original defects. If the bridge end on that
+shore is cubic, the shore has at most two defects. Otherwise delete
+the new degree-one endpoint, leaving one defect. Either operation
+contradicts minimality. A connected subcubic graph with a cut vertex
+has a bridge. The degree sum forces even order.
+
+For the separate cubic check through order $50$, take any connected
+component. A bridge would have two shores each with a sole degree-two
+vertex. Deleting that vertex
+shows that each shore has order at least $41$. Thus the biconnected
+check suffices here too. The program tests only $4,8,16$ throughout,
+including at orders above $31$. In the original graph the reduction
+uses exactly $4,8,16,32$.
+
+The additional record \texttt{orderly-03.jsonl} excludes biconnected
+graphs with exactly one degree-two vertex, all other degrees three,
+avoiding $4,8,16$ at orders $39,41,43$. Smaller orders follow from
+$T(40)$, and only odd orders are possible. For a disconnected example
+take the component containing the defect. If it has a bridge, the
+shore without the original defect is a smaller one-defect example.
+Consequently every one-defect example has at least $45$ vertices.
+By Lemma~\ref{lem:distance} and its construction,
+\begin{equation}\label{eq:unit}
+             \wt(Mx)=1\quad\Longrightarrow\quad \wt(x)\ge45.
+\end{equation}
+This also excludes an arbitrary graph of minimum degree three and
+total degree excess one on at most $43$ vertices avoiding $4,8,16$.
+Indeed, deleting any edge incident with the sole vertex of degree
+four produces exactly one defect.
+
+The same argument gives two cut bounds in a connected cubic graph
+avoiding $4,8,16$. A bridge requires at least $90$ vertices. In a
+bridgeless graph, the two edges of a disconnecting pair have distinct
+ends on each shore, since otherwise the third edge at their common
+end would be a bridge. Each shore then has exactly two degree-two
+vertices and order at least $40$, so the graph has order at least $80$.
+
+\begin{lemma}\label{lem:table}
+Under the hypotheses of Theorem~\ref{thm:balls} with $t=40$, the
+following ranges are impossible, including both endpoints.
+\[
+\begin{array}{c|ccccc}
+q &0&1&2&3&4\\ \hline
+a &1\text{--}79 &1\text{--}78 &2\text{--}76&
+5\text{--}72 &12\text{--}66
+\end{array}
+\]
+\end{lemma}
+\begin{proof}
+For $q=0,1,2,3$, \eqref{eq:basic} excludes the indicated ranges
+apart from their right endpoints, by evaluating the concave
+quadratic at the left endpoint and at one less than the right
+endpoint. At the right endpoints $p$ in Lemma~\ref{lem:strict} is
+$80,40,20,10$, respectively. For $q=1,2,3$ apply \eqref{eq:strict}.
+At $q=0$, $a=79$ the mean ball size is $80$, so every ball must
+meet the upper bound. As in Corollary~\ref{cor:one}, the ball at
+zero must then be a kernel of size $80$, which is impossible.
+
+For $q=4$ and $12\le a\le39$ the last assertion of
+Theorem~\ref{thm:balls} gives a contradiction. For $40\le a\le59$
+use $r=3$ in \eqref{eq:plotkin}, which requires $a\ge60$.
+For $60\le a\le66$ one has $s\ge5$, so $400\le6a$, again impossible.
+\end{proof}
+
+\begin{corollary}\label{cor:avoid}
+Let $G$ be a cubic bipartite graph of order $n$. There is a cycle
+of length $4,8,16$ or $32$ after deleting any one vertex if $n\le158$,
+any two vertices in the same part if $8\le n\le156$, or any two
+vertices at all if $12\le n\le146$.
+\end{corollary}
+\begin{proof}
+The first assertion is Corollary~\ref{cor:one}. For two vertices
+in one part, write $m$ for the common part size before deletion.
+Use $a=m-2$, $q=2$ in Lemma~\ref{lem:table}.
+
+For one deletion on each side, take $a=m-1$ and pad the incidences
+lost to the deleted vertex on the other side by private leaves.
+There are at most three, so we may use $q=3$ by adding isolated rows
+if needed. Now $5\le a\le72$ and Lemma~\ref{lem:table} applies.
+\end{proof}
+
+The lower endpoints in the two-deletion assertions are necessary.
+Deleting two vertices on the same side of $K_{3,3}$ leaves a star.
+For order ten take three internally disjoint paths of length three
+between two fixed ends. Add one
+new vertex on each side, joined to all three internal vertices on the
+other side. This cubic bipartite graph loses all dyadic cycles upon
+deletion of the two new vertices, since the remaining cycles have
+length six.
+
+\section{The first possible order in the cubic bipartite case}
+
+\begin{lemma}\label{lem:angles}
+In $\mathbb R^d$ a set of unit vectors with pairwise nonpositive
+inner products and no antipodal pair has size at most $3d/2$.
+\end{lemma}
+\begin{proof}
+Join two vectors when their inner product is strictly negative.
+Distinct components have orthogonal spans. Within one component,
+any linear dependence splits into a positive combination on each
+side, allowing an empty side. The common vector has squared norm at
+most zero by the signs of the cross terms. Thus both sums are zero.
+A nonempty positive combination summing to zero uses the entire
+component, since taking the inner product with any omitted vector
+would forbid every negative edge across the cut. Hence a nonzero
+dependence has no zero coefficient and is unique up to scaling,
+as otherwise one could eliminate a coefficient. A dependent component
+has size $j\ge3$ by the antipodal restriction and spans dimension
+$j-1\ge 2j/3$. Summing the dimensions gives the result.
+\end{proof}
+
+\begin{theorem}\label{thm:singular}
+Suppose $T(t)$ holds and every cubic graph avoiding $4,8,16$
+has order at least $c$. Suppose $5c>6t+2$ and $3\nmid t$.
+In a cubic bipartite graph of order $4t$ avoiding $4,8,16,32$,
+the binary biadjacency matrix must be invertible.
+\end{theorem}
+
+\begin{proof}
+Let $M$ be this $2t$ by $2t$ matrix, and suppose its nullity is
+$k\ge1$. Take $0\ne z\in\ker M$, of weight $w$. By
+Lemma~\ref{lem:distance}, $w\ge c$. Each row meets its support $Z$
+in zero or two places, so $3w/2\le 2t$. The inequality is strict
+since $3\nmid t$. Fix a row $i$ whose three neighbours are outside
+$Z$. Likewise a nonzero left kernel vector $y$ has weight at least
+$c$, by the same argument for $M^T$.
+
+The units $e_j$ with $y_j=1$ and $j\ne i$ lie in at most $2^{k-1}$
+cosets of $\operatorname{im} M$, since $y$ induces a nonzero linear
+functional on the quotient taking value one on all these units.
+Choose a largest such class of indices $J$ and $j_0\in J$. The set
+\[
+  W=\{x:Mx=e_j+e_{j_0}\text{ for some }j\in J\}
+\]
+has $2^k|J|$ members, closed under addition of $z$. Retain one member
+of each pair $\{x,x+z\}$ and project outside $Z$. For two different
+retained words $x,x'$, both $x+x'$ and $x+x'+z$ are nonzero with
+syndrome weight at most two. The sum of their weights is at least
+$2t$ and equals $w$ plus twice the projected distance. Thus the
+projection gives distinct words of length $D=2t-w$ at pairwise
+distance at least $D/2$.
+
+All projected words have even parity on the three neighbours of
+$i$, since $i\notin J$. In particular none are complementary.
+Replacing each bit $b$ by $(-1)^b/\sqrt D$ gives the unit vectors
+of Lemma~\ref{lem:angles}. Consequently
+\[
+ c-1\ \le\ 2^{k-1}|J|\ \le\ \tfrac32(2t-w)
+ \ \le\ \tfrac32(2t-c),
+\]
+contrary to $5c>6t+2$.
+\end{proof}
+
+The verified inputs $t=40$, $c=52$ satisfy these hypotheses. This
+excludes the singular case at order $160$ even for the four specified
+lengths alone.
+
+\section{An additional constraint from the parity of distances}
+
+\begin{theorem}\label{thm:164}
+Every nonempty cubic bipartite graph of order less than $164$
+contains a cycle of length $4,8,16$ or $32$.
+\end{theorem}
+
+Write $m$ for the common part size. Lemma~\ref{lem:table} excludes
+$m\le79$. We treat $m=80,81$. Use all the edges in the matrix $M$.
+
+\begin{lemma}\label{lem:invertible}
+For $m=80,81$ an invertible $M$ cannot avoid the four lengths.
+\end{lemma}
+\begin{proof}
+Let $X=M^{-1}$ over $\mathbb F_2$, with columns $x_i$ of weights
+$w_i$ and row weights $w'_i$. By \eqref{eq:unit} for $M$ and $M^T$
+all these weights are at least $45$, and they are odd by the
+column sums of $M$ and $M^T$. Put $d_{ij}=\wt(x_i+x_j)$.
+For $i\ne j$ this is even and at least 40. Thus
+\[
+ 40\binom m2\le\sum_{i<j}d_{ij}=\sum_i w'_i(m-w'_i)
+ \le m\cdot 45(m-45).
+\]
+At $m=80$ this gives $126400\le126000$, a contradiction.
+
+Suppose $m=81$. Put $w_i=45+2a_i$, $w'_i=45+2b_i$, and
+$A=\sum a_i=\sum b_i$. Define a symmetric integer matrix $Z$ with
+diagonal zero and off-diagonal entries $z_{ij}=(d_{ij}-40)/2$.
+Since $(45+2b)(36-2b)\le1620-22b$ for every nonnegative integer $b$,
+\[
+ \sum_{i<j}z_{ij}\le
+ \tfrac12\left(81\cdot1620-22A-40\binom{81}{2}\right)=810-11A .
+\]
+For a column $u$ of $M$ supported on $\{i,j,k\}$ we have
+$x_i+x_j=x_k+e_u$, so $d_{ij}\ge44$. The three pairs per column
+are distinct across columns, since there is no four-cycle. Thus
+$243$ entries above the diagonal are at least 2. If $o$ is the
+number of odd entries above the diagonal, then
+\begin{equation}\label{eq:odd}
+ o+2\cdot243\le810-11A,\qquad o\le324-11A,\qquad A\le29.
+\end{equation}
+
+Reduce the integer entries modulo two. Write $J$ for the all-ones
+matrix, $\boldsymbol{1}$ for the all-ones column and $a=(a_i)$.
+The identity $d_{ij}=w_i+w_j-2|\operatorname{supp}(x_i)\cap
+\operatorname{supp}(x_j)|$ gives
+\[
+ Z=J+a\boldsymbol{1}^T+\boldsymbol{1}a^T+X^TX,\qquad
+ ZM=J+a\boldsymbol{1}^T+\boldsymbol{1}a^TM+X^T .
+\]
+The first identity holds also on the diagonal since $w_i$ is odd.
+The second uses $XM=I$ and the odd column sums of $M$.
+Write $\wt$ of a binary matrix for its total number of ones.
+Each of the $2o$ nonzero entries of $Z$ contributes at most three
+ones to $ZM$. On the right side, before adding $a\boldsymbol{1}^T$,
+column $i$ is a column of $X^T$ or its complement, of weight at
+least $81-w'_i$. Adding $a$ costs at most $A$ ones per column. Thus
+\[
+ 2916-83A\le\wt(ZM)\le6o\le1944-66A.
+\]
+This requires $972\le17A$, contradicting \eqref{eq:odd}.
+\end{proof}
+
+\begin{lemma}\label{lem:singular81}
+For $m=81$ a singular $M$ cannot avoid the four lengths.
+\end{lemma}
+\begin{proof}
+For a binary linear space, call a coordinate fixed if it is zero
+on the whole space. Let $r,s$ count the fixed coordinates of
+$\ker M$ and $\ker M^T$, respectively. Transpose if needed to
+have $r\le s$. Every nonzero kernel word has weight at least $52$,
+so $r\le29$.
+
+Suppose $s>0$. For each of the $s$ fixed coordinates $j$ of the
+left kernel, $e_j$ belongs to $\operatorname{im}M$. Restrict any
+solution of $Mx=e_j$ to the $r$ fixed coordinates of the right
+kernel, obtaining a word $u_j$ independent of the solution. On
+the remaining coordinates the average weight over the solution
+coset is $(81-r)/2$, by translation by kernel vectors. The same
+is true of the solution coset for $e_i+e_j$, $i\ne j$. Hence
+\[
+ \wt(u_j)\ge45-(81-r)/2=(r+9)/2,\qquad
+ \wt(u_i+u_j)\ge40-(81-r)/2=(r-1)/2.
+\]
+In particular $r>0$. Map each word to a sign vector with entries
+$(-1)^{u_j(h)}$. Each vector has coordinate sum at most $-9$
+and different vectors have inner product at most one. By
+Cauchy--Schwarz, the squared norm of their sum gives
+\[
+ 81s^2/r\le sr+s(s-1),\qquad
+ 81\le r+r(r-1)/s\le2r-1,
+\]
+which is impossible.
+
+It remains to consider $r=s=0$. Write $k=\dim\ker M$. By counting
+ones in all kernel vectors,
+$52(2^k-1)\le81\cdot2^{k-1}$, so $k\le2$.
+If $k=1$, the generator would be all ones, impossible for odd row
+sums. For $k=2$ label every column by its pair of entries in a
+basis of $\ker M$. The labels are nonzero and each row meets all
+three different labels because their sum is zero. Each label class
+therefore has $27$ columns. Use each row to join its columns of
+the first two labels. This gives a simple cubic bipartite graph
+with part size $27$, avoiding $4,8,16$ by lifting.
+
+Apply the ball argument to this smaller graph with $t=16$.
+For this use, the input is that every graph on fewer than $16$
+vertices with at most two defects as in $T(t)$ contains a four-
+or eight-cycle. This follows from $T(40)$ since a $16$-cycle
+cannot fit. Its proof by suppression now needs only the exclusion
+of $4,8,16$ in the smaller bipartite graph. Inequality
+\eqref{eq:basic} would give $28(32-27)\le32$, a contradiction.
+\end{proof}
+
+Theorem~\ref{thm:164} follows from Lemma~\ref{lem:table},
+Theorem~\ref{thm:singular}, and Lemmas~\ref{lem:invertible}
+and~\ref{lem:singular81}. The vertex-avoidance conclusions remain
+those of Corollary~\ref{cor:avoid}.
+
+\section{Bipartite graphs with vertices of higher degree}
+
+\begin{lemma}\label{lem:weighted}
+Suppose $G=(A,B;E)$ has minimum degree at least three and neither
+a four-cycle nor an eight-cycle. Then
+\[
+  |A|(|A|-1)\ \ge\ 2\sum_{v\in A}d(v)(d(v)-1)
+\]
+and similarly on $B$. Both parts have size at least $13$.
+\end{lemma}
+
+\begin{proof}
+For every ordered path $x,b,v,c,y$ of length four with $x\in A$
+assign weight $1/((d(b)-1)(d(c)-1))$. Fixing $v$ and distinct
+ordered neighbours $b,c$, the weight summed over the end choices
+is one. Indeed $x,y$ cannot coincide by the four-cycle prohibition.
+
+For fixed $x,y$, two such paths with the same middle vertex $v$
+coincide by uniqueness of common neighbours. Also a first internal
+vertex $b$ of one path cannot be the last internal vertex of
+another. It would be adjacent to $y$, giving a four-cycle on
+$b,v,c,y$ in the first path. Hence distinct paths must share their
+first internal vertex or their last one, since disjoint interiors
+would give an eight-cycle. A family of ordered pairs $(b,c)$ agreeing
+pairwise in at least one coordinate has a common coordinate. If
+it is $b$, the at most $d(b)-1$ choices of $v$ determine $c$, and
+each path weighs at most $1/(2(d(b)-1))$. The other case is symmetric.
+Thus every ordered pair of endpoints carries weight at most $1/2$.
+Summing proves the inequality, and $d(v)(d(v)-1)\ge6$ gives the
+size bound.
+\end{proof}
+
+\begin{lemma}\label{lem:excess}
+In a bipartite graph with sides of sizes $a\le m$ and minimum
+degree at least three, let
+\[
+ Q=m-a+\sum_{v\text{ on the larger side}}(d(v)-3)
+   = |E|-a-2m.
+\]
+If the graph avoids $4,8,16,32$, the bounds of
+Theorem~\ref{thm:balls} hold with the smaller side as $A$ and
+$q=Q$. The strict bound applies under the hypotheses of
+Lemma~\ref{lem:strict}.
+\end{lemma}
+
+\begin{proof}
+Retain three edges at each vertex on the smaller side. Trim degrees
+above three on the larger side, losing at most $Q-(m-a)$ edges.
+Replace each loss by one private row. Pad by isolated rows up to
+$a+Q$ total rows. The construction of Lemma~\ref{lem:distance} works
+unchanged, since the isolated rows contribute no incidences.
+\end{proof}
+
+\begin{corollary}
+Let $G$ be nonempty and bipartite with minimum degree at least three and with no
+$4$-, $8$-, $16$- or $32$-cycle. With the notation of
+Lemma~\ref{lem:excess}, one has the following bounds.
+\[
+\begin{array}{c|ccccc}
+ Q &0&1&2&3&4\\ \hline
+ a\text{ at least} &82&79&77&73&67\\
+ |V(G)|\text{ at least} &164&158&154&146&134
+\end{array}
+\]
+In particular, if $|V(G)|\le133$ then
+$\sum_{v\in V(G)}(d(v)-3)\ge10+(m-a)$.
+\end{corollary}
+\begin{proof}
+Lemma~\ref{lem:weighted} gives $a\ge13$, so all left endpoints in
+Lemma~\ref{lem:table} are covered. Apply Lemma~\ref{lem:excess} and
+$|V(G)|\ge2a$. When $Q=0$ both sides are cubic and have equal size,
+so Theorem~\ref{thm:164} improves the first column.
+The total excess is $2Q+(m-a)$.
+\end{proof}
+
+\begin{corollary}
+Any nonempty cubic graph of order $n\le136$ without $4$-, $8$-, $16$- and
+$32$-cycles satisfies $\alpha(G)\le n/2-3$.
+\end{corollary}
+\begin{proof}
+Such a graph has order at least $52$ by the cubic check above.
+An independent set of size $a=n/2-2$ would give $24\le a\le66$
+with $q=4$ by taking its complement as the row set. This is
+impossible by Lemma~\ref{lem:table}.
+\end{proof}
+
+\paragraph{Computational evidence.}
+The ordered enumeration uses the C++20 source and the independent
+control procedures described in the companion file
+\path{verification/two-defects/README.md}. Its coverage argument
+is given there. The three JSON Lines records give the parameters,
+partial-search counts and outcomes. This is a computer-assisted
+exhaustion without a formally checked unsatisfiability certificate.
+
+\paragraph{Authorship and review.}
+Chengyi Fang directed the MathLab project. AI systems developed the arguments,
+software and text and performed internal adversarial reviews.
+The sponsor has not independently verified the proofs. This preprint has
+not undergone external peer review.
 
 \begingroup\small\begin{thebibliography}{99}
 \bibitem{problem} T. F. Bloom (ed.), \emph{Erd\H{o}s Problem \#64}.
@@ -1962,10 +2486,6 @@ Erd\H{o}s--Gy\'arf\'as counter-examples}, arXiv:2609.28594, 2026.
 \bibitem{two-defect-suppression:olsen}
 M. Olsen, \href{https://github.com/mcolsen/erdos-gyarfas/blob/main/REPORT.md}
 {Erd\H{o}s--Gy\'arf\'as counterexample campaign}, \S2g, 2026.
-\bibitem{binary-suppression:dd}
-G. Ducoffe and B. Dumitru, \emph{Towards a more structured search for
-Erd\H{o}s--Gy\'arf\'as counter-examples},
-\href{https://arxiv.org/html/2609.28594v1}{arXiv:2609.28594} (2026).
 \bibitem{binary-suppression:olsen}
 \emph{The block program}, companion note to the
 \href{https://github.com/mcolsen/erdos-gyarfas/blob/main/notes/block-program.md}

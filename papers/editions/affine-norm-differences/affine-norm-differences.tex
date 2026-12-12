@@ -1,0 +1,216 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\setlength\emergencystretch{2.4em}
+\title{Translation primitives of zero-free affine norms over finite fields}
+\author{MathLab\\\small Chengyi Fang, research sponsor}
+\date{12 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We classify the directions in which a zero-free affine norm is a polynomial-function difference in two regimes, quartic extensions at every rank and arbitrary extensions at rank one less than the degree. The classification includes the small fields and the quadratic exception in characteristic two. We also give the exact minimum degree of simultaneous primitives along linearly independent directions.
+\end{abstract}
+
+\section{The two classifications}
+Let $K=\F_q$ have characteristic $p$, let $[E:K]=d\ge2$, and take
+a finite-dimensional $K$-space $V$, a linear map $L:V\to E$, and
+$b\in E\setminus L(V)$. We ask when
+\[
+ g(x)=N_{E/K}(b+Lx)=\Delta_s f(x):=f(x+s)-f(x),\qquad s\in V\setminus\{0\},\quad f:V\to K .
+\]
+All identities are identities of polynomial functions unless explicitly
+called formal. Write $\operatorname{Tr}_{U/T}$ for relative trace.
+Every kernel direction works. For $A=L(s)\ne0$ put
+$W=b/A+L(V)/A$. Then $0\notin W$ and $W+K=W$.
+
+\begin{theorem}\label{quartic}
+Suppose $d=4$ and $A\ne0$. The following conditions are necessary
+and sufficient.
+\begin{enumerate}
+\item If $q=2$ or $p\ge7$, every such $W$ works.
+\item If $p=2$, $q>2$, put $M=\F_{q^2}$. Either $W$ is contained
+in the plane $\operatorname{Tr}_{E/M}w=1$, or it is contained in
+the line $\{w\in M:\operatorname{Tr}_{M/K}w=1\}$.
+\item If $p=3$, $W=a+K$ and
+$\operatorname{Tr}_{E/K}(a^2)-\operatorname{Tr}_{E/K}(a)^2=-1$.
+\item If $p=5$, no such direction works.
+\end{enumerate}
+The maximal ranks for the first three cases are $3,2,1$ respectively.
+\end{theorem}
+
+\begin{theorem}\label{max}
+Suppose $\operatorname{rank}L=d-1$ and $A\ne0$. If $q=2$ or
+$d<p-1$, every direction works. Otherwise no such direction works
+except when $p=d=2$. In that exception, writing $L(V)=K\lambda_0$
+with $\lambda_0\ne0$, the necessary and sufficient condition is
+$A=\lambda_0\operatorname{Tr}_{E/K}(b/\lambda_0)$.
+\end{theorem}
+Thus the minimum dimension admitting a rank-$(d-1)$ example with
+some nonzero step is $d-1$ in the affirmative cases and $d$ otherwise.
+In the latter case adjoin a spare coordinate $u$ and use $f(x,u)=u g(x)$.
+
+The question here is the solvability of a finite translation equation.
+The orbit test, the Artin--Schreier map and elementary facts on finite
+fields are background. We include their required consequences to make
+the scope of both classifications explicit. For context see the
+\href{https://stacks.math.columbia.edu/tag/09I7}{Stacks Project on Artin--Schreier extensions}
+and the \href{https://mathoverflow.net/q/98474}{discussion of elementary symmetric polynomials}.
+Our \href{https://github.com/F1Justin/MathLab/tree/458a1d7b592f87041e135d529ff733e067d9965a/research/phase-eleven/quartic-colouring/cayley}{earlier notes}
+use related equations in colouring problems. No graph hypothesis
+is needed below.
+
+\section{Filtered translation primitives}
+Degree means minimum total degree among representatives. Reducing by
+$x_i^q=x_i$ never increases degree and gives a unique representative
+of individual degrees below $q$, by the univariate root bound and
+induction. Invertible linear changes preserve minimum degree.
+\begin{lemma}
+A function $g$ has a primitive in direction $s$ if and only if
+$\sum_{\lambda\in\F_p}g(x+\lambda s)=0$ for all $x$.
+For linearly independent directions $s_i$ and prescribed $g_i$,
+the additional requirements are precisely
+$\Delta_{s_i}g_j=\Delta_{s_j}g_i$ for all pairs.
+If these conditions hold and some $g_i\ne0$, the minimum degree of a common primitive is one
+plus the maximum degree of the nonzero data.
+\end{lemma}
+\begin{proof}
+Use the steps as coordinate vectors. In each active coordinate $t$
+the triangular basis is
+\[
+ z^\ell b_j(t),\qquad z=t^p-t,\quad b_j(t)=\binom tj,\quad
+ 0\le\ell<q/p,\quad 0\le j<p .
+\]
+The leading degrees $p\ell+j$ are distinct. With ordinary reduced
+monomials in the other coordinates the resulting tensor basis is
+filtered by the sum of these degrees. Translation by one fixes $z$,
+and the difference lowers $j$ by one, killing $j=0$.
+Writing $T$ for the translation, $1+T+\cdots+T^{p-1}=(T-1)^{p-1}$.
+Consequently the orbit sum vanishes precisely when there is no term
+at $j=p-1$ in that direction. Raise the index by one to integrate.
+
+For several directions, fix all invariant indices. The coefficient
+of a prospective primitive at $\mathbf j$ is prescribed by the
+coefficient of $g_i$ at $\mathbf j-\mathbf e_i$ whenever $j_i>0$.
+The mixed conditions say these prescriptions agree. Set all
+undetermined coefficients to zero. This construction increases
+degree by at most one, and a nonzero difference lowers degree by at
+least one, proving optimality.
+\end{proof}
+The kernel assertion now follows from $p=0$ in $K$. For $q=2$, $g$ is identically one since $b+Lx$ never vanishes. For $A\ne0$ and $w=(b+Lx)/A$ let $e_i$ be
+the elementary symmetric functions of $(w,w^q,\ldots,w^{q^{d-1}})$ with repetitions and $e_0=1$.
+Power sums in $\F_p$ give the exact formula
+\begin{equation}\label{orbit}
+ N(A)^{-1}\sum_{\lambda\in\F_p}g(x+\lambda s)
+   =-\sum_{r=1}^{\lfloor d/(p-1)\rfloor}e_{d-r(p-1)}(w).
+\end{equation}
+In particular the sum is empty for $d<p-1$ and equals $-1$ for $d=p-1$.
+
+\section{The hyperplane obstruction}
+\begin{lemma}
+Let a polynomial be multiaffine in some linear coordinates over
+$\overline K$. On an affine $K$-flat of codimension $r$, vanishing
+on the $K$-points implies formal vanishing if $q>r+1$.
+The bound for this class is sharp.
+\end{lemma}
+\begin{proof}
+Use free affine $K$-coordinates $u_i$ on the flat. A nonzero
+restriction vanishing on the $K$-points reduces to zero. Its top
+homogeneous part must lie in $(u_i^q:i)$, since each reduction
+strictly lowers total degree. This ideal of leading forms is invariant
+under invertible linear changes over $\overline K$ by Frobenius.
+Choose independent free coordinates on the flat from the multiaffine
+coordinates. Eliminating the remaining $r$ variables gives individual
+degrees at most $r+1<q$, contradicting membership of the leading form
+in that ideal. For equality take $x_1=\cdots=x_q$ and restrict
+$x_1\cdots x_q-x_1$ to that line.
+\end{proof}
+\begin{proof}[Proof of Theorem~\ref{max}]
+Assume $q>2$ and $j=d-p+1\ge1$. The embeddings split
+$E\otimes_K\overline K$ into $d$ coordinates, so \eqref{orbit} is
+multiaffine there. If it vanishes on the points of the hyperplane
+$W$, the preceding lemma forces formal vanishing. Its leading form
+$-e_j$ then vanishes on the parallel linear hyperplane. For $2\le j<d$
+this is impossible. A factorization of $e_j$ into two nonconstant
+factors would partition the variables into two nonempty groups by
+multiaffinity. Homogeneity of each factor would fix the number of
+variables from the first group in each monomial. Choose one variable
+from each group and $j-1$ others avoiding both. Adjoining either
+chosen variable contradicts that constraint. In particular there
+is no linear factor.
+
+If $j=1$ then $d=p$. For odd $p$ the sum is just minus the trace.
+Its kernel is a hyperplane through zero, hence cannot equal $W$.
+For $p=d=2$ the sum is the trace plus one. The quadratic trace kernel
+is $K$ and $b/\lambda_0\notin K$. Requiring trace one on $W$ gives
+exactly the nonzero value of $A$ stated in the theorem.
+\end{proof}
+
+\section{Quartic extensions}
+\begin{proof}[Proof of Theorem~\ref{quartic}]
+Only characteristics two and three need work by \eqref{orbit}.
+In characteristic two assume $q>2$. Put
+$u=\operatorname{Tr}_{E/M}w$ and $t=N_{E/M}(w)$.
+Translation by one replaces $t$ by $t+u+1$. The normalized orbit sum is
+\[
+ Q(w)=\operatorname{Tr}_{M/K}((u^q+1)t)+N_{M/K}(u+1).
+\]
+Translation by $x\in K$ keeps $u$ fixed and adds $ux+x^2$ to $t$.
+Thus $Q(w+x)-Q(w)=(x+x^2)\operatorname{Tr}_{M/K}u$.
+Vanishing on $w+K$ forces $u\in K$, and then
+$Q=(u+1)(u+1+\operatorname{Tr}_{M/K}t)$.
+For $u=0$, $w\in M$ and $t=w^2$, giving precisely trace one in $M/K$.
+For $u=1$ the expression vanishes. Otherwise $w/u$ has relative
+trace one and lies outside $M$. Its irreducible polynomial
+$X^2+X+t/u^2$ requires absolute trace one for $t/u^2$, since
+$x^2+x$ has image the trace-zero hyperplane. But $Q=0$ would give
+absolute trace $\operatorname{Tr}_{K/\F_2}(1/u+1/u^2)=0$.
+The affine function $u$ on $W$ has values in $\{0,1\}$, hence is
+constant because $q>2$. The trace-one plane itself has direction
+$M$ and realizes rank two.
+
+In characteristic three the sum is $-e_2(w)-1$, where
+\[
+ e_2(w)=\operatorname{Tr}(w^2)-\operatorname{Tr}(w)^2
+\]
+and traces are to $K$. Since $\operatorname{Tr}(1)=1$, this quadratic
+form descends to the trace-zero complement of $K\cdot1$, where it is
+a nondegenerate ternary trace form of nonsquare determinant. Indeed
+Frobenius changes the sign of the determinant of the conjugate matrix
+of a basis by cyclically permuting its four rows. The squared
+determinant is the Gram determinant and is nonsquare in $K$.
+Removing the orthogonal unit vector $1$ preserves its square class.
+
+If the projected flat $a'+U'$ has constant value $-1$, comparison
+on every line, of degree two below $q$, shows that $U'$ is totally
+isotropic and perpendicular to $a'$. For a nonzero isotropic direction $Kv$ one can split off a hyperbolic plane containing $v$. Then $v^\perp=Kv\oplus Kz$ with $e_2(z)=c\ne0$. Representing
+$-1$ there makes $-c$ square, contrary to the ternary determinant.
+Thus $U'=0$ and $W=a+K$. Conversely this line works exactly at the
+stated value. A nondegenerate ternary form over an odd finite field
+is isotropic: diagonalize and set the third variable to one, then
+the two translated square-value sets each have size $(q+1)/2$ and
+intersect. The hyperbolic plane represents $-1$, realizing rank one.
+Finally in the unrestricted cases take $W=b+U$ with $U$ a hyperplane containing $1$ and $b\notin U$ to realize rank three.
+\end{proof}
+
+\paragraph{Checks.}
+The supplied Python program constructs small extensions and sums
+over every projected direction for a chosen maximal-rank image and
+offset per test case. These checks illustrate Theorem~\ref{max}.
+Both classifications above are proved algebraically.
+
+\paragraph{Authorship and review.}
+Chengyi Fang directed the MathLab project. AI systems developed the arguments,
+software and text and performed internal adversarial reviews.
+The sponsor has not independently verified the proofs. This preprint has
+not undergone external peer review.
+\end{document}

@@ -28,7 +28,7 @@
 
 \title{Difference constraints, rigidity, and windows for finite Sidon sets}
 \author{MathLab\\\small Chengyi Fang, research sponsor}
-\date{10 December 2026}
+\date{12 December 2026 \quad Version 2}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -45,6 +45,12 @@ cyclic finite-field constructions, with a matching exponent for a
 fractional Fourier relaxation. Further results describe how the choice
 of field parameter, short windows and the cut of a perfect difference
 set affect such constructions.
+The new grid bounds control the positive excess over $\sqrt N$.
+For aligned cells of equal size $B\asymp\sqrt N$ dividing $N$,
+equal counts give an upper error $O(N^{1/8}\sqrt{\log(2N)})$.
+Bounded mean square discrepancy at grid endpoints gives $O(N^{1/6})$
+on this scale. We distinguish actual Sidon sets from the averaged
+laws in the lower constructions.
 \end{abstract}
 \section{Introduction}
 Throughout a Sidon set has distinct positive differences in the integers,
@@ -59,6 +65,11 @@ differences in an individual Sidon set. The averaged obstruction concerns
 a probability law on arbitrary sets, while the progression and embedding
 theorems have the input restrictions stated locally. The general
 Erd\H{o}s problem remains open.
+This revision of \href{https://doi.org/10.5281/zenodo.25058848}{version 1}
+adds the final three sections. The results on cyclic cuts were already
+present in version 1. We correct two one-sided bounds by writing the
+positive part explicitly. The new lower constructions impose
+$\mathbb E R_A(d)\le1$ and need not be supported on Sidon sets.
 \tableofcontents
 
 
@@ -70,8 +81,7 @@ Erd\H os Problem 30 asks whether its maximum size $h(N)$ satisfies
 $|h(N)-\sqrt N|=O_\varepsilon(N^\varepsilon)$ for each $\varepsilon>0$.
 Green's Problem 31 discusses improvements to the associated bounds
 \cite{difference-moments:green}. Weighted difference counts underlie the diameter estimates
-of Carter, O'Bryant and Tao \cite{difference-moments:cot} and the
-local deterministic symmetric WT approximation.
+of Carter, O'Bryant and Tao \cite{difference-moments:cot}.
 
 Consider the largest integer $K=H(N)$ for which there exists a probability
 law on $K$-element subsets of $[1,N]$ satisfying
@@ -369,7 +379,7 @@ Then
 \]
 In particular, for fixed $q$ and $0<\delta\le1/4$, if
 $h_m\le N^{3/4-\delta}$ then
-$k-\sqrt N=O_q(N^{1/4-\delta/2})$. For $h_m=O(\sqrt N)$ the
+$(k-\sqrt N)_+=O_q(N^{1/4-\delta/2})$. For $h_m=O(\sqrt N)$ the
 upper error is $O_q(N^{1/8})$, with the constant also depending
 on the implied bound on $h_m/\sqrt N$.
 \end{theorem}
@@ -1436,7 +1446,7 @@ For every $b\in A\setminus D_0$ there is no middle triple from
 $D_0$, since $A$ is integer Sidon. Thus \eqref{singer-windows:eq:middle-mass}
 gives $m_b\ge(1/5-o(1))d$ uniformly. Write
 $\mathcal B=A\setminus D_0$, and $t=N-1-d(d-1)$ for the size of
-the symmetric set $\mathcal H$. Let
+the symmetric set $\mathcal H$. Let $D$ denote the reduction of $D_0$ modulo $N$. Put
 $U=(\mathcal B-D)\cap\mathcal H$ in $\Z/N\Z$.
 Distinct translates $b-D$ intersect in at most one point, so
 $|U|\ge(1/5-o(1))dr-\binom r2$. Also $|U\cap(-U)|\le2r^2$:
@@ -1457,7 +1467,7 @@ nonzero residue occurs exactly once as an ordered difference in $D-D$.
 Then $|D|=k$. Every unit multiple and translate of $D$ has the same
 property. All estimates below apply to each of these images. For $k=q+1$
 with $q$ a prime power, Singer's construction gives such a set
-\cite{cuts:singer-cut}. Write $X_L(t)=|D\cap(t+[0,L-1])|$ for $1\le L\le v$,
+\cite{singer-windows:singer}. Write $X_L(t)=|D\cap(t+[0,L-1])|$ for $1\le L\le v$,
 and $X_0(t)=0$. Unwrap each interval at its left endpoint. Its points
 then form a Sidon set in an interval of $L$ consecutive integers,
 since equality of two positive differences implies equality modulo $v$.
@@ -1522,7 +1532,7 @@ satisfies for all its members and all integers $1\le L\le v/2$
  \tag{1}
 \]
 Uniformly for every $1\le N\le v$ and $t$, one has
-$X_N(t)-\sqrt N\ll_{p,C_p}k^{2/p}$.
+$(X_N(t)-\sqrt N)_+\ll_{p,C_p}k^{2/p}$.
 \end{proposition}
 
 \begin{proof}
@@ -2336,10 +2346,768 @@ $H=\lceil256\sqrt Y/\eta\rceil$ in the preceding proof; a block
 of $j$ marks gives at least $j-61$ patterns. The dyadic exceptional
 count is now $O_\eta(H^{63}/(\sqrt Y\log X))
 =O_\eta(Y^{31}/\log X)$, as asserted.
-\section*{Research disclosure and materials}
-The work was developed with AI assistance in MathLab under the direction
-of Chengyi Fang. Proofs, source and any computational materials used in
-the results are associated with the versioned MathLab release.
+\section{Exact uniqueness at short distances and averaged bounds elsewhere}
+
+Forcing the shortest differences to be unique in every sample still
+permits a quarter-power excess under averaged constraints on the other
+differences. In the next construction the within-block differences are
+also distinct across different blocks, even before unwrapping.
+
+\begin{theorem}\label{thm:short-unique}
+Fix $0\le\theta<1$ and $\epsilon>0$. For every sufficiently large
+prime power $q$ put
+\[
+ L=q^3-1,\quad g=\lfloor\theta q^2\rfloor,\quad
+ N=(q+1)L+qg,\qquad k=q(q+1)-1.
+\]
+There is a law on $k$-subsets of $[0,N-1]$ satisfying
+$\E R_A(d)\le1$ for all positive $d$. Every set in the support
+satisfies simultaneously
+\begin{align*}
+ R_A(d)&\le1 &&(1\le d\le g),\\
+ R_A(d)&\ll_\epsilon 1 &&(1\le d\le N^{3/4-\epsilon}),\\
+ R_A(d)&\ll \log N/\log\log N &&(d\ge1).
+\end{align*}
+The cardinality is
+\[
+         k=\sqrt N+\frac{1-\theta}{2}\,N^{1/4}+O(1).
+\]
+In particular for every fixed $0<\gamma<1$, exact uniqueness all the
+way to $\gamma\sqrt N$ is compatible with a positive quarter-power
+excess under the remaining constraints.
+\end{theorem}
+
+\begin{proof}
+Write $F=\mathbb F_q$, $E=\mathbb F_{q^3}$ and identify $E^\times$
+with $\Z/L\Z$ by a discrete logarithm. In the two-dimensional
+$F$-space $E/F$ choose one representative of each projective point,
+lifted to $\xi_0,\ldots,\xi_q\in E$. Form the $q$-element blocks
+\[
+                D_i=\{\log(\xi_i+t):t\in F\}.
+\]
+Their ordered nonzero internal differences cover the elements outside
+$\log(F^\times)$ exactly once in total. Indeed for $r\in E^\times
+\setminus F^\times$, $X=rY$ on the same affine line requires
+$(r-1)Y\in F^\times$. Thus $Y$ is a scalar multiple of $(r-1)^{-1}$,
+and exactly one scalar makes its class modulo $F$ equal to one of
+the selected representatives. This also makes $X$ belong to that
+same line. A ratio in $F^\times$ other than one is impossible by
+reduction modulo $F$. In particular the cross-differences of two
+specified distinct blocks are all distinct modulo $L$, since a
+repetition would give a common internal difference.
+
+Put $s=L+g$. Independently translate each $D_i$ uniformly modulo $L$,
+take its ordinary representatives and add $is$. Let $B$ be the union
+of these blocks. The within-block contribution to $R_B(d)$ is at
+most one, with expectation at most $(1-d/L)_+$ by the uniform cut.
+No cross-block pair has distance at most $g$. For the remaining
+pairs, independence gives expectation
+\[
+ \frac{q^2}{L^2}\sum_{h=1}^q(q+1-h)(L-|d-hs|)_+ .
+\]
+The tents in the sum without the factors $q+1-h$ add to at most $L$,
+since $s\ge L$. When $d<L$ only the first tent can contribute and
+it is at most $d$. Hence for every positive $d$ the full expectation
+is at most $q^3/L=1+1/L$.
+
+Delete one of the $q(q+1)$ marks uniformly, obtaining $A$. Each pair
+survives with probability $1-2/(q(q+1))$, so for large $q$ we have
+$\E R_A(d)\le1-q^{-2}$ uniformly.
+To use this slack, consider a fixed lag $d$ before deletion. At most
+two index separations $h$ can contribute to cross-block pairs. For
+each $h$, paths of edges $i\longleftrightarrow i+h$ split into two
+matchings, so there are at most four matchings in all. Within each
+matching, each edge contributes zero or one by cross-difference
+uniqueness, and these contributions are independent. Their sum has
+mean at most $2$, and for $d\le N^{3/4-\epsilon}$ it is at most
+$O(q^{-4\epsilon})$ for large $q$ by the first-tent bound.
+
+For a sum of independent indicators of total mean $\mu$, the probability
+of reaching $t\ge1$ is at most $\mu^t/t!$, by counting $t$-subsets.
+For the full range take $t=\lceil20\log q/\log\log q\rceil$, and
+for the shorter range take any fixed integer $t>3/\epsilon$.
+The union bound over the $O(q^4)$ distances and their matchings
+shows that with probability $1-o(q^{-2})$ the stated two multiplicity
+bounds hold, even for $B$. Condition on this event. Dividing the
+unconditional upper bounds for the nonnegative $R_A(d)$ by its
+probability preserves every averaged cap. Uniqueness up to $g$
+holds unconditionally. Finally $N=q^4+(1+\theta)q^3+O(q)$ gives
+the cardinality formula. For the last assertion take $\gamma<\theta<1$.
+\end{proof}
+
+Only crossings between different blocks remain uncontrolled by exact
+uniqueness. The construction does not force them to avoid the distances
+used inside the blocks or those used by other crossings.
+
+
+\section{Averaged constraints close to a perfect difference set}
+
+Here the samples agree with a genuine Sidon set except at a vanishing
+fraction of their marks. In addition, every difference has bounded
+multiplicity in every sample. Both restrictions may be imposed while
+the exponent of the positive excess approaches $1/4$.
+
+\begin{theorem}\label{thm:near-perfect-law}
+Fix $0<\epsilon<19/80$. For every sufficiently large $N$ there is a
+joint law of $A,D\subseteq[0,N-1]$, with $D$ the restriction of
+a translated cyclic perfect difference set to this interval, such that
+\begin{align*}
+ |A|&=k=\sqrt N+\Theta(N^{1/4-\epsilon}),\\
+ \mathbb P(x\in A)&=k/N,\qquad
+ \mathbb P(x,y\in A)\le(k/N)^2\quad(x\ne y),\\
+ \E R_A(d)&\le1\qquad(d>0).
+\end{align*}
+Every sample satisfies
+\[
+ |A\mathbin{\triangle}D|\asymp N^{1/2-\epsilon},
+ \qquad \max_{d>0}R_A(d)\ll_\epsilon1 .
+\]
+Moreover $A\cap D$ is the unique largest integer Sidon subset of $A$
+and
+\begin{equation}\label{eq:near-perfect-collisions}
+       \sum_{d>0}\binom{R_A(d)}2\asymp_\epsilon N^{1-\epsilon}.
+\end{equation}
+Thus even the additional requirement that this collision count be
+$o(N)$ in every sample does not give a fixed saving in the exponent
+from the averaged bounds, when the multiplicity constant may depend
+on the desired saving.
+For $N=q^2+q+1$ with $q$ a prime power the same conclusions hold
+for $0<\epsilon<1/4$, using any perfect difference set of this order.
+\end{theorem}
+
+\begin{proof}
+Put $K=\sqrt N$, $\delta=N^{-\epsilon}$, $T=K^{3/2}$ and $a=1-\delta$.
+Choose a prime $K\le q\le K+2K^{21/40}$ by applying
+\cite[Theorem 1]{difference-moments:bhp} at the upper endpoint. Use a Singer perfect
+difference set $D_0$ of size $n=q+1$ and period $v=q^2+q+1\ge N$.
+In the special case in the last sentence of the theorem simply use
+the given $q,D_0$, with $v=N$. In both cases
+$n=K+o(\delta K)$ and $v-N=o(\delta N)$. Set
+\[
+          k=\lfloor K+c\delta\sqrt K\rfloor,\qquad \rho=k/N
+\]
+for a sufficiently small absolute $c>0$. Partition the $N$ sites
+cyclically into
+$b=\lfloor\sqrt K\rfloor$ consecutive cells with lengths as equal
+as possible, each between $T/2$ and $2T$. Rotate the partition
+uniformly. Independently take a uniform translate $\widetilde D$
+of $D_0$ modulo $v$, and set $D=\widetilde D\cap[0,N-1]$ in
+ordinary representatives.
+Let $P$ be the averaging projection within cells, and $J$ the
+projection onto constant vectors.
+
+\emph{A fractional vector.}
+Each cell of length $l$ contains at most $16l/K$ points of $D$.
+Indeed the nonprincipal Fourier coefficients of $1_{\widetilde D}$
+have modulus $\sqrt q$ by the perfect difference identity.
+Use a majorant given by the convolution of intervals of lengths
+$2l'-1,l'$ divided by $l'$, with plateau on any arc of length
+$1\le l'\le v/3$. Its normalized Fourier coefficients have absolute
+sum at most $\sqrt2$ by Cauchy--Schwarz and Parseval. The count
+is at most $2l'n/v+\sqrt{2q}$. Each cell is a union of at most two
+such arcs, giving the claim since $l\ge T/2$. On the complementary
+arc of length $v-N$ the bound gives $o(\delta K)$ points, since
+$\delta\sqrt K\to\infty$. Thus $m=|D|=K+o(\delta K)$ uniformly.
+Define
+\[
+     t=\delta/64,\qquad
+     p=\rho{\bf 1}+\big(aI-tP-(a-t)J\big)1_D .
+\]
+The sum of its coordinates is $k$, and
+\[
+       p_x=a1_D(x)+u_x,\qquad
+       u_x=\rho-m/N+(\delta+t)m/N-t(P1_D)(x).
+\]
+The arc estimate gives $\delta/(2K)\le u_x\le 2\delta/K$ for large
+$q$. In particular $0\le p_x\le1$, including on $D$.
+
+Conditional on the partition, $1_D$ has mean $(n/v){\bf 1}$ and
+covariance matrix $\sigma^2(I-{\bf 1}{\bf 1}^{\mathsf T}/v)$ with
+$\sigma^2=(n-1)/v$. Indeed each pair of distinct sites
+belongs to a common translate with probability $1/v$. Since the
+linear map defining the centered part of $p$ kills constants, $p$ has
+mean $\rho{\bf 1}$ and covariance matrix
+\[
+       \sigma^2\big(a^2 I-(2at-t^2)P-(a-t)^2J\big).
+\]
+For any $x\ne y$, $\E p_xp_y\le\rho^2-c_1 K^{-3}$ for an absolute
+$c_1>0$. If $y=x+d$ cyclically with $1\le d\le T/4$, the probability
+of crossing a cell boundary is at most $bd/N\le1/4$. On the same cell
+$P_{xy}\ge1/(2T)$. Since $2at-t^2\ge t$ for large $q$, averaging
+over the partition yields
+\begin{equation}\label{eq:local-covariance}
+             \E p_xp_y\le\rho^2-c_2\delta/(K T)
+\end{equation}
+with an absolute $c_2>0$.
+
+\emph{Rounding at fixed cardinality.}
+Round the coordinates of $p$ to indicators of a set $A$. As long
+as possible choose two fractional coordinates both in $D$ or both
+outside $D$. Move them in opposite directions keeping their sum fixed
+until one becomes integral, randomizing between the two endpoints
+to preserve both conditional means. Finish with the remaining pair
+if necessary. The total is an integer throughout, and the number of
+chosen sites outside $D$ differs by less than one from
+$\sum_{x\notin D}p_x$. It is therefore $\asymp\delta K$.
+Moreover for every set of distinct sites $S$,
+\[
+         \mathbb P(S\subseteq A\mid D,P)\le\prod_{x\in S}p_x .
+\]
+At each step the product of the current coordinates in $S$ is
+constant, affine or concave quadratic on the segment of allowed
+moves. Iterating the conditional expectation inequality proves the
+claim, with equality for singletons.
+
+Since $N\rho^2=1+2c\delta/\sqrt K+o(\delta/\sqrt K)$, the estimate
+\eqref{eq:local-covariance} summed over $N-d$ ordinary pairs gives
+$\E R_A(d)\le1-c_3\delta/\sqrt K$ for $1\le d\le T/4$ if $c$ is
+small compared with $c_2$. For $T/4<d<N$ use
+$(N-d)\rho^2\le(1-1/(4\sqrt K))N\rho^2$, giving the same bound
+for a sufficiently small absolute $c_3>0$. This uses
+$\delta\sqrt K\to\infty$.
+
+\emph{Bounding all multiplicities.}
+We do this conditionally on each $D,P$, keeping the marginals exact.
+Repeat the rounding with any vector $p'$ of sum $k$ satisfying
+$\|p'-p\|_\infty\le N^{-3}$. These vectors all lie in $[0,1]^N$
+by the strict bounds on $u_x$. At a fixed ordinary difference $d>0$,
+at most one ordered pair is internal to $D$. The other edges
+$x\longrightarrow x+d$ can be split into two matchings by alternating
+along paths. The sum of $p'_xp'_{x+d}$ on the retained edges is at most
+\[
+           2n(3\delta/K)+N(3\delta/K)^2\ll\delta .
+\]
+For a matching the endpoints of distinct edges are disjoint. Thus
+the rounding inequality and a union bound over $r$-subsets of the
+matching give probability at most $(C\delta)^r/r!$ of at least $r$
+selected edges. Fix $r>4/\epsilon$. Summing over all matchings and
+all $d$ gives probability $o(N^{-3})$ that some multiplicity
+exceeds $1+2r$, uniformly over these $p'$. Condition on the
+complementary event for each vertex $p'$ of the indicated polytope.
+The resulting vector of marginals differs from $p'$ by $o(N^{-3})$
+in supremum norm.
+
+The convex hull of these resulting vectors contains $p$. Indeed,
+on the subspace of vectors of sum zero, scale any nonzero linear
+functional to have dual norm one for the supremum norm. Its maximum
+on the perturbations $p'-p$ at the vertices is $N^{-3}$, so it
+remains positive after the changes. Separation proves the assertion.
+Mix the conditioned laws accordingly. Each pair probability is at
+most $p_xp_y+O(N^{-3})$ by the rounding inequality before conditioning.
+The additional errors $O(N^{-3})$ per pair and $O(N^{-2})$ per lag
+are absorbed by the strict margins already proved. Every rounded
+outcome still has $\asymp\delta K$ marks outside $D$, since even
+the sum of the perturbations there is $O(N^{-2})$ in absolute value.
+
+\emph{Distance to genuine Sidon sets.}
+For each $b'\in A\setminus D$ the estimate below gives
+$\gg n$ ordered triples $x+y=b'+z$ with $x,y,z\in\widetilde D$, and every
+point of $\widetilde D$ occurs in at most four triples for that $b'$.
+Since $|\widetilde D\setminus A|=O(\delta K)=o(K)$, there are still $\gg n$
+such triples in $A\cap D$. Any Sidon subset retaining even one $b'$
+loses $\gg n$ common marks, more than the number of available new
+ones. Hence $A\cap D$ is the unique largest Sidon subset. Each
+surviving triple gives the repeated nonzero difference
+$b'-x=y-z$, with one pair having an outside endpoint. Taking absolute
+values and forgetting order costs at most a constant factor. This
+gives the lower bound in \eqref{eq:near-perfect-collisions}.
+For the upper bound every collision involves one of $O(\delta K^2)$
+pairs using at least one outside mark, and multiplicities are bounded.
+
+To see the deletion estimate, use the unique modular representation
+$b'-x=y-z$ for every $x\in\widetilde D$. Interchange of $x,y$ is a permutation
+of the $n$ triples. Every $z$ occurs at most twice by modular sum
+uniqueness. The empirical measure of $\widetilde D/v$ on $[0,1]$ has interval
+discrepancy $O(\sqrt q\log v/n)=o(1)$ by the same Fourier bound and
+the geometric sum for an interval. If the triples with
+$x+y-z-b'=-v$ have proportion $s$, their normalized sums of $x/v$
+and $y/v$, each divided by $n$, are at least $s^2/2-o(1)$ each.
+For $1-z/v$ the corresponding lower bound is $s^2/4-o(1)$. Indeed
+integrate the lower tail counts $(s-u-o(1))_+$ or
+$(s-2u-o(1))_+$ above levels $u$. Thus $s b'/v\ge5s^2/4-o(1)$,
+so $s\le4b'/(5v)+o(1)$. Reflecting around $1/2$ bounds the proportion
+with $x+y-z-b'=v$ by $4(1-b'/v)/5+o(1)$. The remaining proportion
+is at least $1/5-o(1)$, proving the estimate.
+\end{proof}
+
+The script \texttt{check\_laws.py} checks the line construction of
+Theorem~\ref{thm:short-unique} at four small field sizes. It also
+enumerates the rounding branches and verifies the projected covariance
+identity exactly for the seven-site difference set and its six-site
+cut. These checks concern the finite identities before conditioning.
+
+
+\section{A bound from counts at a fixed grid of sites}
+
+Write $K=\sqrt N$, $A\subseteq[0,N-1]$, $k=|A|$, $\rho=k/N$.
+For an integer $B\ge1$ partition $\Z$ into cells
+$I_j=[jB,(j+1)B-1]$. Define the discrepancy at the left endpoint by
+\[
+ D_j=\#\{a\in A:a<jB\}-\rho\,|[0,N-1]\cap(-\infty,jB)|.
+\]
+The sequence is zero outside a finite range. Translating all cell
+boundaries by the same integer is allowed. The truncated cells at
+the two ends are measured against their actual numbers of sites.
+
+\begin{theorem}\label{thm:grid}
+For every integer Sidon set $A$ and every such grid with $1\le B\le N$,
+\begin{align}
+ (k-K)_+\ll {}&K^{-1/4}\sqrt{B\log(2B)}
+   +\min\left\{\frac K B\sum_j|D_{j+1}-D_j|^2,\
+              \left(\frac B K\sum_j |D_j|^2\right)^{1/3}\right\}.
+ \label{eq:grid}
+\end{align}
+All constants are absolute. In particular for $B\asymp\sqrt N$,
+\begin{itemize}
+ \item if the mean square of the discrepancies over the grid points
+ in $[0,N]$ is bounded, then $k\le\sqrt N+O(N^{1/6})$;
+ \item if $B\mid N$ and every full cell of the aligned partition
+ contains the same number of marks, then
+ $k\le\sqrt N+O(N^{1/8}\sqrt{\log(2N)})$.
+\end{itemize}
+The mean-square assertion also holds for any $B$ with
+$B\log(2B)\ll N^{7/12}$.
+\end{theorem}
+
+For example, with one mark in each of $k$ consecutive cells of length
+$B\asymp k$, the length $kB$ is at least
+$k^2-O(k^{5/4}\sqrt{\log(2k)})$. No restriction on the positions
+inside the cells is imposed. More generally, if $u=k-K>0$ and
+$B\log(2B)\le c_0K^{1/2}u^2$ for a sufficiently small absolute
+$c_0>0$, then every origin for the grid satisfies
+\begin{equation}\label{eq:grid-inverse}
+ \sum_j |D_j|^2\gg (K/B)u^3,\qquad
+ \sum_j |D_{j+1}-D_j|^2\gg (B/K)u.
+\end{equation}
+These tests use only the counts of the cells, including when the
+short differences have few omissions.
+
+In fact \eqref{eq:grid} holds for a probability law on $k$-sets
+satisfying $\mathbb E R_A(d)\le1$ for each positive $d$, with
+expectations on both sums on the right. We prove this extension
+below. In the one-mark-per-cell case we also construct a matching
+lower bound for this relaxation, including the logarithmic factor.
+
+\subsection{Sampled convolutions}
+
+Let $P_L=1_{[0,L-1]}$, $U_L=P_L/L$, and use unnormalized convolution
+on $\Z$. Define $\mu=1_A-\rho P_N$ and let $r\ge1$ be an integer.
+For an offset $a\in\Z$ let
+\[
+   v_j=(\mu*U_B^{*r})(a+jB),\qquad
+   \ell_r(B)=
+   \begin{cases}1+\log B & r=1,\\ 1 & r\ge2.\end{cases}
+\]
+For $r=1$ and $a=B-1$, $Bv_j=D_{j+1}-D_j$.
+For a signed sequence $g$ write $\Delta_s g(x)=g(x+s)-g(x)$.
+
+\begin{theorem}\label{thm:grid-sampled}
+Let $A$ be integer Sidon with $k\ge K$. If $T=MB\le K^{3/2}$,
+where $M$ is a positive integer, then
+\begin{align}
+ k-K\ll{}&
+ \frac{(r+1)T}{K}
+ +\frac{K^2}{T}\left(\frac BT\right)^{2r}\ell_r(B)^2
+ +KB\left\|\Delta_{(r+1)M}(v*U_M^{*(r+1)})\right\|_2^2 .
+ \label{eq:grid-sampled}
+\end{align}
+The implied constant is independent of $r$, $B$, the offset and $M$.
+The last norm is on the index set of cells.
+\end{theorem}
+
+\begin{proof}
+We use $\widehat g(\theta)=\sum_x g(x)\exp(2\pi i\theta x)$
+on $\mathbb R/\mathbb Z$ and integrate with Haar probability.
+
+\emph{A bound at every nonconstant grid frequency.}
+For each $1\le l<B$,
+\begin{equation}\label{eq:modulated-block}
+ \int |\widehat\mu(\theta+l/B)|^2\,|\widehat P_T(\theta)|^2\,d\theta
+ \ll KT .
+\end{equation}
+To see this, put
+$W=\sum_{1\le d<T,\,d\notin A-A}(T-d)$.
+The square norm of $1_A*P_T$ equals $T(k-1)+T^2-2W$ and is at least
+$k^2T^2/(N+T-1)$ by Cauchy--Schwarz. Hence
+$2W\le kT+T^3/N\ll KT$, using $K\le k\le2K$ and $T\le K^{3/2}$.
+Replacing $\mu$ by $1_A$ in \eqref{eq:modulated-block} gives exactly
+\[
+  T(k-1)+|\widehat P_T(l/B)|^2
+     -2\sum_{\substack{1\le d<T\\d\notin A-A}}
+                   (T-d)\cos(2\pi ld/B)\le T(k-1)+2W,
+\]
+since $B\mid T$. For the term $\rho P_N$ the modulated sum over
+each complete $T$-window is zero. There are at most $2T$ incomplete
+windows, contributing at most $2\rho^2T^3\ll KT$. This proves
+\eqref{eq:modulated-block}.
+
+\emph{Recovering low frequencies.}
+On the central interval $J=[-1/(2B),1/(2B))$ consider the function
+$Q(\theta)=\widehat\mu(\theta)\widehat U_T(\theta)^r$. The factorization
+$\widehat U_T(\theta)=\widehat U_B(\theta)\widehat U_M(B\theta)$
+and summation over $B$th roots of unity give the identity
+\[
+ \sum_{l=0}^{B-1} e^{-2\pi i a(\theta+l/B)} Q(\theta+l/B)
+       =B\,\widehat U_M(B\theta)^r\,\widehat v(B\theta).
+\]
+Here the exponential uses the actual sample index $a$.
+For $\theta\in J$ and $1\le l<B$, put $l_*=\min(l,B-l)$. The
+geometric sum formula and $\|\theta+l/B\|_{\mathbb R/\mathbb Z}
+\ge l_* /(2B)$ give
+\[
+ |\widehat U_T(\theta+l/B)|\le \frac{B}{T l_*},\qquad
+ |\widehat P_T(\theta+l/B)|\le|\widehat P_T(\theta)|.
+\]
+The second inequality uses the common numerator and the smallest
+distance to an integer at $l=0$. The first has constant one before
+raising to the $r$th power.
+
+Let $S=(r+1)T$ and $W_T=P_T*U_T^{*r}$. We claim
+\begin{align}
+ \|\Delta_S(\mu*W_T)\|_2^2
+ \ll{}& KT(B/T)^{2r}\ell_r(B)^2
+   +BT^2\|\Delta_{(r+1)M}(v*U_M^{*(r+1)})\|_2^2 .
+ \label{eq:grid-recovery}
+\end{align}
+Indeed split the Parseval integral into $J+l/B$. On all cells with
+$l\ne0$, bound the difference multiplier by two and use the last
+two inequalities with \eqref{eq:modulated-block}. Summing the
+convergent series of $l_*^{-2r}$ gives a total of $O(KT(B/T)^{2r})$.
+On $J$ solve the sampling identity for the $l=0$ term. In the
+weighted $L^2$ norm with multiplier
+$(e^{-2\pi i S\theta}-1)\widehat P_T(\theta)$, the triangle inequality
+bounds the other $B-1$ terms together by
+\[
+ O\left((KT)^{1/2}(B/T)^r\sum_{l=1}^{B-1}l_*^{-r}\right)
+      \ll (KT)^{1/2}(B/T)^r\ell_r(B).
+\]
+For the sampled term use
+$|\widehat P_T(\theta)|\le T|\widehat U_M(B\theta)|$ and change
+variable to $B\theta$. The resulting squared norm is at most the
+second term on the right in \eqref{eq:grid-recovery}, by Parseval
+on the cell indices. This proves the claim.
+
+\emph{Disjoint translates.}
+The nonnegative weight $W_T$ has mass $T$ and support in $[0,S-1]$.
+Set $X=1_A*W_T$. The two windows at displacement $S$ are disjoint.
+Every pair of positions in the weight tests a strictly positive
+difference of $A$, represented at most once. Consequently
+\[
+ \frac{k^2T^2}{N+S}
+ \le\|X\|_2^2=\sum_x X(x)X(x+S)+\tfrac12\|\Delta_S X\|_2^2
+ \le T^2+\tfrac12\|\Delta_S X\|_2^2 .
+\]
+The mean component satisfies
+$\|\Delta_S(\rho P_N*W_T)\|_2^2\le2S\rho^2 T^2$ by Young's
+inequality. Since $(N+S)^{-1}\ge N^{-1}-S/N^2$, we obtain
+\[
+ k-K\ll S/K + (K/T^2)\|\Delta_S(\mu*W_T)\|_2^2.
+\]
+Substitution of \eqref{eq:grid-recovery} proves the result.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:grid}]
+We may assume $k\ge K$. With $r=1$, the final term of
+\eqref{eq:grid-sampled} is at most a constant times
+\[
+ \min\left\{\frac{K}{B}\sum_j|D_{j+1}-D_j|^2,\
+              \frac{K B}{T^2}\sum_j|D_j|^2\right\}.
+\]
+Indeed averaging and translation are contractions, and convolving a
+first difference with $U_M$ telescopes to a difference divided by $M$.
+Put $W_1=K^{-1/4}\sqrt{B\ell_1(B)}$.
+For the first alternative take $T$ to be $KW_1$ rounded up to a
+multiple of $B$. For the second, round up
+$K\max\{W_1,(B\sum |D_j|^2/K)^{1/3}\}$ in the same way.
+If the unrounded value exceeds $K^{3/2}/2$ or $B>K^{3/2}$, the
+corresponding bound follows from $k-K\ll\sqrt K$ by the classical
+short-difference estimate. Otherwise $KW_1\ge B$ and rounding costs
+a factor at most two. Substituting these choices gives \eqref{eq:grid}.
+\end{proof}
+
+\begin{corollary}\label{cor:grid-moments}
+Let $N=nB$, let $A$ be an integer Sidon set in $[0,N-1]$, and suppose $A$ has the same power sums of the relative
+coordinates through degree $r-1$ in all $n$ cells. That is,
+\[
+       \sum_{a\in A\cap I_j}(a-jB)^l
+   \quad\text{is independent of }j=0,\dots,n-1
+   \quad(0\le l<r),
+\]
+where the zeroth power counts marks. For $r\ge2$ one has
+\[
+ (k-K)_+\ll (r+1)K^{1/(2r+2)}(B/K)^{r/(r+1)} .
+\]
+In particular, if $B\asymp K$ and the counts and relative first
+moments are equal, the upper error is $O(N^{1/12})$.
+\end{corollary}
+
+\begin{proof}
+Assume $k\ge K$. Take $a=B-1$ as the sampling offset. Within each cell of relative
+coordinates $0\le i<B$, the value
+$U_B^{*r}(jB+B-1-i)$ is a polynomial in $i$ of degree at most $r-1$.
+Indeed the coefficient formula for $(1+z+\cdots+z^{B-1})^r$ at
+$m=jB+B-1-i\ge0$ is
+\[
+ \sum_{0\le h\le \min(j,r)}(-1)^h\binom rh
+                          \binom{m-hB+r-1}{r-1}.
+\]
+For $j<0$ the value is zero. At any sample whose contributing cells
+are all inside the interval, the assumed moments let us replace each
+cell by a copy of the first one. The resulting periodic convolution
+is zero because the signed mass per cell is zero and one convolution
+by $U_B$ annihilates that periodic sequence. There are at most $2r$
+boundary samples touching both the interval and its exterior. Each
+is $O(\rho)$: a length-$B$ window meets at most two cells with $\rho B$
+marks each, and further averages preserve the bound. Thus the sample
+term in \eqref{eq:grid-sampled} is $O(rB/K)$.
+
+Take $T$ to be $(K^3 B^{2r})^{1/(2r+2)}$ rounded up to a multiple of
+$B$. For $B\le K^{3/2}$ the unrounded value is at least $B$.
+When rounding would exceed $K^{3/2}$, or $B>K^{3/2}$, the classical
+bound again suffices. Otherwise \eqref{eq:grid-sampled} gives the
+claim. The moment hypotheses are sufficient conditions. In particular
+the corollary does not assert existence of rulers matching arbitrarily
+many moments.
+\end{proof}
+
+\subsection{The exponent for averaged differences with one mark per cell}
+
+To extend the upper bound to laws of fixed cardinality, replace each
+missing-lag indicator in the proof of \eqref{eq:modulated-block} by
+$1-\mathbb E R_A(d)\ge0$, and take expectations of the norm squares.
+The sampling step is deterministic once a realization is given, and
+the same bounds on integrals hold in expectation by Cauchy--Schwarz,
+or by using the product of the probability space and the frequency
+interval for the $L^2$ estimates. For the disjoint windows the needed
+bound is $\mathbb E\sum_x X(x)X(x+S)\le T^2$, directly from the
+averaged hypothesis. This proves \eqref{eq:grid-sampled} with an
+expected squared norm. Optimize with the expected sums in
+\eqref{eq:grid} as in the deterministic proof.
+
+\begin{theorem}\label{thm:grid-relaxation}
+Let $G(B)$ denote the largest $k$ for which there is a law with one
+mark per cell in $k$ consecutive cells of length $B$ and
+$\mathbb E R_A(d)\le1$ for every positive $d$. Then
+\[
+              G(B)=B+\Theta\big(B^{1/4}\sqrt{\log B}\big).
+\]
+The lower bound holds with uniform single-site marginals. Thus on
+this class the averaged constraint permits a positive excess of
+order $N^{1/8}\sqrt{\log N}$, matching \eqref{eq:grid}.
+\end{theorem}
+
+\begin{proof}
+For $k\ge B$ the classical averaged estimate gives $k\asymp B$,
+so the upper bound follows from \eqref{eq:grid} with $N=kB$ and
+$D_j=0$. For the lower bound let
+\[
+ g=\lfloor c B^{1/4}\sqrt{\log B}\rfloor,\qquad k=B+g,\qquad
+ L=\lfloor g^{1/8}\rfloor,\qquad a=1/4,
+\]
+where $c>0$ will be fixed sufficiently small. Throughout the proof
+$B$ is sufficiently large. A mark in cell $i$ has the form $iB+x_i$
+with offset $0\le x_i<B$. Independent uniform offsets give the mean
+count at distance $d$, with $z=d/B$, of
+\[
+ R_0(d)=
+ \begin{cases}
+  (k-1)z/B,&0<z<1,\\
+  (k-z)/B,&1\le z<k.
+ \end{cases}
+\]
+We will reduce the count by at least $(g-z)_+/B$ for $1\le z<k$.
+
+\emph{A pair law with uniform circular differences.}
+Take the two real functions
+\[
+ H(t)=2\sum_{n=1}^{L-1}(1-n/L)\cos(2\pi nt),\qquad
+ f(t)=2\sum_{n=1}^{L-1}(1-n/L)\sin(2\pi nt).
+\]
+They have mean zero, $H\ge-1$ by the Fej\'er kernel identity, and
+$|f|\le L$. Their circular autocorrelations are both
+$P(t)=2\sum_{n=1}^{L-1}(1-n/L)^2\cos(2\pi nt)$, also when averaging
+on any equally spaced grid of more than $2L$ sites. Define the
+signed array
+\[
+ C(i,j)=B^{-2}\big(f(i/B)f(j/B)-P((j-i)/B)\big),\qquad 0\le i,j<B,
+\]
+extended by zero elsewhere. Its row sums, column sums and sums on
+every folded diagonal $j-i\equiv t\pmod B$ vanish.
+
+For any group of at most $g$ cells, choose a common uniform sign
+$\sigma\in\{-1,1\}$ and independently assign distinct labels $s$ from
+$0,\dots,g-1$ uniformly without replacement. Conditional on the sign
+and labels, choose offsets independently with mass at $i$ given by
+\[
+ \frac1B\left(1+\frac{a\sigma}{\sqrt g}f(i/B)
+        +a\sqrt{1-1/g}\ H(i/B+s/g)\right).
+\]
+The mass is nonnegative and sums to one. Single offsets are uniform
+after averaging. Two different cells in the group have joint mass
+$B^{-2}+(a^2/g)C(i,j)$: the sign gives the product of the sine sums,
+and the average of the two shifted cosine sums over distinct labels
+is $-P((j-i)/B)/(g-1)$.
+
+\emph{Passing from diagonal sums to second differences.}
+For any array $F$ put
+\[
+ \partial F(i,j)=F(i+1,j+1)-F(i+1,j)-F(i,j+1)+F(i,j).
+\]
+If $w(t)=\sum_i F(i,i+t)$ and $D^2 w(t)=w(t+1)-2w(t)+w(t-1)$,
+then $\sum_i\partial F(i,i+t)=-D^2w(t)$. Take here
+$F(i,j)=\sum_{x<i,\,y<j} C(x,y)$, so $\partial F=C$ and $F$ vanishes
+outside $0<i,j<B$. Folding the identity modulo $B$ shows that the
+periodization of $w$ has zero second difference and is therefore
+constant. This constant is $w(0)$ since $w(t)=0$ for $|t|\ge B-1$.
+
+We claim that $\lambda=w(0)/B\asymp\log^2 L$. Indeed,
+\[
+ F(i,i)=\left(B^{-1}\sum_{x=0}^{i-1}f(x/B)\right)^2
+          -B^{-2}\sum_{x,y=0}^{i-1}P((y-x)/B).
+\]
+The absolute value of the second term is $O(\sum_{n\ge1}n^{-2})$
+uniformly in $0\le i<B$, by the geometric sum bound on each frequency.
+The partial sum in parentheses is $O(\log L)$ by the same bound,
+and its mean over $i=0,\dots,B-1$ equals
+\[
+ \frac1B\sum_{n=1}^{L-1}(1-n/L)\cot(\pi n/B)\asymp\log L,
+\]
+by summing $x\exp(2\pi i nx/B)$ over a period. Jensen's inequality proves
+the claim. Put $\psi(t)=w(t)/(B\lambda)$. The resulting partition
+of unity and difference bounds are
+\begin{align}
+ &\sum_{h\in\Z}\psi(t-hB)=1,\quad
+   |\psi(t)|\ll1,\quad |\psi(t+1)-\psi(t)|\ll L^2/B,\label{eq:grid-psi}\\
+ &|D^2\psi(t)|\ll
+       \frac{L^2}{B^2\lambda}\,(1-|t|/B)_+ .\label{eq:grid-psi-edge}
+\end{align}
+For the supremum, $|F(i,j)|\ll\log^2 L$ follows by bounding the two
+partial sums separately. For the second difference sum at most
+$(B-|t|)_+$ terms $C(i,i+t)$, each $O(L^2/B^2)$, and divide by
+$B\lambda$. Summing this bound from the edge gives the first
+difference estimate.
+
+\emph{The first half of the mixture.}
+Take three independent partitions of the whole cell index line into
+intervals of $g$ cells, each with a uniform random origin modulo $g$.
+Use the intersections of the three partitions, restricted to the $k$
+cells, as independent groups for the sign and label construction.
+Two cells at distance $h$ lie together with probability $(1-h/g)_+^3$.
+Use this law with probability $1/2$. Relative to the independent law,
+its contribution including the mixture weight to the pair expectation
+at $d$ is
+\[
+              -B D^2\Phi_0(d),\qquad
+ \Phi_0(d)=\sum_{h=1}^{g} W(h)\psi(d-hB),
+ \quad W(z)=\frac{a^2\lambda}{2g}(k-z)(1-z/g)_+^3.
+\]
+Indeed the diagonal offset is $t=d-hB$ and the $k-h$ pairs of cells
+at index distance $h$ each supply the indicated multiple of $C$.
+With $c$ sufficiently small, for every $0\le z\le g$,
+\[
+ W''(z)\ge \frac{3a^2\lambda B}{g^4}(g-z)\ge g-z,
+\]
+using $\lambda\gg\log^2 L$ and $g^4\le c^4B\log^2 B$.
+For $z\ge g$ the second derivative vanishes. The estimates
+$|W^{(s)}(z)|\ll_c g^{3-s}$ hold for $s=0,1,2$ on $[-3,g+3]$.
+
+\emph{Correcting the interpolation.}
+The following small residual is defined on the integer distance grid:
+\[
+ E(d)=W(d/B)-\sum_{h\in\Z}W(h)\psi(d-hB)
+     =\sum_{h\in\Z}(W(d/B)-W(h))\psi(d-hB).
+\]
+For $0\le d/B\le g+1$ its differences of orders $s=0,1,2$ are
+$O_c(g^2 L^2 B^{-s})$. In the last expression only a bounded number
+of indices occur within one step. There $|d/B-h|\le1+1/B$,
+so the undifferenced factor is $O_c(g^2)$ by the mean value theorem,
+and its first two differences are $O_c(g^2/B)$ and $O_c(g/B^2)$.
+The product rule with \eqref{eq:grid-psi}--\eqref{eq:grid-psi-edge}
+gives the bounds.
+
+Choose a nonnegative $C^2$ function $\theta$ supported on
+$[-3/4,3/4]$ with $\sum_{h\in\Z}\theta(z-h)=1$, for instance by
+dividing $(1-16z^2/9)_+^3$ by the sum of its integer translates.
+Put $m=\lfloor B/8\rfloor$ and set
+\[
+ \phi(s)=
+ \begin{cases}
+  (B/m)(1+\cos(2\pi B(s-1/2)/m)),& |s-1/2|\le m/(2B),\\
+  0,&\text{otherwise}.
+ \end{cases}
+\]
+Its derivative is uniformly Lipschitz. For every real $u$,
+$\sum_{i\in\Z}\phi((i+u)/B)=B$, by summing the cosine over $m$
+consecutive sites. For $1\le h\le g$ form the arrays
+\[
+ F_h(i,j)=\frac{1}{k-h}\,
+  \phi\!\left(\frac{i+j}{2B}\right)
+  \theta\!\left(\frac{j-i}{B}\right)E(hB+j-i),\qquad C_h=\partial F_h.
+\]
+The support of $F_h$ lies strictly within $0<i,j<B$: both scaled
+coordinates lie within $1/16+3/8$ of $1/2$. Thus the row and column
+sums of $C_h$ are zero. The difference estimates for $E$ and the
+bounded derivatives of the other factors give
+\[
+ |C_h(i,j)|\ll_c\frac{g^2 L^2}{B^2(k-h)},\qquad
+             4g\max_{i,j,h}|C_h(i,j)|=o(B^{-2}),
+\]
+since $g^3 L^2/B=o(1)$. Hence $B^{-2}+4g C_h(i,j)$ is a joint
+probability mass function with uniform marginals.
+
+In the second half of the mixture choose $h$ uniformly from
+$1,\dots,g$. Edges joining cells at distance $h$ form disjoint paths.
+On each path choose one of the two alternating matchings by a fair
+coin. For each chosen edge independently draw its offsets in order
+from the last joint law, leaving unmatched cells independent uniform.
+A particular edge is selected with probability $1/(4g)$ including
+the mixture weight, and all nonpaired offsets are pairwise independent
+conditional on the matching. Its resulting contribution to the joint
+mass correction is exactly $C_h$. By the diagonal sum of $F_h$,
+the entire expected count is therefore
+\[
+ \mathbb E R_A(d)=R_0(d)-B D^2\Phi(d),\qquad
+ \Phi(d)=\Phi_0(d)+E(d)\sum_{h=1}^{g}\theta(d/B-h).
+\]
+
+\emph{Checking all positive lags.}
+For $d/B\ge3/4$ one has
+$\Phi(d)=W(d/B)-W(0)\psi(d)$. Indeed $E$ vanishes for $d/B\ge g$
+and only the index $h=0$ can be missing on the left in the full
+interpolation. For $z=d/B\ge 3/4+1/B$,
+\[
+  B D^2[W(d/B)]\ge(g-z)_+/B,
+\]
+by integrating $W''(z+t)\ge(g-z-t)_+$ against
+$(1/B-|t|)_+$ and using convexity. The omitted index produces by
+\eqref{eq:grid-psi-edge} an error of size at most
+\[
+         O\big((L^2/g)(1-z)_+\big)=o(1)(1-z)_+ .
+\]
+For $1\le z<k$ the error vanishes and $R_0(d)=(k-z)/B$. For
+$3/4+1/B\le z<1$ the baseline is smaller than $(k-z)/B$ by
+exactly $k(1-z)/B$, absorbing the error. For $0<z<3/4+1/B$,
+$R_0(d)\le3/4+o(1)$ and $B|D^2\Phi(d)|=o(1)$. Indeed the
+interpolated part is $O(L^2/g)$ after taking $B D^2$, by
+\eqref{eq:grid-psi-edge}, and the residual part is
+$O_c(g^2 L^2/B)$ by the difference estimates above.
+Distances at least $N$ are absent. This proves the caps, and
+$k-\sqrt{kB}=g/(1+\sqrt{B/k})$ gives the stated excess.
+\end{proof}
+
+The accompanying \texttt{check\_grid.py} checks the sampling formula
+and computes the pair laws and lag counts for finite examples with
+$k=B+1$ and an independently chosen group length. These examples
+test the identities. The asymptotic choice of $g$ is justified above.
+
+
+The grid script uses floating-point arithmetic for illustrative tests only.
+
+\paragraph{Authorship and review.}
+Chengyi Fang directed the MathLab project. AI systems developed the arguments,
+software and text and performed internal adversarial reviews.
+The sponsor has not independently verified the proofs. This preprint has
+not undergone external peer review.
 
 \begingroup\small\begin{thebibliography}{99}
 \bibitem{problem} T. F. Bloom (ed.), \emph{Erd\H{o}s Problem \#30}.
@@ -2381,10 +3149,6 @@ November 2026.
 D. Altman and Z. Chase, \emph{On the smallest gap in a sequence with
 Poisson pair correlations}, Combin. Probab. Comput. 34 (2025), 283--297.
 \href{https://doi.org/10.1017/S0963548324000361}{doi:10.1017/S0963548324000361}.
-\bibitem{cuts:singer-cut}
-J. Singer, \emph{A theorem in finite projective geometry and some applications
-to number theory}, Trans. Amer. Math. Soc. 43 (1938), 377--385.
-\href{https://doi.org/10.1090/S0002-9947-1938-1501951-4}{doi:10.1090/S0002-9947-1938-1501951-4}.
 \bibitem{cuts:cil}
 J. Cilleruelo, \emph{Gaps in dense Sidon sets}, Integers 0 (2000), A11.
 \href{https://matematicas.uam.es/~franciscojavier.cilleruelo/Papers/gap.pdf}{Author's manuscript}.
