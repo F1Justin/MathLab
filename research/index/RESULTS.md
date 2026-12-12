@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 923 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 925 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7829,3 +7829,21 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 把所需相邻差展开到短列数 S 的二项式基，利用两侧余量与相邻二项式的精确比值控制唯一可能的负项。
 
 [原文](../phase-eleven/full-height-columns/schubert/two-row-binomial-order.md)
+
+## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-TWO-ROW-ALL-RANKS
+
+单位权 Schubert 旧板秩 s≥3，列高任取 s−2 与 s−1。任意部分满高列延长一格后，旧行严格交错新行，行差严格交错旧行。
+
+把中间行剥离项和双强制项转入相邻阶 Laguerre 符号。用同一个多项式的导数与宽度递推表示以及有符号权的严格比值顺序先后比较两侧，再用对角乘子与第二行重加权传回。
+
+[原文](../phase-eleven/full-height-columns/schubert/two-row-all-ranks.md)
+
+### ML-SCHUBERT-THREE-TOP-HEIGHTS-ALL-RANKS
+
+对任意秩 r≥4，单位权 Schubert 板的各列高度任取 r−3、r−2、r−1，列数不限，其 Z 多项式有 r 个简单负根。
+
+把三种列高依次视为矩形上不延长、只延长一次与连续延长两次的列，应用两行全秩严格交错。
+
+[原文](../phase-eleven/full-height-columns/schubert/two-row-all-ranks.md)
