@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 866 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 872 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7363,3 +7363,13 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 首带的对数导数保证比值方向。相同行长极限用一阶差分，在长度二、形状零的角点给出严格单侧界。
 
 [原文](../phase-eleven/partition-zeros/ordered/gamma-finite-delay.md) · [核验](../phase-eleven/partition-zeros/verification/windows.log)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-ALL-RANK-RECTANGLE-INTERLACING
+
+任意秩、任意宽度的矩形 Schubert 板把全部列延长一行时，旧行严格交错新行，行差严格交错旧行。允许任意 [0,1] 独立列权及更一般的移位二项式非负组合。
+
+证明旧行和行差的 Jacobi 降阶具有完全相同的权变换，用正特征向量将目标权提升至任意大秩，再保持严格交错逐级下降。
+
+[原文](../phase-eleven/full-height-columns/schubert/all-ranks-rectangle-interlacing.md)

@@ -255,7 +255,8 @@
     "research/phase-eleven/full-height-columns/schubert/half-row-extension.md": "33b07a8eec82170e531a52d86b0838764dd57e190425b2f56f725ce72bcc181a",
     "research/phase-eleven/full-height-columns/../../phase-ten/schubert/positive-density-full-columns.md": "d9f943151caa5ff98e0472fe5e8c473343feb40079d3f43b191311a71d1a3626",
     "research/phase-eleven/full-height-columns/schubert/unbounded-selection-interlacing.md": "1598590f2f4540c58b710c6b27b8304c262a66edaa1612051b6d6cc98de95739",
-    "research/phase-eleven/full-height-columns/../../phase-ten/schubert/many-flags.md": "afc5cf417a6be5d69576ec2b74e25dd2dc8ae9c74961f5d04010de897d75c99c"
+    "research/phase-eleven/full-height-columns/../../phase-ten/schubert/many-flags.md": "afc5cf417a6be5d69576ec2b74e25dd2dc8ae9c74961f5d04010de897d75c99c",
+    "research/phase-eleven/full-height-columns/schubert/eventual-uniform-row-interlacing.md": "7c5bebb0d90b965d2023c51644f37ea21412a1391bdfb2f07c5368acfa4315ca"
   },
   "subsequent_scope": [
     {
@@ -426,6 +427,11 @@
       "base_commit": "c08ec3ac5c086ade1af29e85fabf14a1fea0afd7",
       "decision": "充分大秩的满高旧板全部列数、权与延长方式下严格交错。",
       "proof_status": "二阶 Jacobi 展开、Bessel 节点、负导数和双支点极值归约，两个独立审读均未发现未补缺口。无显式起始秩。"
+    },
+    {
+      "base_commit": "87d049bfe842e686dff98be31d4e2956c14f2a46",
+      "decision": "矩形到同宽矩形的全秩交错已闭合，独立列权在单位区间内也成立。",
+      "proof_status": "Jacobi 同步降阶与移位二项式特征向量提升，利用最终统一定理消去未知起始秩。"
     }
   ]
 }
