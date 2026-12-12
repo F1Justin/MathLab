@@ -1,0 +1,9 @@
+kanako_before {"available": 12589318144, "swap_free": 81809408, "memory_stall_10s": 0.0, "disk_free": 3076580966400}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+44bcab3c124cf708ad71504db3dda90ca28ffd5dc6b2bcdbe3b1c56f5b592ec2  check_forced_prefix.py
+3e65e90ae8409bb0cc1485b425540d426c98ce13000256ea470f876b4a8363ac  check_all_rank_rows.py
+24a70f0c67e379fc9f2b5231cbe57ce0766d0e2f5b8e5ad0e7855b6bed984637  check_one_column_common.py
+Ranks 3..40: all heights and short Fourier expansions, midpoint formulas, five descent parameters and boundary interlacings checked.
+checked_exit=0
+peak_bytes 17981440

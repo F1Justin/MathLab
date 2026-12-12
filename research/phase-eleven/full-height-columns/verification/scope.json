@@ -273,9 +273,12 @@
     "research/phase-eleven/full-height-columns/schubert/forced-prefix-convolution.md": "940ebcfeaa58ca6c8eb1da5a3888ffb794ba848c70a1760829740ba11dec8e8e",
     "research/phase-eleven/full-height-columns/schubert/check_forced_prefix.py": "44bcab3c124cf708ad71504db3dda90ca28ffd5dc6b2bcdbe3b1c56f5b592ec2",
     "research/phase-eleven/full-height-columns/verification/forced-prefix-kanako.log": "4259a9690e0480bf847685b38852d54c6c7646a9346ac160fe33ab202f803d6b",
-    "research/phase-eleven/full-height-columns/schubert/sharp-common-descent.md": "bb024eb82c9d67aa34951992be4f0226b4d72327d2a5c99ef2ae5f8b5f517674",
+    "research/phase-eleven/full-height-columns/schubert/sharp-common-descent.md": "0dd0eae56156bff5cf4a5441b24e62b683af2f3e0b8fddeceab1d74a083c2ee1",
     "research/phase-eleven/full-height-columns/schubert/check_sharp_descent.py": "4d90bc86edd5b596e546291810abba3bc8dfa867a4cd2961a61f4e87a4e0b1cc",
-    "research/phase-eleven/full-height-columns/verification/sharp-descent-kanako.log": "67644a40c0d793940ab9a91a1a88193cf1367d1c2b28f5a6283ee9c4172aa859"
+    "research/phase-eleven/full-height-columns/verification/sharp-descent-kanako.log": "67644a40c0d793940ab9a91a1a88193cf1367d1c2b28f5a6283ee9c4172aa859",
+    "research/phase-eleven/full-height-columns/schubert/one-column-common-interlacing.md": "bbfe71f15f30d00044f435f19448d862461b226cbc51d9e73904b86b3569ef78",
+    "research/phase-eleven/full-height-columns/schubert/check_one_column_common.py": "24a70f0c67e379fc9f2b5231cbe57ce0766d0e2f5b8e5ad0e7855b6bed984637",
+    "research/phase-eleven/full-height-columns/verification/one-column-common-kanako.log": "0cd713a7ecfe5d7bda00774c3f7d8ec83a4709552aed3e008cb030c239412086"
   },
   "subsequent_scope": [
     {
@@ -511,6 +514,11 @@
       "base_commit": "9ce968c7c92fcad26d83cf4105118ba8b48f2528",
       "decision": "全秩锐界。参数取等仍严格交错，越界时最大根在大权重下发生逆序。",
       "proof_status": "由奇偶配对留数重算根上余量并核对中心根，Kanako 在秩 3 至 20 对两种参数族验证删横步恒等式、端点根序及行差。"
+    },
+    {
+      "base_commit": "25b6ad89d7c60bec072796126d62d45dd68e54ae",
+      "decision": "全秩解析证明。各类选列集共享低一秩空板，另有连续参数的相邻行阈值。",
+      "proof_status": "以正频率二阶项和常数项的单调性处理短段，完整卷积减反射短段处理长段。Kanako 按全部高度复核到秩 40。"
     }
   ]
 }

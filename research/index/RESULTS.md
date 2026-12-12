@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 989 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 991 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8417,3 +8417,21 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 首返卷积分解与满高删横步公式各自给出标量倍数，再用公共交错的尖锐降阶不等式。
 
 [原文](../phase-eleven/full-height-columns/schubert/sharp-common-descent.md)
+
+## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-ONE-COLUMN-LOWER-EMPTY-COMMON
+
+对每个高度，单列剥离项严格交错低一秩空板。单列各行权可任意非负不增，亦可与强制前缀和最高三种列高的选列集独立混合。
+
+分别控制 Laurent 展开的两个低频系数和全部高频。由奇数秩中点公式同时得到上界和下界。
+
+[原文](../phase-eleven/full-height-columns/schubert/one-column-common-interlacing.md)
+
+### ML-SCHUBERT-ONE-COLUMN-BETA-RATIO-DESCENT
+
+−1≤s≤1，秩 n≥3，单列行权 w₁=1，w_{j+1}/w_j=(j+s)/(j+1)，零权后继续取零。旧行统一放大保持全射线交错的精确非负范围为 [0,(n+s)/(n−2)]。
+
+删横步后各行的同一权重序列整体乘以 n+s，适用公共交错降阶锐界。
+
+[原文](../phase-eleven/full-height-columns/schubert/one-column-common-interlacing.md)
