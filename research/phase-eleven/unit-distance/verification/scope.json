@@ -445,7 +445,8 @@
     "research/phase-eleven/unit-distance/verify-diameter-table-142.py": "486117e6e1e3baa0c1bd80d87d68990467b85fdd6bdcadac5b72b8380b8631eb",
     "research/phase-eleven/unit-distance/diameter-table-142-colours.txt": "1355a9342bd44e2280f876af5a9351a6c3b8fe46891575d798cd77aabfc2c248",
     "research/phase-eleven/unit-distance/verification/diameter-all-pairs.log": "82ccd3756105e9ac03b4a7843b2735ede0a4d7414aff0e809ca5f8db33652059",
-    "research/phase-eleven/unit-distance/real-distance-odd-segments.md": "e17bc4599dacd02d43c700dcc792d7d1f313c9caba0f7b10c26f32f226328821"
+    "research/phase-eleven/unit-distance/real-distance-odd-segments.md": "e17bc4599dacd02d43c700dcc792d7d1f313c9caba0f7b10c26f32f226328821",
+    "research/phase-eleven/unit-distance/prime-power-shortest-segments.md": "384bcd7a82c503de9b5451d901dddf91b12931838419d0c9ef40c28b3b0c7148"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1318,6 +1319,11 @@
       "base_commit": "624b4bc98cb24994650b698ab9eca891a0f46552",
       "decision": "将既约平方距离的奇数段条件推广到整个实参数范围，并解出所有有理转角。",
       "proof_status": "解析证明。核对环中的逆元、偶次旋转的平移、分圆共轭和两种奇圈上的等权刚性。"
+    },
+    {
+      "base_commit": "6d640fd5ef3df331f7b12dd55c319135e8de54e7",
+      "decision": "判定两种转角阶下的全局最短奇数段表，给出三幂例外的构造。",
+      "proof_status": "解析证明。核对方向跨度、分圆系数、自相关的能量约束和奇偶符号。"
     }
   ]
 }

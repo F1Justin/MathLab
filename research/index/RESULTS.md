@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 965 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 966 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8207,3 +8207,13 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 奇圈的三染经循环平移得到平均值及等号限制，方向指数跨度与素阶最小多项式排除短表。
 
 [原文](../phase-eleven/unit-distance/real-distance-odd-segments.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-ODD-SEGMENT-PRIME-POWER-SHORTEST
+
+对转角阶为 q 或 2q、q=p^a 为奇素数幂者，最短奇数段表的长度在 h=6 时为 1，在 h=2·3^a、a≥2 时为 2q/3+1，其余为 q。
+
+自相关系数经分圆多项式归并只能有极小的平方和。分类排除更短表，以三个幂的位移路径达到例外界。
+
+[原文](../phase-eleven/unit-distance/prime-power-shortest-segments.md)

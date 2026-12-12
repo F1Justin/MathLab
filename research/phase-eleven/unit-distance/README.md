@@ -225,3 +225,5 @@
 [98 点图上全部 142 对距离二点](diameter-all-pairs-minimax.md)的赋权极值仍为 $66/133$。唯一最优配置恰把新增九对全赋零权，其余各取 $1/133$。[完整复算](verification/diameter-all-pairs.log)
 
 [任意实长度的判据与有理角锐界](real-distance-odd-segments.md)以两个范数条件分类奇数段表。所有超越距离均不可行。转角阶为 $h$ 时，恰在 $4\nmid h$ 时可行，除单位段外有唯一最优等权的奇圈构造。
+
+[奇素数幂转角的最短表](prime-power-shortest-segments.md)　设转角阶 $h$ 为奇素数幂 $q$ 或其两倍。除 $h=6$ 与 $h=2\cdot3^a$ 外，最短为 $q$ 项。后者在 $a\ge2$ 时恰为 $2q/3+1$ 项，阶 18 可由九项缩至七项。
