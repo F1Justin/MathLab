@@ -5,13 +5,15 @@
 | 新结果 | 证据 |
 | --- | --- |
 | 存在绝对行号 \(N\)，所有 \(n\ge N\)、所有阈值、所有 \(0<\kappa\le1\) 全行距严格交错。另有与阈值无关的 \(\epsilon>0\)，使 \(0<\kappa\le\epsilon\) 的全部行成功。单位形状猜想约化到有限行，尚无可执行的行号上界。 | [有限约化](ordered/finite-reduction.md) · [固定阈值](ordered/fixed-shapes.md) · [有理界](ordered/check_fixed.py) · [回执](verification/fixed.log) |
-| 存在绝对阈值 \(J\)，对所有 \(j\ge J\)、所有 \(0<\kappa\le1\) 和所有行，零点均简单负实，所有行距 \(1,\ldots,j\) 严格交错。有序点另有显式充分界。 | [主定理](ordered/large-cutoffs.md) · [常数](ordered/check_windows.py) · [回执](verification/windows.log) |
+| 有序点 \(j\ge10^8\)，整个 \(0<\kappa\le1\) 区间 \(j\ge10^{100}\)，全部行有简单负根，行距 \(1,\ldots,j\) 严格交错。实递推只需跟踪同号段上的延迟和。 | [有序点](ordered/ordered-direct.md) · [单位区间](ordered/gamma-direct.md) · [有理界](ordered/check_direct.py) · [回执](verification/direct.log) |
 | 阈值 \(j=2\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2 严格交错。 | [证明](ordered/two.md) · [精确复算](ordered/check_two.py) · [回执](verification/two.log) |
 | 阈值 \(j=3\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2、3 严格交错。40 行起允许指数与尾部尺度在单位区间内独立变化。 | [相邻行](ordered/three.md) · [全行距](ordered/three-window.md) · [结式](ordered/check_three.py) · [常数](ordered/check_three_bounds.py) · [结式回执](verification/three-window.log) · [常数回执](verification/three-bounds.log) |
 | \(\rho=\log(1+\kappa)\sim c\sqrt j\) 时，全相位实际非实根比例有有限和公式，实轴限制的支撑至多分两段。跨过边界，非实比例按平方根增长。 | [定理](ordered/phase-mass.md) · [区间复算](ordered/check_phase_mass.py) · [回执](verification/phase-mass.log) |
 | \(\sqrt j=o(\rho),\ \rho=o(j)\)时，实根比例仅在奇分母有理相位附近保留。完整复零点分布分解为射线和面积两部分。两项相图均先取行极限。 | [定理与证明](ordered/fast-shape.md) |
 | 普通划分的第一弧最大点在每个圆周、每个正倾斜量下独占上半圆最大值，当且仅当 \(2\le j\le8\)。每个 \(j\ge9\) 都有显式失效弧和至少两次并列。 | [证明](ordinary/circle-split.md) · [有理界](ordinary/check_circle_split.py) · [回执](verification/circle.log) |
 | 大块终点的多元细化恰在 \(n<2j\) 时实稳定。有序点上，间距 \(j\) 的每对可行终点都严格正相关。内部极限的该相关性有唯一形状分界。 | [证明](ordered/endpoint-correlation.md) · [独立复算](ordered/check_endpoint_correlation.py) · [回执](verification/endpoint.log) |
+
+[早期大阈值证明](ordered/large-cutoffs.md)将实递推、复积分与有界比例极限拼合，附[常数复算](ordered/check_windows.py)与[回执](verification/windows.log)。上表的实递推给出较小的显式充分界。余下阈值所需的统一行号 \(N\) 仍未显式化。
 
 ## 起点与边界
 

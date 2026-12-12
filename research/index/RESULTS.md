@@ -7531,3 +7531,19 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 用奇数步导数对的 Bézout 矩阵统一推出后两步实根性，整数插值后对正半轴两个区间验证行列式严格为正。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-bezout-certificate.md)
+
+### ML-GAMMA-ORDERED-REAL-RECURRENCE
+
+对 \(j\ge10^8\)，指数为 1、任意 \(0\le\lambda\le1\) 的规范化行在所有行号均简单负实且与后 \(1,\ldots,j\) 行严格交错，含有序点。
+
+延迟和在同号段上单调下降。按固定比例分块，用未消耗的质量排除首次过快的下降。
+
+[原文](../phase-eleven/partition-zeros/ordered/ordered-direct.md) · [核验](../phase-eleven/partition-zeros/verification/direct.log)
+
+### ML-GAMMA-UNIT-REAL-RECURRENCE
+
+对 \(j\ge10^{100}\)，任意 \(0<a\le1,\ 0\le\lambda\le a\)，双参数行在所有行号均简单负实，行距 \(1,\ldots,j\) 严格交错。包括整个单位 Gamma 区间。
+
+归一化后控制带变系数的延迟和。单独隔离极小形状时初始段的跳跃，用同号段比较取代复积分。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-direct.md) · [核验](../phase-eleven/partition-zeros/verification/direct.log)

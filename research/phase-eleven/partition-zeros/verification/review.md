@@ -51,3 +51,21 @@ A second independent review of [the simultaneous cost limit](../ordered/fast-sha
 An isolated review checked the angular derivative and opposite endpoint in the circle comparison, the positive fold and its continuation, and the bounded and unbounded negative-mark transfers at fixed cutoff. The positive lower bound on the sine divided by the angle is used on a single convergent subsequence. It need not hold uniformly as the limiting marking tends to infinity. The proof specifies the exterior rescaling and invokes the vanishing-exponent estimate separately. The [rational bounds](../ordered/check_fixed.py) verify the elementary trigonometric and exponential margins, including the coefficient tail \(77/81\). [Receipt](fixed.log).
 
 The reader also checked the independent-parameter results at two and three, the empty-root cases, relative openness and real quantifier elimination. For independent positive exponent and scale the first linear pair obstructs uniformity on any small rectangle. The equality case in the exact asymptotic boundary has the successful orientation. The triangle is essential to the uniform existence claim. The [earlier Gamma interval](https://hexagonmath.org/2612.00306v1) is cutoff-dependent. The reduction uses the [large-cutoff proof](../ordered/large-cutoffs.md) and leaves the bounded collection of tests unevaluated. It gives neither an explicit common row threshold nor a proof that the finite exceptional set is empty.
+
+## Real recurrence with an explicit cutoff
+
+Isolated adversarial readings covered the ordered proof and the
+variable-coefficient extension, including a new reading after reducing
+the latter bound to \(10^{100}\). We checked that the induction at the
+first failed index uses only earlier starts for the block sums, and
+that the historical tail comparisons work with \(q=10^{-7}\).
+For the initial run at \(a<1/20\) the single large jump requires a
+separate bound when \(g-1\le u\le g+r\), including both endpoints.
+The proof treats this in (18) and (22). The initial value is
+\(C_1=\rho\) and the normalizing radius is the positive solution.
+For larger shapes the power bound is
+\(B_0/j\le\exp(a^2)j^{-a}\), with its maximum at the lower shape
+endpoint. The exact rational calculations in [direct.log](direct.log)
+check the stated margins. They do not iterate through rows or replace
+the induction. The cutoffs are sufficient bounds. The ordered source
+links the earlier bounded-window and uniform eventual results.
