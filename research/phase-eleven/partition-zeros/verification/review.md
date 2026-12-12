@@ -568,3 +568,18 @@ phase drift, tilt cancellation, tangent, fourth-order constants,
 residual expansion and block counts by exact rational algebra.
 Its [receipt](moving-half.log) records the public source digest.
 The angular estimates and limit arguments do not rely on a scan.
+
+## The first failed corrected comparison
+
+An isolated reviewer checked both versions of the recurrence and
+the signs of the integer remainder chain, the omitted constant
+pairs, the full last row, the degree-31 scaling, and the dyadic
+order of all 16 roots of each of the three polynomials. The rank
+identification uses the complete merged word to infer the sign
+of the derivative at each root. Evaluation of the derivative at
+an interval endpoint would not by itself justify that sign.
+The scripts were run with assertions enabled, with the exact
+inputs and the public digests in the [scan](corrected.log)
+and [independent witness](corrected-witness.log). The [proof](../ordinary/corrected-first.md)
+links to the proposed comparison and the earlier partial ranges.
+The new failure concerns the strengthened comparison only.

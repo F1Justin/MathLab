@@ -30,6 +30,7 @@
 | \(\sqrt j=o(\rho),\ \rho=o(j)\)时，实根比例仅在奇分母有理相位附近保留。完整复零点分布分解为射线和面积两部分。两项相图均先取行极限。 | [定理与证明](ordered/fast-shape.md) |
 | 普通划分只要已知前缀上的严格相邻交错，就可推出全行距及下一行的最远行距。增加单例权保持此前缀的严格交错。 | [代数归纳](ordinary/ordinary-new.md) · [起步复算](ordinary/check_singleton.py) · [回执](verification/singleton.log) |
 | 在普通划分的旧根处分解所需符号。任意有限回溯仍可容纳两类违反该符号的辅助前史。真实递推在阈值 3 的首次相邻交错失败若存在，必牵涉最右根以外的根。 | [分解与构造](ordinary/ordinary-signed.md) · [最右根](ordinary/ordinary-signed-right.md) · [整数核验](ordinary/ordinary-signed-start.py) · [回执](verification/ordinary-signed-start.log) |
+| RealRooted #1773 提出的导数修正夹逼在所有 \(j\ge3\) 中首次失效恰为 \(j=4,n=64\)。\(t=-1/14\) 给出负 Wronskian，唯一违反的是最右根。原来第 64、65 行仍严格交错。 | [证明](ordinary/corrected-first.md) · [整数链](ordinary/check_corrected.py) · [独立隔离](ordinary/check_corrected_witness.py) · [首败回执](verification/corrected.log) · [区间](verification/corrected-witness.log) |
 | 在普通划分可能首次失效的根中，有一组正标记不等式同时限制全部根的位置与个数。只假定上一行交错，即可用正轴系数比求每根的单例权速度。 | [正标记不等式与极限](ordinary/ordinary-invariant-next.md) · [有理核验](ordinary/check_ordinary_speed.py) · [回执](verification/speed.log) |
 | 固定 \(j\ge3\) 及正短块权，最小前向余量趋于 \(1/(j-1)\)，最靠近零的根渐近取等。单个大半径根处的行距符号可延伸到正鞍半径的任意固定真分数，常数 1 锐。 | [全秩余量与行距](ordinary/ordinary-root-margin.md) · [回执](verification/speed.log) |
 | 若 \(j^2\ge8N(1+\log(2N))\)，普通划分从第 0 行到第 \(N\) 行在所有允许行距上严格交错，对任意单例权 \(c\ge1\) 成立。 | [系数比证明](ordinary/ratio-window.md) · [常数核验](ordinary/check_ratio_window.py) · [回执](verification/ratio-window.log) |

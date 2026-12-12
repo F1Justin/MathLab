@@ -8781,3 +8781,19 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 将 H′=0 转成 E 的根的两条约束，逐项补平方，再用总留数 2nz²/(2n+1) 封闭误差。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-common-node-domain.md)
+
+### ML-PART-CORRECTED-FIRST
+
+对 \(Q_n=(j-1)P_{n+1}-tP_n^\prime\)，在 \(j\ge3\) 中按 \(n\) 排序，\(P_n\ll Q_n\ll P_{n+2}\) 第一次失败恰为 \(n=64,j=4\)，且只失去左侧。
+
+用正比例带符号余式链证明所有更早的比较，失败行的每个阈值和两侧也逐一检查。
+
+[原文](../phase-eleven/partition-zeros/ordinary/corrected-first.md) · [核验](../phase-eleven/partition-zeros/verification/corrected.log)
+
+### ML-PART-CORRECTED-64-WITNESS
+
+在 \(j=4,n=64\)，\(A=P_{64},B=P_{65},Q=3B-t A^\prime\) 均有 16 个简单负根。\(AQ^\prime-A^\prime Q\) 在 \(-1/14\) 严格为负。普通相邻两行严格交错，只有最右根不满足加强的相对速度下界。
+
+独立按含标号 1 的块构造整数行，有理代入并在分母为二的 42 次幂的互不相交区间中隔离每个根。
+
+[原文](../phase-eleven/partition-zeros/ordinary/corrected-first.md) · [核验](../phase-eleven/partition-zeros/verification/corrected-witness.log)
