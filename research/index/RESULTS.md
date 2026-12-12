@@ -8435,3 +8435,27 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 删横步后各行的同一权重序列整体乘以 n+s，适用公共交错降阶锐界。
 
 [原文](../phase-eleven/full-height-columns/schubert/one-column-common-interlacing.md)
+
+### ML-PART-CRITICAL-STRICT-WINDOW
+
+设 \(r=W(n)\)，\(j/r^{3/2}\to b>0\)，相位到整数的距离趋于 \(\beta\)。若 \(b^2>\beta(1-\beta)\)，则普通划分从 \(n\) 至 \(n+j\) 的行最终两两严格交错。所有秩和行对的对数位移均渐近于平移系数比的对数位移。
+
+在相邻行与整步的插入积分中分别减去旧行的实倍数，对竞争周期保留其频率，兼顾内侧合并鞍点与末端。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-critical-window.md) · [核验](../phase-eleven/partition-zeros/verification/critical-window.log)
+
+### ML-PART-CRITICAL-SHARP-PREFIX
+
+令 \(r=W(N), H_*=\pi^2/6-1/4+(3/4)\log(3/2)\)。对每个 \(H>H_*\) 及充分大 \(N\)，凡 \(r^{3/2}/2-(3/8)\sqrt r\log r+H\sqrt r\le j\le N\) 都有全前缀、全允许行距严格交错，单例权任取 \(c\ge1\)。该常数最优。
+
+将两个解析鞍点的加权项除以相应无权项。第三项高度差压过最小位移，再用 Pascal 归约和平方根过渡。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-critical-window.md) · [核验](../phase-eleven/partition-zeros/verification/critical-window.log)
+
+### ML-PART-CRITICAL-FIRST-LOSS
+
+在上包络细相位 \(H_N\to H,\tau_N\to t\) 时，设 \(D=\pi^2/6+5/16+3t/2-H\)。若 \(D>0\)，首次交错失败行与首次非实根行各自除以 \(N\) 均趋于 \(\exp(2t+1/2-w)/w\)，\(w=\sqrt{1+4D}-1\)。若 \(D\le0\)，两比均趋无穷。
+
+在 Lambert 坐标中平移有限距离，先证整段前缀的阈值，再反演严格单调的临界高度。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-first-window.md) · [核验](../phase-eleven/partition-zeros/verification/critical-window.log)

@@ -427,3 +427,29 @@ does not include vanishing local variance ratios.
 The [algebraic replay](../ordered/check_variance.py) and [receipt](variance.log)
 check the translated coefficients, convolution and prefactors,
 separately from the analytic estimates.
+
+## Critical windows and the first failure
+
+The [critical-window proof](../ordinary/ordinary-critical-window.md)
+had a separate adversarial reading. The reviewer checked the
+smallest displacement, the angular loss for each retained
+frequency, the sign of the centered multiplier, and the long
+vertical sides even when the coefficient curvature goes to zero
+slowly. The tilt terms of order \(1/r\) cancel in the difference
+of the two actions. The sharp third term for individual rows
+comes from the earlier upper-envelope paper. The strict gaps in
+the present paper are used before taking a prefix.
+
+Two separate readings checked the bounded change in the Lambert
+coordinate and the exclusion of earlier failures. The second
+recomputed the strictly decreasing transported boundary, the
+inverse in [the first failure formula](../ordinary/ordinary-first-window.md)
+and its \(5/16\) term. The leading order of the first nonreal
+row is credited to Corollary 7 of the earlier growing-threshold
+paper. The two first failure indices are different whenever the
+earlier one is finite. The proof at the critical equality estimates
+their scale and does not classify the last row.
+The [exact replay](../ordinary/check_critical_window.py) checks
+the insertion identities on finite rows and the algebra of the
+two optimizations by rational polynomial interpolation. Its
+[receipt](critical-window.log) covers no asymptotic estimate.

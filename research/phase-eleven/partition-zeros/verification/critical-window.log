@@ -1,0 +1,7 @@
+kanako
+kanako_before {"available": 12590628864, "swap_free": 81809408, "memory_stall_10s": 0.0, "disk_free": 3076579115008}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+translated rows through 38: exact insertions and adjacent / aligned comparisons
+exact action tilt cancellation, amplitude optimization and first-failure transport identities
+peak_bytes 11595776
+exit_status=0
