@@ -1,0 +1,19 @@
+kanako
+c3c9b23409985aadcb4f00ffad3820eed6c1e2f0dc114f73839c3e321db2e890  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-exterior.kwWlgDIG/research/phase-eleven/unit-distance/planar-exterior/verify-seven-exterior-attachments.py
+15053b8c621adff2691cddf23e9dd44d65af084ae7a63d0879909db21d6a097a  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-exterior.kwWlgDIG/research/phase-eleven/unit-distance/planar-exterior/exterior-contact-edge-sieve.cpp
+c4d66c22471b68d2a24d1ad03332ade99f0a5184269cbd047a44855262eccabc  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-exterior.kwWlgDIG/research/phase-eleven/unit-distance/run-seven-exterior.sh
+79f24dfcb7efa9cd8b76772861caf2bb83c658f9d2640dd2c4910efa59fb676f  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-exterior.kwWlgDIG/research/phase-eleven/unit-distance/planar-exterior/verify-five-exterior-attachments.py
+7b148e97bfc1d4e622d711dbb1bc4b3cf364875a334f29a94072abe12c8ede6a  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-exterior.kwWlgDIG/research/phase-eleven/unit-distance/planar-exterior/verify-exterior-four-attachments.py
+2e124ee8eb6308352c6d3c74a74d348059c18be40d273b0ba50b3f7afbf6e96f  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-exterior.kwWlgDIG/research/phase-eleven/unit-distance/planar-exterior/verify-exterior-contact-arcs.py
+b48f6a61ef48ded13e8e249c86d81447af5bb39aed06fe91d303b8f016bb0618  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-exterior.kwWlgDIG/research/phase-eleven/unit-distance/planar-exterior/finish-unit-circle-cover.py
+052a5648b7633291ccb7b4ffcab6b5c9c18d5a1e98a559d0d034a0e4789a2c99  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-seven-exterior.kwWlgDIG/research/phase-eleven/unit-distance/verification/k-double-contacts.json.gz
+guard_before not-found inactive
+kanako_before {"available": 11516715008, "swap_free": 151552, "memory_stall_10s": 0.0, "disk_free": 3077862383616}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+538 modular mixed pair candidates
+6893 modular exterior pair candidates
+{"core": {"2": 1168, "3": 8}, "counts": {"detached_single_prefix": 277, "full_5": 7, "full_6": 209, "full_7": 137, "incident_first": 114, "incident_last": 1805, "size_1": 1176, "size_3": 11, "size_4": 642, "size_5": 250, "size_6": 691, "size_7": 960}, "edges": {"external": 6893, "mixed": 538, "modular_candidates": 7431}, "gaps": 0, "models": 984}
+peak_bytes 202461184
+guard_exit 0
+LoadState=not-found
+ActiveState=inactive

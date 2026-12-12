@@ -1,0 +1,1 @@
+{"core": {"2": 1168, "3": 8}, "counts": {"detached_single_prefix": 277, "full_5": 7, "full_6": 209, "full_7": 137, "incident_first": 114, "incident_last": 1805, "size_1": 1176, "size_3": 11, "size_4": 642, "size_5": 250, "size_6": 691, "size_7": 960}, "edges": {"external": 6893, "mixed": 538, "modular_candidates": 7431}, "gaps": [], "models": 984}
