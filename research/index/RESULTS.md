@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 809 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 810 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6793,3 +6793,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 同一复鞍上比较多一阶标记的相位与根导数，再用未反射积分匹配有界端点。
 
 [原文](../phase-eleven/gessel-lin-zeng/small-proportion-full-interlacing.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ERDOS-SELFRIDGE-NO45-EIGHT-DISJOINT-TRITS
+
+无 45 倍模数且恰八组时，模 21、33、75 都指定长三进枝，模 25 与 75 共用异于模 5、15 的五进首位且次位不同。模 21、33、25、75 各有私有覆盖点。首层素数、首层合数、深层组计数只可能为 (4,1,3)、(4,2,2)、(5,1,2)、(5,2,1)。
+
+先合并互斥三进首位，再从计数一估计后缀损失。按两组指定枝和纯类位置逐匹配核验。
+
+[原文](../phase-eleven/erdos-selfridge/no45-eight-disjoint-trits.md)

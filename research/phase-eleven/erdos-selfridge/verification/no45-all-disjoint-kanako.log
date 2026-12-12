@@ -1,0 +1,78 @@
+no45-all-disjoint.jfBrd7eE
+MainPID=0
+LoadState=not-found
+ActiveState=inactive
+kanako_before {"available": 8930508800, "swap_free": 163840, "memory_stall_10s": 0.0, "disk_free": 3078408810496}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+09ea2cec15f917cca655985610a68684ee9478bd47f156b363c58e11c8e03a87  verify_mixed_fifteen.py
+1da4612b35729df1e74e0fa2df3dc5dbbc55107f7e62f97b324c33029ee15bff  make_no45_full_suffix_moments.py
+f66f990483bcf930b429c82f0130dc017a63f7dbd53a5731ec1c7374cd296ade  prepare_no45_all_disjoint.py
+9f2cfa3df8c91bee9a15d5c1710612d13c15fe8fc0c6fbdc98934525e00d95ee  verify_no45_eight_ternary_fast.cpp
+f53d292c550c6f53c30ecdef04dc4ae7c1a7751f6c537b42024a7cb697242194  full_suffix_moments.txt
+full grid, first layer, scale 100000000
+rank 1 first-state cost upper 638134
+rank 2 first-state cost upper 632507
+rank 3 first-state cost upper 731530
+rank 4 first-state cost upper 518365
+rank 5 first-state cost upper 202021
+21 short 33 short excess upper -1674901 at (4, 1, 3) remaining []
+21 short 33 long excess upper -1003120 at (4, 1, 3) remaining []
+21 long 33 short excess upper 1028636 at (4, 1, 3) remaining [(3, 0, 5), (3, 1, 4), (3, 2, 3), (4, 0, 4), (4, 1, 3), (4, 2, 2), (5, 0, 3), (5, 1, 2)]
+21 long 33 long excess upper 1610104 at (4, 1, 3) remaining [(3, 0, 5), (3, 1, 4), (3, 2, 3), (3, 3, 2), (4, 0, 4), (4, 1, 3), (4, 2, 2), (4, 3, 1), (5, 0, 3), (5, 1, 2), (5, 2, 1), (6, 0, 2)]
+0c439cf140173e205b15d8d28d0b09d621b524081b76c7c261dcd0acb0b1f19a  disjoint-long-long.txt
+5f6f83da9c038c8d2514882eacdb41a686863045f179ebc12f7fde0a7825d29d  disjoint-long-short.txt
+a435af7d9247ccb329872beb61b3c295c2ae63ff3d3bc121c651191827ffae66  disjoint-short-long.txt
+a435af7d9247ccb329872beb61b3c295c2ae63ff3d3bc121c651191827ffae66  disjoint-short-short.txt
+21-33 short-short
+21-33 short-short exit=0
+21-33 short-long
+21-33 short-long exit=0
+21-33 long-short
+shapes 3 0 5
+306603 ordinary profiles, 1899125 nodes, none feasible
+shapes 3 1 4
+306603 ordinary profiles, 3082067 nodes, none feasible
+shapes 3 2 3
+306603 ordinary profiles, 4876859 nodes, none feasible
+shapes 4 0 4
+306603 ordinary profiles, 18580745 nodes, none feasible
+shapes 4 1 3
+306603 ordinary profiles, 28441821 nodes, none feasible
+shapes 4 2 2
+306603 ordinary profiles, 30499272 nodes, none feasible
+shapes 5 0 3
+306603 ordinary profiles, 97310015 nodes, none feasible
+shapes 5 1 2
+306603 ordinary profiles, 115415707 nodes, none feasible
+21-33 long-short exit=0
+21-33 long-long
+shapes 3 0 5
+306603 ordinary profiles, 2890780 nodes, none feasible
+shapes 3 1 4
+306603 ordinary profiles, 5349262 nodes, none feasible
+shapes 3 2 3
+306603 ordinary profiles, 8774669 nodes, none feasible
+shapes 3 3 2
+306603 ordinary profiles, 8188714 nodes, none feasible
+shapes 4 0 4
+306603 ordinary profiles, 40805304 nodes, none feasible
+shapes 4 1 3
+pure 25 digit 0, pure 75 cell 4, ordinary 248 3 4 0, marked 0 0 0 0 232 2 21, relative p interval 0/1 through 596119/958561
+288108 ordinary profiles, 60835248 nodes, necessary envelope remains
+shapes 4 2 2
+pure 25 digit 0, pure 75 cell 4, ordinary 248 3 4 0, marked 0 0 0 0 216 2 37, relative p interval 0/1 through 410590/955125
+288108 ordinary profiles, 67555939 nodes, necessary envelope remains
+shapes 4 3 1
+306603 ordinary profiles, 52558994 nodes, none feasible
+shapes 5 0 3
+306603 ordinary profiles, 237480962 nodes, none feasible
+shapes 5 1 2
+pure 25 digit 0, pure 75 cell 4, ordinary 194 5 40 16, marked 128 0 0 16 66 4 41, relative p interval 0/1 through 35377/859874
+283724 ordinary profiles, 270028665 nodes, necessary envelope remains
+shapes 5 2 1
+pure 25 digit 0, pure 75 cell 4, ordinary 193 38 24 0, marked 0 0 0 32 128 6 89, relative p interval 0/1 through 48741/849161
+277468 ordinary profiles, 222339226 nodes, necessary envelope remains
+shapes 6 0 2
+306603 ordinary profiles, 670990052 nodes, none feasible
+21-33 long-long exit=1
+peak_bytes 130506752
