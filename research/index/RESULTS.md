@@ -8273,3 +8273,27 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 沿 24 段折线分八块传播，以 44 组二步旋转得到矛盾。以 43 点图的直径对替代冲突，并用有限平移旋转平均计算阈值。
 
 [原文](../phase-eleven/unit-distance/branched-diameter-table.md)
+
+### ML-GAMMA-ABOVE-LARGE-MARK
+
+每个固定 \(A\ge1\)，当阈值 \(j\) 与归一化负标记强度 \(jb\) 均充分大，所有 \(1\le a\le A,\ 0\le\lambda\le1.01\) 下任一非负行号上的零值均迫使其后 \(j\) 项严格同号。
+
+短块归一化与未归一化两种求和使误差反向。保留可能趋零的首个延迟权，从而得到不依赖换号次数的估计。
+
+[原文](../phase-eleven/partition-zeros/ordered/above-large.md) · [核验](../phase-eleven/partition-zeros/verification/above.log)
+
+### ML-GAMMA-ABOVE-EVENTUAL
+
+任给固定 \(A\ge1\)，独立参数 \(.99\le a\le A,\ 0\le\lambda\le1.01\) 有共同的最终严格交错行号，覆盖所有 \(j\ge2\) 与 \(1\le k\le j\)。所以充分大的阈值在此矩形上全行成功。
+
+大标记递推、有限长度的一阶差分和两奇点估计衔接，并扩展小阈值的几何比较。
+
+[原文](../phase-eleven/partition-zeros/ordered/above-unit.md) · [核验](../phase-eleven/partition-zeros/verification/above.log)
+
+### ML-GAMMA-ORDERED-INTERIOR
+
+存在绝对 \(\eta>0\)，全部 \(0<\kappa\le1+\eta\)、阈值 \(j\ge2\) 和所有行均有最大严格交错窗口。独立指数和尺度的全行成功集含 \((1,1)\) 的开邻域。对 \(0<\kappa\le1.01\) 全窗口、仅相邻交错和仅简单负实根三种成功集分别是有限个相对开区间的并，端点均为实代数数。
+
+有序点成立以及统一的有限约化，配合开性和实量词消去。未给出有效的全行延展长度。
+
+[原文](../phase-eleven/partition-zeros/ordered/above-unit.md) · [核验](../phase-eleven/partition-zeros/verification/above.log)

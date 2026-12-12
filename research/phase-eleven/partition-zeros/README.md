@@ -4,6 +4,8 @@
 
 **[单位 Gamma 形状的全阶定理](ordered/unit-theorem.md)**　对每个 \(0<\kappa\le1,\ j\ge2,\ n\ge0\)，第 \(n\) 行恰有 \(\lfloor n/j\rfloor\) 个简单负实根。任意连续 \(j+1\) 行两两严格交错，后行的同秩根更靠右。这是对所有起点都能保证的最大窗口。固定阈值、固定顺位的根在归一化坐标中一致趋向同一个边缘。
 
+**[有序点两侧的统一邻域](ordered/above-unit.md)**　存在绝对常数 \(\eta>0\)，使上述全行全行距结论在 \(0<\kappa\le1+\eta\) 仍成立。允许指数与尺度在 \((1,1)\) 附近独立变化。对每个固定 \(A\ge1\)，矩形 \(.99\le a\le A,\ 0\le\lambda\le1.01\) 上有与阈值无关的统一最终行号。\(\eta\) 与行号上界均未数值化。[大标记证明](ordered/above-large.md) · [有理界](ordered/check_above.py) · [回执](verification/above.log)
+
 \(\kappa=1\) 给出按大块数计数的有序集合划分猜想。另有[直接证明](ordered/all-orders.md)，其中阈值 2–4 引用先行文献，5–16 用[整数证书](ordered/ordered-cones.md)，15–59 用[有限乘子](ordered/ordered-medium.md)，60 起用[区段求和](ordered/ordered-sixty.md)。下表的 Gamma 证明可从圆铺法极限独立启动。
 
 | 阈值 | 全行证明 | 精确核验 |

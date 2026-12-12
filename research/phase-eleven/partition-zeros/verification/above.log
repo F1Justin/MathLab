@@ -1,0 +1,8 @@
+kanako
+kanako_before {"available": 9272090624, "swap_free": 139706368, "memory_stall_10s": 0.0, "disk_free": 3076615270400}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+short law, fixed-cutoff radius and cubic gap bounds verified
+growth estimates (4) and (5) verified
+first change of sign on [99/100, 1] with independent scale verified
+peak_bytes 11927552
+exit_status=0

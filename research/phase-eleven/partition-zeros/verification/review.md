@@ -355,3 +355,23 @@ The [rational check](../ordered/check_edge.py) compares differentiated
 rods with the independent multinomial formula and checks the local
 shift in the quadratic case. The [transcript](edge.log) records the
 finite checks. The uniform error bounds are analytic.
+
+## Crossing the ordered point
+
+Two isolated reviews examined the [large-mark argument](../ordered/above-large.md)
+and the [all-parameter synthesis](../ordered/above-unit.md).
+The first corrected the zero-index convention to exclude the
+negative padding and checked the two short errors, retention of
+the first delay weight, choice of the history constant and the
+length estimate when \(b\to0\). Both reviews checked the extra
+first-run inequalities on \(.99\le a\le1\), including \(\lambda>a\).
+
+The second reader checked the two bounded-mark limits, entering
+terms at integer lengths, the fixed-cutoff exterior change of
+variables, the enlarged cubic radius and the angular gaps. The
+[earlier open interval](../../first-edge-separation/ordered/full-next-strips.md)
+covered individual rows of bounded degree. The present all-row
+neighborhood and the eventual row floor are existential.
+The [exact checker](../ordered/check_above.py) and its
+[run](above.log) check rational margins, including the Taylor
+bounds for the exponentials. They do not compute either threshold.
