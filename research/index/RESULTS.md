@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 904 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 909 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7693,3 +7693,13 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 展开退化相位的第一项漂移与导数，在两个互不相交的紧区间中至少有一个保留净相位变化。
 
 [原文](../phase-eleven/partition-zeros/ordinary/bulk.md) · [核验](../phase-eleven/partition-zeros/verification/bulk.log)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-STRICT-MAJORITY-EQUALITY
+
+对 2≤k≤n<2k，给出 n 个平面互异点中至少 k 点所确定的单位圆数达到最大值的全部条件。五点三接触有三类，七点四接触有两型。
+
+按覆盖并集和点对计数分析。五点用缺边图判别，七点排除第三个三重交点。
+
+[原文](../phase-eleven/unit-distance/strict-majority-equality.md)
