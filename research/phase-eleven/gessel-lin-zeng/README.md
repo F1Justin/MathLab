@@ -180,3 +180,5 @@ python3 -B verify.py
 对任意固定 \(T>0\)，有 \(\varepsilon_T>0\) 使所有 \(i\le\varepsilon_T k\) 在 \([-T,0)\) 上的根于充分大阶全简单，相邻列逐隙严格交错。任意 \(i=o(k)\) 仅余末尾 \(o(k)\) 个位置，固定紧区间内的同序根差有显式首项。[小删除比例全段定理](small-proportion-right-half-line.md)
 
 **全根交错推进到任意固定倍数的对数删除。** 对每个 \(A>0\) 和充分大 \(k\)，所有 \(0\le i\le A\log k\) 的列均有满次数个简单负根，相邻列严格交错。[反射积分与全根拼接](logarithmic-deletions-full-interlacing.md)
+
+**固定正比例内的全根交错。** 存在绝对常数 \(\varepsilon>0\)，当 \(k\) 充分大，所有 \(0\le i\le\varepsilon k\) 的等权列都有满次数个简单负根，相邻两列逐隙严格交错。这覆盖了任意 \(i=o(k)\) 的全部根。中间比例与另一端的统一处理仍待完成。[证明与左端留数首项](small-proportion-full-interlacing.md)

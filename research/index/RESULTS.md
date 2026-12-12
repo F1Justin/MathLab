@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 807 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 809 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6775,3 +6775,21 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 四点闭合与度数归约，恢复 2744 个高接触位置及其 6888 条单位边，以 984 份真实底色逐分枝排除独立五元组的空交集。
 
 [原文](../phase-eleven/unit-distance/independent-five-attachments.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-SMALL-PROPORTION-FULL-INTERLACING
+
+存在绝对 ε>0 与 k₀，使每个 k≥k₀、0≤i≤⌊εk⌋ 的等权 Jacobi–Stirling 下降多项式均有 2k−i−1 个简单负根，范围内的相邻列在全部根隙严格交错。
+
+双 Gamma 积分的角向与径向尺度分离，有限 kd 的协方差比较、发散 kd 的反射双鞍留数比较及首个失败列归纳。
+
+[原文](../phase-eleven/gessel-lin-zeng/small-proportion-full-interlacing.md)
+
+### ML-GLZ-SMALL-PROPORTION-LEFT-RESIDUE
+
+若 i/log k→∞ 且 i/k→0，对任意基列根 x→−∞，取趋零的 b>0 满足 q(q−b)=−1/x、b log(1/q)=i/k，则 A_{k,i+1}(x)/A′_{k,i}(x)∼1/(kiq)。
+
+同一复鞍上比较多一阶标记的相位与根导数，再用未反射积分匹配有界端点。
+
+[原文](../phase-eleven/gessel-lin-zeng/small-proportion-full-interlacing.md)

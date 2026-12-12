@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "c88007e720ae3f947462bf7f7c969309d6a60eaddf10ba02f99b6dfc57e5c845",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "9fcf40530d814fbae4a5fc70f83954af61d0dcb19c6ad30b1c0834ab54720d87",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -73,7 +73,8 @@
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-square-root-transition.md": "deeec7f75c6de919056991c617dcdfafcdff9601e5c366aeccd43a4c427185b1",
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-left-half-interval.md": "b2ec4289e6e9c9d69f0936b670ca1a5022e4ee9425931557ff52838315d4b8af",
     "research/phase-eleven/gessel-lin-zeng/interior-deletion-global-time-waves.md": "78177f37b0d13383ae439fcb8751268406c4ac360e76aae8abccbf9e46d808a7",
-    "research/phase-eleven/gessel-lin-zeng/small-proportion-right-half-line.md": "a644587d8df67dfb651a303fcca6aee4479fda4aa036d73b5164284240f118f8"
+    "research/phase-eleven/gessel-lin-zeng/small-proportion-right-half-line.md": "a644587d8df67dfb651a303fcca6aee4479fda4aa036d73b5164284240f118f8",
+    "research/phase-eleven/gessel-lin-zeng/logarithmic-deletions-full-interlacing.md": "3f4a2f626e27aad7d2c250ced3a13237692dc29527bb0cba4d96bd01488f4597"
   },
   "subsequent_scope": [
     {
@@ -279,6 +280,11 @@
       "base_commit": "2312f362bf9ca0c16c0c1217ee104cc5a691e278",
       "decision": "对数删除数的全根严格交错。",
       "proof_status": "反射 Gamma 积分两支相对误差、解析差分、左端定号及右半轴绝对编号，起始阶依赖固定倍数 A。"
+    },
+    {
+      "base_commit": "d3adc3b77655fb5154710cbec11842c5c07e5acb",
+      "decision": "删除上限由固定倍数的对数增至某个绝对正比例，整列严格交错。",
+      "proof_status": "以首次失败的根归约到倒数坐标和删除比例同步趋零。分别在 kd 有界和趋于无穷时比较同一积分下的相邻标记系数与根处导数。ε 与起始阶未量化。"
     }
   ]
 }
