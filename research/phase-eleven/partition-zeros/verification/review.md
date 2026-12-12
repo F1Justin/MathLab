@@ -155,3 +155,25 @@ the 8/9 split uses the earlier classification. The Fourier and
 uniform contact theorems use analytic inequalities throughout.
 Their evidence is the written argument and this independent reading,
 with no finite computation as a hypothesis.
+
+## Ordered cutoffs five through sixteen
+
+An isolated reviewer found a missing factor of the radial scale in
+the direct contribution at the second step. The old bound was
+incorrect when the scale exceeded one. The proof and verifier now
+use \(Y_{j-2}/(2RH)\). We discarded all prior witnesses and generated
+new trees. The second read covered (5)–(8), the two-sided tail
+bounds, the inclusion of equality cases at sign changes, the prefix
+Euclidean descent and the exact box contradiction. The separate
+[standard-library replay](cones.log) checked every file from 5
+through 16. All certificate hashes agree with the [search run](cone-regenerated.log)
+and the files copied into this repository. The search wrapper now
+also exits on the first failed search; the independent verifier
+checks the file's internal cutoff against its requested cutoff.
+
+The proof links the low-cutoff precedents. The GitHub README blobs
+inspected for Zuo's results at two, three and four respectively were
+72ba59e2571b8aeb9a960478bd5d27b4d10859c7,
+af3b364ac54c71d5e42670032ead7f834f35734b and
+595ae59bd8f35ded5c578fd7825358732f7531d3. Those are independent
+literature inputs. Their Lean projects were not rebuilt here.

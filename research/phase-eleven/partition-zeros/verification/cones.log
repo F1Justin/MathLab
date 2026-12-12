@@ -1,0 +1,18 @@
+kanako
+kanako_before {"available": 12461346816, "swap_free": 249856, "memory_stall_10s": 0.0, "disk_free": 3077843173376}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"j": 5, "K": 25, "prefix_through_start": 20, "max_reciprocal": "20/13", "strict_contradictions": 54, "sha256": "97714a0c25e4dd7391a5f655a30b0bb5e1184bbb382a273a7b5490b3761d3eab"}
+{"j": 6, "K": 30, "prefix_through_start": 24, "max_reciprocal": "20/13", "strict_contradictions": 109, "sha256": "642e5a9350efbfe29a8bbe25f327487f2ad89de773aeae8ab41c74be86543735"}
+{"j": 7, "K": 35, "prefix_through_start": 28, "max_reciprocal": "498875991151541904709109/327609562500000000000000", "strict_contradictions": 151, "sha256": "d05ece36645ee737953cc60e9e9e9396f323afd77b04a06f27d7aed8a506a767"}
+{"j": 8, "K": 40, "prefix_through_start": 32, "max_reciprocal": "484304242053862317222144/402849897861480712890625", "strict_contradictions": 189, "sha256": "068580972adb32c8d6829de4816a623af7b42e32ed91eafd392b85c72c81de4c"}
+{"j": 9, "K": 45, "prefix_through_start": 36, "max_reciprocal": "28258418853995117637619802121363/30209638400000000000000000000000", "strict_contradictions": 217, "sha256": "105043c5043527c9a9498bd5ec630e89ff819de7f7259efcffa8bd6bb55b1833"}
+{"j": 10, "K": 50, "prefix_through_start": 40, "max_reciprocal": "278411668531292788757991539/387000110865234375000000000", "strict_contradictions": 250, "sha256": "f220dcbac3ae418428ef6487230a263e08eb8c9b4011da6a9d3651847e95f65f"}
+{"j": 11, "K": 55, "prefix_through_start": 44, "max_reciprocal": "7517354208652340573281508444147797427499/13716552734375000000000000000000000000000", "strict_contradictions": 261, "sha256": "eaaffbd1ed758a1fef13218bffff632aaffae2d3171cca02245f7585f87fc6c3"}
+{"j": 12, "K": 60, "prefix_through_start": 48, "max_reciprocal": "21054847803253551738878795859575215053/50830492485923925414681434631347656250", "strict_contradictions": 282, "sha256": "af865076fd4ca1ede08b53946927293ecb460db2893de2a4cc54105c80cb5aae"}
+{"j": 13, "K": 65, "prefix_through_start": 52, "max_reciprocal": "2242047412075981021100949043010408002159523757017/7209593796096000000000000000000000000000000000000", "strict_contradictions": 302, "sha256": "979530d4052d93f1e9992424ddcba4fe8c25ea2e58b328c58f4e4cf5223df707"}
+{"j": 14, "K": 70, "prefix_through_start": 56, "max_reciprocal": "746631763642299950407600761260708017529722721643/3216238620753414633870124816894531250000000000000", "strict_contradictions": 338, "sha256": "d10a33bed2ad5c0372066cb1ecf7e8feed821ff8258d7897c04235807f6ffec3"}
+{"j": 15, "K": 75, "prefix_through_start": 60, "max_reciprocal": "1827094215514691869401496060254787853648303601/10595596151209538560000000000000000000000000000", "strict_contradictions": 388, "sha256": "759dbf37212d7f2e9bb1a5ef6acdc58beec7e3f98b551c21389ff39971f9b718"}
+{"j": 16, "K": 80, "prefix_through_start": 64, "max_reciprocal": "3226118972960189943633541052130588933908513184284672/25295455990774484700267521475325338542461395263671875", "strict_contradictions": 440, "sha256": "a47e49dd0e23a3bba84e1b7e56ddef1342987800fc1c3cdb21ef83109640032c"}
+{"verified_cutoffs": [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}
+peak_bytes 20074496
+exit_status=0

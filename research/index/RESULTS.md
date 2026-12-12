@@ -7847,3 +7847,11 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 把三种列高依次视为矩形上不延长、只延长一次与连续延长两次的列，应用两行全秩严格交错。
 
 [原文](../phase-eleven/full-height-columns/schubert/two-row-all-ranks.md)
+
+### ML-GAMMA-ORDERED-ROOT-SIGN-CONES
+
+对每个 \(5\le j\le16\) 和任意 \(n\ge0\)，有序划分行均有简单负实根，并与随后 \(1,\ldots,j\) 行严格交错。
+
+在较早行的根处反向读取递推。利用先前窗口限制历史的符号变化频率，对两级标记权施加线性约束。整数乘子排除每个允许分支，阶乘尾由几何级数控制。
+
+[原文](../phase-eleven/partition-zeros/ordered/ordered-cones.md) · [核验](../phase-eleven/partition-zeros/verification/cones.log)

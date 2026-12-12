@@ -5,7 +5,8 @@
 | 新结果 | 证据 |
 | --- | --- |
 | 存在绝对行号 \(N\)，所有 \(n\ge N\)、所有阈值、所有 \(0<\kappa\le1\) 全行距严格交错。另有与阈值无关的 \(\epsilon>0\)，使 \(0<\kappa\le\epsilon\) 的全部行成功。单位形状猜想约化到有限行，尚无可执行的行号上界。 | [有限约化](ordered/finite-reduction.md) · [固定阈值](ordered/fixed-shapes.md) · [有理界](ordered/check_fixed.py) · [回执](verification/fixed.log) |
-| 有序点 \(j\ge60\) 的全部行都有简单负根，任意行距 \(1,\ldots,j\) 严格交错。结合已知低阈值，统一全行问题只余 \(5\le j\le59\)。 | [区段求和](ordered/ordered-sixty.md) · [有理界](ordered/check_sixty.py) · [回执](verification/sixty.log) |
+| 有序点 \(5\le j\le16\) 的全部行都有简单负根，行距 \(1,\ldots,j\) 严格交错。证书用递推不等式覆盖所有较早历史。 | [证明](ordered/ordered-cones.md) · [整数证书](ordered/cones) · [标准库核验器](ordered/cones/verify_cone.py) · [回执](verification/cones.log) |
+| 有序点 \(j\ge60\) 的全部行及全部允许行距严格交错，兼容独立尺度。 | [区段求和](ordered/ordered-sixty.md) · [有理界](ordered/check_sixty.py) · [回执](verification/sixty.log) |
 | 任意 \(0<\kappa\le1\)、\(j\ge10000\) 的全部行都有简单负根，行距 \(1,\ldots,j\) 严格交错。 | [单位区间](ordered/gamma-ten-thousand.md) · [有理界](ordered/check_ten_thousand.py) · [回执](verification/ten-thousand.log) |
 | 阈值 \(j=2\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2 严格交错。 | [证明](ordered/two.md) · [精确复算](ordered/check_two.py) · [回执](verification/two.log) |
 | 阈值 \(j=3\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2、3 严格交错。40 行起允许指数与尾部尺度在单位区间内独立变化。 | [相邻行](ordered/three.md) · [全行距](ordered/three-window.md) · [结式](ordered/check_three.py) · [常数](ordered/check_three_bounds.py) · [结式回执](verification/three-window.log) · [常数回执](verification/three-bounds.log) |
@@ -36,7 +37,7 @@
 | 阈值 9 | 首败 18420，2044 个简单负根和一对非实根。前缀经带符号 Graeffe 变换和严格系数不等式核验，原行另用符号和圆盘计数。[纯 Lean 终点](../../phase-ten/lean/Row18420PureKernel.lean)在 \(-60293/125000\) 证不分裂。[形式范围](../../phase-ten/verification/row18420-review.md) · [独立整数复算](https://github.com/PerAlexandersson/RealRooted/issues/1773#issuecomment-7286964751) · [形式化发布](https://github.com/F1Justin/MathLab/releases/tag/row18420-kernel-v1.0.0) |
 | 根符号归纳 | 阈值 4 在 \(p=7,8,9\) 三个真实采样族分别有系数 \(10,35/8,14/5\) 的严格 Turán 传递。正比例标签数结论有充分大行号和密度条件。[原稿](../../../papers/partitions/eligible-triple-turan.tex) · [归纳障碍](../../phase-six/partitions/elementary.md) · [上游问题](https://github.com/PerAlexandersson/RealRooted/issues/1773) |
 | 普通增长阈值 | \(r=W(n),\,j/r^{3/2}\to b>0,\,\|j/r\|_{\mathbb R/\mathbb Z}\to\beta\)。\(b^2>\beta(1-\beta)\) 时最终全实，反向严格不等式给非实根。最大失败阈值减 \(\tfrac12r^{3/2}-\tfrac38\sqrt r\log r\) 后除以 \(\sqrt r\) 的上极限是 \(\pi^2/6-1/4+(3/4)\log(3/2)\)。[主阶稿](https://hexagonmath.org/2612.00873v1) · [两侧判据](../row-cones-and-runner-thresholds/threshold/strict-real-region.md) · [边界细化](../row-cones-and-runner-thresholds/threshold/first-half-boundary-constant.md) · [三阶上包络](../row-cones-and-runner-thresholds/threshold/upper-envelope-next-constant.md) |
-| 有序点 | [Schubr](../../phase-nine/ordered/schubr-audit.md) 给 \(j=2,3,4\) 的全行全行距和固定阈值、比例阈值的最终交错。[ProgramComputer](https://github.com/ProgramComputer/open-math-research/tree/main/topics/ordered-large-blocks) 另报全阈值统一最终相邻交错及旧行 \(n<5j\) 的结论。[Zuo](https://github.com/AlexZander-666/ordered-partition-large-blocks) 有低次及有界比例结果。MathLab [次数至 13](../first-edge-separation/ordered/full-next-strips.md) 覆盖所有阈值和包含 1 的某个共同开区间，仅断言单行。 |
+| 有序点 | [Schubr](../../phase-nine/ordered/schubr-audit.md) 给 \(j=2,3,4\) 的全行全行距和固定阈值、比例阈值的最终交错。[ProgramComputer](https://github.com/ProgramComputer/open-math-research/tree/main/topics/ordered-large-blocks) 另报全阈值统一最终相邻交错及旧行 \(n<5j\) 的结论。[Zuo](https://github.com/AlexZander-666/ordered-partition-large-blocks) 有低次及有界比例结果，另给出[阈值二](https://github.com/AlexZander-666/ordered-partition-threshold-two)、[三](https://github.com/AlexZander-666/ordered-partition-threshold-three)、[四](https://github.com/AlexZander-666/ordered-partition-threshold-four)的全行全窗口证明。MathLab [次数至 13](../first-edge-separation/ordered/full-next-strips.md) 覆盖所有阈值和包含 1 的某个共同开区间，仅断言单行。 |
 | Gamma 全行与整行 | 各固定 \(j\) 有随 \(j\) 而定的 \((0,\kappa_j]\) 全行全行距区间。次数至 3 已覆盖全阈值、全单位形状。比例阈值最终整行覆盖全部形状及普通端点。[Gamma 稿](https://hexagonmath.org/2612.00306v1) · [三次带](../../phase-ten/ordered/cubic-all-cutoffs.md) · [小形状](../../phase-ten/ordered/small-shape-all-fixed-cutoffs.md) · [增长次数](../linear-rank-interlacing/ordered/earlier-root-separators.md) · [有界方差](../gamma-phase-diagram/ordered/bounded-variance-gamma.md) |
 | 连续相图 | 阈值 9 的第 18421 行等有断开的实根集，局部碰撞可发生在整行已非实的参数内。固定 \(j\ge6\) 的充分大行有断开的实根集。先 \(n\to\infty\)，再 \(\rho=\log(1+\kappa)\sim c\sqrt j\) 且相位收敛时，极限测度有 Lambert 分支判据，反相有显式非实质量。[碰撞与证书](../../phase-nine/ordered/gamma-collisions.md) · [固定形状测度](../../phase-ten/ordered/fixed-cutoff-zero-measure.md) · [大形状比例](../../phase-ten/ordered/finite-shape-nonreal-expansion.md) · [相图](../gamma-phase-diagram/ordered/log-shape-phase-diagram.md) |
 
@@ -44,6 +45,6 @@
 
 ## 复算
 
-在本目录使用 Python 3 运行各项链接的程序。阈值 3 的整数结式和相图区间算术使用 python-flint 0.9.0，其余脚本只需标准库。MathLab 的研究任务通过 [Kanako 入口](../../phase-nine/run_on_kanako.py) 串行执行。每份回执给出主机、资源限制和退出状态。[独立审查](verification/review.md) · [SHA-256](verification/SHA256SUMS)
+在本目录使用 Python 3 运行各项链接的程序。阈值 3 的整数结式和相图区间算术使用 python-flint 0.9.0，有序点的整数证书用标准库回放，重新搜索乘子需 highspy 1.16.1 与 NumPy 2.2.4。其余脚本只需标准库。MathLab 的研究任务通过 [Kanako 入口](../../phase-nine/run_on_kanako.py) 串行执行。每份回执给出主机、资源限制和退出状态。[独立审查](verification/review.md) · [SHA-256](verification/SHA256SUMS)
 
 当前缺口包括单位形状定理中剩余阈值的全行判定、普通划分全行距的统一代数证明、阈值九剩余前缀的内核证书和碰撞边界的完整刻画。
