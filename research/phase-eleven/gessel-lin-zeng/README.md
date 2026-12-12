@@ -234,3 +234,5 @@ python3 -B verify.py
 [负外区间的一致上界](row-reciprocal-exterior.md)使插入行列式在两个外区间 $y<-1$ 和 $y>0$ 共用最佳最终权重 $8/9$。负外区间的比值上确界趋于一。
 
 [双步递推的统一节点区域](diagonal-common-node-domain.md)在前一奇数步满足正留数条件下，覆盖 $q\le-z/(2+\sqrt6)$ 与 $q\ge z/[2(\sqrt{1+\varphi^{-2}}-1)]$ 两侧。
+
+[虚轴判据](diagonal-imaginary-node-test.md)把双步条件下界化为有理函数 $A=zf/g$ 在 $\mathrm i q$ 处的一次取值。同号极点逐项非负。

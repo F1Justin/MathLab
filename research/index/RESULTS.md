@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1038 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1039 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8895,3 +8895,13 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 分别证明时刻 13 与 123 的任意前缀在低一秩节点上的严格符号。半圆积分的两项相消给短前缀界，第三时刻的尾和可由完整卷积控制。其余组通过首步分解传递。
 
 [原文](../phase-eleven/full-height-columns/schubert/three-short-heights-and-one-free.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-DIAGONAL-IMAGINARY-NODE-TEST
+
+设 H′(q)=0 且 q 非零，B=1+E/((q−1)E′)。在前步交错假设下，1+zJ/H ≥ 1−B Re A(iq)/q+Im A(iq)/(4q)。故 B Re A(iq)/q≤1 已足够。
+
+按极点求和并消去常数项。由节点条件给出的椭圆界与配方可逐个控制极点贡献。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-imaginary-node-test.md)
