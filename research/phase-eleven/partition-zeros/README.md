@@ -9,6 +9,8 @@
 | 任意 \(0<\kappa\le1\)、\(j\ge10000\) 的全部行都有简单负根，行距 \(1,\ldots,j\) 严格交错。 | [单位区间](ordered/gamma-ten-thousand.md) · [有理界](ordered/check_ten_thousand.py) · [回执](verification/ten-thousand.log) |
 | 阈值 \(j=2\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2 严格交错。 | [证明](ordered/two.md) · [精确复算](ordered/check_two.py) · [回执](verification/two.log) |
 | 阈值 \(j=3\) 时，全部 \(0<\kappa\le1\) 和所有行均有简单负根，行距 1、2、3 严格交错。40 行起允许指数与尾部尺度在单位区间内独立变化。 | [相邻行](ordered/three.md) · [全行距](ordered/three-window.md) · [结式](ordered/check_three.py) · [常数](ordered/check_three_bounds.py) · [结式回执](verification/three-window.log) · [常数回执](verification/three-bounds.log) |
+| 独立尺度 \(0\le\lambda\le1\)、任意指数 \(a>0\) 的所有行有精确公共正值区间。首个正实奇点合并处给出负实根模的下确界。 | [端点定理](ordered/gamma-fold.md) · [有理界](ordered/check_gamma_fold.py) · [回执](verification/gamma-fold.log) |
+| 同一参数域的 \(j\ge4\) 只需证明同秩根逐行右移。最远行距交错和下一行的简单负根提前成立。 | [递推](ordered/gamma-window.md) · [有理界](ordered/check_gamma_window.py) · [回执](verification/gamma-window.log) |
 | 普通划分 \(j\sim b W(n)^{3/2}\) 的整行零点有显式对数半径与方向联合分布。实根比例由负轴最小项决定。并列处，同一极限参数可以实现两个权重间的任意比例。 | [相图与证明](ordinary/bulk.md) · [精确下包络](ordinary/check_bulk.py) · [回执](verification/bulk.log) |
 | \(\rho=\log(1+\kappa)\sim c\sqrt j\) 时，全相位实际非实根比例有有限和公式，实轴限制的支撑至多分两段。跨过边界，非实比例按平方根增长。 | [定理](ordered/phase-mass.md) · [区间复算](ordered/check_phase_mass.py) · [回执](verification/phase-mass.log) |
 | \(\sqrt j=o(\rho),\ \rho=o(j)\)时，实根比例仅在奇分母有理相位附近保留。完整复零点分布分解为射线和面积两部分。两项相图均先取行极限。 | [定理与证明](ordered/fast-shape.md) |

@@ -7915,3 +7915,19 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 以两个局部乘子同时检验重根和两行共根。大半径时分别用折叠鞍点、变形指数函数和奇数峰的双边 theta 级数排除共同零点。
 
 [原文](../phase-eleven/partition-zeros/ordinary/ordinary-three.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
+
+### ML-GAMMA-COMMON-POSITIVITY-EDGE
+
+阈值 \(j\ge2\)，尺度 \(0\le\lambda\le1\)，任意独立指数 \(a>0\)。\(D_b=1-X+bY\) 时所有行 \([z^n]D_b^{-a}\) 的公共正值集在 \(b\ge0\) 上恰为 \([0,\max_{x>0}(X(x)-1)/Y(x)]\)。端点处 \(-\log D_b\) 每个正次系数严格正，越过端点后两列系数均有无穷多个正项和负项。
+
+用乘子消去分母正实重根缩放后的正系数，再证明乘子带来的对数项逐项严格正。反向用 Pringsheim 定理。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-fold.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-fold.log)
+
+### ML-GAMMA-SAME-RANK-WINDOW
+
+阈值 \(j\ge4\)，尺度 \(0\le\lambda\le1\)，任意独立指数 \(a>0\)。若前缀中的各行有简单负根，且同秩根逐行严格右移，则前缀全允许行距严格交错，下一行有简单负根并满足最远行距的严格比较。
+
+以一次乘子对消首个长尾项，结合正值区间端点证明加权最大值位于最近窗口。尾部无法改变最远比较的根处符号。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-window.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-window.log)

@@ -1,0 +1,7 @@
+kanako
+kanako_before {"available": 12001878016, "swap_free": 28672, "memory_stall_10s": 0.0, "disk_free": 3077602721792}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+short4<=50738/93555  short5+<=456224627/1052493750  delayed<=268053/616000
+signed tail<=43/48
+peak_bytes 11591680
+exit_status=0

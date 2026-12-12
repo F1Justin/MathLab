@@ -224,3 +224,24 @@ The last section records an implication of a reported upstream
 strict sign. The public splitness statement alone does not supply
 this input. The [small-row calculation](singleton.log) and the
 unconditional asymptotic result are independent of it.
+
+## The exact common interval and the delayed comparison
+
+One isolated reader checked [the common positivity interval](../ordered/gamma-fold.md)
+including the two normalizations, the integral equation, multiplier
+inequalities and infinite-sign argument. The review identified
+[ProgramComputer's result at the ordered point](https://github.com/ProgramComputer/open-math-research/blob/main/topics/ordered-large-blocks/sharp-edge.tex)
+(inspected source blob ac3d98f8595936de33bd2b5546655941e9d0f795).
+The text distinguishes the common interval from any finite prefix
+and includes the reviewer's support argument for uniqueness on
+the critical circle. See [the rational checks](gamma-fold.log).
+
+A different isolated reader checked [the window implication](../ordered/gamma-window.md)
+including \(j=4,\lambda=0\), the potentially unbounded exponent,
+the short histories, and the delayed geometric bound of \(43/48\).
+The reviewer observed that the induction only invokes strict
+rightward movement at each existing rank. We state that precise
+hypothesis and spell out the resulting first-contact test.
+The [constant checks](gamma-window.log) are independent of the
+previous script. Neither implication establishes rightward movement
+for an arbitrary exponent.
