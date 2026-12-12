@@ -99,3 +99,5 @@
 [两种最高列高与低一秩空板](schubert/two-height-empty-interlacing.md)证明所有选列集的剥离贡献根位均不超过低两秩空板，因而低一秩空板严格交错任意这样的旧行。
 
 [连续追加两行](schubert/two-row-comparison.md)将第二行的全部延长方式归约到一对与第二次延长列数无关的多项式。起始秩 2 至 12、宽 1 至 8 的比较以整数余式链核对。
+
+[两行延长中的二项式系数比](schubert/two-row-binomial-order.md)证明中间行剥离项的 Laguerre 展开权相对双强制系数严格递减，允许末段取负值。

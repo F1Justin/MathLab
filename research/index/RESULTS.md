@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 916 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 923 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7819,3 +7819,13 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 一致最终定理把问题约化为有限前缀，再应用单例射线与原有全分类。
 
 [原文](../phase-eleven/partition-zeros/ordinary/ordinary-contact.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
+
+## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-TWO-ROW-BINOMIAL-ORDER
+
+满高板连续追加两行的中间行剥离项在 P 基中的系数 d_j 除以二项式 C(W+2,j+2) 后在分母正的初段严格递减，余下各 d_j 非正。
+
+把所需相邻差展开到短列数 S 的二项式基，利用两侧余量与相邻二项式的精确比值控制唯一可能的负项。
+
+[原文](../phase-eleven/full-height-columns/schubert/two-row-binomial-order.md)
