@@ -1,0 +1,8 @@
+kanako_before {"available": 12503494656, "swap_free": 262144, "memory_stall_10s": 0.0, "disk_free": 3076266618880}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+c7e5f533ce81cbd09a845c2c7de355ceacbd63783eb758ac523dde7f05387757  check_adjacent_nine.py
+ranks 2 63 group/rank pairs 28096 using shifted interval 139
+all n >= 64 quadratic forms 511
+checked_exit=0
+peak_bytes 74633216

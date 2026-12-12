@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1059 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1067 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -9145,3 +9145,13 @@ Ax 微分定理、无穷远阶数与反射后的线性关系消元。
 一致控制移动窄带内外曲率，优化一个长度至多 \(\delta\) 的区间与窄带的交长。
 
 [原文](../phase-eleven/partition-zeros/ordered/gamma-tail-modulus.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-contacts.log)
+
+## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-ADJACENT-NINE
+
+秩 n 任意多列，高度不超过 min(9,n−1)，空集权一且每个非空选列集任取固定有限非负权，追加空行后两行只有简单负根且严格交错，行差严格交错旧行。
+
+交叉行列式对权线性，奇偶行分别排除低秩与高秩中心，端点用 Jacobi 比值差。中间区间用逆递推化为正定二次型，整数 Bernstein 系数覆盖所有秩。
+
+[原文](../phase-eleven/full-height-columns/schubert/adjacent-nine.md)

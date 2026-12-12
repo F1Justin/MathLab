@@ -284,7 +284,10 @@
     "research/phase-eleven/full-height-columns/verification/initial-marks-kanako.log": "ee6453c21dfd7ad845cb601d37d977b6344ef0ba447f37827da85404a2664bd6",
     "research/phase-eleven/full-height-columns/schubert/three-short-heights-and-one-free.md": "469a789715bbd9bacc0b38891d0ed56f8fc56b1e7c95492507e1a5cdb20949bc",
     "research/phase-eleven/full-height-columns/schubert/check_three_marks.py": "252746a723fe80b7470cd2ae343e72f4712c943f35233bc173c2e8e9a0942cab",
-    "research/phase-eleven/full-height-columns/verification/three-marks-kanako.log": "6f06c8e8d5e2d37ad31107c7bb7f8a7cf1cafc847f6d3850fc1dbba5512d7615"
+    "research/phase-eleven/full-height-columns/verification/three-marks-kanako.log": "6f06c8e8d5e2d37ad31107c7bb7f8a7cf1cafc847f6d3850fc1dbba5512d7615",
+    "research/phase-eleven/full-height-columns/schubert/adjacent-nine.md": "11907628d49252b3cfc88ba00e0ec7cde3ba6f4282babab65c1feadb5f611934",
+    "research/phase-eleven/full-height-columns/schubert/check_adjacent_nine.py": "c7e5f533ce81cbd09a845c2c7de355ceacbd63783eb758ac523dde7f05387757",
+    "research/phase-eleven/full-height-columns/verification/adjacent-nine-kanako.log": "893a335e0c8e98c02a35bfbfe3923e89a303a5980653d99964e2178c556eef4b"
   },
   "subsequent_scope": [
     {
@@ -535,6 +538,11 @@
       "base_commit": "2a9704a24921557d6f1f4290191745d31fe77c92",
       "decision": "全秩共同交错，包含较短长列高度为三的双列问题。两根自由长列尚未全部闭合。",
       "proof_status": "半圆积分相消、反向尾和与低一秩符号分解。Kanako 以整数区间重放秩 4 至 223 的所有正节点、全部末列高度。"
+    },
+    {
+      "base_commit": "e37b1add7ddc1e57dd280ddbd5038a67492e79df",
+      "decision": "高度至多九的棋盘追加空行全秩闭合，延长列和无高度上限的推广仍待证明。",
+      "proof_status": "解析排除中心及端点的共同零点。中间区间 511 个含秩参数的二次型和秩 2 至 63 的 28,096 个组与秩组合均经 Kanako 整数 Bernstein 证书复核。"
     }
   ]
 }
