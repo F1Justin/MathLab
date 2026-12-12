@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1043 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1050 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8993,3 +8993,13 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 精确平移正端点，分别处理无理旋转和有理旋转，并用超越性排除有理退化中的端点取整歧义。
 
 [原文](../phase-eleven/partition-zeros/ordinary/ordinary-count-rounding.md) · [核验](../phase-eleven/partition-zeros/verification/tangent.log)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-ROOT-THREE-UNEQUAL-BRANCHES
+
+存在至多 32 个平面点的 31 项距离 √3 观测表，任意真染色至多 15 项同色，允许重复观测。
+
+绕分支两端按特定顺序转动，长度五、十三、十三的三条链若分别取满则末点均与原点同色。三个末点互为单位距离，故至多一条链取满。
+
+[原文](../phase-eleven/unit-distance/sqrt-three-unequal-branches.md)
