@@ -9155,3 +9155,29 @@ Ax 微分定理、无穷远阶数与反射后的线性关系消元。
 交叉行列式对权线性，奇偶行分别排除低秩与高秩中心，端点用 Jacobi 比值差。中间区间用逆递推化为正定二次型，整数 Bernstein 系数覆盖所有秩。
 
 [原文](../phase-eleven/full-height-columns/schubert/adjacent-nine.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
+### ML-PART-GAMMA-TANGENCIES
+
+固定阈值的任一正形状紧区间内，不同最小模共轭类发生相切或与重奇点等模的形状与负实标记对只有有限个。
+
+沿假想实解析弧微分，以共同半径和参数方向消去尺度，再用 Ax 超越次数与线性式唯一分解。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-tangencies.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-contacts.log)
+
+### ML-PART-GAMMA-SECTOR
+
+固定 \(j,\kappa\)，极限非实比例为零当且仅当负实标记下最小奇点辐角覆盖整个 \((0,\pi/j)\)。此时支撑是一条射线，端点由正实双根决定，内部角度严格单调且密度解析为正。
+
+沿上半平面唯一支延拓，边界法导数给严格角度符号，概率总质量限制扇区。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-zero-locus.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-contacts.log)
+
+### ML-PART-GAMMA-EVENTUAL-COMPONENTS
+
+固定 \(j\ge2\)，除有限个零比例形状外，极限非实比例为零即给所有充分大行全窗口严格交错。最终简单负根、最终相邻以及最终全窗口三种形状集都只有有限多个连通分支。避开例外形状的正紧区间上三种全行测试均可约到有限行。
+
+相切形状有限性结合单切口、双根端点、外部根符号和大小形状两端的分离。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-zero-locus.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-contacts.log)

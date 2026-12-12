@@ -29,6 +29,7 @@
 | 指数余项在上半平面的零点，虚部相邻间距严格大于 \(2\pi\)。每个阈值至多有 \(\lfloor(j-2)/4\rfloor\) 个形状可能出现固定奇点，且只能出现在超越形状。 | [严格间距与固定奇点](ordered/gamma-fixed-exceptions.md) |
 | 重根按完整重数计入后，其占比在正参数紧集上一致趋零，范围覆盖整个复平面。 | [复平面重根](ordered/gamma-multiple.md) |
 | 固定 \(j\ge6\)，非实根比例在大形状端严格递减，每个充分靠后的相位半周期有两处二阶导数跳跃。换到倒数坐标后，一阶导数的连续模主阶是 \(\delta\log^3(1/\delta)\)。 | [曲率跳跃](ordered/gamma-nonanalytic.md) · [精确连续模](ordered/gamma-tail-modulus.md) · [有理核验](ordered/check_gamma_contacts.py) · [回执](verification/gamma-contacts.log) |
+| 各固定阈值的零比例集合可由负实标记下的角度覆盖判定。除有限个形状外，零比例都给出从某行起的全行距严格交错。正形状紧区间只要避开这些例外，全行性质就化为有限前缀。 | [实根区域](ordered/gamma-zero-locus.md) · [相切形状有限性](ordered/gamma-tangencies.md) |
 | Gamma 的鞍点标准差与阈值之比有界、次数趋于无穷时，局部方差未退化的根秩有全行距严格交错和统一位移。最远行距上还得到严格间隙的首项。 | [行差证明](ordered/variance-drift.md) · [恒等式](ordered/check_variance.py) · [回执](verification/variance.log) |
 | \(\rho=\log(1+\kappa)\sim c\sqrt j\) 时，全相位实际非实根比例有有限和公式，实轴限制的支撑至多分两段。跨过边界，非实比例按平方根增长。 | [定理](ordered/phase-mass.md) · [区间复算](ordered/check_phase_mass.py) · [回执](verification/phase-mass.log) |
 | \(\sqrt j=o(\rho),\ \rho=o(j)\)时，实根比例仅在奇分母有理相位附近保留。完整复零点分布分解为射线和面积两部分。两项相图均先取行极限。 | [定理与证明](ordered/fast-shape.md) |

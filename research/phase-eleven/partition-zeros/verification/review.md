@@ -703,3 +703,19 @@ estimates, and the extreme limit points of the normalized
 modulus. The [exact identities](../ordered/check_gamma_contacts.py)
 are [replayed here](gamma-contacts.log). They do not certify
 asymptotic row floors.
+
+## Exceptional contacts and the eventual strict region
+
+Independent adversarial review checked the field dimension
+in the varying-shape argument, the test at the zero auxiliary
+parameter, the case of opposite roots and the constant term
+that excludes them. In the [zero-locus argument](../ordered/gamma-zero-locus.md)
+the boundary branch still gives the potential on each open side
+at a possible extra tie. The reviewer verified the strict Hopf
+sign, the angular endpoint and sector-covering criterion, the
+analytic fold inputs, the shift error and the compact-cover
+quantifiers. Simple negative-rootedness is explicitly required.
+The finite set may contain shapes where a separate argument
+succeeds. No numerical upper bound on the row floor follows.
+The [contact identities](../ordered/check_gamma_contacts.py)
+were [replayed with rational arithmetic](gamma-contacts.log).
