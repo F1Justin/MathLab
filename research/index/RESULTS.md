@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1073 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1076 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -9225,3 +9225,13 @@ N=2d，θ_N=1/[36(N+2)(1/2+log N)]，0<q+z≤θ_N 且 q,z>0 时 G_{N−1}'(q,z) 
 实轴尾部作一致圆周比较，紧标记上用 Lambert 分支竞争，利用两侧斜率之差在正实折点精确判定。
 
 [原文](../phase-eleven/partition-zeros/ordered/gamma-log-window.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-log-window.log)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-DENSE-PREFIX-WINDOW
+
+若 z≥2φ²(d+1)²，0<u≤φ²，其中 φ 为黄金比，则 G_{2d−1}'(−u,z)≠0，且所有 1≤j≤2d+1 的 F_j 全实根、非零根简单，奇数步满足正留数条件。
+
+将最后两块单格砖重铺为双格砖，逐位置条件概率给出二项分布下界，逆矩和对数比较把相邻权比压至二次界。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-dense-prefix-window.md)

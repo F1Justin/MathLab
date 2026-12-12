@@ -244,3 +244,5 @@ python3 -B verify.py
 [双步判据两侧极点的锐利尺度](diagonal-sharp-pole-scales.md)给出负根 $|r|/z$ 下确界的渐近常数 $\pi^2/4$，正根下确界则精确等于全双格路径的首根，并确定其缩放极限。
 
 [小参数端的前缀估计](diagonal-sparse-prefix-window.md)利用正根位置和参数的联合下界，将前 \(2d+1\) 步的实根区间拓宽到 \(1/(d\log d)\) 量级。
+
+[大参数端的二次界](diagonal-dense-prefix-window.md)把 \(2d+1\) 步以内实根性的充分下界降至 \(2\varphi^2(d+1)^2\)，消去原先的对数平方。

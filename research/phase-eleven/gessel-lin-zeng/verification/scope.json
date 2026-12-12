@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "f935bda1bcade1c4bfb790297fb0760e9f359cd9e7476b14d23e2a9aa6431b75",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "b2a612abc9043c40ffba0e6919086d4729ab18db1c67d64495308be4c5a23347",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -113,7 +113,8 @@
     "research/phase-eleven/gessel-lin-zeng/diagonal-shifted-node-test.md": "82ce391d1d64a69d46d5d3b9223d108f3d3b7ed0407aed6078f7dd7aee14caf4",
     "research/phase-eleven/gessel-lin-zeng/diagonal-explicit-parameter-windows.md": "2f66b377e7f5170701623073f33ba0fcc2561b998bb71a162e422c1344415713",
     "research/phase-eleven/gessel-lin-zeng/diagonal-sharp-pole-scales.md": "f3b70e8eb50f65933675a60fc49c1fd9501ff493f3db8a85eaacfde8bd357ec0",
-    "research/phase-eleven/gessel-lin-zeng/diagonal-sparse-prefix-window.md": "9a9ded190eddec45d60cf80a8e0a3c9a076d1079ae70cfb3e08a5303b13ffef5"
+    "research/phase-eleven/gessel-lin-zeng/diagonal-sparse-prefix-window.md": "9a9ded190eddec45d60cf80a8e0a3c9a076d1079ae70cfb3e08a5303b13ffef5",
+    "research/phase-eleven/gessel-lin-zeng/diagonal-dense-prefix-window.md": "c20388c16f577599863e5f6aad8650cd12ddc5f290a29a84bcabc7c1d4723888"
   },
   "subsequent_scope": [
     {
@@ -474,6 +475,11 @@
       "base_commit": "bc861955b59c2bf0e2b44d844cbd7ab69216f079",
       "decision": "双步递推小参数区间扩大，保留旧界与新界中较大者，中间参数与等权全秩仍开放。",
       "proof_status": "解析证明。用逐位置条件概率限制前缀的指数矩，再用原有正留数归约。"
+    },
+    {
+      "base_commit": "b037ff54a6a560e839d6ceaa432b1e3470927975",
+      "decision": "双步递推的大端已有显式二次界。两端之间及等权全秩仍开放。",
+      "proof_status": "解析证明。耦合二项分布控制末尾重铺的权重比，再用原有的双步正留数归约。"
     }
   ]
 }
