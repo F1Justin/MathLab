@@ -99,7 +99,7 @@ def verify(seed):
     p = n+1
     d = F(1,p)
     phases = {v:F(x) for v,x in seed["runners"]}
-    assert len(phases) == n
+    assert len(seed["runners"]) == len(phases) == n
     times = threshold_points(list(phases.items()), p)
     grid = {int(2*p*t) for t in times if (2*p*t).denominator == 1}
     residues = {k%p for k in grid}
@@ -149,7 +149,7 @@ def verify(seed):
              for (u,v),a in best.items() if u<v and (v,u) in best]
     assert len(pairs) == count
     win,u,v,a,b = max(pairs)
-    assert win == radius and 3*win < 1-d
+    assert win == radius and d+3*win < F(1,2)
     print("n",n,"contacts",total,"grid",size,"classes",classes,
           "free",free,"small",tiny,"slack",slack)
     print("signed speeds", *sorted(v*sign for v,sign in witness.items()))

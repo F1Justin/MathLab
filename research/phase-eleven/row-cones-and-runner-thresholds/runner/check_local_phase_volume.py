@@ -19,7 +19,7 @@ def component_probability(vertices, clauses):
     tests = [(sum(index[v] for v in a), sum(index[v] for v in b))
              for a,b in clauses]
     valid = [u for u in range(1, size)
-             if all(a & u or b & u != b for a,b in tests)]
+             if all((a & u) or (b & u) != b for a,b in tests)]
     nodes = sorted({F(sign,v) for v in vertices for sign in (-1,1)})
     initial = [F(1)] + [F(0)]*(size-1)
     for left,right in zip(nodes,nodes[1:]):
@@ -56,6 +56,7 @@ def verify(seed, expected):
     n = seed["n"]
     p = n+1
     phases = {v:F(x) for v,x in seed["runners"]}
+    assert len(seed["runners"]) == len(phases) == n
     assert min(phases) >= 2 and max(phases) == 128
     assert all((4*p*x).denominator==1 for x in phases.values())
     sites = threshold_points(list(phases.items()), p)

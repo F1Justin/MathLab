@@ -1,8 +1,8 @@
-kanako_before {"available": 12161880064, "swap_free": 258048, "memory_stall_10s": 0.0, "disk_free": 3077840904192}
+kanako_before {"available": 12380176384, "swap_free": 28672, "memory_stall_10s": 0.0, "disk_free": 3077602934784}
 enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
 kanako
 9ce255073931846a89374793f96644997ec2e2f08e5e2cf53c0ff5f3cf3b28f5  runner/check_prime_grid_witnesses.py
-c1dedb7497d63acd56ae44a7fe0fe0fee81840acbf3eb48a4e3baefb5fdb535e  runner/check_fixed_speed_contacts.py
+ca3c40d204128f70b145f657624260922b82adaf3d8139cd666e44eddf5c3695  runner/check_fixed_speed_contacts.py
 c1040942b15ea1ee36e95f0384918b25d56b4f30b432dd1b3629398b00620892  verification/runner/tight-58-to-62.json
 n 58 contacts 124 grid 96 classes 50 free 25 small 51 slack 1/236
 signed speeds -114 -102 -100 -92 -90 -76 -74 -60 -58 -54 -44 -42 -28 -26 -24 -18 -16 -10 -4 2 6 12 14 20 22 30 34 36 38 40 46 48 50 52 56 62 64 66 68 72 78 80 82 84 86 88 94 98 104 112 116
@@ -26,4 +26,4 @@ contacts_exit=0
 Two-terminal comparison verified for 2 <= n <= 12, 1 <= W <= 8, all first extensions.
 Both symbols and their root order agree with exact Motzkin counts.
 two_rows_exit=0
-peak_bytes 15876096
+peak_bytes 17461248
