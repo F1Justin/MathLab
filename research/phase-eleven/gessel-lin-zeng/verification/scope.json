@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "8589a1a915e9eb536c47d3480222779b015abeb3afb3dbe48447355f7240fc35",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "b9dcda4859ff1f60604bb48eb7a591f3ba34133b6308503e2619590cf7eae890",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -90,9 +90,12 @@
     "research/phase-eleven/gessel-lin-zeng/check_diagonal_turan.py": "be75d2b6a44e3f3ba9cda6fd6adc31e46e019de38cdfc4e5130cc03f5ef8198f",
     "research/phase-eleven/gessel-lin-zeng/verification/diagonal-turan-kanako.log": "4f0d594782f8b46db54d81560a0c5ca38909d90afdddeb8ca4614fd92eb60ecf",
     "research/phase-eleven/gessel-lin-zeng/diagonal-first-newton.md": "ded3d6de0a21e57d1efe3dad2ecf165cb5bb6a36afa464ff5c788164b512ba05",
-    "research/phase-eleven/gessel-lin-zeng/diagonal-third-retained.md": "70fce5bb00348f713fcf717f84c63d37375895a3597a9f740a30288a8bd4423b",
+    "research/phase-eleven/gessel-lin-zeng/diagonal-third-retained.md": "03e409092cae0ec01e0b4766da958403f8e310b4da0e083f66a2cabf586a6375",
     "research/phase-eleven/gessel-lin-zeng/check_diagonal_cubic.py": "daa6a83f6a7a8f5282ac330fa11af5a5fd754e45b22fc43140ee2146c4f7ecae",
-    "research/phase-eleven/gessel-lin-zeng/verification/diagonal-cubic-kanako.log": "6681b3b35799ea53738f93ad3f2b82869719e340669abc4f7b969f61d47808cd"
+    "research/phase-eleven/gessel-lin-zeng/verification/diagonal-cubic-kanako.log": "6681b3b35799ea53738f93ad3f2b82869719e340669abc4f7b969f61d47808cd",
+    "research/phase-eleven/gessel-lin-zeng/diagonal-second-newton.md": "d7c10bf817a8f89d062ad3b34011ea4a983047ee7305855bb37fafbd0c1fdd45",
+    "research/phase-eleven/gessel-lin-zeng/check_second_newton.py": "753b9bd1336bef2656d017fce413eebd64d98355ebb7ff75a62903e45de13f91",
+    "research/phase-eleven/gessel-lin-zeng/verification/second-newton-kanako.log": "92ec5bdcd7a03ae5b904ec5aae6154aecb23d4f9ea132b1a1c46ac951c044827"
   },
   "subsequent_scope": [
     {
@@ -388,6 +391,11 @@
       "base_commit": "1e2352636155b5dd1753b0ba8a1bbfc8ceef9dcb",
       "decision": "闭合等权保留三字母的一整条对角线，参数 k 无上限。",
       "proof_status": "解析归纳结合时间二十的整系数 Sturm 起点，另用已有初段覆盖 3≤k≤18。核对修正项消去、根穿越重数及全实轴余量。"
+    },
+    {
+      "base_commit": "e36ed1933254f185f9aa70631ff24a9d3ae16b01",
+      "decision": "保留三阶矩平移，由判别式和平方余量取得第二列精确牛顿常数及无条件混合符号。",
+      "proof_status": "解析证明覆盖时间二十一以后，Kanako 整系数 Sturm 链补齐 5 至 20 的全部起点。另明确三次式降次时有限根簇重数的论证。"
     }
   ]
 }

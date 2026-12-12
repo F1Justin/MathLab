@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 948 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 951 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8067,3 +8067,13 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 在超过端点的每个标记处，低于该标记的根数单调增加且不能有上界，否则最终符号固定。紧区间上的单调收敛给一致性。
 
 [原文](../phase-eleven/partition-zeros/ordered/unit-theorem.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-DIAGONAL-SECOND-NEWTON-SHARP
+
+对 n≥5 及 q≠1，g_{n,1}g_{n,3}<(2/3)g_{n,2}² 且 H_{n,2}>0，q=1 取等。2/3 最优。任意固定 n=2k−i，保留数 0 至 3 的可用等权项逐项向左严格交错。
+
+从三次判别式得牛顿界，令 X=Y−1 并在混合行列式中保留 S−4，用两次配方得严格正的标量下界。q=0 的比值决定常数。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-second-newton.md)

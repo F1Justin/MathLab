@@ -1,0 +1,24 @@
+kanako_before {"available": 12383428608, "swap_free": 262144, "memory_stall_10s": 0.0, "disk_free": 3077571645440}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+753b9bd1336bef2656d017fce413eebd64d98355ebb7ff75a62903e45de13f91  check_second_newton.py
+be75d2b6a44e3f3ba9cda6fd6adc31e46e019de38cdfc4e5130cc03f5ef8198f  check_diagonal_turan.py
+86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec  verify.py
+n=5: strict mixed degree 8, strict Newton degree 8
+n=6: strict mixed degree 10, strict Newton degree 10
+n=7: strict mixed degree 12, strict Newton degree 12
+n=8: strict mixed degree 14, strict Newton degree 14
+n=9: strict mixed degree 16, strict Newton degree 16
+n=10: strict mixed degree 18, strict Newton degree 18
+n=11: strict mixed degree 20, strict Newton degree 20
+n=12: strict mixed degree 22, strict Newton degree 22
+n=13: strict mixed degree 24, strict Newton degree 24
+n=14: strict mixed degree 26, strict Newton degree 26
+n=15: strict mixed degree 28, strict Newton degree 28
+n=16: strict mixed degree 30, strict Newton degree 30
+n=17: strict mixed degree 32, strict Newton degree 32
+n=18: strict mixed degree 34, strict Newton degree 34
+n=19: strict mixed degree 36, strict Newton degree 36
+n=20: strict mixed degree 38, strict Newton degree 38
+checked_exit=0
+peak_bytes 14032896
