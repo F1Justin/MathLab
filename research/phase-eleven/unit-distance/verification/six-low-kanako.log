@@ -1,0 +1,37 @@
+kanako
+96e70de2c92953bf8c8b0016d10b73181c3f0237e6532b06f812895c23800880  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-low-triples.cvIOljbs/research/phase-eleven/unit-distance/verify-six-low-list.cpp
+c003d143f9449c735dcfc84432234cfc82d6f8126f09dad654e40635393f08cd  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-low-triples.cvIOljbs/research/phase-eleven/unit-distance/verify-six-low-pairs.py
+fcde5a3508eae5ab9be1952fb2f32a5390729092485eb87a626a54ecab888e4d  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-low-triples.cvIOljbs/research/phase-eleven/unit-distance/run-six-low.sh
+4959b1dd8fa460dcceee938beccf1978789214eab8db88ed5d04b97a400f5dbb  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-low-triples.cvIOljbs/research/phase-eleven/unit-distance/planar-exterior/verify-three-old-list-flexibility.py
+5ed8b9eca31bcc0994aae127da3374704e05e026e97c5ca0c6c0fcc360aa715c  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-low-triples.cvIOljbs/research/phase-eleven/unit-distance/planar-exterior/verify-exterior-triple-colouring.py
+b48f6a61ef48ded13e8e249c86d81447af5bb39aed06fe91d303b8f016bb0618  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-low-triples.cvIOljbs/research/phase-eleven/unit-distance/planar-exterior/finish-unit-circle-cover.py
+2f1e45b985042fdc63139b68b582b0523e00143ac4f48d3b1d0b0d22afb74ba2  /data/justin/mathlab-runs/phase-eleven-01a25b36/canonical-replay/out/ordinary-six-low-triples.cvIOljbs/research/phase-eleven/unit-distance/verification/planar-circle-complete.json
+guard_before not-found inactive
+kanako_before {"available": 12527497216, "swap_free": 28672, "memory_stall_10s": 0.0, "disk_free": 3078164635648}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+3306 1 4
+3307 2 5
+3308 1 1
+3309 2 3
+3440 0 0
+3441 1 1
+3443 2 3
+3447 3 11
+3448 1 1
+3449 2 3
+3451 3 11
+3452 1 2
+3873 2 5
+3875 2 6
+3879 2 9
+3885 2 5
+3887 3 11
+3948 2 10
+3958 3 11
+7916 2 3
+Checked pair minimum 24 and edges 12950
+{"anchored_triples": 83113100, "attainer": [2396, 4735], "minimum": 24, "missing": 0, "models": 984, "pairs": 20604990, "positions": 6420, "triple_attainer": [485, 1700, 2396], "triple_minimum": 3}
+peak_bytes 190734336
+guard_exit 0
+LoadState=not-found
+ActiveState=inactive

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 836 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 846 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7113,3 +7113,21 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 三角矩阵加秩一项，并由对角行次数计非零谱重数。
 
 [原文](../phase-eleven/partition-zeros/ordered/endpoint-correlation.md) · [核验](../phase-eleven/partition-zeros/verification/endpoint.log)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-SIX-LIST-SHARP
+
+对六点平面诱导单位图，五色母集中保证任意名单可染所需预定三色名单点数的最大值为三，其余点各有两色。恰有三种同构类型取等。
+
+手证中央三角形的下界，用二十个图代表枚举名单，排除对径矛盾，给出三种取等坐标。
+
+[原文](../phase-eleven/unit-distance/six-low-list.md)
+
+### ML-UNIT-SIX-AT-MOST-THREE
+
+固定 1693 点底图的任意六个每点至多有三个旧邻点的平面新增点均可五染。984 份底色中，恰三接触位置对和含边三点组同时留下三色的最少份数分别为 24 和 3。
+
+从名单极值分类中选预定点，用全部 6420 个恰三接触位置核验共同底色。
+
+[原文](../phase-eleven/unit-distance/six-low-list.md)
