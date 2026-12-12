@@ -1,0 +1,11 @@
+kanako
+public_source=https://github.com/F1Justin/MathLab/blob/cb4dcea99f3993a05111e9d34b0952449d9df5f3/research/phase-eleven/partition-zeros/ordinary/check_margin_terms.py
+298eff8e35406d547faec80a2db297168dbde2906b7691c0551b32259fa0272e  check_margin_terms.py
+check_margin_terms.py: OK
+kanako_before {"available": 12688224256, "swap_free": 40960, "memory_stall_10s": 0.0, "disk_free": 3076308541440}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+3 + L_1 >= 438741505/4853786301 at b=1
+Jensen recurrence and derivatives, cancellation of quadratic displacement
+real fold, reciprocal margin, ordinary correction and Airy scaling constants
+peak_bytes 11837440
+exit_status=0

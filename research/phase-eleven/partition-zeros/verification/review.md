@@ -583,3 +583,31 @@ inputs and the public digests in the [scan](corrected.log)
 and [independent witness](corrected-witness.log). The [proof](../ordinary/corrected-first.md)
 links to the proposed comparison and the earlier partial ranges.
 The new failure concerns the strengthened comparison only.
+
+## The optimal correction and the identity of the minimizer
+
+One independent audit checked the folded and separated integrals
+with a quadratic multiplier, the two threshold-three regimes, and
+the strict order of logarithmic velocities after the finite
+multiplicative Hermite approximation. The finite root dynamics
+have antecedents in the literature cited at (8). The earlier
+account of the order of the ordinary threshold-three correction
+is distinct from the exact coefficient computed here.
+
+A second reader examined the upper bound on competing radii, the
+exclusion of the smaller real saddle, both signs in the derivative
+identity, the fixed contour, the Airy displacement and the summation
+over varying row distances. The first reader also obtained a
+different local proof by division by the phase derivative after
+canceling both stationary values. Both give the same rank term.
+The [earlier paper](https://hexagonmath.org/pdf/2611.01129v4#page=15)
+already has the unit-weight Airy scale and bounded shifts. The new
+claims use the exact center to distinguish ranks and exclude all
+competing minima. They also give the full ratio at distances of
+the order of a gap divided by the displacement per row.
+
+The [rational checks](../ordinary/check_margin_terms.py) and
+[receipt](margin-terms.log) cover the exponential tail bound,
+finite Jensen identities, cancellation and the first terms of
+the fold expansions. The asymptotic proofs require no extrapolation.
+Neither starting row for the eventual assertion is made effective.

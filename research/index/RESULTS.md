@@ -7050,6 +7050,8 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 
 [原文](../phase-eleven/unit-distance/six-exterior.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-GAMMA-TWO-UNIT-INTERLACING
 
 阈值 \(j=2\)，任意 \(0<\kappa\le1\) 及每个 \(n\ge0\)，Gamma 行有 \(\lfloor n/2\rfloor\) 个简单负根，与后 1、2 行严格交错，后行最右根更靠右。常数行取空根约定。
@@ -7278,6 +7280,8 @@ GLZ 固定时间对角端点的连续变形 B_n 在所有阶均满次数且只�
 
 [原文](../phase-eleven/unit-distance/five-sites-contact-extremizers.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-GAMMA-THREE-UNIT-WINDOW
 
 阈值 \(j=3\)，每个 \(0<\kappa\le1\) 的全部 Gamma 行有简单负根，与后 1、2、3 行分别严格交错，后行最右根更靠右。常数行取空根约定。
@@ -7323,6 +7327,8 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 对 4+1+1 的余下八组提供完整配色，独立复核全部 1699 个顶点与每条单位边。
 
 [原文](../phase-eleven/unit-distance/six-large.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-GAMMA-ALL-LARGE-CUTOFF-WINDOWS
 
@@ -7373,6 +7379,8 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 证明旧行和行差的 Jacobi 降阶具有完全相同的权变换，用正特征向量将目标权提升至任意大秩，再保持严格交错逐级下降。
 
 [原文](../phase-eleven/full-height-columns/schubert/all-ranks-rectangle-interlacing.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-GAMMA-PHASE-PHYSICAL-MASS
 
@@ -7451,6 +7459,8 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 在旧行根处利用全延长和式严格为正，按行差分量的单次变号转移到部分延长。乘积权以嵌套条件抽样给出所需单调性。
 
 [原文](../phase-eleven/full-height-columns/schubert/all-ranks-arbitrary-row.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-GAMMA-FIXED-SHAPES-ALL-SHIFTS
 
@@ -7532,6 +7542,8 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-bezout-certificate.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-GAMMA-ORDERED-REAL-RECURRENCE
 
 对 \(j\ge10^8\)，指数为 1、任意 \(0\le\lambda\le1\) 的规范化行在所有行号均简单负实且与后 \(1,\ldots,j\) 行严格交错，含有序点。
@@ -7578,6 +7590,8 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-bezout-endpoints.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-PART-LEAN-GRAEFFE-CHAIN
 
 Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件即推出首项实分裂。首项系数非负且常数项为正时，所有根简单负实。各行允许不同的链长。
@@ -7613,6 +7627,8 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 连续改变 Laguerre 增量的斜率，在其各根判号。取 c=N 后按最后两个正内部时刻分解行差。
 
 [原文](../phase-eleven/full-height-columns/schubert/two-terminal-root-order.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-GAMMA-ORDERED-CUTOFF-SIXTY
 
@@ -7661,6 +7677,8 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 双计数十点的单重、二重、三重关联，判定四种可行类型并分别构造，结合六点和八点分类完成全参数刻画。
 
 [原文](../phase-eleven/unit-distance/half-unit-circle-equality.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-PART-CRITICAL-JOINT-LAW
 
@@ -7744,6 +7762,8 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 
 [原文](../phase-eleven/erdos-selfridge/five-outside-prime-direct.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-GAMMA-UNIT-CUTOFF-TEN-THOUSAND
 
 任意 \(0<a\le1,\ 0\le\lambda\le a\)，阈值 \(j\ge10000\) 的双参数行在所有行号均简单负实，行距 \(1,\ldots,j\) 严格交错。特别地覆盖 \(0<\kappa\le1\) 全部 Gamma 形状。
@@ -7771,6 +7791,8 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 在中间行的根处对满高选列项与双强制项分别用相反方向的单调重加权。有限范围用精确负余式链复算。
 
 [原文](../phase-eleven/full-height-columns/schubert/two-row-comparison.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-PART-PASCAL-FARTHEST-SHIFT
 
@@ -7848,6 +7870,8 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 
 [原文](../phase-eleven/full-height-columns/schubert/two-row-all-ranks.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-GAMMA-ORDERED-ROOT-SIGN-CONES
 
 对每个 \(5\le j\le16\) 和任意 \(n\ge0\)，有序划分行均有简单负实根，并与随后 \(1,\ldots,j\) 行严格交错。
@@ -7891,6 +7915,8 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 把容差不等式写成有限个有界多面体的并，强连通分量给出同阶上下界。对五个配置分离不相交的反向约束，再按最大剩余变量做有理积分。
 
 [原文](../phase-eleven/row-cones-and-runner-thresholds/runner/local-phase-volume.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-GAMMA-ORDERED-MEDIUM
 
@@ -7960,6 +7986,8 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 
 [原文](../phase-eleven/vizing/vertex-cuts-and-plane-incidence.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-GAMMA-UNIT-TWO-HUNDRED
 
 任意 \(j\ge200,\ 0<a\le1,\ 0\le\lambda\le a\) 下，独立尺度的 Gamma 行全都只有简单负根，行距 1 到 \(j\) 全部有向严格交错。特别地对角 \(a=\lambda=\kappa\) 覆盖整个单位形状区间。
@@ -7977,6 +8005,8 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 按最后两时刻分成四类。全短组在低一秩 Jacobi 节点用双强制分量和上一行的外向符号判号。仅一根满高的混合组有三个 Laguerre 符号的非负分解，用二阶导数和对角乘子比较两个端点。
 
 [原文](../phase-eleven/full-height-columns/schubert/three-height-empty-interlacing.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-GAMMA-UNIT-HISTORY-CONES
 
@@ -8016,6 +8046,8 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 
 [原文](../phase-eleven/unit-distance/odd-segment-table-classification.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-GAMMA-UNIT-ELEVEN-TO-199
 
 任意 \(11\le j\le199\)、\(0<\kappa\le1\) 和每一行，Gamma 划分的零点都简单且为负，行距 \(1,\ldots,j\) 有向严格交错。
@@ -8051,6 +8083,8 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 引入修正的三阶矩与三次多项式，实根的定向穿越两次交换变量。用有理函数留数与平方分解控制记忆项，保证判别式严格为正。时间二十用整数 Sturm 起始，更小参数由原阵列证书覆盖。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-third-retained.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-GAMMA-UNIT-ALL-ROWS
 
@@ -8115,6 +8149,8 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 计两侧公共邻轮数迫出 K₄,₄ 去完美匹配，各圆交点唯一确定三向子集和。将 67 点证书限制在两种最小子图上。
 
 [原文](../phase-eleven/unit-distance/minimum-paired-wheels.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-PART-ORDINARY-SHIFT-SIGN
 
@@ -8218,6 +8254,8 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 
 [原文](../phase-eleven/unit-distance/prime-power-shortest-segments.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-GAMMA-EDGE-ALL-ORDERS
 
 固定 \(j\ge2\)、导数阶 \(d\ge0\)，独立 \(0\le a\le A,\ 0\le\lambda\le1\)。取 \(N=n/j\) 及 \(1\le e\le j\)，在非零比例的前段，近端正根与相隔 \(e\) 行的同秩差可展至任意阶，行差误差保留 \(e/j\)。形状与导数阶同时为零时，角坐标误差指数小。
@@ -8273,6 +8311,8 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 沿 24 段折线分八块传播，以 44 组二步旋转得到矛盾。以 43 点图的直径对替代冲突，并用有限平移旋转平均计算阈值。
 
 [原文](../phase-eleven/unit-distance/branched-diameter-table.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-GAMMA-ABOVE-LARGE-MARK
 
@@ -8334,6 +8374,8 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 
 [原文](../phase-eleven/erdos-selfridge/rebate-density.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-PART-SQRT-FULL-PREFIX
 
 任意固定 \(a>0\)，对充分大 \(N\) 及 \(a\sqrt N\le j\le N\)，所有 \(c\ge1\) 的第 0 至 \(N\) 行均有简单负根，所有允许行距严格交错。
@@ -8383,6 +8425,8 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 首次回零分解给出部分卷积。全秩双边界确定各个低一秩 Jacobi 节点的方向。
 
 [原文](../phase-eleven/full-height-columns/schubert/forced-prefix-convolution.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-GAMMA-VARIANCE-DRIFT
 
@@ -8436,6 +8480,8 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 
 [原文](../phase-eleven/full-height-columns/schubert/one-column-common-interlacing.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-PART-CRITICAL-STRICT-WINDOW
 
 设 \(r=W(n)\)，\(j/r^{3/2}\to b>0\)，相位到整数的距离趋于 \(\beta\)。若 \(b^2>\beta(1-\beta)\)，则普通划分从 \(n\) 至 \(n+j\) 的行最终两两严格交错。所有秩和行对的对数位移均渐近于平移系数比的对数位移。
@@ -8485,6 +8531,8 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 跟随各条开带的左右端点，枚举所有可行整数提升。用简单圈长度把严格实差分界化成整数约束，并逐个排除分支。
 
 [原文](../phase-eleven/row-cones-and-runner-thresholds/runner/moving-endpoint-boxes.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-GAMMA-VARIANCE-TAIL
 
@@ -8545,6 +8593,8 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 比较二字母项的无放回取样和有放回模型，统一控制其余尾项，再用阶乘矩处理临界值。
 
 [原文](../phase-eleven/gessel-lin-zeng/row-moment-obstruction.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
 
 ### ML-PART-LEAN-ROUNDED-CHAIN
 
@@ -8672,6 +8722,8 @@ Q(√33,√−3)、Q(√5,√−3) 的有限构型各有等距相容真五染分
 
 [原文](../phase-eleven/gessel-lin-zeng/row-reciprocal-exterior.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-PART-POSITIVE-SPEED
 
 固定 \(j\ge3\)，单例权 \(c\ge c_0>0\) 无上界，其他短块权在正紧集。仅假设旧相邻两行严格交错，所有旧根模 \(x\) 的单例权对数速度一致等于 \((D^2 A(r)/r^2+xe^r/r)^{-1}+o(1)\)，其中 \(DA(r)+xDB(r)=n\)。阈值三在有界分母、发散尾强度时旧根比趋于双向几何列。
@@ -8748,6 +8800,8 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 
 [原文](../phase-eleven/unit-distance/directed-seed-law.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-PART-BOTH-MOVING-PHASE
 
 在 \(r=W(n), b=j/r^{3/2}=1/2+O(r^{-1/2})\) 且相位从两侧以偏移 \(\delta\to0,\ \delta\sqrt r/(\log r)^2\to\infty\) 逼近半整数时，确定主副峰差至 \(o(\delta/\sqrt r)\) 所需的双侧分界。分界上方有全行距严格窗口，下方有定量简单非实根下界。
@@ -8782,6 +8836,8 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-common-node-domain.md)
 
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
 ### ML-PART-CORRECTED-FIRST
 
 对 \(Q_n=(j-1)P_{n+1}-tP_n^\prime\)，在 \(j\ge3\) 中按 \(n\) 排序，\(P_n\ll Q_n\ll P_{n+2}\) 第一次失败恰为 \(n=64,j=4\)，且只失去左侧。
@@ -8797,3 +8853,35 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 独立按含标号 1 的块构造整数行，有理代入并在分母为二的 42 次幂的互不相交区间中隔离每个根。
 
 [原文](../phase-eleven/partition-zeros/ordinary/corrected-first.md) · [核验](../phase-eleven/partition-zeros/verification/corrected-witness.log)
+
+### ML-PART-THREE-SECOND
+
+固定 \(j=3\) 及正权 \(c,b\)，第 \(i\) 个根的余量减去 \(1/2\) 再乘 \(\sqrt n\)，极限是 \((2c+1+L_i)/(8\sqrt b)\)。由变形指数给出的 \(L_i\) 严格递增至无穷，发散秩归一化余量也趋于无穷。普通权最小项的修正为正。
+
+用乘法 Hermite 多项式的根流比较两时刻的对数间距，再从有限系统传递严格速度排序。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-margin-second.md) · [核验](../phase-eleven/partition-zeros/verification/margin-terms.log)
+
+### ML-PART-CORRECTED-EVENTUAL
+
+固定 \(p=j-1\ge3\)、正短块权、\(DA(a)=n\)，全根最小前向余量为 \(1/p+(p-1)(a_{p-1}/a_p-p)/(p^2a)+o(1/a)\)。普通权下对每个固定 \(j\ge4\)，RealRooted #1773 的 (R) 及 (S) 左侧在所有充分大的行号失效，阈值三的 (R) 最终严格成立。
+
+将极小值化为负标记鞍半径的最大值，乘子二阶项由共轭峰抵消，实折点提供达到。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-margin-second.md) · [核验](../phase-eleven/partition-zeros/verification/margin-terms.log)
+
+### ML-PART-AIRY-MINIMUM
+
+固定 \(p=j-1\ge3\) 与正短块权。余量减去精确折点基线 \(m_f\) 再乘 \(aU_f^{2/3}\)，第 \(i\) 根处趋于 \(2(p-1)\alpha_i/(3p)\)，其中 \(-\alpha_i\) 为所用 Airy 函数的负根。发散秩必趋于正无穷，前 \(k\) 个最小余量最终按根序实现。
+
+指数对角变量的导数积分为零，消掉二次乘子的首项。分别追踪平移三次鞍与倾斜共轭鞍。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-margin-airy.md) · [核验](../phase-eleven/partition-zeros/verification/margin-terms.log)
+
+### ML-PART-AIRY-SHIFTS
+
+固定 \(j\ge4\)、正短块权和根秩，行距 \(h/(R_f U_f^{1/3})\) 有界的局部符号有 Airy 差商极限。首次向后续行失号的距离渐近于相邻 Airy 参数差乘 \(R_f U_f^{1/3}\)。任意非零 \(h=o(n)\) 有同秩对数位移渐近 \(h/(R_f U_f)\)。
+
+在共同折点圆上保留位移乘子，统一控制变化行距和差商退化。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-margin-airy.md) · [核验](../phase-eleven/partition-zeros/verification/margin-terms.log)
