@@ -1,0 +1,459 @@
+kanako
+kanako_before {"available": 12605489152, "swap_free": 81809408, "memory_stall_10s": 0.0, "disk_free": 3076576956416}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+zip sha256 0665814863f7088068d69bc0089c675a73779a41465e89f6f1e3b28a605efbc9
+checked 4 entries in SHA256SUMS
+checked 150 entries in partition-zeros/verification/SHA256SUMS
+running ordered/check_gamma_fold.py
+j=4..4  tail<=8/15  q<=950/5313
+j=5..5  tail<=115/231  q<=134/433
+j=6..6  tail<=3633120/6965189  q<=16840/39501
+j=7..10  tail<=2858935/18289203  q<=575/1617
+j=11..15  tail<=13453549200/68145216421  q<=515/1188
+j=16..20  tail<=5254048800000/22230464255983  q<=6775/13851
+j=21..infinity  tail<=75/1813  q<=6140/13167
+running ordered/check_gamma_window.py
+short4<=50738/93555  short5+<=456224627/1052493750  delayed<=268053/616000
+signed tail<=43/48
+running ordered/check_two.py
+{"start": 22, "retained": 50, "norm_lt": "29/5", "error_lt": "1/6", "product_lt": "29/30", "tail": "52788863403/1096820023311204352"}
+{"n": 2, "m": 3, "degree_bound": 2, "sign": -1, "transformed_sha256": "53887bd7d001c2353601465d856d28b65f4deed83171a88eddae49afaac0212e"}
+{"n": 2, "m": 4, "degree_bound": 3, "sign": -1, "transformed_sha256": "9dad7ec04f0ceb95254c54b007cbe09a6dd85dcc8f9c6368235d5f34c74919cc"}
+{"n": 3, "m": 4, "degree_bound": 5, "sign": -1, "transformed_sha256": "58f0668a7c6710d230fb7b90908c0b0d9d096d7899253bca176058ba0446beb0"}
+{"n": 3, "m": 5, "degree_bound": 6, "sign": -1, "transformed_sha256": "a4ef2847f0ce07b1633d1c8d45991b6eee97b9f42271681a9425151c54a2f23d"}
+{"n": 4, "m": 5, "degree_bound": 10, "sign": -1, "transformed_sha256": "963f6b3a465b559a8bb7cf19c3938d267ad8c2113733503b3d1662a3764229de"}
+{"n": 4, "m": 6, "degree_bound": 13, "sign": -1, "transformed_sha256": "6394c765d1022e4a5fec53908f1969e302f0162c59c340568bbf0a2395224fcd"}
+{"n": 5, "m": 6, "degree_bound": 16, "sign": -1, "transformed_sha256": "98c306dcc032ecc9776617f92253c1bd4e9d2022db57e9ca2b2d3cfdc71041a3"}
+{"n": 5, "m": 7, "degree_bound": 18, "sign": -1, "transformed_sha256": "2d072b18cd594c62ecb07d5643c6e12c93d508a91c240032b21462f9de8f334c"}
+{"n": 6, "m": 7, "degree_bound": 24, "sign": 1, "transformed_sha256": "61ab340a9802f8478e78334e7734799d8f9db494f6d3bb59279b0c0ec85d7387"}
+{"n": 6, "m": 8, "degree_bound": 29, "sign": 1, "transformed_sha256": "034f26765b47398e4cc90a55197b6f9ac80bd84f66b244c607b457ffc88adc0f"}
+{"n": 7, "m": 8, "degree_bound": 33, "sign": 1, "transformed_sha256": "7283563ef8819de54c8675977ace5bedbec6d5d55bb69f8bf080ece87fb2fb6a"}
+{"n": 7, "m": 9, "degree_bound": 36, "sign": 1, "transformed_sha256": "4189fd4589cf8558be22bfe4b5f0cebcec2da156c5592a4b48556ff98ebc4bb9"}
+{"n": 8, "m": 9, "degree_bound": 44, "sign": 1, "transformed_sha256": "fbdeeeed9d04ac267193138d3734f669ec0581bab058ff4d8fbcfe25c146cd10"}
+{"n": 8, "m": 10, "degree_bound": 51, "sign": 1, "transformed_sha256": "49ea1c5400c7bcfcf8d6fffeb49c36e04d47a29e26b59ceb28997897fb23eb6b"}
+{"n": 9, "m": 10, "degree_bound": 56, "sign": 1, "transformed_sha256": "79286cd7ee5d7d415552a42ef639ea607d4ade42a2237ae232c630a571b6eb36"}
+{"n": 9, "m": 11, "degree_bound": 60, "sign": 1, "transformed_sha256": "7e206999c04bd634d6118600154c0fee88b89d11c105e5eea91c7f9886cd301c"}
+{"n": 10, "m": 11, "degree_bound": 70, "sign": -1, "transformed_sha256": "763d7c135cede60a41e7ba3bf9559a84a293c16d605d2da64aa78e874e0b81c3"}
+{"n": 10, "m": 12, "degree_bound": 79, "sign": -1, "transformed_sha256": "c2712bdc3ef882cbb37334ece4095f1d24684a63189d4389eaa331e0c8916dc0"}
+{"n": 11, "m": 12, "degree_bound": 85, "sign": -1, "transformed_sha256": "d63647eecf3ae2406c5454f65d778513d0766ab48a2be237adf754744c2946d8"}
+{"n": 11, "m": 13, "degree_bound": 90, "sign": -1, "transformed_sha256": "3f78e7a69f5f86e27303d37bce1f16dad40be814a5aa5c7f74729ebfc14d3e44"}
+{"n": 12, "m": 13, "degree_bound": 102, "sign": -1, "transformed_sha256": "0879157b7dcd2e74296091b1bc70bb8040bc8010c3c08693df067a4b791d7617"}
+{"n": 12, "m": 14, "degree_bound": 113, "sign": -1, "transformed_sha256": "b05f1d7db406cc80e860fe5f8748d7c97bb03bf3c22b8b8e42077ba88b0915f0"}
+{"n": 13, "m": 14, "degree_bound": 120, "sign": -1, "transformed_sha256": "61c9dcc71ee726a904192636dfa438affbf3fdb5f3cbb50c3fad02f59fdf8f9b"}
+{"n": 13, "m": 15, "degree_bound": 126, "sign": -1, "transformed_sha256": "3398684d74a651e298a41e272a866cdb744e7528373436d0c109c43dc44ab60f"}
+{"n": 14, "m": 15, "degree_bound": 140, "sign": 1, "transformed_sha256": "d9a9f0e87094661599ec1bec1aebe072f1924a42725c81b456891420b14ec89f"}
+{"n": 14, "m": 16, "degree_bound": 153, "sign": 1, "transformed_sha256": "aa57653f5bbfd41ce8513e6e48e381d132adc4de31dc52316aba547bf5128dec"}
+{"n": 15, "m": 16, "degree_bound": 161, "sign": 1, "transformed_sha256": "0e0a5eb951fe4cfb3f2d1ea1f87d162593171388b051559ea04da6791af5b398"}
+{"n": 15, "m": 17, "degree_bound": 168, "sign": 1, "transformed_sha256": "637b18fb36c143e135fecf41d3579def1cc62afcee391ca2d85df014140b4d23"}
+{"n": 16, "m": 17, "degree_bound": 184, "sign": 1, "transformed_sha256": "dfa4cc90e1ac93c4ffb092e5654c1b95a9abb3cdd3093e410282bf87fd59ce9e"}
+{"n": 16, "m": 18, "degree_bound": 199, "sign": 1, "transformed_sha256": "41265a3576af0156d4237f5f53d6c0bcff22d1f707150ac07266b8792b9cd120"}
+{"n": 17, "m": 18, "degree_bound": 208, "sign": 1, "transformed_sha256": "358bd324d05318c9d9bae3b280c0f785cc0bf4617db11aafe91e23724a1480f5"}
+{"n": 17, "m": 19, "degree_bound": 216, "sign": 1, "transformed_sha256": "0a174011029c794b1ad4968d3836310b3198475edf5d1474b0dfe6fd05cc8011"}
+{"n": 18, "m": 19, "degree_bound": 234, "sign": -1, "transformed_sha256": "3a0da42d27e51454b396f2d2095c98790da5601b5533b2f8760d943e276341c1"}
+{"n": 18, "m": 20, "degree_bound": 251, "sign": -1, "transformed_sha256": "f0b63bc49e120c41e115acc2f088947ca0b6e8b20a64b694d2deac983a508b6a"}
+{"n": 19, "m": 20, "degree_bound": 261, "sign": -1, "transformed_sha256": "d1fdaaf4cacf305d69a7d5fec8a2608d577958ccfd50a46df3c8591ca2cb6979"}
+{"n": 19, "m": 21, "degree_bound": 270, "sign": -1, "transformed_sha256": "3b6f6b71929ae88a0d7fda5e69e46086c0ed45311b4de66f0ab0187d9877ac42"}
+{"n": 20, "m": 21, "degree_bound": 290, "sign": -1, "transformed_sha256": "334aad26c57c89bdd6a17857ddef42a6df9565b2b0bf8dcf73540733181ae805"}
+{"n": 20, "m": 22, "degree_bound": 309, "sign": -1, "transformed_sha256": "d23814e7724ac6b8814762ae8d86f41f7cd672239b4672d2f8df9c3a87bba364"}
+{"n": 21, "m": 22, "degree_bound": 320, "sign": -1, "transformed_sha256": "a68cdc13270afe56fdc5e8779ad06968f4bff4b70f6ca4652236f0ad6f30bd0b"}
+{"n": 21, "m": 23, "degree_bound": 330, "sign": -1, "transformed_sha256": "e60b142ce19b67e0770c0fe238a4a3f526797ae9a6b19ae859a7d4c85ea28809"}
+running ordered/check_three.py
+python-flint 0.9.0
+{"n": 3, "m": 4, "D": 3, "sign": -1, "scaled_sha256": "18d9fc26936db5341c5be9420888e648c7f64817bb9681765b46ffbe0c8a9b2e"}
+{"n": 3, "m": 5, "D": 4, "sign": -1, "scaled_sha256": "d9e368f9e98c03abe0b1cf580c56673634371babf8631f1699eeff8e7c517444"}
+{"n": 3, "m": 6, "D": 5, "sign": -1, "scaled_sha256": "7a832c14ef55fd757a364f5a9ffebbc280e0ba8ffd7c4f6ac9a40ea54d3acdab"}
+{"n": 4, "m": 5, "D": 5, "sign": -1, "scaled_sha256": "60a71879fd27ced6b16cc879f889ecfcda0da1ec29ad9ef92f7d7ae4d15ad69c"}
+{"n": 4, "m": 6, "D": 7, "sign": -1, "scaled_sha256": "47db8416d1ba538f55017f762f4a7006e8db1819cb9b224879d1e38b98ac7b48"}
+{"n": 4, "m": 7, "D": 8, "sign": -1, "scaled_sha256": "2977f04c097250b8b766a9a2a621d35be380b5b454134ed5f49494ffba3bb0d8"}
+{"n": 5, "m": 6, "D": 9, "sign": -1, "scaled_sha256": "c93263133fe407cd394bafe9cb76dd591e473ce293986d8c3f3ddf6932e6677c"}
+{"n": 5, "m": 7, "D": 10, "sign": -1, "scaled_sha256": "97fe79ac8db7e4b652bb75f499a96b930f78232afed473f9b2f5d0dbb6b03f3a"}
+{"n": 5, "m": 8, "D": 11, "sign": -1, "scaled_sha256": "98fb0d3f0a56eb8e3e2e3cafe8027d603a38644c78b1e598d66cfcc80097b50e"}
+{"n": 6, "m": 7, "D": 14, "sign": -1, "scaled_sha256": "3c809b612e2b29ad780f6e9c4a7332c02c17b06c2425b62575e9e7098ce1f1f1"}
+{"n": 6, "m": 8, "D": 16, "sign": -1, "scaled_sha256": "0abe113e21df4f4ea6fffa2bacec57bc704bcb1c1e9bacbd23c4e4fdbdfc9888"}
+{"n": 6, "m": 9, "D": 19, "sign": -1, "scaled_sha256": "12b658fed3dc9e296cbd032f15690da71399783df757b300c07b986c99775e86"}
+{"n": 7, "m": 8, "D": 18, "sign": -1, "scaled_sha256": "ca93e0ca562e329f46d74f5e4f835502b6e71c9b85f364acd55cc30a5388673e"}
+{"n": 7, "m": 9, "D": 22, "sign": -1, "scaled_sha256": "1e3ee43c8df06efabadb115c1af79111d66cd692c9474f1e06f8cc54f857feaf"}
+{"n": 7, "m": 10, "D": 24, "sign": -1, "scaled_sha256": "337980023b9b56cf0cd0ede0165b5781f17632e4d808517831d030a6d12990e6"}
+{"n": 8, "m": 9, "D": 25, "sign": -1, "scaled_sha256": "f42878cbb50c2b472d18cbc9c353f15fefbdcea117891a7c5aa4d7d742388b9f"}
+{"n": 8, "m": 10, "D": 27, "sign": -1, "scaled_sha256": "a9354c897aed935a1b2ec7b431c7a283e429ac4c0ba9458968046eca33631e56"}
+{"n": 8, "m": 11, "D": 29, "sign": -1, "scaled_sha256": "c2616fa75b88fe22ee7e9869abcd5156bb6377e4c47af60d33d1962ef0108a1f"}
+{"n": 9, "m": 10, "D": 33, "sign": 1, "scaled_sha256": "dc22cba9aed120bc176c6ed4ffffb876b4a0f5936a730f364e983d8f07326791"}
+{"n": 9, "m": 11, "D": 36, "sign": 1, "scaled_sha256": "19bba1db21bf94b8fab199926409497a81588d0d40263d0cadfeb81912b36173"}
+{"n": 9, "m": 12, "D": 41, "sign": 1, "scaled_sha256": "2293ebf8487e61febfa53bf332f58c84423902a285f83dc517e7b368c973d5fc"}
+{"n": 10, "m": 11, "D": 39, "sign": 1, "scaled_sha256": "a6fd3d1b1d38a36fe1d0cf1630fad68bf2052b160f95b4c1f8fce4fbcb94415b"}
+{"n": 10, "m": 12, "D": 45, "sign": 1, "scaled_sha256": "72ae4476fdd81d53c148b44835072a664991cf678cdc9aa140fcad95d71a3572"}
+{"n": 10, "m": 13, "D": 48, "sign": 1, "scaled_sha256": "9ed11d94d10d3745313065b2b741d458aebf42e94927a3ca56bd4130a70ccd55"}
+{"n": 11, "m": 12, "D": 49, "sign": 1, "scaled_sha256": "592dc9581229d46e3133859d50c5f892fea7edd934038d6858727c96372531b6"}
+{"n": 11, "m": 13, "D": 52, "sign": 1, "scaled_sha256": "e50f11042593df7ebce2f95d45b8d1a3d5e8736a9872dc9687d0b8326d719b60"}
+{"n": 11, "m": 14, "D": 55, "sign": 1, "scaled_sha256": "f3f6c86a66be845a00b9a8f6b4c3ba27a3b181cf7917025ceb0dc7d2dcf658a1"}
+{"n": 12, "m": 13, "D": 60, "sign": 1, "scaled_sha256": "49ae95771896d651fc3fbd711bc4970f2fc8d197c7b92c2f6f90b7289eea508b"}
+{"n": 12, "m": 14, "D": 64, "sign": 1, "scaled_sha256": "46160639e0cd892899d2abfa9a011d60ae1c27fa8172cd19bea15435f87fdd1e"}
+{"n": 12, "m": 15, "D": 71, "sign": 1, "scaled_sha256": "6d8c28d31fdcbe882d29f800aa48391985a80ca3d9d2b203ca23f55ff72257d9"}
+{"n": 13, "m": 14, "D": 68, "sign": 1, "scaled_sha256": "ae1671bce276b94a49234bd48f5cb81800f151ef5ac8e8b4eaff703a7db14a3b"}
+{"n": 13, "m": 15, "D": 76, "sign": 1, "scaled_sha256": "819774ff9fd63068e46735263f033c6779febbcde54aba16a186d9bf457096a2"}
+{"n": 13, "m": 16, "D": 80, "sign": 1, "scaled_sha256": "08b321b41ce2ab9b09fe554e146bc1d4779908ee704504a5e0a641e906285cea"}
+{"n": 14, "m": 15, "D": 81, "sign": 1, "scaled_sha256": "5ff24154569784a59cf68ba1581f05b22d8e41d5bdec768fd2a1e261508e3c0e"}
+{"n": 14, "m": 16, "D": 85, "sign": 1, "scaled_sha256": "de7eb22d92b826acd575e90ff12b56980ec01a7462a62b89da3af248b38acaf3"}
+{"n": 14, "m": 17, "D": 89, "sign": 1, "scaled_sha256": "dacb06900c05d8a03d2974700d5662a46034990d3d6468a4551de5dd724628cf"}
+{"n": 15, "m": 16, "D": 95, "sign": -1, "scaled_sha256": "be8bb9d1a53d71275f98a7039e21da7a977c6b5eee5b76f6a6e4692445ce4571"}
+{"n": 15, "m": 17, "D": 100, "sign": -1, "scaled_sha256": "bf6a571fe6dc2fc5ad65fb72ab029e6b94c53d59664b9f9730fc6553a974a53b"}
+{"n": 15, "m": 18, "D": 109, "sign": -1, "scaled_sha256": "13c6847fec93143f6e7fa7b8df18e928e589a778f59e0b6c5acdaf7bd5762ae5"}
+{"n": 16, "m": 17, "D": 105, "sign": -1, "scaled_sha256": "4a27901968f66c61ebcc02cf64eb3f7410d813c356cee7593e3e2d0076ca65e7"}
+{"n": 16, "m": 18, "D": 115, "sign": -1, "scaled_sha256": "d18fcd3100b7c419953eb171a4a9021d03fe600880060ab2baba706a65bbb6b4"}
+{"n": 16, "m": 19, "D": 120, "sign": -1, "scaled_sha256": "7307b9b9193c6b16c536c118de076bdaef98918b6ebf3a0b9e3471306edc42f3"}
+{"n": 17, "m": 18, "D": 121, "sign": -1, "scaled_sha256": "283a7d1169a49c88906dfce0d8b684c25a5621a0af2130ca1b035203e7a4bffe"}
+{"n": 17, "m": 19, "D": 126, "sign": -1, "scaled_sha256": "d5c5b1dd1337b9c2c555f93227d8fb8f469f09469ac25deb144620e4f7fda322"}
+{"n": 17, "m": 20, "D": 131, "sign": -1, "scaled_sha256": "5c5e733215b8bc3df622f5c08053b0327dab5853399f123bdf248d4defa3e8fb"}
+{"n": 18, "m": 19, "D": 138, "sign": -1, "scaled_sha256": "155763e98fa8194fbdf59a0a7859f4be16e50555d7ec55e788564d9ed2685ef2"}
+{"n": 18, "m": 20, "D": 144, "sign": -1, "scaled_sha256": "c4feaf8161bc84cf3df5d949f1972da8a94dc1e97aca7ef23142fad1508bb3d5"}
+{"n": 18, "m": 21, "D": 155, "sign": -1, "scaled_sha256": "036cd949d29af70ebaaa26d3e1f0346483345a6dd042fb5d83aa0dc8c8617e4b"}
+{"n": 19, "m": 20, "D": 150, "sign": -1, "scaled_sha256": "1931a744e6a1a7a311fee38bd8d054609f450ac2fd8218730dae25226fe3d3b1"}
+{"n": 19, "m": 21, "D": 162, "sign": -1, "scaled_sha256": "cb4bf3a3ce80c90efb389e24b1e33947ad1a38db03cc8ede266d770be217dacc"}
+{"n": 19, "m": 22, "D": 168, "sign": -1, "scaled_sha256": "61c71bf57e747983d4067dfbc2b446a0f4c260f5620f9f0163218303a38d6c56"}
+{"n": 20, "m": 21, "D": 169, "sign": -1, "scaled_sha256": "d1a003922eff8b2ed2ed7a3b90a5eab6a7f05c37a43e293f5ac6c2d27f8cec74"}
+{"n": 20, "m": 22, "D": 175, "sign": -1, "scaled_sha256": "6890e3af71d588d04f64ad16b38554e466b729def9164f07f5bdb5f90849da49"}
+{"n": 20, "m": 23, "D": 181, "sign": -1, "scaled_sha256": "a14bb9082f18c38b5120f51518914d9774bb7de69124d66b9a71ee296a0a550f"}
+{"n": 21, "m": 22, "D": 189, "sign": 1, "scaled_sha256": "32a925999ad5e69b01854ff3317a77b526a021fd19c9857094651d77d19dbf7f"}
+{"n": 21, "m": 23, "D": 196, "sign": 1, "scaled_sha256": "86c7dfc94141eaca140ca99212192085edebc30dd71596736694597dc8663e58"}
+{"n": 21, "m": 24, "D": 209, "sign": 1, "scaled_sha256": "13a1611df9fd3d55a86df08f43180b6531d40574985b0b9cc575b0ce1f50c67d"}
+{"n": 22, "m": 23, "D": 203, "sign": 1, "scaled_sha256": "32995bcd8f4d7fd4e7ddf6ee3ca390741af20aa6c96372e09d84c28d49bbed38"}
+{"n": 22, "m": 24, "D": 217, "sign": 1, "scaled_sha256": "176295002b82b2790307faa5494b080e90870f20e82f3342bdc410047e6a34c5"}
+{"n": 22, "m": 25, "D": 224, "sign": 1, "scaled_sha256": "198f3d3e7267122bae2bf64786e2b3c601d210ba4e0a1e13e3c2317409100b19"}
+{"n": 23, "m": 24, "D": 225, "sign": 1, "scaled_sha256": "6ed2b442a38764556e6bd71655871ebe49d3bd3a98df8b5e4b5681a21ee2f6d9"}
+{"n": 23, "m": 25, "D": 232, "sign": 1, "scaled_sha256": "9d0f55858c17baf398503bc064c1249ba9115da50ac61990f01820ba8f9126bf"}
+{"n": 23, "m": 26, "D": 239, "sign": 1, "scaled_sha256": "87fc3e5fc958f5e67ff7208ba1ef58296cdeb1451b429cb3786d1d7011d17f64"}
+{"n": 24, "m": 25, "D": 248, "sign": 1, "scaled_sha256": "523830c4d9a6a780de22253f43995691ceb41a6a04f610c1c8b3ea63ee8fb3a2"}
+{"n": 24, "m": 26, "D": 256, "sign": 1, "scaled_sha256": "a31d53ec469d2cb98f0bc7def647b254453f300ffceff24468e82d4dcf646829"}
+{"n": 24, "m": 27, "D": 271, "sign": 1, "scaled_sha256": "b9036b44f3ca5b534854450c39fb1453afb269d9574fe14b8bd1614eee89ee7a"}
+{"n": 25, "m": 26, "D": 264, "sign": 1, "scaled_sha256": "f4408efa5f36cf1d9b417063d04ad739ca043ab84ea01191fb69cf1e009f97c2"}
+{"n": 25, "m": 27, "D": 280, "sign": 1, "scaled_sha256": "2c862bc8e824c8884458eae91d16d05ccf33b72cd0711382e5af8e2af86fe451"}
+{"n": 25, "m": 28, "D": 288, "sign": 1, "scaled_sha256": "33c49b528d1654e5cdf4073ebe8f98d5e965f1a66ec608461ca7c77ca026fa64"}
+{"n": 26, "m": 27, "D": 289, "sign": 1, "scaled_sha256": "dea84732c93b3cb9d11b9e00732ac699f2c92d7671d308687888cb1248a61cf2"}
+{"n": 26, "m": 28, "D": 297, "sign": 1, "scaled_sha256": "5f9c9da48e31effd6c9831c8fe02b7431d8c93b928aeffe36e062d8cedb396cc"}
+{"n": 26, "m": 29, "D": 305, "sign": 1, "scaled_sha256": "3fe19c27300bccad14706f62ae8f1583aac0980a06ae8053ebc50a00880c1f60"}
+{"n": 27, "m": 28, "D": 315, "sign": -1, "scaled_sha256": "01381a5746d897bff90dc180642d6c597865bcd46da0b50a94f55c548b0584fb"}
+{"n": 27, "m": 29, "D": 324, "sign": -1, "scaled_sha256": "d8405966d4f355bec5f3eac905ad5534a4aa436f621feba68ef004b218f93f28"}
+{"n": 27, "m": 30, "D": 341, "sign": -1, "scaled_sha256": "73b15f245e3c9233d0634c4a06cad09669aa271f1084365b1dd9519e893c58a2"}
+{"n": 28, "m": 29, "D": 333, "sign": -1, "scaled_sha256": "2a46e7c6e21803c80532da2d96f71f8ea59f38a592832b5969a88a28fc11a4b9"}
+{"n": 28, "m": 30, "D": 351, "sign": -1, "scaled_sha256": "3c0ae93b0744b41387a6bedbbaa116db3e20c79960b4c9374366c1108182e696"}
+{"n": 28, "m": 31, "D": 360, "sign": -1, "scaled_sha256": "85922ea3aa4420dfce623db65719ceb510c6922914d7c549e54f8f56b79e8f3b"}
+{"n": 29, "m": 30, "D": 361, "sign": -1, "scaled_sha256": "f46176c989f43f70318e721065ada0d293059518522d00bac05dc0676ded6e8e"}
+{"n": 29, "m": 31, "D": 370, "sign": -1, "scaled_sha256": "9a740c865349e5de034b60e64e1b66c291f8bd7133b254a341719220eab23c34"}
+{"n": 29, "m": 32, "D": 379, "sign": -1, "scaled_sha256": "d27d01c9ba58d37d024d5c06a5b8cd4f73deda2da69fe3aeb03ca450206b188c"}
+{"n": 30, "m": 31, "D": 390, "sign": -1, "scaled_sha256": "123e147e70f560e66f3ca6eb93d6a2e30b410307fceb81ff336fbd9ee6f0e650"}
+{"n": 30, "m": 32, "D": 400, "sign": -1, "scaled_sha256": "aa8ec08e0d2e8adc576d0de5e6513ddf609862549d2f4cd1b2ab7b830e2fb3ca"}
+{"n": 30, "m": 33, "D": 419, "sign": -1, "scaled_sha256": "fd438ca524a36e02a06bbb8d2c465870b848a1163a95a093136731b540263258"}
+{"n": 31, "m": 32, "D": 410, "sign": -1, "scaled_sha256": "2c2340e04e40a40b3f4150976e8dcc9b43bf4c7055ec121f76c552d4fe74abf3"}
+{"n": 31, "m": 33, "D": 430, "sign": -1, "scaled_sha256": "7c894442ba9f92e2e388d01ebbfc51de4ffd5a6062feeb78baff0699864247f0"}
+{"n": 31, "m": 34, "D": 440, "sign": -1, "scaled_sha256": "4882fd0e7b2a2a1ebe9ce0d644d328ca0e9128b8b102fbdeadd07899534297d2"}
+{"n": 32, "m": 33, "D": 441, "sign": -1, "scaled_sha256": "12708fc9eb0eb48023f1a3d3b6520e31d642541ab8268d01869d19f1ab0352ec"}
+{"n": 32, "m": 34, "D": 451, "sign": -1, "scaled_sha256": "d4aa77204a006e3be7c438612ac792741f6fa72cb6bbc638abd6d2d862abdd13"}
+{"n": 32, "m": 35, "D": 461, "sign": -1, "scaled_sha256": "214a87c33d146b249dff12481ad9b77bf430ff9a8b28b85bfe51ca4e88a5330d"}
+{"n": 33, "m": 34, "D": 473, "sign": 1, "scaled_sha256": "fa0432ce18467d91a55d99e7ccecca07d9dfb6ea9ee9b32689f48bddb37970df"}
+{"n": 33, "m": 35, "D": 484, "sign": 1, "scaled_sha256": "8646618b74197b79d29c2738b296edb7621aeb3613742226a6749efa684cd7f4"}
+{"n": 33, "m": 36, "D": 505, "sign": 1, "scaled_sha256": "138f43fab47a7b50efdbf7b6bbb57bce3546b5fb287cd2ba08ae3544b7a94912"}
+{"n": 34, "m": 35, "D": 495, "sign": 1, "scaled_sha256": "a0d4519002f069a98d6c9c3463e5faaa655fc51f2c49c8af74e73c46e680d74d"}
+{"n": 34, "m": 36, "D": 517, "sign": 1, "scaled_sha256": "e5cbd4f6f0f712c55934b133e92f9615dff133c90dcfc1a6cd08a19d9c5b73c2"}
+{"n": 34, "m": 37, "D": 528, "sign": 1, "scaled_sha256": "a81629d3a982d314a11b9bf98f50ce343560def228bf69465eae20391c8f1e29"}
+{"n": 35, "m": 36, "D": 529, "sign": 1, "scaled_sha256": "21182bd5b716dfa99e6c103191bdf10f4adc7b9adff06db5ed5f53dd9a6851b6"}
+{"n": 35, "m": 37, "D": 540, "sign": 1, "scaled_sha256": "a9427471e55ac256e449cc83facb2e4cb921ebafddef5bc0b02fbce184cc246f"}
+{"n": 35, "m": 38, "D": 551, "sign": 1, "scaled_sha256": "336c94b01f98e92d605d947723ac36c00452f287c734d0da4b8fb76ef39c7e1c"}
+{"n": 36, "m": 37, "D": 564, "sign": 1, "scaled_sha256": "3796a2467dcb0bcf783bb7a6ad3965e0f21ed033225279b32f7c30870fcb0932"}
+{"n": 36, "m": 38, "D": 576, "sign": 1, "scaled_sha256": "6fa8e9dde8aa5c0ae505b6cfdac150eb71d413e07e1c86fee5053797cc49368b"}
+{"n": 36, "m": 39, "D": 599, "sign": 1, "scaled_sha256": "418ef0d2f93f3b18c7fe2ad2c5196c018c0358739f18346608796cda16fc5b74"}
+{"n": 37, "m": 38, "D": 588, "sign": 1, "scaled_sha256": "21a555832064771eedd4ef7484d978abb207efb91580c5d54df51068efb89fae"}
+{"n": 37, "m": 39, "D": 612, "sign": 1, "scaled_sha256": "0545af74bde4fa9fa18b6f683462d9f533a0aa3e964481aad4d202ce9c97e352"}
+{"n": 37, "m": 40, "D": 624, "sign": 1, "scaled_sha256": "deb0dc7d89fdadf15359c41e142c48fa66b7eb10daaf89392f47a1999e4ed71b"}
+{"n": 38, "m": 39, "D": 625, "sign": 1, "scaled_sha256": "fa8628492e29c8c6e5ee2f068452cfaddf165fe3163682fe38ca2679e264ea03"}
+{"n": 38, "m": 40, "D": 637, "sign": 1, "scaled_sha256": "b1962833992c1d07ec24dc91831c179d4709f556e06d2bfd4d1fed076ce1ab1a"}
+{"n": 38, "m": 41, "D": 649, "sign": 1, "scaled_sha256": "f20d18bb4f80b7919342ab77c891ed9531264f93421ed1eb695b355c406c1c0f"}
+{"n": 39, "m": 40, "D": 663, "sign": -1, "scaled_sha256": "d1f2d0dd5680bad34ba739b1a8e7cab647461ae09725b624c64bc44ef7abdd12"}
+{"n": 39, "m": 41, "D": 676, "sign": -1, "scaled_sha256": "5ea2d2a0dd93207e212651aecd5937f26e91eff6b0cfeb3121799668901c708c"}
+{"n": 39, "m": 42, "D": 701, "sign": -1, "scaled_sha256": "6ebabfbf3528ae4d86938a7fcd710ace9d50e940fb8a14ded575e53b193a36b8"}
+running ordered/check_three_bounds.py
+{"n_min": 40, "shift_three_main_lower": "11523/12500", "shift_three_error_upper_millionths": 887331}
+running ordered/gamma/prefix_gamma.py 4,8 5,8 6,8 7,8 8,8 9,8 10,8 11,8 12,8
+python-flint 0.9.0
+{"j": 4, "through": 32, "max_degree": 289, "scaled_sha256": "78c106b646ec18d97b89d472d373a41e7dacf3a62ec9411c146919b46fe88507"}
+{"j": 5, "through": 40, "max_degree": 353, "scaled_sha256": "85f8bf1bfe215440827793829632e8345a1267c00f27a17b1881877401a584db"}
+{"j": 6, "through": 48, "max_degree": 417, "scaled_sha256": "e0567b0652127d5af3904663c329c2eb0006eb4d8f92436d1cd0cf7d629b7b16"}
+{"j": 7, "through": 56, "max_degree": 481, "scaled_sha256": "ac3930f285e4d93c5f8156f9acb7489e47919376f979de004281076a6e1833ed"}
+{"j": 8, "through": 64, "max_degree": 545, "scaled_sha256": "bf5e24354550ac90abf3cfb8247817903686adb15dc5c152ab8073696d77e5bd"}
+{"j": 9, "through": 72, "max_degree": 609, "scaled_sha256": "7824ad59e2172183e9b47836c4e224896d6f9a4a50fe4dd29cfad316ea10204c"}
+{"j": 10, "through": 80, "max_degree": 673, "scaled_sha256": "ca2300b96919c7b3d24e7ede4f530e0115f836938d74ccd7d0740d1f4f351c7d"}
+{"j": 11, "through": 88, "max_degree": 737, "scaled_sha256": "1b0cc850568e0713c05779c3d07e09b4c37fd32df665b422f68a94cd4cd73771"}
+{"j": 12, "through": 96, "max_degree": 801, "scaled_sha256": "bb88255f3f2a9eb7af954dc0804a00d3da21cbccb980a0f95b8a93d939d26696"}
+running ordered/gamma/verify_gamma.py 4 5 6 7 8 9 10 11 12
+{"j": 4, "first_old_index": 32, "shape_segments": 11, "strict_contradictions": 422, "sha256": "a6590a1c078a17a0a9b0c2b6c8d07cf9510343892a736792a6c4ce7a12a60798"}
+{"j": 5, "first_old_index": 40, "shape_segments": 10, "strict_contradictions": 512, "sha256": "778ff2e58440d5d51a93fc7144803a26441d11652ce245491494191c09c3b621"}
+{"j": 6, "first_old_index": 48, "shape_segments": 8, "strict_contradictions": 629, "sha256": "e8765041d99e8dd19f12aa2c42cfb007e2f43a8bae9a0a98395d792715301879"}
+{"j": 7, "first_old_index": 56, "shape_segments": 24, "strict_contradictions": 1577, "sha256": "f76d1407b6e1ad37501c467eafcfaa6f209a9612ee1a715d032030fbf9636030"}
+{"j": 8, "first_old_index": 64, "shape_segments": 25, "strict_contradictions": 2074, "sha256": "0d85b3b7d7b3c1d15234e371c7ac30cea2a7822f79ff1c0af09fc781d3dab554"}
+{"j": 9, "first_old_index": 72, "shape_segments": 25, "strict_contradictions": 2920, "sha256": "e5770243bb41a0a026ebe284d6830e3e581d03821a4fe006e2f063919ea1e912"}
+{"j": 10, "first_old_index": 80, "shape_segments": 32, "strict_contradictions": 3981, "sha256": "f0622ffc391bebf397b87da6a2b1a3e631119d2593d0f8922a292d135e1e2fb9"}
+{"j": 11, "first_old_index": 88, "shape_segments": 32, "strict_contradictions": 5436, "sha256": "6e41f924a5865860506923b2407d644c90f91d081838fb32f8d1a4cc88e6f6d5"}
+{"j": 12, "first_old_index": 96, "shape_segments": 32, "strict_contradictions": 6931, "sha256": "f0fb70ea3f8a30333425dabfc6f60bd0abab2690776194925d9e00e8facbf72a"}
+running ordered/check_gamma_medium.py
+{"minimum_j": 200, "prefix_suffix_min": "13959/51800", "missing_delay_margin": "1433782720019207049325992357990940625031994099673356907466497268047546611156064275183630131978793269527216289110658236677337093497439497/6372367644529809108115521591070847222364418220770475144295543413544651606052232643772359498880730743763933787704445421695709228515625000000", "terminal_margin": "19/100000"}
+running ordered/check_gamma_bridge.py
+j 11 cells 13 depth 6 eta {360: 1, 370: 1, 380: 11} seconds 0.014
+j 12 cells 10 depth 5 eta {370: 1, 380: 8, 350: 1} seconds 0.012
+j 13 cells 8 depth 4 eta {380: 6, 360: 1, 350: 1} seconds 0.011
+j 14 cells 8 depth 4 eta {380: 7, 370: 1} seconds 0.01
+j 15 cells 7 depth 4 eta {380: 6, 370: 1} seconds 0.008
+j 16 cells 7 depth 4 eta {380: 7} seconds 0.008
+j 17 cells 7 depth 4 eta {380: 7} seconds 0.01
+j 18 cells 7 depth 4 eta {380: 7} seconds 0.015
+j 19 cells 6 depth 4 eta {350: 1, 380: 5} seconds 0.014
+j 20 cells 6 depth 4 eta {350: 1, 380: 5} seconds 0.011
+j 21 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.008
+j 22 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.009
+j 23 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.009
+j 24 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.009
+j 25 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.009
+j 26 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.011
+j 27 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.011
+j 28 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.011
+j 29 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.011
+j 30 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.011
+j 31 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.012
+j 32 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.012
+j 33 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.013
+j 34 cells 5 depth 3 eta {370: 1, 380: 4} seconds 0.013
+j 35 cells 5 depth 3 eta {370: 1, 380: 4} seconds 0.014
+j 36 cells 5 depth 3 eta {370: 1, 380: 4} seconds 0.014
+j 37 cells 5 depth 3 eta {370: 1, 380: 4} seconds 0.014
+j 38 cells 5 depth 3 eta {370: 1, 380: 4} seconds 0.021
+j 39 cells 5 depth 3 eta {370: 1, 380: 4} seconds 0.018
+j 40 cells 5 depth 3 eta {370: 1, 380: 4} seconds 0.016
+j 41 cells 5 depth 3 eta {370: 1, 380: 4} seconds 0.018
+j 42 cells 5 depth 3 eta {370: 1, 380: 4} seconds 0.018
+j 43 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.019
+j 44 cells 6 depth 3 eta {380: 6} seconds 0.022
+j 45 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.021
+j 46 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.021
+j 47 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.022
+j 48 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.023
+j 49 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.023
+j 50 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.024
+j 51 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.025
+j 52 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.025
+j 53 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.026
+j 54 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.027
+j 55 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.027
+j 56 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.028
+j 57 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.028
+j 58 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.029
+j 59 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.03
+j 60 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.031
+j 61 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.031
+j 62 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.032
+j 63 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.034
+j 64 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.034
+j 65 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.034
+j 66 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.035
+j 67 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.036
+j 68 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.037
+j 69 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.038
+j 70 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.038
+j 71 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.039
+j 72 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.04
+j 73 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.041
+j 74 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.04
+j 75 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.041
+j 76 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.042
+j 77 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.042
+j 78 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.044
+j 79 cells 5 depth 3 eta {350: 1, 380: 4} seconds 0.044
+j 80 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.043
+j 81 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.044
+j 82 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.044
+j 83 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.047
+j 84 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.048
+j 85 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.051
+j 86 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.052
+j 87 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.051
+j 88 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.051
+j 89 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.053
+j 90 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.054
+j 91 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.056
+j 92 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.056
+j 93 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.056
+j 94 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.058
+j 95 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.057
+j 96 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.058
+j 97 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.059
+j 98 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.061
+j 99 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.064
+j 100 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.063
+j 101 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.065
+j 102 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.065
+j 103 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.065
+j 104 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.068
+j 105 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.069
+j 106 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.07
+j 107 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.071
+j 108 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.072
+j 109 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.073
+j 110 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.081
+j 111 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.076
+j 112 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.076
+j 113 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.077
+j 114 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.08
+j 115 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.08
+j 116 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.081
+j 117 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.082
+j 118 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.083
+j 119 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.084
+j 120 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.085
+j 121 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.085
+j 122 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.088
+j 123 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.09
+j 124 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.089
+j 125 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.088
+j 126 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.088
+j 127 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.091
+j 128 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.095
+j 129 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.096
+j 130 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.094
+j 131 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.097
+j 132 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.096
+j 133 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.098
+j 134 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.103
+j 135 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.104
+j 136 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.106
+j 137 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.109
+j 138 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.106
+j 139 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.111
+j 140 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.11
+j 141 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.106
+j 142 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.107
+j 143 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.109
+j 144 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.11
+j 145 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.111
+j 146 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.113
+j 147 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.114
+j 148 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.118
+j 149 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.119
+j 150 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.122
+j 151 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.12
+j 152 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.122
+j 153 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.122
+j 154 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.123
+j 155 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.124
+j 156 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.126
+j 157 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.128
+j 158 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.133
+j 159 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.131
+j 160 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.137
+j 161 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.138
+j 162 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.135
+j 163 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.137
+j 164 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.137
+j 165 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.143
+j 166 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.148
+j 167 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.145
+j 168 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.143
+j 169 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.145
+j 170 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.147
+j 171 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.148
+j 172 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.154
+j 173 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.152
+j 174 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.154
+j 175 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.154
+j 176 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.156
+j 177 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.168
+j 178 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.16
+j 179 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.163
+j 180 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.171
+j 181 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.168
+j 182 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.164
+j 183 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.168
+j 184 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.171
+j 185 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.175
+j 186 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.177
+j 187 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.177
+j 188 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.174
+j 189 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.176
+j 190 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.177
+j 191 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.179
+j 192 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.206
+j 193 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.257
+j 194 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.183
+j 195 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.186
+j 196 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.202
+j 197 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.191
+j 198 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.191
+j 199 cells 5 depth 3 eta {360: 1, 380: 4} seconds 0.192
+unproved []
+running ordered/check_above.py
+short law, fixed-cutoff radius and cubic gap bounds verified
+growth estimates (4) and (5) verified
+first change of sign on [99/100, 1] with independent scale verified
+running ordered/check_edge.py
+zero-scale fold jets and differentiated rows verified over rationals: 8118
+running ordinary/check_singleton.py
+{"threshold": 3, "first_nonconstant": 3, "rows": [[4, 1], [10, 5], [26, 26], [76, 117, 10], [232, 540, 105], [764, 2445, 931]], "P6(-1)": -31}
+{"rows": [6, 7], "arguments": ["-5", "-1", "-1/2"], "values": [["-259", "157"], ["-31", "-203"], ["20", "-47/4"]]}
+{"rows": [7, 8], "arguments": ["-3", "-1", "-2/5"], "values": [["-443", "1808"], ["-203", "-750"], ["164/5", "-1626/25"]]}
+{"Vandermonde": "1 <= r <= n <= 32, 0 <= k <= n-r"}
+running ordinary/check_circle_split.py
+j=9  Delta > 10/1000
+j=10  Delta > 174/1000
+j=11  Delta > 320/1000
+j=12  Delta > 451/1000
+j=13  Delta > 566/1000
+j=14  Delta > 669/1000
+j=15  Delta > 760/1000
+j=16  Delta > 840/1000
+j=17  Delta > 911/1000
+j=18  Delta > 974/1000
+j=19  Delta > 1030/1000
+j=20  M2/(20 M1) < 211/1000
+running ordinary/ordinary-signed-start.py
+ordinary cutoff 3, strict adjacent comparisons through row 49
+running ordinary/check_ratio_window.py
+root isolation and opposite-tail comparison verified
+coefficient bounds and ratios verified
+two exponential bounds at log(2N) = 8 and derivative margins verified
+running ordinary/check_transition.py
+ordinary translated and original coefficients, insertions and reference ratios exact through row 32
+finite deformed reference recurrence verified
+running ordinary/check_critical_window.py
+translated rows through 38: exact insertions and adjacent / aligned comparisons
+exact action tilt cancellation, amplitude optimization and first-failure transport identities
+running ordinary/check_resonance.py
+odd-cube phase, exponent, derivative, lower envelope and odd-integer counts verified exactly
+running ordinary/check_bulk.py
+{"b_squared": "1/100", "alpha": "2/7", "angular": {"449/2800": "2/7", "647/1400": "1/7", "1/2": "1/7", "753/1400": "1/7", "2351/2800": "2/7"}, "bank": [[2, 0, "-1/14"]], "real_candidates": ["1/7"]}
+{"b_squared": "2/147", "alpha": "2/7", "angular": {"1/6": "2/7", "1/2": "3/7", "5/6": "2/7"}, "bank": [[1, 0, "3/14"], [2, 0, "-1/14"]], "real_candidates": ["1/7", "3/7"]}
+{"b_squared": "1/16", "alpha": "1/2", "angular": {"5/16": "1/2", "11/16": "1/2"}, "bank": [[1, 0, "0"]], "real_candidates": ["0"]}
+{"b_squared": "1/4", "alpha": "1/2", "angular": {"1/2": "1"}, "bank": [[0, 0, "1/2"], [1, 0, "0"]], "real_candidates": ["0", "1"]}
+{"b_squared": "1/4", "alpha": "2/7", "angular": {"1/2": "1"}, "bank": [[0, 0, "1/2"]], "real_candidates": ["1"]}
+{"b_squared": "3/16", "alpha": "3/4", "angular": {"1/2": "1"}, "bank": [[0, 0, "1/2"], [1, 0, "-1/4"]], "real_candidates": ["1/2", "1"]}
+{"half_boundary_c": "-1/2", "nonreal": "1/2"}
+running ordered/check_phase_mass.py
+python-flint 0.9.0 prec 320
+h(pi/2) [1.67361202918321481534274596569852310900421942140259409 +/- 6.04e-54]
+G [0.10879599027226172821908467810049229699859352619913530 +/- 3.94e-54]
+B 0.50000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+switch 1 1 t [0.37237549438585284290538370024 +/- 4.09e-30]
+switch 1 -1 t [5.679785829810946293578407132 +/- 5.83e-28]
+real_components 1
+nonreal_fraction [0.5319672984660913238070375800 +/- 5.74e-29]
+B 0.062500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+switch 1 1 t [0.05902420148594750796840976473 +/- 3.36e-30]
+switch 1 -1 t [57.252829726950325869293379283 +/- 7.64e-28]
+switch 2 1 t [0.24551776340981234080255751080 +/- 1.82e-30]
+switch 2 -1 t [4.461905917101803016630140369 +/- 8.33e-28]
+real_components 2
+nonreal_fraction [0.84162176232534238319175555825 +/- 9.00e-30]
+running ordered/check_variance.py
+translated Gamma coefficients, extra-factor convolution and full-shift ratios exact through row 18
+running ordered/check_variance_window.py
+H power ratios and exact log-concavity threshold through residual 24
+insertion monotonicities, gap products, cancellation and normalization through row 24
+corner (length,shape)=(2,0): upper bound at the finite root is -1/8
+completed all
+peak_bytes 167432192
+exit_status=0
