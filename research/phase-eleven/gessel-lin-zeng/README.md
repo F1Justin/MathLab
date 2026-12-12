@@ -232,3 +232,5 @@ python3 -B verify.py
 [正半轴的最佳统一常数](row-positive-sharp-transfer.md)为 $9/8$。所有充分大的秩对全部保留数和正参数同时严格成立，文中也刻画了全部趋近等号的序列和公共求导的传递条件。
 
 [负外区间的一致上界](row-reciprocal-exterior.md)使插入行列式在两个外区间 $y<-1$ 和 $y>0$ 共用最佳最终权重 $8/9$。负外区间的比值上确界趋于一。
+
+[双步递推的统一节点区域](diagonal-common-node-domain.md)在前一奇数步满足正留数条件下，覆盖 $q\le-z/(2+\sqrt6)$ 与 $q\ge z/[2(\sqrt{1+\varphi^{-2}}-1)]$ 两侧。

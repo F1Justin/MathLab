@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1027 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1031 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8771,3 +8771,13 @@ X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共�
 在两侧奇立方窗口匹配极限比值，对最近奇数参数的水平集计数。
 
 [原文](../phase-eleven/partition-zeros/ordinary/ordinary-typical.md) · [核验](../phase-eleven/partition-zeros/verification/moving-half.log)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-DIAGONAL-COMMON-NODE-DOMAIN
+
+奇数步已满足正留数假设时，在 H′ 的非零节点有 1+zJ/H ≥ 1−(1+u/(q−1))(z/q+n z²/((4n+2)q²))，从而两侧显式区域自动满足双步条件。
+
+将 H′=0 转成 E 的根的两条约束，逐项补平方，再用总留数 2nz²/(2n+1) 封闭误差。
+
+[原文](../phase-eleven/gessel-lin-zeng/diagonal-common-node-domain.md)
