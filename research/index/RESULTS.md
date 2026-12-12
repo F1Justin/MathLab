@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 915 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 916 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7761,3 +7761,13 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 约数压缩和四组投影给出 12763 个候选。素数幂余类划分后仅余两型各八个分组，再分三进首位质量作有理数比较。
 
 [原文](../phase-eleven/erdos-selfridge/five-seventeen.md)
+
+## [满高板与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-TWO-TERMINAL-SINGLE-COMPARISON
+
+满高板连续追加两行时，若中间行非空贡献的剥离项严格交错双强制多项式 Y，则所有允许的第二次延长均有严格行差交错与行间交错。初秩 2 至 12、宽 1 至 8 时此条件恒成立。
+
+在中间行的根处对满高选列项与双强制项分别用相反方向的单调重加权。有限范围用精确负余式链复算。
+
+[原文](../phase-eleven/full-height-columns/schubert/two-row-comparison.md)

@@ -259,7 +259,11 @@
     "research/phase-eleven/full-height-columns/schubert/eventual-uniform-row-interlacing.md": "7c5bebb0d90b965d2023c51644f37ea21412a1391bdfb2f07c5368acfa4315ca",
     "research/phase-eleven/full-height-columns/schubert/row-difference-root-order.md": "16d77d466977da2514ef6b0d0785f45bb9c2e29e0f27bbaadc6bc83f4b77396a",
     "research/phase-eleven/full-height-columns/schubert/all-ranks-rectangle-interlacing.md": "c987199a93aea9744d9bd8bde773ff6bacf1d71d7ea65d9dc4754ed65ebb4b23",
-    "research/phase-eleven/full-height-columns/schubert/all-ranks-arbitrary-row.md": "b629a75f7d2a8da2867c5ad438f77aea8cb7905b3e6937ecbc91f2b5b61f4e92"
+    "research/phase-eleven/full-height-columns/schubert/all-ranks-arbitrary-row.md": "b629a75f7d2a8da2867c5ad438f77aea8cb7905b3e6937ecbc91f2b5b61f4e92",
+    "research/phase-eleven/full-height-columns/schubert/two-terminal-root-order.md": "22c6d67653285d70f00b013529e31c9518e372761b4efbcd2035cf4b5320580e",
+    "research/phase-eleven/full-height-columns/schubert/direct-horizontal-descent.md": "c81a0b6e276bc887001f9889085efce4a692f47b678717ee94d9d350aca14be4",
+    "research/phase-eleven/full-height-columns/schubert/two-height-empty-interlacing.md": "95179fe80aa2bc43b769ae19d9089ca90fbaaf2da42b9919ffb8c2d4e3eb52c3",
+    "research/phase-eleven/full-height-columns/schubert/check_all_rank_rows.py": "3e65e90ae8409bb0cc1485b425540d426c98ce13000256ea470f876b4a8363ac"
   },
   "subsequent_scope": [
     {
@@ -465,6 +469,11 @@
       "base_commit": "9d35e488b173034e5d15a15b8ac8420250d91736",
       "decision": "最高两种列高旧板全秩具有同一个低一秩严格交错多项式。",
       "proof_status": "统一的 Laguerre 符号非负分解给出各剥离项根的上界。"
+    },
+    {
+      "base_commit": "673d1afb226a7951ff65e02c8f8eace44ee2a99d",
+      "decision": "连续两次延长约化到中间行剥离项与双强制多项式之间的一次比较。",
+      "proof_status": "按符号序分解并比较两个重加权和，用路径递推及整数负余式链核对小秩。"
     }
   ]
 }
