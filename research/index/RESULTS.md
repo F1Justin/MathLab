@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 852 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 854 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7189,3 +7189,21 @@ GLZ 固定时间对角端点的连续变形 B_n 在所有阶均满次数且只�
 令 q=−zt，用 γ=1、2 的两个端点恢复负根，用已知边界列恢复正根。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-endpoint-sharp-threshold.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-ABSOLUTE-SELECTION-INTERLACING
+
+存在绝对整数 M。当每个正权非空选列集至少有 M 列时，任意秩满高板在任意追加行下有严格相邻行交错与行差交错。每个选列集使用新行的权因子可独立取遍 [0,1]。
+
+合并回返标记，在两个分支点线性插值并保留旧行根方程的抵消，得任意慢增长选列数下的一致正下界。
+
+[原文](../phase-eleven/full-height-columns/schubert/unbounded-selection-interlacing.md)
+
+### ML-SCHUBERT-ABSOLUTE-WIDTH-INTERLACING
+
+存在与秩无关的绝对整数 M，使单位权满高旧板宽度至少 M 即有任意新行的严格交错。更一般地，独立列权只需截断总和至少 M，并允许满足逐列下界的相关权。
+
+按大小双计数，将低选列项的全部损失吸收到一个固定大小上。有界秩由最大可行集的贡献控制。
+
+[原文](../phase-eleven/full-height-columns/schubert/unbounded-selection-interlacing.md)
