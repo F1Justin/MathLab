@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 812 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 813 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6821,3 +6821,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 开隙严格定号、首项消去及常数一联合计数。
 
 [原文](../phase-eleven/full-height-columns/schubert/full-height-row-difference.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-RETAINED-SPHERE-RIGHT-HALF-LINE
+
+任取 T>0，有 ε_T>0 使充分大 k、0≤m≤ε_T k 的等权保留列在 [−T,0) 内根全部简单，相邻列从原点起严格交错。m=o(k) 时覆盖除 o(k) 外的全部位置，且固定负实紧区间上有式 (2) 的同序根差渐近等价式。
+
+球面积分匹配第二类 Stirling 乘积的两个阶乘，统一估计截断、Lambert 双奇点、球面鞍点和小标记鞍点，用 theta 带固定根编号。
+
+[原文](../phase-eleven/gessel-lin-zeng/retained-sphere-right-half-line.md)

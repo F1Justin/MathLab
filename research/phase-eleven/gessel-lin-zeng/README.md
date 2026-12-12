@@ -182,3 +182,5 @@ python3 -B verify.py
 **全根交错推进到任意固定倍数的对数删除。** 对每个 \(A>0\) 和充分大 \(k\)，所有 \(0\le i\le A\log k\) 的列均有满次数个简单负根，相邻列严格交错。[反射积分与全根拼接](logarithmic-deletions-full-interlacing.md)
 
 **固定正比例内的全根交错。** 存在绝对常数 \(\varepsilon>0\)，当 \(k\) 充分大，所有 \(0\le i\le\varepsilon k\) 的等权列都有满次数个简单负根，相邻两列逐隙严格交错。这覆盖了任意 \(i=o(k)\) 的全部根。中间比例与另一端的统一处理仍待完成。[证明与左端留数首项](small-proportion-full-interlacing.md)
+
+[小保留比例的右半轴定理](retained-sphere-right-half-line.md)对每个固定 T>0，覆盖所有充分大的 k 和 0≤m≤ε_T k。保留 m 个带横线字母时，从原点到 −T 的根全部简单，相邻列逐隙严格交错。m=o(k) 时覆盖除 o(k) 外的全部位置，并给出任意固定负实紧区间内同序根差的渐近首项。

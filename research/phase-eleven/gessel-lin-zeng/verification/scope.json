@@ -31,7 +31,7 @@
     "log": "gessel-lin-zeng-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/gessel-lin-zeng/README.md": "9fcf40530d814fbae4a5fc70f83954af61d0dcb19c6ad30b1c0834ab54720d87",
+    "research/phase-eleven/gessel-lin-zeng/README.md": "6dfd68036696c1d07431ba302c8815ff690acceb3ebb9b22020ece11099b3c8d",
     "research/phase-eleven/gessel-lin-zeng/verify.py": "86be451bf5f7e8414fa8d4f86a1126da993b0e3c7582983f31d59e44f55874ec",
     "research/phase-eleven/gessel-lin-zeng/four-deletions.md": "9857bae605383d74dbc6661ef22756909aebbc8a6ee84babc96747f1c32a22c0",
     "research/phase-eleven/gessel-lin-zeng/verify_four_deletions.py": "54caa867d0f82530597bb2d32d61a24c98e408a869a06dc955638e03e5dac98d",
@@ -285,6 +285,11 @@
       "base_commit": "d3adc3b77655fb5154710cbec11842c5c07e5acb",
       "decision": "删除上限由固定倍数的对数增至某个绝对正比例，整列严格交错。",
       "proof_status": "以首次失败的根归约到倒数坐标和删除比例同步趋零。分别在 kd 有界和趋于无穷时比较同一积分下的相邻标记系数与根处导数。ε 与起始阶未量化。"
+    },
+    {
+      "base_commit": "427970c802ee164adb0990089276ea959c3cc110",
+      "decision": "以球面积分同时处理小保留比例与两支时间奇点，严格交错覆盖右半轴的任意固定截段。",
+      "proof_status": "定理常数依赖给定 T。此步尚未统一控制趋于负无穷的根。"
     }
   ]
 }
