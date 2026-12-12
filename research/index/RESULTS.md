@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1018 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1025 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8703,3 +8703,29 @@ Q(√33,√−3)、Q(√5,√−3) 的有限构型各有等距相容真五染分
 分离峰的正弦因子、变形指数与周期高斯差商，正标记对数导数给局部计数。
 
 [原文](../phase-eleven/partition-zeros/ordinary/ordinary-root-margin.md) · [核验](../phase-eleven/partition-zeros/verification/speed.log)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-BIPARTITE-INDEPENDENT-FOURS
+
+二分图 i=γ=4 时，任意独立最小四元组对任意搭档和任意支配放置都能保留锚色作逐列整数四投影。
+
+跨两部用极小横截集，同部则该部等于全部锚，由闭邻域覆盖每条边。
+
+[原文](../phase-eleven/vizing/partial-target-fours.md)
+
+### ML-VIZING-PARTIAL-TARGET-FOURS
+
+X⊆A 为独立的最小目标支配集。大小至多三，或大小四且共邻图无完美匹配或恰为匹配时，只要支配 A×V(H) 就有锚定投影，仅消耗 N[A] 内的列容量。
+
+正常小列只约束具有非空列表的行，所有必需的同行供应皆为目标行。小秩补孤点。
+
+[原文](../phase-eleven/vizing/partial-target-fours.md)
+
+### ML-VIZING-HEAWOOD-TARGET-LEAVES
+
+存在连通二分图族同时有 ρ=2r+2t、γ=2r+4t、i=3r+4t，而且一个有边的最小支配集仍可指定为全搭档整数投影的锚。
+
+每份 Heawood 图只要求十三点，每个中心使用一片叶和该中心。分离各自的支配与容量。
+
+[原文](../phase-eleven/vizing/partial-target-fours.md)

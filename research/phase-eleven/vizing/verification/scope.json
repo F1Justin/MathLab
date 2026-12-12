@@ -35,7 +35,8 @@
     "research/phase-eleven/vizing/verification/generalized-quadrangle-kanako.log": "e37fd43b939aee9e387fec628e2e749ef08eb0226efe0eae51e2c48d4e97dcfb",
     "research/phase-eleven/vizing/complete-multipartite-subdivision.md": "4133375fda06a811f86b3626c5c93f085cd07ab3f9f2b8d7a9b4645c4fc3b010",
     "research/phase-eleven/vizing/paired-roots-four-projection.md": "675b5d6df26e09aa14560212f0405272e9e434297e10577fca0cfc9f0b26adc6",
-    "research/phase-eleven/vizing/four-roots-minimal-transversal.md": "c7bf2c347e3fcf38a1b07c953b751b8f8b7784725bacc851ba2eec7e321ba884"
+    "research/phase-eleven/vizing/four-roots-minimal-transversal.md": "c7bf2c347e3fcf38a1b07c953b751b8f8b7784725bacc851ba2eec7e321ba884",
+    "research/phase-eleven/vizing/partial-target-fours.md": "9a3f695e35eca37691c288eac76ce12dd7a87b8d1d7d71de9b4a45c0195c8b0a"
   },
   "subsequent_scope": [
     {
@@ -174,6 +175,11 @@
       "base_commit": "1b29cf971f2043fc4f89f4cbd079c450af5a9da5",
       "decision": "全搭档、任意非负列成本的整数投影定理。共邻图含完美匹配并另有边的情形仍待研究。",
       "proof_status": "独立核对缺色必给完美匹配、极小横截集的私有邻列、全部改色与未改色列。"
+    },
+    {
+      "base_commit": "eb81b7d437406d8ad3c97c1ab24c9782ac99406b",
+      "decision": "独立支配数等于支配数四的二分图全覆盖。部分目标要求锚都在目标内及共邻图条件。",
+      "proof_status": "分离目标与供应行，逐步核查空列表和私有列。以每份十三个目标和中心的叶子行对给出精确例族。"
     }
   ]
 }
