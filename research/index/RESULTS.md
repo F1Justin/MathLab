@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 820 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 821 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6895,3 +6895,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 部分分式确定实轴上的严格符号，再用上半圆调和测度与次线性增长推广到内部。
 
 [原文](../phase-eleven/gessel-lin-zeng/interior-unified-saddle.md)
+
+## [满高双列与相邻行](../phase-eleven/full-height-columns/README.md)
+
+### ML-SCHUBERT-HALF-ROW-EXTENSION
+
+任意秩 n≥3 的满高板若正权非空选列集均至少含 ⌊n/2⌋ 列，任意追加行后 Z_n 严格交错 Z_{n+1}，行差严格交错旧行。权在两秩间共享，使用新行可另按选列集独立乘 [0,1] 中任意因子。
+
+在旧行正根处以 A_{n−1} 判号，非负回返核与 Jacobi 递推能量界给出 1/32 和 1/8 的余量，3 至 20 秩用有理数核验。
+
+[原文](../phase-eleven/full-height-columns/schubert/half-row-extension.md)
