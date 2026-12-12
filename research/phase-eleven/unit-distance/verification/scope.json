@@ -424,7 +424,8 @@
     "research/phase-eleven/unit-distance/verification/six-large.json": "f23bff649a8c74f491d2fc753d390f3551df7df5b516b48c584abf7a87a52b12",
     "research/phase-eleven/unit-distance/verification/five-fixed-prefix/artifacts.tar.xz": "8535b72c6ab7008850184e98f78f041bd7059dfab203f3733dc1ffba68837959",
     "research/phase-eleven/unit-distance/strict-majority-unit-circles.md": "a1b81642a276ba61002e9477a29667e543ef4d732bd93d14292788388fcc79f3",
-    "research/phase-eleven/unit-distance/six-sites-contact-extremizers.md": "20998af4b89493215b33772ef803688110b742aac9c25cd500eb1711fb42376f"
+    "research/phase-eleven/unit-distance/six-sites-contact-extremizers.md": "20998af4b89493215b33772ef803688110b742aac9c25cd500eb1711fb42376f",
+    "research/phase-eleven/unit-distance/half-unit-circles.md": "8f5873cf32a44529aabde24acd1cbd4e12287a9885ea323e202375e52171b01c"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1227,6 +1228,11 @@
       "base_commit": "2292fa1ee756574cc481da84a2a4e1949e991367",
       "decision": "覆盖全部至少一半点的单位圆极值。",
       "proof_status": "临界线与严格多数区间均有取等构造。"
+    },
+    {
+      "base_commit": "1dbaa974d30566a55c025b705045f82100f1f833",
+      "decision": "刻画八点中至少四点共单位圆的全部极值构型。",
+      "proof_status": "点对共圆次数和对偶计数后用中点关系排除其余形式。"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 893 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 894 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7557,3 +7557,13 @@ GLZ 时间对角的独立位置多仿射细化在 n=14 失去联合稳定性，�
 将单元素组约束并入可吸收素数投影，改进行内七、八个深层类的容量，完整排除十五项。
 
 [原文](../phase-eleven/erdos-selfridge/singleton-five.md)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-EIGHT-FOUR-CENTRES-EQUALITY
+
+八点确定八个各过至少四点的单位圆，当且仅当已知点和圆心来自四个单位向量的偶子集和与奇子集和的同一平移，且两组各自位置互异。点圆关联图必为四维立方体。
+
+二正则亏数图的二圈归到六点分类，单边情形通过对偶缺边与共弦中点恒等式排除。
+
+[原文](../phase-eleven/unit-distance/eight-sites-contact-extremizers.md)
