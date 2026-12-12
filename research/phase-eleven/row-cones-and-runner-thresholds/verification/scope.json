@@ -95,7 +95,8 @@
     "research/phase-eleven/row-cones-and-runner-thresholds/verification/runner/tight-58-to-62.json": "c1040942b15ea1ee36e95f0384918b25d56b4f30b432dd1b3629398b00620892",
     "research/phase-eleven/row-cones-and-runner-thresholds/verification/runner/affine-folded-many-kanako.log": "25a5671ec0b1637d9b0ad9eda7671fcbaff62f56023a6fa8ccc8ca01d8cefdac",
     "research/phase-eleven/row-cones-and-runner-thresholds/runner/check_prime_grid_witnesses.py": "9ce255073931846a89374793f96644997ec2e2f08e5e2cf53c0ff5f3cf3b28f5",
-    "research/phase-eleven/row-cones-and-runner-thresholds/runner/truncated-affine-threshold.md": "29d5d2d3d67f55e69c7523a4b27e0c5fa7f06b4eda0472125bb03521cc23a18e"
+    "research/phase-eleven/row-cones-and-runner-thresholds/runner/truncated-affine-threshold.md": "29d5d2d3d67f55e69c7523a4b27e0c5fa7f06b4eda0472125bb03521cc23a18e",
+    "research/phase-eleven/row-cones-and-runner-thresholds/runner/prime-grid-replacement-barrier.md": "7b6d4e7e6c20d238d08892de5d0e91df06b40e37cc624bfa62423f5e0bd8944f"
   },
   "subsequent_scope": [
     {
@@ -114,6 +115,11 @@
       "verification": "Exact complete endpoint sweep, parity-grid bound, and explicit rational covering construction using four odd-step progressions plus even dyadic and paired-residue tracks.",
       "status": "proved",
       "open": "Full-circle strict replacement and the 58-runner conjecture remain unresolved."
+    },
+    {
+      "base_commit": "5d0fd5f6bad1138f4055a3cfcce6cfcd524b09f5",
+      "decision": "分开固定原临界点的最少调相数与整条时间圆的半径下界。",
+      "proof_status": "有理窗口穷尽连续相位，给出任意改相及小幅改相的取等表，并核对跟随同一较快轨迹的最强两时刻阻碍。"
     }
   ]
 }

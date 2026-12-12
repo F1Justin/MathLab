@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 925 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 928 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7855,3 +7855,21 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 在较早行的根处反向读取递推。利用先前窗口限制历史的符号变化频率，对两级标记权施加线性约束。整数乘子排除每个允许分支，阶乘尾由几何级数控制。
 
 [原文](../phase-eleven/partition-zeros/ordered/ordered-cones.md) · [核验](../phase-eleven/partition-zeros/verification/cones.log)
+
+## [Schubert 行锥与跑者临界构型](../phase-eleven/row-cones-and-runner-thresholds/README.md)
+
+### ML-RUNNER-58-62-FIXED-SPEED-CONTACT-MINIMA
+
+对 58 至 62 人的五个仿射临界配置，固定全部速度，严格覆盖全部原临界时刻的最少改相数依次是 25、2、26、2、3。相位半宽为正且不超过各自非接触余量时，依次为 51、17、53、28、28。
+
+分别计数余类的所有临界提升、奇速窗口和非网格接触，用有理相位表与不同速度的匹配同时达到各界。
+
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/fixed-speed-contacts.md)
+
+### ML-RUNNER-58-62-FAST-ANCHOR-PAIR
+
+固定五套仿射构型的速度，全部相位同时变动不超过 22/2183、47/4860、46/4697、49/5270、52/5859 圈时，58 至 62 人相应的全时间半径仍至少为 1/(n+1)。
+
+两个反向接触随同一快轨迹平移，选择慢轨迹外移的一侧，再向快轨迹外侧移动至两项相等或达到第三轨迹余量。
+
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/fixed-speed-contacts.md)
