@@ -319,3 +319,20 @@ credits ProgramComputer's sharper ordered fixed-rank asymptotic.
 These are internal adversarial reviews by separate AI contexts.
 External peer review and formal verification of the complete
 classification have not been recorded.
+
+## Ordinary root-sign tests
+
+An independent reader checked [the identity and the two constructions](../ordinary/ordinary-signed.md)
+against the [earlier counterexamples](https://github.com/PerAlexandersson/RealRooted/issues/1773#issuecomment-6312031295)
+and the [shift determinant](https://github.com/PerAlexandersson/RealRooted/issues/1773#issuecomment-7183253286).
+The constructions impose different lists of hypotheses at a single mark.
+Both allow a gap in the insertion equations, so neither supplies a
+counterexample to the actual rows. The signs, derivative ranges and
+the single older sign change for \(j=3\) were checked explicitly.
+
+For the [rightmost-root proposition](../ordinary/ordinary-signed-right.md)
+the audit checked the strict Wronskian, equality in the fourth weight,
+the estimate with \(D=\max(1,\sqrt b)\), the integer remainder chain
+and the overlap at row 49. The [run](ordinary-signed-start.log) covers
+\(b=c=1\). The extension to \(b=1,\ c\ge1\) uses singleton monotonicity.
+The proof assumes strict interlacing of the preceding rows.

@@ -8115,3 +8115,27 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 计两侧公共邻轮数迫出 K₄,₄ 去完美匹配，各圆交点唯一确定三向子集和。将 67 点证书限制在两种最小子图上。
 
 [原文](../phase-eleven/unit-distance/minimum-paired-wheels.md)
+
+### ML-PART-ORDINARY-SHIFT-SIGN
+
+普通划分 \(j\ge3\) 且单例权 \(c\ge1\)，在相邻交错前缀末行的任一根，下一行所需符号可分解为一个严格正项、一个移位行列式和 \(j-3\) 个短距 Turán 差的正加权和。
+
+旧根处消去标记，再望远镜分解相邻比值。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-signed.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
+
+### ML-PART-ORDINARY-FINITE-PAST
+
+每个 \(j\ge3\)，任意固定起始段和回溯长，保留全标记微分恒等式的辅助行可在一点通过任意固定阶的近期微分递推与比较，仍给出错误的前向符号。另一构造同时保留正系数、全局大小界、近期标量递推和 Pascal 整行逐点比较。
+
+稀疏远列插值，或用一处远列及一个可选邻项构造层级。两种构造都允许中段偏离真实递推。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-signed.md) · [核验](../phase-eleven/partition-zeros/verification/review.md)
+
+### ML-PART-THREE-RIGHTMOST-STEP
+
+阈值 3，单例权 \(c\ge b>0\)，对块权 \(b\)。若前缀相邻严格交错，则 \(n\ge49\max(1,b)\) 时第 \(n+1\) 行在旧最右根处严格为负。\(b=1\) 时此结论覆盖 \(n\ge3\)。
+
+从二次离散矩中减去一项严格 Wronskian，利用相邻整数之间没有支撑点。起始段用整数余式链和单例权单调性。
+
+[原文](../phase-eleven/partition-zeros/ordinary/ordinary-signed-right.md) · [核验](../phase-eleven/partition-zeros/verification/ordinary-signed-start.log)
