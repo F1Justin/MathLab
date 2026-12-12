@@ -1,0 +1,297 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\R}{\mathbb R}
+\newcommand{\F}{\mathbb F}
+\setlength\emergencystretch{2.4em}
+\title{Small moduli and forced multiplicities in odd distinct covering systems}
+\author{MathLab\\\small Chengyi Fang, research sponsor}
+\date{12 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+With no upper bound on the period, every odd distinct covering system must contain a modulus at most $10^{42}$ having at least four distinct prime factors, all at most two million. At least 65 moduli are multiples of three and at least 17 are multiples of five. We also derive a conditional count of repeated labels when no modulus is a multiple of 45. These are computer-assisted necessary conditions.
+\end{abstract}
+
+\section{The assertions}
+Let a finite collection of congruences, one for each member of a set
+$\mathcal D$ of odd integers greater than one, cover $\Z$. Let
+$Q=\operatorname{lcm}\mathcal D$, $n_p=\#\{m\in\mathcal D:p\mid m\}$.
+Unlike our \href{https://doi.org/10.5281/zenodo.25057272}{bounded-period study},
+we place no restriction on $Q$. We do not decide
+\href{https://www.erdosproblems.com/7}{the existence question}.
+
+\begin{theorem}\label{global}
+There is an $m\in\mathcal D$ such that simultaneously
+\[
+ m\le10^{42},\qquad \omega(m)\ge4,\qquad P^+(m)\le 2\cdot10^6,
+\]
+where $\omega$ counts distinct prime divisors and $P^+$ is the largest.
+We have $n_3\ge65$, including at least $59$ moduli other than
+powers of three, and $n_5\ge17$.
+\end{theorem}
+For $d>1$, $(d,30)=1$, $P^+(d)\le10^7$ and $j\ge1$, count one group
+$(d,j)$ if at least two of $3^jd,5^jd,3\cdot5^jd$ belong to $\mathcal D$.
+Let $M$ denote the number of such groups.
+\begin{theorem}\label{groups}
+If no member of $\mathcal D$ is divisible by $45$, then $M\ge4$.
+If in addition $7\notin\mathcal D$, then $M\ge15$.
+Here other multiples of seven are allowed. Under the first hypothesis,
+$M\le14$ forces a residue class modulo seven with a private integer.
+\end{theorem}
+
+The period may still be a multiple of $45$ in Theorem~\ref{groups}.
+This distinction matters in light of
+\href{https://arxiv.org/abs/2611.15110v1}{Dai, Li, Li and Yi},
+whose nested comparison and no-five bounds we use.
+The \href{https://github.com/F1Justin/MathLab/tree/458a1d7b592f87041e135d529ff733e067d9965a/research/phase-eleven/erdos-selfridge}{technical supplement}
+is part of the proof. We give reductions and final comparisons here.
+Named notes in the archive, in Chinese, supply the intermediate
+inequalities, enumeration arguments and exact rounding rules.
+
+\section{A simultaneous size and support window}
+Take $B=2\cdot10^6$. Remove the family $E$ of moduli with
+$\omega(m)\ge4$ and $P^+(m)\le B$. Work on the original product
+of prime-power coordinates. Use the distortion of
+\href{https://doi.org/10.5281/zenodo.22760638}{Schroeder, Sections 2 and 6--8}
+with the original parameters through $1000$, then
+$\delta_p=6/25$ through $B$ and $1/2$ beyond. With
+$C_p=(p-1)/((p-2)(1-\delta_p))$, a cylinder of modulus $m$
+has mass at most $w(m)=m^{-1}\prod_{p\mid m} C_p$.
+The mass left uncovered by the remaining family exceeds $0.0275$.
+Indeed the contribution up to $1000$ is at most $0.936902$.
+For $1000<q\le B$ each remaining modulus with largest prime $q$
+has at most three distinct primes. Decreasing earlier parameters
+only lowers the comparison heights. Replacing the half threshold by
+$\delta=6/25$ in the sixth binomial moment bound multiplies its
+coefficient by at most
+\[
+ \frac1{2(1-\delta)}
+ \left(\frac{988}{1996\delta-10}\right)^5,
+\]
+using the left endpoint of a decreasing ratio. Apply this factor to
+$0.000174$. Beyond $B$ the second moment permits arbitrary supports.
+The product up to $1000$ is bounded by $28851$, subsequent factors
+by $(p/(p-1))^4$ through $B$ and $(p/(p-1))^6$ beyond.
+The partial summation and rational logarithm bounds in
+\emph{smooth-support}, evaluated at $B$ by \emph{bounded-modulus},
+give the stated remainder.
+
+Consequently $\sum_{m\in E}w(m)>0.0275$. For $X=10^{42}$ the part
+with $m>X$ has mass bounded by
+\[
+ X^{-1/6}\prod_{\substack{3\le p\le B\\ p\ {\rm prime}}}
+ \left(1+\frac{C_p}{p^{5/6}-1}\right)<10^{-7}\cdot247134 .
+\]
+Indeed multiply each weight by $(m/X)^{1/6}$ and sum over all distinct
+smooth odd integers. To check the product, round $10^{10}p^{1/6}$
+up to an integer $u$ and use $u/(10^{10}p-u)$ as an upper bound
+for the reciprocal denominator. Rounding the product up after every
+step still gives at most $2471339893049713/10^{10}$. This proves
+the first assertion of Theorem~\ref{global}.
+
+\section{Two surviving ternary branches}
+Write $r$ for the number of pure powers of three used, $m_3=n_3-r$.
+The single-path comparison of \emph{three-layer-affine}, based on
+\emph{mixed-fifteen} and \emph{five-layer-discount}, already gives
+$n_3\ge442,\ m_3\ge436$ without the modulus three and
+$n_3\ge120,\ m_3\ge113$ without fifteen. If the latter class is
+contained in the former we can delete it. Assume henceforth they
+occupy different first ternary digits.
+
+On a ternary path avoiding pure powers, condition the five-coordinate
+away from its pure powers. Its density cap is $c=4/3$. On the branch
+containing the class modulo fifteen also remove its modulus-five
+projection, using $c_+=20/11$. In the notation of the single-path
+comparison the uncovered demand is $R(c)=A-B'c$ and the costs
+$W_c(e,d)$ for active $3^ed$ with $d>1$, $3\nmid d$ are affine
+before rounding, with nonnegative intercept. The modified costs
+$\widehat W$ assign $Ac/d$ to $d=5^a$ when $e=1,2$ or
+when $e=3,\ a\ge2$. In fact if these removals have total length
+bound $z$, the new cap is $c'=c/(1-cz)$. We have $z\le11/20$
+for $c=4/3$, and $z\le7/20$ for $c_+$ after excluding fifteen.
+Thus in either application $1/c-z\ge1/5$ with the corresponding
+starting cap. Multiplication by $1-cz$ subtracts $Acz$ from the
+demand and can only decrease the remaining costs. This justifies
+the simultaneous absorption.
+
+Restrict uniform mass on the two available branches further, if
+necessary, to masses $s,t$ with
+\[
+ s+t=M_r,\qquad M_r-1/3\le s\le1/3,\quad
+ M_r=\begin{cases}(1+3^{-r})/2&r\le8,\\1/2&r\ge9.\end{cases}
+\]
+This is possible by summing the lengths of the $r$ largest pure
+cylinders. Give the branch of fifteen multiplier $x$ and the other
+$y$, both nonnegative. With $u=3^{-e}\widehat W_c(e,d)$,
+$v=3^{-e}\widehat W_{c_+}(e,d)$, integration gives
+\[
+ sx R(c_+)+ty R(c)\le\sum_{3^e d\ne15}
+ \begin{cases}
+ \max(3sxv,3tyu)& e=1,\\
+ \max(xv,yu)& e\ge2.
+ \end{cases}
+\]
+Only actual non-pure multiples of three enter the sum. Inactive moduli
+contribute zero. Each active modulus chooses one branch. For $e=1$ it occupies exactly that branch, while for
+$e\ge2$ its mass is at most $3^{-e}$.
+
+For a fixed number of terms the sum of the largest charges is convex
+in $s$, as a supremum over subsets. Subtracting the affine demand
+preserves convexity. On each of six equal subintervals one pair
+$(x,y)$ therefore suffices if it works at both ends. The enumeration
+in \emph{three-two-branches} normalizes the larger multiplier to $100$,
+tests the other from $35$ to $100$ in steps of five and checks the
+last included charge exceeds the omitted tail bound $100/4000$.
+Including fifteen, the resulting lower bounds are
+\[
+\begin{array}{c|rrrrrrrrr}
+r&1&2&3&4&5&6&7&8&\ge9\\ \hline
+m_3&165&94&69&63&60&60&60&59&59 .
+\end{array}
+\]
+Taking minima before and after adding $r$ proves both ternary bounds.
+
+\section{The five first digits}
+Delete all multiples of five and let $H$ be the uncovered set on
+the other coordinates. The no-five comparison leaves mass at least
+$R=261417073/10^9$. In each first digit the classes with modulus
+$5d$, $5\nmid d$, project directly to classes modulo $d$. If they
+miss a point of $H$, at least five deeper classes are needed in
+that digit. Compress a direct cofactor to any unused proper divisor,
+preserving the digit. This enlarges the class and preserves distinctness.
+The final direct cofactors form a divisor ideal.
+
+Here are the finite inputs from \emph{five-fibre-intersections},
+\emph{five-projected-fibres} and \emph{singleton-five}. Under budget
+sixteen, after redundant deeper classes are discarded at most two
+digits need deep classes. In each, the set over which $t$ deep
+classes cover the whole fibre has the following mass bound:
+\[
+\begin{array}{c|rrrrrr}
+t&5&6&7&8&9&10\\\hline
+F(t)&1/21&1/7&1/7&2/9&1/4&1/4.
+\end{array}
+\]
+After removing the digit covered by cofactor one, each of four
+groups must cover $H$. Normalizing primes in increasing order only
+for upper bounds, the nested intersection checks for budgets fourteen
+and fifteen leave no admissible grouping. Smaller budgets are covered
+by padding with distinct direct classes. Thus $n_5\ge16$.
+
+At equality each direct class must have a private point in its
+group on $H$, even after compression. Otherwise delete it and
+contradict the preceding bound. For sixteen, the four-group check
+leaves $12749$ all-direct cases, eight with six deep classes and
+six with eight deep classes. For each common prime power partition
+the labels by equality of their actual residues. Across different
+blocks simultaneous hits are impossible. A class contained in
+another in the same group loses its private point. Recompute the
+nested bound under these exclusions and also after removing a
+whole block and charging its cylinder once. The proof of these
+tests in \emph{five-seventeen} permits independent partitions at
+distinct depths, an overcount. Testing $643621$ blocks leaves
+sixteen groupings. Each has a singleton normalized $3$, necessarily
+the actual prime three since $3/14<R$. Thus $H$ lies in a first
+ternary digit $C$. Another group has the form
+\[
+ \{a,b,27,9r'\},\qquad a\in\{7,21\},\quad b\in\{q,3q\},
+ \quad(q,r')=(11,13)\ \text{or}\ (13,11).
+\]
+Each alternative occurs eight times.
+
+Let $m$ be the mass of $C$ after conditioning away pure powers of
+three. Write $L_p,c'_p$ for the single-branch charges and normalized
+caps in the projection table and $E=L_q+2c'_{r'}/(9r')$.
+If $m\le1/2$, projecting at $b$ gives
+$R\le3/28+2/27+E<1/4$. If $m>1/2$, remove mass $2/27$ from $C$,
+including the cylinder for $27$. The remaining total is $25/27$
+and the first tail is at most $16/27$. Deeper tails remain bounded
+by $2/3^e$. Restoring the missing total at count one can only
+increase the nonnegative loss bound. The shifted comparison in
+\emph{no45-branch-mass-reserve} gives loss at most $708924144/10^9$.
+At the two distinct prime stages for $a,b$ the original single-branch
+charges still suffice because only mass at count two was lost among
+active counts. The endpoint checks therefore give
+\[
+ \frac{366190507}{1687500000}=\frac{25}{27}-\frac{708924144}{10^9}
+ \le L_7+E<\frac{211}{1000}.
+\]
+Both cases are impossible. This proves Theorem~\ref{global}.
+
+\section{A missing modulus and the folded groups}
+\begin{proof}[Proof of Theorem~\ref{groups}]
+Embed the ternary prefix tree into the quinary one, avoiding at each
+depth the specified prefixes of $5^j$ and $3\cdot5^j$. There remain
+at least three possible children, so a uniform injective choice gives
+each fixed path probability at most $3^{-j}$ of meeting a prescribed
+prefix of length $j$. Pull the cover back along the embedding.
+With no multiple of $45$, repeated labels off the pure coordinates
+can only arise within triples of the stated form. For $P^+(d)\le10^7$ keep
+one label per nonempty triple, preferring the ternary label
+when available, then the label without a factor three. By \emph{folded-prime-pairs} the no-five comparison allowing
+triple labels above $10^7$ leaves mass greater than $0.261$.
+The two possible deletions per group cost in expectation at most
+$(5/3)3^{-j}d^{-1}\prod_{p\mid d}c_p$, since the mixed label also
+requires a ternary digit of mass at most $2/3$. The three largest
+charges sum to $13415/54054<0.249$. Hence $M\ge4$.
+
+For clarity we give the certificate chain for missing seven.
+The reduction in \emph{no45-without-modulus-seven} excludes budgets
+up to nine. Deleting the literal modulus reduces the seven-stage
+parameter by $1/7$. At counts at least three this saves $3/14$,
+giving the gain $c/42$ for ternary cap $c$. At counts one and two,
+mutually exclusive labels can be combined, and an active extra
+label at two can be cancelled. The matching calculation in
+\emph{no45-no7-fourteen} gives worst excesses, in units of $10^{-8}$,
+of $-3599822,-2344090,-1140311,39583,1128716$ for budgets ten
+through fourteen. Only the case of nine and twenty-seven in the
+same short branch with the extra position restricted to that branch
+needs a further estimate. The other eleven profiles give maxima
+$-2622113,-1576936$ in the last two columns.
+
+Let $h$ be the loss comparison after seven before the extra labels
+and define $B_h(x)=\sum_{k\ge2}6\,7^{-k}(h(kx)-h(x))$.
+In \emph{no45-no7-fifteen} a lower recursion starts with zero after
+$997$, rounds down at scale $10^{24}$ and caps indices at $512$.
+It keeps terms through depth ten for primes below $29$ and five
+otherwise. This is a lower bound by positivity and monotonicity.
+Subtract an upper estimate for $h(x)$ in each difference, taking
+positive parts and retaining $k\le16$. This gives lower bounds
+$0.02377430,0.19871765$ at $x=1,2$. With the unrounded bounds
+the cap changes from $6/5$ to $42/41$ and from $3/2$ to $21/17$
+give savings of at least $A=0.00417499,\ B=0.05260173$.
+
+For short mass $p\in[1/3,10/27]$ add $pA+(1-p-2/9)B$ to the
+reserve. If the group $(7,1)$ occurs, charge back
+$IpA+(T-2/9)B$, where $I$ indicates a merger and $T$ is the largest
+activation threshold of a surviving label, or $2/9$ if none survives.
+These are precisely the intervals on which the new savings are
+unavailable. Do not add the separate $1/2142$ saving of the
+fourteen-group note. The same affine endpoint comparison now gives
+negative excess for thirteen and at most $-627046/10^8$ for fourteen.
+Thus $M\ge15$. Deleting the class of modulus seven leaves $M$
+unchanged, proving the private-point assertion.
+\end{proof}
+
+\paragraph{Verification.}
+The archive includes the exact scripts and prior execution records.
+The residue-layer search deliberately returns one on finding survivors.
+The subsequent rational endpoint test must reduce all sixteen to zero.
+The last two matching scripts assert only selected budgets internally.
+Check the numerical output as specified in the replay script.
+
+\paragraph{Authorship and review.}
+Chengyi Fang directed the MathLab project. AI systems developed the arguments,
+software and text and performed internal adversarial reviews.
+The sponsor has not independently verified the proofs. This preprint has
+not undergone external peer review.
+\end{document}
