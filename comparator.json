@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos66.prescribed_ncard",
+    "Erdos66.sumRep_eq_ncard",
+    "Erdos66.prescribed_sumRep",
+    "Erdos66.erdos_66",
+    "Erdos66.prescribed_unordered",
+    "Erdos66.prescribed_strict"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

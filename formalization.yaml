@@ -1,0 +1,226 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Prescribed logarithmic limits for additive representations in Erdős problem 66"
+  description: >-
+    For every prescribed real c > 0 there is one infinite set A of positive
+    integers such that the number of ordered pairs in A × A with sum n,
+    divided by the natural logarithm of n, tends to c along all integers.
+    Each diagonal pair counts once. This implies the nonzero-limit assertion
+    in Formal Conjectures. The proof identifies indicator convolution with
+    the cardinality of the set of ordered pairs and also gives any prescribed
+    positive limit for unordered pairs, with or without the diagonal.
+  authors: ["Chengyi Fang"]
+  responsible_maintainers: ["Chengyi Fang"]
+  license: "MIT"
+
+classification:
+  arxiv: ["math.NT", "math.CO"]
+  msc2020: ["11B34", "11B13"]
+
+sources:
+  - title: "Prescribed logarithmic limits for additive representations in Erdős problem 66"
+    authors: ["Chengyi Fang"]
+    id: "https://doi.org/10.5281/zenodo.25121854"
+    type: paper
+    location: "Version 1.0.0, Theorem 1, the unordered consequences at the end of Section 8, and Appendix A"
+    relationship: formalizes
+    license: "CC-BY-4.0"
+    note: >-
+      The paper and proof were released together. The proof follows the
+      finite-experiment argument of Appendix A. The paper identifies Fang
+      as project lead and describes the work of the Codex agents.
+  - title: "Problems and results in additive number theory"
+    authors: ["Paul Erdős"]
+    contributors:
+      - name: "Paul Erdős"
+        role: "problem-proposer"
+    id: "https://users.renyi.hu/~p_erdos/1956-17.pdf"
+    type: paper
+    location: "Colloque sur la théorie des nombres, Bruxelles, 1955 (1956), pp. 127–137, especially pp. 127 and 131"
+    relationship: background
+    note: >-
+      The 1956 question asks whether a nonzero limit exists. The ordered
+      counting convention appears on page 127.
+  - title: "Prescribed logarithmic counts for sums of two integers"
+    authors: ["Chengyi Fang"]
+    id: "https://hexagonmath.org/2612.01081v1"
+    type: paper
+    relationship: background
+    note: >-
+      Earlier MathLab results give prescribed asymptotics on long intervals
+      and two-sided bounds of logarithmic order on the full tail.
+  - title: "A thin asymptotic basis with sublogarithmic representation function"
+    authors: ["A. Astronage"]
+    id: "https://hexagonmath.org/pdf/2612.00888v1"
+    type: paper
+    location: "Sections 3–4"
+    relationship: background
+    note: >-
+      Gives a zero limit. Its use of projections and prefix-dependent
+      translations informs the weighted estimate in Section 3 of the paper.
+  - title: "Generalized Sidon sets"
+    authors: ["J. Cilleruelo", "I. Z. Ruzsa", "C. Vinuesa"]
+    id: "https://arxiv.org/abs/0909.5024"
+    type: paper
+    relationship: background
+    note: "Finite-field parabola constructions used in developing the finite digit."
+  - title: "Congruence problems and questions regarding sequences of numbers"
+    authors: ["A. Zumalacárregui Pérez"]
+    id: "https://www.icmat.es/Thesis/AZumalacarreguiPerez.pdf"
+    type: other
+    location: "Doctoral thesis, Universidad Autónoma de Madrid, 2014, Chapter 5"
+    relationship: background
+    note: "Further background on the parabola method."
+  - title: "An improved upper bound for colorings without symmetrically colored k-term arithmetic progressions"
+    authors: ["R. Shi", "Y. Dong"]
+    id: "https://arxiv.org/abs/2607.20752"
+    type: paper
+    location: "Sections 3–4"
+    relationship: background
+    note: "Layered norm coloring motivates the simultaneous ratio bound."
+
+related_formalizations:
+  - id: "https://github.com/F1Justin/MathLab/tree/f0f9d9b8d42bcefc034d34df5224a9cdb61180e1/papers/editions/erdos-66-limit/lean"
+    relationship: builds-on
+    note: >-
+      This project carries the complete 203 Lean source files of the MathLab
+      release and adds an interface for comparison. The two distributions
+      share the same proof.
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/a370ac7b70407eff0cef2472ba36997aeba5a45f/FormalConjectures/ErdosProblems/66.lean#L40-L41"
+    relationship: adapts
+    note: >-
+      The Formal Conjectures Authors supplied the statement and the indicator
+      and convolution modules. The solution retains those definitions and
+      the exact target, replaces the open proof and omits catalogue metadata.
+  - id: "https://conjectures.io/results/dd63ba31-a22e-425a-a036-5f8318fd39ee"
+    relationship: other
+    note: >-
+      Conjectures.io credits JenW1N with an earlier Lean verification on
+      11 December 2026 UTC, as cited in the MathLab release. The public target
+      asks for existence of a nonzero limit. This comparison concerns the
+      displayed statement only. Novelty is unknown. No priority is claimed.
+
+status:
+  scope: >-
+    The complete existence and prescribed-limit statements use the full
+    natural-number filter atTop. The counting identity holds for every set
+    of naturals and every sum. The unordered variants each quantify over a
+    positive constant and a set of positive integers. The stronger intermediate
+    rates and the almost-sure version in the paper's main text are outside
+    this formalization. Under v0.4 the counts below cover the 203 released
+    source files and the import-only Solution.lean, with no unfinished proofs
+    or definitions. The separate Challenge.lean has six deliberate theorem
+    placeholders (by sorry) and no definition holes. Its declarations are
+    excluded from the proof counts. Solution.lean does not import Challenge.lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "Erdos66.erdos_66"
+      file: "FormalConjectures/ErdosProblems/66.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "Erdos66.prescribed_sumRep"
+      file: "FormalConjectures/ErdosProblems/66.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Multiple Codex agents developed the mathematical argument, wrote
+        and revised the paper, and audited the construction, constants,
+        transition between scales and estimates for distant summands.
+      prompting_notes: >-
+        Challenge the proof before scaling up formalization. Repair local
+        gaps without weakening the theorem and report a fatal gap if found.
+    - method: agent
+      models: []
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Agents wrote the modular Lean development, integrated the upstream
+        statement, reviewed dependencies and ran Lake and Lean checks with
+        the pinned Mathlib release.
+      prompting_notes: >-
+        Use standard counts and limits, cover both unordered conventions,
+        exclude incomplete proofs and additional axioms, and preserve the
+        clean build and axiom reports.
+    - method: agent
+      models: ["GPT-6"]
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        A Codex agent prepared the metadata and README against the public
+        release, the Lean declarations and the registry's reporting rules.
+  notes: >-
+    Chengyi Fang directed MathLab, specified verification criteria and
+    authorized the original release. Codex agents did the mathematical,
+    expository, formalization and audit work. The original public record
+    identifies the agent framework without a per-run model inventory or
+    a cost breakdown.
+
+fidelity:
+  divergences: >-
+    The result agrees with Theorem 1. Lean naturals include zero, so the
+    prescribed statements explicitly require positive elements. The upstream
+    existential target itself permits zero and requires only a nonzero real
+    limit. The proof uses c = 1 there. The two unordered statements give
+    separate existence results. The formal proof uses finite probability
+    spaces and compactness as in Appendix A. The upstream catalogue uses
+    Lean 4.33.1 and this project uses 4.35.0.
+
+review:
+  status: "agent-reviewed"
+  reviewers: ["OpenAI Codex agents"]
+  notes: >-
+    Agents reviewed the mathematics, quantifiers and counting conventions.
+    The original release records a clean Lean build and 18 axiom reports.
+    These checks apply to the released proofs and do not certify a later
+    Comparator run. No part of the proof has been checked and understood by
+    a human. No external peer review is claimed.
+
+alignment:
+  namespace: "Erdos66"
+  statements:
+    - source: "Erdős (1956), p. 131, as stated in Formal Conjectures problem 66"
+      lean: "Erdos66.erdos_66"
+      module: "FormalConjectures.ErdosProblems.«66»"
+      status: proved
+      note: "Some set of naturals and some nonzero real limit, with sumRep counting ordered pairs."
+    - source: "Theorem 1 and Appendix A"
+      lean: "Erdos66.prescribed_sumRep"
+      module: "FormalConjectures.ErdosProblems.«66»"
+      status: proved
+      note: "Every prescribed c > 0 is realized by one infinite set of positive integers, using sumRep."
+    - source: "Theorem 1"
+      lean: "Erdos66.prescribed_ncard"
+      module: "Erdos66"
+      status: proved
+      note: "The same quantified result using Set.ncard of ordered pairs in the full product."
+    - source: "Definition in Section 1 and counting identity in Appendix A"
+      lean: "Erdos66.sumRep_eq_ncard"
+      module: "FormalConjectures.ErdosProblems.«66»"
+      status: proved
+      note: "For every A and n, sumRep A n equals the number of ordered pairs of elements of A summing to n."
+    - source: "End of Section 8, unordered pairs including the diagonal"
+      lean: "Erdos66.prescribed_unordered"
+      module: "Erdos66"
+      status: proved
+      note: "Each c > 0 is realized counting a ≤ b once, including equal summands."
+    - source: "End of Section 8, unordered pairs of different summands"
+      lean: "Erdos66.prescribed_strict"
+      module: "Erdos66"
+      status: proved
+      note: "Each c > 0 is realized counting a < b once, excluding equal summands."
+
+acknowledgements: >-
+  Lean and Mathlib contributors, the Formal Conjectures Authors, and the
+  authors of the mathematical work cited above.
