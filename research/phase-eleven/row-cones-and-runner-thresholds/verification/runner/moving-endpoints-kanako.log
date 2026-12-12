@@ -1,0 +1,12 @@
+kanako_before {"available": 12481150976, "swap_free": 81809408, "memory_stall_10s": 0.0, "disk_free": 3076578156544}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+4326537d91a0ef5f6cf3e58a99bf690243ef0870204c4471f7f4cc9f2308409b  runner/check_moving_endpoints.py
+c1040942b15ea1ee36e95f0384918b25d56b4f30b432dd1b3629398b00620892  verification/runner/tight-58-to-62.json
+n=58 width=21/1180 tests=3358 visits=104 contradictions=23 excluded
+n=59 width=1/60 tests=5805 visits=1644 contradictions=419 excluded
+n=60 width=1/61 tests=4620 visits=193 contradictions=41 excluded
+n=61 width=1/62 tests=3706 visits=44 contradictions=10 excluded
+n=62 width=1/63 tests=3823 visits=192 contradictions=46 excluded
+checked_exit=0
+peak_bytes 44457984

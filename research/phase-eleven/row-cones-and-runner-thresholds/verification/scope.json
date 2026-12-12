@@ -97,7 +97,10 @@
     "research/phase-eleven/row-cones-and-runner-thresholds/runner/check_prime_grid_witnesses.py": "9ce255073931846a89374793f96644997ec2e2f08e5e2cf53c0ff5f3cf3b28f5",
     "research/phase-eleven/row-cones-and-runner-thresholds/runner/truncated-affine-threshold.md": "29d5d2d3d67f55e69c7523a4b27e0c5fa7f06b4eda0472125bb03521cc23a18e",
     "research/phase-eleven/row-cones-and-runner-thresholds/runner/prime-grid-replacement-barrier.md": "7b6d4e7e6c20d238d08892de5d0e91df06b40e37cc624bfa62423f5e0bd8944f",
-    "research/phase-eleven/row-cones-and-runner-thresholds/runner/fixed-speed-contacts.md": "e484545702c91264efb31e0cd71a510060bc94c073ed9269ce28577e2ed54f07"
+    "research/phase-eleven/row-cones-and-runner-thresholds/runner/fixed-speed-contacts.md": "e484545702c91264efb31e0cd71a510060bc94c073ed9269ce28577e2ed54f07",
+    "research/phase-eleven/row-cones-and-runner-thresholds/runner/moving-endpoint-boxes.md": "21b33e1351f63784b8148d5afd0b99aec82c82c6774a144745b3bb032c35fd4c",
+    "research/phase-eleven/row-cones-and-runner-thresholds/runner/check_moving_endpoints.py": "4326537d91a0ef5f6cf3e58a99bf690243ef0870204c4471f7f4cc9f2308409b",
+    "research/phase-eleven/row-cones-and-runner-thresholds/verification/runner/moving-endpoints-kanako.log": "fa75609f846352f484cedb53ad4b10fd99f786a1e8f9ebcc68135098e694da63"
   },
   "subsequent_scope": [
     {
@@ -126,6 +129,11 @@
       "base_commit": "a67f2614edafa9f2879e3a9bf26e1ddd494d056f",
       "decision": "给出固定速度相位的局部极小性判据、维数公式和近极小概率的锐利首项。",
       "proof_status": "在各峰值处取活跃仿射函数的下包络，逐个接触时刻选边。强连通分量确定体积指数，五组配置的首项系数以有理积分求得。"
+    },
+    {
+      "base_commit": "03220e1af36576a0dd582e5527b104a219897ad2",
+      "decision": "指定仿射速度和连续邻域的精确最值，范围以外的严格构型仍待寻找。",
+      "proof_status": "独立复核移动端点、周期提升、开差分约束的整数化及分支完整性。Kanako 对五组相位同时变化的全部保留测试给出无外部求解器的纯整数排除。"
     }
   ]
 }

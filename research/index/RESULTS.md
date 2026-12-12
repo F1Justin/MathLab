@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 991 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 997 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8475,3 +8475,13 @@ h=q 或 2q，q≥3 为奇数，d≠1 时有色数三的构型，其全部 q 对�
 用极限函数的严格两侧夹住有界距离带，在奇数立方附近逐区间计数。
 
 [原文](../phase-eleven/partition-zeros/ordinary/ordinary-resonance.md) · [核验](../phase-eleven/partition-zeros/verification/resonance.log)
+
+## [Schubert 行锥与跑者临界构型](../phase-eleven/row-cones-and-runner-thresholds/README.md)
+
+### ML-SHIFTED-AFFINE-MOVING-ENDPOINT-BOXES
+
+58 至 62 人的所列仿射构型在共同平移、反转后，所有相位同时变化至半宽 21/1180、1/60、1/61、1/62、1/63 圈，各组的整圈最大避让距离最小值仍精确为 1/(n+1)。
+
+跟随各条开带的左右端点，枚举所有可行整数提升。用简单圈长度把严格实差分界化成整数约束，并逐个排除分支。
+
+[原文](../phase-eleven/row-cones-and-runner-thresholds/runner/moving-endpoint-boxes.md)
