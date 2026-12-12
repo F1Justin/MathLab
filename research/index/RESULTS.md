@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 1017 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 1018 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8661,3 +8661,13 @@ Q(√33,√−3)、Q(√5,√−3) 的有限构型各有等距相容真五染分
 按纯幂数逐行计费，依次移除单项并补入下一项验证必需模数。
 
 [原文](../phase-eleven/erdos-selfridge/five-layer-discount.md)
+
+## [第十一期 · Gessel–Lin–Zeng 猜想](../phase-eleven/gessel-lin-zeng/README.md)
+
+### ML-GLZ-RECIPROCAL-EXTERIOR-SUPREMUM
+
+当 k 趋于无穷，1≤m≤k、x>1 上相邻比值 C_{k,m}(x) 减去 m/(m+1) 的上确界趋于零。故比值上确界趋于一，两个外区间合用的最佳最终行列式权重为 8/9。
+
+初等对称函数给出逆序列的条件矩。插入一个整数后根序限制条件均值的变化，按三个尺度控制混合分布的二阶尾。
+
+[原文](../phase-eleven/gessel-lin-zeng/row-reciprocal-exterior.md)
