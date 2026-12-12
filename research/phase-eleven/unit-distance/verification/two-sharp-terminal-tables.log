@@ -1,0 +1,17 @@
+kanako_before {"available": 12340948992, "swap_free": 131072, "memory_stall_10s": 0.0, "disk_free": 3077571739648}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+kanako
+1f395e91e7dcbf47f32b86fa0a8d8c417324221225a9f61ab7aaaded9f3f9df0  verify-wheel-sharpness.py
+4bb5b867b7c00a4c9589f48e400fbf2e3438dd5b8818035d767b5b420fac52cf  verify-diameter-table-98.py
+76971fe0c897e39d98ae3197eaa3706924d4b0395789acc6b77ed4c7b2d15175  diameter-table-98-colours.txt
+vertices 67 unit_edges 231 sqrt3_pairs 84
+weighted_monochromatic 8 of 96 diameter_monochromatic 24
+vertices 67 unit_edges 231 sqrt3_pairs 84
+weighted_monochromatic 8 of 96 diameter_monochromatic 24
+sqrt3_pairs 84 each_equal 4 of 48
+vertices 98 unit_edges 160 chain [0, 16, 32, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 84, 100, 116, 118, 120, 122, 124, 126, 128, 130, 132]
+equal [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60, 62, 64, 66, 68, 70, 72, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 98, 100, 102, 104, 106, 108, 110, 112, 114, 116, 118, 120, 122, 124, 126, 128, 130, 132]
+word 10201121100120001122101101200120110010220101111002010211001100220011110020111200002110102110001010 used 012
+odd_cycle [(0, 0), (-61, 5), (-17, -7), (-78, -2), (-34, -14)] maximum_monochromatic 66/133
+diameter_pairs 133 each_equal 66 of 133
+wheel_exit=0

@@ -434,7 +434,12 @@
     "research/phase-eleven/unit-distance/seven-high-degree-centre.md": "d6d9f771e3c812b13c1fd1be5bbac682fb172d5c0ab0063f039978e3cc478000",
     "research/phase-eleven/unit-distance/seven-four-neighbours.md": "46175d34eb980f88f5e9dc7202dff6488748d3e7cc2aa96d93357bcb53f7dd15",
     "research/phase-eleven/unit-distance/weighted-terminal-criterion.md": "b545afa5a1951dca45ca00457ef59dd1d047a983aeae4829ed07b850091d3865",
-    "research/phase-eleven/unit-distance/odd-segment-table-classification.md": "aed4fefedff5625328b947d644a4e7466e6361ce0669f8fe3b3f98a16a6affd4"
+    "research/phase-eleven/unit-distance/odd-segment-table-classification.md": "aed4fefedff5625328b947d644a4e7466e6361ce0669f8fe3b3f98a16a6affd4",
+    "research/phase-eleven/unit-distance/two-sharp-terminal-tables.md": "6c5bd7811f187acf86b1382c125ddb8d40f58c74af4f8ac9c3ab112a9f332362",
+    "research/phase-eleven/unit-distance/verify-wheel-sharpness.py": "1f395e91e7dcbf47f32b86fa0a8d8c417324221225a9f61ab7aaaded9f3f9df0",
+    "research/phase-eleven/unit-distance/verify-diameter-table-98.py": "4bb5b867b7c00a4c9589f48e400fbf2e3438dd5b8818035d767b5b420fac52cf",
+    "research/phase-eleven/unit-distance/diameter-table-98-colours.txt": "76971fe0c897e39d98ae3197eaa3706924d4b0395789acc6b77ed4c7b2d15175",
+    "research/phase-eleven/unit-distance/verification/two-sharp-terminal-tables.log": "e18867cf581083c411f91a83356b8e34b7cd70e96bced4f9811fdaf7ab8d14ec"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1287,6 +1292,11 @@
       "base_commit": "66e0e9d35947494cc0d00484ed60906193bdf83d",
       "decision": "分类相邻线段共端且另两端距一、偶下标段连接出单位边的奇数项表。",
       "proof_status": "解析充要条件和有限判定。核对模 n 射影、平移构造、局部整除次数、范数元分母上界及 m=21 的模 41 算术。"
+    },
+    {
+      "base_commit": "9293d5652e8990b8b992d8e304a3dbe33defe734",
+      "decision": "给出固定构型上非负权重的准确同色率极值和 98 点表的最优权唯一性。",
+      "proof_status": "配对直径与奇数段上界，显式覆盖所有观测对的平均染色给出反向界。Kanako 逐边复核两表的全部颜色证书。"
     }
   ]
 }

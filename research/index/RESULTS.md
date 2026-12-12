@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 944 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 947 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -8023,3 +8023,21 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 在闭形状区间上构造有限乘子。保留初段第二个延迟项，用同号增长的增量抵偿可变权重损失，对终端以首项控制几何尾。定点整数向外舍入核验整个参数段。
 
 [原文](../phase-eleven/partition-zeros/ordered/gamma-bridge.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-bridge.log)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-DISTANCE-67-SQRT3-SHARP
+
+67 点双层轮图的全部 84 对距离 √3 点在任意归一非负权中的 max_w min_{五染 c} p(w,c)=1/12。
+
+加倍原点轮权取得下界，两组五染的 48 个像将每一对恰同色四次。
+
+[原文](../phase-eleven/unit-distance/two-sharp-terminal-tables.md)
+
+### ML-UNIT-DISTANCE-98-DIAMETER-SHARP
+
+98 点、160 条单位边的图色数三。对指定 133 条长二线段、任意 q≥4，归一非负权中的 min_w max_{至多 q 色 c} p(w,c)=66/133，仅等权最优。等权最大值可由三染达到。
+
+偶下标路径给出上界，133 份循环移位的四染给出平均下界，比较相隔两行的等权和推出唯一性。
+
+[原文](../phase-eleven/unit-distance/two-sharp-terminal-tables.md)
