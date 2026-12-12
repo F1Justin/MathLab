@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "ccd62807301e32a74a5857e1cc6d73c34d4439315fc86380addf9b92bcaa0c52",
+    "research/phase-eleven/erdos-selfridge/README.md": "58118a233c73dfe89d73a0ecd1daf32ddee6c71e3c14b86d9b554a3572b7abd6",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -217,7 +217,10 @@
     "research/phase-eleven/erdos-selfridge/no45-eight-disjoint-trits.md": "b18ae2ee37751cca8327391040432cebf6622896a6765aad30b171db968f4098",
     "research/phase-eleven/erdos-selfridge/no45-without-modulus-seven.md": "c4c97dc36112e6879061f31edb4bf4a72ea28f2b6f5dd8ee9b18ae16ad40f08e",
     "research/phase-eleven/erdos-selfridge/make_no45_full_suffix_moments.py": "1da4612b35729df1e74e0fa2df3dc5dbbc55107f7e62f97b324c33029ee15bff",
-    "research/phase-eleven/erdos-selfridge/prepare_no45_all_disjoint.py": "f66f990483bcf930b429c82f0130dc017a63f7dbd53a5731ec1c7374cd296ade"
+    "research/phase-eleven/erdos-selfridge/prepare_no45_all_disjoint.py": "f66f990483bcf930b429c82f0130dc017a63f7dbd53a5731ec1c7374cd296ade",
+    "research/phase-eleven/erdos-selfridge/no45-nine-folded-groups.md": "7f3766765d2f3ee314e2101ca2e333ca6c16bfe6aa6e8e07a082842021fc8a97",
+    "research/phase-eleven/erdos-selfridge/verification/full_suffix_moments.txt": "f53d292c550c6f53c30ecdef04dc4ae7c1a7751f6c537b42024a7cb697242194",
+    "research/phase-eleven/erdos-selfridge/verification/no45-caps-and-pairs-kanako.log": "35e517202477ab66c42c2dd99ed7db9608320b007af347bb55642b76dae8ef84"
   },
   "subsequent_scope": [
     {
@@ -695,6 +698,11 @@
       "base_commit": "2b529ac4cdf5b26d5479a6845442ba579ab7e138",
       "decision": "用共同三进补集的五套比较律排除所有八折叠组情形。",
       "proof_status": "四型各 32896 个位置代表均无可行区间。回执中的可选 cutoff 与基线固定值相同。"
+    },
+    {
+      "base_commit": "81c3f91f9aa83583dd8cccb710f2834792dfb639",
+      "decision": "联合控制五进首位和深度所需的不同配对数、余因子数。",
+      "proof_status": "两次独立排序复核十种情况的两个单独门槛，联合截断界由第一程序给出。"
     }
   ]
 }

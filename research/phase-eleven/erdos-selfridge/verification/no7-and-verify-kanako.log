@@ -1,0 +1,53 @@
+MainPID=0
+LoadState=not-found
+ActiveState=inactive
+kanako_before {"available": 12560699392, "swap_free": 24576, "memory_stall_10s": 0.0, "disk_free": 3078165733376}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+09ea2cec15f917cca655985610a68684ee9478bd47f156b363c58e11c8e03a87  verify_mixed_fifteen.py
+1da4612b35729df1e74e0fa2df3dc5dbbc55107f7e62f97b324c33029ee15bff  make_no45_full_suffix_moments.py
+f66f990483bcf930b429c82f0130dc017a63f7dbd53a5731ec1c7374cd296ade  prepare_no45_all_disjoint.py
+f53d292c550c6f53c30ecdef04dc4ae7c1a7751f6c537b42024a7cb697242194  full_suffix_moments.txt
+2df5d58ea81a28bdbf6922c207c8a128954ac175f029ea97cd2f1cf066f3748d  check_no15_pair_bounds.py
+3839fa0368f02059be622c3a3679ce96e70f3c14b37d54d8581cd30920cc6fed  verify_no45_no7_disjoint.py
+b 1 missing-seven 0 pairs 5 prior 261321569464 cofactors 2 prior 190476190477 target 261345449000
+b 2 missing-seven 0 pairs 15 prior 520611877218 cofactors 7 prior 511926722607 target 522690898000
+b 3 missing-seven 0 pairs 41 prior 779383108803 cofactors 19 prior 777284967509 target 784036347000
+b 4 missing-seven 0 pairs 88 prior 1042221433980 cofactors 42 prior 1038096990079 target 1045381796000
+b 5 missing-seven 0 pairs 166 prior 1304343229182 cofactors 78 prior 1304013403118 target 1306727245000
+b 1 missing-seven 1 pairs 13 prior 308593453192 cofactors 6 prior 300349804851 target 308964496619
+b 2 missing-seven 1 pairs 32 prior 611263394762 cofactors 15 prior 617169684899 target 617928993238
+b 3 missing-seven 1 pairs 83 prior 922488553542 cofactors 40 prior 922073511871 target 926893489857
+b 4 missing-seven 1 pairs 176 prior 1233488789808 cofactors 82 prior 1230401291150 target 1235857986476
+b 5 missing-seven 1 pairs 340 prior 1544723907250 cofactors 155 prior 1544227139332 target 1544822483095
+direct five-adic bounds exit=0
+missing effective 9 short upper excess at scale 100000000
+10: -13758747 (5, 2, 3) 11: -12468986 (5, 2, 4) 12: -11270606 (5, 2, 5) 13: -10096002 (5, 2, 6) 14: -9011753 (5, 3, 6)
+missing effective 9 long upper excess at scale 100000000
+10: -20496903 (4, 2, 4) 11: -19383542 (4, 2, 5) 12: -18292272 (4, 2, 6) 13: -17265765 (5, 2, 6) 14: -16258439 (5, 3, 6)
+missing effective 9 both upper excess at scale 100000000
+10: -24516444 (4, 2, 4) 11: -23577909 (4, 2, 5) 12: -22657996 (4, 2, 6) 13: -21808845 (4, 3, 6) 14: -20977930 (5, 3, 6)
+missing effective 27 short upper excess at scale 100000000
+10: -9276333 (5, 2, 3) 11: -8058693 (5, 2, 4) 12: -6927324 (5, 2, 5) 13: -5818402 (5, 2, 6) 14: -4794782 (5, 3, 6)
+missing effective 27 long upper excess at scale 100000000
+10: -14707725 (4, 2, 4) 11: -13646717 (4, 2, 5) 12: -12606761 (4, 2, 6) 13: -11646801 (4, 3, 6) 14: -10703385 (5, 3, 6)
+missing effective 27 both upper excess at scale 100000000
+10: -15289556 (4, 2, 4) 11: -14305332 (4, 2, 5) 12: -13340635 (4, 2, 6) 13: -12420407 (5, 2, 6) 14: -11529918 (5, 3, 6)
+9 and 27 split short upper excess at scale 100000000
+10: -6152866 (5, 2, 3) 11: -4909584 (5, 2, 4) 12: -3754388 (5, 2, 5) 13: -2622113 (5, 2, 6) 14: -1576936 (5, 3, 6)
+9 and 27 split long upper excess at scale 100000000
+10: -12721309 (4, 2, 4) 11: -11664179 (4, 2, 5) 12: -10628023 (4, 2, 6) 13: -9631042 (5, 2, 6) 14: -8674591 (5, 3, 6)
+9 and 27 split both upper excess at scale 100000000
+10: -14183620 (4, 2, 4) 11: -13216458 (4, 2, 5) 12: -12268487 (4, 2, 6) 13: -11355784 (5, 2, 6) 14: -10480733 (5, 3, 6)
+9 and 27 in the same branch short upper excess at scale 100000000
+10: -3599822 (4, 2, 4) 11: -2344090 (5, 2, 4) 12: -1140311 (5, 2, 5) 13: 39583 (5, 2, 6) 14: 1128716 (5, 3, 6)
+9 and 27 in the same branch long upper excess at scale 100000000
+10: -9139596 (4, 2, 4) 11: -8059974 (4, 2, 5) 12: -7001773 (4, 2, 6) 13: -6006587 (5, 2, 6) 14: -5029786 (5, 3, 6)
+9 and 27 in the same branch both upper excess at scale 100000000
+10: -9650902 (4, 2, 4) 11: -8638757 (4, 2, 5) 12: -7646693 (4, 2, 6) 13: -6671884 (5, 2, 6) 14: -5756133 (5, 3, 6)
+budget 10 worst excess -3599822 at 3 short (4, 2, 4)
+budget 11 worst excess -2344090 at 3 short (5, 2, 4)
+budget 12 worst excess -1140311 at 3 short (5, 2, 5)
+budget 13 worst excess 39583 at 3 short (5, 2, 6)
+budget 14 worst excess 1128716 at 3 short (5, 3, 6)
+no45-no7-disjoint exit=0
+peak_bytes 17055744

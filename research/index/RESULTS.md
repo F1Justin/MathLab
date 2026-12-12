@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 829 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 831 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6981,3 +6981,21 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 正留数在求导后保留，倒数多项式的对数系数逐阶收敛，由根测度的矩识别解析极限并取割线边界。
 
 [原文](../phase-eleven/gessel-lin-zeng/interior-imaginary-axis.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-NO15-EIGHTY-EIGHT-PAIRS
+
+奇数互异覆盖若无十五倍模数，至少同时出现 88 对 (3^j d,5^j d)，涉及至少 42 种余因子 d，其中 d>1、(d,30)=1、P⁺(d)≤10⁷。缺模 5、缺模 7、二者都缺的两项下界分别为 (166,78)、(176,82)、(340,155)。
+
+两枝错位匹配首位，合并互斥首层标签，以后缀矩估计单项。逐素数生成与逐整数分解独立核验。
+
+[原文](../phase-eleven/erdos-selfridge/no15-disjoint-pairs.md)
+
+### ML-ES-NO15-PAIRS-COFACTORS-TRADE
+
+无十五倍模数的奇数互异覆盖中，若恰有 88 对有效配对，则至少涉及 70 种余因子。若恰有 42 种有效余因子，则配对数至少为 129。
+
+逐余因子排序每对超过统一截断值的部分，对给定余因子数取联合上界。
+
+[原文](../phase-eleven/erdos-selfridge/no15-disjoint-pairs.md)
