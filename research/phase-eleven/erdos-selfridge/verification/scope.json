@@ -23,7 +23,7 @@
     "log": "odd-coverings-exact.log"
   },
   "source_dependencies": {
-    "research/phase-eleven/erdos-selfridge/README.md": "6107296d6e90ffe857756723e20fd0ed2469e768f112dcf8b3a8d27c7157823a",
+    "research/phase-eleven/erdos-selfridge/README.md": "87b5ce72beab0326030269b849274b8d06701e9528f995e79e85e411607b8940",
     "research/phase-eleven/erdos-selfridge/verify_lcm.py": "e0c2000ff07508f17e85f5d69ad3f57f5c8f6ddd3bfc460e13c96ea54f9791d2",
     "research/phase-eleven/erdos-selfridge/three-adic-branches.md": "f49eeb92616dae2bedcff458b98a46674ecfd4a1965f88d940d04819ba6a75ab",
     "research/phase-eleven/erdos-selfridge/anchored-frontier.md": "297f093db38d2e47484dafa6ebc0518154687e0550f664db42bc92da68142f88",
@@ -213,7 +213,8 @@
     "research/phase-eleven/erdos-selfridge/verification/no45-eight-no-deep7-kanako.log": "499a43a01245d8f31ff6107ce72531b9fef591667d946211cc0e33b7bf09b181",
     "research/phase-eleven/erdos-selfridge/no45-eight-group-deep-seven.md": "a9b3c40045603df934de14bd5317a283edeab02e4baa634c729f1b1e4c9c4397",
     "research/phase-eleven/erdos-selfridge/verification/no45-eight-deep7-split-kanako.log": "02d0bf22742300ba6e955bc8ffccac9ea0b8eb3fb1d2bb4231db487a9a40c6ed",
-    "research/phase-eleven/erdos-selfridge/no45-eight-group-81-short.md": "a682a816a02d3dad1746d13beb0cfb20d4166054aa1d1f13a39e253152bd5f19"
+    "research/phase-eleven/erdos-selfridge/no45-eight-group-81-short.md": "a682a816a02d3dad1746d13beb0cfb20d4166054aa1d1f13a39e253152bd5f19",
+    "research/phase-eleven/erdos-selfridge/no45-eight-disjoint-trits.md": "b18ae2ee37751cca8327391040432cebf6622896a6765aad30b171db968f4098"
   },
   "subsequent_scope": [
     {
@@ -681,6 +682,11 @@
       "decision": "去掉缺有效模 243 的假设，取得模 21、33、25、75 的必要位置。",
       "proof_status": "三个指定枝组合全排除。双长枝的退出码为一，四个类型仍有必要包络，仅据此作必要条件。",
       "run_base_sha256": "09ea2cec15f917cca655985610a68684ee9478bd47f156b363c58e11c8e03a87"
+    },
+    {
+      "base_commit": "840db989704e28860512f919baf7e5877125be7f",
+      "decision": "固定首位的匹配排除适用于一般奇数互异覆盖。",
+      "proof_status": "计数二处使用原始后缀上界，独立核对哈希和各项有理费用。"
     }
   ]
 }

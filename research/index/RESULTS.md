@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 825 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 826 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -6941,3 +6941,13 @@ Gessel–Lin–Zeng 正波的时间系数在负实 x、实 r≥1 的任意紧集
 对新行使用因子和旧权构造同一组包含权下界。大秩用九个因子及 q=2/3 的核求和，低秩逐系数界定。
 
 [原文](../phase-eleven/full-height-columns/schubert/wide-row-extension.md)
+
+## [Erdős–Selfridge 奇数覆盖的最小公倍数下界](../phase-eleven/erdos-selfridge/README.md)
+
+### ML-ES-TWO-TRITS-FIVE-PAIRS
+
+奇数互异覆盖中，任选两条活三进枝，若能各选互异五进首位避开模 5 及对应枝上全部十五倍模数，则每次匹配至少有五个有效的 (3^j d,5^j d) 模数对。若至多六对，则 21 与 35 必实际出现且匹配同一枝。
+
+前缀单射删去混合类。深层可额外禁一位，首层合并互斥标签并在计数二处扣减，利用后缀矩上界。
+
+[原文](../phase-eleven/erdos-selfridge/two-trits-five-pairs.md)
