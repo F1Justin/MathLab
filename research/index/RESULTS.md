@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 936 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 938 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7941,3 +7941,21 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 在两个旋转的六轮层中把直径两两配对，利用共端点的单位弦互斥。长二折线通过二次旋转传播同色，最后用显式有限平移、转动平均比较各表。
 
 [原文](../phase-eleven/unit-distance/weighted-terminal-criterion.md)
+
+## [Vizing 与独立点复制](../phase-eleven/vizing/README.md)
+
+### ML-VIZING-VERTEX-CUT-MAX-DEGREE-PACKING
+
+记 k 为 F 的支配数，r 为最大度点中闭邻域两两不交的最大点数。当 n≥kΔ、κ≥2r(Δ+1−n/k) 时，任意搭档 H 和任意非负列成本均有常数一的分数支配投影。若第二式严格且 n>2k，普通乘积下界可再加 H 中含边分量数。
+
+特化 Wu–Peng 两色构造，逐列扣除已覆盖区域的内边界，并以点连通度和最大度点的打包数控制费用。等号时由空列的三个非空邻列作交换。
+
+[原文](../phase-eleven/vizing/vertex-cuts-and-plane-incidence.md)
+
+### ML-VIZING-FINITE-PLANE-INCIDENCE
+
+所有阶数 q≥2 的有限射影与仿射平面关联图 F 分别以 k=2q 和 k=2q−1 对每个搭档 H 满足 γ(F□H)≥kγ(H)+b(H)，b(H) 计含边分量。普通 Vizing 下界取等恰为无边搭档。
+
+由共线和对偶关系界定闭邻域打包，构造支配集及内点不交路径，逐项满足严格点割判据。
+
+[原文](../phase-eleven/vizing/vertex-cuts-and-plane-incidence.md)

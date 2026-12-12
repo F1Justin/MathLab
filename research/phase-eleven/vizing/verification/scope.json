@@ -24,7 +24,8 @@
     "research/phase-eleven/vizing/neighbourhood-edge-cover-projections.md": "8007660d99885e4f57e3b7112c6a6e7c09b60d61fcaa062e3dfa2325a12670f3",
     "research/phase-eleven/vizing/connected-fair-reception-separation.md": "ea45519f38cb41cdc9569dce69dcdfd03d3e64a37a4c17b418627490dd4af87a",
     "research/phase-eleven/vizing/fixed-row-projections-and-clique-blowups.md": "1780e8c2e5b5e296fe5e7a82a9b6f8f4239324f1f730b4f84f1e6905bcaac229",
-    "research/phase-eleven/vizing/nonuniform-blowups-of-cycle-powers.md": "028055c82879637d9627a3ed0852a1909fa24673e51f01eba24261b84b3619ff"
+    "research/phase-eleven/vizing/nonuniform-blowups-of-cycle-powers.md": "028055c82879637d9627a3ed0852a1909fa24673e51f01eba24261b84b3619ff",
+    "research/phase-eleven/vizing/vertex-cuts-and-plane-incidence.md": "c74ef25122e91f7db9c917b62dfac6d90171361106f94a8b4bce85bca9e885a9"
   },
   "subsequent_scope": [
     {
@@ -118,6 +119,11 @@
       "claim": "An arbitrary vertex map is domination preserving in every Cartesian partner exactly when it preserves every dominating set for the two-vertex path. This is equivalent to a single closed-neighbourhood representative in each target fibre.",
       "verification": "A direct row test, an explicit two-column failure witness, a surjective P4-to-P3 ordinary-domination counterexample, and a nonhomomorphic attachment construction preserve exact ordinary and fractional domination.",
       "status": "proved"
+    },
+    {
+      "base_commit": "d4ccf0b54158c62a178a0ac098c44901f2b57d0a",
+      "decision": "由最大度点的闭邻域打包和点割控制两份逐行投影的总费用，应用于任意阶有限平面。",
+      "proof_status": "全搭档解析证明。核对 Wu–Peng 引理 8.2 的特化、割集上界、严格情形的交换论证与两类平面的度和支配数。"
     }
   ]
 }
