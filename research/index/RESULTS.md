@@ -7661,3 +7661,35 @@ Lean 证明任意有限带符号 Graeffe 链的终项满足严格 Kurtz 条件�
 双计数十点的单重、二重、三重关联，判定四种可行类型并分别构造，结合六点和八点分类完成全参数刻画。
 
 [原文](../phase-eleven/unit-distance/half-unit-circle-equality.md)
+
+### ML-PART-CRITICAL-JOINT-LAW
+
+普通划分 \(r=W(n),j/r^{3/2}\to b>0,j/r\bmod1\to\alpha\) 时，按整行次数归一的对数半径与方向联合零点律为指数分布与有限角测度的积。角权重是 \(\min_h\{b^2h^2+\|y-h\alpha\|^2\}\) 切换时的中心跳幅。
+
+大标记将原积分限制到有限个角格点。在移动的对数半径区段上计算局部次调和极限，取分布拉普拉斯后按行求和。
+
+[原文](../phase-eleven/partition-zeros/ordinary/bulk.md) · [核验](../phase-eleven/partition-zeros/verification/bulk.log)
+
+### ML-PART-CRITICAL-REAL-FRACTION
+
+同一临界带内，负轴最小共轭类唯一时实根比例趋于 \(1-2\|h\alpha\|\)。并列时恰有两个类，实根比例的全部可达极限恰为两权重之间的闭区间。重实根占比趋于零。
+
+保留次阶鞍点差，以相位和导数计数真实过零。模二中点排除三类并列，整数取整实现任意差分偏移。
+
+[原文](../phase-eleven/partition-zeros/ordinary/bulk.md) · [核验](../phase-eleven/partition-zeros/verification/bulk.log)
+
+### ML-PART-CRITICAL-BOUNDARY-MASS
+
+在 \(b^2=\alpha(1-\alpha)\) 上，若 \(\sqrt r[b_n^2-\alpha_n(1-\alpha_n)]\to c\)，非实比例极限为 \(2\|\alpha\|\int_{c+b(1-2\alpha)(1-v)+b/(e^v-1)<0,\ v>0}e^{-v}dv\)。右半相界的非实比例按平方根开启。
+
+比较主周期和第一次周期的次阶代价。
+
+[原文](../phase-eleven/partition-zeros/ordinary/bulk.md) · [核验](../phase-eleven/partition-zeros/verification/bulk.log)
+
+### ML-PART-CRITICAL-HALF-REAL-REMAINDER
+
+临界带内若 \(0<b<1/2,\alpha=1/2\)，非实根比例趋于一，仍有 \(\Omega_b(\lfloor n/j\rfloor(|\alpha_n-1/2|+r^{-1/2}))\) 个简单负根，并有避开退化点的局部精确渐近式。
+
+展开退化相位的第一项漂移与导数，在两个互不相交的紧区间中至少有一个保留净相位变化。
+
+[原文](../phase-eleven/partition-zeros/ordinary/bulk.md) · [核验](../phase-eleven/partition-zeros/verification/bulk.log)

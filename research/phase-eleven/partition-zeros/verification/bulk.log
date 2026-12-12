@@ -1,0 +1,12 @@
+kanako
+kanako_before {"available": 12321574912, "swap_free": 172032, "memory_stall_10s": 0.0, "disk_free": 3077878005760}
+enforced {"memory.max": "2147483648", "memory.high": "1610612736", "memory.swap.max": "0", "cpu.max": "100000 100000", "pids.max": "32"}
+{"b_squared": "1/100", "alpha": "2/7", "angular": {"449/2800": "2/7", "647/1400": "1/7", "1/2": "1/7", "753/1400": "1/7", "2351/2800": "2/7"}, "bank": [[2, 0, "-1/14"]], "real_candidates": ["1/7"]}
+{"b_squared": "2/147", "alpha": "2/7", "angular": {"1/6": "2/7", "1/2": "3/7", "5/6": "2/7"}, "bank": [[1, 0, "3/14"], [2, 0, "-1/14"]], "real_candidates": ["1/7", "3/7"]}
+{"b_squared": "1/16", "alpha": "1/2", "angular": {"5/16": "1/2", "11/16": "1/2"}, "bank": [[1, 0, "0"]], "real_candidates": ["0"]}
+{"b_squared": "1/4", "alpha": "1/2", "angular": {"1/2": "1"}, "bank": [[0, 0, "1/2"], [1, 0, "0"]], "real_candidates": ["0", "1"]}
+{"b_squared": "1/4", "alpha": "2/7", "angular": {"1/2": "1"}, "bank": [[0, 0, "1/2"]], "real_candidates": ["1"]}
+{"b_squared": "3/16", "alpha": "3/4", "angular": {"1/2": "1"}, "bank": [[0, 0, "1/2"], [1, 0, "-1/4"]], "real_candidates": ["1/2", "1"]}
+{"half_boundary_c": "-1/2", "nonreal": "1/2"}
+peak_bytes 11829248
+exit_status=0

@@ -98,3 +98,22 @@ first forcing is close to its target. See the exact fractions in
 [sixty.log](sixty.log). The references at the end of the proof
 distinguish earlier bounded windows, fixed cutoffs and adjacent rows.
 The exponent here is exactly one.
+
+## Ordinary critical band
+
+An isolated reader checked the angular localization, complex Gaussian
+arcs, the signed mixed term and completed square in (8)–(11),
+the logarithmic derivative at the degenerate half-integer phase and
+the passage from local log-radius strips to the entire degree.
+The initial draft removed switches but had not explicitly removed
+tangencies without switches. All equalities of finite scores are now
+omitted when using a uniform saddle gap. The joint probability law
+controls their neighborhoods. The review also checked the residual
+real-root lower bound and exact angular examples. A separate reader
+checked the parity midpoint argument and the tuning by integer rounding
+for every internal tie. The real proportion may be constant on part of
+the tuning range. The conclusions concern limiting frequencies. The
+earlier strict-side and shrinking-margin results remain necessary to
+decide whether even one nonreal zero exists in a regime of zero density.
+The exact [envelope receipt](bulk.log) checks examples, not asymptotic
+remainders. Prior count and phase sources are linked in the proof.
