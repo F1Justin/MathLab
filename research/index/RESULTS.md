@@ -9245,3 +9245,29 @@ N=2d。q,z>0 且 G_{N−1}'(q,z)=0 时 q+z 的下确界在 1/[500(N+2)] 与 2/(N
 给定铺法后用固定 S 的实根多项式求奇偶期望，控制逆根二阶矩使好前缀贡献压过坏前缀概率。空铺法的首根给相同阶的上界。
 
 [原文](../phase-eleven/gessel-lin-zeng/diagonal-linear-window.md)
+
+## [集合划分零点与交错](../phase-eleven/partition-zeros/README.md)
+
+### ML-PART-GAMMA-BANDS
+
+到 \(\rho=\log(1+\kappa)\le C\sqrt j\) 为止，\(C>\pi\)，Gamma 最终严格交错区域及其补集各有 \((1/\pi-1/C)\sqrt j+O_C(1)\) 个连通分支。每个充分大行的两类区域有同阶下界。
+
+实际折点间隙的解析展开在每个相位周期中定位两个单交点，反相附近由严格凸性控制。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-log-bands.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-log-window.log)
+
+### ML-PART-GAMMA-FIRST-BAND
+
+首段非实区间起点 \(\rho_*(j)-\pi\sqrt j\) 在整数阈值上趋于均匀分布 \([-\pi^2/2,\pi^2/2]\)。选取较高相位周期的例外数至 \(N\) 渐近 \((7\pi^2/12+4/3)\sqrt N/\pi\)，每组七或八个，另有条件次阶律。
+
+二阶展开求反相最小值，保留取整修正，按二次无理序列等分布计数。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-log-bands.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-layers.log)
+
+### ML-PART-GAMMA-FRACTION-ONSET
+
+从非实侧以任意速率逼近对数临界边界，逐阈值的行极限非实比例满足 \(\pi F_j\sim\sqrt{-12g_j}\)。有限阈值处还有用实际折点间隙及角速度表示的两项展开。
+
+真实双根左右的对数半径差分别按平方根和线性变化，积分竞争对的角变差。
+
+[原文](../phase-eleven/partition-zeros/ordered/gamma-log-fraction.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-layers.log)

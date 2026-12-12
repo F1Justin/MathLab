@@ -753,3 +753,26 @@ earlier iterated actual fraction limit is distinguished from the
 present fixed-cutoff window statement. The
 [exact algebra](../ordered/check_gamma_log_window.py)
 is [replayed here](gamma-log-window.log).
+
+## Counting shape intervals and resolving the first cell
+
+The cell expansion was reviewed in isolation, including the
+two logarithmic Taylor series, the opposite-phase minimum, the
+partial cell and the two orders of limiting operations. The first
+review caught an erroneous extra period in the stated displacement
+on the sparse subsequence. The corrected value is the left
+endpoint \(-\pi^2/2\). A second independent review recomputed the
+full upper-cell law after correction. Each sufficiently late
+block has seven or eight integers. The
+[rational interpolation](../ordered/check_gamma_log_window.py)
+and [its receipt](gamma-log-window.log) check the gap coefficients,
+and the [constant bounds](../ordered/check_gamma_layers.py) are
+[recorded separately](gamma-layers.log). The component count for
+individual rows is a lower bound with a cutoff-dependent floor.
+
+A separate review verified the two real-mark switch scales and
+the actual-fraction expansion. Its second term uses the absolute
+derivative of the competing angle, which can vanish. It refines
+the earlier iterated-limit square-root law near the true moving
+boundary. The analytic estimates permit arbitrarily rapid approach
+of the shapes to the contact after the row limit.

@@ -32,6 +32,7 @@
 | 固定 \(j\ge6\)，非实根比例在大形状端严格递减，每个充分靠后的相位半周期有两处二阶导数跳跃。换到倒数坐标后，一阶导数的连续模主阶是 \(\delta\log^3(1/\delta)\)。 | [曲率跳跃](ordered/gamma-nonanalytic.md) · [精确连续模](ordered/gamma-tail-modulus.md) · [有理核验](ordered/check_gamma_contacts.py) · [回执](verification/gamma-contacts.log) |
 | 各固定阈值的零比例集合可由负实标记下的角度覆盖判定。除有限个形状外，零比例都给出从某行起的全行距严格交错。正形状紧区间只要避开这些例外，全行性质就化为有限前缀。 | [实根区域](ordered/gamma-zero-locus.md) · [相切形状有限性](ordered/gamma-tangencies.md) |
 | 对任意固定 \(C>0\)、充分大的 \(j\) 及 \(0<\log(1+\kappa)\le C\sqrt j\)，Gamma 最终全窗口严格交错，当且仅当分母在正实双根处没有模长更小的奇点。若另有等模对，独立指数的严格交错分界恰为 1。 | [有限阈值判据](ordered/gamma-log-window.md) · [临界端点](ordered/gamma-endpoint-contact.md) · [精确核验](ordered/check_gamma_log_window.py) · [回执](verification/gamma-log-window.log) |
+| 固定 \(C>\pi\)，到 \(\log(1+\kappa)=C\sqrt j\) 为止，Gamma 最终严格交错区域有 \((1/\pi-1/C)\sqrt j+O_C(1)\) 个连通分支。首个非实区间的起点在 \(\pi\sqrt j+O(1)\)，并有七或八个连续阈值组成的例外组。 | [分支与首区间](ordered/gamma-log-bands.md) · [有限阈值的平方根律](ordered/gamma-log-fraction.md) · [有理核验](ordered/check_gamma_layers.py) · [回执](verification/gamma-layers.log) |
 | Gamma 的鞍点标准差与阈值之比有界、次数趋于无穷时，局部方差未退化的根秩有全行距严格交错和统一位移。最远行距上还得到严格间隙的首项。 | [行差证明](ordered/variance-drift.md) · [恒等式](ordered/check_variance.py) · [回执](verification/variance.log) |
 | \(\rho=\log(1+\kappa)\sim c\sqrt j\) 时，全相位实际非实根比例有有限和公式，实轴限制的支撑至多分两段。跨过边界，非实比例按平方根增长。 | [定理](ordered/phase-mass.md) · [区间复算](ordered/check_phase_mass.py) · [回执](verification/phase-mass.log) |
 | \(\sqrt j=o(\rho),\ \rho=o(j)\)时，实根比例仅在奇分母有理相位附近保留。完整复零点分布分解为射线和面积两部分。两项相图均先取行极限。 | [定理与证明](ordered/fast-shape.md) |
