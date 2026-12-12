@@ -1,6 +1,30 @@
 # 成果总表
 
-此版逐项登记 1095 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../phase-eleven/closeout/2026-12-12.md)
+此版逐项登记 1099 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../phase-eleven/closeout/2026-12-12.md)
+
+## Erdős #66 的全序列对数极限
+
+[论文](../../papers/editions/erdos-66-limit/erdos-66-limit.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/erdos-66-limit-v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.25121854) · [Lean 核验](../../papers/editions/erdos-66-limit/lean/VERIFICATION.md) · [构建与公理输出](../../papers/editions/erdos-66-limit/lean/logs/build.log)
+
+[MathLab 前稿](../../papers/editions/erdos-66/erdos-66.tex#L333)对所有充分大的整数给出对数阶界，在一列长区间上给出预设渐近式。Astronage 的[次对数构造](https://hexagonmath.org/pdf/2612.00888v1)给出零极限。[Conjectures.io](https://conjectures.io/results/dd63ba31-a22e-425a-a036-5f8318fd39ee) 于 2026 年 12 月 11 日（UTC）记录了 JenW1N 较早的 Lean 验证，公开目标是存在非零极限。本稿不主张优先权。
+
+### ML-ERDOS66-PRESCRIBED-LOG-LIMIT
+
+[定理 1](../../papers/editions/erdos-66-limit/erdos-66-limit.tex#L57) 对每个预先给定的实数 $c>0$，存在一个无限正整数集 $A$，使 $r_A(n)/\log n\to c$ 沿全部整数成立。$r_A(n)$ 计有序对，对角项计一次。
+
+[Lean 主定理](../../papers/editions/erdos-66-limit/lean/Erdos66.lean#L20)用有限概率空间和紧致性选出同一个集合。取 $c=1$ 得到 [Formal Conjectures 原题](../../papers/editions/erdos-66-limit/lean/FormalConjectures/ErdosProblems/66.lean#L52)。取有序极限 $2c$，则[两种无序计数](../../papers/editions/erdos-66-limit/erdos-66-limit.tex#L1340) $a\le b$ 和 $a<b$ 除以 $\log n$ 后的极限均为 $c$。
+
+### ML-ERDOS66-SYMMETRIC-RATIO-COLORING
+
+[引理 2](../../papers/editions/erdos-66-limit/erdos-66-limit.tex#L135-L152) 固定整数 $k\ge2$ 和有限组非零实代数比值，每组首项为 $1$，组内各比值的平方是互异正有理数。对这些平方均可约化为非零平方的充分大素数 $p$，存在一种使用 $O(p^{1/k^2})$ 种颜色的染色。对每组比值的任意模平方根选择、任意 $t\in\mathbb F_p$ 和 $z\in\mathbb F_p^\times$，同色的对称点对 $t\pm r_i z$ 少于 $k$ 对。[Lean 证明](../../papers/editions/erdos-66-limit/lean/Erdos66/AlgebraSymmetry.lean#L105)
+
+### ML-ERDOS66-WEIGHTED-PREFIX-PROJECTION
+
+[引理 3](../../papers/editions/erdos-66-limit/erdos-66-limit.tex#L265-L286) 固定 $C\ge1$，取充分大素数 $p$。在 $V=(\mathbb F_p^2)^{16}$ 的各坐标平面中各取一个集合，每个集合至多有 $Cp$ 个点，每条仿射直线与相应集合至多交于 $C$ 点。在 $V$ 上给定至多 $(\log p)^6$ 个非负权重，单点值至多 $C$，总质量各至多 $Cp^{16}$。可选同一个可逆线性映射和一组依赖前缀的平移，使全部权重、全部目标的筛后质量均为 $O_C((\log p)^3)$。[Lean 证明](../../papers/editions/erdos-66-limit/lean/Erdos66/RemoteProjectionBound.lean#L131)
+
+### ML-ERDOS66-FINITE-DIGIT-FEW-LISTS
+
+[命题 4](../../papers/editions/erdos-66-limit/erdos-66-limit.tex#L371-L413) 固定 $0<\delta<1/2$。对每个充分大的 $Q$ 和至多 $(\log Q)^5$ 个给定测试集，可选带标签的数字集 $D$。其循环表示数在均值 $\lambda=|D|^2/Q\in[1,C_\delta]$ 的相对误差 $\delta$ 内。标签与进位组成的多重集至多有 $Q^\delta$ 种。固定和的剩余类后，标签对决定进位，每项重数至多 $2^{16}$，重复项总质量至多 $\delta\lambda$。同一构造还满足每个测试集及各标签类的[混合计数界](../../papers/editions/erdos-66-limit/lean/Erdos66/Factory.lean#L16)。[Lean 证明](../../papers/editions/erdos-66-limit/lean/Erdos66/Construction.lean#L17)
 
 ## 2026 年 12 月 12 日发行定位
 

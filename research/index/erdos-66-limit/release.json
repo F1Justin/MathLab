@@ -1,0 +1,31 @@
+{
+  "edition": "erdos-66-limit",
+  "title": "Prescribed logarithmic limits for additive representations in Erdős problem 66",
+  "version": "1.0.0",
+  "commit": "f0f9d9b8d42bcefc034d34df5224a9cdb61180e1",
+  "github": {
+    "url": "https://github.com/F1Justin/MathLab/releases/tag/erdos-66-limit-v1.0.0",
+    "published_at": "2026-12-12T11:09:02Z",
+    "verified_utc": "2026-12-12T11:09:35.766306+00:00",
+    "tag": "erdos-66-limit-v1.0.0"
+  },
+  "zenodo": {
+    "doi": "10.5281/zenodo.25121854",
+    "created": "2026-12-12T11:12:35.748214+00:00",
+    "verified_utc": "2026-12-12T11:15:21.585843+00:00"
+  },
+  "sha256": {
+    "README.md": "f8d27ff94406eb08d8be3f93ce1fca6ef77fd83a73ee8cdf86c745598062f92d",
+    "SHA256SUMS": "17cc2d71688a5dbe02f8bbc1cc9e28ad65946fcb20e2530256e27ab11a287246",
+    "citations.bib": "0b94290400a595101bade5fb034c7768867b9fd74f8473e3fcd46a93dce2aa94",
+    "erdos-66-limit-reproduction.zip": "796d82f6db2501492fbe5c12793c04f848f955333430def4dd226ba4c49a2950",
+    "erdos-66-limit-source.zip": "57db1fc082d6726d4d01fd0af817c656ebbc1e0925230503bd5e785882a0964a",
+    "erdos-66-limit.pdf": "d2f48a62d6c7ca740795098add7318e4589221550f43e258a287be84ddcaa7b3"
+  },
+  "manifest_sha256": "e43bb6fdd5aa7d80384550c11fc11bced0191bc9267d99a9f26d5f1b385c107d",
+  "dataCite": {
+    "registered": "2026-12-12T11:12:37.000Z",
+    "status": "findable"
+  },
+  "hexagon": null
+}
