@@ -1,6 +1,6 @@
 # 成果总表
 
-此版逐项登记 933 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
+此版逐项登记 936 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../harvest/2026-12-09/publications.md)
 
 ## 一般 Schubert 拟阵零点
 
@@ -7931,3 +7931,13 @@ Pascal 和对长块插入项与标记导数给出正组合，利用两个端点�
 以一次乘子对消首个长尾项，结合正值区间端点证明加权最大值位于最近窗口。尾部无法改变最远比较的根处符号。
 
 [原文](../phase-eleven/partition-zeros/ordered/gamma-window.md) · [核验](../phase-eleven/partition-zeros/verification/gamma-window.log)
+
+## [七边形模的加强提升与严格向量染色](../phase-eleven/unit-distance/README.md)
+
+### ML-UNIT-WEIGHTED-TERMINAL-ROTATION
+
+存在一个 67 点单位距离图，96 个计重长 √3 点对中每份真五染至少八个同色。至多 134 点上有 133 个计重长二点对，在任意真染色中至多 66 个同色。若另有有限长 √3 点对表使真五染同色率严格小于 34/399，即可构造恰需六色的有限单位距离图。
+
+在两个旋转的六轮层中把直径两两配对，利用共端点的单位弦互斥。长二折线通过二次旋转传播同色，最后用显式有限平移、转动平均比较各表。
+
+[原文](../phase-eleven/unit-distance/weighted-terminal-criterion.md)

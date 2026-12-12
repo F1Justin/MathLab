@@ -432,7 +432,8 @@
     "research/phase-eleven/unit-distance/half-unit-circle-equality.md": "370f183de45f87b25b46c6a986017ac26f433c4121de961995bc656d19138a67",
     "research/phase-eleven/unit-distance/seven-multiple-centres.md": "86884f5bdc9eb1f7eed696fce2725aaa79feb89039fba9d934ce58fd0d7d65c4",
     "research/phase-eleven/unit-distance/seven-high-degree-centre.md": "d6d9f771e3c812b13c1fd1be5bbac682fb172d5c0ab0063f039978e3cc478000",
-    "research/phase-eleven/unit-distance/seven-four-neighbours.md": "46175d34eb980f88f5e9dc7202dff6488748d3e7cc2aa96d93357bcb53f7dd15"
+    "research/phase-eleven/unit-distance/seven-four-neighbours.md": "46175d34eb980f88f5e9dc7202dff6488748d3e7cc2aa96d93357bcb53f7dd15",
+    "research/phase-eleven/unit-distance/weighted-terminal-criterion.md": "b545afa5a1951dca45ca00457ef59dd1d047a983aeae4829ed07b850091d3865"
   },
   "extended_at_commit": "821b726f72f4cde0207df1bcb61e78610da1b9f6",
   "improved_size_bound": "N < (26m - 10)/9",
@@ -1275,6 +1276,11 @@
       "base_commit": "59b55cb45c36a99713c8b983ee6bc880f12af224",
       "decision": "只余第三分母层内七点情形。",
       "proof_status": "剥除低度模外点，按度数缺额补至首次消去缺额，再核对至多两个自由位置的全部补全。"
+    },
+    {
+      "base_commit": "201d85ad28a747a618e40e18a8ad0bffbf62dd91",
+      "decision": "把单对端点关系放宽为同一张有限点对表上的同色率限制。",
+      "proof_status": "逐对核验直径互斥、25 段折线的单位终距与有限平均误差。判据中反向的同色率界尚无对应实例。"
     }
   ]
 }
