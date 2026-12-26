@@ -1,4 +1,4 @@
-# Strict interlacing of deformed monotone Hurwitz polynomials in genus zero
+# Strict interlacing of deformed monotone Hurwitz polynomials in genus zero and for two cycles in genus one
 
 ## 1. Statement
 
@@ -19,6 +19,8 @@ over transposition factorizations $(c_1\,b_1)\cdots(c_r\,b_r)$ of the target, wi
 For $d=2$ this says simply $\beta_1<0$. For $d=1$ the pair is $1,t/2$, with the constant–linear convention.
 
 This proves the genus-zero part of [CDM, Conjecture 3.14]. The single-cycle case is in [CDM, Proposition 3.17] and the two-cycle case in [Ab] and [ZL, §2]. The simple-zero statement for an individual profile is due to [ZL, Theorem 1]. Their proof uses three distinguished cycles and a labelled deletion polynomial. We use **one** distinguished cycle and recover both neighbors from the same linear map. An additional argument for each single-slot derivative makes the comparison strict. Proposition 6 below shows that this map preserves stability in arbitrary degree.
+
+**Theorem 7.** The same conclusion for the roots and degrees holds for every two-cycle profile $(a,b)$ in genus one, using $r=a+b+2$, for either choice of the part to increase. No restriction on $a,b\ge1$ is needed. In particular this proves [CDM, Conjectures 3.13 and 3.14] in this case. The proof in §§8–10 uses a different argument, an explicit bilinear identity followed by a comparison of arguments of real two-vectors.
 
 Set
 
@@ -516,6 +518,337 @@ If $s+1$ slots coincide at $r$, precisely one lies in each block, so the disting
 At consecutive interior roots of $G_{a+1,\nu}$ the derivative alternates sign. Equation (22) places a zero of $G_{a,\nu}$ in each intervening gap. These $d-2$ distinct zeros together with the two endpoints exhaust its degree bound. The polynomial is nonzero by (22), also when $d=2$. This proves strict interlacing of the interior zeros.
 
 Finally $t=(x-1)/(x+1)$ is strictly increasing on $(-1,1)$ with image $(-\infty,0)$. Clearing denominators sends a factor $x-r$ to $(1-r)+(1+r)t$. Thus the endpoint $-1$ contributes a nonzero constant, $1$ contributes the single factor $2t$, and all interior roots retain their order. For $d=1$ the empty word and the unique transposition give the pair stated in §1. This completes the proof. $\square$
+
+## 8. A bilinear formula in genus one
+
+Reinstate the genus subscript on $G_{g,\mu}(x)=(1-t)^{-d}H_{g,\mu}(t)$, where $r=d+n-2+2g$ in the definition of the words. We derive a formula for $G_{1,a,b}$, using only §2. Write
+
+```math
+\Delta=x^2-1,\quad L_k=\Theta_k/\Delta=P_k'/k,\quad I_k=\Delta L_k',
+ \quad \lambda_k=(k-1)(k+2).
+```
+
+We use these identities, from (1):
+
+```math
+\begin{aligned}
+ (k+1)P_k&=2xL_k+\Delta L_k',&
+ \Delta L_k''+4xL_k'&=\lambda_k L_k,\\
+ (k+1)L_{k+1}&=(k+2)xL_k+\Delta L_k',&
+ (k+1)L_{k+1}'&=k(k+2)L_k+kxL_k'.
+ \end{aligned}\tag{23}
+```
+
+For the second row first use $P'_{k+1}=(k+1)P_k+xP_k'$ from the generating function, then differentiate. Each $L_k$ has exactly $k-1$ simple roots in $(-1,1)$ and $L_k(1)=(k+1)/2$.
+
+For $a,b\ge1$ set
+
+```math
+c=a^2+ab+b^2+a+b-2,\quad u=\frac a{b+1},\quad v=\frac b{a+1},\quad w=1+u+v .
+```
+
+We claim
+
+```math
+\begin{aligned}
+ 12 G_{1,a,b}&=\Delta Q_{a,b},\\
+ Q_{a,b}&=cL_a L_b+2x(u L_a' L_b+v L_a L_b')+\Delta w L_a' L_b'.
+ \end{aligned}\tag{24}
+```
+
+Thus $Q_{a,b}$ has degree at most $a+b-2$, and $Q_{a,b}(1)>0$.
+
+To prove (24), let $A,L,R,B,V,Y$ be exactly as in §2, with all auxiliary cycles marked by the square-zero variables. Let $A_{,k}$ denote the coefficient of one **additional** variable for a cycle of length $k$, retaining every original variable. By (4), (5),
+
+```math
+[L A_{,k}]_+=[z^{-k} A]_+,\qquad
+ A_{,k}=-\frac1{2B}[z^{-k}B]_+ .
+```
+
+Indeed on dividing the projected equation by $R$, the term $z^{-k}(1+z-p)/R$ has no strictly positive powers. Multiplying by $kz^k$ and summing over $k\ge1$ therefore gives the planar series for two additional cycles
+
+```math
+\sum_{k\ge1}k z^k A_{,k}
+ =-\frac{z^2\partial_z^2 B}{4B}
+ =\frac{(Y^2-1)z^2}{4V^2 B^4}.
+ \tag{25}
+```
+
+In the first equality the coefficient at degree $l$ of the numerator before the prefactor uses $\sum_{k=1}^{l-1}k=l(l-1)/2$.
+
+Let $D(z)=\sum_{m,S}mG_{1,m,\nu_S}z^m q_S$. On removing the last transposition in genus one, a cut may remain transitive. This gives the two additional genus-zero cycles, since the shorter length decreases by one while the cycle count increases by one. A disconnected cut has genus one on one side and zero on the other, by adding the two minimum lengths and their even excesses. All remaining terms are those in the linearization of (4) and there is no empty word in genus one. Consequently $[L D]_+$ is the series in (25), and
+
+```math
+D(z)=\frac1B\left[\frac{(Y^2-1)z^2}{4V^2 B^4 R}\right]_+ .
+ \tag{26}
+```
+
+Put $B_z=(1-2xz+z^2)^{1/2}$, with the subscript now indicating the argument. At zero auxiliary variables,
+
+```math
+D_0(z)=\frac{\Delta z^2}{4B_z^5}
+       =\frac1{12}\sum_{a\ge1} a I_a z^a
+```
+
+by differentiating the Legendre generating function twice. For one auxiliary variable $q$ of length $b$, (2), (5) give
+
+```math
+V=1-qP_b,\quad Y=x+q\Theta_b,\quad
+ R=1-q U_b,\qquad U_b=\sum_{l=0}^b P_l z^{l-b}.
+```
+
+Since the expression in (26) before projection, with $R=1$, already has strictly positive powers, the coefficient of $q$ in (26) is
+
+```math
+\sum_{a\ge1} aG_{1,a,b}z^a
+  =(P_b z\partial_z+\Theta_b\partial_x)D_0(z)
+   +\frac{\Delta}{4B_z}N_b(z),
+ \qquad N_b=[U_b z^2/B_z^4]_+ .
+ \tag{27}
+```
+
+The projection needed here is
+
+```math
+N_b=\frac z{3B_z^2}(P_{b+1}''-zP_b'')
+          +\frac{z^2}{B_z^4}\big((b+1)P_b+(x-z)P_b'\big).
+ \tag{28}
+```
+
+To check (28), also allow $b=0$. For any strictly positive series $H(z)$,
+$\sum_{j\ge0}y^j [z^{-j}H(z)]_+=z(H(z)-H(y))/(z-y)$.
+Hence the generating series of the left side is
+
+```math
+\frac{z}{B_y}\frac{z^2/B_z^4-y^2/B_y^4}{z-y}
+ =\frac{z(1-zy)(z B_y^2+y B_z^2)}{B_z^4 B_y^5}.
+```
+
+The two terms on the right of (28) sum respectively to $zy(1-zy)/(B_z^2B_y^5)$ and $z^2(1-zy)/(B_z^4 B_y^3)$, proving the identity.
+
+For clarity the coefficient conversion of (28) is
+
+```math
+\frac{3\Delta}a [z^a]\frac{N_b}{B_z}
+ =\Theta_a'\Theta_b'
+   +(ab\Delta-2(x^2+1))L_a L_b
+   +bP_a I_b+\Theta_a I_b'.
+ \tag{29}
+```
+
+Indeed multiply its right side by $az^a$ and sum. The contributions use
+
+```math
+\begin{aligned}
+ \sum_{a\ge1} a\Theta_a' z^a
+    &=3\Delta z^2/B_z^5+2xz/B_z^3,&
+ \sum_{a\ge1} a P_a z^a&=z(x-z)/B_z^3,\\
+ \sum_{a\ge1} a L_a z^a&=z/B_z^3,&
+ \sum_{a\ge1} a^2 L_a z^a&=z/B_z^3+3z^2(x-z)/B_z^5 .
+ \end{aligned}
+```
+
+The coefficient multiplying $3\Delta z^2/B_z^5$ is $\Theta_b'+b(x-z)L_b$. The coefficient multiplying $z/B_z^3$ is
+
+```math
+2x\Theta_b'+(b\Delta-2(x^2+1))L_b+\Delta I_b'+b(x-z)I_b
+ =\Delta (P_{b+1}''-zP_b'')
+```
+
+by (23). This proves (29). In (27), the other two terms add $aP_b I_a+\Theta_b I_a'$ to the right side of (29) to give $12G_{1,a,b}$. Substitute (23) and $I'_k=\lambda_k L_k-2xL'_k$ to get (24).
+
+## 9. Counting the zeros by an angle
+
+For $-1<x<1$ write
+
+```math
+s=\sqrt{1-x^2},\qquad t_0=x/s,\qquad
+ V_k=\binom{L_k}{s L_k'},\qquad
+ M_{a,b}=\begin{pmatrix}c&2t_0 u\\2t_0 v&-w\end{pmatrix},
+ \qquad D_{a,b}=M_{a,b}V_a .
+```
+
+Here $s,t_0,V_k,D_{a,b}$ are local notation for §§9–10. By (24),
+
+```math
+Q_{a,b}=\langle D_{a,b},V_b\rangle .
+```
+
+Both vectors are nonzero since the roots of $L_k$ are simple and the determinant of $M_{a,b}$ is strictly negative. View the vectors as complex numbers with second coordinate the imaginary part. Use continuous arguments.
+
+The argument $\theta_k$ of $V_k$, set equal to 0 at $x=1$, has value $(k-1)\pi$ at $x=-1$. Indeed on each interval between roots take the arctangent of $s L_k'/L_k$ and add the multiple of $\pi$ that ensures continuity. Passing a simple root from right to left adds $\pi$ to this multiple. At the two endpoints $s\to0$.
+
+For a fixed $x$ the action of $M_{a,b}$ on a unit vector of angle $\theta$ gives a continuous argument $\Phi(x,\theta)$, with
+
+```math
+\Phi(x,0)=\arctan(2t_0 v/c),\qquad
+ \Phi(x,\theta+\pi)=\Phi(x,\theta)-\pi .
+```
+
+In fact the derivative in $\theta$ is
+$\det M_{a,b}/\|M_{a,b}(\cos\theta,\sin\theta)^{\mathsf T}\|^2<0$.
+An invertible linear map takes a half-turn to a half-turn, since no earlier direction is parallel to the starting one. This also gives a lift continuous in $x$. Define
+
+```math
+\phi_{a,b}(x)=\Phi(x,\theta_a(x))-\theta_b(x).
+```
+
+Its limits are
+
+```math
+\phi_{a,b}(1)=\pi/2,\qquad
+ \phi_{a,b}(-1)=\pi/2-(a+b-1)\pi .
+ \tag{30}
+```
+
+To justify the limits when $|t_0|\to\infty$, reduce $\theta_a$ by its limiting multiple of $\pi$. The remainder is $O(s)$. For every angle between zero and this remainder the first component of the image stays bounded and the second diverges with the sign of $t_0$. The lift therefore tends to the corresponding endpoint argument without an extra turn.
+
+Each level
+
+```math
+\pi/2-j\pi,\qquad 1\le j\le a+b-2
+ \tag{31}
+```
+
+must occur at an interior point. Each such occurrence is a zero of the scalar product. Since $Q_{a,b}$ is nonzero and its degree is at most $a+b-2$, those points are all its roots, each is simple, and each level occurs exactly once. The level order follows from continuity. This proves the simple-root assertion of Theorem 7, since (24) also gives simple endpoint roots of $G_{1,a,b}$.
+
+## 10. Comparing the two angles
+
+We claim that for every $-1<x<1$,
+
+```math
+\det(D_{a,b},D_{a+1,b})<0 .
+ \tag{32}
+```
+
+This is sufficient for interlacing. Indeed the difference $\phi_{a+1,b}-\phi_{a,b}$ tends to 0 at $x=1$, so (32) keeps it strictly between $-\pi$ and 0. At each point (31) the child's angle therefore lies strictly between its levels $j+1$ and $j$. Each of these two levels occurs exactly once, placing the parent root in the intervening gap. Symmetry handles increasing $b$. The endpoint transformation of §7 then completes Theorem 7, also for $a=b=1$ with no interior parent root.
+
+### 10.1. The determinant as a quadratic
+
+Use the subscript $+$ on $c,u,v,w$ for replacing $a$ by $a+1$, and put $e=2a+b+2$, so $c_+=c+e$. By (23),
+
+```math
+V_{a+1}=\frac{s}{a+1}
+ \begin{pmatrix}(a+2)t_0&-1\\a(a+2)&a t_0\end{pmatrix} V_a .
+```
+
+When $L_a\ne0$, write $y=s L_a'/L_a$. Directly,
+
+```math
+-\frac{a+1}{s L_a^2}\det(D_{a,b},D_{a+1,b})
+ =B+A t_0^2-(3H+E)t_0 y+(H-2u t_0^2)y^2 ,
+ \tag{33}
+```
+
+where
+
+```math
+\begin{aligned}
+ H&=w c_+,& B&=c\,a(a+2) w_+,\\
+ A&=2v\{c+(a+2)(e+2a u_+)\},&
+ E&=u(a+2b+5).
+ \end{aligned}
+```
+
+For a check, the first vector after dividing by $L_a$ has entries $c+2t_0 u y,\ 2t_0 v-w y$. The second after dividing by $s L_a/(a+1)$ has entries
+
+```math
+\begin{aligned}
+ &(a+2)t_0(c_++2a u_+)+(-c_++2a t_0^2u_+)y,\\
+ &(a+2)(2v_+t_0^2-a w_+)-t_0(2v_++a w_+)y .
+ \end{aligned}
+```
+
+In forming the negative determinant, the cubic term in $t_0$ cancels by $a v u_+=(a+2)u v_+$. The quadratic coefficient in $y$ uses $2v_++a w_+=(a+1)w-1$. The negative of the coefficient of $t_0 y$ is
+
+```math
+2v c_++(a+2)w(c_++2a u_+)-c(2v_++a w_+)-2a(a+2)u w_+
+ =3H+E.
+```
+
+If $a=1$ then $y=0$, proving (32). Assume $a\ge2$, put $\lambda=\lambda_a=(a-1)(a+2)>0$, and note
+
+```math
+B>\lambda H,\qquad H>u\lambda,\qquad A H\ge E^2 .
+ \tag{34}
+```
+
+For the first inequality let $D=(a+1)(b+1)w=c+a+b+3$. Then
+
+```math
+(a+1)(b+1)(B-\lambda H)
+ =2D c_+-a(a+1)(a^2+2ab+7a+4b+8).
+```
+
+Use $D>a(a+1)$ and
+$2c_+-(a^2+2ab+7a+4b+8)=a^2-a+2b^2-8\ge0$
+except at $(2,1)$, where the displayed difference of products is $420-204>0$. The middle inequality in (34) is immediate. For the third one, $A\ge4b(a+2)u$, $H\ge u c_+$, and
+
+```math
+4b(a+2)c_+\ge 12c_+\ge 9(a+b)^2+24(a+b)
+ \ge (a+2b+5)^2
+```
+
+using $a+2b+5\le 2(a+b)+4$.
+
+Completing the square in $A t_0^2-E t_0 y$ gives the lower bound $-H y^2/4$. It therefore suffices to show
+
+```math
+\lambda-3t_0 y+\big(3/4-2t_0^2/\lambda\big)y^2>0
+ \tag{35}
+```
+
+for the actual logarithmic derivative $y$. The quadratic does not have this sign for arbitrary real $y,t_0$, so a bound near the endpoints is needed.
+
+### 10.2. Endpoint control
+
+For $T=t_0^2/\lambda<3/17$, the quadratic in (35) has positive leading term and negative discriminant $17t_0^2-3\lambda$. At a zero of $L_a$ in this range, (33) after multiplying by $L_a^2$ still has the strictly positive term $(H-2u t_0^2)s^2(L_a')^2$, proving (32) there as well.
+
+Suppose $T\ge3/17$. Write $\rho$ for the roots of $L_a$ and $h=\lambda/4$. By (23) and its derivative at 1,
+
+```math
+\sum_\rho\frac1{1-\rho}=h,\qquad
+ \sum_\rho\frac1{(1-\rho)^2}
+ =h^2-\frac{L_a''(1)}{L_a(1)}
+ =h^2/3+2h/3 .
+```
+
+Using symmetry about 0 gives
+
+```math
+\sum_\rho\frac1{1-\rho^2}=h,\qquad
+ \sum_\rho\frac{\rho^2}{(1-\rho^2)^2}=\frac{h(h-1)}6 .
+ \tag{36}
+```
+
+In particular $\rho^2/(1-\rho^2)\le h/2=\lambda/8$ since every nonzero root occurs in a pair. Hence $|x|>|\rho|$ for every root in the present range. By (36),
+
+```math
+\begin{aligned}
+ 0\le t_0 y=x\frac{L_a'}{L_a}
+ &=\sum_\rho\frac{x^2}{x^2-\rho^2}
+ =\sum_\rho\frac1{1-\rho^2}
+       \frac{t_0^2}{t_0^2-\rho^2/(1-\rho^2)}\\
+ &\le h+\frac{h(h-1)}{6(t_0^2-\lambda/8)} .
+ \end{aligned}
+```
+
+Put $q=24T-3\ge21/17$, $Y=t_0 y/\lambda$. It follows that
+$0\le Y\le(q+1)/(4q)$.
+Dividing the left side of (35) by $\lambda$ gives
+
+```math
+F(Y)=1-3Y+\left(\frac{18}{q+3}-2\right)Y^2.
+```
+
+It is decreasing on this interval, since the quadratic coefficient is at most $9/4$ and the right endpoint is less than $1/2$. At that endpoint
+
+```math
+16q^2(q+3)F\left(\frac{q+1}{4q}\right)
+ =2(q^3+4q^2-7q+6)>0.
+```
+
+This proves (35), hence (32) on the whole interval. The proof of Theorem 7 is complete. $\square$
 
 ## Sources
 
