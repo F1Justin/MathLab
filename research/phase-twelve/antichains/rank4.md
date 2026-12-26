@@ -585,7 +585,7 @@ We verify the first row.
 * On ten labels $e+f\ge44$. Indeed a cover by at most 43 triples would require exactly 43 by averaging over nine-subsets, with nine deletions giving 30 and one giving 31. Call the vertex with the latter deletion special. Its degree is 12 and every other degree is 13. After deleting any nonspecial vertex each remaining degree is 10 by the nine-label equality case. Hence every pair through the special vertex has degree 2. Their sum $18$ must equal twice its degree $24$, impossible. For the bound on $g$, averaging down to eight labels gives the coefficient $14/15$ on $f$ in the eight-label expression. Interpolating $g\ge58/3$ and $e+f\ge20$ there gives $g\ge(120/56)(298/15)>127/3$ on ten labels.
 * On $m=11,12$, use $g\ge(5/14)\binom m3$ as in Section 8 and round upward in units of $1/3$. We will also use $e+f\ge61,82$, respectively, by successive averaging and rounding starting with 44 on ten.
 
-For the second row, the useful rules are (30), $e\le 3g-2\min(e+f)$ with the established lower bound for $e+f$, and integrality of $3\gamma_i$. When (30) is tight through $i$, two of the $e_i$ triples sharing another vertex would cover some four-set through $i$ twice. More generally, on the other $m-1$ vertices take the link graph with $e_i$ edges. At least
+For the second row, use (30), $e=3g-2(e+f)$ with the established lower bound for $e+f$, and integrality of $3\gamma_i$. When (30) is tight through $i$, two of the $e_i$ triples sharing another vertex would cover some four-set through $i$ twice. More generally, on the other $m-1$ vertices take the link graph with $e_i$ edges. At least
 $\binom{m-1}3-(m-3)e_i$ triples there contain no link edge. This lower bound increases by at least one if the edges are not disjoint. All those triples must be selected or give one of the $f_i$ uncovered four-sets.
 
 * At $m=6$, if $g\ge19/3$ then $g+\gamma_i/2\ge g+(10-g)/4\ge29/4$; to reach $15/2$, it suffices here to use $e\le5$ when $g=19/3$. For $g\ge20/3$ the bound with $e\le g$ already suffices. If $g=6$, either $e=4,f=3$ or $e=6,f=0$, by $3e+f\ge15$. In the former case the triples share no pair, every degree is 2 and $f_i=2$. In the latter case the complementary triples cover all pairs, hence every complementary degree is at least 3 and therefore exactly 3.
@@ -999,7 +999,7 @@ For $\gamma=13/3$, either $\Gamma\ge2/3$ or $\Delta\ge10-2\gamma>1$. Hence $35/3
 \Phi\ge74/3+4q+D^2/2+(q+1/8)_+ .
 ```
 
-Indeed when $q\ge0$ the term $z(9-2\gamma)$ compensates also for $(4-\gamma)q$. For $4<\gamma\le16/3$ and $f_o>0$, we have $g+\gamma\ge25$. Thus $25+\gamma q+D^2/2$ suffices: on the first interval its slope is at most $19/3<6.434$, and on the second its excess is at least $0.281-(6.108-17/3)q+q^2/2>0$.
+Indeed when $q\ge0$ the term $z(9-2\gamma)$ compensates also for $(4-\gamma)q$. For $\gamma=13/3$ we have $h\le3$, so the count of triples spanning no link edges gives $g+\gamma\ge35-3h\ge26$ after eliminating the uncovered sets through $o$. Hence $26+(13/3)q+D^2/2$ suffices. For $14/3\le\gamma\le16/3$ and $f_o>0$, we have $g+\gamma\ge25$. Thus $25+\gamma q+D^2/2$ suffices. On the first interval its slope is at most $19/3<6.434$, and on the second its excess is at least $0.281-(6.108-17/3)q+q^2/2>0$.
 
 This leaves $\gamma=5,\ f_o=0$ in this range. If $g\ge20$ the same bound suffices. Otherwise $g=59/3$ by (40). We claim $R\ge D^2/2+dz$.
 * For $j\le1$ the bracket in (38) is at least $11-2\gamma=1$, and for $j\ge3$ it is at least $d$.
