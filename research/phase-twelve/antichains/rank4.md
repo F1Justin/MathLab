@@ -1289,3 +1289,5 @@ This contradicts (44) in every case and excludes three heavy labels. Together wi
 ```
 
 In particular the minimum Lubell weight with rank at most four is $c_4+O(1/n)$, with the explicit errors of Theorem 3 in [rank.md](rank.md). $\square$
+
+[Theorems 10 and 11](rank4-finite.md) give stability, classify equality and determine the exact minimum and all extremizers for sufficiently large $n$.
