@@ -6,13 +6,15 @@ This is a further analysis of $c_4$ from [Theorem 3](rank.md). Put
 a=(\sqrt7-2)/3,\quad d=1-3a,\quad C=7a^2.
 ```
 
-We have $3a^2+4a=1$, $d-a=3a^2$, and $C<13/40$ since $a<14/65$ by substitution in the quadratic. The bounds proved here are
+We have $3a^2+4a=1$, $d-a=3a^2$, and $C<13/40$ since $a<14/65$ by substitution in the quadratic.
+
+**Theorem 9.** The rank-four constant and the corresponding finite-size bounds are
 
 ```math
-61/200\le c_4\le C.
+c_4=C,\qquad C-1/n\le L_{n,4}\le C+4/n\quad(n>4).
 ```
 
-The candidate inequality $c_4\ge C$ is reduced to a weighted problem with no singleton part and at least six positive labels. Between one and three labels can have mass at least $1/6$, with total excess over this threshold greater than $1/12$. The largest mass is less than $5/16$. If it is at least $1/4$, its link must contain two disjoint pairs. This remaining inequality is not assumed.
+Section 1 reduces the problem to weighted labels and exhibits the four-label construction. Sections 2, 3, 5 and 6 restrict a least counterexample to labels of mass less than $5/16$ with no singleton part. Sections 7–12 use small covers, sampling and link inequalities to force exactly three labels of mass at least $1/6$. Section 13 excludes this last case using the sum of the three corresponding partial derivatives. Section 4 gives an independent, weaker bound which can be skipped.
 
 ## 1. Weighted labels
 
@@ -185,7 +187,7 @@ Substitute $b=h-s$, subtract 1 and multiply by $1-s$. The resulting necessary in
 
 But $P''(s)=-51/100-72(s-1/3)^2$, $P'(1/6)=1/450$ and $P(1/6)=-751/1080000$. The upper quadratic Taylor bound about $1/6$ has maximum at most
 $-751/1080000+(1/450)^2/(2\cdot51/100)<0$.
-This contradiction gives $c_4\ge61/200$ on taking the infimum. $\square$
+This contradiction gives $61/200\le c_4\le C$ on taking the infimum and using Section 1. $\square$
 
 ## 5. Restrictions on a least counterexample
 
@@ -668,3 +670,622 @@ If $abc\in B$ are the three heavy labels, the light labels $s$ for which none of
 ```
 
 contrary to (29). In fact the same proof shows that when there are three heavy labels, at most one light label can have empty matching $J_s$.
+
+## 11. The case of just one heavy label
+
+Suppose only $o$ is heavy, with mass $H=1+d$ in the units of Section 9. By (29) and Section 6, $3/2<H<15/8$. Choose the tie rule maximizing $|B|$, so that no uncovered four-set contains $o$. Write $t=6-H$ for the sum of the light masses $y_i$, and put $V=\sum_i y_i(1-y_i)$. We will obtain incompatible restrictions on $V$.
+
+### First bound, from the number of light labels retained
+
+In the sampling of Section 10, we can use the following additional polynomial at root mass 2 when $f_o=0$:
+
+```math
+g+e_o\ge P_2(r)=\frac{26}3+\frac{509}{90}r+r^2+\frac2{45}r^3,\qquad r=m-6.  \tag{32}
+```
+
+Here the sampled template still has $f_o=0$. We prove (32) on every such template.
+
+Let the root link be the graph on $m-1$ other vertices with $ij$ an edge when $oij\in B$. Write $h=e_o$. Every triple spanning no link edge is in $B$. The number of such triples is
+
+```math
+\binom{m-1}3-(m-3)h+
+ \sum_i\binom{\deg(i)}2-\#\{\text{link triangles}\}.
+```
+
+The last two terms together are at least $2/3$ of the degree sum of binomial coefficients, since each triangle accounts for three pairs of incident edges. Also, if the link has two disjoint edges, their four vertices contain no triple spanning zero link edges. There must then be an extra cost of at least $2/3$ from this four-set or one of its triples.
+
+* For $m\le3$, $P_2\le0$. For $m=4,5$, use $g+e_o\ge1,4$, respectively, by $f_o=0$ and counting four-sets through $o$.
+* For $m=6$, $h\ge3$ gives $g+h\ge9$. If $h\le1$, there are at least $10-3h$ forced triples away from $o$, giving $g+h\ge10-h$. If $h=2$ there are at least five forced triples for adjacent edges, or four plus the extra cost $2/3$ for disjoint edges.
+* For $m=7$, $h\ge4$ gives $g+h\ge35/3+4$, and $h\le2$ gives $g+h\ge20-2h$. With $h=3$ disjoint edges there are eight forced triples and three pairwise unions of two edges. These unions have pairwise intersection of size two, so each costs an additional $2/3$ or more. If $h=3$ and the edges are not disjoint there are at least nine forced triples, plus $2/3$ if there is a disjoint pair. Without a disjoint pair the link is a star or triangle and at least ten triples are forced.
+* For $m=8$, $h\ge5$ gives $g+h\ge58/3+5$, and $h\le3$ gives $g+h\ge35-3h$. With $h=4$ at least sixteen triples are forced by overlap. A matching of two adds $2/3$, and without one the link is a star, forcing at least twenty triples.
+* For $m=9$, $h\ge7$ gives $g+h\ge88/3+7$, and $h\le5$ gives $g+h\ge56-4h$. If $h=6$ the link degrees sum to 12 on eight vertices. The overlap correction is at least $8/3$, so at least 23 triples are forced, hence $e\ge29$. If $e=29$ then $f\ge2$ by the equality case on nine labels in Section 10. Thus $g+h\ge36$.
+* For $m=10$, use $g+h\ge128/3+8$ if $h\ge8$, and $g+h\ge84-5h$ if $h\le6$. For $h=7$, add an overlap correction of at least $10/3$ to $84-5h$.
+* For $m\ge11$, use $g+h\ge g+(\binom{m-1}3-g)/(m-4)$ by (30). Substitute $g\ge59,236/3,104$ for $m=11,12,13$, respectively. For $m\ge14$, substitution of $g_*$ from Section 10 leaves an excess over $P_2$ of $r^3/60+r^2/45-47r/180+7/30-7/[15(r+2)]>0$.
+
+Since $f_o=0$, the triple and four-set cost with root mass $1+d$ is $g+d e_o$. Interpolating (31) at $d=1/2$ and (32), a lower bound is $(2-2d)P_1+(2d-1)P_2$. As in Section 10, $r$ has mean $-d$, variance $V$ and third centered moment at least $-V$. Adding the original square cost $6+d+d^2-V$ gives
+
+```math
+G\ge A(d)-B(d)V,
+\quad
+ \begin{aligned}
+ A(d)&=\frac{37}3-\frac{41}{45}d+\frac{467}{900}d^2+
+                \frac{47d^4-d^3}{1800},\\
+ B(d)&=\frac{253+208d-141d^2}{1800}.
+ \end{aligned}
+```
+
+On $[1/2,7/8]$, $A(d)>11.94$ and $B(d)<0.184$. For the first use $d^4\ge27d/16-243/256$ by the tangent at $3/4$, and $-d^3\ge-d^2$, then minimize the quadratic. For the second maximize the displayed quadratic. Consequently $G<292/25$ requires
+
+```math
+V>7/5.                                                \tag{33}
+```
+
+### Second bound, from pairs of disjoint link edges
+
+Return to the actual masses. Write $a=2-H$ in this section only. Keep the root link graph just defined. Let $g_i$ be the total mass of neighbors of $i$, so $g_i<2$ by (26) on $oi$. Write
+
+```math
+\theta_i=y_i+g_i,\quad E=\sum_{ij\text{ edge}}y_i y_j,\quad
+ S=\sum_i y_i^2,\quad W=S+2E=\sum_i y_i\theta_i,\quad
+ D=\sum_i y_i^2 g_i^2.
+```
+
+Here all graph edges, triples, and four-sets are unordered. A weighted count of a configuration uses the product of its vertex masses. Let $T$ count triples spanning zero link edges. They are all in $B$. Let $B_j$ count the remaining selected triples away from $o$ spanning $j$ link edges, and let $q$ be $2/3$ of the weighted count of uncovered four-sets.
+
+Every link triangle belongs to $B$. Indeed suppose its triple is absent, has mass sum $b$, and let $p\le3/2$ be the mass of labels giving an uncovered four-set with it, by (18). Summing (26) on its three pairs gives
+
+```math
+6>3H+t-b+(2b/3-1)p .
+```
+
+The root contributes $3H$, every other outside label contributing at least its mass unless it gives an uncovered set. We have $b<3$ since each pair sum is at most the third vertex's neighbor mass, less than 2. If $b\ge3/2$, the right side is at least $6+2H-b>6$. If $b<3/2$, it is at least $6+2H-3/2>6$. This proves the assertion. By (26) every vertex of any link triangle has mass less than $a$.
+
+Let $P$ count open wedges, i.e. two incident link edges with nonadjacent other endpoints. Let $P_2'$ count all wedges, open or closed, with an additional factor equal to the center mass. Finally let $M$ count unordered pairs of disjoint link edges. We claim
+
+```math
+P/3+B_1+B_2+B_3+(1-a/4)q
+      \ge M/3+P_2'/6=E^2/6-D/12 .                       \tag{34}
+```
+
+For the equality, the square $E^2$ contains once each squared edge product, twice $P_2'$, and twice $M$. The quantity $D$ contains twice each squared edge product and twice $P_2'$.
+
+For the inequality allocate $1/3$ per wedge, including closed wedges since every triangle supplies three and belongs to $B_3$. Deduct $P_2'/6$ first. A wedge centered at $i$ now has coefficient $1/3-y_i/6$ available. We pay $1/3$ per matching of two disjoint edges, in the following order, using the same rule for all matchings on a given four-set.
+
+1. If there is a selected triple of type 1, charge one such triple. Every matching must use its one edge. The fourth vertex must be a neighbor of the isolated vertex of the triple. Their total mass is less than 2, so the charge coefficient is at most $2/3$.
+2. Otherwise if there is a selected triple of type 2, charge one such triple and its wedge, say centered at $i$ with ends $j,k$. The weighted number of matching completions per occurrence of the triple is at most $g_j+g_k-2y_i$. Its charge coefficient is at most $(4-2y_i)/3$, covered by $1+1/3-y_i/6$.
+3. If a triangle remains, fix one, say $ijk$. A matching uses an edge from one triangle vertex, say $i$, to the fourth vertex $l$, and the opposite edge $jk$. Charge $1/6$ to each of the wedges $jil,kil$, centered at $i$. For a fixed wedge there are two choices of which end is in the triangle. For either choice, the other triangle vertex has total possible mass less than $a$, by (26) on the corresponding link edge which already has root completion $o$. The matching is determined by that choice and that extra vertex. Thus the total charge coefficient is at most $a/3\le1/6$. Such a center has $y_i<a\le1/2$, leaving at least $1/12$ of wedge coefficient.
+4. All remaining four-sets with a matching are uncovered. Indeed a matching prevents a triple with zero link edges, and all other possibilities for selected triples were handled. Their available coefficient is $(1-a/4)2/3\ge7/12$, enough for a single matching. Two matchings in a triangle-free four-set form a four-cycle. Pay the remaining $1/12$ with $1/48$ from each of its four open wedges. Each wedge has possible fourth vertices of total mass less than 2, and thus spends at most $1/24$. Such wedges cannot have been charged in step 2, and even those charged in step 3 have sufficient coefficient left.
+
+This accounts for all multiplicities and proves (34).
+
+Inclusion and exclusion on ordered triples, counting equality also as adjacency, gives
+
+```math
+T=t^3/6-tW/2+\tfrac13\sum_i y_i\theta_i^2+P/3 .
+```
+
+Indeed the mass of triples with both incident pairs adjacent in this convention is $\sum_i y_i\theta_i^2$. Subtracting the mass with all three pairs adjacent leaves exactly $2P$. Put $\mu=3t/8$. Completing the square now yields
+
+```math
+T+tW/4=23t^3/192+\tfrac13\sum_i y_i(\theta_i-\mu)^2+P/3.
+```
+
+Since $y_i g_i\le\theta_i^2/4$ and $g_i<2$, another completion gives
+
+```math
+\begin{aligned}
+ \tfrac13\sum_i y_i(\theta_i-\mu)^2-D/12
+ &\ge \sum_i y_i\left((\theta_i-\mu)^2/3-g_i\theta_i^2/48\right)\\
+ &\ge -\frac{\mu^2}{48}\sum_i\frac{y_i g_i}{1-g_i/16}
+ \ge -\mu^2 E/21 .
+ \end{aligned}
+```
+
+At the optimum the root derivative, by (21) in the new units, satisfies
+
+```math
+2H+E=(3G-H^2-S+q)/6 .
+```
+
+Use $4E=3G-H^2-W-12H+q$ in
+$G=H^2+W-aE+T+B_1+B_2+B_3+q$. By (34) and the square completions,
+
+```math
+(1+3a/4)G\ge tH^2/4+3aH+23t^3/192+f(E),\qquad
+ f(u)=u^2/6-3t^2u/448.                                 \tag{35}
+```
+
+Let $G_0=292/25$ and $E_0=(30.44-H^2-11H)/6$. We can replace $G,E$ in (35) by $G_0,E_0$. Indeed $S=t-V$ and (33) give $E_0-E\le(G_0-G)/2$. Both $E$ and $E_0$ lie in $[0,t]$ and $E_0>1$. If $E_0\le E$ the last term decreases. Otherwise $f'\le t/3\le3/2$ on this interval, so the increase is at most $3(G_0-G)/4$.
+
+But with $z=H-3/2\in[0,3/8]$ the right side minus the left side of (35) at $G_0,E_0$ is strictly positive. Substituting $E_0=(11.69-14z-z^2)/6$, its coefficients from constant to cubic are respectively greater than $0.005,\ 0.21,\ -0.35,\ -0.24$, and the quartic coefficient is positive. Thus it exceeds
+
+```math
+0.005+z(0.21-0.35z-0.24z^2)>0.
+```
+
+This contradiction rules out one heavy label. $\square$
+
+## 12. Two heavy labels
+
+We prove that no counterexample has just two heavy labels. The argument here only needs the upper bound $15/8$ for the scaled masses and the lower bound $1/2$ for the total heavy excess. In particular, the optimality conditions need not hold after sampling.
+
+Use the notation of Section 10, but write the two heavy masses as $1+d,1+z$, where $7/8\ge d\ge z\ge0$. Put $D=d+z\in[1/2,7/4]$ and $q=D-1$. On an $m$-label template consisting of the heavy pair and $m-2$ unit labels let $\Psi$ be its triple and four-set cost, and put
+
+```math
+\Phi=\Psi+(d-z)^2/2.
+```
+
+The added term will come from the two squares of heavy masses. Set $r=m-6,\ w=m-5$, and define
+
+```math
+\begin{aligned}
+ A&=7.55+5.015r+0.9925r^2+0.0565r^3,\\
+ B_*&=4.375+3.87w+0.909w^2+0.039w^3,\\
+ J&=1.5+1.203w+0.18w^2-0.023w^3 .
+ \end{aligned}
+```
+
+The key estimate, for every $m\ge2$, is
+
+```math
+\Phi\ \ge\
+ P=\begin{cases}
+ -2q A+(1+2q)B_* & -1/2\le q\le0,\\
+ B_*+qJ & 0\le q\le3/4 .
+ \end{cases}                                           \tag{36}
+```
+
+We give the implication first, followed by the integer proof of (36).
+
+### Expectation
+
+Sample the light labels as in Section 10. Now $w$ has mean $-q$, variance $V=\sum y(1-y)$ and third centered moment $\sum y(1-y)(1-2y)$, where $y$ runs over light masses, of total $3-q$. Since $d^2+z^2=D^2/2+(d-z)^2/2$,
+
+```math
+G=6+D+D^2/2-V+\mathbb E\Phi.
+```
+
+Write $P=p+a w+b w^2+c w^3$. Its coefficients are
+
+```math
+(p,a,b,c)=(4.375,3.87,0.909,0.039)+q\begin{cases}
+ (1.808,1.341,0.172,-0.035)&q\le0,\\
+ (1.5,1.203,0.18,-0.023)&q\ge0 .
+ \end{cases}
+```
+
+In particular $c>0$. Completing a square as in Section 10 gives
+
+```math
+G\ge 7.5+2q+q^2/2+P(-q)-
+       (3-q)\frac{(1-b+(3q+1)c)^2}{8c}.               \tag{37}
+```
+
+Here $P(-q)$ denotes evaluation at $w=-q$ with $q$ held fixed.
+
+For $-1/2\le q\le0$, the expression before the loss is
+$11.875-0.062q+0.068q^2+0.133q^3+0.035q^4\ge11.875$.
+With $u=-q$, the numerator of the loss is
+
+```math
+(3+u)(0.13+0.09u-0.105u^2)^2
+ \le 0.0507+0.0871u-0.0342u^2
+ <0.195(0.312+0.28u).
+```
+
+The omitted terms in the first comparison sum to
+$u^3(-0.0759+0.014175u+0.011025u^2)$, and the second comparison is a quadratic with negative discriminant.
+
+For $0\le q\le3/4$, subtract $11.68$ in (37) and multiply by $8c=0.312-0.184q$. The lower bound becomes
+
+```math
+\begin{aligned}
+ &(0.195-0.37q+0.206q^2+0.141q^3+0.023q^4)(0.312-0.184q)
+ -(3-q)(0.13-0.086q-0.069q^2)^2\\
+ &=0.01014-0.06734q+0.141624q^2-0.04006q^3-0.021183q^4+0.000529q^5 .
+ \end{aligned}
+```
+
+Through $q=1/2$ this is at least $0.01014-0.06734q+0.116q^2>0$. On $[1/2,3/4]$ its derivative is concave by the sign of the third derivative, and is positive at both endpoints. Thus (36) implies $G>292/25$ in the entire range.
+
+### The heavy pair in a unit template
+
+Let $o,u$ denote the two designated labels. Use $g,\gamma_o,\gamma_u$ of Section 10 and put $\gamma=\min(\gamma_o,\gamma_u)$, $\Delta=|\gamma_o-\gamma_u|$. We may put the larger mass at the smaller incidence, say $\gamma_o=\gamma$. This can only decrease $\Phi$, since the product of the two masses is unchanged. If $j$ selected triples and $l$ uncovered four-sets contain both roots, write $\Gamma=j+2l/3$. Then
+
+```math
+\begin{aligned}
+ \Phi&=g+D\gamma+R,\\
+ R&=z\Delta+dz\Gamma+(d-z)^2/2
+    =D^2/2+z[\Delta-d(2-\Gamma)].                       \tag{38}
+ \end{aligned}
+```
+
+We always have $R\ge0$. If $\Gamma\ge t$ for $0\le t\le2$, then $R\ge tD^2/4$. The same bound holds if $\Delta\ge t$, since $d\le1$.
+
+Of the $m-2$ remaining vertices, $j$ complete the heavy pair to a triple. Each pair among the others must be completed by at least one root or give one of the $l$ uncovered four-sets. Consequently
+
+```math
+e_o+e_u\ge2j+\binom{m-2-j}2-l,\qquad
+ 2\gamma+\Delta\ge 2j+\binom{m-2-j}2+l/3.             \tag{39}
+```
+
+In particular $R\ge D^2/2$ if $2\gamma\le T_m$, and in that case also $R\ge D^2/2+z(L_m-2\gamma)_+$, where
+
+```math
+\begin{aligned}
+ T_m&=\min_{j=0,1}\left[2j+\binom{m-2-j}2-(2-j)\right],\\
+ L_m&=\min_{0\le j\le m-2}\left[2j+\binom{m-2-j}2-(2-j)_+\right].
+ \end{aligned}
+```
+
+Indeed if $j\ge2$ the bracket in (38) is nonnegative, and for either minimum use (39) and $d\le1$.
+
+| $m$ | 6 | 7 | 8 | 9 | 10 |
+| --- | --- | --- | --- | --- | --- |
+| $T_m$ | 4 | 7 | 11 | 16 | 22 |
+| $L_m$ | 4 | 7 | 9 | 11 | 13 |
+| $A$ | 7.55 | 13.614 | 22.002 | 33.053 | 47.106 |
+| $B_*$ | 9.193 | 16.063 | 25.219 | 36.895 | 51.325 |
+| $J$ | 2.86 | 4.442 | 6.108 | 7.72 | 9.14 |
+
+For checks involving one root, we may add the opposite triple in each uncovered four-set through $o$. This leaves $h=e_o$ unchanged and makes $f_o=0$. The original $g+D\gamma$ is at least the new $g+Dh$ for $D\ge1/2$, since the cost removed per set is $2(1+D)/3\ge1$. At $D=1$ the saving is at least $f_o/3$. We use (38) and (39) only on the original template.
+
+The following one-root bounds apply after this operation:
+
+```math
+\begin{array}{c|ccccc}
+ m&6&7&8&9&10\\ \hline
+ g+h\ \text{at least}&26/3&47/3&74/3&110/3&51 .
+\end{array}                                             \tag{40}
+```
+
+For six and seven labels these were proved in Section 11. We justify the refinements for $m=8,9,10$.
+
+* At eight labels, $g=58/3$ requires $(e,f)=(18,2)$ or $(16,5)$, by $e+f\ge20,\ e+8f/15\ge56/3$. In the former case fill the two uncovered sets with triples containing a fixed vertex whenever possible. A cover has size at least 20, and deleting any vertex leaves at least 12 triples. Thus $e_i+f_i\le8$ for every $i$. The sum of these degrees is 62, so every degree is at least 6. In the latter case all seven-label restrictions have $3g'=35$ by averaging. Hence $3e_i+2f_i=23$ for every $i$, impossible at a root with $f_o=0$. Thus $h=5$ requires $g\ge59/3$. Larger $h$ suffices directly. For $h\le4$ use the link counts of Section 11.
+* At nine labels the eight-label bound gives $e+5f/9\ge29$ by averaging. Thus $g=88/3$ would require $f\le3$, incompatible with $e+f\ge31$ from Section 10 in this case. Hence $g\ge89/3$, enough for $h\ge7$. For $h\le5$ use $g+h\ge56-4h$, adding at least $4/3$ for overlap at $h=5$. For $h=6$ Section 11 gives $e\ge29$. To have $g<92/3$ we would need either $e=29,f=2$ or $e=30,f=0$, since $e+f=30$ forces $e=30$. The latter has every degree 10. In the former, exactly 23 triples must span zero link edges, so the overlap correction is 3. The sum of the binomial coefficients of link degrees is then 4, since it is at least 4 and at most $3\cdot3/2$. Thus four degrees are 2 and four are 1, with one triangle. The remaining components are a two-edge path and a single edge. Each of the three triangle edges with any of the three other edges gives a distinct uncovered four-set, since all nonroot triples selected span no edge. This contradicts $f=2$.
+* At ten labels only $h=8$ needs more than the counts in Section 11. The link degrees sum to 16 on nine points, so the overlap is at least $14/3$, forcing at least $84-56+5=33$ nonroot triples. Thus $e\ge41$ and $e+f\ge44$ gives $g\ge43$. For later use, $h\le7$ gives $g+h\ge53$ by $84-5h$ and overlap at least $10/3$ for $h=7$.
+
+### Proof of (36), up to six labels
+
+For $m=2,3$ the right side is nonpositive on both intervals, as is seen at their endpoints. For $m=4$ it suffices to bound $\Phi$ below by
+
+```math
+\min\left\{7/8+D/2,\quad \tfrac23(1+D+D^2/4)\right\}.
+```
+
+With a triple we have $1+z+(d-z)^2/2\ge7/8+D/2$. Without a triple use the product of the two masses and the square in (38). The first bound is at least $P$ at all endpoints. The second exceeds $A=1.038$ at $D=1/2$ and grows with derivative at least $5/6$, greater than either slope of $P$.
+
+For $m=5$, $A=3.471,\ B_*=4.375,\ J=1.5$. As in Section 5 drop any redundant triples, leaving a star forest as the graph of complementary pairs.
+* With two disjoint edges, $g=8/3,\ \gamma\ge5/3,\ \Gamma\ge2/3$, so $\Phi\ge8/3+5D/3+D^2/6$.
+* For a two-edge star and a disjoint edge, $g=3$. At most one incidence is 1, the others being 2. Thus $\Phi\ge 3+D+z+(d-z)^2/2\ge 23/8+3D/2$.
+* With a four-edge star the center has incidence zero, all others 3. If the center is a root, (38) gives $\Phi\ge4+D^2/2+z$. With a three-edge star and one isolate, the corresponding bound is $11/3+2D/3+D^2/2$, since the center has incidence $2/3$ and all others at least $8/3$. Excluding the center only increases these lower bounds, by the direct incidence counts.
+* With two adjacent edges, one edge, or no edge, the respective bounds $10/3+4D/3,\ 3+2D,\ 10/3+8D/3$ follow by counting the incidences in the uncovered four-sets.
+
+Each bound is at least $P$ by substitution, using $z\ge q_+$ for the four-edge star.
+
+For $m=6$, if $g=6$ the equality cases in Section 10 give either $\gamma=10/3$, or $\gamma=3$ and $\Gamma\ge1$. In the latter case the complementary triples cover the pairs and every incidence is 3, so the number of triples containing both roots equals the number containing neither. Thus we can use $6+10D/3$ or $6+3D+D^2/4$, respectively.
+
+Suppose $g\ge19/3$. The following checks cover the incidences in multiples of $1/3$.
+* For $\gamma\ge3$ use $19/3+3D$. For $\gamma=8/3$, $R\ge D^2/4$. Indeed if $\Gamma<1$, (39) with $j=0$ and $l=0,1$ gives $\Delta\ge2/3$ or $\Delta\ge1$, respectively. When $l=0$, the stronger $\Delta\ge1$ also holds: $e_o\le2$ and $e_u\ge6-e_o\ge4$. Thus $19/3+8D/3+D^2/4$ suffices. For $\gamma=7/3$, $e_o=1,f_o=2$, so $e\ge6$ by (30) and we have $22/3+7D/3$.
+* For $\gamma\le2$ we have $R\ge D^2/2+z(4-2\gamma)$. If $g+\gamma\ge9$, this gives at least $9+2q+D^2/2$ on both intervals, since $z\ge q_+$. The remaining possibility is $g+\gamma=26/3$ by (40). It requires $f_o=0$, and by the six-label proof of (32) the two link edges are disjoint. The four triples spanning no link edge are selected, and the union of the two edges is uncovered. The other root is either the isolated link vertex, with $\Delta=2,\Gamma=0$, or an endpoint, with $\Delta=5/3,\Gamma=1$. In both cases the bracket in (38) is at least $1/4$ since $d\le7/8$. Hence
+
+```math
+\Phi\ge26/3+2q+D^2/2+(D-7/8)_+/4.
+```
+
+For clarity, the last expression has slope at most $3.25$ through $D=1$ and at least $3.25$ thereafter. The target slopes are $3.286,2.86$, and the bound at $D=1$ is $26/3+1/2+1/32>9.193$. For the other bounds above compare at the endpoints and at a quadratic minimum if interior. The close comparison is $6+3D+D^2/4-P$ on the first interval, minimized at $D=0.572$ with value greater than $0.011$.
+
+### Proof of (36), seven to ten labels
+
+We give the numerical comparisons in terms of $q$. All the target slopes and endpoint values are specified by the table after (39).
+
+**Seven labels.** For $\gamma\le7/2$, (38)–(40) give
+
+```math
+\Phi\ge47/3+(7/2)q+D^2/2.
+```
+
+For $q\ge0$ this uses $z(7-2\gamma)\ge q(7-2\gamma)$. The bound exceeds $B_*$ at $q=0$, with slope $4.5$ there between the target slopes $4.898,4.442$.
+
+For $\gamma=11/3$, $f_o\ge1$, so $g+\gamma\ge16$ by (40) and the saving from eliminating $f_o$. Also $R\ge D^2/2$. For $j\ge2$ this is immediate, and for $j=0$ use $\Delta\ge10-2\gamma>2$. For $j=1$, $l\ge1$ gives $\Delta\ge1$ by (39), and $l=0$ gives $e_u\ge8-e_o\ge5$, again sufficient. Thus $\Phi\ge16+(11/3)q+D^2/2$.
+
+For $\gamma=4$ we can use $38/3+4D$ when $g\ge38/3$. Otherwise $g\le37/3$, and $(e_o,f_o)=(4,0)$, since $(2,3)$ or $(0,6)$ would give $g\ge13$ by (30). Again $R\ge D^2/2$ except possibly for $j=1,\ e_u=4$, by (39). In this exception the six pairs outside the roots and their common completing vertex $x$ must be completed exactly once by a root, using all six noncommon root triples. For each of those six pairs $ab$, the triple $xab$ must be selected unless it gives an uncovered four-set through $u$. In particular $e\ge7+6-f_u$, so $g\ge13-f_u/3$ and $f_u\ge2$. This gives $\Delta\ge4/3$, proving $R\ge D^2/2$ also here. Thus we may use $35/3+4D+D^2/2$. Its excess over $P$ on the first interval is $47/3+1/2-16.063+0.102q+q^2/2>0$.
+
+For $\gamma=13/3$, either $\Gamma\ge2/3$ or $\Delta\ge10-2\gamma>1$. Hence $35/3+13D/3+D^2/6$ suffices. Larger incidences give $35/3+14D/3$. The stated bounds all dominate (36).
+
+**Eight labels.** For $\gamma\le4$, (38)–(40) and $z\ge(q+1/8)_+$ give
+
+```math
+\Phi\ge74/3+4q+D^2/2+(q+1/8)_+ .
+```
+
+Indeed when $q\ge0$ the term $z(9-2\gamma)$ compensates also for $(4-\gamma)q$. For $4<\gamma\le16/3$ and $f_o>0$, we have $g+\gamma\ge25$. Thus $25+\gamma q+D^2/2$ suffices: on the first interval its slope is at most $19/3<6.434$, and on the second its excess is at least $0.281-(6.108-17/3)q+q^2/2>0$.
+
+This leaves $\gamma=5,\ f_o=0$ in this range. If $g\ge20$ the same bound suffices. Otherwise $g=59/3$ by (40). We claim $R\ge D^2/2+dz$.
+* For $j\le1$ the bracket in (38) is at least $11-2\gamma=1$, and for $j\ge3$ it is at least $d$.
+* For $j=2$, $l=0$ and $e_u\ge5$. If $e_u=5$ the six pairs on the four vertices not completing the root pair are again covered exactly once, with no root triple left over except the two common ones. Among the six nonroots, all 16 triples meeting a common completing vertex must be selected or give an uncovered set through $u$. Hence $e\ge8+16-f_u$ and $f_u\ge5$ since $e\le19$. Thus whether $e_u=5$ or $e_u\ge6$, we have $\Delta\ge1$, as required.
+
+Since $dz\ge(7/8)(D-7/8)_+$, this gives
+
+```math
+\Phi\ge74/3+5q+D^2/2+(7/8)(q+1/8)_+ .
+```
+
+At $q=-1/8$ the right side is greater than $24.424$, while $P<24.415$. Its slope before this point is at most $5.875$ and thereafter at least $6.75$, proving the comparison.
+
+For $\gamma=17/3$, $R\ge D^2/4$, since either $j\ge1$ or $\Delta\ge15-2\gamma>1$. Thus $58/3+17D/3+D^2/4$ suffices. For $\gamma\ge6$, $58/3+6D$ suffices.
+
+**Nine labels.** Here $g\ge89/3$. If $\gamma>8$, use $89/3+8D$. Otherwise $R\ge D^2/2$. For $q\le0$, interpolating the bounds on $g$ and $g+\gamma$ gives
+$\Phi\ge110/3+7q+D^2/2$. For $q\ge0$ the same bound with $6q$ replacing $7q$ holds when $\gamma\ge6$. Its excess is $110/3+1/2-36.895-0.72q+q^2/2>0$. When $\gamma<6$ we have $h\le5$ and $g+\gamma\ge38$ by the proof of (40). Then $z(11-2\gamma)_+$ allows us to use $38+(11/2)q+D^2/2$ for $q\ge0$, which is more than enough.
+
+**Ten labels.** If $\gamma>11$ use $128/3+11D$. Otherwise $R\ge D^2/2$. For $q\le0$ we have $g+D\gamma\ge43+8D$ by (40) when $g\ge43$. When $g=128/3$, necessarily $\gamma\ge26/3$. Indeed $h\le7$ would imply $g+\gamma\ge53$, and $h=8,\ f_o=0$ forces $g\ge43$. Thus $g+D\gamma\ge43+8D$ also here, since $D\ge1/2$. The resulting bound $43+8D+D^2/2$ starts at $47.125>A$ with slope at least $8.5>8.438$. For $q\ge0,\ \gamma\ge8$ it still holds, and its excess is $0.175-0.14q+q^2/2>0$. For $q\ge0,\ \gamma<8$, use $53+(13/2)q+D^2/2$ as for nine labels.
+
+### Proof of (36), eleven or more labels
+
+We now use only $g+D\gamma$ and can eliminate the four-sets through $o$ for all $D$ considered. In the resulting template the link count of Section 11 and $e+f\ge N_m$ give
+
+```math
+e\ge H_m(h):=\binom{m-1}3-(m-4)h+
+ \left\lceil\frac23\min_{\sum t_i=2h}\sum_{i=1}^{m-1}\binom{t_i}2\right\rceil,
+ \qquad
+ g\ge\max\{H_m(h),(H_m(h)+2N_m)/3\}.                 \tag{41}
+```
+
+The minimum uses nonnegative integers differing by at most one, by an exchange of one unit. For $m=11,12,13$, use the following comparisons:
+* At $m=11$, $A=64.5,\ B_*<69,\ J<10.3$. If $h\ge11$ use $g\ge59$. For $h=10$, $H_m=57$ and $N_m=61$, giving $g\ge59+2/3$. For $h=9$, $H_m=63$, and for $h\le8$ the bound $H_m(h)+Dh$ is minimized at 8 and gives at least $68+8D$.
+* At $m=12$, $A<85.6,\ B_*<90,\ J<11$. For $h\ge14$ use $g\ge236/3$. For $h=13,12$ the bounds on $H_m$ are $74,79$, giving $g\ge79+1/3,81$, respectively, with $N_m=82$. For $h\le11$, $H_m(h)+Dh\ge85+11D$.
+* At $m=13$, $A<111,\ B_*<114,\ J<11$. For $h\ge14$ use $g\ge104$. For $h\le13$, $H_m(h)+Dh\ge114+13D$.
+
+The monotonicities used here follow directly from (41): each increment of $h$ adds two units in the balanced vector, increasing the rounded correction by at most 4 throughout the indicated ranges. The affine comparisons with $P$ can be checked at $D=1/2,1,7/4$.
+
+At $m\ge14$, put $g_*=(11/30)\binom m3$ as in Section 10. By (30),
+
+```math
+g+D\gamma\ge g_*+D\frac{\binom{m-1}3-g_*}{m-4}
+```
+
+since $D<m-4$. At $D=1/2$ the excess over $A$ is
+
+```math
+\left(\tfrac{13}{3600}+0.001\right)r^3
+ +\left(\tfrac1{225}-0.0275\right)r^2
+ +\left(\tfrac1{120}-0.065\right)r
+ +\tfrac{37}{60}-0.05-\frac7{30(r+2)}>0
+```
+
+for $r\ge8$. The slope in $D$ of the lower bound is greater than 15, by expansion about $m=14$. For $w\ge9$, $J<11$ and $B_*-A<2$: both cubics are decreasing there, as seen by differentiation. This proves (36) for all $m$, and thus excludes two heavy labels. $\square$
+
+## 13. Three heavy labels
+
+Write the heavy masses as
+
+```math
+H_1=2-a,\quad H_2=2-b,\quad H_3=2-c,\qquad 1/8<a\le b\le c\le1 .
+```
+
+Put $a_1=a,a_2=b,a_3=c$, $\beta_i=\min(1,2H_i/3)$, and $L=a+b+c$, the sum of light masses. By Section 10, $L<5/2$ and the heavy triple is absent. We continue to work at the least counterexample with ties broken by maximizing $|B|$. In subscripts $1,2,3$ denote heavy labels. A light label $s$ has mass $y_s$.
+
+### The classes of light labels
+
+Let $s$ be in class $i\in\{1,2,3\}$ when $sjk\in B$ for the other two heavy labels $j,k$. It belongs to at most one class by (26). The remaining light labels form class 0, which has at most one member by Section 10. Write $X,Y,Z$ for the masses of the first three classes, and $v$ for the mass of class 0. If $v>0$, then all $H_i<3/2$, since the class 0 member with the three heavy labels is uncovered.
+
+A pair $s,t$ of light labels has at most one heavy completion $i$, meaning $sti\in B$. Such an $i$ must be one of the two classes of $s,t$. Otherwise $stjk\in U$, so (26) gives
+
+```math
+2>H_i+\tfrac23 H_jH_k
+ \ge 5/3+\tfrac23(3-L)>2 .
+```
+
+If $s,t$ are in the same nonzero class $i$, or in classes $i,0$, the completion $i$ is compulsory. Without it, adjoining $i$ to the pair as a triple covers the two uncovered four-sets with fourth labels $j,k$, contrary to (18). When $s,t$ are in distinct nonzero classes $i,j$ and have no heavy completion, $stij$ is the unique uncovered four-set with them and two heavy labels.
+
+For three light labels and any heavy label $k$ which completes none of their pairs, either the triple is selected or its union with $k$ is uncovered. If at least two heavy labels are missing in this way, the triple is compulsory by (18). In particular a triple using only classes $i,0$ is compulsory.
+
+Say a class is split when it contains at least two labels. For $s,t$ in a split class $i$, writing $X_1=X,X_2=Y,X_3=Z$, we obtain from (26)
+
+```math
+a_i>X_i-y_s-y_t+v+\beta_kX_j+\beta_jX_k.              \tag{42}
+```
+
+Indeed a third light label from class $j$ gives a selected triple or an uncovered set with $k$, and the terms for classes $i,0$ follow from the compulsory triples. No two classes $i,j$ can be split: summing (42) gives $a_i+a_j>\beta_k L$, since $\beta_i+\beta_j\ge4/3$. This contradicts $(1-\beta_k)L\le a_k$, which follows from $1-\beta_k\le a_k/3$.
+
+### Summing the three heavy derivatives
+
+Set $A_0=ab+ac+bc$, and define
+
+```math
+a_0=\frac{4-L+abc}{3}.
+```
+
+We claim
+
+```math
+3G\ge36-2A_0+2(aX+bY+cZ+a_0v).                        \tag{43}
+```
+
+Let $\lambda$ be the common partial derivative in the scaled units and $Q$ the total four-set cost. By homogeneity,
+
+```math
+3G=6\lambda+\sum_s v_s^2-Q,\qquad
+ 6\lambda=2\sum_{i=1}^3\partial_{H_i}G ,
+```
+
+where the square sum uses all labels. We count the right side using the number of light factors in each term.
+
+* The heavy squares give $36-8L+a^2+b^2+c^2$.
+* Each unit of mass in class $i\ne0$ contributes $2(H_j+H_k)=2(4-L+a_i)$. In class 0 it contributes
+
+```math
+\tfrac43\sum_{i<j}H_iH_j-\tfrac23 H_1H_2H_3=2(4-L+a_0).
+```
+
+* A light pair contributes twice its mass product if it has a heavy completion. With no such completion, in classes $i,j$, the coefficient is
+
+```math
+\tfrac43(H_i+H_j)-\tfrac23 H_iH_j=2+\tfrac23(1-a_i a_j)\ge2.
+```
+
+Together with the light squares these terms give at least $L^2$.
+* An uncovered set with three light labels and heavy label $i$ contributes $2a_i/3$ times the product of the three light masses. This pays for all the negative terms from uncovered sets with four light labels, as verified next.
+
+With at most one split class, an uncovered all-light four-set must have class pattern $i,i,j,k$ or $i,j,k,0$, where $i,j,k$ are distinct. All other patterns contain a compulsory triple. In the first pattern let $s,t$ be the two labels from class $i$, and in the second take one label from class $i$ and the class 0 member for $s,t$, choosing $i$ to be the split class if there is one, and $i=1$ if there is none. Write $u,w$ for the remaining two labels, in classes $j,k$. Then $stuk,stwj\in U$. Indeed their light triples are absent and the indicated heavy labels complete no pair. These two sets have different heavy labels and are never reused: their light triples identify the repeated or class 0 pair and the other light class, and the missing light class is a singleton. As $j,k$ occur in uncovered sets, $a_j,a_k>1/2$. Thus
+
+```math
+a_k y_u+a_j y_w\ge y_u y_w,
+```
+
+paying the required coefficient $2/3$. Adding all contributions proves (43).
+
+### Only the first class can split
+
+Since $G<11.68$, (43) forces
+
+```math
+A_0-aX-bY-cZ-a_0v>0.48.                               \tag{44}
+```
+
+First, $a<0.63$. In fact if $a\ge0.63$, then
+
+```math
+A_0-aL=bc-a^2\le(2.5-a)^2/4-a^2<0.48.
+```
+
+Also $bc\ge a(b+c-a)$ since $b,c\ge a$, whence
+
+```math
+3a_0\ge1.5+a^2(2.5-2a).
+```
+
+Here we used $L\le2.5$ and $a^2\le1$. The last expression increases up to $a=5/6$, giving $a_0>0.65$ on the range in question. Hence $A_0-a_0 L\le L^2/3-0.65L<0.48$ as well, contradicting (44).
+
+If $v>0$ then $1/2<a<0.63$, and
+
+```math
+a_0-a\ge (1-\beta_1)(b-a).
+```
+
+Indeed $3(a_0-a)\ge1.5+a^2(2.5-2a)-3a>0.10$, using the right endpoint of this decreasing function. Meanwhile $(2a-1)(b-a)\le(2a-1)(2.5-3a)/2<0.08$, using the right endpoint of an increasing function here. It follows, also when $v=0$, that
+
+```math
+bc-a^2>0.48,\qquad
+ (b-a)(L-X-\beta_1 v)<bc-a^2-0.48 .
+```
+
+In particular $b>a$, since $a(c-a)\le1/4$. Together with (26) on the heavy pair $2,3$ we have
+
+```math
+2>X+\beta_1v>
+ \frac{b^2-ac+0.48}{b-a}\ge
+ 2a+2\sqrt{a^2-a+0.48}.                                \tag{45}
+```
+
+The last step uses $c\le1$ and the arithmetic-geometric mean inequality. Squaring gives $a<0.52$.
+
+If $a\le1/2$, then $v=0$ and $X>1$ by (45). If $a>1/2$, then $a_0-a>0.10$ by $3a_0>1.5+a(0.48+a^2)$ and $a<0.52$. Since $b-a\le1/2$, we may replace $\beta_1$ by $0.8$ in the lower bound of (45). Thus $X+0.8v>1.959$, so again $X>1$. The first class is therefore split. If it had at least three labels, its two smallest would have sum at most $2X/3$, and (42) would imply $a>X/3+v$. This contradicts (45), whose last expression exceeds $3a$ since $2\sqrt{a^2-a+0.48}>0.959>a$.
+
+Hence the first class consists of two labels, of masses $s,t$ with $s+t=X$. Both remaining nonzero classes have at most one label each. In particular, with
+
+```math
+R=X+v,\qquad T=Y+Z=L-R,
+```
+
+(42) and (45) give
+
+```math
+a>v+\beta_3 Y+\beta_2 Z,\qquad
+ T<3a/2,\qquad 2a+2\sqrt{a^2-a+0.48}<R<2.01 .        \tag{46}
+```
+
+For the last upper bound use $R<2+(1-\beta_1)v$, with $v<a<0.52$ and $1-\beta_1<0.04/3$.
+
+### A direct cost bound
+
+Group class 0 with class 1 for this estimate. The possible loss in the terms with one or two light factors is at most
+
+```math
+E=(1-\beta_1)\big[H_2H_3 v+ R(H_2Y+H_3 Z)\big].
+```
+
+In detail, the class 0 cost with one light factor is $(2H_1/3)H_2H_3v$ when present. A pair between the group of mass $R$ and class 2 costs at least $\beta_1 H_2$ per mass product, by the alternatives for its completion. Similarly use $\beta_1 H_3$ for class 3. Between classes 2 and 3 the coefficient is at least $2/3$.
+
+Within the group of mass $R$, the light squares and the three possible pairs cost $R^2-a(st+Xv)$. The light triple of these three labels is compulsory when $v>0$, contributing $stv$. For any pair from this group with a third label from class 2 the cost is at least $\beta_3$ times their product, by the absence of completion 3 on all three pairs. Use $\beta_2$ for class 3. Set $k=a-\beta_3Y-\beta_2Z>v$. Then
+
+```math
+-k(st+Xv)+stv\ge-kR^2/4.
+```
+
+Indeed the left side is minimized for $st=X^2/4$, when the difference from the right side is $v[X(X-2k)+kv]/4\ge0$. Here $X>2a$ follows for $v=0$ from (45), and for $v>0$ from $X+0.8v>1.959,\ v<a<0.52$.
+
+Collect these terms and drop all other nonnegative costs:
+
+```math
+\begin{aligned}
+ G+E\ \ge{}&\sum_i H_i^2+H_2H_3R+H_1H_3Y+H_1H_2Z
+ +R^2+Y^2+Z^2+H_2RY+H_3RZ+\tfrac23YZ-kR^2/4\\
+ ={}&12+2a^2-bc(2-L)-aR^2/4-\tfrac43YZ\\
+ &\quad +Y\left[(b-a)(2-c)-bR+\beta_3R^2/4\right]
+        +Z\left[(c-a)(2-b)-cR+\beta_2R^2/4\right].
+ \end{aligned}                                        \tag{47}
+```
+
+The sum in the first line runs over the three heavy labels. We use
+
+```math
+\beta_i R^2/4-aH_i\ \ge\ R^2/6-a\qquad(i=2,3).
+```
+
+Indeed $R>2a+0.959$ implies $R^2/6>a$ by a quadratic with negative discriminant, proving the bound for $H_i\le3/2$. Otherwise $b<1/2$, hence $a^2<0.02$ by $bc-a^2>0.48$. Thus $a<0.15$ and $R>1.4$ by (46). The latter follows since $2a+2\sqrt{a^2-a+0.48}$ increases with $a$ and $a>1/8$. Consequently $R^2/12>a(H_i-1)$.
+
+If $T>0$, distribute $-bc(2-L)$ in (47) in proportions $Y/T,Z/T$. For the part with coefficient $Y/T$, use
+
+```math
+\begin{aligned}
+ &-bc(2-L)+T[(b-a)(2-c)-bR+\beta_3R^2/4]\\
+ &\qquad=-(2-R)b(c-T)+T(\beta_3R^2/4-aH_3),\\
+ &\hspace{33mm} b(c-T)=b(R-a-b)\le(R-a)^2/4.
+ \end{aligned}
+```
+
+The other part uses the same identity with $b,c$ exchanged. When $R>2$, both $b(c-T)$ and $c(b-T)$ are positive since $R>a+b,a+c$. Using $YZ\le T^2/4$ yields, also directly for $T=0$,
+
+```math
+\begin{aligned}
+ G&\ge K(a,R)+T(R^2/6-a-T/3)-E,\\
+ K(a,R)&=12+2a^2-aR^2/4-(2-R)_+(R-a)^2/4.              \tag{48}
+ \end{aligned}
+```
+
+We finish with three elementary comparisons.
+
+1. For $1/8<a\le1/4$, $E=0,\ R<2$ and $R>2a+1.08$ by (46). Thus $R^2>9a$, so the term multiplied by $T$ is nonnegative. Minimizing the quadratic in $a$ over all reals gives
+
+```math
+K(a,R)\ge 12-\frac{R^2(64-40R+5R^2)}{16(6+R)}
+ \ge 12-\frac8{27}>11.68.
+```
+
+For the second comparison the difference after clearing $432(6+R)$ is $(3R-4)^2(-15R^2+80R+48)$.
+2. For $1/4\le a\le1/2$, $E=0,\ 1.4<R<2$. The derivative of $K$ in $a$ is nonnegative at $a=1/4$, since there it equals $0.75+1.125R-0.75R^2$. Hence $K(a,R)\ge K(1/4,R)>11.78$. To check the last bound, at $R=1.6$ the value is $11.78275$ and the derivative is $-0.014375$. The second derivative $1.5R-1.375$ exceeds $0.7$ throughout this range. Also, for all $a\in[1/4,0.52]$,
+
+```math
+R^2/6-a-T/3>(2a+0.959)^2/6-1.5a>-0.115
+```
+
+by evaluating the decreasing quadratic at $0.52$. As $T<0.75$ here, (48) gives $G>11.78-0.115\cdot0.75>11.68$.
+3. Finally, for $1/2<a<0.52$, $1.95<R<2.01,\ T<0.55$, so
+
+```math
+\begin{aligned}
+ K(a,R)&\ge12.5-0.52(2.01)^2/4-0.05(1.51)^2/4>11.94,\\
+ E&\le(0.04/3)\big[2.25\cdot0.52+2.01\cdot1.5\cdot0.55\big]<0.04 .
+ \end{aligned}
+```
+
+Using the same $-0.115$ bound in (48) again gives $G>11.68$.
+
+This contradicts (44) in every case and excludes three heavy labels. Together with Sections 2, 3 and 5–12 this proves $F\ge C$ for every finite system, so by Section 1
+
+```math
+\boxed{\displaystyle c_4=7\left(\frac{\sqrt7-2}{3}\right)^2.}
+```
+
+In particular the minimum Lubell weight with rank at most four is $c_4+O(1/n)$, with the explicit errors of Theorem 3 in [rank.md](rank.md). $\square$

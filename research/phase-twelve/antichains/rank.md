@@ -66,7 +66,7 @@ Conversely assign to each point an independent uniform **nonzero** vector of $\m
 
 Now $2^K/(K+1)\le B_K\le2^K$, giving the limit. $\square$
 
-By the usual central binomial estimate the multiplicative gap in (9) is $O(\sqrt K)$. For comparison, choosing each $\lfloor K/2\rfloor$-set independently with probability $p=\ln(B_K)/B_K$ and adding the uncovered $K$-sets costs $p+(1-p)^{B_K}\le(1+\ln B_K)/B_K$, a gap of order $K$. Further bounds specific to rank four are in [rank4.md](rank4.md).
+By the usual central binomial estimate the multiplicative gap in (9) is $O(\sqrt K)$. For comparison, choosing each $\lfloor K/2\rfloor$-set independently with probability $p=\ln(B_K)/B_K$ and adding the uncovered $K$-sets costs $p+(1-p)^{B_K}\le(1+\ln B_K)/B_K$, a gap of order $K$. [Theorem 9](rank4.md) determines $c_4=7((\sqrt7-2)/3)^2$ exactly.
 
 ## 2. Several independent binary span tests
 
