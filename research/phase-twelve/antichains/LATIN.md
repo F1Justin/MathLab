@@ -233,7 +233,7 @@ In particular these last steps only use the numerical margins, stationarity and 
 
 ## 6. The finite asymptotics
 
-Give every vertex of a minimal cover on $n$ points mass $1/n$ and let $L$ be its Lubell weight. Then $S_2=(1-w)/n+(1-1/n)L_2$, where $L_j$ is its weight in layer $j$. Also $S_j=(n)_j L_j/n^j$ for $j=3,4$, using falling factorials. In particular, uniformly over such covers,
+Give every vertex of a cover whose members are pairwise incomparable on $n$ points mass $1/n$ and let $L$ be its Lubell weight. Then $S_2=(1-w)/n+(1-1/n)L_2$, where $L_j$ is its weight in layer $j$. Also $S_j=(n)_j L_j/n^j$ for $j=3,4$, using falling factorials. In particular, uniformly over such covers,
 
 ```math
 L=F+\frac{-(1-w)+S_2+3S_3+6S_4}{n}+O(n^{-2}).                         \tag{10}
