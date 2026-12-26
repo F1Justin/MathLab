@@ -257,3 +257,282 @@ For odd $H$ at $\alpha_0=1$ interpret the quotient by using the two divided expr
 Set $\delta=\exp(-r/(3m))$. At $p=(k\pm\delta)/m,\ 1\le k<m$, the two sine values in (M16) have opposite signs and magnitude at least $2\delta$ since $\delta\le1/2$. This places a root in each of the indicated disjoint intervals. Together with $p=0,1$ they exhaust the degree bound $d$. All roots are therefore simple. Removing the factor $p^d$ in (M2) gives degree $d-1$ in $t$, with the endpoint $p=1$ giving the simple zero at $t=0$. This proves (M1).
 
 For the edge $\mu\to\mu+e_i$, apply the individual-root argument with length $r+1$ and size $d+1$ as well. Enlarging $C$ by an absolute factor in the joint assertion ensures both individual bounds and $\delta<1/(4(m+1))$ for the parent and child. Consecutive fractions $k/(m+1), k/m, (k+1)/(m+1)$ have successive gaps at least $1/(m(m+1))$ for $1\le k<m$. The retained intervals therefore give strict interlacing. For $m=1$ use (M4) and the child argument. Inversion (M5) handles $|1+b|>1$, completing Theorem M. $\square$
+
+## 6. The first correction and root motion
+
+Here and in this section reduce $1+b$ to $\alpha\in[-1,1]$ by (M5). Write $f=\#\{i:\mu_i=1\}$, $q=(m-1)/m$ and $x_k=k/m$.
+
+**Theorem N.** There is an absolute $C$ such that for $d\ge5,\ r\ge C d\log(2d)$, with all other quantifiers as in Theorem M, put
+
+```math
+\mathcal D_k(\alpha)=
+   \frac{m-1+f}{\pi m}\frac{m+\alpha}{m-1+2\alpha}\,
+      (1-2x_k)\sin(\pi x_k)\frac{B_{m-1}(x_k)}{B_m(x_k)} .
+```
+
+For all noncentral $k$, writing $p_k(H)$ for the root at $g=H/2$,
+
+```math
+\begin{aligned}
+ p_k(H)-x_k&=-q^r\mathcal D_k(\alpha)
+                         \left(1+O\left(\frac1{mH}\right)\right),\\
+ p_k(H+1)-p_k(H)&=\frac{q^r}{m}\mathcal D_k(\alpha)
+                         \left(1+O\left(\frac1H\right)\right).
+ \end{aligned}                                                      \tag{N1}
+```
+
+The constants are absolute and the errors relative. Thus at fixed $b$ every noncentral root moves strictly toward its limit at each half-unit increase in genus. When $m$ is even the central root stays at $1/2$. This theorem allows $b$ to depend on $d,H$ in the error estimates, using the same parameter for the two roots in the second line.
+
+The symmetry $c_{\mu,H}(1-p)=(-1)^d c_{\mu,H}(p)$ follows from (M3). For $d>2,\ a>1$, the two products splitting off a singleton, together with $-C_{a-1,\nu}$, give $(2p-1)C_{a-1,\nu}$. All other products have factors of sizes at least two. For $a=1$ no such terms occur. Use (M4) to start the induction on length. This proves the central assertion in view of (M1).
+
+### 6.1. Exact next column
+
+For $j=m-1$, the exact next residue is
+
+```math
+R_j(\alpha,p)
+        = A_j(p)\,a_m(\alpha)\,(j+f)(1-2p)\,U(\alpha),\qquad
+                      U(\alpha)=\frac{m+\alpha}{j+2\alpha}.         \tag{N2}
+```
+
+We prove the identity for generic parameters. A diagram with the required column has at least $d-1$ boxes. The three possibilities in (M6) are the full column, a column of size $d-1$ accompanied by an isolated singleton, and the shape $(2,1^{d-2})$. Dividing out $A_j a_m(\alpha)$, the first two contribute
+
+```math
+m-jp,\qquad -\frac{f(m+\alpha)}{\alpha}p .
+```
+
+For the latter term one can also multiply the two connected column terms with the additional disconnected multiplier $-1/\alpha$ from (M6).
+
+For $\lambda=(2,1^{d-2})$,
+
+```math
+J_\lambda=(m+\alpha)(d-2)!\,m_\lambda+d!\,e_d .
+```
+
+The first coefficient is the ordinary hook product in the integral normalization, and the squarefree coefficient counts the $d!$ fillings by distinct labels, with no critical box. There are no other shapes of monomials because the first column has length $d-1$. Using $m_\lambda=P_1 e_{d-1}-d e_d$, one gets
+
+```math
+z_\mu[P_\mu]J_\lambda
+       =(-1)^{d-n}(d-2)!\big((m+\alpha)f-\alpha d\big).
+```
+
+The hook products are $(m+\alpha)(d-2)!$ and
+$(j+2\alpha)\alpha^2\prod_{i=1}^{j-1}(i+\alpha)$.
+The extra box has content $-\alpha$. The third contribution is therefore
+
+```math
+\frac{((m+\alpha)f-\alpha d)(jp+\alpha)}
+                                      {\alpha(j+2\alpha)} .
+```
+
+Summing the three expressions gives (N2). At $\alpha=1$ the rational factor $U$ is 1, as in the one-parameter residue formula of [HIGH-GENUS.md](https://github.com/F1Justin/MathLab/blob/23f29a45ca23a8a3fda24fb6876060787134b6c5/research/phase-twelve/hurwitz/HIGH-GENUS.md).
+
+### 6.2. Separating the two second terms
+
+Take the same parameter disk and leading expression $L_H$ as in (M13). Use the following local second coefficient:
+
+```math
+Y_H(\alpha)=a_m(\alpha)U(\alpha)
+      +{\bf1}_{|\alpha_0|\ge9/10}(-\alpha)^H a_m(1/\alpha)U(1/\alpha).
+                                                                    \tag{N3}
+```
+
+For $m\ge4$, $j=m-1\ge3$ ensures that $U(\alpha)$ has no pole on these disks and that $U(1/\alpha)$ has none on the disks where it is used. The two terms have opposite residues at $-1$, as $U(1/\alpha)=U(\alpha)$ there. At $+1$ they cancel for odd $H$. Thus $Y_H/(1-\alpha)^\epsilon$ is holomorphic on the selected disk.
+
+The estimate (M14), after subtracting also the $j=m-1$ contributions, becomes
+
+```math
+\begin{aligned}
+ &\left|\frac{m^{-r}c_{\mu,H}
+          -A_m L_H-q^r A_j(j+f)(1-2p)Y_H}
+                {(1-\alpha)^\epsilon}\right|\\
+ &\hspace{8mm}\le \frac{B_m(p)}{d!}q^r
+ \left(D^{Kd}(0.73/q)^r+D^{K}(0.91)^H
+      +\sum_{2\le h<m/3}D^{Kh}
+                           \left(\frac{m-h}{m-1}\right)^r\right).
+ \end{aligned}                                                      \tag{N4}
+```
+
+Indeed the second column is always crossed since $q\ge3/4$. The second row contribution, if not crossed but retained, is bounded by $D^{O(d)}(0.73)^r$ before extracting $q^r$, using $q|\alpha|\le0.73$ and $r-H\le2d$. If crossed but omitted in (N3), it is estimated using (M11) at the reciprocal parameter and $|\alpha|^H\le0.91^H$. The earlier contour bounds cover all other terms. These estimates hold first on the circle of (M8) and then at $\alpha_0$ by holomorphy. Since $0.73/q\le 0.73/0.75<1$ and $(m-h)/(m-1)\le \exp(-(h-1)/(m-1))$, increasing $C$ makes the parentheses $O(D^{-12})$ uniformly. The same argument works with any fixed power in place of 12.
+
+At the real center we have, uniformly,
+
+```math
+\frac{Y_H}{L_H}
+                             =U(\alpha_0)+O(1/(mH)).               \tag{N5}
+```
+
+Here and below at a removable value we take the quotient after analytic continuation of the divided expressions. If $|\alpha_0|<2/3$ this is exact. For $2/3\le|\alpha_0|<9/10$, the absolute ratio of the second term of $L_H$ to the first is exponentially small in $H$, by the estimates in (M15) with $H\ge C' \log(2d)$ sufficiently large. In detail it is at most $x^H$ for $x=\alpha_0>0$ and at most $\exp(-(1-x)(H+1-12\log m))$ for $x=-\alpha_0>0$.
+
+For $|\alpha_0|=x\ge9/10$ this ratio is at most $e^{-H(1-x)/2}$. Moreover
+
+```math
+|U(1/\alpha_0)-U(\alpha_0)|=O((1-x)/m)
+```
+
+by the derivative $-(m+1)/(m-1+2\alpha)^2$ on each of the two relevant intervals. For $x<1$, subtract $U(\alpha_0)$ from the quotient in (N5) and bound the magnitude by
+
+```math
+O\left(\frac{1-x}{m(e^{H(1-x)/2}-1)}\right)
+                                      =O(1/(mH)).
+```
+
+Pass to the limits at the two exceptional endpoints. This proves (N5).
+
+### 6.3. Linearization at the grid
+
+On $[0,1]$, $1\le B_{m-1}/B_m\le16/3$. Also
+$\left|\partial_p\log B_i\right|=O(i\log(2i))$. For the latter, the beta expression is $B_i=\Gamma(1+ip)\Gamma(1+i(1-p))/(\pi i\,\Gamma(1+i))$, with $i$ a positive integer. The digamma function is increasing on $[1,\infty)$ by log-convexity of $\Gamma$, and its difference between 1 and $i+1$ is the $i$-th harmonic number. These facts give the stated bound.
+
+At the root $p=p_k(H)$, (M1) and a large enough $C$ give $m|p-x_k|\le D^{-15}$. Use (N4), (M15), (N5), and divide by $B_m(p)$. In the first term the sine equals
+
+```math
+(-1)^m\sin(\pi m p)
+          =(-1)^{m+k}\pi m(p-x_k)(1+O(D^{-20})).
+```
+
+In the second term $(-1)^j\sin(\pi jx_k)=(-1)^{m+k}\sin(\pi x_k)$. For a noncentral index, $\sin(\pi x_k)\ge 2/m,\ |1-2x_k|\ge1/m$. Thus replacing $p$ by $x_k$ in this second term changes its nonzero factors by relative $O(D^{-10})$, by the derivative bound and the grid estimate. Since $U(\alpha_0)$ is bounded above and bounded away from zero uniformly, the additive error from (N4) after division is $O(q^r D^{-12})$, also negligible in relative terms. Solving the two-term equation proves the first line of (N1). Subtract the two estimates at $H,H+1$, keeping $1-q=1/m$, for the second line. The errors are strictly below 1 in magnitude after increasing the absolute threshold. This proves Theorem N. $\square$
+
+## 7. Small sizes at every genus
+
+**Theorem O.** For $2\le d\le5$, the two-parameter polynomials have the simplicity, degree and sign assertions of Theorem M for every $H\ge0$. In these sizes the negative roots for size $d$ strictly interlace those of size $d+1$ whenever $2\le d<5$, even if the two profiles, genera and admissible parameters are chosen independently. At $d=4$ the strict motion conclusion of Theorem N holds for all sufficiently large $H$, uniformly in $b$.
+
+### 7.1. Four elementary series
+
+Use the reduction (M5) and $-1\le\alpha<1$. Put
+
+```math
+x=2p-1,\quad D=p(p-1),\quad u=(1-\alpha)z,\quad v=\alpha z^2,\qquad
+ E_j=1-ju-j^2v=(1-jz)(1+j\alpha z).
+```
+
+Here $D$ is local to §7. Write $F_\mu=z^{-(d+n-2)}C_\mu$; thus $[z^H]F_\mu=c_{\mu,H}$. By (M3),
+
+```math
+F_{1,\nu}=\sum_i \nu_i F_{\nu+e_i}\qquad(\nu\ne\varnothing).
+                                                                    \tag{O1}
+```
+
+So it suffices to find the series for profiles with no singleton. In sizes 2 and 3 they are
+
+```math
+F_2=D/E_1,\qquad F_3=xD/(E_1E_2).
+```
+
+For example the second follows by substituting $F_{2,1}=2F_3$ in (M3). In sizes 4 and 5 put $A=F_4,\ B=F_{2,2},\ J=F_5,\ R=F_{3,2}$, and define
+
+```math
+\begin{aligned}
+     L&=\frac1{(1-u)E_1}, & X&=L/E_2,& Y&=L/E_3,& Z&=L/E_1,\\
+     T&=X/E_4,            & W&=X/E_3,& V&=X/E_1.
+ \end{aligned}
+```
+
+We obtain
+
+```math
+\begin{aligned}
+ A&=\tfrac D4\big((9x^2-1)Y-4x^2 X\big),\\
+ B&=\tfrac {2D}4\big((9x^2-1)(3Y-Z)/2-4x^2(X-Z)\big),\\
+ J&=\tfrac{xD}4\big(4(4x^2-1)T-(9x^2-1)W\big),\\
+ R&=\tfrac{xD}4\big(16(4x^2-1)T-3(9x^2-1)W+(1-x^2)V\big).
+ \end{aligned}                                                       \tag{O2}
+```
+
+For verification, the two systems from (M3), using (O1), are
+
+```math
+\begin{aligned}
+  (1-3u-6v)A-vB&=xF_3+F_2^2,&
+            E_1 B-2(1+3v)A&=2xF_3,\\
+  (1-4u-8v)J-2vR&=xA+2F_2F_3,&
+            E_1 R-3(1+4v)J&=3x A.
+ \end{aligned}                                                       \tag{O3}
+```
+
+For instance the connected cuts in the equation of $B$ use $F_{2,1,1}=6A+B$; those in the equation of $R$ use $F_{3,1,1}=12J+R$. The determinants are $(1-u)E_3$ and $(1-u+v)E_4$, respectively. To solve the first, its numerator for $A$ is $(1-u+v)xF_3+E_1 F_2^2$, and the second row now gives $B$ using $2(1+3v)=3E_1-E_3$. In the second system the numerator for $J$ is $(1-u+5v)x A+2E_1F_2F_3$. Use
+
+```math
+2(1-u+2v)E_3-(1-u+5v)E_2=(1-u+v)E_4 .
+```
+
+The last row gives $R$ via $3(1+4v)=4E_1-E_4$ and $E_2-(1+4v)=E_3-E_1$. This yields (O2).
+
+At a fixed $H$ denote coefficients by the corresponding subscript $H$. Since $[z^h]E_j^{-1}=j^h\sum_{i=0}^h(-\alpha)^i>0$, we have
+
+```math
+0<Z_H\le X_H\le Y_H,\qquad 0<V_H\le W_H\le T_H .
+```
+
+Consequently the two positive-normalization quadratic factors at size 4, viewed as linear polynomials in $x^2$, have root
+
+```math
+x^2=\frac1{9-4s},\qquad
+    s=\frac{X_H}{Y_H}\quad\text{or}\quad
+         \frac{X_H-Z_H}{(3Y_H-Z_H)/2}\ \in[0,1].
+```
+
+Thus $1/9\le x^2\le1/5$. At size 5 there is a central root and the other two interior roots satisfy
+
+```math
+x^2=\frac{4T_H-W_H}{16T_H-9W_H}
+       \quad\text{or}\quad
+         \frac{16T_H-3W_H-V_H}{64T_H-27W_H-V_H}.
+```
+
+Both ratios belong to $[1/4,3/7]$. For the second, the lower inequality reduces to $15W_H\ge3V_H$ and the upper to $80T_H\ge60W_H-4V_H$. All leading coefficients in the linear factors are strictly positive. Hence the same intervals work for the positive combinations in (O1). The disjoint intervals, symmetry and the size-3 central root give all the asserted interlacings and simplicity after removing the endpoints.
+
+### 7.2. Motion at size four
+
+The pole $j=m-1=2$ can now also meet an interior content, at $\alpha=-1$. We use (O2) in place of a simple-pole calculation. By (O1) every profile of size four has $F_\mu=aA+b_0B$ with fixed nonnegative coefficients, at least one positive. The number $s=s_H$ in the root formula is then
+
+```math
+s_H=\frac{(a+2b_0)X_H-2b_0 Z_H}
+                            {(a+3b_0)Y_H-b_0 Z_H}.
+```
+
+It suffices to prove $s_H>0$ and $s_{H+1}<s_H$ uniformly for all large $H$. This implies that the two noncentral roots in $x$ move strictly toward $\pm1/3$ by (M1).
+
+For $-1\le\alpha\le0$, let $\beta=-\alpha,\ A_0=1+\beta$. All the poles in $X,Y,Z$ have reciprocals in $[0,\infty)$, and each series is a product of five factors $(1-cz)^{-1}$. Since the largest reciprocal for $X$ is 2 and that for $Y$ is 3,
+
+```math
+\frac{X_{H+1}}{X_H}\le2\frac{H+5}{H+1},\qquad
+             \frac{Y_{H+1}}{Y_H}\ge3 .
+```
+
+For the first bound sum each monomial $\prod_i c_i^{n_i}$, $\sum n_i=H$, with multiplier $\sum_i(n_i+1)c_i$. This gives exactly $(H+1)X_{H+1}$. The second bound follows by retaining the factor $(1-3z)^{-1}$. Also $Z_H/X_H=o(1)$ uniformly. For $A_0\le3/2$, use $Z_H\le\binom{H+4}4 (3/2)^H,\ X_H\ge2^H$. For $A_0\ge3/2$, use
+
+```math
+Z_H\le A_0^H (1-1/A_0)^{-4}\le81 A_0^H,
+                  \qquad X_H\ge(H+1)A_0^H
+```
+
+by the two factors of $X$ with reciprocals $2,A_0$. Thus $s_H$ is asymptotic to $(a+2b_0)X_H/((a+3b_0)Y_H)$ with uniform relative error $o(1)$. Its consecutive ratio is at most $2/3+o(1)$.
+
+For $0\le\alpha<1$, put $D_k=L/E_k$ for $k=2,3$. The contributions of the poles with reciprocals $k,-k\alpha$ to $[z^H]D_k$ are
+
+```math
+k^H A_k(\alpha)\big(1+(-\alpha)^H r_k(\alpha)\big),\quad
+ A_k(\alpha)=\frac{k^3}{(1+\alpha)(k-1+\alpha)(k-1)(k+\alpha)},\quad
+ r_k(\alpha)=\alpha^3\frac{(k-1+\alpha)(k+\alpha)}
+                        {(1+(k-1)\alpha)(1+k\alpha)} .              \tag{O4}
+```
+
+In this paragraph $A_k$ denotes a scalar amplitude. For $\alpha\ge3/4$ both poles are crossed on moving the coefficient contour to $|z|=4/5$. The remaining integrand and its parameter derivative are bounded uniformly there. When $H$ is odd this remaining integral is zero at $\alpha=1$ since the rational function is even in $z$ and the two displayed terms also sum to zero. The remainder is $O((5/4)^H(1-\alpha)^\epsilon)$. The same bound applies to $Z_H$ by the same contour, with no poles crossed. For $\alpha\le3/4$, cross only the pole with reciprocal $k$, choosing $|z|=1/(0.9k)$. The omitted term in (O4) is $O((0.75 k)^H)$ and the contour costs $O((0.9 k)^H)$. The bound for $Z_H$ still follows on $|z|=4/5$.
+
+Since $0\le r_k(\alpha)\le1$ by $\alpha(j+\alpha)\le1+j\alpha$, and $r_2(1)=r_3(1)=1$ with bounded derivatives, the ratio
+
+```math
+\frac{1+(-\alpha)^H r_2(\alpha)}
+               {1+(-\alpha)^H r_3(\alpha)}=1+O(1/H)
+```
+
+uniformly for $H\ge1$. Indeed $(1-\alpha)\alpha^H/(1-\alpha^H)\le1/H$. In particular (O4) and the remainder bounds give $Z_H/X_H=o(1)$ and
+
+```math
+\frac{X_H}{Y_H}
+                  =\left(\frac23\right)^H\frac{A_2(\alpha)}{A_3(\alpha)}
+                                                     (1+O(1/H)).
+```
+
+The same comparison of $s_H$ with $X_H/Y_H$ proves the required strict decrease. This proves Theorem O. $\square$
