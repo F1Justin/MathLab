@@ -1,0 +1,41 @@
+name = "induced_paths"
+version = "1.0.0"
+defaultTargets = ["CheckEdition"]
+moreLeanArgs = ["-j1", "-DwarningAsError=true"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "CheckEdition"
+roots = [
+  "PathForms",
+  "EdgeProjection",
+  "FiniteCriterion",
+  "Forbidden",
+  "Components",
+  "PairSplit",
+  "PhaseIdentity",
+  "Traversal",
+  "CutBound",
+  "LevelBound",
+  "PhaseCriterion",
+  "Independence",
+  "StableDirection",
+  "Laguerre",
+  "ContinuousFamilies",
+  "Deletion",
+  "AffineTests",
+  "PathDeletion",
+  "HalfPath",
+  "Obstruction",
+  "MainTheorems",
+  "InducedRoute",
+  "ProperOrder",
+  "ProperLines",
+  "DistinctRows",
+  "ProperRealization",
+  "CheckEdition"
+]

@@ -1,0 +1,67 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Fresh output directory. No project files in the dependency search path.
+175ee5b9bb80921c5f1858afc74f26c37cef136300e850609033911614351d41 PathForms.lean
+31c1e82c6e7c4bd964efebe3fb7eae2bea07ee159c819bbf3b6158df42c5f773 EdgeProjection.lean
+ff42ee1d8bf5cded69451d787b872ec355d267b5287820bf4d260ad3ea03f691 FiniteCriterion.lean
+e931e97a3474b750b11eb9b835df75977cb0e5f51e85411a954246884dc5bbe8 Forbidden.lean
+5e35541019d516f19f23d3fb1b8c53212ad34f3fff585bd91539a6671205caa6 Components.lean
+b3dacacf2a6e9870f00c656cac0185689dcac00cce62f459405f652d7e980988 PairSplit.lean
+0df8983e9b3b1dfff8c6310c957740e494ed0d04cb44f36e51e9392b5ef5e877 PhaseIdentity.lean
+b39520af54cd5ce12a0c9b795a0c76e22d5aaa75edd7660b8ac46ace1aeed62b Traversal.lean
+328f2ef39248124d3802ee3362ad8f32fa6eb923d1f7264ec363f597f26b888a CutBound.lean
+1f4ae3f1b39cc9d0cc3dbf32830e5ca7311bff31c165329858d0ed0f538288a3 LevelBound.lean
+d1c82f8ed4e068bc2412f2988113082113f013c992d434c1bef30501c0070700 PhaseCriterion.lean
+e4360c9df1b4b067fc67940415105923a3e8b3316ad86c80726618b9a4522503 Independence.lean
+337e907a4e51ecda6f5406b97915370507b2f76fe882d8482cbaeb2fabf9a97e StableDirection.lean
+138632a76c5d683dc4b2acf0500e9a14cb3182412c039131e0e7e8a65c5e3c14 Laguerre.lean
+bb02b71bfa2e36dde791c26c62db45c85a44b57b1a8180d1126de40a98ff5aa9 ContinuousFamilies.lean
+9cf82dc6e4fe870c141d74deffbd5f3944cdd6aea26b8088c2ee318f0c12771d Deletion.lean
+a25195192cff447180e5a3607c56ab8a1515f4301667f38b1a932b95770274ad AffineTests.lean
+29b148d7adf69358cd581bc821e95d66728995b55265af832aefc92e3237f3c9 PathDeletion.lean
+bd14072383c9297876cbbadbceccf880e48f73bae3358b2462a9567f01a0c29d HalfPath.lean
+d97b8d3a3e3b25028db98267ff710c02d1ea25e1d58feef5e99b2387961ccd0c Obstruction.lean
+8b2c3b5e7846b919c21b794986ec1d079eb1f6ac92aef5c1cd65a886afed3302 MainTheorems.lean
+95bcdd312eaa66583b42dce488da85c307ce5f7ddb2f44d1f0a511d21aa67a80 InducedRoute.lean
+c97878f29cee3f6fc5d4769c7c3c667512d9fa6f71ccb8643e4bbb4a86f867cf ProperOrder.lean
+2228a4d81213d448bcfdb108ca759059fa39895c4d806f4c75df7c3f078ccb5a ProperLines.lean
+0b9b16b08f766514d2b7a9758c5a6edcf7028125970ae556066b2f9d541b8644 DistinctRows.lean
+eea4497f7fc3233ce8ead4402355f0e9527e4ebda9297af0379d693e0560681b ProperRealization.lean
+cb8e59cb3ab3078e09ff9205bf713e63c263b305b8d73e0bf2a0fab14544c939 CheckEdition.lean
+'InducedPaths.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.stableF_iff_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.theorem_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.signed_failure_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.theorem_one_34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.separated_iff_edgeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.phase_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.nonvanish_of_connected_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.phase_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.gap_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.forbidden_iff_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.NoUpperZero.lag_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.negative_lag_perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.LineTests.claw_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.Induced.center_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.path_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.proper_iff_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.GeometryTest.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.stableF_iff_component_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.AdmitsDistinct.proper_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.ProperInterval.two_variables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InducedPaths.proper_interval_iff_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exporting the dependency closure of 22 declarations.
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9","version":"4.36.0"}}}
+e88abd937dfbe7436910e9e939239b9b448859ea4849db60001906b3288cc192 proof.ndjson
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+Verified 27 modules and 22 axiom reports.

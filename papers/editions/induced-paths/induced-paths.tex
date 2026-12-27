@@ -1,0 +1,546 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[left=21.5mm,right=21.5mm,top=21mm,bottom=21mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amsthm,mathtools,booktabs}
+\usepackage{newtxtext,newtxmath,microtype}
+\usepackage{graphicx,enumitem,xurl,needspace,fancyhdr,titlesec,xcolor}
+\definecolor{link}{HTML}{15536A}
+\definecolor{ink}{HTML}{152938}
+\definecolor{muted}{HTML}{4B5A65}
+\usepackage[colorlinks,linkcolor=link,urlcolor=link,citecolor=link,pdfstartview=FitH]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={Induced paths and stable substitutions in independence polynomials},
+ pdfauthor={Chengyi Fang (MathLab, project lead)},pdfsubject={Real stability and signed vertex weights},
+ pdfkeywords={independence polynomial, induced paths, claw-free graph, proper interval graph, real stability}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape\color{muted}Induced paths and stable substitutions}
+\fancyhead[R]{\small\color{muted}MathLab}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\parindent}{1.18em}
+\setlength{\parskip}{0.12em plus 0.05em}
+\setlength{\emergencystretch}{1.6em}
+\setlist{itemsep=.25em,topsep=.30em,leftmargin=1.6em}
+\titleformat{\section}{\color{ink}\bfseries\large}{\thesection}{.65em}{}
+\titleformat{\subsection}{\color{ink}\bfseries}{\thesubsection}{.65em}{}
+\titlespacing*{\section}{0pt}{1.25em plus .18em minus .1em}{.40em}
+\titlespacing*{\subsection}{0pt}{1.25em plus .18em minus .1em}{.40em}
+\clubpenalty=8500
+\widowpenalty=8500
+\displaywidowpenalty=8500
+\raggedbottom
+\theoremstyle{definition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}{Lemma}
+\newcommand{\ipR}{\mathbb R}
+\newcommand{\ipC}{\mathbb C}
+\newcommand{\ipHH}{\mathbb H}
+\newcommand{\ipind}{\mathbf 1}
+\newcommand{\ipbx}{\mathbf x}
+\newcommand{\ipby}{\mathbf y}
+\newcommand{\ipbX}{\mathbf X}
+\newcommand{\ipbb}{\mathbf b}
+\newcommand{\ipbu}{\mathbf u}
+\DeclareMathOperator{\ipImag}{Im}
+
+\begin{document}
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\belowdisplayshortskip}{4pt plus 1pt minus 1pt}
+\thispagestyle{plain}
+\begin{center}
+{\fontsize{20}{23}\selectfont\color{ink}\bfseries Induced paths and stable substitutions\\in independence polynomials\par}
+\vspace{.85em}
+{\large Chengyi Fang\par}
+\vspace{.28em}
+{\small\color{muted} MathLab, project lead \enspace$\cdot$\enspace 27 December 2026\par}
+\end{center}
+
+\begin{abstract}
+We characterize the nonnegative linear substitutions that make a graph's
+independence polynomial real stable under every positive rescaling of the
+vertex weights. The graph must be claw-free. On each induced path, two
+edges whose starting indices have opposite parity must pass a geometric
+test. Unless one edge collapses, the two segments of normalized coefficient
+vectors must be collinear with disjoint relative interiors. We also classify
+the signs giving only real roots under every choice of positive magnitudes
+on a claw-free graph. Pairwise nonproportional forms are possible exactly
+for graphs admitting a proper interval ordering. A phase-weighted expansion over pairs of independent
+sets proves sufficiency. For necessity, a local perturbation on a forbidden
+path violates the Laguerre inequality.
+\end{abstract}
+
+\section{The two classifications}
+
+For a finite simple graph $G=(V,E)$ write
+\[
+ I_G(\ipbu)=\sum_{S\text{ independent}}\prod_{v\in S}u_v,
+ \qquad \alpha=\max_{S\text{ independent}} |S|.
+\]
+A real polynomial is \emph{stable} if it is nonzero when all its arguments lie
+in $\ipHH=\{z\in\ipC:\ipImag z>0\}$. At each vertex fix a nonzero linear form
+$L_v(\ipbX)=\sum_{i=1}^q a_{vi}X_i$ with $a_{vi}\ge0$. For
+$\ipbb\in\ipR_{>0}^{V}$ set
+\begin{equation}\label{eq:hom}
+ F_{\ipbb}(z,\ipbX)=\sum_{S\text{ independent}}
+       z^{\alpha-|S|}\prod_{v\in S} b_v L_v(\ipbX),
+ \qquad p_v=\frac{(a_{vi})_{i=1}^q}{\sum_{i=1}^q a_{vi}} .
+\end{equation}
+An induced path $v_0,\dots,v_n$ consists of distinct vertices whose only
+edges are the consecutive pairs. Edge $i$ joins $v_i$ to $v_{i+1}$.
+A sign assignment has the \emph{path property} if on each induced path
+all sign changes occur on edges of one parity. Zero or one change is
+allowed. A graph is claw-free if no vertex has three mutually
+nonadjacent neighbours.
+
+\begin{theorem}\label{thm:main}
+The following conditions are equivalent.
+\begin{enumerate}[label={\normalfont(\arabic*)}]
+\item $F_{\ipbb}$ is stable for every $\ipbb>0$.
+\item $I_G((b_v L_v(\ipbX))_{v\in V})$ is stable for every $\ipbb>0$.
+\item $G$ is claw-free, and the signs of $L_v(\ipbx)$ have the path property
+for every real $\ipbx$ with $L_v(\ipbx)\ne0$ for all $v$.
+\item $G$ is claw-free, and the following finite test holds on every induced
+path. For edges $i,j$ of opposite parity consider the segments
+$[p_{v_i},p_{v_{i+1}}]$ and $[p_{v_j},p_{v_{j+1}}]$.
+Either at least one segment is a point, or the two segments lie on one
+line and have disjoint relative interiors.
+\end{enumerate}
+\end{theorem}
+
+For $L_v=X+t_vY$ with $t_v\ge0$, condition (4) simply tests whether the
+open intervals between the corresponding labels are disjoint. Indeed
+$t\mapsto t/(1+t)$ is increasing. If all labels are distinct, the middle
+label on every induced three-vertex path must lie strictly between its
+neighbours. This forces strict monotonicity along every induced path,
+which in turn suffices for the interval test.
+
+\begin{theorem}\label{thm:sign}
+Let $G$ be claw-free and fix $s_v\in\{-1,1\}$. Then
+\[
+ \bigl[\text{for every }\ipbb>0,\quad
+    I_G((b_vs_vt)_{v\in V})\text{ has only real zeros}\bigr]
+ \quad\Longleftrightarrow\quad
+ \bigl[s\text{ has the path property}\bigr].
+\]
+Failure is witnessed on an induced path of order $2m+3$, $m\ge0$, with
+equal signs at the endpoints and the opposite sign everywhere inside.
+\end{theorem}
+
+The universal quantifier matters. On the path of order three the weights
+$(1,-1,1)$ give $1+t+t^2$, while $(1,-5,1)$ give $1-3t+t^2$.
+
+\paragraph{Relation to previous results.}
+Chudnovsky and Seymour proved real-rootedness for unweighted claw-free
+graphs \cite[Theorem 1.1]{CS}. Engstr\"om extended this to nonnegative
+vertex weights \cite[Theorem 2.5]{E}. Lass gave a proof by Mehler
+formulae \cite{L}. Leake and Ryder \cite[Theorem 3.5 and Corollary 3.6]{LR}
+characterized same-phase stability by claw-freeness. This is the case of
+proportional forms in Theorem~\ref{thm:main}. At the other extreme, with
+one independent coordinate per vertex, their Proposition 3.7 gives
+completeness on each connected component. Our test treats arbitrary
+families of forms between these extremes, including repeated rows and
+dependencies among different rows. Theorem~\ref{thm:sign} allows a
+prescribed mixture of positive and negative weights.
+
+For each fixed $\ipbb>0$, conditions (1) and (2) of
+Theorem~\ref{thm:main} are equivalent by the general homogenization
+theorem of Borcea, Br\"and\'en and Liggett \cite[Theorem 4.5]{BBL}.
+The coefficients are nonnegative and the degree is $\alpha$ since
+every maximum independent set gives a nonzero top-degree term.
+In the coordinate order $(z,\ipbX)$ put $e=(1,0,\ldots,0)$.
+For a stable polynomial, hyperbolicity in direction $e$ follows
+from their condition (4) by taking a limit of strictly positive
+directions, since $F_{\ipbb}(e)=1$. Conversely, their condition (3)
+shows that hyperbolicity in this direction suffices. Thus stability
+can also be tested by real-rootedness in $z$ for all fixed real
+$\ipbx$. The additional question here is which graphs and rows pass
+the test simultaneously for all $\ipbb>0$. We give a direct proof
+of the full equivalence without invoking the homogenization theorem.
+
+The independent-set pairing used below comes from the
+Christoffel--Darboux identities of Bencs \cite{B}. Leake and Ryder
+\cite[Section 6]{LR} also discuss multivariate extensions of those
+identities. Here we mark a selected vertex by its own argument and
+control the signed sum of arguments by cutting them at real levels.
+This gives both polynomials in Theorem~\ref{thm:main} directly.
+
+\section{A phase bound from threshold words}
+
+Write $N[P]$ for $P$ together with all its neighbours. Given complex
+activities $u_v$ and real marks $f_v$, put
+\[
+ w(A)=\prod_{v\in A}u_v,\qquad f(A)=\sum_{v\in A}f_v,\qquad
+ Z=I_G(\ipbu),\qquad D=\sum_{A\text{ independent}} f(A)w(A).
+\]
+For a vertex set $P$, let $\mathcal B(P)$ be the ordered pairs of
+independent sets $(A,B)$ with $A\cup B=P$. We allow a common vertex.
+Write $\Delta_f(A,B)=f(A)-f(B)$.
+
+\begin{lemma}\label{lem:identity}
+For every finite simple graph,
+\begin{equation}\label{eq:identity}
+ 2\ipImag(D\overline Z)=
+ \sum_{\substack{\varnothing\ne P\subseteq V\\G[P]\text{ connected}}}
+ \bigl|I_{G-N[P]}(\ipbu)\bigr|^2
+ \sum_{(A,B)\in\mathcal B(P)}
+ \Delta_f(A,B)\,\ipImag\bigl(w(A)\overline{w(B)}\bigr).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Expand $D\overline Z-Z\overline D$ over ordered pairs $(S,T)$ of
+independent sets and take imaginary parts. Split
+$f(S)-f(T)$ over the connected components of $G[S\cup T]$. For a
+distinguished component $P$, restriction gives a pair in $\mathcal B(P)$.
+The remaining sets $S\setminus P,T\setminus P$ avoid $N[P]$.
+Conversely any two independent sets of $G-N[P]$ can be joined to the
+chosen pair on $P$, and restriction recovers the choices uniquely.
+The sum of the outside products, with conjugation on the second set,
+is the real factor $|I_{G-N[P]}|^2$. A shared vertex is isolated in
+$G[S\cup T]$ and its component has zero mark difference.
+\end{proof}
+
+\begin{lemma}\label{lem:phase}
+Suppose $u_v=r_v e^{i\theta_v}$, $r_v>0$, $-\pi<\theta_v<\pi$.
+If
+\begin{equation}\label{eq:gap}
+  |\Delta_\theta(A,B)|\le\pi
+  \quad\text{whenever }G[P]\text{ is nonempty and connected and }
+        (A,B)\in\mathcal B(P),
+\end{equation}
+then $I_G(\ipbu)\ne0$.
+
+For a claw-free graph, \eqref{eq:gap} holds if
+$-a\le\theta_v\le b$ for some $a,b\ge0$ with $a+b\le\pi$, and on
+every induced path all strict crossings of each real level occur at
+edges of one parity. A strict crossing of $c$ means that the two endpoint
+values lie strictly on opposite sides of $c$.
+\end{lemma}
+
+\begin{proof}
+Take $f_v=\theta_v$ in \eqref{eq:identity}. Each inner summand is
+\[
+ \Delta_\theta(A,B)\sin\bigl(\Delta_\theta(A,B)\bigr)
+               \prod_{v\in A}r_v\prod_{v\in B}r_v\ge0.
+\]
+Induct on the number of vertices, using that \eqref{eq:gap} passes to
+induced subgraphs. If every phase is zero, $Z$ is positive, including on
+the empty graph. Otherwise choose $v$ with $\theta_v\ne0$.
+The summand for $P=A=\{v\}$ and $B=\varnothing$ is positive, and its
+outside factor is positive by induction. Hence $2\ipImag(D\overline Z)>0$.
+
+For the second assertion, a common vertex of a pair in $\mathcal B(P)$
+forces $P$ to be a singleton and the difference to vanish. Otherwise
+$A,B$ are disjoint colour classes of $G[P]$. Every vertex has at most two
+neighbours in $P$, since its neighbours belong to the opposite colour
+class. A longest simple path therefore covers $P$. An internal vertex
+already has two neighbours on the path and an outside neighbour at either
+end would extend the path. The only possible extra edge joins its
+endpoints, in which case $G[P]$ is an even cycle.
+
+List these vertices in path order. In the cycle case both the list
+without the first vertex and the list without the last vertex are induced
+paths. The only two path edges that need not occur together in one of
+these lists are the first and last, and their indices have equal parity.
+Thus all switches of the word $\ipind_{\theta_v>c}$ occur on one parity
+when $c$ differs from every $\theta_v$. The conclusion extends to every
+$c$ by moving it slightly upward. The word $\ipind_{\theta_v<c}$ is
+handled by moving downward.
+
+In the alternating sum of either binary word, pair consecutive entries
+starting at the non-switch parity. Each pair cancels, and at most two
+endpoints remain. If both remain they have opposite coefficients.
+The absolute value of the alternating sum is therefore at most one.
+Apply this to
+\[
+ \theta_v=\int_0^b\ipind_{\theta_v>c}\,dc
+              -\int_{-a}^0\ipind_{\theta_v<c}\,dc .
+\]
+These are finite sums of interval lengths. The resulting bound on
+$|\Delta_\theta(A,B)|$ is $a+b$.
+\end{proof}
+
+\subsection{Sufficiency in the two theorems}
+
+For Theorem~\ref{thm:sign}, let $t\in\ipHH$ with argument $\gamma$.
+The phases of $b_vs_vt$ lie in $\{\gamma-\pi,\gamma\}$, with all
+nontrivial level crossings given by the prescribed sign changes.
+Use Lemma~\ref{lem:phase} with $a=\pi-\gamma$, $b=\gamma$. Conjugation
+excludes zeros in the lower half-plane.
+
+Suppose now that condition~(3) of Theorem~\ref{thm:main} holds. The assertion about
+strict sign changes remains true at a real vector where some forms
+vanish. Indeed, adding a sufficiently small positive multiple of $\ipind$
+preserves any two specified strict changes and makes all evaluations
+nonzero, because every row sum is positive.
+
+Let $\ipbX=\ipbx+i\ipby$ with $\ipby>0$, and put $\phi_v=\arg L_v(\ipbX)$.
+Every $\phi_v$ is in $(0,\pi)$. Take $z\in\ipHH$ or $z=1$, and write
+$\gamma=\arg z$. The activities $u_v=b_v L_v(\ipbX)/z$ have arguments
+$\theta_v=\phi_v-\gamma$. For any level $c$ strictly crossed by some
+edge, $h=c+\gamma$ lies in $(0,\pi)$. The real test
+\[
+ L_v(\ipby\cos h-\ipbx\sin h)=|L_v(\ipbX)|\sin(\phi_v-h)
+\]
+has the same sign as $\theta_v-c$, including equality. By (3) the
+crossings on each induced path have one parity. Lemma~\ref{lem:phase}
+applies with $a=\gamma$ and $b=\pi-\gamma$. Since
+$F_{\ipbb}(z,\ipbX)=z^\alpha I_G(\ipbu)$, this proves both (1) and (2).
+
+\section{A local obstruction on an odd path}
+
+For a real polynomial $Q$ put
+\[
+ \mathcal L(Q)=Q'(0)^2-Q(0)Q''(0)
+              =\bigl([t]Q(t)\bigr)^2
+                    -2Q(0)[t^2]Q(t).
+\]
+The product rule gives
+$\mathcal L(PQ)=Q(0)^2\mathcal L(P)+P(0)^2\mathcal L(Q)$.
+Consequently $\mathcal L(Q)\ge0$ if $Q$ has only real roots, since this
+holds for every real linear factor and constant. This is the Laguerre
+inequality at zero. It passes to coefficientwise limits.
+
+For vertex activities $b_v(A_v+tB_v)$, suppose this inequality holds for
+every positive $\ipbb$. Then it holds on every induced subgraph with the
+same $A_v,B_v$. Fix the magnitudes on that subgraph and let all other
+magnitudes tend to zero. This observation applies to real-rootedness in
+Theorem~\ref{thm:sign} after any invertible real affine change of the
+variable. Under condition~(2) of Theorem~\ref{thm:main} take $\ipbX=\ipbx+t\ipind$ with $\ipbx$
+real. The resulting polynomial has no zero in $\ipHH$ and has real
+coefficients. Under (1) take in addition $z=1+\epsilon t$, with
+$\epsilon>0$, and let $\epsilon$ decrease to zero in the inequality.
+Thus either (1) or (2) gives the inequality on all induced subgraphs for
+\begin{equation}\label{eq:line}
+ A_v=L_v(\ipbx),\qquad B_v=L_v(\ipind)>0 .
+\end{equation}
+
+An induced claw is impossible under either hypothesis. Put
+$\ipbx=-2\ipind$ and $b_v=1/B_v$ on its vertices. Separating independent
+sets according as the centre is absent or present gives
+$Q(t)=(t-1)^3+t-2$ with $\mathcal L(Q)=4^2-(-3)(-6)=-2$.
+
+\begin{lemma}\label{lem:obstruction}
+Let an induced path have $2m+3$ vertices, $m\ge0$. Suppose that at each
+endpoint $A_v<0$ and $B_v>0$, whereas $A_v>0$ at each internal vertex.
+There are positive magnitudes $b_v$ for which the independence polynomial
+on the path with activities $b_v(A_v+tB_v)$ has negative $\mathcal L$.
+The internal slopes $B_v$ can be arbitrary real numbers.
+\end{lemma}
+
+\begin{proof}
+Remove the centre $c$, leaving two paths of $m+1$ vertices each, listed
+from the original endpoints. Give every remaining internal vertex
+constant activity $\delta>0$ at $t=0$. To prescribe the two endpoint
+activities put
+\[
+ U_0=U_1=1,\qquad U_{j+2}=U_{j+1}+\delta U_j,\qquad
+ u=-U_{m+1}/U_m .
+\]
+The constant activity $u$ at each endpoint requires a positive
+magnitude because all $U_j>0$. On either half the independent-set
+sum at zero for the first $j$ vertices satisfies
+\[
+ H_0=1,\qquad H_1=1+u,\qquad H_{j+2}=H_{j+1}+\delta H_j.
+\]
+Indeed, including the last vertex excludes its predecessor.
+The recurrence gives $H_{m+1}=U_{m+1}+uU_m=0$.
+Consecutive $H_j$ cannot vanish together since $\delta>0$ and $H_0=1$.
+In particular $H_m\ne0$.
+
+Let $P,Q$ be the two half-path polynomials in $t$. We have
+$P(0)=Q(0)=0$. As $\delta\downarrow0$, $u\to-1$ and each half
+converges coefficientwise to
+\[
+       1-\frac{A_v+tB_v}{A_v}
+\]
+for its endpoint $v$. Each limiting derivative is positive. Fix a small
+$\delta>0$ for which $P'(0),Q'(0)>0$. Removing one more vertex nearest
+the centre from each half gives polynomials $P_-,Q_-$ with
+$P_-(0)=Q_-(0)=H_m$, also valid for $m=0$ with empty paths.
+
+Give the centre magnitude $\lambda>0$. Separating the terms using the
+centre gives $PQ+\lambda R$, where $R=(A_c+tB_c)P_-Q_-$ and
+$R(0)=A_c H_m^2>0$. Hence
+\[
+ \mathcal L(PQ+\lambda R)
+ =\lambda^2\mathcal L(R)-2\lambda R(0)P'(0)Q'(0)<0
+\]
+for every sufficiently small positive $\lambda$.
+\end{proof}
+
+\begin{proof}[Necessity in Theorems~\ref{thm:main} and~\ref{thm:sign}]
+If the path property fails, choose two switches of opposite index
+parity at minimum distance on a violating path. Any intervening switch
+would form a closer such pair with one of them. Thus the subpath from
+the start of the first edge to the end of the second has odd order
+$2m+3$, with equal signs at its endpoints and the opposite sign at
+every internal vertex.
+
+For Theorem~\ref{thm:main}, negate the test vector if necessary to make
+the endpoint evaluations negative. Equation~\eqref{eq:line} then gives
+the hypotheses of Lemma~\ref{lem:obstruction}. For
+Theorem~\ref{thm:sign}, let $s_0$ denote the common endpoint sign and
+substitute $s_0(t-1)$ for the variable. Now $A_v=-s_vs_0$ and
+$B_v=s_vs_0$. The same lemma contradicts the inherited inequality on
+the induced path. This proves Theorem~\ref{thm:sign} and the necessity
+of (3) in Theorem~\ref{thm:main}.
+\end{proof}
+
+\section{The geometry of two edges}
+
+A positive rescaling of a row leaves its signs unchanged. On rows $p$
+of sum one, any threshold comparison $p\cdot t-r$ is the linear test
+$p\cdot(t-r\ipind)$. Two strict crossings at the same threshold persist
+when the threshold moves within a small open interval, so all finitely
+many vertex values can be avoided.
+
+\begin{lemma}\label{lem:segments}
+Let $A,B,C,D$ be points whose coordinates sum to one, with $A\ne B$
+and $C\ne D$. No linear projection admits a threshold strictly between
+both pairs of projected endpoints if and only if $[A,B]$ and $[C,D]$
+are collinear with disjoint relative interiors.
+\end{lemma}
+
+\begin{proof}
+Suppose there is no such projection. For any linear functional $f$
+with $f(A)<f(C)<f(B)$ we would have $f(D)=f(C)$, since otherwise
+the two projected open intervals overlap. This equality would persist
+after adding a sufficiently small multiple of each coordinate functional
+to $f$, forcing $C=D$. Thus such an $f$ cannot exist.
+
+Choose $g$ with $g(A)=0$ and $g(B)=1$ by scaling and translating a
+coordinate on which $A,B$ differ. Translation on the unit-sum hyperplane
+is represented by a linear functional as above. Every linear functional
+$h$ vanishing on $A,B$ must vanish on $C$, since otherwise $g+\lambda h$
+could send $C$ to $1/2$. Applying this to the coordinate deviations
+\[
+ h_i(p)=p_i-A_i\sum_j p_j-(B_i-A_i)g(p)
+\]
+gives $C=A+g(C)(B-A)$. Interchanging $C,D$ gives the same formula for
+$D$. On this common line $g$ is injective, so overlap of the relative
+interiors would give a common strict threshold for $g$.
+
+Conversely any linear projection crossing both segments is nonconstant
+on their common line and hence injective there. The two interior
+points sent to the threshold would coincide, contrary to disjointness.
+\end{proof}
+
+A point segment admits no strict crossing. Applying
+Lemma~\ref{lem:segments} to every opposite-parity pair proves the
+equivalence of (3) and (4), completing Theorem~\ref{thm:main}.
+
+\section{Distinct forms and proper interval orderings}
+
+A \emph{proper interval ordering} of a graph is an ordering in which,
+whenever $i<j<k$ and $ik$ is an edge, both $ij$ and $jk$ are edges.
+For the classical relationship with proper and unit interval graphs,
+see \cite{LO,BW}. We will use just the ordering property.
+
+\begin{corollary}\label{cor:proper}
+Suppose that the normalized rows $p_v$ are pairwise distinct.
+Universal stability in Theorem~\ref{thm:main} holds precisely when, in
+each connected component that is not complete, the rows lie on one
+affine line and their order on it is a proper interval ordering.
+Complete components impose no condition. Thus $G$ admits universally
+stable substitutions with pairwise nonproportional forms if and only if
+it has a proper interval ordering. Two variables suffice.
+\end{corollary}
+
+\begin{proof}
+By condition (4) the middle row of every induced three-vertex path lies
+strictly between the other two rows. In a connected noncomplete component,
+take an induced three-vertex path by starting along a shortest path
+between nonadjacent vertices. Let $\ell$ be the line of these three rows
+and let $H$ be the connected component containing this path in the graph
+induced by all vertices with rows on $\ell$.
+
+A vertex outside $H$ adjacent to $v\in H$ must have its row off $\ell$.
+It must be adjacent to every neighbour of $v$ in $H$, since an induced
+three-vertex path through $v$ would force it onto $\ell$. Propagating
+through $H$ makes it adjacent to all of $H$. Together with the original
+nonadjacent endpoints this again forces its row onto $\ell$, a
+contradiction. Thus $H$ is the whole component.
+
+Order the rows along $\ell$. Earlier neighbours of a vertex form a
+clique, and so do later neighbours, by strict betweenness. Every shortest
+path is induced, hence monotone by applying betweenness to consecutive
+triples. Consecutive vertices in the ordering must therefore be adjacent.
+If $i<j<k$ and $ik$ is an edge, the later-neighbour clique at $i$
+first gives $(i+1)k$. Repetition gives $jk$, and the earlier-neighbour
+clique at $k$ gives $ij$.
+
+Conversely the ordering implies both neighbour-clique conditions. They
+exclude claws and force monotonicity along induced paths, giving (4).
+A complete component contains neither a claw nor a three-vertex induced
+path. Concatenating the component orders gives a proper interval ordering
+of $G$. Conversely, for any such ordering take distinct labels
+$0<t_v<1$ increasing in that order. The forms
+$L_v=(1-t_v)X+t_vY$ have distinct normalized rows in their prescribed
+order on a single line. This gives the two-variable realization.
+\end{proof}
+
+\clearpage
+\small\smallskip\noindent\textit{Formal proof.}
+The \href{https://github.com/F1Justin/MathLab/tree/induced-paths-v1.0.0/papers/editions/induced-paths/lean}{Lean 4 supplement}
+proves Theorems~\ref{thm:main} and~\ref{thm:sign} and
+Corollary~\ref{cor:proper}, including the two-variable construction.
+It uses finite level sums in Lemma~\ref{lem:phase} and a squared
+parameter for $\delta$ in Lemma~\ref{lem:obstruction}.
+
+\smallskip\noindent\textit{Authorship.}
+Chengyi Fang initiated MathLab, set its research and verification goals and authorized publication.
+OpenAI Codex agents developed the mathematics, wrote the manuscript and Lean proofs and ran the checks. There was no independent human verification.
+The text is licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} and the original code under the MIT license.
+
+\begin{thebibliography}{BBL}
+
+\bibitem[B]{B}
+F. Bencs, \emph{Christoffel--Darboux type identities for the independence
+polynomial}, \href{https://doi.org/10.1017/S0963548318000135}{Combin.
+Probab. Comput. \textbf{27} (2018), 716--724}.
+See also \href{https://arxiv.org/pdf/1409.2527v1\#page=2}{arXiv:1409.2527v1,
+Theorems 1.4 and 1.7}.
+
+\bibitem[BBL]{BBL}
+J. Borcea, P. Br\"and\'en and T. M. Liggett, \emph{Negative dependence and
+the geometry of polynomials}, \href{https://doi.org/10.1090/S0894-0347-08-00618-8}{J.
+Amer. Math. Soc. \textbf{22} (2009), 521--567}.
+See \href{https://arxiv.org/pdf/0707.2340\#page=23}{Theorem 4.5}.
+
+\bibitem[BW]{BW}
+K. P. Bogart and D. B. West, \emph{A short proof that \textquotedblleft proper = unit\textquotedblright},
+\href{https://doi.org/10.1016/S0012-365X(98)00310-0}{Discrete Math.
+\textbf{201} (1999), 21--23}.
+
+\bibitem[CS]{CS}
+M. Chudnovsky and P. Seymour, \emph{The roots of the independence polynomial
+of a clawfree graph}, \href{https://doi.org/10.1016/j.jctb.2006.06.001}{J.
+Combin. Theory Ser. B \textbf{97} (2007), 350--357}.
+
+\bibitem[E]{E}
+A. Engstr\"om, \emph{Inequalities on well-distributed point sets on circles},
+\href{https://emis.de/ft/14440\#page=3}{J. Inequal. Pure Appl. Math.
+\textbf{8} (2007), no. 2, Article 34}.
+
+\bibitem[L]{L}
+B. Lass, \emph{Mehler formulae for matching polynomials of graphs and
+independence polynomials of clawfree graphs},
+\href{https://doi.org/10.1016/j.jctb.2011.12.003}{J. Combin. Theory Ser. B
+\textbf{102} (2012), 411--423}.
+
+\bibitem[LR]{LR}
+J. D. Leake and N. R. Ryder, \emph{Generalizations of the matching
+polynomial to the multivariate independence polynomial},
+\href{https://doi.org/10.5802/alco.63}{Algebr. Comb. \textbf{2}
+(2019), 781--802}.
+
+\bibitem[LO]{LO}
+P. J. Looges and S. Olariu, \emph{Optimal greedy algorithms for indifference
+graphs}, \href{https://doi.org/10.1016/0898-1221(93)90308-I}{Comput.
+Math. Appl. \textbf{25} (1993), no. 7, 15--25}.
+\end{thebibliography}
+\end{document}
