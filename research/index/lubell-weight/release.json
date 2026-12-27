@@ -20,7 +20,7 @@
   },
   "hexagon": {
     "id": "2612.09018",
-    "status": "submitted",
+    "status": "public",
     "received_utc": "2026-12-27T04:09Z",
     "source_package_sha256": "d18f676da8635964b48859506912be8d6a41fb552bac33f5faea0dbfe0113926",
     "source_file": "lubell-weight.tex",
@@ -31,7 +31,15 @@
     ],
     "license": "CC BY 4.0",
     "text": "Primarily AI-generated",
-    "human_understanding": "No parts"
+    "human_understanding": "No parts",
+    "version": "2612.09018v1",
+    "url": "https://hexagonmath.org/2612.09018v1",
+    "source_url": "https://hexagonmath.org/src/2612.09018v1",
+    "pdf_url": "https://hexagonmath.org/pdf/2612.09018v1",
+    "source_sha256": "4415b6aa28c45ed3731f92b4e4320eced2f6441192dfed8a1fccb14d1dfe3469",
+    "pdf_sha256": "18e2427bdeb3af5ce072d7ad4b68e8b0533a1650bb2106140a1481f1d33f5c17",
+    "pages": 3,
+    "verified_utc": "2026-12-27T04:30:46.057207+00:00"
   },
   "verification": {
     "modules": 21,

@@ -4,7 +4,9 @@
 
 Version 1.0.0 is archived at [10.5281/zenodo.25675303](https://doi.org/10.5281/zenodo.25675303). The [tagged commit](https://github.com/F1Justin/MathLab/commit/0a8c563dbe9208e544bf28ed41c95a255bee2f7f) and both public archives provide the same six release files. We retrieved the files anonymously and matched their sizes and SHA-256 digests. DataCite lists the version DOI as findable.
 
-Hexagon received submission **2612.09018** at 2026-12-27 04:09 UTC. Publication is pending.
+[Hexagon 2612.09018v1](https://hexagonmath.org/2612.09018v1) · [TeX archive](https://hexagonmath.org/src/2612.09018v1) · [Compiled PDF](https://hexagonmath.org/pdf/2612.09018v1)
+
+The public TeX file matches the GitHub and Zenodo release byte for byte. The extracted text on each page of the PDF agrees after removing the Hexagon identifier and whitespace.
 
 Check the two archives against a checkout of MathLab from the repository root.
 

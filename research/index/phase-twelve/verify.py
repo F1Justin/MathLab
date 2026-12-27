@@ -78,8 +78,25 @@ def check(folder, live):
         require("'"+target+"' depends on axioms:" in log or
                 "'"+target+"' does not depend on any axioms" in log, target)
     require('Build completed successfully' in (lean/'logs'/'lake.log').read_text(), 'Lake')
-    if ed['verification']['kernels'] == 6:
-        require(log.count('kernel accepts the solution') == 6, 'kernel replay')
+    kernels = ed['verification']['kernels']
+    require(kernels in (0, 1, 6) and
+            log.count('kernel accepts the solution') == kernels, 'kernel replay')
+    require(f'Verified {len(modules)} modules and {len(targets)} axiom reports.' in log,
+            'clean build')
+    hx = ed.get('hexagon')
+    if hx:
+        require(digest(data[slug+'.tex']).startswith(hx['source_sha256_prefix']), 'TeX digest')
+    if hx and hx['status'] == 'public':
+        version = hx['version']
+        require(re.fullmatch(r'[0-9]{4}[.][0-9]{5}v[0-9]+', version), 'Hexagon version')
+        require(hx['source_sha256'] == digest(data[slug+'.tex']), 'public TeX digest')
+        if live:
+            with zipfile.ZipFile(io.BytesIO(fetch('https://hexagonmath.org/src/'+version))) as z:
+                require(z.namelist() == [slug+'.tex'] and z.read(slug+'.tex') == data[slug+'.tex'],
+                        'Hexagon TeX')
+            require(digest(fetch('https://hexagonmath.org/pdf/'+version)) == hx['pdf_sha256'],
+                    'Hexagon PDF')
+            print('Hexagon', version, 'TeX and PDF verified')
     if live:
         tag = ed['github']['tag']
         require(tag == slug+'-v'+ed['version'], tag)
