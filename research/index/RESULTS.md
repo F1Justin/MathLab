@@ -1,6 +1,24 @@
 # 成果总表
 
-此版逐项登记 1101 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../phase-eleven/closeout/2026-12-12.md)
+此版逐项登记 1104 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../phase-eleven/closeout/2026-12-12.md)
+
+## 正单形余维二投影的最大体积
+
+[论文](../../papers/editions/simplex-projections/simplex-projections.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/simplex-projections-v1.0.0) · [Lean 定理对照](../../papers/editions/simplex-projections/lean/VERIFICATION.md) · [核验记录](../../papers/editions/simplex-projections/lean/logs/build.log)
+
+### ML12-GE30
+
+[定理 1](../../papers/editions/simplex-projections/simplex-projections.tex#L89) 设正单形有 $N\ge4$ 个顶点，边长为 $\sqrt2$，$d=N-3$。将 $N$ 尽可能平分为三个正整数 $a,b,c$，则投影到 $d$ 维子空间的最大体积为 $\sqrt{abc}/d!$。所有取等子空间都可由这样的三分给出，每一组的坐标和分别为零。
+
+### ML12-GE31
+
+[定理 2](../../papers/editions/simplex-projections/simplex-projections.tex#L109) 设奇环的正整数权重 $\beta_j$ 之和为 $N$，$W_N=abc$。若 $z_{j+2}-z_j=-\mathrm i\tau\beta_j z_{j+1}$ 有非零周期解且 $\tau>0$，则 $\tau\ge\sqrt{N/W_N}$。仅有三项且权重平衡时取等。
+
+### ML12-GE38
+
+[推论 1](../../papers/editions/simplex-projections/simplex-projections.tex#L470) 按奇数间距选取顶点构成的多项式，其每个复根 $r$ 都是纯虚数，且 $|r|\le\sqrt{W_N/N}$。这给出 Filliman 式 (3.38) 的界及取等条件。
+
+[Filliman 的定理 6(d)](https://www.ams.org/journals/tran/1990-317-02/S0002-9947-1990-0989573-6/S0002-9947-1990-0989573-6.pdf#page=9) 已包含单形维数不超过 8 的情形。这里处理任意维数的余维二最大值。最小体积问题另见 [Zhou](https://arxiv.org/abs/2612.37348v1)。稿件、推导与形式化均由 AI 完成，发行时未经独立人工核验。
 
 ## 极大反链的最小 Lubell 权
 
