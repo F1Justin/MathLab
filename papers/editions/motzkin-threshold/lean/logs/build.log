@@ -1,0 +1,112 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Fresh output directory. No project files in the dependency search path.
+ce80ca543502169fed0a349f134b83120ce9cb4551124209ed79ba6e49506806 SchubertRoots.lean
+4e0fc4c5ea40bb4ac8c6f9e640362a76c78c477783a28aedfdd4fb1a964bf11c SchubertBasis.lean
+244a9af2c968c45cc6182e8a145640adc6c05e3363ba27e7d9a76dfc37a39b9e SchubertGap.lean
+824d84b90e046c2cacf2062fe21eddcf9f8ff27e245fbf108104d43457a3ec6b SchubertNodes.lean
+e393732e5de8ce6cbaa0bbc0186443c2ee2a33b0b240dd00840114d05247282c SchubertCatalan.lean
+f4453f82dab32966348b22b39964a26748ac2750a4440543765fbf06f857b0af SchubertGuard.lean
+6adc1c8b0bceb3a49f9527188778c71848eafbe3052048e854c650aa50309ae7 SchubertSharp.lean
+6dbc0480863e8c868cd015ebd65acbb9194a245824c6da13d6c995fc4a19aa73 SchubertMotion.lean
+f58d67e7a294e8f1e74176a216c2949681f0e70e4153fcc3e296882c6e7f750b SchubertExtremum.lean
+4f7e19c265971f8234fb7e65623d5716f8259b55d03571aa3cadc57fbbad2a6b SchubertJoint.lean
+d346b159db934851029d7f5cc517ea5877f5e3956309222aef22128e7905bd18 SchubertEven.lean
+c0eb77fc1d2f698bfd14b3ec5740d02b99ac9a4d0907030154f654af0238651e SchubertProbes.lean
+bd1f72b4041ceaaa9bd854d250a44365e5412c65da5678a17068ec13a088efba SchubertFive.lean
+eb928248df7b61a276c92f38f73133a626eca04810e9e8ee2c57a81e92c02fc2 SchubertWitness.lean
+937513aef4c499a8b087686c45c30ce2a8f5b3c3dcf4e599a1712465c331f81d SchubertSwitch.lean
+5d78e9e7470db9a28d563beb8eafeb16443edb42aaa8bfc1975081c014ccb8be SchubertPaths.lean
+ad0a6688f2131080b97f1aa538fa4d8236f5f39debe128f2680c6b639f5dcc16 SchubertPathCounts.lean
+b99ea2279dfbee48f6854e12dd59fe49ea5ced37dd3a5790bbdf0773b41172d2 SchubertPathWeights.lean
+6c049d2eeaeac191c9ca6c6fdfa9834f25320d2208a5116b93a8b32da1519ced SchubertPathTheorem.lean
+3e82dfc5a2cc5e069bdeba1082cd1a688e7dcb669141ce87397aa35bfbc84172 CheckEdition.lean
+'Schubert.Excursion.test_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.three_bonuses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.two_bonuses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.each_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.path_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.weighted_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.additive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.return_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.return_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.return_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.path_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.path_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.paths_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.ballot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.ways_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Excursion.mem_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.indispensable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.expose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.five_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.five_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.five_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.inactive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.odd_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.positive_penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.brackets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.even_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.at_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.nodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Joint.eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.exact_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.sharp_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.rank_twelve_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.forward_except_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.forward_of_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.rank_twelve_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.rank_twelve_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.moves_right_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.moves_of_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.blend_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.sharp_two_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.nodal_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.outward_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.no_common_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.unique_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.threshold_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.rank_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.exists_first_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.first_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.rank_twelve_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Guard.certified' depends on axioms: [propext]
+'Schubert.Guard.no_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Guard.pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.Guard.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.jacobi_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.jacobi_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.PositiveRecurrence.nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.at_most_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.motzkin_transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Schubert.root_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exporting the dependency closure of 74 declarations.
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9","version":"4.36.0"}}}
+0e0a5d73874901a8193ddd55c2c264d76f706de509d314bc41579412f2d5a06a proof.ndjson
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+Verified 20 modules and 74 axiom reports.

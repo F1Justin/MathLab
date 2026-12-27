@@ -1,0 +1,34 @@
+name = "motzkin_threshold"
+version = "1.0.0"
+defaultTargets = ["CheckEdition"]
+moreLeanArgs = ["-j1", "-DwarningAsError=true"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "CheckEdition"
+roots = [
+  "SchubertRoots",
+  "SchubertBasis",
+  "SchubertGap",
+  "SchubertNodes",
+  "SchubertCatalan",
+  "SchubertGuard",
+  "SchubertSharp",
+  "SchubertMotion",
+  "SchubertExtremum",
+  "SchubertJoint",
+  "SchubertEven",
+  "SchubertProbes",
+  "SchubertFive",
+  "SchubertWitness",
+  "SchubertSwitch",
+  "SchubertPaths",
+  "SchubertPathCounts",
+  "SchubertPathWeights",
+  "SchubertPathTheorem",
+  "CheckEdition"
+]
