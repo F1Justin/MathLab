@@ -1,0 +1,83 @@
+✔ [2041/2053] Built GaleGap (1.6s)
+✔ [2045/2053] Built GaleRounding (3.7s)
+✔ [2046/2053] Built GaleTransfer (927ms)
+✔ [2051/2573] Built GaleCycle (1.5s)
+✔ [3137/3155] Built GaleTrace (1.1s)
+✔ [3141/3167] Built GaleSpectral (834ms)
+✔ [3145/3167] Built GaleEnergy (999ms)
+✔ [3146/3167] Built GaleRuns (928ms)
+✔ [3153/3311] Built GaleWord (832ms)
+✔ [3873/3879] Built GaleStationary (1.2s)
+✔ [3875/3927] Built GaleOptimize (1.0s)
+✔ [3915/3937] Built GaleFiberDefs (671ms)
+✔ [3919/3955] Built GaleFiberFrame (560ms)
+✔ [3935/3955] Built GaleFiberCut (748ms)
+✔ [3949/3961] Built GaleMinorFrame (763ms)
+✔ [3951/3963] Built GaleFiberWeights (781ms)
+✔ [3957/4101] Built GaleFiber (740ms)
+✔ [4078/4101] Built GaleOrder (891ms)
+✔ [4084/4101] Built GaleTriangle (1.0s)
+✔ [4086/4103] Built GaleAttainment (1.0s)
+✔ [4089/4103] Built GalePartition (816ms)
+✔ [4097/4107] Built GaleEquality (794ms)
+✔ [4099/4111] Built GaleMinorBlock (640ms)
+✔ [4103/4717] Built GaleMinor (713ms)
+✔ [5085/5273] Built GalePlanes (1.4s)
+✔ [5775/5785] Built GaleMeasure (1.1s)
+✔ [5779/5801] Built GaleMeasureSimplex (1.2s)
+✔ [5791/5809] Built GaleMeasureKernel (760ms)
+✔ [5797/5840] Built GaleMeasureUnion (858ms)
+✔ [5804/5840] Built GaleEuclidean (2.5s)
+✔ [5805/5840] Built GaleRootTransfer (973ms)
+✔ [5806/5840] Built GaleRootMasks (586ms)
+✔ [5807/5840] Built GaleMeasureLabels (843ms)
+✔ [5815/5840] Built GaleAxes (1.3s)
+✔ [5816/5840] Built GaleRootBound (949ms)
+✔ [5817/5840] Built GaleMeasureCells (823ms)
+✔ [5822/5840] Built GaleMeasureCoordinates (844ms)
+✔ [5823/5840] Built GaleSubspace (934ms)
+✔ [5824/5840] Built GalePolynomial (846ms)
+✔ [5825/5840] Built GaleMeasureProjection (825ms)
+✔ [5830/5840] Built GaleMeasureSpace (1.6s)
+✔ [5832/5840] Built GaleFrameBound (849ms)
+✔ [5834/5840] Built GaleSubspaceVolume (1.2s)
+✔ [5835/5840] Built GaleProjection (1.1s)
+ℹ [5838/5840] Built CheckEdition (773ms)
+info: CheckEdition.lean:9:0: 'Gale.simplex_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:10:0: 'Gale.simplex_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:11:0: 'Gale.odd_cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:12:0: 'Gale.Diagram.polynomial_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:13:0: 'Gale.volume_projection_gale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:14:0: 'Gale.galeSum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:15:0: 'Gale.subspace_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:16:0: 'Gale.fiber_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:17:0: 'Gale.fiber_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:18:0: 'Gale.cell_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:19:0: 'Gale.volume_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:20:0: 'Gale.volume_projection_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:21:0: 'Gale.cut_as_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:22:0: 'Gale.MaximalWord.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:23:0: 'Gale.Scan.odd_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:24:0: 'Gale.Scan.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:25:0: 'Gale.word_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:26:0: 'Gale.FiberFrame.cut_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:27:0: 'Gale.FiberFrame.volume_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:28:0: 'Gale.triangle_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:29:0: 'Gale.exists_balanced_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:30:0: 'Gale.solution_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:31:0: 'Gale.transfer_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:32:0: 'Gale.tr_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:33:0: 'Gale.last_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:34:0: 'Gale.last_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:35:0: 'Gale.odd_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:36:0: 'Gale.small_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:37:0: 'Gale.triple_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:38:0: 'Gale.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:39:0: 'Gale.Diagram.masks_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:40:0: 'Gale.Diagram.masks_nodup' depends on axioms: [propext, Quot.sound]
+info: CheckEdition.lean:41:0: 'Gale.Diagram.admissible_iff' depends on axioms: [propext, Quot.sound]
+info: CheckEdition.lean:42:0: 'Gale.Diagram.unique_walk' depends on axioms: [propext, Quot.sound]
+info: CheckEdition.lean:43:0: 'Gale.Diagram.eval_eq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:44:0: 'Gale.Diagram.cyclic_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckEdition.lean:45:0: 'Gale.Diagram.root_bound_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (5840 jobs).

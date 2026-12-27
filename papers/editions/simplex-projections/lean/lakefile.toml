@@ -1,0 +1,59 @@
+name = "simplex_projections"
+version = "1.0.0"
+defaultTargets = ["CheckEdition"]
+moreLeanArgs = ["-j1", "-DwarningAsError=true"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "CheckEdition"
+roots = [
+  "GaleGap",
+  "GaleTransfer",
+  "GaleCycle",
+  "GaleRounding",
+  "GaleTrace",
+  "GaleSpectral",
+  "GaleRuns",
+  "GaleWord",
+  "GaleEnergy",
+  "GaleStationary",
+  "GaleOptimize",
+  "GaleFiberDefs",
+  "GaleFiberFrame",
+  "GaleFiberWeights",
+  "GaleFiberCut",
+  "GaleFiber",
+  "GaleMinorFrame",
+  "GaleMinorBlock",
+  "GaleMinor",
+  "GaleOrder",
+  "GaleTriangle",
+  "GalePartition",
+  "GaleAttainment",
+  "GaleEquality",
+  "GalePlanes",
+  "GaleMeasure",
+  "GaleMeasureSimplex",
+  "GaleMeasureUnion",
+  "GaleMeasureLabels",
+  "GaleMeasureCells",
+  "GaleMeasureKernel",
+  "GaleMeasureProjection",
+  "GaleMeasureCoordinates",
+  "GaleMeasureSpace",
+  "GaleEuclidean",
+  "GaleAxes",
+  "GaleSubspace",
+  "GaleFrameBound",
+  "GaleProjection",
+  "GaleSubspaceVolume",
+  "GaleRootTransfer",
+  "GaleRootBound",
+  "GaleRootMasks",
+  "GalePolynomial",
+  "CheckEdition"
+]

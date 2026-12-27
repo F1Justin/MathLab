@@ -1,0 +1,535 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[left=21.5mm,right=21.5mm,top=21mm,bottom=21mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amsthm,mathtools,booktabs}
+\usepackage{newtxtext,newtxmath,microtype}
+\usepackage{graphicx,enumitem,xurl,needspace,fancyhdr,titlesec,xcolor}
+\definecolor{link}{HTML}{15536A}
+\definecolor{ink}{HTML}{152938}
+\definecolor{muted}{HTML}{4B5A65}
+\usepackage[colorlinks,linkcolor=link,urlcolor=link,citecolor=link,pdfstartview=FitH]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={Maximum-volume projections of a regular simplex in codimension two},pdfauthor={Chengyi Fang (MathLab, project lead)},pdfsubject={Orthogonal projections and odd cyclic equations},
+ pdfkeywords={regular simplex, orthogonal projection, Gale diagram, transfer matrix}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape\color{muted}Projections of a regular simplex in codimension two}
+\fancyhead[R]{\small\color{muted}MathLab}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\parindent}{1.18em}
+\setlength{\parskip}{0.12em plus 0.05em}
+\setlength{\emergencystretch}{1.6em}
+\setlist{itemsep=.25em,topsep=.30em,leftmargin=1.6em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\DeclareUnicodeCharacter{220E}{\ensuremath{\square}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\titleformat{\section}{\color{ink}\bfseries\large}{\thesection}{.65em}{}
+\titleformat{\subsection}{\color{ink}\bfseries}{\thesubsection}{.65em}{}
+\titlespacing*{\section}{0pt}{1.25em plus .18em minus .1em}{.40em}
+\titlespacing*{\subsection}{0pt}{.95em plus .15em}{.25em}
+\clubpenalty=8500
+\widowpenalty=8500
+\displaywidowpenalty=8500
+\raggedbottom
+\theoremstyle{definition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+
+\begin{document}
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\belowdisplayshortskip}{4pt plus 1pt minus 1pt}
+\thispagestyle{plain}
+\begin{center}
+{\fontsize{20}{23}\selectfont\color{ink}\bfseries Maximum-volume projections of a regular\\simplex in codimension two\par}
+\vspace{.85em}
+{\large Chengyi Fang\par}
+\vspace{.28em}
+{\small\color{muted} MathLab, project lead \enspace$\cdot$\enspace 27 December 2026\par}
+\end{center}
+
+\begin{abstract}
+We determine the largest volume of an orthogonal projection of a
+regular \(n\)-simplex onto an \((n-2)\)-plane for every \(n\ge3\).
+For side length \(\sqrt2\), the maximum multiplied by \((n-2)!\)
+is the square root of the largest product of three positive integers
+summing to \(n+1\). We characterize all maximizing planes.
+A choice of axis in a two-dimensional Gale diagram gives a volume
+formula valid also for coincident projection points. Maximizing a
+quadratic form for a fixed word of signs leads to a weighted cyclic
+equation. A quantitative reduction from five weights to three
+retains the integer rounding in the answer.
+\end{abstract}
+
+\section{Two extremal bounds}
+
+Filliman's Conjecture B \cite{F} predicts a volume-maximizing
+projection of the regular simplex in each dimension. We consider
+codimension two, measured within the translation space of the
+simplex. Filliman treated this case through simplex dimension eight
+\cite[Theorem 6(d)]{F} and related it to the largest modulus of a
+root of a weighted diagram polynomial \cite[(3.35)--(3.38)]{F}.
+Pandis \cite[Conjecture 1.1 and Theorem 1.2]{P} reviews the
+projection problems and gives a direct approach in codimension one.
+Zhou \cite{Z} studies the minimum-volume problem. Here the same
+integer estimate controls both the codimension-two maximum and
+every root of the diagram polynomial.
+
+For \(N\ge3\) write
+\[
+ W_N=\left\lfloor\frac N3\right\rfloor
+     \left\lfloor\frac{N+1}3\right\rfloor
+     \left\lfloor\frac{N+2}3\right\rfloor .
+\]
+Call a list of positive integers \emph{balanced} if any two
+entries differ by at most one.
+
+\begin{theorem}\label{thm:projection}
+Let \(N\ge4\), put \(d=N-3\), and let
+\(\Delta=\operatorname{conv}\{e_1,\ldots,e_N\}\subset\mathbb R^N\).
+Among \(d\)-dimensional subspaces \(H\subset\mathbf1^\perp\),
+\[
+ \max_H d!\,\operatorname{vol}_d(\operatorname{proj}_H\Delta)=\sqrt{W_N}.
+ \tag{1}
+\]
+Here \(\operatorname{vol}_d\) is Euclidean volume on \(H\). A plane attains this
+maximum exactly when there is a partition of the coordinates into
+three nonempty sets \(S,T,U\) of balanced sizes such that
+\[
+ H=\left\{v\in\mathbb R^N:
+    \sum_{i\in S}v_i=\sum_{i\in T}v_i=\sum_{i\in U}v_i=0\right\}.
+\]
+\end{theorem}
+
+The analytic part of the proof uses the following cyclic problem.
+We identify the oriented plane with \(\mathbb C\).
+
+\begin{theorem}\label{thm:cycle}
+Let \(m\ge3\) be odd and let \(\beta_0,\ldots,\beta_{m-1}\)
+be positive integers of sum \(N\). Suppose \(\tau>0\) and
+\(z:\mathbb Z/m\mathbb Z\to\mathbb C\) is a nonzero solution of
+\[
+ z_{j+2}-z_j=-\mathrm{i}\tau\beta_j z_{j+1}.
+\]
+Then \(\tau\ge\sqrt{N/W_N}\), with equality exactly when \(m=3\)
+and the three integers are balanced.
+\end{theorem}
+
+We first prove Theorem~\ref{thm:projection} from
+Theorem~\ref{thm:cycle}. We then prove the cyclic estimate and
+apply it to the polynomial.
+
+\section{A cutting direction and a volume formula}
+
+Let the rows of \(V\) be an orthonormal basis of \(H\), and the rows
+\(a,b\) of \(U\) an orthonormal basis of its complement inside
+\(\mathbf 1^\perp\). Write \(p_i\) and \(u_i=(a_i,b_i)\) for the
+respective columns. The coordinates of \(\operatorname{proj}_H e_i\)
+in the chosen basis are \(p_i\), so the projection has the same
+volume as \(\operatorname{conv}\{p_i\}\) in \(\mathbb R^d\).
+Both sets of columns sum to zero. Rotating the two axes of \(U\), we can arrange
+that \(b_i=0\) only for a zero column. Indeed only finitely many
+directions are forbidden. Write \([x,y]\) for the oriented determinant
+and \(J\) for the counterclockwise quarter-turn, so \([x,y]=\langle Jx,y\rangle\). Put
+\[
+ D_{ij}=[u_j,u_i]=b_i a_j-a_i b_j,\quad
+ \mathcal C=\{(i,j): b_i>0>b_j,\ D_{ij}>0\},\quad
+ F(u)=\sum_{(i,j)\in\mathcal C} D_{ij}.                       \tag{2}
+\]
+
+\begin{lemma}\label{lem:volume}
+For every such choice of axes,
+\[
+ d!\,\operatorname{vol}_d\operatorname{conv}\{p_i\}
+      =\sqrt N\,F(u).                                        \tag{3}
+\]
+\end{lemma}
+
+\begin{proof}
+First, \(\mathcal C\) is nonempty. There are both positive and
+negative entries of \(b\) since \(b\) has sum zero and norm one.
+On the positive and negative sides the weighted means of \(a_i/b_i\)
+with weights \(|b_i|\) agree, by centering. If no positive-side
+slope exceeded a negative-side slope, all these slopes would be
+equal. This contradicts independence of \(a,b\).
+
+For each pair in \(\mathcal C\) take the convex hull of the
+\(p_k\) with \(k\notin\{i,j\}\). To prove these cells
+cover the projection, fix a point and a barycentric lift \(x\), so that
+\(x_i\ge0\), \(\sum_i x_i=1\), and \(\sum_i x_i p_i\) is the given point.
+All its lifts are
+\[
+ y=x+as+bt,\qquad y_k\ge0 ,
+\]
+since the matrix with rows \(\mathbf1^{\mathsf T},V\) has kernel spanned by \(a,b\).
+The lower bounds on \(t\) from positive \(b_i\) must be at most the
+upper bounds from negative \(b_j\). Equivalently,
+\[
+ D_{ij}s\ \ge\ b_jx_i-b_ix_j \qquad(b_i>0>b_j).
+\]
+Take the largest lower bound on \(s\) from \(\mathcal C\). It is
+nonpositive, hence satisfies the remaining inequalities as well.
+At a maximizing pair the corresponding two bounds on \(t\) agree.
+This fixes \(t\) and makes \(y_i=y_j=0\). Zero columns impose no
+extra constraint.
+
+Any feasible lift vanishing on a pair of \(\mathcal C\) realizes
+this same minimum \(s\) and the unique \(t\) there. A shared point
+of distinct cells therefore has a lift vanishing on at least three
+labels. The intersection lies in the convex hull of at most \(d\)
+points and has zero \(d\)-volume.
+
+With \(i,j\) last in the column order, form
+\(M=\left(\begin{smallmatrix}A&B\\ C&D\end{smallmatrix}\right)\)
+with rows \(\mathbf1^{\mathsf T},V,U\) and \(D=(u_i,u_j)\).
+Then \(MM^{\mathsf T}=\operatorname{diag}(N,1,\ldots,1)\).
+Replace the bottom block row of the first factor by \((0,I_2)\).
+The new product is block lower triangular, with diagonal blocks
+\(\operatorname{diag}(N,1,\ldots,1)\) and \(D^{\mathsf T}\).
+Taking determinants gives
+\[
+ |\det A|\sqrt N=N|\det D|=N D_{ij}.
+\]
+Indeed the determinant of the modified first factor is \(\det A\).
+Subtracting one column of \(A\) from each of its other columns
+identifies \(|\det A|\) with the absolute edge determinant of the
+cell, hence with \(d!\) times its volume. Summing proves (3), even if some projection points coincide.
+\end{proof}
+
+\section{A quadratic form for a word of signs}
+
+Order the labels by decreasing \(a_i/b_i\), giving zero columns
+slope zero and breaking ties arbitrarily. Mark positive \(b_i\)
+by \(+\), all other labels by \(-\). On all centered lists of
+planar vectors \(w_i\), meaning \(\sum_i w_i=0\), keep this word fixed and put
+\[
+ Q(w)=\sum_{i<j,\,+-}[w_j,w_i],\qquad
+ E(w)=\tfrac12\sum_i |w_i|^2 .                                \tag{4}
+\]
+The notation \(+-\) asks for a positive letter at \(i\) and a
+negative one at \(j\). For \(b_i>0>b_j\),
+\(D_{ij}=(a_i/b_i-a_j/b_j)b_i(-b_j)\).
+Thus \(Q(u)=F(u)\), since ties and zero columns contribute zero.
+
+Maximize \(Q\) on the compact set of centered lists with \(E=1\).
+We have \(E(u)=1\) by row orthonormality and \(F(u)>0\) by
+the nonemptiness of \(\mathcal C\), so the maximum \(R\) is positive.
+At any maximizing list \(w\) define
+\[
+ v_i=\begin{cases}
+        \sum_{j>i,\,-} w_j,& i\text{ positive},\\
+       -\sum_{j<i,\,+} w_j,& i\text{ negative}.
+     \end{cases}
+\]
+By homogeneity \(Q-RE\le0\) on all centered lists and vanishes
+at \(w\). Its derivative in a centered direction \(\delta\) is
+\(\sum_i\langle Jv_i-Rw_i,\delta_i\rangle=0\).
+Choosing opposite increments on any two labels shows
+\(Jv_i-Rw_i=C\) independently of \(i\).
+Put \(c=JC\) and \(\tau=1/R\).
+
+Just before label \(i\), set
+\[
+ x=c-\sum_{j<i,\,+} w_j,\qquad
+ y=c+\sum_{j\ge i,\,-} w_j .
+\]
+The stationarity equation and the two cumulative sums give
+\[
+ \begin{array}{lll}
+ +& w_i=\tau Jy,&(x,y)\longmapsto (x-w_i,y),\\
+ -& w_i=\tau Jx,&(x,y)\longmapsto (x,y-w_i).
+ \end{array}                                                  \tag{5}
+\]
+Writing \(P,M\) for the total positive-letter and negative-letter
+vectors, the initial pair is \((c,c+M)\) and the final pair is
+\((c-P,c)\). Thus centering \(P+M=0\) interchanges the coordinates.
+
+Compress successive identical letters into runs. If necessary,
+exchange the two coordinates and the names of the signs so that
+the first run updates the first coordinate. If the number of runs
+is even, move the first run to the end, exchanging its two
+coordinate roles there. Indeed, if it went from \(A\) to \(B\)
+and \(S\) interchanges the coordinates, the remaining updates go
+from \(B\) to \(SA\), and the moved run goes from \(SA\) to \(SB\).
+It keeps all its labels and now merges with the last run. We
+obtain an odd number \(m\) of alternating runs, with the same
+multiset of vectors. Exchange the names once more if needed.
+
+Read the pair before each run with the coordinate to be updated
+first. A run of length \(\beta_j\) sends that pair
+\((z_j,z_{j+1})\) to
+\((z_{j+1},z_j-\tau\beta_j J z_{j+1})\).
+Since the number of exchanges is odd, the ordered pair returns to
+its starting value. Thus
+\[
+ z_{j+2}-z_j=-\tau\beta_j Jz_{j+1},
+ \qquad j\pmod m .                                            \tag{6}
+\]
+The state cannot vanish, as otherwise every label would vanish.
+With a single run, (6) would force the unique cyclic state to vanish. Thus \(m\ge3\). Each run has constant labels. No angular
+condition was imposed in maximizing (4).
+
+\begin{proof}[Proof of Theorem~\ref{thm:projection}]
+Applying Theorem~\ref{thm:cycle} to (6) gives
+\(F(u)\le R=1/\tau\le\sqrt{W_N/N}\).
+This proves (1) by (3). At equality \(u\) itself is a maximizing
+list, so the argument applied to \(u\) gives three groups of
+constant columns with balanced positive sizes \(A,B,C\).
+Because they are independent and centered, the two rows of \(U\)
+span the two-dimensional space of centered vectors constant on
+these groups. Taking its complement in \(\mathbf 1^\perp\)
+gives exactly the asserted coordinate-sum conditions on \(H\).
+
+Conversely, for a plane defined by such a partition, the rows of
+\(U\) are constant on each group. Write \(x,y,z\) for the three
+columns. From \(Ax+By+Cz=0\) we obtain
+\[
+ D=AB[x,y]=BC[y,z]=CA[z,x].
+\]
+Expanding the two-by-two determinant gives
+\[
+ 1=\det(UU^{\mathsf T})
+   = D^2\left(\frac1{AB}+\frac1{BC}+\frac1{CA}\right).
+\]
+In particular the three columns are nonzero, with both signs of
+their second coordinate represented. Of the two group pairs
+crossing the horizontal line, exactly one contributes in (2),
+since the three cyclic determinants have the same sign.
+Consequently \(F(u)=|D|=\sqrt{ABC/N}\), attaining equality.
+
+Such partitions exist in every dimension. Their three nonempty
+disjoint groups give independent sum constraints, so the resulting
+plane has dimension \(N-3\).
+\end{proof}
+
+
+\section{A reduction for odd cycles}
+
+Put \(M(a)=\left(\begin{smallmatrix}a&-1\\1&0\end{smallmatrix}\right)\).
+For a list \(\alpha=(\alpha_0,\ldots,\alpha_{m-1})\) let
+\(T(\alpha)=M(\alpha_{m-1})\cdots M(\alpha_0)\). Its trace is
+invariant under cyclic shifts. For the solution in
+Theorem~\ref{thm:cycle}, put \(\alpha_j=\tau\beta_j\) and
+\(y_j=\mathrm{i}^j z_j\), extending \(z\) periodically. Then
+\[
+ y_{j+2}=\alpha_j y_{j+1}-y_j,\qquad
+ T(\alpha)\binom{y_1}{y_0}=\mathrm{i}^m\binom{y_1}{y_0}.
+\]
+The initial vector is nonzero since two consecutive zeros force the
+entire solution to vanish. The determinant of \(T(\alpha)\) is one.
+As \(m\) is odd, the reciprocal of \(\mathrm{i}^m\) is its negative, so
+\(\operatorname{tr} T(\alpha)=0\).
+
+\begin{lemma}\label{lem:gap}
+Let a list of odd length \(m\ge5\) have real entries at least
+\(t>0\), total \(S\le L=107/20\), and \(\operatorname{tr} T(\alpha)=0\).
+Then
+\[
+                         S^2>27+5t^2.                        \tag{7}
+\]
+\end{lemma}
+
+\begin{proof}
+Choose a smallest entry \(h\), and denote five successive entries
+by \(b,x,h,y,a\). Set \(X=x+y\) and \(s=X-hxy\).
+Since \(X+3h\le L\), we have
+\(hX\le h(L-3h)\le L^2/12<4\). Thus
+\(s\ge X(1-hX/4)>0\). Put
+\[
+ p=b+yh/s,\qquad q=a+xh/s.
+\]
+We replace \(b,x,h,y,a\) by \(p,s,q\). The identity
+\[
+ M(a)M(y)M(h)M(x)M(b)=-M(q)M(s)M(p)                         \tag{8}
+\]
+changes the sign of the full trace, preserving its vanishing.
+Indeed, the upper right, lower left and
+lower right entries on both sides are \(as+xh-1,\ 1-bs-yh,\ s\),
+respectively. Both determinants are one and \(s\ne0\).
+The decrease in the total is
+\[
+ \Delta=X+h-s-hX/s=hxy\,\frac{s-h}{s}.                       \tag{9}
+\]
+
+When \(m\ge7\), we have \(X+5h\le L\) and
+\(hX\le L^2/20<2\), giving \(s>X/2\ge h\).
+The total strictly decreases while the lower bound \(t\) is
+preserved. We may therefore reduce to length five.
+
+\smallskip\noindent\textit{The final middle entry.}
+At length five the reduced list is a triple, and its zero trace gives
+\[
+ psq=p+s+q=:S',\qquad S'\ge3\sqrt3.                        \tag{10}
+\]
+The inequality follows by the arithmetic-geometric mean inequality.
+We first prove \(s>13/10\) without assuming \(\Delta\ge0\).
+Write \(U=p+q\). From \(sU^2\ge4(s+U)\) we get
+\[
+ sU\ge 2+2\sqrt{1+s^2}\ge(16+8s)/5,
+\]
+where the last step uses \(3+4s\le5\sqrt{1+s^2}\).
+In the other direction,
+\[
+                          12sU\le (L+2s)^2.                  \tag{11}
+\]
+Indeed, if \(s\ge h\), (9) gives \(s+U\le L\), and
+\((L+2s)^2-12s(L-s)=(L-4s)^2\). If \(s<h\), then
+\[
+ sU=s(S-h)+(h-s)X
+      \le s(L-h)+(h-s)(L-3h)
+      =(L+2s)h-3h^2\le (L+2s)^2/12.
+\]
+The quadratic \((L+2s)^2-12(16+8s)/5\) is increasing for \(s\ge0\)
+and is negative at \(13/10\), where its value is
+\((159/20)^2-1584/25\). This proves \(s>13/10\).
+In particular \(s>h\) since \(h\le L/5\).
+
+\smallskip\noindent\textit{The saving.}
+Since \((x-h)(y-h)\ge0\), we have
+\[
+ h(s-h)\le(1-h^2)xy .
+\]
+In particular \(h<1\). Now \(s^2-1>s/2\) and
+\[
+ (s-h)^2=(1-h^2)(s^2-1)+(sh-1)^2 .
+\]
+Consequently
+\[
+ \Delta\ \ge\ \frac{h^2(s-h)^2}{s(1-h^2)}
+            \ >\ \frac{h^2}2 .
+\]
+At length five we thus have \(S^2=(S'+\Delta)^2>27+5h^2\)
+by (10) and \(S'>5\). Earlier reductions only decreased \(S\),
+and \(h\ge t\). This proves (7).
+\end{proof}
+
+\section{The integer bound}
+
+\begin{proof}[Proof of Theorem~\ref{thm:cycle}]
+Consider \(\alpha_j=\tau\beta_j\) as above and write \(S=N\tau\).
+Assume \(W_N\tau^2\le N\). We show that this is possible only for
+a balanced triple.
+
+First suppose \(m\ge5\) and \(N\ge6\).
+The three residues of \(N\) modulo three give
+\(N^3-27W_N=0,\,3N-2,\,3N+2\), respectively. Therefore
+\[
+ S^2 \le 27+(3+2/N)\tau^2 \le 27+\tfrac{10}{3}\tau^2 .
+\]
+For \(N\ge8\), substituting \(\tau=S/N\) yields
+\(S^2\le2592/91<(107/20)^2\).
+For \(N=6,7\), using \(W_6=8,\ W_7=12\) gives respectively
+\(S^2\le27,\ S^2\le343/12\), also below \((107/20)^2\).
+Lemma~\ref{lem:gap} now gives the contradiction \(S^2>27+5\tau^2\).
+
+The only other case with \(m\ge5\) is \(m=N=5\).
+Here all the integer weights are one. The trace is
+\(\tau(\tau^4-5\tau^2+5)\), so it cannot vanish for
+\(r=\tau^2\le5/4=N/W_N\), since
+\[
+ r^2-5r+5=(r-5/4)^2+\tfrac52(5/4-r)+5/16.
+\]
+
+It follows that \(m=3\). For every such solution the trace equation
+gives \(\tau^2=N/(\beta_0\beta_1\beta_2)\).
+The largest product of three positive integers summing to \(N\)
+is \(W_N\), and equality occurs exactly for balanced triples.
+Indeed transferring a unit from \(v\) to \(u\) increases their
+product by \(v-u-1\) when \(v\ge u+2\), and every balanced triple
+has product \(W_N\). This proves the claim in both directions.
+\end{proof}
+
+
+\section{The polynomial of an odd diagram}
+
+Keep the integer weights of Theorem~\ref{thm:cycle}. Call a nonempty
+subset \(A\subseteq\mathbb Z/m\mathbb Z\) admissible when successive
+chosen indices have odd cyclic gaps. Adjacent indices have gap one,
+and the gap of a singleton is \(m\). Set
+\[
+ g(X)=\sum_{A\ {\rm admissible}}
+          \left(\prod_{j\in A}\beta_j\right)X^{m-|A|}.
+\]
+This writes the polynomial of \cite[(3.35)]{F} in half-turn order.
+To see the change of indexing, take the vertices of a regular
+\(m\)-gon and their antipodes. The \(2m\) marks alternate in sign
+at intervals \(\pi/m\). Starting at vertex zero, the underlying
+vertex label at mark \(j\) is \(2^{-1}j\bmod m\), where
+\(2^{-1}=(m+1)/2\bmod m\). Thus the first \(m\) marks list each
+label once, and the next \(m\) repeat them with opposite signs.
+A selection of vertices and their antipodes still alternates exactly
+when the retained marks have odd gaps, including across the cut.
+For three or more selected vertices, alternation says that each
+arc between successive selected vertices contains one selected
+antipode. Equivalently the selected vertices have distinct opposite
+sides, the one-to-one condition in the count preceding
+\cite[(3.33)]{F}. Singletons give the coefficient \(N\).
+
+\begin{corollary}\label{cor:roots}
+Every complex root \(r\) of \(g\) is purely imaginary and satisfies
+\[
+ |r|\le \sqrt{W_N/N}.
+\]
+Equality holds exactly for a balanced triple of weights.
+\end{corollary}
+
+\begin{proof}
+Let \(P(X)\) be the product, in the same chronological convention
+as \(T\), of the matrices
+\[
+ P_j(X)=\begin{pmatrix}\beta_j&X\\ X&0\end{pmatrix}.
+\]
+In the trace expansion, a diagonal step must use the first state
+to have nonzero weight. Each off-diagonal step changes state.
+Between diagonal steps the number of changes must be even. Since
+\(m\) is odd, changes alone cannot form a closed walk. Every
+admissible set of diagonal steps determines exactly one closed
+walk, as fixing the state at any diagonal step fixes all the others.
+Hence \(\operatorname{tr} P(X)=g(X)\).
+
+At a root \(r\) we have \(r\ne0\) because \(g(0)=\prod_j\beta_j>0\).
+The product has determinant \(-r^{2m}\) and zero trace, so it has
+eigenvalue \(r^m\). Taking a corresponding nonzero initial vector
+and advancing by \(P_j(r)/r\) gives a periodic solution of
+\[
+ z_{j+2}-z_j=c\beta_j z_{j+1},\qquad c=1/r .
+\]
+Take real scalar products with \(z_{j+1}\) and sum over the period.
+The consecutive scalar products cancel, giving
+\[
+       0=\operatorname{Re}(c)\sum_j\beta_j|z_{j+1}|^2 .
+\]
+The sum is positive. Thus \(c\), and hence \(r\), is purely
+imaginary. Conjugating the solution if necessary makes the
+coefficient \(-\mathrm{i}/|r|\). Theorem~\ref{thm:cycle} with
+\(\tau=1/|r|\) proves the result.
+\end{proof}
+
+\Needspace{5\baselineskip}
+\small\smallskip\noindent\textit{Formal proof.}
+The \href{https://github.com/F1Justin/MathLab/tree/simplex-projections-v1.0.0/papers/editions/simplex-projections/lean}{Lean 4 supplement}
+proves both theorems and the corollary, including attainment of
+the maximum, the equality characterization, and the expansion of
+\(g\) by odd cyclic gaps.
+
+\smallskip\noindent\textit{Authorship.}
+Chengyi Fang initiated MathLab, set its research and verification goals and authorized publication.
+OpenAI Codex agents developed the mathematics, wrote the manuscript and Lean proofs and ran the checks. There was no independent human verification.
+The text is licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} and the original code under the MIT license.
+
+\small
+\begin{thebibliography}{Z}
+\bibitem[F]{F}
+P. Filliman, \emph{The extreme projections of the regular simplex},
+Trans. Amer. Math. Soc. \textbf{317} (1990), 611--629.
+\href{https://www.ams.org/journals/tran/1990-317-02/S0002-9947-1990-0989573-6/S0002-9947-1990-0989573-6.pdf}{Original article}.
+\bibitem[P]{P}
+C. Pandis, \emph{On extremal volume projections of the simplex and the cube},
+\href{https://arxiv.org/abs/2601.18436v1}{arXiv:2601.18436v1} (2026).
+\bibitem[Z]{Z}
+L. Zhou, \emph{Minimum-volume projections of a regular simplex and sharp stability},
+\href{https://arxiv.org/abs/2612.37348v1}{arXiv:2612.37348v1} (2026).
+\end{thebibliography}
+\end{document}

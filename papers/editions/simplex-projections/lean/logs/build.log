@@ -1,0 +1,100 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+plausible 054b228ce0ac61d767c6e71ba73a24728f191b72
+LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9
+importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0
+proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203
+aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a
+Qq ff055a2fcc835935e0ae607339b455a5f5896b4b
+batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458
+Cli 50810f72af7618bee62fe9800dc26e806c188703
+Fresh output directory. No project files in the dependency search path.
+f67ae185e46e220f4bb90b899323cb0e4f93f8ee0734b03b2afe67c581bbac06 GaleGap.lean
+01a5abae658570030b1899ebbe500a672b6c4e7add702b58f18a1d9dda94652b GaleTransfer.lean
+b53b896a016cfc8a34bae78e9029d6530d0e62f1c2cd331db9d7285b41d43d04 GaleCycle.lean
+14e8a0ae3614f0e5278adafb71b31a00d82d8bb8d0c5420cabfc4861167cb943 GaleRounding.lean
+fa5196b5bb90d370deca66c07864d223ccede6db059d7601b641b89ad1824b0e GaleTrace.lean
+09a0bb7237e03f00abce7a9fb6f5259699bb777c9f1f2cb088ce0c9ae9789b91 GaleSpectral.lean
+20cd1fe94a8791a6def8db46380fc2c8388091992ced4fb0773c360cdc21a23b GaleRuns.lean
+fd1991648407196117a76ffffedb228d1aee785afdb8fdecd37b91c61583eb47 GaleWord.lean
+d49069298db2a88082791fc2bec5f956f2b17f073e3a582fa383bc4b15bb90e2 GaleEnergy.lean
+f38b4ad862c730fdecbfc6a81454c0331df0746c1e2a85c2424ed4d108f2c968 GaleStationary.lean
+7f1afb1d865b217563ddb41362f71bea96f70a1f92acfa246f61dda502da93b9 GaleOptimize.lean
+85512670fe2e55ca25cc3ce2de0694f65912853e69f436730f12a80d6f9ccfb7 GaleFiberDefs.lean
+9bec9bbcc6702b65694baaa502e29d8a500abce770e26721bedf51790ac178d9 GaleFiberFrame.lean
+2db620a5cfb5c847373a8344b660686be126e0c9a2635d7682796f5a92574e4d GaleFiberWeights.lean
+6c7f35de5a022fe6d976dc8af543f09d190c157aa260eb8d5511d99e54f52517 GaleFiberCut.lean
+f189b6f49fd0f56078a44d2461dc83c62a3e4131da8c84da984a3188bb2a5d3b GaleFiber.lean
+11eb28f6e37ea31a2f4c734a7c65da87f6b9d758e32185f03d9d58fb88c96af7 GaleMinorFrame.lean
+5a3fa3425aabf57e768670077778f9b24fb48b470594d67d4e22c746f2f21a7e GaleMinorBlock.lean
+39767da56de1fcde9016a14c24938b7196aa78329fc9cdb3a33e4ddbd57461c6 GaleMinor.lean
+39c95c0ebc7115ee35d6022c86014ac4494f125fa0816b4f7bba2110a8c10ccb GaleOrder.lean
+3a3dc132d9ad6eb5d33be40780c449b9b46fbd55f0e839b46cda3878c376c174 GaleTriangle.lean
+0c363526463e5816336918ef28f4481b03fa40067f236a68da4169dcea854ef3 GalePartition.lean
+947ae7705559685a4f4fd2f0c842c2ab9327cf62abd78ead7b74efd8733db044 GaleAttainment.lean
+495f4cc8b4c1176ef7cf691bd25d39adb5213df40e7f8238b6068392bda2a93b GaleEquality.lean
+99172b4b89dfba8e4ed93cca6bee3602e0f260f3f2d60e91817ddd3d2f9ce194 GalePlanes.lean
+7f2d56318248c0c7d3c2a8a5b080d98c65d7968bcd68b079cb36355190cadff2 GaleMeasure.lean
+a3bc656ea41f7c98456260605772f1f5f5885b2771012824f63f97a27e613222 GaleMeasureSimplex.lean
+adaa400e4a7b476c85a690dca38d926bb5201579abc3dcbbbdc29c4954fe5d3a GaleMeasureUnion.lean
+710095f4bb3336a306d9ce5b77df7b6ae8b1e24afe2d414f7740a09011635dd9 GaleMeasureLabels.lean
+3b382bda27b5fef4c069e2e0b098227dabf709969635ea7884ebd147b7e19d24 GaleMeasureCells.lean
+4044b227dd3504693e7a3399ba55e0a2b9015c431187f2664cb56973194f1b31 GaleMeasureKernel.lean
+7b1eac08262c030039d4ba68be3f8905b550dd65fc0d7462da86953b2e8e953d GaleMeasureProjection.lean
+3a6e89718d5ec82d69f99d56336f4167749102d2bdba31cd28cd5adc854c9713 GaleMeasureCoordinates.lean
+386c7406e8d18deb53a7b8333ccc381c38136967b7b084b37cf3ce641c31a5dd GaleMeasureSpace.lean
+c5f49d48d9e978ae192241e7ab3e89695b1d31b91580773dbe038796fa4c6a16 GaleEuclidean.lean
+d9121d636f2e4a70935a996626fceecabf3212f7fc0f46ed9a6ba2bb4e99023c GaleAxes.lean
+e077c3e4f40d3b2781f0e5f910d262db98cf4a0e8b2e033b3df6822fb194449e GaleSubspace.lean
+4531cd39d3ebb535255cb3aeefc33abfd2fdf4017be5729b5a8e10d991dab1a6 GaleFrameBound.lean
+78bf60ef7793cecf5443ce67a137ba7ac31c56fc621895a990fcdc01367327d2 GaleProjection.lean
+dbc7fefa985d08db6439ae7a8b7badc8d34f17dcd6ab97e7e81631ef962f3691 GaleSubspaceVolume.lean
+e0743eb99573d0b2a3d0834e40ba310794f1115f08d5509045173f9d335a3b1d GaleRootTransfer.lean
+30736d3397c7be031ec635895cb7c347f2893d38f4f47862a79ad357d80c16f7 GaleRootBound.lean
+41b88bf5a1196dd948c5bcdfd5ff39493fa17de25a11c9b6f834ce9ab0ae1120 GaleRootMasks.lean
+13c0a77703897d51f5679427cd2ece77b79f62e11dc492e6472228a233b34c6c GalePolynomial.lean
+d2c325374ce005b3eb24ae64bb86313bb5f3191dde2643742180726c1f9c3df9 CheckEdition.lean
+'Gale.simplex_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.simplex_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.odd_cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.Diagram.polynomial_root_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.volume_projection_gale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.galeSum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.subspace_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.fiber_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.fiber_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.cell_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.volume_simplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.volume_projection_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.cut_as_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.MaximalWord.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.Scan.odd_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.Scan.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.word_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.FiberFrame.cut_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.FiberFrame.volume_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.triangle_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.exists_balanced_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.solution_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.transfer_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.tr_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.last_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.last_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.odd_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.small_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.triple_best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.trace_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.Diagram.masks_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.Diagram.masks_nodup' depends on axioms: [propext, Quot.sound]
+'Gale.Diagram.admissible_iff' depends on axioms: [propext, Quot.sound]
+'Gale.Diagram.unique_walk' depends on axioms: [propext, Quot.sound]
+'Gale.Diagram.eval_eq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.Diagram.cyclic_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gale.Diagram.root_bound_of_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exporting the dependency closure of 37 declarations.
+{"meta":{"exporter":{"name":"lean4export","version":"3.1.0"},"format":{"version":"3.1.0"},"lean":{"githash":"611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9","version":"4.36.0"}}}
+b12adc21fda1e1afe778bf39346576fea612334955c72bf2fae143b998439736 proof.ndjson
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Uses axioms: propext, Quot.sound, Classical.choice
+Verified 45 modules and 37 axiom reports.
