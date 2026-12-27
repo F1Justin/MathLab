@@ -20,7 +20,7 @@
   },
   "hexagon": {
     "id": "2612.09050",
-    "status": "submitted",
+    "status": "public",
     "received_utc": "2026-12-27T04:45Z",
     "source_package_sha256": "c7019a815d08b94591fa3e48448cdc3cfe04945680791ce53578c7cbf870d945",
     "source_file": "simplex-projections.tex",
@@ -31,7 +31,15 @@
     ],
     "license": "CC BY 4.0",
     "text": "Primarily AI-generated",
-    "human_understanding": "No parts"
+    "human_understanding": "No parts",
+    "version": "2612.09050v1",
+    "url": "https://hexagonmath.org/2612.09050v1",
+    "source_url": "https://hexagonmath.org/src/2612.09050v1",
+    "pdf_url": "https://hexagonmath.org/pdf/2612.09050v1",
+    "source_sha256": "baef6142834e89009926acb54d02cda5eac10a3dedb5ca5490f4d4e944670b03",
+    "pdf_sha256": "698a1df1852ab9cf717d0c204f23b5c9ac351d0fffaff2d0fb5b5694b0caee7d",
+    "pages": 5,
+    "verified_utc": "2026-12-27T04:55:37.113452+00:00"
   },
   "verification": {
     "modules": 45,
