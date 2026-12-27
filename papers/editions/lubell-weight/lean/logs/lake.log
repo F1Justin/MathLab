@@ -1,0 +1,49 @@
+✔ [2598/2847] Built Lubell.Basic (621ms)
+✔ [3555/3575] Built Lubell.Positive (760ms)
+✔ [3557/3575] Built Lubell.DualCount (853ms)
+✔ [3558/3575] Built Lubell.Boundary (913ms)
+✔ [3563/3575] Built Lubell.Layer (999ms)
+✔ [3567/3575] Built Lubell.Refinement (1.0s)
+✔ [3569/3575] Built Lubell.Average (609ms)
+✔ [3571/3575] Built Lubell.Negative (1.0s)
+✔ [3573/3773] Built Lubell.Sharp (751ms)
+✔ [4447/4470] Built Lubell.Transfer (906ms)
+✔ [4456/4470] Built Mirror.Code (1.2s)
+✔ [4460/4470] Built Mirror.Blocker (1.2s)
+✔ [4463/4470] Built Mirror.Family (968ms)
+✔ [4465/4472] Built Lubell.Limit (1.6s)
+✔ [4467/4920] Built Lubell (767ms)
+✔ [4897/4923] Built Lubell.MirrorLimit (1.3s)
+ℹ [4911/4923] Built Verify (808ms)
+info: Verify.lean:39:0: 'Lubell.isMaxAC_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:40:0: 'Lubell.minimum_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:41:0: 'Lubell.lower_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:42:0: 'Lubell.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:43:0: 'Lubell.refined_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:44:0: 'Lubell.positive_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:45:0: 'Lubell.negative_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:46:0: 'Lubell.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:47:0: 'Lubell.finite_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:48:0: 'Lubell.hpw_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:49:0: 'Lubell.hpw_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:50:0: 'CheckHPW.q1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:51:0: 'CheckHPW.q2' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [4914/4923] Built Mirror.Incidence (1.5s)
+✔ [4916/4923] Built Mirror.Estimate (1.0s)
+✔ [4918/4923] Built Mirror (914ms)
+ℹ [4921/4923] Built CheckMirror (844ms)
+info: CheckMirror.lean:22:0: 'Lubell.Mirror.code_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckMirror.lean:23:0: 'Lubell.Mirror.code_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckMirror.lean:24:0: 'Lubell.Mirror.hits_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckMirror.lean:25:0: 'Lubell.Mirror.blocker' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckMirror.lean:26:0: 'Lubell.Mirror.low_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckMirror.lean:27:0: 'Lubell.Mirror.low_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckMirror.lean:28:0: 'Lubell.Mirror.double_maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckMirror.lean:29:0: 'Lubell.Mirror.double_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckMirror.lean:30:0: 'Lubell.Mirror.double_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckMirror.lean:31:0: 'Lubell.Mirror.small_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckMirror.lean:32:0: 'Lubell.mirror_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckMirror.lean:33:0: 'Lubell.mirror_construction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckMirror.lean:34:0: 'Lubell.Mirror.asymptotic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CheckMirror.lean:35:0: 'Lubell.Mirror.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4923 jobs).

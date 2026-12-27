@@ -1,0 +1,21 @@
+name = "lubell"
+version = "1.0.0"
+defaultTargets = ["Lubell", "Mirror", "Verify", "CheckMirror"]
+moreLeanArgs = ["-j1", "-DwarningAsError=true"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Lubell"
+
+[[lean_lib]]
+name = "Verify"
+
+[[lean_lib]]
+name = "Mirror"
+
+[[lean_lib]]
+name = "CheckMirror"

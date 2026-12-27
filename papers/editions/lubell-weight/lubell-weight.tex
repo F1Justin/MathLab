@@ -1,0 +1,186 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[left=21.5mm,right=21.5mm,top=21mm,bottom=21mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amsthm,mathtools,booktabs}
+\usepackage{newtxtext,newtxmath,microtype}
+\usepackage{graphicx,enumitem,xurl,needspace,fancyhdr,titlesec,xcolor}
+\definecolor{link}{HTML}{15536A}
+\definecolor{ink}{HTML}{152938}
+\definecolor{muted}{HTML}{4B5A65}
+\usepackage[colorlinks,linkcolor=link,urlcolor=link,citecolor=link,pdfstartview=FitH]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={The exponential rate of the minimum Lubell weight of a maximal antichain},pdfauthor={Chengyi Fang (MathLab, project lead)},pdfsubject={Maximal antichains in the Boolean lattice},
+ pdfkeywords={maximal antichains, Lubell weight, Boolean lattice, binary vector spaces}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape\color{muted}Minimum Lubell weight of a maximal antichain}
+\fancyhead[R]{\small\color{muted}MathLab}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\setlength{\parindent}{1.18em}
+\setlength{\parskip}{0.12em plus 0.05em}
+\setlength{\emergencystretch}{1.6em}
+\setlist{itemsep=.25em,topsep=.30em,leftmargin=1.6em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\DeclareUnicodeCharacter{220E}{\ensuremath{\square}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\titleformat{\section}{\color{ink}\bfseries\large}{\thesection}{.65em}{}
+\titleformat{\subsection}{\color{ink}\bfseries}{\thesubsection}{.65em}{}
+\titlespacing*{\section}{0pt}{1.25em plus .18em minus .1em}{.40em}
+\titlespacing*{\subsection}{0pt}{.95em plus .15em}{.25em}
+\clubpenalty=8500
+\widowpenalty=8500
+\displaywidowpenalty=8500
+\raggedbottom
+\theoremstyle{definition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\begin{document}
+\setlength{\abovedisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{6pt plus 1pt minus 1pt}
+\setlength{\belowdisplayshortskip}{4pt plus 1pt minus 1pt}
+\thispagestyle{plain}
+\begin{center}
+{\fontsize{20}{23}\selectfont\color{ink}\bfseries The exponential rate of the minimum Lubell\\weight of a maximal antichain\par}
+\vspace{.85em}
+{\large Chengyi Fang\par}
+\vspace{.28em}
+{\small\color{muted} MathLab, project lead \enspace$\cdot$\enspace 27 December 2026\par}
+\end{center}
+
+\begin{abstract}
+The Lubell weight of a family of sets is the expected number of its members
+on a uniform maximal chain. We prove that its minimum over maximal
+antichains in the Boolean lattice on $n$ points is $2^{-n/2+O(\log n)}$.
+This answers Questions 1 and 2 of Horn, Paprzycki and Walsh.
+A random binary matrix gives two types of certificates, representations
+of a target vector and linear functionals separating it from a subspace.
+A second construction attains the same exponential rate under closure
+by complementation.
+\end{abstract}
+
+Let \(n\ge1\). A maximal antichain in \(2^{[n]}\) consists of pairwise incomparable sets and is maximal under inclusion of families. An antichain is maximal exactly when every subset of \([n]\) is comparable with a member. Write \[
+L(\mathcal F)=\sum_{A\in\mathcal F}\binom n{|A|}^{-1},
+\qquad
+L_n=\min_{\mathcal F\text{ maximal antichain}}L(\mathcal F).
+\] Horn, Paprzycki and Walsh \cite[Theorems 1.2 and 1.3]{HPW} found bounds with exponential bases \(1/\sqrt 2\) and \(4/5\). They attained the lower base for families satisfying just the comparability requirement. Questions 1 and 2 in their Section 6 ask whether the antichain constraint increases the exponential base and whether a limit exists.
+
+\begin{theorem} For \(m=\lceil n/2\rceil\) and every integer \(1\le r\le n\), \[
+ \binom m{\lfloor m/2\rfloor}^{-1}\ \le\ L_n\
+ \le\ r\,2^{-r}+(n-r+3)2^{r-1-n}-2^{-n}.          \tag{1}
+\] In particular \(L_n=2^{-n/2+O(\log n)}\) and \[
+ \lim_{n\to\infty} L_n^{1/n}=1/\sqrt2.
+\]
+\end{theorem}
+
+For the lower bound we give the middle-layer argument of \cite[Theorem 3.2]{HPW} with explicit rounding. For the upper bound we sample a binary matrix of unrestricted rank. If its columns fail to span the target, the only maximal negative set is the whole ground set. The expectation includes this case. Both constructions appeared in preliminary form in \cite{note}.
+
+\section{The two boundaries of an increasing property}
+
+Call the members of an increasing family \(\mathcal U\subseteq2^{[n]}\) positive and the other sets negative. Let \(\mathcal P\) be the inclusion-minimal positive sets and \(\mathcal N\) the inclusion-maximal negative sets.
+
+\begin{lemma} The family \[
+ \mathcal P\ \cup\
+ \{N\in\mathcal N:\text{ there is no }P\in\mathcal P\text{ with }N\subseteq P\}
+                                                        \tag{2}
+\] is a maximal antichain.
+\end{lemma}
+
+\Needspace{4\baselineskip}\noindent\textbf{Proof.} Each boundary separately is an antichain. Positivity is increasing, so no positive set is contained in a negative one. The deletion in (2) precludes the opposite comparison. Every positive set contains a member of \(\mathcal P\). Every negative set is contained in a member of \(\mathcal N\), by finiteness. If this member was deleted, the negative set is still contained in the member of \(\mathcal P\) that caused its deletion. These alternatives prove maximality. \(\square\)
+
+\section{Binary witnesses}
+
+Fix \(y\ne0\) in \(V=\mathbb F_2^r\). Choose \(v_1,\ldots,v_n\) independently and uniformly in \(V\), including zero as a possible value. A set \(X\) is positive if \(y\) belongs to the span of its columns \(v_i\), \(i\in X\). This property is increasing.
+
+\textbf{Positive boundary.} If \(P\) is minimal positive, each representation of \(y\) on \(P\) uses every column. As 1 is the only nonzero scalar, this gives \[
+ \sum_{i\in P}v_i=y.                                    \tag{3}
+\] The columns on \(P\) are independent. Indeed, a nonempty subcollection summing to zero could be removed from (3). Thus \(1\le |P|\le r\). For each fixed nonempty set \(S\) the sum of its columns is uniform on \(V\), as is seen by conditioning on all but one of those columns. Hence \[
+ \mathbb E L(\mathcal P)
+ =\sum_{j=1}^r\binom nj^{-1}\sum_{|S|=j}\Pr(S\in\mathcal P)
+ \le r2^{-r}.                                           \tag{4}
+\]
+
+\textbf{Negative boundary.} For any negative \(N\) there is a linear functional \(\lambda:V\to\mathbb F_2\) which vanishes on the span of its columns and has \(\lambda(y)=1\). To see this, append \(y\) to a basis of that span, extend to a basis of \(V\), and give value 1 to \(y\) and 0 to all other basis vectors. The set \[
+ Z_\lambda=\{i:\lambda(v_i)=0\}
+\] contains \(N\) and is itself negative. For maximal negative \(N\), equality follows.
+
+For a fixed set \(S\) of size \(j\), let \(D_S\) count the functionals with \(\lambda(y)=1\) and \(Z_\lambda=S\). There are \(2^{r-1}\) choices with \(\lambda(y)=1\), by specifying the remaining basis values. For each such choice the bits \(\lambda(v_i)\) are independent and fair. Thus \[
+ \mathbb E D_S=2^{r-1-n}.                               \tag{5}
+\] If \(S\in\mathcal N\) and its columns have rank \(d\), the basis construction leaves \(r-d-1\) values free and every resulting zero set equals \(S\). Hence \(D_S\ge 2^{\max(0,r-1-j)}\) on this event. From (5) we obtain \[
+ \Pr(S\in\mathcal N)\le 2^{\min(j,r-1)-n}.              \tag{6}
+\] Summing (6) over ranks, using an empty sum if \(r=1\), gives \[
+ \mathbb E L(\mathcal N)
+ \le 2^{-n}\sum_{j=0}^{r-2}2^j+(n-r+2)2^{r-1-n}
+ =(n-r+3)2^{r-1-n}-2^{-n}.
+\] By Lemma 2 each outcome yields a maximal antichain of weight at most \(L(\mathcal P)+L(\mathcal N)\). Its minimum over the sample space is at most its mean. Combining with (4) proves the upper bound in (1).
+
+\section{The lower bound}
+
+Put \(h=\lfloor n/2\rfloor\) and take \(X\) uniformly among the \(h\)-sets. For any fixed \(A\) of size \(j\), counting pairs of nested sets gives \[
+ \Pr(X\text{ comparable with }A)
+ =\binom nj^{-1}
+ \begin{cases}
+ \binom hj & j\le h,\\
+ \binom {n-h}{n-j}&j>h.
+ \end{cases}
+\] Both numerators are at most \(\binom m{\lfloor m/2\rfloor}\). By maximality the union of the events over \(A\in\mathcal F\) has probability 1. Summing proves the first inequality of (1). Since the largest entry in row \(m\) lies between \(2^m/(m+1)\) and \(2^m\), taking \(r=m\) in the upper bound proves both asymptotic assertions. \(\square\)
+
+\section{Complement symmetry can also be imposed}
+
+\begin{theorem} For every \(n\ge4\), let \(m=2d+1\) be the largest odd integer strictly below \(n\). There is a family \(\mathcal A\subseteq 2^{[m]}\) with \(|A|\le d+1\) for every \(A\in\mathcal A\) such that \[
+ \mathcal F=\mathcal A\cup\{[n]\setminus A:A\in\mathcal A\}
+\] is a maximal antichain in \(2^{[n]}\), \(|A\cap B|\) is odd for all \(A,B\in\mathcal A\) (including \(A=B\)), and \[
+ L(\mathcal F)
+ \le \frac{2}{2^d+1}
+   \sum_{\substack{1\le j\le d+1\\j\ {\rm odd}}}
+   \frac{\binom mj}{\binom nj}
+ =O(n2^{-n/2}).
+\] In particular the minimum for complement-closed maximal antichains has the same exponential rate.
+\end{theorem}
+
+\Needspace{4\baselineskip}\noindent\textbf{Proof.} Work on \(\mathbb F_2^m\) with its ordinary dot product, let \(u\) be the all-ones vector and put \(E=u^\perp\), the space of even-weight vectors. The form on \(E\) is alternating since \(v\cdot v=v\cdot u=0\) for \(v\in E\). It is nondegenerate since \(E^\perp\) in the whole space is spanned by \(u\) and \(u\cdot u=1\). We have \(\dim E=2d\).
+
+Choose uniformly among the \(d\)-dimensional subspaces \(D\subseteq E\) whose vectors have zero dot product with one another. Such a subspace exists by taking the span of the vectors \(e_{2i-1}+e_{2i}\), \(1\le i\le d\). Every nonzero \(v\in E\) has the same probability of belonging to \(D\). Indeed, choose \(w\in E\) with \(v\cdot w=1\). The span of \(v,w\) is a nondegenerate plane, and its orthogonal complement in \(E\) is again nondegenerate and alternating. Repeating the operation gives a basis of pairs with all pairings zero except for the two orders of a matched pair. Sending one such basis to another preserves the form and sends any chosen nonzero vector to any other. Counting nonzero vectors now gives \[
+ \Pr(v\in D)=\frac{2^d-1}{2^{2d}-1}=\frac1{2^d+1}.
+\]
+This is the incidence probability in the classical calculation of the average weight enumerator of binary self-dual codes \cite[proof of Theorem 37]{RS}. The correspondence sends \(D\) to \((D\times\{0\})+\langle\mathbf1_{m+1}\rangle\).
+
+The orthogonal complement of \(D\) in the full space equals \(D+\langle u\rangle\), by containment and dimension. Consequently the coset \(C=u+D\) is precisely the set of vectors orthogonal to \(D\) with dot product 1 against \(u\). Any two vectors of \(C\) have dot product 1.
+
+For any \(X\subseteq[m]\), either \(X\) or its complement contains the support of a vector of \(C\). In fact, if no vector in \(C\) is supported on \(X\), the restriction of \(u\) to \([m]\setminus X\) is outside the corresponding projection of \(D\). A functional separating them, extended by zero on \(X\), has coefficient vector in \(D^\perp\) with dot product 1 against \(u\). This vector lies in \(C\) and is supported outside \(X\).
+
+Take \(\mathcal A\) to consist of the inclusion-minimal supports of \(C\). For such a support \(A\), the projection from \(D\) to coordinates outside \(A\) is injective, since adding a nonzero vector of \(D\) supported in \(A\) would strictly shrink the support. Thus \(d\le m-|A|\), giving \(|A|\le d+1<m\). The odd intersections prevent \(A\subseteq[n]\setminus B\). An unused point in \([n]\setminus[m]\) prevents the reverse comparison. Within each of the two parts incomparability follows from minimality. Applying the dichotomy to \(X\cap[m]\) for any \(X\subseteq[n]\) proves maximality on the full ground set.
+
+Each odd support of size below \(m\) corresponds, after addition of \(u\), to a nonzero vector of \(E\). Its probability of occurring in \(\mathcal A\) is therefore at most \(1/(2^d+1)\). Counting by size and doubling for complements bounds the expected weight by the displayed sum in Theorem 3. Some choice of \(D\) therefore attains at most that bound. The estimate is \(O(n2^{-n/2})\) because each ratio of binomial coefficients is at most one and \(d=n/2+O(1)\). The lower exponential bound is inherited from Theorem 1. \(\square\)
+
+\smallskip\noindent\textit{Further question.}
+The middle layer gives a lower bound of order $\sqrt n\,2^{-n/2}$
+by Stirling's formula, while the upper bound has order $n\,2^{-n/2}$.
+Determining the correct polynomial factor remains open in this argument.
+
+\Needspace{5\baselineskip}
+\small\smallskip\noindent\textit{Formal proof.}
+The \href{https://github.com/F1Justin/MathLab/tree/lubell-weight-v1.0.0/papers/editions/lubell-weight/lean}{Lean 4 supplement} proves both finite estimates, the two limits and the structural assertions of Theorem 3. The formal proof uses transvections for the symmetry argument.
+
+\smallskip\noindent\textit{Authorship.}
+Chengyi Fang initiated MathLab, set its research and verification goals and authorized publication.
+OpenAI Codex agents developed the mathematics, wrote the manuscript and Lean proofs and ran the checks. There was no independent human verification.
+The text is licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0} and the original code under the MIT license.
+
+\small
+\begin{thebibliography}{HPW}
+\bibitem[HPW]{HPW}
+P. Horn, A. Paprzycki and S. L. Walsh,
+\emph{Maximal antichains of small LYM weight},
+\href{https://arxiv.org/abs/2612.22488v1}{arXiv:2612.22488v1} (2026),
+especially \href{https://arxiv.org/pdf/2612.22488v1\#page=21}{Section 6}.
+\bibitem[ML]{note}
+MathLab, \emph{The exponential rate of the minimum Lubell weight of a maximal antichain},
+\href{https://github.com/F1Justin/MathLab/blob/235d3d93a17ec1c4b5d8c86de36e565acc70411d/research/phase-twelve/antichains/proof.md}{research note}, 26 December 2026.
+\bibitem[RS]{RS}
+E. M. Rains and N. J. A. Sloane, \emph{Self-dual codes},
+in \emph{Handbook of Coding Theory}.
+\href{https://arxiv.org/pdf/math/0208001\#page=77}{arXiv:math/0208001, p.~77} (2002).
+\end{thebibliography}
+\end{document}
