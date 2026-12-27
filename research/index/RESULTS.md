@@ -1,6 +1,20 @@
 # 成果总表
 
-此版逐项登记 1107 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../phase-eleven/closeout/2026-12-12.md)
+此版逐项登记 1109 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../phase-eleven/closeout/2026-12-12.md)
+
+## 加权 Motzkin 游径严格向右交错的五个必要秩
+
+[论文](../../papers/editions/motzkin-threshold/motzkin-threshold.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/motzkin-threshold-v1.0.0) · [Lean 定理对照](../../papers/editions/motzkin-threshold/lean/VERIFICATION.md) · [核验记录](../../papers/editions/motzkin-threshold/lean/logs/build.log)
+
+### ML12-SC06
+
+[定理 1](../../papers/editions/motzkin-threshold/motzkin-threshold.tex#L101) 给 Motzkin 游径在第一、二步后为正的高度分别加权 $p,q\ge0$。无联合奖励时，所有 $n\ge3$ 的正根都与同秩自由多项式的正根严格向右交错，当且仅当 $p>cq$。这里 $c=25(1-5r^2)/44$，$r$ 是 $P_{12}^{(1,1)}$ 的最小正根，且 $0.5296<c<0.53$。只检查第 12 秩就足够。
+
+### ML12-SC07
+
+[定理 2](../../papers/editions/motzkin-threshold/motzkin-threshold.tex#L136) 若前两步后高度都为正时另加 $h\ge0$，只须检查 $4,6,8,10,12$ 五个秩的线性不等式。每个秩都能成为所有 $n\ge3$ 中唯一失效的一项。对 $q>0$，随着 $h/q$ 增大，决定边界的秩依次为 $12,10,8,6,4$。
+
+[前作定理 1](https://hexagonmath.org/pdf/2612.00305v1#page=2) 已覆盖行权不递增且非零的情形，固定秩的节点公式由该文的[表 (5)](https://hexagonmath.org/pdf/2612.00305v1#page=3) 直接推出。这里比较的是同一秩的正根。稿件、推导与形式化均由 AI 完成，发行时未经独立人工核验。
 
 ## 独立集多项式的稳定代换与诱导路判据
 
