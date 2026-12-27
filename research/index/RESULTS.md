@@ -1,6 +1,24 @@
 # 成果总表
 
-此版逐项登记 1104 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../phase-eleven/closeout/2026-12-12.md)
+此版逐项登记 1107 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../phase-eleven/closeout/2026-12-12.md)
+
+## 独立集多项式的稳定代换与诱导路判据
+
+[论文](../../papers/editions/induced-paths/induced-paths.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/induced-paths-v1.0.0) · [Lean 定理对照](../../papers/editions/induced-paths/lean/VERIFICATION.md) · [核验记录](../../papers/editions/induced-paths/lean/logs/build.log)
+
+### ML12-HU42
+
+[定理 1](../../papers/editions/induced-paths/induced-paths.tex#L98) 在每个顶点代入非零、系数非负的一次齐次式。任意正权重下都稳定，当且仅当图无诱导爪且满足以下判据。把各行归一到和为一，在任一诱导路上，取两条序号奇偶性不同的边。除非至少一条退化为点，它们的行向量线段必须共线且相对内部不交。
+
+### ML12-HU43
+
+[定理 2](../../papers/editions/induced-paths/induced-paths.tex#L120) 在无爪图上固定顶点符号。任意正的权重大小都只给出实根，当且仅当每条诱导路上的所有变号边有相同的序号奇偶性。
+
+### ML12-HU44
+
+[推论 3](../../papers/editions/induced-paths/induced-paths.tex#L443) 归一化后的行向量两两不同时，每个非完全连通分支上的行向量必须共线，且沿直线的排序满足如下条件。若 $i<j<k$ 且 $ik$ 为边，则 $ij,jk$ 也都是边。恰好具有这种顶点序的图允许两两不成比例的稳定代换，两个变量已经足够。
+
+[Leake 和 Ryder](https://arxiv.org/pdf/1610.00805#page=10) 给出了各行相互成比例及各顶点使用独立变量的两端情形。固定权重时，齐次化前后的稳定性等价也来自 [Borcea、Brändén 和 Liggett 的定理 4.5](https://arxiv.org/pdf/0707.2340#page=23)。稿件、推导与形式化均由 AI 完成，发行时未经独立人工核验。
 
 ## 正单形余维二投影的最大体积
 
