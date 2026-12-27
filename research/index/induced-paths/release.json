@@ -1,0 +1,67 @@
+{
+  "edition": "induced-paths",
+  "title": "Induced paths and stable substitutions in independence polynomials",
+  "version": "1.0.0",
+  "github": {
+    "tag": "induced-paths-v1.0.0",
+    "url": "https://github.com/F1Justin/MathLab/releases/tag/induced-paths-v1.0.0",
+    "published_at": "2026-12-27T04:51:09Z",
+    "commit": "efbe105bc6b1ae711a3215283f801e9c3d0aedb2",
+    "verified_utc": "2026-12-27T04:51:24.002437+00:00"
+  },
+  "zenodo": {
+    "record": "25676468",
+    "url": "https://zenodo.org/records/25676468",
+    "doi": "10.5281/zenodo.25676468",
+    "version": "1.0.0",
+    "published_at": "2026-12-27T04:53:54.478686+00:00",
+    "datacite": "findable",
+    "verified_utc": "2026-12-27T04:54:13.858662+00:00"
+  },
+  "hexagon": {
+    "id": "2612.09055",
+    "status": "submitted",
+    "received_utc": "2026-12-27T04:59Z",
+    "source_package_sha256": "2750d0af2c6475bf97132e99d4d179208d62df7842c86c486c21c774a637e025",
+    "source_file": "induced-paths.tex",
+    "source_sha256_prefix": "e931b10fd6a91b4f",
+    "subject": "math.CO",
+    "msc": [
+      "05C31"
+    ],
+    "license": "CC BY 4.0",
+    "text": "Primarily AI-generated",
+    "human_understanding": "No parts"
+  },
+  "verification": {
+    "modules": 27,
+    "targets": 22,
+    "kernels": 1
+  },
+  "files": {
+    "SHA256SUMS": {
+      "sha256": "f8383c6e731a4d618765f76d50d64cf2120528a76ec4d6bb886246013e0ff48d",
+      "bytes": 436
+    },
+    "citations.bib": {
+      "sha256": "88ad5498df3103414f5ae30f405255f2b1b4697a61e33a21aa17f6258aec6a48",
+      "bytes": 377
+    },
+    "induced-paths-reproduction.zip": {
+      "sha256": "c914c4fdaa5b156f470bf17ad8bcc9bfd408f00fa5b3a7ab9e56633146a17ab7",
+      "bytes": 75023
+    },
+    "induced-paths-source.zip": {
+      "sha256": "3a1bf89ff6fa00ddf77165d2826f08f980d8adc6d681820ecfb43c1724273d83",
+      "bytes": 10315
+    },
+    "induced-paths.pdf": {
+      "sha256": "9533e7b7f6e5c9df2b90572e7ae11d6b58ba310498d81b711e6d07f21aa50361",
+      "bytes": 216118
+    },
+    "induced-paths.tex": {
+      "sha256": "e931b10fd6a91b4fe3571e2e87c1eb3f05adb611d5f4d65e9d600eb5ca8d375c",
+      "bytes": 25542
+    }
+  }
+}

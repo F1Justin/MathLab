@@ -4,7 +4,7 @@
 
 ## 独立集多项式的稳定代换与诱导路判据
 
-[论文](../../papers/editions/induced-paths/induced-paths.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/induced-paths-v1.0.0) · [Lean 定理对照](../../papers/editions/induced-paths/lean/VERIFICATION.md) · [核验记录](../../papers/editions/induced-paths/lean/logs/build.log)
+[论文](../../papers/editions/induced-paths/induced-paths.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/induced-paths-v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.25676468) · [发行记录](induced-paths/README.md) · [Lean 定理对照](../../papers/editions/induced-paths/lean/VERIFICATION.md) · [核验记录](../../papers/editions/induced-paths/lean/logs/build.log)
 
 ### ML12-HU42
 
