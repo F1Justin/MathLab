@@ -1,0 +1,67 @@
+{
+  "edition": "lubell-weight",
+  "title": "The exponential rate of the minimum Lubell weight of a maximal antichain",
+  "version": "1.0.0",
+  "github": {
+    "tag": "lubell-weight-v1.0.0",
+    "url": "https://github.com/F1Justin/MathLab/releases/tag/lubell-weight-v1.0.0",
+    "published_at": "2026-12-27T03:52:28Z",
+    "commit": "0a8c563dbe9208e544bf28ed41c95a255bee2f7f",
+    "verified_utc": "2026-12-27T03:53:07.124784+00:00"
+  },
+  "zenodo": {
+    "record": "25675303",
+    "url": "https://zenodo.org/records/25675303",
+    "doi": "10.5281/zenodo.25675303",
+    "version": "1.0.0",
+    "published_at": "2026-12-27T03:58:40.896174+00:00",
+    "datacite": "findable",
+    "verified_utc": "2026-12-27T03:59:15.232117+00:00"
+  },
+  "hexagon": {
+    "id": "2612.09018",
+    "status": "submitted",
+    "received_utc": "2026-12-27T04:09Z",
+    "source_package_sha256": "d18f676da8635964b48859506912be8d6a41fb552bac33f5faea0dbfe0113926",
+    "source_file": "lubell-weight.tex",
+    "source_sha256_prefix": "4415b6aa28c45ed3",
+    "subject": "math.CO",
+    "msc": [
+      "05D05"
+    ],
+    "license": "CC BY 4.0",
+    "text": "Primarily AI-generated",
+    "human_understanding": "No parts"
+  },
+  "verification": {
+    "modules": 21,
+    "targets": 27,
+    "kernels": 6
+  },
+  "files": {
+    "SHA256SUMS": {
+      "sha256": "3daea16ea7f51d84ce9d855fd80ac9f751b40f2f8bf74e62c506a49ebede1e74",
+      "bytes": 436
+    },
+    "citations.bib": {
+      "sha256": "97de185912488b2687eff48c687c00a2285dfbc42267258d4e4546aabb5160e6",
+      "bytes": 385
+    },
+    "lubell-weight-reproduction.zip": {
+      "sha256": "e8bc62d987cabd3ac46a3cb40ae93dc5f8970b650e56951ae336da875e606360",
+      "bytes": 49690
+    },
+    "lubell-weight-source.zip": {
+      "sha256": "686cbed7ef82a13c1fc4b4ee499698d541e353ef6f18b59de91ea7a09499251f",
+      "bytes": 5891
+    },
+    "lubell-weight.pdf": {
+      "sha256": "84f13ca672ca2d8e17a23d8e3885f79cb0f6e151685c674088ac3168e4f2b929",
+      "bytes": 179566
+    },
+    "lubell-weight.tex": {
+      "sha256": "4415b6aa28c45ed3731f92b4e4320eced2f6441192dfed8a1fccb14d1dfe3469",
+      "bytes": 14163
+    }
+  }
+}

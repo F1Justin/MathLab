@@ -4,7 +4,7 @@
 
 ## 极大反链的最小 Lubell 权
 
-[论文](../../papers/editions/lubell-weight/lubell-weight.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/lubell-weight-v1.0.0) · [Lean 定理对照](../../papers/editions/lubell-weight/lean/VERIFICATION.md) · [六个内核的重放记录](../../papers/editions/lubell-weight/lean/logs/build.log)
+[论文](../../papers/editions/lubell-weight/lubell-weight.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/lubell-weight-v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.25675303) · [发行记录](lubell-weight/README.md) · [Lean 定理对照](../../papers/editions/lubell-weight/lean/VERIFICATION.md) · [六个内核的重放记录](../../papers/editions/lubell-weight/lean/logs/build.log)
 
 ### ML12-AC01
 
