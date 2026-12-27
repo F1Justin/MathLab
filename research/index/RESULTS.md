@@ -1,6 +1,20 @@
 # 成果总表
 
-此版逐项登记 1099 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../phase-eleven/closeout/2026-12-12.md)
+此版逐项登记 1101 条定理、有限证书或严格障碍。每条记录以稳定标识关联原始材料、证明状态、发行和优先权。[机器可读台账](results.jsonl) · [原文定位](source-statements.jsonl) · [发行状态](../phase-eleven/closeout/2026-12-12.md)
+
+## 极大反链的最小 Lubell 权
+
+[论文](../../papers/editions/lubell-weight/lubell-weight.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/lubell-weight-v1.0.0) · [Lean 定理对照](../../papers/editions/lubell-weight/lean/VERIFICATION.md) · [六个内核的重放记录](../../papers/editions/lubell-weight/lean/logs/build.log)
+
+### ML12-AC01
+
+[定理 1](../../papers/editions/lubell-weight/lubell-weight.tex#L69) 对完整布尔格给出每个 $1\le r\le n$ 的有限上界及显式取整下界。极大反链最小权为 $2^{-n/2+O(\log n)}$，其 $n$ 次方根趋于 $1/\sqrt2$。这回答了 [Horn、Paprzycki 和 Walsh 第 6 节的问题 1、2](https://arxiv.org/pdf/2612.22488v1#page=21)。下界沿用原作者的中间层计数。
+
+### ML12-AC02
+
+[定理 3](../../papers/editions/lubell-weight/lubell-weight.tex#L131) 要求反链对取补封闭，极限值保持不变。构造中的下层集合两两交于奇数个点，每个集合至多含 $d+1$ 个点，$2d+1$ 为严格小于 $n$ 的最大奇数。子空间的关联概率见 [Rains 和 Sloane 的定理 37 证明](https://arxiv.org/pdf/math/0208001#page=77)。
+
+[2026 年 12 月 26 日的公开笔记](https://github.com/F1Justin/MathLab/blob/235d3d93a17ec1c4b5d8c86de36e565acc70411d/research/phase-twelve/antichains/proof.md)已给出两种构造。稿件、推导与形式化均由 AI 完成，发行时未经独立人工核验。
 
 ## Erdős #66 的全序列对数极限
 
