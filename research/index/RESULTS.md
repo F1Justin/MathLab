@@ -4,7 +4,7 @@
 
 ## 正单形余维二投影的最大体积
 
-[论文](../../papers/editions/simplex-projections/simplex-projections.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/simplex-projections-v1.0.0) · [Lean 定理对照](../../papers/editions/simplex-projections/lean/VERIFICATION.md) · [核验记录](../../papers/editions/simplex-projections/lean/logs/build.log)
+[论文](../../papers/editions/simplex-projections/simplex-projections.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/simplex-projections-v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.25676247) · [发行记录](simplex-projections/README.md) · [Lean 定理对照](../../papers/editions/simplex-projections/lean/VERIFICATION.md) · [核验记录](../../papers/editions/simplex-projections/lean/logs/build.log)
 
 ### ML12-GE30
 
