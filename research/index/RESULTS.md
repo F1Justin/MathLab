@@ -36,7 +36,7 @@
 
 ## 正单形余维二投影的最大体积
 
-[论文](../../papers/editions/simplex-projections/simplex-projections.pdf) · [GitHub v1.0.1](https://github.com/F1Justin/MathLab/releases/tag/simplex-projections-v1.0.1) · [发行记录](simplex-projections/README.md) · [Lean 定理对照](../../papers/editions/simplex-projections/lean/VERIFICATION.md) · [构建记录](../../papers/editions/simplex-projections/lean/logs/build.log) · [六内核重放](../../papers/editions/simplex-projections/lean/logs/recheck.log)
+[论文](../../papers/editions/simplex-projections/simplex-projections.pdf) · [GitHub v1.0.1](https://github.com/F1Justin/MathLab/releases/tag/simplex-projections-v1.0.1) · [Zenodo](https://doi.org/10.5281/zenodo.25713505) · [Hexagon 2612.09050v2](https://hexagonmath.org/2612.09050v2) · [发行记录](simplex-projections/README.md) · [Lean 定理对照](../../papers/editions/simplex-projections/lean/VERIFICATION.md) · [构建记录](../../papers/editions/simplex-projections/lean/logs/build.log) · [六内核重放](../../papers/editions/simplex-projections/lean/logs/recheck.log)
 
 [Zi-Ning Ye 第 1 节](https://doi.org/10.5281/zenodo.25595337) 和 [Lluis Eriksson 定理 1.5](https://doi.org/10.5281/zenodo.25650988) 已给出相同的最大值及全部取等子空间。两篇预印本均早于本稿首版。修订版补引两文，并在[第 7 节](../../papers/editions/simplex-projections/simplex-projections.pdf#page=6)逐式对照谱参数。各项定理、证明和 Lean 源码保持不变。
 

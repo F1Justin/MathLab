@@ -9,9 +9,19 @@
     "commit": "fb57545c1cf026a8d005f6dd3f56bc1195756b04",
     "verified_utc": "2026-12-28T10:17:55.410380+00:00"
   },
+  "zenodo": {
+    "record": "25713505",
+    "conceptrecid": "25676246",
+    "url": "https://zenodo.org/records/25713505",
+    "doi": "10.5281/zenodo.25713505",
+    "version": "1.0.1",
+    "published_at": "2026-12-28T10:44:06.471455+00:00",
+    "datacite": "findable",
+    "verified_utc": "2026-12-28T10:45:53.470132+00:00"
+  },
   "hexagon": {
     "id": "2612.09050",
-    "status": "submitted",
+    "status": "public",
     "received_utc": "2026-12-28T10:27Z",
     "source_package_sha256": "1b726db902c5a9c2ee16424ac96f0982cc171d5af58d641016ab0bfa2b909287",
     "source_file": "simplex-projections.tex",
@@ -22,7 +32,16 @@
     ],
     "license": "CC BY 4.0",
     "text": "Primarily AI-generated",
-    "human_understanding": "No parts"
+    "human_understanding": "No parts",
+    "public_source_package_sha256": "82b61bc4a86c260c42d586d9389b9b9d155889ee92046ac2e6fd6b0747b0e19b",
+    "version": "2612.09050v2",
+    "url": "https://hexagonmath.org/2612.09050v2",
+    "source_url": "https://hexagonmath.org/src/2612.09050v2",
+    "pdf_url": "https://hexagonmath.org/pdf/2612.09050v2",
+    "source_sha256": "87141f02b50b9763a20e8f4b7ca9ec9582a3d85a0aa0576aa63cc1fa0aa221bb",
+    "pdf_sha256": "d5948710ef2de02614b5130f66919cf15623450e210c80f0519246e1b89972ca",
+    "pages": 6,
+    "verified_utc": "2026-12-28T10:41:12.071469+00:00"
   },
   "verification": {
     "modules": 45,
