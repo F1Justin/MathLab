@@ -25,7 +25,9 @@ The [Lean signatures](../../../papers/editions/simplex-projections/lean/VERIFICA
 
 ## Versions
 
-Version 1.0.1 was built on 28 December 2026. The [local checksums](../../../papers/editions/simplex-projections/SHA256SUMS) identify the six-file package.
+[Version 1.0.1](release.json) · [GitHub](https://github.com/F1Justin/MathLab/releases/tag/simplex-projections-v1.0.1)
+
+The [revision](https://github.com/F1Justin/MathLab/commit/fb57545c1cf026a8d005f6dd3f56bc1195756b04) appeared on 28 December 2026. The six files downloaded anonymously from GitHub match the release checksums. Hexagon received the revision on 28 December at 10:27 UTC. The previous version remains public while the revision awaits review.
 
 [Version 1.0.0](release-1.0.0.json) · [GitHub](https://github.com/F1Justin/MathLab/releases/tag/simplex-projections-v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.25676247) · [Hexagon 2612.09050v1](https://hexagonmath.org/2612.09050v1) · [Original TeX](https://hexagonmath.org/src/2612.09050v1) · [Compiled PDF](https://hexagonmath.org/pdf/2612.09050v1)
 
@@ -40,7 +42,7 @@ python3 -B research/index/phase-twelve/verify.py simplex-projections
 python3 -B research/index/phase-twelve/verify.py simplex-projections --version 1.0.0
 ~~~
 
-Append `--live` to check the public downloads. The Lean toolchain and all 45 proof and audit modules match the first release. A clean rebuild on 28 December reproduced all 37 axiom reports. Lean's default kernel accepted the same exported proof, SHA-256 `b12adc21fda1e1afe778bf39346576fea612334955c72bf2fae143b998439736`.
+The original edition supports `--live` for both public archives. The Lean toolchain and all 45 proof and audit modules match the first release. A clean rebuild on 28 December reproduced all 37 axiom reports. Lean's default kernel accepted the same exported proof, SHA-256 `b12adc21fda1e1afe778bf39346576fea612334955c72bf2fae143b998439736`.
 
 [Additional replay](../../../papers/editions/simplex-projections/lean/logs/recheck.log) · All six kernels accepted that export in a single run on one CPU.
 

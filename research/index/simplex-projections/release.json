@@ -2,7 +2,28 @@
   "edition": "simplex-projections",
   "title": "Maximum-volume projections of a regular simplex in codimension two",
   "version": "1.0.1",
-  "status": "built",
+  "github": {
+    "tag": "simplex-projections-v1.0.1",
+    "url": "https://github.com/F1Justin/MathLab/releases/tag/simplex-projections-v1.0.1",
+    "published_at": "2026-12-28T10:17:36Z",
+    "commit": "fb57545c1cf026a8d005f6dd3f56bc1195756b04",
+    "verified_utc": "2026-12-28T10:17:55.410380+00:00"
+  },
+  "hexagon": {
+    "id": "2612.09050",
+    "status": "submitted",
+    "received_utc": "2026-12-28T10:27Z",
+    "source_package_sha256": "1b726db902c5a9c2ee16424ac96f0982cc171d5af58d641016ab0bfa2b909287",
+    "source_file": "simplex-projections.tex",
+    "source_sha256_prefix": "87141f02b50b9763",
+    "subject": "math.MG",
+    "msc": [
+      "52A40"
+    ],
+    "license": "CC BY 4.0",
+    "text": "Primarily AI-generated",
+    "human_understanding": "No parts"
+  },
   "verification": {
     "modules": 45,
     "targets": 37,
