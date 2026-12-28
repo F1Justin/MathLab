@@ -68,7 +68,7 @@
 
 ## Erdős #66 的全序列对数极限
 
-[论文](../../papers/editions/erdos-66-limit/erdos-66-limit.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/erdos-66-limit-v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.25121854) · [Lean 核验](../../papers/editions/erdos-66-limit/lean/VERIFICATION.md) · [构建与公理输出](../../papers/editions/erdos-66-limit/lean/logs/build.log)
+[论文](../../papers/editions/erdos-66-limit/erdos-66-limit.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/erdos-66-limit-v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.25121854) · [Hexagon v1](https://hexagonmath.org/2612.01527v1) · [Lean 核验](../../papers/editions/erdos-66-limit/lean/VERIFICATION.md) · [构建与公理输出](../../papers/editions/erdos-66-limit/lean/logs/build.log)
 
 [MathLab 前稿](../../papers/editions/erdos-66/erdos-66.tex#L333)对所有充分大的整数给出对数阶界，在一列长区间上给出预设渐近式。Astronage 的[次对数构造](https://hexagonmath.org/pdf/2612.00888v1)给出零极限。[Conjectures.io](https://conjectures.io/results/dd63ba31-a22e-425a-a036-5f8318fd39ee) 于 2026 年 12 月 11 日（UTC）记录了 JenW1N 较早的 Lean 验证，公开目标是存在非零极限。本稿不主张优先权。
 
@@ -77,6 +77,8 @@
 [定理 1](../../papers/editions/erdos-66-limit/erdos-66-limit.tex#L57) 对每个预先给定的实数 $c>0$，存在一个无限正整数集 $A$，使 $r_A(n)/\log n\to c$ 沿全部整数成立。$r_A(n)$ 计有序对，对角项计一次。
 
 [Lean 主定理](../../papers/editions/erdos-66-limit/lean/Erdos66.lean#L20)用有限概率空间和紧致性选出同一个集合。取 $c=1$ 得到 [Formal Conjectures 原题](../../papers/editions/erdos-66-limit/lean/FormalConjectures/ErdosProblems/66.lean#L52)。取有序极限 $2c$，则[两种无序计数](../../papers/editions/erdos-66-limit/erdos-66-limit.tex#L1340) $a\le b$ 和 $a<b$ 除以 $\log n$ 后的极限均为 $c$。
+
+[Formal Conjectures #12152](https://github.com/google-deepmind/formal-conjectures/pull/12152) 截至 2026 年 12 月 28 日仍未合并。[12 月 27 日的批准记录](https://github.com/google-deepmind/formal-conjectures/pull/12152#pullrequestreview-6521339542)核对了两个命题与 Palomar 回执、对角项只计一次的有序计数，以及取 $c=1$ 的推论。
 
 ### ML-ERDOS66-SYMMETRIC-RATIO-COLORING
 

@@ -27,5 +27,16 @@
     "registered": "2026-12-12T11:12:37.000Z",
     "status": "findable"
   },
-  "hexagon": null
+  "hexagon": {
+    "version": "2612.01527v1",
+    "url": "https://hexagonmath.org/2612.01527v1",
+    "status": "public",
+    "received_utc": "2026-12-13T00:28:32Z",
+    "published_at": "2026-12-13T01:17:12Z",
+    "verified_utc": "2026-12-28T09:56:08.547941+00:00",
+    "source_zip_sha256": "bb00b686a54f55fe6b528e8f2e4b2a4b0b16b07f0f00e96997177e9c8590e01a",
+    "tex_sha256": "1c4403ff0cf3710c7a50f8e8d303b37806d57006c1daa18e3d3a6aceb77b8799",
+    "pdf_sha256": "5207adb9d4cbfe8e39a46221ea3b9b04b4d1f91cf7ce38349df86af518f9f1ca",
+    "pages": 21
+  }
 }

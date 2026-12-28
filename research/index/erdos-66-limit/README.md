@@ -1,8 +1,10 @@
 # Erdős problem 66 · 12 December 2026
 
-[Paper](../../../papers/editions/erdos-66-limit/erdos-66-limit.pdf) · [Sources](../../../papers/editions/erdos-66-limit/lean/) · [GitHub release](https://github.com/F1Justin/MathLab/releases/tag/erdos-66-limit-v1.0.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25121854) · [Register](../RESULTS.md#ml-erdos66-prescribed-log-limit)
+[Paper](../../../papers/editions/erdos-66-limit/erdos-66-limit.pdf) · [Sources](../../../papers/editions/erdos-66-limit/lean/) · [GitHub release](https://github.com/F1Justin/MathLab/releases/tag/erdos-66-limit-v1.0.0) · [Zenodo DOI](https://doi.org/10.5281/zenodo.25121854) · [Hexagon v1](https://hexagonmath.org/2612.01527v1) · [Register](../RESULTS.md#ml-erdos66-prescribed-log-limit)
 
 The theorem gives a single infinite set of positive integers for **every prescribed** $c>0$, with ordered representation count asymptotic to $c\log n$ on the full sequence. [JenW1N's earlier Lean verification](https://conjectures.io/results/dd63ba31-a22e-425a-a036-5f8318fd39ee) is recorded for the existential question on 11 December 2026 UTC. That public target alone does not determine the full scope of the other proof.
+
+As of 28 December 2026, [Formal Conjectures PR #12152](https://github.com/google-deepmind/formal-conjectures/pull/12152) was open. On 27 December, [bocowgill approved the change](https://github.com/google-deepmind/formal-conjectures/pull/12152#pullrequestreview-6521339542) after checking the two statements against the Palomar receipt, the convention that each diagonal pair is counted once among the ordered pairs, and the deduction of the original claim by setting $c=1$. The review covers the statements and this implication.
 
 ## Release record
 
@@ -12,6 +14,8 @@ The theorem gives a single infinite set of positive integers for **every prescri
 | [GitHub issue 2](https://github.com/F1Justin/MathLab/issues/2) | 2026-12-12 10:26:00 | SHA-256 of a separate private ZIP. |
 | [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/erdos-66-limit-v1.0.0) | 2026-12-12 11:09:02 | Public manuscript, TeX, Lean, documentation and redacted verification records at [f0f9d9b8d4](https://github.com/F1Justin/MathLab/commit/f0f9d9b8d42bcefc034d34df5224a9cdb61180e1). |
 | [Zenodo](https://zenodo.org/records/25121854) | 2026-12-12 11:12:35 | The same six public assets. [DataCite](https://api.datacite.org/dois/10.5281/zenodo.25121854) registered the DOI at 11:12:37. |
+
+[Hexagon v1](https://hexagonmath.org/2612.01527v1) became public at 01:17:12 UTC on 13 December. On 28 December we retrieved the [source](https://hexagonmath.org/src/2612.01527v1) and [PDF](https://hexagonmath.org/pdf/2612.01527v1) again. The TeX is byte-identical to the release. The extracted text on all 21 pages agrees apart from the first-page Hexagon identifier.
 
 The two private commitments document versions preceding the public edition. Their timestamps establish the appearance of the digests. The original files remain private. The public edition adds the upstream bridge, credit and disclosure, and omits machine identifiers. No precedence over others is claimed.
 
