@@ -36,21 +36,25 @@
 
 ## 正单形余维二投影的最大体积
 
-[论文](../../papers/editions/simplex-projections/simplex-projections.pdf) · [GitHub v1.0.0](https://github.com/F1Justin/MathLab/releases/tag/simplex-projections-v1.0.0) · [Zenodo](https://doi.org/10.5281/zenodo.25676247) · [发行记录](simplex-projections/README.md) · [Lean 定理对照](../../papers/editions/simplex-projections/lean/VERIFICATION.md) · [核验记录](../../papers/editions/simplex-projections/lean/logs/build.log)
+[论文](../../papers/editions/simplex-projections/simplex-projections.pdf) · v1.0.1 · [发行记录](simplex-projections/README.md) · [Lean 定理对照](../../papers/editions/simplex-projections/lean/VERIFICATION.md) · [构建记录](../../papers/editions/simplex-projections/lean/logs/build.log) · [六内核重放](../../papers/editions/simplex-projections/lean/logs/recheck.log)
+
+[Zi-Ning Ye 第 1 节](https://doi.org/10.5281/zenodo.25595337) 和 [Lluis Eriksson 定理 1.5](https://doi.org/10.5281/zenodo.25650988) 已给出相同的最大值及全部取等子空间。两篇预印本均早于本稿首版。修订版补引两文，并在[第 7 节](../../papers/editions/simplex-projections/simplex-projections.pdf#page=6)逐式对照谱参数。各项定理、证明和 Lean 源码保持不变。
 
 ### ML12-GE30
 
-[定理 1](../../papers/editions/simplex-projections/simplex-projections.tex#L89) 设正单形有 $N\ge4$ 个顶点，边长为 $\sqrt2$，$d=N-3$。将 $N$ 尽可能平分为三个正整数 $a,b,c$，则投影到 $d$ 维子空间的最大体积为 $\sqrt{abc}/d!$。所有取等子空间都可由这样的三分给出，每一组的坐标和分别为零。
+[定理 1](../../papers/editions/simplex-projections/simplex-projections.tex#L101) 设正单形有 $N\ge4$ 个顶点，边长为 $\sqrt2$，$d=N-3$。将 $N$ 尽可能平分为三个正整数 $a,b,c$，则投影到 $d$ 维子空间的最大体积为 $\sqrt{abc}/d!$。所有取等子空间都可由这样的三分给出，每一组的坐标和分别为零。
 
 ### ML12-GE31
 
-[定理 2](../../papers/editions/simplex-projections/simplex-projections.tex#L109) 设奇环的正整数权重 $\beta_j$ 之和为 $N$，$W_N=abc$。若 $z_{j+2}-z_j=-\mathrm i\tau\beta_j z_{j+1}$ 有非零周期解且 $\tau>0$，则 $\tau\ge\sqrt{N/W_N}$。仅有三项且权重平衡时取等。
+[定理 2](../../papers/editions/simplex-projections/simplex-projections.tex#L121) 设奇数 $m\ge3$，环上 $m$ 个正整数权重 $\beta_j$ 之和为 $N$，$W_N=abc$。若 $z_{j+2}-z_j=-\mathrm i\tau\beta_j z_{j+1}$ 有非零周期解且 $\tau>0$，则 $\tau\ge\sqrt{N/W_N}$。等号成立当且仅当 $m=3$ 且三个权重平衡。
+
+Ye 第 3–5 节的最小正参数 $t_0$ 控制所有正参数，包含总权重为 3 的情形。调整顶点顺序后，Eriksson 定理 1.3(d)、1.4(d) 的矩阵范数为 $1/(N t_0)$。两文的降阶保留总权重。本稿引理 2 在迹为零的条件下将五个转移矩阵缩为三个，式 (7)–(9) 给出总量下降的定量估计。
 
 ### ML12-GE38
 
-[推论 1](../../papers/editions/simplex-projections/simplex-projections.tex#L470) 按奇数间距选取顶点构成的多项式，其每个复根 $r$ 都是纯虚数，且 $|r|\le\sqrt{W_N/N}$。这给出 Filliman 式 (3.38) 的界及取等条件。
+[推论 1](../../papers/editions/simplex-projections/simplex-projections.tex#L482) 按奇数间距选取顶点构成的多项式，其每个复根 $r$ 都是纯虚数，且 $|r|\le\sqrt{W_N/N}$。等号恰在 $m=3$ 且三个权重平衡时成立。Ye 第 3 节的带符号迹为 $F(t)=(-1)^k t^m g(\mathrm i/t)$，其中 $m=2k+1$。结合第 4–5 节可得同一结论。Eriksson 以矩阵范数陈述谱界。
 
-[Filliman 的定理 6(d)](https://www.ams.org/journals/tran/1990-317-02/S0002-9947-1990-0989573-6/S0002-9947-1990-0989573-6.pdf#page=9) 已包含单形维数不超过 8 的情形。这里处理任意维数的余维二最大值。最小体积问题另见 [Zhou](https://arxiv.org/abs/2612.37348v1)。稿件、推导与形式化均由 AI 完成，发行时未经独立人工核验。
+[Filliman 的定理 6(d)](https://www.ams.org/journals/tran/1990-317-02/S0002-9947-1990-0989573-6/S0002-9947-1990-0989573-6.pdf#page=9) 已包含单形维数不超过 8 的情形。最小体积问题另见 [Zhou](https://arxiv.org/abs/2612.37348v1)。稿件、推导与形式化均由 AI 完成，发行时未经独立人工核验。
 
 ## 极大反链的最小 Lubell 权
 

@@ -1,75 +1,44 @@
 {
   "edition": "simplex-projections",
   "title": "Maximum-volume projections of a regular simplex in codimension two",
-  "version": "1.0.0",
-  "github": {
-    "tag": "simplex-projections-v1.0.0",
-    "url": "https://github.com/F1Justin/MathLab/releases/tag/simplex-projections-v1.0.0",
-    "published_at": "2026-12-27T04:36:35Z",
-    "commit": "bd476683e0cd05e5f2091ff5912340da9d3cc175",
-    "verified_utc": "2026-12-27T04:36:52.308220+00:00"
-  },
-  "zenodo": {
-    "record": "25676247",
-    "url": "https://zenodo.org/records/25676247",
-    "doi": "10.5281/zenodo.25676247",
-    "version": "1.0.0",
-    "published_at": "2026-12-27T04:40:51.123309+00:00",
-    "datacite": "findable",
-    "verified_utc": "2026-12-27T04:41:18.090845+00:00"
-  },
-  "hexagon": {
-    "id": "2612.09050",
-    "status": "public",
-    "received_utc": "2026-12-27T04:45Z",
-    "source_package_sha256": "c7019a815d08b94591fa3e48448cdc3cfe04945680791ce53578c7cbf870d945",
-    "source_file": "simplex-projections.tex",
-    "source_sha256_prefix": "baef6142834e8900",
-    "subject": "math.MG",
-    "msc": [
-      "52A40"
-    ],
-    "license": "CC BY 4.0",
-    "text": "Primarily AI-generated",
-    "human_understanding": "No parts",
-    "version": "2612.09050v1",
-    "url": "https://hexagonmath.org/2612.09050v1",
-    "source_url": "https://hexagonmath.org/src/2612.09050v1",
-    "pdf_url": "https://hexagonmath.org/pdf/2612.09050v1",
-    "source_sha256": "baef6142834e89009926acb54d02cda5eac10a3dedb5ca5490f4d4e944670b03",
-    "pdf_sha256": "698a1df1852ab9cf717d0c204f23b5c9ac351d0fffaff2d0fb5b5694b0caee7d",
-    "pages": 5,
-    "verified_utc": "2026-12-27T04:55:37.113452+00:00"
-  },
+  "version": "1.0.1",
+  "status": "built",
   "verification": {
     "modules": 45,
     "targets": 37,
-    "kernels": 1
+    "kernels": 1,
+    "additional_replay": {
+      "date": "2026-12-28",
+      "kernels": 6,
+      "mode": "one-command",
+      "export_sha256": "b12adc21fda1e1afe778bf39346576fea612334955c72bf2fae143b998439736",
+      "log": "lean/logs/recheck.log"
+    }
   },
   "files": {
     "SHA256SUMS": {
-      "sha256": "47a29cc287a06ba37919aa913c79df0c67ad8dcf08f52f12ae993a5cb6d52ef7",
+      "sha256": "4cac6d6844a35d79d28f6f13fd491321f793602fcf7ca86b30cd1da0864f5166",
       "bytes": 460
     },
     "citations.bib": {
-      "sha256": "925f39575725f3388917a4a261a1a3eeca1fab109180e1ff999565f96636dea8",
+      "sha256": "9bbbb695894bf50d6e2789e7715475529622b7c1f78ce3c987014db6afd5bbfe",
       "bytes": 389
     },
     "simplex-projections-reproduction.zip": {
-      "sha256": "0a54e512686ddacf58fd28592bdd9a271d7f94d4bff0e73f2c063481c7ea96b6",
-      "bytes": 87406
+      "sha256": "ec3dc0fcbfb2d55f5d243a2ecc9481a7537ca4ecc5843247b7d949a503fa8bf6",
+      "bytes": 88803
     },
     "simplex-projections-source.zip": {
-      "sha256": "6b8f7754518c3b9667fef716663bc3024d4146802ebc7ef9100146a7ae828b26",
-      "bytes": 9319
+      "sha256": "ce68eaeff7e68051d7fc2978728c009ce5911e5c294d03130658d3bc97b28aa8",
+      "bytes": 10618
     },
     "simplex-projections.pdf": {
-      "sha256": "489fe1bb647862cfbe424b3d65a836394e63f863a2f9b35eb92fff4fe01c56fa",
-      "bytes": 216412
+      "sha256": "a603972b6637163c8518897488f22ab7f3f5eff37b570de21de20405bf191cd6",
+      "bytes": 225249
     },
     "simplex-projections.tex": {
-      "sha256": "baef6142834e89009926acb54d02cda5eac10a3dedb5ca5490f4d4e944670b03",
-      "bytes": 22081
+      "sha256": "87141f02b50b9763a20e8f4b7ca9ec9582a3d85a0aa0576aa63cc1fa0aa221bb",
+      "bytes": 25563
     }
   }
 }
