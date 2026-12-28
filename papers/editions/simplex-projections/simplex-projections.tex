@@ -47,7 +47,7 @@
 \vspace{.85em}
 {\large Chengyi Fang\par}
 \vspace{.28em}
-{\small\color{muted} MathLab, project lead \enspace$\cdot$\enspace 27 December 2026\par}
+{\small\color{muted} MathLab, project lead \enspace$\cdot$\enspace Version 1.0.1 \enspace$\cdot$\enspace 28 December 2026\par}
 \end{center}
 
 \begin{abstract}
@@ -76,6 +76,18 @@ projection problems and gives a direct approach in codimension one.
 Zhou \cite{Z} studies the minimum-volume problem. Here the same
 integer estimate controls both the codimension-two maximum and
 every root of the diagram polynomial.
+
+Ye \cite[\S1]{Y} and Eriksson \cite[Theorem~1.5]{E} give the same
+maximum and the same characterization of all maximizing subspaces
+as Theorem~\ref{thm:projection}. Both preprints appeared before our first
+public version. Ye chooses two sites by the phase of a twisted recurrence
+and transfers weight between them \cite[\S4]{Y}. Eriksson contracts
+pairs of vertices in weighted odd stars \cite[Theorem~1.4]{E}.
+Both operations preserve total weight. Our reduction preserves a
+zero of the transfer trace. It replaces five matrices by three up
+to sign and bounds the loss in the sum of their parameters
+in Lemma~\ref{lem:gap}, (7)--(9). Section~\ref{sec:comparison}
+relates the spectral and polynomial statements.
 
 For \(N\ge3\) write
 \[
@@ -507,12 +519,55 @@ coefficient \(-\mathrm{i}/|r|\). Theorem~\ref{thm:cycle} with
 \(\tau=1/|r|\) proves the result.
 \end{proof}
 
+\section{Comparison of the spectral bounds}\label{sec:comparison}
+
+To compare Theorem~\ref{thm:cycle} with \cite[\S\S3--5]{Y}, write
+\(m=2k+1\) and \(f_j=z_{j+1}\). In Ye's projective order put
+\(w_j=\beta_j\), \(L=\operatorname{diag}(w)\) and
+\((Df)_j=f_{j+1}-f_{j-1}\). The cyclic equation becomes
+\(Df=-\mathrm i\tau Lf\), with Ye's parameter \(t=\tau\).
+If \(t_0\) is the least positive parameter, Ye's strict compression
+decreases \(t_0\) until three weights remain. For a triple \(a,b,c\),
+\(t_0^2=N/(abc)\). Thus the sharp lower bound for \(t_0\) gives
+the bound for every positive parameter, with the same equality case.
+This includes \(N=3\), when all three weights are one.
+
+In ordinary polygon order put \(p_{(k+1)j\bmod m}=\beta_j/N\).
+Ye's skew matrix \(L^{1/2}H_0L^{1/2}\), reordered this way, is
+\(N^2K_m(p)\) in Eriksson's notation \cite[(6)]{E}. Indeed, the
+entry from \(a\) to \(a+d\), \(1\le d\le k\), is the geometric
+mean of the two weights times the sum of the weights from
+\(a+k+1\) to \(a+k+d\), cyclically. By \cite[(2)]{Y},
+\(L^{-1}D H_0L=NI-\mathbf1w^{\mathsf T}\).
+On \(w^{\mathsf T}f=0\) the two operators \(L^{-1}D\) and
+\(H_0L\) are therefore inverses up to the factor \(N\).
+Both kill constants. Hence
+\[
+ N^2\|K_m(p)\|_{\mathrm{op}}=N/t_0 .
+\]
+Indeed, \(H_0L\) is similar to the skew matrix above, and its
+nonzero eigenvalues are \(\mathrm iN/t\) for the nonzero parameters
+\(t\), which come in opposite pairs. Eriksson proves
+\(N^2\|K_m(p)\|_{\mathrm{op}}<\sqrt{NW_N}\) for \(m\ge5\)
+\cite[Theorem~1.4(d)]{E}. His triple formula
+\cite[Theorem~1.3(d)]{E} gives equality exactly for balanced triples.
+
+For the polynomial, Ye's signed trace is
+\(F(t)=(-1)^k t^m g(\mathrm i/t)\) for \(t\ne0\)
+\cite[\S3]{Y}. The retained sites have precisely our odd cyclic
+gaps. Ye proves the reality and simplicity of the zeros of \(F\)
+in \cite[\S4]{Y}. Thus the nonzero zeros give purely imaginary
+zeros of \(g\), and the largest modulus is \(1/t_0\).
+The compression and triple calculation in \cite[\S\S4--5]{Y}
+therefore also give Corollary~\ref{cor:roots}, including equality.
+
 \Needspace{5\baselineskip}
 \small\smallskip\noindent\textit{Formal proof.}
-The \href{https://github.com/F1Justin/MathLab/tree/simplex-projections-v1.0.0/papers/editions/simplex-projections/lean}{Lean 4 supplement}
+The \href{https://github.com/F1Justin/MathLab/tree/simplex-projections-v1.0.1/papers/editions/simplex-projections/lean}{Lean 4 supplement}
 proves both theorems and the corollary, including attainment of
 the maximum, the equality characterization, and the expansion of
-\(g\) by odd cyclic gaps.
+\(g\) by odd cyclic gaps. The proofs are unchanged from version 1.0.0.
+The literature comparison in Section~\ref{sec:comparison} is in prose.
 
 \smallskip\noindent\textit{Authorship.}
 Chengyi Fang initiated MathLab, set its research and verification goals and authorized publication.
@@ -521,6 +576,12 @@ The text is licensed under \href{https://creativecommons.org/licenses/by/4.0/}{C
 
 \small
 \begin{thebibliography}{Z}
+\bibitem[E]{E}
+Lluis Eriksson, \emph{Maximal codimension-two projections of the regular
+simplex: all-dimension resolution of Filliman's conjecture via
+skew-symmetric Gale contraction},
+AIRR.SCIENCE, v1 (16 December 2026).
+\href{https://doi.org/10.5281/zenodo.25650988}{doi:10.5281/zenodo.25650988}.
 \bibitem[F]{F}
 P. Filliman, \emph{The extreme projections of the regular simplex},
 Trans. Amer. Math. Soc. \textbf{317} (1990), 611--629.
@@ -528,6 +589,11 @@ Trans. Amer. Math. Soc. \textbf{317} (1990), 611--629.
 \bibitem[P]{P}
 C. Pandis, \emph{On extremal volume projections of the simplex and the cube},
 \href{https://arxiv.org/abs/2601.18436v1}{arXiv:2601.18436v1} (2026).
+\bibitem[Y]{Y}
+Zi-Ning Ye, \emph{The maximum volume of a codimension-two projection
+of the regular simplex},
+Zenodo, v1 (24 December 2026).
+\href{https://doi.org/10.5281/zenodo.25595337}{doi:10.5281/zenodo.25595337}.
 \bibitem[Z]{Z}
 L. Zhou, \emph{Minimum-volume projections of a regular simplex and sharp stability},
 \href{https://arxiv.org/abs/2612.37348v1}{arXiv:2612.37348v1} (2026).

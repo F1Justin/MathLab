@@ -1,6 +1,6 @@
 # Maximum-volume projections of a regular simplex in codimension two
 
-[Paper](https://github.com/F1Justin/MathLab/releases/download/simplex-projections-v1.0.0/simplex-projections.pdf) · [Proof sources](Modules.txt) · [Axiom checks](Axioms.txt) · [Build log](logs/lake.log) · [Replay log](logs/build.log)
+[Paper](https://github.com/F1Justin/MathLab/releases/download/simplex-projections-v1.0.1/simplex-projections.pdf) · [Proof sources](Modules.txt) · [Axiom checks](Axioms.txt) · [Build log](logs/lake.log) · [Replay log](logs/build.log)
 
 ## Statements and definitions
 
@@ -31,7 +31,14 @@ The last reduction in [GaleGap](GaleGap.lean) establishes a loss strictly greate
 
 ## Extent of the checks
 
-The dependency export passed Lean's default kernel. Two additional runs with all six checkers stopped at a host memory-pressure limit. Both wrote the same export digest as the completed run. This release records one completed kernel replay.
+The 28 December literature revision leaves the Lean sources, dependency manifest and formal statements unchanged. Section 7 compares the notation and results of Ye and Eriksson in prose. The build and replay logs at the top of this page are from 27 December.
+
+The dependency export passed Lean's default kernel. Two attempts to run all six checkers on release day stopped at a host memory-pressure limit.
+
+On 28 December a clean build reproduced the 37 axiom reports and the same proof export. A [separate replay](logs/recheck.log) of that export with a single CPU affinity completed in one run. Lean's default and paranoid kernels, lean4lean, nanoda, con-leche and con-ron all accepted it.
+
+The SHA-256 of the exported dependency closure is
+`b12adc21fda1e1afe778bf39346576fea612334955c72bf2fae143b998439736`.
 
 ## Replay
 
